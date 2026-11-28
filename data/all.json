@@ -376850,6 +376850,150 @@
       }
     }
   },
+  "oathbreaker": {
+    "id": "oathbreaker",
+    "name": "Oathbreaker AI",
+    "website": "https://oathbreaker.ai",
+    "apiBaseUrl": "https://oathbreaker.ai/v1",
+    "aiSdk": {
+      "npmPackage": "@ai-sdk/openai-compatible",
+      "defaultApiKeyEnv": [
+        "OATHBREAKER_API_KEY"
+      ]
+    },
+    "models": {
+      "oathbreaker-deepseek-v4.1-flash": {
+        "id": "oathbreaker-deepseek-v4.1-flash",
+        "name": "Oathbreaker DeepSeek — V4.1 Flash 1017 Abliterated",
+        "features": {
+          "attachment": false,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.4,
+          "output": 1.2,
+          "cache_read": 0.05
+        },
+        "limit": {
+          "context": 131072,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "oathbreaker-deepseek-v4.1-flash-fast": {
+        "id": "oathbreaker-deepseek-v4.1-flash-fast",
+        "name": "Oathbreaker DeepSeek Fast — V4.1 Flash 1017 Abliterated",
+        "features": {
+          "attachment": false,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.5,
+          "output": 1.5,
+          "cache_read": 0.05
+        },
+        "limit": {
+          "context": 131072,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "oathbreaker-glm-5.3": {
+        "id": "oathbreaker-glm-5.3",
+        "name": "Oathbreaker — GLM-5.3 Abliterated",
+        "features": {
+          "attachment": false,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 3,
+          "output": 4,
+          "cache_read": 0.3
+        },
+        "limit": {
+          "context": 131072,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "oathbreaker-glm-5.3-flash": {
+        "id": "oathbreaker-glm-5.3-flash",
+        "name": "Oathbreaker Flash — GLM-5.3 Flash Abliterated",
+        "features": {
+          "attachment": false,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.4,
+          "output": 1.2,
+          "cache_read": 0.05
+        },
+        "limit": {
+          "context": 131072,
+          "output": 32768
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "oathbreaker-kimi-k3.1-pro": {
+        "id": "oathbreaker-kimi-k3.1-pro",
+        "name": "Oathbreaker Kimi — K3.1 Pro Abliterated",
+        "features": {
+          "attachment": false,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 4.5,
+          "output": 9,
+          "cache_read": 0.45
+        },
+        "limit": {
+          "context": 131072,
+          "output": 24576
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      }
+    }
+  },
   "obscurify-ai": {
     "id": "obscurify-ai",
     "name": "Obscurify.ai",
