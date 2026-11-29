@@ -1,0 +1,13 @@
+id = "plamo-3.1-prime:free"
+name = "plamo-3.1-prime:free"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

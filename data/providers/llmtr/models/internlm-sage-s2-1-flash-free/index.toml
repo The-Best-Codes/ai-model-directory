@@ -1,0 +1,19 @@
+id = "internlm/sage-s2.1-flash-free"
+name = "Sage-S2.1-Flash"
+release_date = "1795854253"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

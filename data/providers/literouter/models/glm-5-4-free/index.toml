@@ -1,4 +1,0 @@
-id = "glm-5.4:free"
-
-[modalities]
-output = [ "text" ]

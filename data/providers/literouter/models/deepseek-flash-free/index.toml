@@ -1,4 +1,0 @@
-id = "deepseek-flash:free"
-
-[modalities]
-output = [ "text" ]

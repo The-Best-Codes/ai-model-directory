@@ -1,4 +1,0 @@
-id = "deepseek-flash:metered:full-context"
-
-[modalities]
-output = [ "text" ]

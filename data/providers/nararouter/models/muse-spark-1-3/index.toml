@@ -3,7 +3,7 @@ name = "Muse Spark 1.3"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
