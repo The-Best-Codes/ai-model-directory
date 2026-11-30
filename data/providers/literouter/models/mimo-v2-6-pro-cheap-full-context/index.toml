@@ -1,0 +1,4 @@
+id = "mimo-v2.6-pro-cheap:full-context"
+
+[modalities]
+output = [ "text" ]

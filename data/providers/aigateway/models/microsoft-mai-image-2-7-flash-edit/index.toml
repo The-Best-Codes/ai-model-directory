@@ -1,0 +1,11 @@
+id = "microsoft/mai-image-2.7/flash/edit"
+name = "MAI-Image-2.7 Flash Edit"
+open_weights = true
+release_date = "1795651200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "kling/v4/image-to-image"
+name = "Kling Image V4 Image to Image"
+open_weights = true
+release_date = "1795132800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

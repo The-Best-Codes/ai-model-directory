@@ -1,7 +1,7 @@
 id = "decart/lucy-2-6/realtime"
 name = "Lucy 2 6"
 open_weights = true
-release_date = "1793836800"
+release_date = "1795737600"
 
 [features]
 attachment = true

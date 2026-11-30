@@ -1,7 +1,7 @@
 id = "bria/bria_video_eraser/erase/mask"
 name = "Bria Video Eraser Erase Mask"
 open_weights = true
-release_date = "1769385600"
+release_date = "1795046400"
 
 [features]
 attachment = true

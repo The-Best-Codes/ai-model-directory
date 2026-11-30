@@ -1,7 +1,7 @@
 id = "xai/grok-imagine-video/v1.5/reference-to-video"
 name = "Grok Imagine Video 1.5 Reference to Video"
 open_weights = false
-release_date = "1788134400"
+release_date = "1795392000"
 
 [features]
 attachment = true

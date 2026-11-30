@@ -1,7 +1,7 @@
 id = "microsoft/trellis-2"
 name = "Trellis 2"
 open_weights = true
-release_date = "1792454400"
+release_date = "1795564800"
 
 [features]
 attachment = true

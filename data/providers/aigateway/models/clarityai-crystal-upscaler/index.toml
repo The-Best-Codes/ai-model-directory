@@ -1,7 +1,7 @@
 id = "clarityai/crystal-upscaler"
 name = "Crystal Upscaler"
 open_weights = true
-release_date = "1778025600"
+release_date = "1794960000"
 
 [features]
 attachment = true

@@ -1,7 +1,7 @@
 id = "bria/replace-background"
 name = "Replace Background"
 open_weights = true
-release_date = "1779235200"
+release_date = "1795046400"
 
 [features]
 attachment = true

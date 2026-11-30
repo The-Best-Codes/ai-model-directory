@@ -1,7 +1,7 @@
 id = "pixverse/pixverse-v5-effects"
 name = "PixVerse V5 Effects"
 open_weights = true
-release_date = "1792454400"
+release_date = "1795046400"
 
 [features]
 attachment = true

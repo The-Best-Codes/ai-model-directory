@@ -1,0 +1,11 @@
+id = "kling/v4/long-image"
+name = "Kling Image V4 Long Image"
+open_weights = true
+release_date = "1795132800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

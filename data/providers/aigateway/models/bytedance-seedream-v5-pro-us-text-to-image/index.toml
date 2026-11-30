@@ -1,0 +1,11 @@
+id = "bytedance/seedream/v5/pro/us/text-to-image"
+name = "Seedream 5.0 Pro US Text to Image"
+open_weights = false
+release_date = "1794960000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,7 +1,7 @@
 id = "sonilo/v1.1/text-to-music"
 name = "Sonilo V1.1 Text to Music"
 open_weights = true
-release_date = "1786579200"
+release_date = "1795046400"
 
 [features]
 attachment = false

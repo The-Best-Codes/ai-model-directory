@@ -1,7 +1,7 @@
 id = "moonvalley/marey/pose-transfer"
 name = "Marey Realism V1.5 (Pose Transfer)"
 open_weights = true
-release_date = "1782259200"
+release_date = "1795132800"
 
 [features]
 attachment = true

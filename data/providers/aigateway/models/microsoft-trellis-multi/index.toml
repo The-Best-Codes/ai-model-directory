@@ -1,7 +1,7 @@
 id = "microsoft/trellis-multi"
 name = "Trellis Multi"
 open_weights = true
-release_date = "1776729600"
+release_date = "1795219200"
 
 [features]
 attachment = true

@@ -1,7 +1,7 @@
 id = "veed/lipsync"
 name = "Lipsync"
 open_weights = true
-release_date = "1783900800"
+release_date = "1795046400"
 
 [features]
 attachment = true

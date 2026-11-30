@@ -1,7 +1,7 @@
 id = "pixelcut/background-removal"
 name = "Pixelcut Background Remover"
 open_weights = true
-release_date = "1781136000"
+release_date = "1795046400"
 
 [features]
 attachment = true

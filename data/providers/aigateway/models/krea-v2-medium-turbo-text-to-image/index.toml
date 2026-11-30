@@ -1,7 +1,7 @@
 id = "krea/v2/medium/turbo/text-to-image"
 name = "Krea 2 Medium Text to Image Turbo"
 open_weights = true
-release_date = "1781654400"
+release_date = "1795478400"
 
 [features]
 attachment = false

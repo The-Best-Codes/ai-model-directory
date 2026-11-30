@@ -3,6 +3,7 @@ name = "deepinfra/qwen/qwen2.5-72b-instruct"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 32768
@@ -12,5 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.366563230451
-output = 0.407291870761
+input = 0.366635137932
+output = 0.407372618768

@@ -1,7 +1,7 @@
 id = "tencent/hunyuan3d-v2-turbo"
 name = "Hunyuan3d V2 Turbo"
 open_weights = true
-release_date = "1776729600"
+release_date = "1795478400"
 
 [features]
 attachment = true

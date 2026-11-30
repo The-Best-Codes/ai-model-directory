@@ -1,0 +1,11 @@
+id = "bytedance/seedream/v5.5/layerize"
+name = "Seedream 5.5 Layerize"
+open_weights = false
+release_date = "1794528000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

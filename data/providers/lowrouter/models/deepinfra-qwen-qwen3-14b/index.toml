@@ -3,6 +3,7 @@ name = "deepinfra/qwen/qwen3-14b"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 40960
@@ -12,5 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.122188107995
-output = 0.244375122456
+input = 0.12221244251
+output = 0.244423790221

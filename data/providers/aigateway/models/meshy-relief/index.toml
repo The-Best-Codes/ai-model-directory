@@ -1,7 +1,7 @@
 id = "meshy/relief"
 name = "Meshy Relief"
 open_weights = true
-release_date = "1793923200"
+release_date = "1795392000"
 
 [features]
 attachment = true

@@ -1,7 +1,7 @@
 id = "heygen/heygen-video/text-to-video"
 name = "HeyGen Video Text to Video"
 open_weights = true
-release_date = "1794268800"
+release_date = "1794873600"
 
 [features]
 attachment = false
