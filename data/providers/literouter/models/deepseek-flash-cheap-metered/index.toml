@@ -1,0 +1,4 @@
+id = "deepseek-flash-cheap:metered"
+
+[modalities]
+output = [ "text" ]

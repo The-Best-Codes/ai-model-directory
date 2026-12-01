@@ -1,5 +1,5 @@
 id = "gemma-4-31b-moongem"
-name = "HuggingFace: Gemma-4-31B--MoonGem"
+name = "HuggingFace: Gemma-4-31B-MoonGem"
 
 [features]
 attachment = true
@@ -15,5 +15,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.6
-output = 1.2
+input = 0.14
+output = 0.4

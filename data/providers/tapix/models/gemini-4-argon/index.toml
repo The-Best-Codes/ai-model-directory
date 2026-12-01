@@ -3,5 +3,5 @@ name = "gemini-4-argon"
 release_date = "1794182400"
 
 [pricing]
-input = 1.755241
-output = 8.776734
+input = 2.404329
+output = 12.02237

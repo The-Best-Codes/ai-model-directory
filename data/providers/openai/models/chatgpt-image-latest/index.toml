@@ -10,8 +10,3 @@ tool_call = false
 [modalities]
 input = [ "image", "text" ]
 output = [ "image", "text" ]
-
-[pricing]
-cache_read = 1.25
-input = 5
-output = 10

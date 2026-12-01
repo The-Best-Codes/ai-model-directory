@@ -5,7 +5,7 @@ name = "Baseten: Bison 1"
 tool_call = false
 
 [limit]
-context = 32768
+context = 135168
 
 [pricing]
 input = 0.13

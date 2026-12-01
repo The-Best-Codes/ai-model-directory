@@ -1,0 +1,16 @@
+id = "gpt-6.2-sol-eco"
+name = "GPT-6.2 Sol Eco"
+
+[features]
+attachment = true
+
+[limit]
+context = 1050000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1
+output = 5

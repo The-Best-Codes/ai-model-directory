@@ -1,0 +1,19 @@
+id = "auto/ibm-granite/granite-4.2-8b"
+name = "auto/ibm-granite/granite-4.2-8b"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0610914907326
+cache_write = 0.0610914907326
+input = 0.0610914907326
+output = 0.254545512831

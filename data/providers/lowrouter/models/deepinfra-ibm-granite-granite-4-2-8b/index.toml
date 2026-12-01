@@ -1,0 +1,17 @@
+id = "deepinfra/ibm-granite/granite-4.2-8b"
+name = "deepinfra/ibm-granite/granite-4.2-8b"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0612683365325
+output = 0.25528237033

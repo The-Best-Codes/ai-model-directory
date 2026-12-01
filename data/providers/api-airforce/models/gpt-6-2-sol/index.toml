@@ -1,0 +1,17 @@
+id = "gpt-6.2-sol"
+name = "gpt-6.2-sol"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = true
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.64
+cache_write = 0
+input = 1.28
+output = 6.4

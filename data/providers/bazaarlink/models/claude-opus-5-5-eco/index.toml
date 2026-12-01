@@ -1,0 +1,16 @@
+id = "claude-opus-5.5-eco"
+name = "Claude Opus 5.5 Eco"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.8
+output = 14

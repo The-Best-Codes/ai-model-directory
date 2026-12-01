@@ -10,7 +10,7 @@ temperature = false
 tool_call = false
 
 [limit]
-context = 32768
+context = 135168
 
 [modalities]
 input = [ "image", "text" ]

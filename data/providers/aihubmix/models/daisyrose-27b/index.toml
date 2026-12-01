@@ -1,0 +1,16 @@
+id = "daisyrose-27b"
+name = "daisyrose-27b"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.2
+output = 2.5

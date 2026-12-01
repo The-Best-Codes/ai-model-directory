@@ -1,23 +1,9 @@
 id = "gemini-2.5-pro"
-knowledge_cutoff = "1738281600"
-name = "Google: Gemini 2.5 Pro"
-release_date = "1750169544"
+name = "gemini-2.5-pro"
 
 [features]
-attachment = true
 reasoning = true
-structured_output = true
-temperature = true
-tool_call = true
-
-[limit]
-context = 1048576
-output = 65536
-
-[modalities]
-input = [ "audio", "file", "image", "text", "video" ]
-output = [ "text" ]
 
 [pricing]
-input = 1.5551929665
-output = 12.441543732
+input = 1.555335693
+output = 12.442685544

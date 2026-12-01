@@ -1,0 +1,17 @@
+id = "gemini-4-carbon"
+name = "gemini-4-carbon"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = true
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.192
+cache_write = 1.92
+input = 1.92
+output = 9.62

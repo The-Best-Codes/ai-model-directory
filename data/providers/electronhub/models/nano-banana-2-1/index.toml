@@ -1,0 +1,9 @@
+id = "nano-banana-2.1"
+name = "Google: Nano Banana 2.1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

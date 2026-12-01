@@ -2,7 +2,7 @@ id = "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"
 name = "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -12,7 +12,7 @@ context = 1048576
 output = 393216
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

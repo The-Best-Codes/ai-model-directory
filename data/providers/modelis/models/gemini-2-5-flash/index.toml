@@ -1,23 +1,12 @@
 id = "gemini-2.5-flash"
-knowledge_cutoff = "1738281600"
-name = "Google: Gemini 2.5 Flash"
-release_date = "1750172488"
+name = "gemini-2.5-flash"
 
 [features]
 attachment = true
-reasoning = true
-structured_output = true
-temperature = true
-tool_call = true
-
-[limit]
-context = 1048576
-output = 65535
 
 [modalities]
-input = [ "audio", "file", "image", "text", "video" ]
-output = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
-input = 0.37324631196
-output = 3.11037349146
+input = 0.37328056632
+output = 3.11065894331

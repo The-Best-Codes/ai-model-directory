@@ -1,0 +1,4 @@
+id = "muse-spark-1.2-stable:metered:full-context"
+
+[modalities]
+output = [ "text" ]

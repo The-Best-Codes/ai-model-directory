@@ -1,0 +1,22 @@
+id = "claude-fable-5.2"
+name = "claude-fable-5.2"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.04
+cache_write = 13
+input = 10.4
+output = 52

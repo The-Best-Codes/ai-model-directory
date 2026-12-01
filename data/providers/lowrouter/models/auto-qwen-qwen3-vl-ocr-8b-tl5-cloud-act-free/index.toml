@@ -1,0 +1,19 @@
+id = "auto/qwen/qwen3-vl-ocr-8b-tl5/cloud-act-free"
+name = "auto/qwen/qwen3-vl-ocr-8b-tl5/cloud-act-free"
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.163746111
+cache_write = 0.163746111
+input = 0.163746111
+output = 0.54582037

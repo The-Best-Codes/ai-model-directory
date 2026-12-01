@@ -1,0 +1,19 @@
+id = "stepfun/step-5"
+name = "StepFun: Step 5"
+release_date = "1796109912"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 1
+output = 2.7

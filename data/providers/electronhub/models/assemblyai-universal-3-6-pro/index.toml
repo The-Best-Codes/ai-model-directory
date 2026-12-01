@@ -1,0 +1,9 @@
+id = "assemblyai-universal-3-6-pro"
+name = "AssemblyAI: Universal 3.6 Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

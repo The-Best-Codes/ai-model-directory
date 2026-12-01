@@ -1,0 +1,20 @@
+id = "inclusionai/ling-3.2-air"
+name = "Ling 3.2 Air"
+release_date = "1796112039"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.5
+output = 1
