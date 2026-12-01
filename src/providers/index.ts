@@ -69,6 +69,7 @@ import { mnnProvider } from "./mnn.ts";
 import { moarkProvider } from "./moark.ts";
 import { modelisProvider } from "./modelis.ts";
 import { modelscopeProvider } from "./modelscope.ts";
+import { morseProvider } from "./morse.ts";
 import { nagaProvider } from "./naga.ts";
 import { nanoGptProvider } from "./nano-gpt.ts";
 import { nararouterProvider } from "./nararouter.ts";
@@ -200,6 +201,7 @@ export const providers: ProviderDefinition[] = [
   moarkProvider,
   modelisProvider,
   modelscopeProvider,
+  morseProvider,
   nagaProvider,
   nanoGptProvider,
   nararouterProvider,
