@@ -1,0 +1,9 @@
+id = "umans-ergo-lab"
+name = "umans-ergo-lab"
+
+[limit]
+context = 1048576
+
+[pricing]
+input = 0
+output = 0

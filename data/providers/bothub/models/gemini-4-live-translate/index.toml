@@ -1,0 +1,9 @@
+id = "gemini-4-live-translate"
+name = "gemini-4-live-translate"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

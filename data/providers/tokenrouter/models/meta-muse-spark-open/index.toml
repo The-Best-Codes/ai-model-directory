@@ -1,0 +1,17 @@
+id = "meta/muse-spark-open"
+name = "meta/muse-spark-open"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+cache_write = 1.25
+input = 1.25
+input_audio = 1.25
+output = 4.25
+output_audio = 1.25

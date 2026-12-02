@@ -1,0 +1,15 @@
+id = "gemma-4-26b-a4b-uncensored:free"
+name = "Google: Gemma 4 26B A4B Uncensored (free)"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 40000
+input = 40000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

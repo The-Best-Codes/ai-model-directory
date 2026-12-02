@@ -1,0 +1,22 @@
+id = "or-glm-5.4"
+name = "or-glm-5.4"
+release_date = "1796169600"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.240002
+input = 2.40002
+output = 7.543022858

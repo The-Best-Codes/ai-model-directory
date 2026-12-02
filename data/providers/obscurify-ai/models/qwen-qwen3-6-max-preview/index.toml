@@ -8,5 +8,5 @@ tool_call = false
 context = 245760
 
 [pricing]
-input = 1.1492
-output = 6.8952
+input = 1.352
+output = 8.112

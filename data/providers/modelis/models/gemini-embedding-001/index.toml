@@ -2,5 +2,5 @@ id = "gemini-embedding-001"
 name = "gemini-embedding-001"
 
 [pricing]
-input = 0.18664028316
-output = 0.74656113264
+input = 0.18636180192
+output = 0.74544720768

@@ -1,0 +1,12 @@
+id = "google/google/gemini-4-live-translate"
+name = "google/google/gemini-4-live-translate"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+
+[pricing]
+input = 3.56052346133
+output = 21.3631364237

@@ -2,11 +2,11 @@ id = "qwen3.5-omni-plus"
 name = "qwen3.5-omni-plus"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "text", "video" ]
-output = [ "text", "video" ]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 1

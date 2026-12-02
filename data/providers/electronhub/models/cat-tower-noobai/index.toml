@@ -1,0 +1,9 @@
+id = "cat-tower-noobai"
+name = "Stability: Cat Tower (NoobAI XL)"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

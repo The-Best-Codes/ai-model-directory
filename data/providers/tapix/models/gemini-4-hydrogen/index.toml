@@ -3,5 +3,5 @@ name = "gemini-4-hydrogen"
 release_date = "1794528000"
 
 [pricing]
-input = 1.021019
-output = 4.084076
+input = 1.079444
+output = 4.317777

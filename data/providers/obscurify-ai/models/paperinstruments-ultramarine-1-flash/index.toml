@@ -5,5 +5,5 @@ name = "Paperinstruments: Ultramarine 1 Flash"
 tool_call = true
 
 [pricing]
-input = 0.16575
-output = 0.5525
+input = 0.195
+output = 0.65

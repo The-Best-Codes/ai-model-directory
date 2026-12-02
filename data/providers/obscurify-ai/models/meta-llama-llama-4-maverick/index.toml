@@ -5,8 +5,8 @@ name = "Meta: Llama 4 Maverick"
 tool_call = true
 
 [limit]
-context = 1048576
+context = 524288
 
 [pricing]
-input = 0.38675
-output = 1.105
+input = 0.455
+output = 1.3

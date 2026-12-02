@@ -1,5 +1,5 @@
 id = "baidu/ernie-light-dt-1.0-intl"
-name = "Baidu: ERNIE Light DT 1.0 (Intl)"
+name = "Baidu: ERNIE-Light-DT-1.0"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1024000
 
 [pricing]
-input = 1.4365
-output = 4.9725
+input = 1.469
+output = 5.122

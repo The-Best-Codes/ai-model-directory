@@ -2,13 +2,13 @@ id = "deepseek-v4.1-flash-1017-abliterated"
 name = "DeepSeek V4.1 Flash 1017 Abliterated"
 
 [features]
-attachment = false
+attachment = true
 
 [limit]
 context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

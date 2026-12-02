@@ -3,15 +3,17 @@ name = "glm-5-4"
 
 [features]
 attachment = true
+reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000
 
 [modalities]
-input = [ "file", "text" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04077140175
-input = 0.4077140175
-output = 4.077140175
+cache_read = 0.04081426575
+input = 0.272095105
+output = 3.26514126

@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-flash"
-name = "Xiaomi: MiMo V2.6 Flash"
+name = "Xiaomi: MiMo-V2.6-Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.1547
-output = 0.3094
+input = 0.182
+output = 0.364

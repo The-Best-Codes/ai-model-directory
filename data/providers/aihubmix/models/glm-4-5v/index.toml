@@ -3,7 +3,7 @@ name = "glm-4.5v"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = false
 tool_call = false
 

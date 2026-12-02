@@ -1,0 +1,9 @@
+id = "MiniMax-H3-Image"
+name = "MiniMax-H3-Image"
+
+[modalities]
+output = [ "image" ]
+
+[pricing]
+input = 1.2
+output = 3.05

@@ -1,7 +1,0 @@
-id = "gemini-4-argon"
-name = "gemini-4-argon"
-release_date = "1794182400"
-
-[pricing]
-input = 2.404329
-output = 12.02237

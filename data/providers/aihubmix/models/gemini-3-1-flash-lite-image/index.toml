@@ -5,7 +5,7 @@ name = "gemini-3.1-flash-lite-image"
 attachment = true
 reasoning = true
 structured_output = false
-tool_call = false
+tool_call = true
 
 [limit]
 context = 65536

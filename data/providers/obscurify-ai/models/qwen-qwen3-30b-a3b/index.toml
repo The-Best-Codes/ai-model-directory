@@ -2,11 +2,11 @@ id = "qwen/qwen3-30b-a3b"
 name = "Qwen: Qwen3 30B A3B"
 
 [features]
-tool_call = false
+tool_call = true
 
 [limit]
-context = 41000
+context = 40960
 
 [pricing]
-input = 0.1326
-output = 0.5525
+input = 0.156
+output = 0.65

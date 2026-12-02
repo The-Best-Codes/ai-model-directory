@@ -11,7 +11,7 @@ tool_call = true
 
 [limit]
 context = 128000
-input = 200000
+input = 202800
 output = 131072
 
 [modalities]

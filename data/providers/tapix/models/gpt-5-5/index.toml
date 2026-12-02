@@ -3,5 +3,5 @@ name = "gpt-5.5"
 release_date = "1794182400"
 
 [pricing]
-input = 3.5
-output = 21
+input = 4.563548
+output = 26.885817

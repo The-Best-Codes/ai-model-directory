@@ -1,5 +1,5 @@
 id = "fireworks/ember-1"
-name = "Fireworks: Ember 1"
+name = "Fireworks: Ember-1"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 3.315
-output = 16.575
+input = 3.9
+output = 19.5

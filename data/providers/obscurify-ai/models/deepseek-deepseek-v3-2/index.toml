@@ -5,8 +5,8 @@ name = "DeepSeek: DeepSeek V3.2"
 tool_call = true
 
 [limit]
-context = 163000
+context = 163840
 
 [pricing]
-input = 0.2873
-output = 0.4199
+input = 0.338
+output = 0.494

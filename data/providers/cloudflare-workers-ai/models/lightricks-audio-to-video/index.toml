@@ -1,0 +1,9 @@
+id = "lightricks/audio-to-video"
+name = "LTX Audio-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

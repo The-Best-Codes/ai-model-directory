@@ -1,0 +1,14 @@
+id = "auto/google/gemini-4-live"
+name = "auto/google/gemini-4-live"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.762970011337
+cache_write = 0.762970011337
+input = 0.762970011337
+output = 4.5778157237

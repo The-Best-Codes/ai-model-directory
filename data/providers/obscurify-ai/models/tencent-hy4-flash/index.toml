@@ -1,5 +1,5 @@
 id = "tencent/hy4-flash"
-name = "Tencent: Tencent Hy4 Flash"
+name = "Tencent: Hy4 flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.07735
-output = 0.310505
+input = 0.091
+output = 0.3653

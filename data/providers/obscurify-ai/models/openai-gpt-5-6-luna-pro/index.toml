@@ -1,5 +1,5 @@
 id = "openai/gpt-5.6-luna-pro"
-name = "OpenAI: GPT 5.6 Luna Pro"
+name = "OpenAI: GPT-5.6 Luna Pro"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1050000
 
 [pricing]
-input = 0.221
-output = 1.326
+input = 0.26
+output = 1.56

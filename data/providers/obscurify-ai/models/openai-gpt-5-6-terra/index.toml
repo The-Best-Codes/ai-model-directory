@@ -1,5 +1,5 @@
 id = "openai/gpt-5.6-terra"
-name = "OpenAI: GPT 5.6 Terra"
+name = "OpenAI: GPT-5.6 Terra"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1050000
 
 [pricing]
-input = 2.21
-output = 13.26
+input = 2.6
+output = 15.6

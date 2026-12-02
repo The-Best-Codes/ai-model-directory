@@ -1,4 +1,0 @@
-id = "hassaku"
-
-[modalities]
-output = [ "image" ]

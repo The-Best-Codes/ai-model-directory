@@ -4,8 +4,8 @@ name = "lfm-2.5-2.6b-free"
 [features]
 attachment = false
 reasoning = false
-structured_output = false
-tool_call = false
+structured_output = true
+tool_call = true
 
 [limit]
 context = 131072

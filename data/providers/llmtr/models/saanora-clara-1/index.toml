@@ -1,0 +1,17 @@
+id = "saanora/clara-1"
+name = "Clara"
+release_date = "1796187126"
+
+[features]
+attachment = false
+structured_output = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

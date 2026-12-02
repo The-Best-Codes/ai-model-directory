@@ -1,12 +1,12 @@
 id = "mistralai/ministral-3b-2512"
-name = "Mistral: Ministral 3B"
+name = "Mistral: Ministral 3 3B 2512"
 
 [features]
-tool_call = false
+tool_call = true
 
 [limit]
 context = 131072
 
 [pricing]
-input = 0.1105
-output = 0.1105
+input = 0.13
+output = 0.13

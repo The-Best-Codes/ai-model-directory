@@ -5,8 +5,8 @@ name = "Anthracite Org: Magnum v4 72B"
 tool_call = false
 
 [limit]
-context = 16384
+context = 32768
 
 [pricing]
-input = 2.92825
-output = 5.8565
+input = 3.25
+output = 6.5

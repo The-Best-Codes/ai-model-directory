@@ -1,0 +1,15 @@
+id = "qwen-2.5-7b-instruct:free"
+name = "Alibaba: Qwen2.5 7B Instruct (free)"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 32000
+input = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

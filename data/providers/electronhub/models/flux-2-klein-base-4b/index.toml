@@ -2,8 +2,8 @@ id = "flux-2-klein-base-4b"
 name = "Black Forest Labs: FLUX.2 Klein Base 4B"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

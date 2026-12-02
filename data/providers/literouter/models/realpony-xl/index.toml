@@ -1,4 +1,0 @@
-id = "realpony-xl"
-
-[modalities]
-output = [ "image" ]

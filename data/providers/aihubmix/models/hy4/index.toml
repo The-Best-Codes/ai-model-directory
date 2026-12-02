@@ -3,9 +3,9 @@ name = "hy4"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
+reasoning = true
+structured_output = true
+tool_call = true
 
 [modalities]
 input = [ "image", "text" ]

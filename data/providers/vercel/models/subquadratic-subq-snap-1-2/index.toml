@@ -1,0 +1,18 @@
+id = "subquadratic/subq-snap-1.2"
+name = "SubQ Snap 1.2"
+release_date = "1796169600"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = false
+
+[limit]
+context = 393216
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.04
+output = 0

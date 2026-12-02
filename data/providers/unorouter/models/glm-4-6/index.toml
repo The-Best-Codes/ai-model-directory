@@ -11,8 +11,8 @@ temperature = true
 tool_call = true
 
 [limit]
-context = 204800
-input = 204800
+context = 202800
+input = 202800
 output = 131072
 
 [modalities]
@@ -20,6 +20,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.020863206
-input = 0.11382
-output = 0.417343794
+cache_read = 0.025724322
+input = 0.14034
+output = 0.514584678

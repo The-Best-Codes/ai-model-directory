@@ -5,7 +5,7 @@ name = "gemini-2.5-flash-live"
 attachment = true
 reasoning = false
 structured_output = false
-tool_call = false
+tool_call = true
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]

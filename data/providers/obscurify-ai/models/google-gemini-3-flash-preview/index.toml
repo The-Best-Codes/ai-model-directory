@@ -1,0 +1,12 @@
+id = "google/gemini-3-flash-preview"
+name = "Google: Gemini 3 Flash Preview"
+
+[features]
+tool_call = true
+
+[limit]
+context = 1048576
+
+[pricing]
+input = 0.65
+output = 3.9
