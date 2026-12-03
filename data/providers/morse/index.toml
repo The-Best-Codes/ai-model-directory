@@ -1,0 +1,7 @@
+name = "Morse"
+website = "https://trymorse.ai/inference"
+apiBaseUrl = "https://inference.trymorse.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["MORSE_API_KEY"]
