@@ -1,0 +1,12 @@
+id = "hemmingway/hemmingway-1.5"
+name = "Hemmingway: Hemmingway-1.5"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+input = 0.8424
+output = 3.159

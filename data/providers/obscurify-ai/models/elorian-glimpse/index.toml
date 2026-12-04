@@ -1,5 +1,5 @@
 id = "elorian/glimpse"
-name = "Elorian: Glimpse"
+name = "Elorian: Elorian Glimpse"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.78
-output = 3.9
+input = 0.7371
+output = 3.6855

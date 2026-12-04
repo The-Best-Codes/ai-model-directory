@@ -5,7 +5,7 @@ name = "kimi-k3.1-pro"
 attachment = true
 
 [limit]
-context = 1113088
+context = 1048576
 
 [modalities]
 input = [ "image", "text", "video" ]

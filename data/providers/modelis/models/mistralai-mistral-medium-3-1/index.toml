@@ -2,5 +2,5 @@ id = "mistralai/mistral-medium-3.1"
 name = "mistralai/mistral-medium-3.1"
 
 [pricing]
-input = 1.19271553229
-output = 5.96357766144
+input = 1.19332011802
+output = 5.96660059008

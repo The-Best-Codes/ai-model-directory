@@ -3,5 +3,5 @@ name = "gemini-2.5-pro"
 release_date = "1749081600"
 
 [pricing]
-input = 0.90029856
-output = 5.40179136
+input = 0.90075492
+output = 5.40452952

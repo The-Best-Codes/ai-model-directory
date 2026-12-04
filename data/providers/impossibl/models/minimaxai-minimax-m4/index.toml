@@ -1,0 +1,14 @@
+id = "minimaxai/minimax-m4"
+name = "MiniMax M4"
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.8
+output = 3.1

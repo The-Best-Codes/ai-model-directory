@@ -5,7 +5,7 @@ name = "ergo-1.0"
 attachment = false
 
 [limit]
-context = 1178624
+context = 1048576
 
 [modalities]
 input = [ "text" ]

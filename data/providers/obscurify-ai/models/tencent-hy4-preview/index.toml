@@ -1,5 +1,5 @@
 id = "tencent/hy4-preview"
-name = "Tencent: Hy4 preview"
+name = "Tencent: Tencent Hy4 Preview"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.97578
-output = 2.92617
+input = 0.878202
+output = 2.633553

@@ -3,5 +3,5 @@ name = "claude-opus-4-6"
 release_date = "1794182400"
 
 [pricing]
-input = 2.149437
-output = 9.215495
+input = 5.497256
+output = 27.946431

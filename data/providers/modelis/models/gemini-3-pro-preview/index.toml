@@ -9,6 +9,6 @@ reasoning = true
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.24848240256
-input = 2.4848240256
-output = 14.9089441536
+cache_read = 0.24860835792
+input = 2.4860835792
+output = 14.9165014752

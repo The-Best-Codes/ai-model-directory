@@ -1,0 +1,4 @@
+id = "muse-ember-stable:64k-context"
+
+[modalities]
+output = [ "text" ]

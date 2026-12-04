@@ -2,11 +2,11 @@ id = "meta/muse-spark-1.1"
 name = "Meta: Muse Spark 1.1"
 
 [features]
-tool_call = true
+tool_call = false
 
 [limit]
-context = 1048576
+context = 1000000
 
 [pricing]
-input = 1.625
-output = 5.525
+input = 1.4625
+output = 4.9725

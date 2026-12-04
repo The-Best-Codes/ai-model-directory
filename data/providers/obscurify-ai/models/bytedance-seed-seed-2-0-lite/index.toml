@@ -1,12 +1,12 @@
 id = "bytedance-seed/seed-2.0-lite"
-name = "ByteDance Seed: Seed-2.0-Lite"
+name = "ByteDance Seed: ByteDance Seed 2.0 Lite"
 
 [features]
-tool_call = true
+tool_call = false
 
 [limit]
 context = 262144
 
 [pricing]
-input = 0.325
-output = 2.6
+input = 0.2925
+output = 2.34

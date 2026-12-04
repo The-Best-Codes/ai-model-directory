@@ -1,0 +1,10 @@
+id = "zai-org/GLM-5.2-TEE-H200"
+name = "zai-org/GLM-5.2-TEE-H200"
+
+[limit]
+context = 262144
+
+[pricing]
+cache_read = 0.125
+input = 1.25
+output = 3.95

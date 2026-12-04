@@ -1,5 +1,5 @@
 id = "openai/gpt-5.4"
-name = "OpenAI: GPT-5.4"
+name = "OpenAI: GPT 5.4"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1050000
 
 [pricing]
-input = 3.25
-output = 19.5
+input = 2.925
+output = 17.55

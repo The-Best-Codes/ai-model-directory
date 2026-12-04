@@ -1,0 +1,13 @@
+id = "regolo/z-ai/glm-5.3"
+name = "regolo/z-ai/glm-5.3"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.492283266
+output = 7.476849798

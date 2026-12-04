@@ -1,5 +1,5 @@
 id = "ergo-1.0"
-name = "ergo-1.0"
+name = "Amazon Ergo 1.0"
 
 [features]
 attachment = true

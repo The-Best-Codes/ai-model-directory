@@ -2,5 +2,5 @@ id = "anthropic/claude-opus-5-fast"
 name = "anthropic/claude-opus-5-fast"
 
 [pricing]
-input = 29.8178883072
-output = 149.089441536
+input = 29.8330029504
+output = 149.165014752

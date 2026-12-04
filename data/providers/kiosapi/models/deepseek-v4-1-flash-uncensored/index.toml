@@ -1,0 +1,12 @@
+id = "deepseek-v4.1-flash-uncensored"
+name = "deepseek-v4.1-flash-uncensored"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 112.5
+output = 112.5

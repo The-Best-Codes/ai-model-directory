@@ -3,5 +3,5 @@ name = "text-embedding-3-large"
 release_date = "1706140800"
 
 [pricing]
-input = 0.0240079616
-output = 0.0240079616
+input = 0.0240201312
+output = 0.0240201312

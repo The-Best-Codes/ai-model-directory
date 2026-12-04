@@ -1,0 +1,12 @@
+id = "mistralai/mistral-large"
+name = "Mistral: Mistral Large 2411"
+
+[features]
+tool_call = false
+
+[limit]
+context = 128000
+
+[pricing]
+input = 2.34702
+output = 7.02117

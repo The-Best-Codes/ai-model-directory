@@ -1,0 +1,12 @@
+id = "aion-labs/aion-rp-llama-3.1-8b"
+name = "AionLabs: Llama 3.1 8b (uncensored)"
+
+[features]
+tool_call = false
+
+[limit]
+context = 32768
+
+[pricing]
+input = 0.936
+output = 1.872

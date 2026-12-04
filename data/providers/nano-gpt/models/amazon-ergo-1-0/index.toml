@@ -1,0 +1,21 @@
+id = "amazon/ergo-1.0"
+name = "Amazon Ergo 1.0"
+release_date = "1796169600"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1
+output = 3

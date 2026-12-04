@@ -1,6 +1,6 @@
 id = "gpt-6:free"
 name = "gpt-6:free"
-release_date = "1790100786"
+release_date = "1790100775"
 
 [features]
 attachment = true

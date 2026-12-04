@@ -2,11 +2,11 @@ id = "x-ai/grok-4.20-multi-agent"
 name = "X Ai: Grok 4.20 Multi-Agent"
 
 [features]
-tool_call = false
+tool_call = true
 
 [limit]
 context = 2000000
 
 [pricing]
-input = 1.625
-output = 3.25
+input = 1.4625
+output = 2.925
