@@ -1,0 +1,4 @@
+id = "minimax-m4:metered:full-context"
+
+[modalities]
+output = [ "text" ]

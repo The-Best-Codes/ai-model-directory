@@ -1,9 +1,0 @@
-id = "mj_variation"
-name = "mj_variation"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

@@ -1,9 +1,0 @@
-id = "mj_reroll"
-name = "mj_reroll"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

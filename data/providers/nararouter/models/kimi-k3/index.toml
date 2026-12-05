@@ -3,7 +3,7 @@ name = "Kimi K3"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.140701552979
-input = 0.86439231835
-output = 4.3219615918
+cache_read = 0.140631113321
+input = 0.863959576149
+output = 4.3197978808

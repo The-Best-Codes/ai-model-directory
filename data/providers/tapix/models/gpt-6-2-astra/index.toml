@@ -3,5 +3,5 @@ name = "gpt-6.2-astra"
 release_date = "1794960000"
 
 [pricing]
-input = 3.415763
-output = 13.663038
+input = 3.695459
+output = 14.781822

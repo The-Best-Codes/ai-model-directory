@@ -2,5 +2,5 @@ id = "microsoft/phi-4-mini-instruct"
 name = "microsoft/phi-4-mini-instruct"
 
 [pricing]
-input = 0.238664023603
-output = 1.04415510326
+input = 0.23868173353
+output = 1.04423258419

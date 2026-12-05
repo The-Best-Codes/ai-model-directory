@@ -2,7 +2,7 @@ id = "meta-llama/llama-4-maverick"
 name = "Meta: Llama 4 Maverick"
 
 [features]
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1048576

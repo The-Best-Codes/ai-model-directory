@@ -6,7 +6,7 @@ attachment = true
 temperature = true
 
 [limit]
-context = 1050000
+context = 1049000
 
 [modalities]
 input = [ "image", "text" ]

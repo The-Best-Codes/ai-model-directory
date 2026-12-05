@@ -1,0 +1,18 @@
+id = "qwen4-35b-a3b"
+last_updated = "1796389063"
+name = "qwen4-35b-a3b"
+release_date = "1796381989"
+
+[features]
+attachment = false
+
+[limit]
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.060054784
+output = 0.360328704

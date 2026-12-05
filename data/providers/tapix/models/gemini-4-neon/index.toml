@@ -3,5 +3,5 @@ name = "gemini-4-neon"
 release_date = "1795305600"
 
 [pricing]
-input = 2.192444
-output = 8.769774
+input = 14.456563
+output = 57.826236

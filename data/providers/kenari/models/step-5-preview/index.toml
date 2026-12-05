@@ -7,13 +7,13 @@ reasoning = true
 tool_call = true
 
 [limit]
-context = 262144
+context = 1048576
 
 [modalities]
-input = [ "file", "image", "text", "video" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05429151
-input = 1.0858302
-output = 2.7145755
+cache_read = 0.054498451
+input = 1.08996902
+output = 2.72492255

@@ -1,0 +1,24 @@
+id = "qwen/qwen4-35b-a3b"
+name = "Qwen: Qwen4 35B A3B"
+open_weights = true
+release_date = "1796350868"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 500000
+output = 65536
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.06
+output = 0.36

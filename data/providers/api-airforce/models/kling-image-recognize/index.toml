@@ -1,9 +1,0 @@
-id = "kling-image-recognize"
-name = "kling-image-recognize"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

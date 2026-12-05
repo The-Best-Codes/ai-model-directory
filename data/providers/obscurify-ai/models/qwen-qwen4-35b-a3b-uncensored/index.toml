@@ -1,0 +1,12 @@
+id = "qwen/qwen4-35b-a3b-uncensored"
+name = "Qwen: Qwen4 35B A3B Uncensored"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+input = 0.117
+output = 0.702

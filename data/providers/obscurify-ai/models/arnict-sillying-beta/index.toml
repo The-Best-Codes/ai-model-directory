@@ -1,0 +1,12 @@
+id = "arnict/sillying-beta"
+name = "Arnict: Sillying Beta"
+
+[features]
+tool_call = false
+
+[limit]
+context = 131072
+
+[pricing]
+input = 0
+output = 0

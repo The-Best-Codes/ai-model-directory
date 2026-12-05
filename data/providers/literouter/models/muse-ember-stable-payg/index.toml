@@ -1,4 +1,0 @@
-id = "muse-ember-stable:payg"
-
-[modalities]
-output = [ "text" ]

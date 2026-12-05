@@ -8,3 +8,8 @@ attachment = true
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]
+
+[pricing]
+cache_read = 10
+input = 10
+output = 0

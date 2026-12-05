@@ -1,0 +1,9 @@
+id = "umans-ergo"
+name = "umans-ergo"
+
+[limit]
+context = 1048576
+
+[pricing]
+input = 1
+output = 3

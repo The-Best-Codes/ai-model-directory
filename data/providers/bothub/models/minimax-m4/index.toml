@@ -1,5 +1,5 @@
 id = "minimax-m4"
-name = "minimax-m4"
+name = "MiniMax M4"
 
 [features]
 attachment = true

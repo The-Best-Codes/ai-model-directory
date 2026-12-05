@@ -1,0 +1,21 @@
+id = "gemini-4-live"
+name = "Gemini 4 Live"
+release_date = "1796169600"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "audio", "text" ]
+
+[pricing]
+cache_read = 2.6
+input = 2.6
+output = 11.7

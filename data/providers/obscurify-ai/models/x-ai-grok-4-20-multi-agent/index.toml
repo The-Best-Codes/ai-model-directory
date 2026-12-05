@@ -2,7 +2,7 @@ id = "x-ai/grok-4.20-multi-agent"
 name = "X Ai: Grok 4.20 Multi-Agent"
 
 [features]
-tool_call = true
+tool_call = false
 
 [limit]
 context = 2000000

@@ -1,0 +1,4 @@
+id = "hy4-flash-cheap:metered:full-context"
+
+[modalities]
+output = [ "text" ]

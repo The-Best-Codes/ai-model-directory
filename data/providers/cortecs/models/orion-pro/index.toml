@@ -1,0 +1,16 @@
+id = "orion-pro"
+name = "orion-pro"
+release_date = "1795596032"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+cache_read = 0.033
+input = 0.132
+output = 1.375

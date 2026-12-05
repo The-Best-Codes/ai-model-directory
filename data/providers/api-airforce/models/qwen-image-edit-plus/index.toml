@@ -1,9 +1,0 @@
-id = "qwen-image-edit-plus"
-name = "qwen-image-edit-plus"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

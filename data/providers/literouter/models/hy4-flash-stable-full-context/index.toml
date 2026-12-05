@@ -1,0 +1,4 @@
+id = "hy4-flash-stable:full-context"
+
+[modalities]
+output = [ "text" ]

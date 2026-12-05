@@ -3,5 +3,5 @@ name = "claude-haiku-4-5-20251001"
 release_date = "1760486400"
 
 [pricing]
-input = 0.30025164
-output = 1.5012582
+input = 0.30027392
+output = 1.5013696

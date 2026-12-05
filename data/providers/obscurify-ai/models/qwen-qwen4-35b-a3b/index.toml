@@ -1,0 +1,12 @@
+id = "qwen/qwen4-35b-a3b"
+name = "Qwen: Qwen4 35B A3B"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+input = 0.026325
+output = 0.1755

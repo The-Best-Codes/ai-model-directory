@@ -1,0 +1,12 @@
+id = "MiniMax-H3"
+name = "MiniMax-H3"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 75
+output = 75

@@ -1,0 +1,15 @@
+id = "Unlimited-SVG"
+last_updated = "1796355850"
+name = "Unlimited-SVG"
+release_date = "1796350585"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.420383488
+output = 0.420383488

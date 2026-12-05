@@ -1,0 +1,16 @@
+id = "orion-plus"
+name = "orion-plus"
+release_date = "1795597199"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+cache_read = 0.023
+input = 0.093
+output = 0.55

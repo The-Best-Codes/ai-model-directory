@@ -8,7 +8,7 @@ attachment = true
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.37291253688
-cache_write = 4.661406711
-input = 3.7291253688
-output = 18.645626844
+cache_read = 0.37294020864
+cache_write = 4.661752608
+input = 3.7294020864
+output = 18.647010432

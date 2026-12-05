@@ -1,0 +1,21 @@
+id = "arnict/sillying-beta:thinking"
+name = "Sillying Beta Thinking"
+release_date = "1796342400"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

@@ -1,5 +1,5 @@
 id = "embed-v4"
-name = "embed-v4"
+name = "Cohere Embed V4"
 
 [features]
 attachment = false
