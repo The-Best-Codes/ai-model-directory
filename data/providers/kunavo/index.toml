@@ -1,0 +1,7 @@
+name = "Kunavo"
+website = "https://kunavo.com/docs"
+apiBaseUrl = "https://api.kunavo.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["KUNAVO_API_KEY"]
