@@ -8,5 +8,5 @@ attachment = true
 input = [ "image", "text" ]
 
 [pricing]
-input = 0.129285938995
-output = 0.517143755981
+input = 0.129205665389
+output = 0.516822661555

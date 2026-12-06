@@ -3,7 +3,7 @@ name = "Qwen3.8-Max"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0719966313638
-input = 0.575973050748
-output = 1.7279191523
+cache_read = 0.0720798027363
+input = 0.576638421728
+output = 1.72991526524

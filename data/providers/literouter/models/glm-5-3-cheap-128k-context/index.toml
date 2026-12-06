@@ -1,4 +1,0 @@
-id = "glm-5.3-cheap:128k-context"
-
-[modalities]
-output = [ "text" ]

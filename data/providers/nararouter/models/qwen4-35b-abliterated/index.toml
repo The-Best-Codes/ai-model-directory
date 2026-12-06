@@ -1,0 +1,18 @@
+id = "qwen4-35b-abliterated"
+name = "Qwen 4 35b Abliterated"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 262000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00210000000899
+input = 0.0420000000168
+output = 0.251999999992

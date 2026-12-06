@@ -3,5 +3,5 @@ name = "gemini-2.5-flash"
 release_date = "1747699200"
 
 [pricing]
-input = 0.15013696
-output = 0.90082176
+input = 0.15004374
+output = 0.90026244

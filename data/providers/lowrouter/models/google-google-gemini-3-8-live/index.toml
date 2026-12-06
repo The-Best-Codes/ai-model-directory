@@ -9,5 +9,5 @@ tool_call = true
 input = [ "audio", "image", "text" ]
 
 [pricing]
-input = 0.762394610166
-output = 4.57436225584
+input = 0.763592451038
+output = 4.58154929258

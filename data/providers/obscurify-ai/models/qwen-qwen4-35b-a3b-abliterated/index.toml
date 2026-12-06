@@ -1,0 +1,12 @@
+id = "qwen/qwen4-35b-a3b-abliterated"
+name = "Qwen: Qwen4 35B A3B Abliterated"
+
+[features]
+tool_call = true
+
+[limit]
+context = 524288
+
+[pricing]
+input = 0.234
+output = 1.404

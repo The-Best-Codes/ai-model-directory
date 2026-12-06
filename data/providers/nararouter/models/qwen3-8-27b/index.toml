@@ -3,7 +3,7 @@ name = "Qwen 3.8 27B"
 
 [features]
 attachment = false
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0430121249298
-input = 0.0613639648904
-output = 0.731206123589
+cache_read = 0.0430618130526
+input = 0.061434853279
+output = 0.732050821677

@@ -1,5 +1,4 @@
 id = "mistral-large-4"
-knowledge_cutoff = "1732924800"
 name = "mistral-large-4"
 release_date = "1791244800"
 
@@ -16,7 +15,7 @@ input = 1000000
 output = 262144
 
 [modalities]
-input = [ "file", "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

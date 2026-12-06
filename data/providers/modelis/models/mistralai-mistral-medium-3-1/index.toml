@@ -1,6 +1,0 @@
-id = "mistralai/mistral-medium-3.1"
-name = "mistralai/mistral-medium-3.1"
-
-[pricing]
-input = 1.19340866765
-output = 5.96704333824

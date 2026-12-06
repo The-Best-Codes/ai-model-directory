@@ -15,7 +15,6 @@ context = 1048576
 input = [ "audio", "image", "text", "video" ]
 
 [pricing]
-cache_write = 0.05
 input = 0.5
 input_audio = 1
 output = 3

@@ -1,0 +1,4 @@
+id = "qwen4-35b-a3b:128k-context"
+
+[modalities]
+output = [ "text" ]
