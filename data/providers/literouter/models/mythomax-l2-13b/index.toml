@@ -1,4 +1,0 @@
-id = "mythomax-l2-13b"
-
-[modalities]
-output = [ "text" ]

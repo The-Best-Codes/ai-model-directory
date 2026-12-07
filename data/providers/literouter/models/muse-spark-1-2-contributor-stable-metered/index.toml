@@ -1,4 +1,0 @@
-id = "muse-spark-1.2-contributor-stable:metered"
-
-[modalities]
-output = [ "text" ]

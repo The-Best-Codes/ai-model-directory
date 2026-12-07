@@ -10,11 +10,11 @@ context = 128000
 output = 16384
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.27265336324
-cache_write = 2.54530564376
-input = 2.54530564376
-output = 10.1812204096
+cache_read = 1.26895674325
+cache_write = 2.5379134865
+input = 2.5379134865
+output = 10.151652863

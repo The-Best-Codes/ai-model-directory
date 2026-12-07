@@ -1,0 +1,4 @@
+id = "qwen4-max:metered"
+
+[modalities]
+output = [ "text" ]

@@ -2,14 +2,14 @@ id = "gpt-5.3-codex"
 name = "GPT-5.3-Codex"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 
 [limit]
 context = 400000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

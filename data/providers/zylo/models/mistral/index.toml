@@ -2,7 +2,7 @@ id = "mistral"
 name = "Mistral Small 3.2 24B"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 tool_call = true
 
@@ -10,7 +10,7 @@ tool_call = true
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -3,7 +3,7 @@ name = "Kimi K2.7-code"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.106195266748
-input = 0.20361102669
-output = 0.925504666878
+cache_read = 0.106217503092
+input = 0.203653661027
+output = 0.925698459319

@@ -1,0 +1,4 @@
+id = "qwen4-max:full-context"
+
+[modalities]
+output = [ "text" ]

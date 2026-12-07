@@ -1,4 +1,0 @@
-id = "qwen3.8-27b-stable"
-
-[modalities]
-output = [ "text" ]

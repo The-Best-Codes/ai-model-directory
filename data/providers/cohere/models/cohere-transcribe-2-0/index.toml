@@ -1,0 +1,12 @@
+id = "cohere-transcribe-2.0"
+name = "cohere-transcribe-2.0"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

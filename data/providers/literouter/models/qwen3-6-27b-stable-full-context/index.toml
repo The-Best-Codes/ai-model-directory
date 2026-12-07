@@ -1,4 +1,0 @@
-id = "qwen3.6-27b-stable:full-context"
-
-[modalities]
-output = [ "text" ]

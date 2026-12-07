@@ -2,7 +2,7 @@ id = "deepseek-v3"
 name = "DeepSeek V3 0324"
 
 [features]
-attachment = true
+attachment = false
 reasoning = false
 tool_call = true
 
@@ -10,7 +10,7 @@ tool_call = true
 context = 163840
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

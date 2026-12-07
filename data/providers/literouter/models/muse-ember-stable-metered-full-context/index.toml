@@ -1,4 +1,0 @@
-id = "muse-ember-stable:metered:full-context"
-
-[modalities]
-output = [ "text" ]

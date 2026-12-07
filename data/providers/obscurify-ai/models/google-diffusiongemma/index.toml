@@ -1,0 +1,12 @@
+id = "google/diffusiongemma"
+name = "Google: DiffusionGemma"
+
+[features]
+tool_call = false
+
+[limit]
+context = 262144
+
+[pricing]
+input = 0.0585
+output = 0.1755

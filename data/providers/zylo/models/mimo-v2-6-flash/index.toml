@@ -2,7 +2,7 @@ id = "mimo-v2.6-flash"
 name = "MiMo V2.6 Flash"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 tool_call = true
 
@@ -10,7 +10,7 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

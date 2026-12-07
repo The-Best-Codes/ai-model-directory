@@ -1,4 +1,0 @@
-id = "hy4-flash-cheap:full-context"
-
-[modalities]
-output = [ "text" ]

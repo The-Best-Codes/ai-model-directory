@@ -1,4 +1,0 @@
-id = "hy4-flash-stable:metered"
-
-[modalities]
-output = [ "text" ]

@@ -1,0 +1,4 @@
+id = "qwen4-max:payg"
+
+[modalities]
+output = [ "text" ]
