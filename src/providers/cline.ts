@@ -13,6 +13,7 @@ import type { ProviderDefinition } from "./types.ts";
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string(),
+  hugging_face_id: z.string().nullish(),
   created: z.number().optional(),
   context_length: z.number().nullish(),
   architecture: z
@@ -68,6 +69,7 @@ export const clineProvider: ProviderDefinition = {
         id: model.id,
         name: model.name,
         release_date: timestampFromUnixSeconds(model.created),
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: hasAttachmentSource(model.architecture?.input_modalities),
           reasoning:

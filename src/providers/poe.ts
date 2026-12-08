@@ -113,6 +113,7 @@ export const poeProvider: ProviderDefinition = {
             hasAnyString(
               parameterNames,
               "enable_thinking",
+              "enable_reasoning",
               "thinking_budget",
               "reasoning_effort",
             ),

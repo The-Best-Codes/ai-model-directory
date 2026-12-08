@@ -1,5 +1,6 @@
 id = "qwen/qwen3-coder"
 name = "Qwen 3 Coder 480B"
+open_weights = true
 release_date = "1773705600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1
 input = 0.3
 output = 1

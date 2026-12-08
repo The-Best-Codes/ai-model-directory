@@ -2,10 +2,14 @@ id = "upstage/solar-decide-flash"
 name = "Upstage: Solar Decide Flash"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 524288
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.065

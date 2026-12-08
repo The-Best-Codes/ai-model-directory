@@ -10,3 +10,4 @@ context = 100000
 
 [modalities]
 input = [ "audio", "text" ]
+output = [ "audio" ]

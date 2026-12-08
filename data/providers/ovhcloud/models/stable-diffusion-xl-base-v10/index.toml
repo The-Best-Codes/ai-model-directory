@@ -2,6 +2,16 @@ id = "stable-diffusion-xl-base-v10"
 name = "stable-diffusion-xl-base-v10"
 release_date = "1730297598"
 
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
 [pricing]
 cache_read = 0
 cache_write = 0

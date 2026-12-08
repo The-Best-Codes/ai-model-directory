@@ -1,0 +1,23 @@
+id = "alibaba:global/qwen4-max"
+name = "Qwen4-Max"
+release_date = "1794787200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.074925
+input = 1.4985
+output = 4.4955

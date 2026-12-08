@@ -1,5 +1,6 @@
 id = "stepfun/step-5-preview"
 name = "Step 5 Preview"
+open_weights = false
 release_date = "1789862400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 1
 output = 2.7

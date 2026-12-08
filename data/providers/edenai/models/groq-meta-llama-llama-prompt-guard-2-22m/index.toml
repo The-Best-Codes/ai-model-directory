@@ -10,6 +10,7 @@ tool_call = false
 
 [limit]
 context = 512
+input = 512
 
 [modalities]
 input = [ "text" ]

@@ -2,11 +2,17 @@ id = "mistralai/mistral-small-3.1-24b-instruct"
 name = "Mistral Small 3.1 24B (2503)"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 128000
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0585
+cache_write = 0.14625
 input = 0.117
 output = 0.351

@@ -1,5 +1,6 @@
 id = "qwen3-next-80b-a3b-instruct"
 name = "Qwen3 Next 80B A3B Instruct"
+release_date = "1757612213"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.035
-input = 0.036
-output = 0.44
+cache_read = 0.045
+input = 0.045
+output = 0.55

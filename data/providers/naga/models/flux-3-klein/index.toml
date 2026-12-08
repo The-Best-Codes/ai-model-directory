@@ -1,5 +1,6 @@
 id = "flux-3-klein"
 name = "Flux 3 Image Klein"
+release_date = "1792083863"
 
 [features]
 attachment = true

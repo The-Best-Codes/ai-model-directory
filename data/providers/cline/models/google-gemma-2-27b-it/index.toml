@@ -1,5 +1,6 @@
 id = "google/gemma-2-27b-it"
 name = "Google: Gemma 2 27B"
+open_weights = true
 release_date = "1720828800"
 
 [features]

@@ -1,5 +1,6 @@
 id = "Steelskull/L3.3-Cu-Mai-R1-70b"
 name = "Llama 3.3 70B Cu Mai"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2465
 input = 0.493
 output = 0.493

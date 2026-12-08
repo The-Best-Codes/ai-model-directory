@@ -2,11 +2,17 @@ id = "bytedance-seed/seed-2.0-lite"
 name = "Zenmux: ByteDance Seed 2.0 Lite"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.14625
+cache_write = 0.365625
 input = 0.2925
 output = 2.34

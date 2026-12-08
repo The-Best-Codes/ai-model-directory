@@ -2,11 +2,17 @@ id = "ornith-ai/ornith-1.5-35b-a3b"
 name = "Ornith 1.5 35B"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0585
+cache_write = 0.14625
 input = 0.117
 output = 0.468

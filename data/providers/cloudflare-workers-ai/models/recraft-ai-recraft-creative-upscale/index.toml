@@ -1,0 +1,9 @@
+id = "recraft-ai/recraft-creative-upscale"
+name = "Recraft Creative Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,13 @@
+id = "longcat-video-distilled"
+name = "LongCat Video Distilled"
+release_date = "1761835303"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

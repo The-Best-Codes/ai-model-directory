@@ -1,17 +1,23 @@
 id = "abliteration/abliterated-model-large-v2"
-name = "Abliterated Large v2"
+name = "Abliterated/Uncensored Large v2"
 open_weights = false
 
 [features]
 attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
 
 [limit]
 context = 1000000
+output = 999990
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.3165
 input = 3.165
 output = 5.275

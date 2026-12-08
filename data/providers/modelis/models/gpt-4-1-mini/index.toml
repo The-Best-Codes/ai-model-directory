@@ -1,6 +1,7 @@
 id = "gpt-4.1-mini"
 knowledge_cutoff = "1719705600"
 name = "OpenAI: GPT-4.1 Mini"
+open_weights = false
 release_date = "1744651381"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0298085623776
-input = 0.298085623776
-output = 1.78851374266
+cache_read = 0.0297829096128
+input = 0.297829096128
+output = 1.78697457677

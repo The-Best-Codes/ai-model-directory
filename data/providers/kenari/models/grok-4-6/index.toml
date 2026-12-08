@@ -1,5 +1,5 @@
 id = "grok-4-6"
-name = "grok-4-6"
+name = "Grok 4.6"
 
 [features]
 attachment = true
@@ -8,6 +8,7 @@ tool_call = true
 
 [limit]
 context = 500000
+output = 500000
 
 [modalities]
 input = [ "file", "image", "text" ]

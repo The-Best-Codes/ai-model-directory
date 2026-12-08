@@ -1,0 +1,13 @@
+id = "ministral-3-8b-instruct:payg"
+name = "Ministral 3 8B Instruct (Pay As You Go)"
+
+[limit]
+context = 262000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0046
+input = 0.038
+output = 0.038

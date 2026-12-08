@@ -1,5 +1,6 @@
 id = "qwen/qwen3.5-35b-a3b:thinking"
 name = "Qwen3.5 35B A3B Thinking"
+open_weights = true
 release_date = "1771891200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.14
 output = 1

@@ -1,9 +1,9 @@
 id = "deepseek-v4.1-flash"
 knowledge_cutoff = "1746057600"
-last_updated = "1788998400"
-name = "DeepSeek V4.1 Flash"
+last_updated = "1792195200"
+name = "DeepSeek V4.1 Flash 1017"
 open_weights = true
-release_date = "1788998400"
+release_date = "1792195200"
 
 [features]
 attachment = true
@@ -21,6 +21,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.006
-input = 0.3
-output = 1.2
+cache_read = 0.0024
+input = 0.12
+output = 0.48

@@ -1,5 +1,5 @@
 id = "gpt-image-2"
-name = "gpt-image-2"
+name = "GPT Image 2"
 
 [features]
 attachment = true

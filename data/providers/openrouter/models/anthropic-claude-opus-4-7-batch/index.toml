@@ -1,5 +1,6 @@
 id = "anthropic/claude-opus-4.7:batch"
 name = "Anthropic: Claude Opus 4.7 (batch)"
+open_weights = false
 release_date = "1776351100"
 
 [features]

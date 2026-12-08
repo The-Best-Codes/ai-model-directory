@@ -1,5 +1,6 @@
 id = "shisa-ai/shisa-v2.1-llama3.3-70b"
 name = "Shisa V2.1 Llama 3.3 70B"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.25
 input = 0.5
 output = 0.5

@@ -19,4 +19,7 @@ output = [ "audio", "text" ]
 
 [pricing]
 input = 0.75
+input_audio = 3
 output = 4.5
+output_audio = 12
+reasoning = 4.5

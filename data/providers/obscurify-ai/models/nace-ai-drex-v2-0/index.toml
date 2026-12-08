@@ -2,10 +2,14 @@ id = "nace-ai/drex-v2.0"
 name = "DeepInfra: Drex v2.0"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 131072
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.078

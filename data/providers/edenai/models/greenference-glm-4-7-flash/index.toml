@@ -1,5 +1,6 @@
 id = "greenference/glm-4.7-flash"
 name = "greenference/glm-4.7-flash"
+open_weights = true
 release_date = "1790948154"
 
 [features]

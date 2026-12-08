@@ -1,5 +1,10 @@
 id = "qwen/qwen3.7-plus"
 name = "Qwen3.7 Plus"
+release_date = "1780272000"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

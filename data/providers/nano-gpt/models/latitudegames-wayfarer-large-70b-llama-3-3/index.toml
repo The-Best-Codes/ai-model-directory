@@ -1,5 +1,6 @@
 id = "LatitudeGames/Wayfarer-Large-70B-Llama-3.3"
 name = "Llama 3.3 70B Wayfarer"
+open_weights = true
 release_date = "1740009600"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.3500000035
 input = 0.700000007
 output = 0.700000007

@@ -1,5 +1,6 @@
 id = "upstage/solar-pro4"
 name = "Upstage: Solar Pro 4"
+open_weights = false
 release_date = "1786371636"
 
 [features]

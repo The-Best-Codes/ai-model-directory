@@ -1,0 +1,9 @@
+id = "heygen/heygen-video-1"
+name = "HeyGen Video 1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

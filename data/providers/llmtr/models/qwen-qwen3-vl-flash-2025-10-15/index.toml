@@ -10,3 +10,4 @@ context = 256000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]

@@ -2,11 +2,17 @@ id = "other/pokee-isaac"
 name = "Pokee: Pokee-Isaac 28B"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 250000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.08775
+cache_write = 0.219375
 input = 0.1755
 output = 1.17

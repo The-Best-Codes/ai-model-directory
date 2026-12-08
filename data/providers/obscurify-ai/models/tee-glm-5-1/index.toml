@@ -2,11 +2,16 @@ id = "tee/glm-5.1"
 name = "Phala: GLM 5.1 TEE"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 202752
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.78
 input = 1.573
 output = 5.46

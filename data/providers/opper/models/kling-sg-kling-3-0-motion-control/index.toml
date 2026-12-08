@@ -1,0 +1,9 @@
+id = "kling:sg/kling-3.0-motion-control"
+name = "Kling 3.0 Motion Control"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

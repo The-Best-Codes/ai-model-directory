@@ -1,5 +1,6 @@
 id = "Gryphe/MythoMax-L2-13b"
 name = "MythoMax 13B"
+open_weights = true
 release_date = "1754611200"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05015
 input = 0.1003
 output = 0.1003

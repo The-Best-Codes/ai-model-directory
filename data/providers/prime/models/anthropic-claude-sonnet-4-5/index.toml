@@ -1,5 +1,7 @@
 id = "anthropic/claude-sonnet-4.5"
+knowledge_cutoff = "1738281600"
 name = "Claude Sonnet 4.5"
+open_weights = false
 
 [features]
 attachment = true

@@ -1,15 +1,9 @@
 id = "flint-v1.0:free"
 name = "Flint"
+release_date = "1792622765"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = true
-temperature = true
-tool_call = true
-
-[limit]
-context = 262144
 
 [modalities]
 input = [ "text" ]

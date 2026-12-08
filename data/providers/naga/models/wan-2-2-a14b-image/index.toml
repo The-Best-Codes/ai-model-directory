@@ -1,0 +1,13 @@
+id = "wan-2.2-a14b-image"
+name = "Wan 2.2 A14B Image"
+release_date = "1754430800"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

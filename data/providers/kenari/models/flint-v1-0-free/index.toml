@@ -1,5 +1,5 @@
 id = "flint-v1-0:free"
-name = "flint-v1-0:free"
+name = "Flint 1.0"
 
 [features]
 attachment = true

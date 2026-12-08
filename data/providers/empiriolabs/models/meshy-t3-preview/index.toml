@@ -1,0 +1,10 @@
+id = "meshy-t3-preview"
+name = "Meshy T3 Preview"
+release_date = "1796601600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

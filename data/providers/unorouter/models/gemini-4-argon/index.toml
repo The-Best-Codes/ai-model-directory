@@ -1,5 +1,6 @@
 id = "gemini-4-argon"
 name = "Google: Gemini 4 Argon"
+open_weights = false
 release_date = "1791907477"
 
 [features]

@@ -1,10 +1,13 @@
 id = "perplexity/sonar"
+knowledge_cutoff = "1738368000"
 name = "Sonar"
 release_date = "1739923200"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = true
 tool_call = false
 
 [limit]

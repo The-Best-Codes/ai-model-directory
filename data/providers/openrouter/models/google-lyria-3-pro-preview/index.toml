@@ -1,5 +1,6 @@
 id = "google/lyria-3-pro-preview"
 name = "Google: Lyria 3 Pro Preview"
+open_weights = false
 release_date = "1774907286"
 
 [features]

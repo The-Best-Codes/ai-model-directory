@@ -1,5 +1,6 @@
 id = "reka/reka-flash-3"
 name = "Reka Flash 3"
+open_weights = true
 release_date = "1792022400"
 
 [features]

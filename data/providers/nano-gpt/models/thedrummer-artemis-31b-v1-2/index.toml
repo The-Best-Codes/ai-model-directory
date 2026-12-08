@@ -1,5 +1,6 @@
 id = "thedrummer/artemis-31b-v1.2"
 name = "Artemis 31B v1.2"
+open_weights = true
 release_date = "1793923200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.1
 output = 0.45

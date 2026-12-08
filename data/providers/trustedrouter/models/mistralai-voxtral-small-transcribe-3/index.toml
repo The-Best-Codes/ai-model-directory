@@ -1,0 +1,13 @@
+id = "mistralai/voxtral-small-transcribe-3"
+name = "Voxtral Small Transcribe 3"
+open_weights = false
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

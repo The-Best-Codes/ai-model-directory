@@ -1,0 +1,13 @@
+id = "heygen-avatar-6-turbo"
+name = "HeyGen Avatar 6 Turbo"
+release_date = "1794940883"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

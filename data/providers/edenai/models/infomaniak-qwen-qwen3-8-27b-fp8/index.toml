@@ -1,5 +1,6 @@
 id = "infomaniak/Qwen/Qwen3.8-27B-FP8"
 name = "infomaniak/Qwen/Qwen3.8-27B-FP8"
+open_weights = true
 release_date = "1792508826"
 
 [features]
@@ -16,5 +17,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.435760227293
-output = 3.26820170469
+input = 0.434599793348
+output = 3.25949845011

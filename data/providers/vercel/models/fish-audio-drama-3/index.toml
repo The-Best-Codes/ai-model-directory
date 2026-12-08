@@ -2,5 +2,12 @@ id = "fish-audio/drama-3"
 name = "Drama 3"
 release_date = "1791849600"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
 [pricing]
 input = 50

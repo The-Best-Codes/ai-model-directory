@@ -3,14 +3,20 @@ name = "gpt-4o-mini"
 release_date = "1721302682"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = false
 tool_call = true
 
 [limit]
 context = 128000
+output = 16000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.077
-input = 0.153
-output = 0.613
+cache_read = 0.08359245202
+input = 0.16609928778
+output = 0.66548276738

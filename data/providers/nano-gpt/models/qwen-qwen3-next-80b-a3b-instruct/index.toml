@@ -1,5 +1,6 @@
 id = "qwen/qwen3-next-80b-a3b-instruct"
 name = "Qwen3 Next 80B A3B (Instruct)"
+open_weights = true
 release_date = "1757548800"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.09
 input = 0.09
 output = 1.1

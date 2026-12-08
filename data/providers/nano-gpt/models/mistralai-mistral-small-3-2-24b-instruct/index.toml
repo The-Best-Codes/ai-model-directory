@@ -1,5 +1,6 @@
 id = "mistralai/mistral-small-3.2-24b-instruct"
 name = "Mistral Small 3.2 24B (2506)"
+open_weights = true
 release_date = "1744675200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.075
 input = 0.075
 output = 0.2

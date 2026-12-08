@@ -2,11 +2,17 @@ id = "openai/gpt-terra-latest"
 name = "Novita: GPT Terra Latest"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1050000
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0585
+cache_write = 1.4625
 input = 1.17
 output = 5.85

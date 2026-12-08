@@ -2,10 +2,14 @@ id = "heygen/heygen-decision-1"
 name = "HeyGen: HeyGen Decision 1"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 262144
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.182

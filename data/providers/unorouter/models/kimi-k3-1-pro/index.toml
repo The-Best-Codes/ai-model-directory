@@ -1,5 +1,6 @@
 id = "kimi-k3.1-pro"
 name = "MoonshotAI: Kimi K3.1 Pro"
+open_weights = true
 release_date = "1792778188"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.012
-input = 0.12
-output = 0.6
+cache_read = 0.0894
+input = 0.894
+output = 4.47

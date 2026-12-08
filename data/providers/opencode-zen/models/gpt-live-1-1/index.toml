@@ -1,0 +1,18 @@
+id = "gpt-live-1.1"
+last_updated = "1795046400"
+name = "GPT-Live 1.1"
+open_weights = false
+release_date = "1795046400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input_audio = 0.05

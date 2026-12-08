@@ -2,11 +2,17 @@ id = "qwen/qwen3.8-omni-flash"
 name = "Alibaba: Qwen3.8 Omni Flash"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 991808
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.01872
+cache_write = 0.219375
 input = 0.1755
 output = 0.5499

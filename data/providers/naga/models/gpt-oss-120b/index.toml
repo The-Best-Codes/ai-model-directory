@@ -1,5 +1,6 @@
 id = "gpt-oss-120b"
 name = "GPT OSS 120B"
+release_date = "1754414231"
 
 [features]
 attachment = true
@@ -16,6 +17,6 @@ input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.006
+cache_read = 0.0075
 input = 0.015
 output = 0.075

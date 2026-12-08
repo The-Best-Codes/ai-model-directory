@@ -1,8 +1,8 @@
 id = "mistral-large-4"
-last_updated = "1791244800"
+last_updated = "1791158400"
 name = "Mistral Large 4"
-open_weights = false
-release_date = "1791244800"
+open_weights = true
+release_date = "1791158400"
 
 [features]
 attachment = true

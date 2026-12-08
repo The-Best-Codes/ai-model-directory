@@ -1,5 +1,6 @@
 id = "claude-sonnet-5.5"
 name = "Claude Sonnet 5.5"
+release_date = "1790618686"
 
 [features]
 attachment = true
@@ -17,5 +18,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.05
+cache_write = 1.25
 input = 1
 output = 5

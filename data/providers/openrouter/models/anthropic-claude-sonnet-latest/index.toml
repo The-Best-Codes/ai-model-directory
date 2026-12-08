@@ -1,5 +1,6 @@
 id = "~anthropic/claude-sonnet-latest"
 name = "Anthropic: Claude Sonnet Latest"
+open_weights = false
 release_date = "1777318368"
 
 [features]

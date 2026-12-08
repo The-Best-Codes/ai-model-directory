@@ -1,5 +1,6 @@
 id = "orca/orcacyber-mimo-flash"
 name = "OrcaCyber MiMo V2.6 Flash"
+open_weights = false
 release_date = "1794182400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.15
 input = 0.8
 output = 1.6

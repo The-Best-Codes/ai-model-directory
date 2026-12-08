@@ -1,5 +1,6 @@
 id = "~moonshotai/kimi-pro-latest"
 name = "MoonshotAI: Kimi Pro Latest"
+open_weights = false
 release_date = "1796047803"
 
 [features]

@@ -1,6 +1,13 @@
 id = "google/gemma-4-31b-it"
 name = "Google: Gemma 4 31B"
 
+[features]
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
 [pricing]
+cache_read = 0.0199999995
 input = 0.13
 output = 0.3799999996

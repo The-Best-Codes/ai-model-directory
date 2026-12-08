@@ -1,0 +1,9 @@
+id = "kling:sg/kling-lip-sync"
+name = "Kling Lip Sync"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "video" ]

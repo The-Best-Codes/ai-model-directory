@@ -1,0 +1,9 @@
+id = "veed/reframe"
+name = "VEED Reframe"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

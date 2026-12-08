@@ -13,6 +13,7 @@ import type { ProviderDefinition } from "./types.ts";
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string(),
+  hugging_face_id: z.string().nullish(),
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
   context_length: z.number().optional(),
@@ -55,8 +56,13 @@ export const inceptronProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name,
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: hasAttachmentSource(model.input_modalities),
+          reasoning:
+            model.supported_features !== undefined
+              ? hasAnyString(model.supported_features, "reasoning")
+              : undefined,
           tool_call:
             model.supported_features !== undefined
               ? hasAnyString(model.supported_features, "tools")

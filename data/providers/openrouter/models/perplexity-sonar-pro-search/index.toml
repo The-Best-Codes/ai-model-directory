@@ -1,5 +1,6 @@
 id = "perplexity/sonar-pro-search"
 name = "Perplexity: Sonar Pro Search"
+open_weights = false
 release_date = "1761854366"
 
 [features]

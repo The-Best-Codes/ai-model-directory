@@ -12,6 +12,4 @@ output = [ "text" ]
 cache_read = 0.2
 cache_write = 5
 input = 4
-input_audio = 4
 output = 20
-output_audio = 4

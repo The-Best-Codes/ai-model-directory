@@ -1,4 +1,9 @@
 id = "grok-4.20-beta:64k-context"
+name = "Grok 4.20 Beta (64K Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 2
+output = 6

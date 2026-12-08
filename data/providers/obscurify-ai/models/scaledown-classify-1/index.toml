@@ -2,10 +2,14 @@ id = "scaledown/classify-1"
 name = "ScaleDown: Classify-1"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.052

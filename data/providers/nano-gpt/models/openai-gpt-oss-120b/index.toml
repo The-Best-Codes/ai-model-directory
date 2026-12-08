@@ -1,5 +1,6 @@
 id = "openai/gpt-oss-120b"
 name = "GPT OSS 120B"
+open_weights = true
 release_date = "1770076800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.03
 input = 0.03
 output = 0.17

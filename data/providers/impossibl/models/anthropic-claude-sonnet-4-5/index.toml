@@ -1,5 +1,10 @@
 id = "anthropic/claude-sonnet-4-5"
 name = "Claude Sonnet 4.5"
+release_date = "1759104000"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 200000

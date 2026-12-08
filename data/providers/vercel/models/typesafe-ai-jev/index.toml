@@ -2,8 +2,15 @@ id = "typesafe-ai/jev"
 name = "Jev"
 release_date = "1789430400"
 
+[features]
+attachment = false
+
 [limit]
 context = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.042

@@ -2,11 +2,17 @@ id = "google/gemma-4-31b-it-scarlet"
 name = "Aoru AI: Gemma 4 31B Scarlet"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0585
+cache_write = 0.14625
 input = 0.117
 output = 0.5265

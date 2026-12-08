@@ -1,0 +1,21 @@
+id = "ling-flash-2.0"
+name = "Ling Flash 2.0"
+release_date = "1758076831"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07
+output = 0.285

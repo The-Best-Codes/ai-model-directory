@@ -1,0 +1,23 @@
+id = "google/gemini-flash-latest"
+name = "Gemini Flash Latest"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05275
+input = 0.5275
+output = 3.165

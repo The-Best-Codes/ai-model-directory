@@ -1,6 +1,10 @@
 id = "zai/glm-5.3-flashx"
 name = "GLM-5.3-FlashX"
 
+[features]
+attachment = true
+reasoning = true
+
 [limit]
 context = 1000000
 

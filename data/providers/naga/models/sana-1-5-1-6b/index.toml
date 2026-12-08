@@ -1,0 +1,13 @@
+id = "sana-1.5-1.6b"
+name = "Sana 1.5 1.6B"
+release_date = "1743379200"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

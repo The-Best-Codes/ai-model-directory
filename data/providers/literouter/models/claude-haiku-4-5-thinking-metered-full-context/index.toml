@@ -1,4 +1,11 @@
 id = "claude-haiku-4.5-thinking:metered:full-context"
+name = "Claude Haiku 4.5 Thinking (Metered, Full Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 1.25
+input = 1
+output = 5

@@ -1,5 +1,6 @@
 id = "sakana/fugu-ultra"
 name = "Sakana: Fugu Ultra"
+open_weights = false
 release_date = "1782276303"
 
 [features]

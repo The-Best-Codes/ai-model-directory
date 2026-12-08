@@ -3,14 +3,20 @@ name = "gemini-4-argon:latest"
 release_date = "1791963482"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 1048576
+output = 65535
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.206
-input = 4.129
-output = 20.645
+cache_read = 0.22363694956
+input = 4.48250953754
+output = 22.4125476877

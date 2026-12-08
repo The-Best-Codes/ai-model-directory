@@ -2,11 +2,16 @@ id = "aion-labs/aion-3.5"
 name = "AionLabs: Aion 3.5"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.975
 input = 3.9
 output = 7.8

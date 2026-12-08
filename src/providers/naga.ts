@@ -2,7 +2,11 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
+import {
+  integerGreaterThanZero,
+  pricePerMillion,
+  timestampFromUnixSeconds,
+} from "../lib/model.ts";
 import {
   filterModalities,
   hasAttachmentSupport,
@@ -14,24 +18,70 @@ const responseSchema = z.object({
   data: z.array(
     z.object({
       id: z.string(),
+      created: z.number().nullish(),
       display_name: z.string(),
-      context_window: z.number().nullish(),
+      aliases: z.array(z.string()).nullish(),
+      primary_operation: z.string().nullish(),
+      operations: z
+        .array(
+          z.object({
+            operation: z.string(),
+            limits: z
+              .object({ context_window: z.number().nullish() })
+              .nullish(),
+            parameters: z
+              .record(
+                z.string(),
+                z.object({ "x-support": z.string().nullish() }).nullish(),
+              )
+              .nullish(),
+          }),
+        )
+        .nullish(),
       architecture: z.object({
         input_modalities: z.array(z.string()),
         output_modalities: z.array(z.string()),
       }),
-      supported_parameters: z.array(z.string()).optional(),
-      pricing: z.object({
-        per_input_token: z.union([z.string(), z.number()]).nullish(),
-        per_input_text_token: z.union([z.string(), z.number()]).nullish(),
-        per_token: z.union([z.string(), z.number()]).nullish(),
-        per_output_token: z.union([z.string(), z.number()]).nullish(),
-        per_cached_input_token: z.union([z.string(), z.number()]).nullish(),
-        per_input_audio_token: z.union([z.string(), z.number()]).nullish(),
-      }),
+      pricing: z.array(
+        z.object({
+          meter: z.string(),
+          unit: z.string(),
+          price: z.union([z.string(), z.number()]).nullish(),
+          conditions: z.record(z.string(), z.unknown()).nullish(),
+        }),
+      ),
     }),
   ),
 });
+
+type NagaModel = z.infer<typeof responseSchema>["data"][number];
+
+function tokenPrice(model: NagaModel, ...meters: string[]) {
+  for (const meter of meters) {
+    const entry = model.pricing.find(
+      (price) =>
+        price.meter === meter &&
+        price.unit === "token" &&
+        Object.keys(price.conditions ?? {}).length === 0,
+    );
+
+    if (entry) {
+      return pricePerMillion(entry.price);
+    }
+  }
+
+  return undefined;
+}
+
+function primaryOperation(model: NagaModel) {
+  const operations = model.operations ?? [];
+
+  return (
+    operations.find(
+      (operation) => operation.operation === model.primary_operation,
+    ) ?? operations[0]
+  );
+}
 
 export const nagaProvider: ProviderDefinition = {
   name: "naga",
@@ -49,12 +99,20 @@ export const nagaProvider: ProviderDefinition = {
     return response.data.map((model) => {
       const input = filterModalities(model.architecture.input_modalities);
       const output = filterModalities(model.architecture.output_modalities);
-      const parameters = model.supported_parameters;
+      const operation = primaryOperation(model);
+      const parameters = operation?.parameters
+        ? Object.entries(operation.parameters)
+            .filter(([, value]) => value?.["x-support"] !== "none")
+            .map(([key]) => key)
+        : undefined;
+      const audioOnlyOutput = output?.length === 1 && output.includes("audio");
+      const outputPrice = tokenPrice(model, "output_token");
       return compactObject({
-        id: model.id,
+        id: model.aliases?.[0] ?? model.id,
         name: model.display_name,
+        release_date: timestampFromUnixSeconds(model.created),
         limit: compactObject({
-          context: integerGreaterThanZero(model.context_window),
+          context: integerGreaterThanZero(operation?.limits?.context_window),
         }),
         modalities: compactObject({ input, output }),
         features: compactObject({
@@ -79,21 +137,12 @@ export const nagaProvider: ProviderDefinition = {
             : undefined,
         }),
         pricing: compactObject({
-          input: pricePerMillion(
-            model.pricing.per_input_text_token ??
-              model.pricing.per_input_token ??
-              model.pricing.per_token,
-          ),
-          output:
-            output?.length === 1 && output.includes("audio")
-              ? undefined
-              : pricePerMillion(model.pricing.per_output_token),
-          output_audio:
-            output?.length === 1 && output.includes("audio")
-              ? pricePerMillion(model.pricing.per_output_token)
-              : undefined,
-          cache_read: pricePerMillion(model.pricing.per_cached_input_token),
-          input_audio: pricePerMillion(model.pricing.per_input_audio_token),
+          input: tokenPrice(model, "input_text_token", "input_token", "token"),
+          output: audioOnlyOutput ? undefined : outputPrice,
+          output_audio: audioOnlyOutput ? outputPrice : undefined,
+          cache_read: tokenPrice(model, "cached_input_token"),
+          cache_write: tokenPrice(model, "cache_write_input_token"),
+          input_audio: tokenPrice(model, "input_audio_token"),
         }),
       });
     });

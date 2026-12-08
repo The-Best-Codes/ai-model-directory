@@ -1,0 +1,13 @@
+id = "mistralai/voxtral-mini-tts-3"
+name = "Mistral: Voxtral Mini TTS 3"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

@@ -1,0 +1,13 @@
+id = "flux-1-srpo"
+name = "FLUX.1 SRPO [dev]"
+release_date = "1757977288"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,4 +1,9 @@
 id = "openai-gpt-oss-safeguard-20b:free"
+name = "Openai GPT OSS Safeguard 20B (Free)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

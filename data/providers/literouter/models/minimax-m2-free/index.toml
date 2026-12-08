@@ -1,4 +1,12 @@
 id = "minimax-m2:free"
+name = "MiniMax M2 (Free)"
+
+[limit]
+context = 200000
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

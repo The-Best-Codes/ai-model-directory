@@ -1,5 +1,7 @@
 id = "amazon/deepseek.v3.2@us"
+knowledge_cutoff = "1753920000"
 name = "amazon/deepseek.v3.2@us"
+open_weights = true
 release_date = "1770991619"
 
 [features]
@@ -10,11 +12,13 @@ tool_call = true
 
 [limit]
 context = 156000
+input = 156000
+output = 8000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.74
-output = 2.22
+input = 0.62
+output = 1.85

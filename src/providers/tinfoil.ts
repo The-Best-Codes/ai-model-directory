@@ -15,6 +15,7 @@ const apiModelSchema = z.object({
   name: z.string().optional(),
   created: z.number().optional(),
   type: z.string().optional(),
+  endpoints: z.array(z.string()).optional(),
   context_window: z.number().optional(),
   multimodal: z.boolean().optional(),
   reasoning: z.boolean().optional(),
@@ -30,7 +31,7 @@ const apiModelSchema = z.object({
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
 
-const tokenPricedTypes = new Set(["chat", "embedding"]);
+const tokenPricedTypes = new Set(["chat", "embedding", "safety", "decision"]);
 
 function modalitiesForType(
   type: string | undefined,
@@ -42,6 +43,8 @@ function modalitiesForType(
         input: multimodal ? ["text", "image"] : ["text"],
         output: ["text"],
       };
+    case "safety":
+      return { input: ["text"], output: ["text"] };
     case "embedding":
       return { input: ["text"] };
     case "audio":
@@ -73,6 +76,8 @@ export const tinfoilProvider: ProviderDefinition = {
 
     return response.data.map((model) => {
       const isChat = model.type === "chat";
+      const hasChatEndpoint =
+        model.endpoints?.includes("/v1/chat/completions") ?? isChat;
       const modalities = modalitiesForType(model.type, model.multimodal);
 
       return compactObject({
@@ -84,13 +89,13 @@ export const tinfoilProvider: ProviderDefinition = {
           attachment: modalities.input
             ? modalities.input.some((entry) => entry !== "text")
             : undefined,
-          reasoning: isChat ? model.reasoning : undefined,
-          tool_call: isChat ? model.tool_calling : undefined,
+          reasoning: hasChatEndpoint ? model.reasoning : undefined,
+          tool_call: hasChatEndpoint ? model.tool_calling : undefined,
         }),
         pricing: tokenPricedTypes.has(model.type ?? "")
           ? compactObject({
               input: nonNegativeNumber(model.pricing?.inputTokenPricePer1M),
-              output: isChat
+              output: hasChatEndpoint
                 ? nonNegativeNumber(model.pricing?.outputTokenPricePer1M)
                 : undefined,
               cache_read: nonNegativeNumber(

@@ -1,5 +1,6 @@
 id = "whisper-large-v3-turbo"
 name = "Whisper Large v3 Turbo"
+release_date = "1757945920"
 
 [features]
 attachment = true

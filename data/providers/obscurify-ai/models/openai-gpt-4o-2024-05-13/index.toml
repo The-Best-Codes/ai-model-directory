@@ -2,10 +2,14 @@ id = "openai/gpt-4o-2024-05-13"
 name = "Azure: GPT-4o (2024-05-13)"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 128000
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 6.5

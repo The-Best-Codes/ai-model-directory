@@ -1,4 +1,8 @@
 id = "gemma-4-31b-artemis-v1.1"
+name = "Gemma 4 31B Artemis V1.1"
+
+[limit]
+context = 262000
 
 [modalities]
 output = [ "text" ]

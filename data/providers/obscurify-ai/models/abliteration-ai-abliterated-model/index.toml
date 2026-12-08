@@ -2,11 +2,17 @@ id = "abliteration-ai/abliterated-model"
 name = "Abliteration.ai: Abliterated Model"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.117
+cache_write = 1.4625
 input = 1.17
 output = 3.51

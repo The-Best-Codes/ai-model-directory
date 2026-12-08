@@ -1,5 +1,6 @@
 id = "ovhcloud/DeepSeek-V4.1-Flash-1017"
 name = "ovhcloud/DeepSeek-V4.1-Flash-1017"
+open_weights = true
 release_date = "1795583523"
 
 [features]
@@ -10,6 +11,7 @@ tool_call = false
 
 [limit]
 context = 1048576
+output = 262144
 
 [modalities]
 input = [ "text" ]

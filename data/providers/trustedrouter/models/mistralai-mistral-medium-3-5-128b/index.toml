@@ -4,11 +4,15 @@ open_weights = false
 
 [features]
 attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.859858
-output = 9.299285
+input = 1.805357
+output = 9.026779

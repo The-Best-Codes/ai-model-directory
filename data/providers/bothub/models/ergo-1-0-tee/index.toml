@@ -1,0 +1,16 @@
+id = "ergo-1.0:tee"
+name = "ergo-1.0:tee"
+
+[features]
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]

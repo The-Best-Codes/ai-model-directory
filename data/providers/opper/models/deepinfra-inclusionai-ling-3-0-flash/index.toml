@@ -1,5 +1,6 @@
 id = "deepinfra/inclusionAI/Ling-3.0-flash"
 name = "Ling 3.0 Flash"
+release_date = "1785801600"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "venice-uncensored"
 name = "Venice Uncensored"
+open_weights = true
 release_date = "1759276800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.4
 input = 0.4
 output = 1.8

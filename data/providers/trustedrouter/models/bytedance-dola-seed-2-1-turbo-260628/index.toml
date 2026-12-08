@@ -4,14 +4,20 @@ open_weights = false
 
 [features]
 attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
 
 [limit]
 context = 262144
+output = 262144
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1055
 input = 0.5275
 output = 2.6375

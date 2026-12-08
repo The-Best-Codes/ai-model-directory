@@ -1,0 +1,9 @@
+id = "kling:sg/kling-2.6"
+name = "Kling 2.6"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

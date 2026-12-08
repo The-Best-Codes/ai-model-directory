@@ -1,5 +1,6 @@
 id = "bytedance-seed/seed-2.0-lite"
 name = "ByteDance Seed 2.0 Lite"
+open_weights = false
 release_date = "1773100800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.125
 input = 0.25
 output = 2

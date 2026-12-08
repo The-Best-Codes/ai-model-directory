@@ -3,13 +3,19 @@ name = "mixtral-8x7b:latest"
 release_date = "1702294682"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+structured_output = true
 tool_call = false
 
 [limit]
 context = 32000
+output = 4096
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
 
 [pricing]
-input = 0.438
-output = 0.68
+input = 0.47549992188
+output = 0.7382190568

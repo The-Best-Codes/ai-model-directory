@@ -1,5 +1,6 @@
 id = "nova-pro-v1"
 name = "Nova Pro v1"
+release_date = "1733436303"
 
 [features]
 attachment = true
@@ -16,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1
+cache_read = 0.4
 input = 0.4
 output = 1.6

@@ -1,5 +1,6 @@
 id = "openai/gpt-6-luna"
 name = "GPT-6 Luna"
+open_weights = false
 
 [features]
 attachment = true

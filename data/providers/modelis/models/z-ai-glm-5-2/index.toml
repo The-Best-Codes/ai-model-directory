@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.2"
 name = "Z.ai: GLM 5.2"
+open_weights = true
 release_date = "1781631930"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 4.17319873286
-output = 13.1159462975
+input = 4.16960734579
+output = 13.1046589271

@@ -2,8 +2,15 @@ id = "baseten/joey-1"
 name = "Joey-1"
 release_date = "1793232000"
 
+[features]
+attachment = false
+
 [limit]
 context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.01

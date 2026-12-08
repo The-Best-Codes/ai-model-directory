@@ -2,5 +2,12 @@ id = "parallel/parallel-decisions-fast"
 name = "Decisions Fast"
 release_date = "1794528000"
 
+[features]
+attachment = false
+
 [limit]
 context = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

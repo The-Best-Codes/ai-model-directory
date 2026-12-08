@@ -1,5 +1,6 @@
 id = "glm-5v-turbo"
 name = "GLM 5V Turbo"
+release_date = "1775061458"
 
 [features]
 attachment = true

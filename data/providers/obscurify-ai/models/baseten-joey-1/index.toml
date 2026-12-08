@@ -2,10 +2,14 @@ id = "baseten/joey-1"
 name = "BaseTen: Joey 1"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 16384
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.013

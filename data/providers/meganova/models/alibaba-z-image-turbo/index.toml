@@ -1,5 +1,6 @@
 id = "Alibaba/z-image-turbo"
 name = "Alibaba-Z-Image-Turbo"
+release_date = "1772052781"
 
 [features]
 attachment = false

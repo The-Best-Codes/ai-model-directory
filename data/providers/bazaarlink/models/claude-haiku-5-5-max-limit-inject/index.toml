@@ -1,0 +1,18 @@
+id = "claude-haiku-5.5-max-limit-inject"
+name = "Claude Haiku 5.5 Max Limit Inject"
+
+[features]
+attachment = true
+
+[limit]
+context = 100000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0032
+cache_write = 0.04
+input = 0.032
+output = 0.16

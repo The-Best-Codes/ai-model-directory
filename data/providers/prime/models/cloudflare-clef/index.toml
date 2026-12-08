@@ -1,6 +1,5 @@
 id = "cloudflare/clef"
 name = "Clef"
-release_date = "1791414379"
 
 [features]
 attachment = true
@@ -16,5 +15,7 @@ context = 65536
 input = [ "image", "text" ]
 
 [pricing]
+cache_read = 0.024
+cache_write = 0.24
 input = 0.24
 output = 0

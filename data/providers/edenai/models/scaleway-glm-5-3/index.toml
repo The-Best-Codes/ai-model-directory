@@ -1,5 +1,6 @@
 id = "scaleway/glm-5.3"
 name = "scaleway/glm-5.3"
+open_weights = true
 release_date = "1791474730"
 
 [features]
@@ -10,11 +11,12 @@ tool_call = true
 
 [limit]
 context = 256000
+output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.96092102282
-output = 5.99170312527
+input = 1.95569907007
+output = 5.97574715853

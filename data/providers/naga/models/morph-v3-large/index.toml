@@ -1,0 +1,22 @@
+id = "morph-v3-large"
+name = "Morph V3 Large"
+release_date = "1751910858"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.45
+input = 0.45
+output = 0.95

@@ -1,5 +1,6 @@
 id = "Byteplus/seedance-2-0-mini-260615"
 name = "Seedance-2.0-Mini"
+release_date = "1790013191"
 
 [features]
 attachment = false

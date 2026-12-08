@@ -1,6 +1,6 @@
 id = "glm/5.3-flash"
 name = "glm/5.3-flash"
-open_weights = false
+open_weights = true
 release_date = "1787616000"
 
 [features]
@@ -13,5 +13,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.2707738425
-output = 0.541547685
+input = 0.271404065
+output = 0.54280813

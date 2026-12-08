@@ -1,5 +1,6 @@
 id = "meta/muse-spark-1.1"
 name = "Meta: Muse Spark 1.1"
+open_weights = false
 release_date = "1784215741"
 
 [features]

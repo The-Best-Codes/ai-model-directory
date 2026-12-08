@@ -19,6 +19,8 @@ const responseSchema = z.object({
         type: z.string().optional(),
         in_cost_per_million: z.number().optional(),
         out_cost_per_million: z.number().optional(),
+        cache_read_cost_per_million: z.number().optional(),
+        cache_write_cost_per_million: z.number().optional(),
       }),
     }),
   ),
@@ -71,6 +73,8 @@ export const mnnProvider: ProviderDefinition = {
             ? compactObject({
                 input: model.pricing.in_cost_per_million,
                 output: model.pricing.out_cost_per_million,
+                cache_read: model.pricing.cache_read_cost_per_million,
+                cache_write: model.pricing.cache_write_cost_per_million,
               })
             : undefined,
       });

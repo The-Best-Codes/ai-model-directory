@@ -1,11 +1,15 @@
 id = "openai/gpt-live-1"
+knowledge_cutoff = "1753920000"
 name = "GPT-Live 1"
 release_date = "1788998400"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = false
+temperature = true
 tool_call = false
 
 [modalities]
 input = [ "audio", "text" ]
+output = [ "audio", "text" ]

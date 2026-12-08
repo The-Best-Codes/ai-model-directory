@@ -1,5 +1,6 @@
 id = "gpt-4o-mini-2024-07-18"
 name = "GPT-4o Mini"
+release_date = "1721260800"
 
 [features]
 attachment = true

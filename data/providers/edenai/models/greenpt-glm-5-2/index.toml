@@ -1,5 +1,6 @@
 id = "greenpt/glm-5.2"
 name = "greenpt/glm-5.2"
+open_weights = true
 release_date = "1791839241"
 
 [features]
@@ -10,12 +11,13 @@ tool_call = true
 
 [limit]
 context = 1000000
+output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.435760227293
-input = 1.68857088076
-output = 5.01124261386
+cache_read = 0.434599793348
+input = 1.68407419922
+output = 4.9978976235

@@ -1,0 +1,9 @@
+id = "pruna/p-image-edit-lora"
+name = "P-Image-Edit-LoRA"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

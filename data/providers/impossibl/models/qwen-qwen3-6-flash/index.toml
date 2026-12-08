@@ -1,5 +1,10 @@
 id = "qwen/qwen3.6-flash"
 name = "Qwen3.6 Flash"
+release_date = "1776297600"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

@@ -4,6 +4,7 @@ name = "deepseek-v4.1-flash-with-ads"
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1040000

@@ -4,12 +4,15 @@ release_date = "1761910119"
 
 [features]
 attachment = false
+reasoning = false
+tool_call = true
 
 [limit]
 context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.285

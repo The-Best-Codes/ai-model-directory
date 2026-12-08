@@ -2,8 +2,15 @@ id = "voyage/voyage-4-large"
 name = "Voyage 4 Large"
 release_date = "1768435200"
 
+[features]
+attachment = false
+
 [limit]
 context = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.12

@@ -1,5 +1,6 @@
 id = "x-ai/grok-4.7:batch"
 name = "SpaceXSI: Grok 4.7 (batch)"
+open_weights = false
 release_date = "1790007541"
 
 [features]

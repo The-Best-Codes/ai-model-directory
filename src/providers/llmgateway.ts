@@ -37,9 +37,12 @@ const apiModelSchema = z.object({
       input_cache_read: z.string().nullish().optional(),
       input_cache_write: z.string().nullish().optional(),
       internal_reasoning: z.string().nullish().optional(),
+      input_audio: z.string().nullish(),
+      output_audio: z.string().nullish(),
     })
     .optional(),
   context_length: z.number().nullish().optional(),
+  max_output: z.number().nullish(),
   supported_parameters: z.array(z.string()).optional(),
   structured_outputs: z.boolean().optional(),
 });
@@ -64,7 +67,11 @@ export const llmgatewayProvider: ProviderDefinition = {
 
     return response.data.map((model) => {
       const input = filterModalities(model.architecture?.input_modalities);
-      const output = filterModalities(model.architecture?.output_modalities);
+      const output = filterModalities(
+        model.architecture?.output_modalities?.map((modality) =>
+          modality === "transcription" ? "text" : modality,
+        ),
+      );
 
       return compactObject({
         id: model.id,
@@ -102,9 +109,12 @@ export const llmgatewayProvider: ProviderDefinition = {
           reasoning: pricePerMillion(model.pricing?.internal_reasoning),
           cache_read: pricePerMillion(model.pricing?.input_cache_read),
           cache_write: pricePerMillion(model.pricing?.input_cache_write),
+          input_audio: pricePerMillion(model.pricing?.input_audio),
+          output_audio: pricePerMillion(model.pricing?.output_audio),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
+          output: integerGreaterThanZero(model.max_output),
         }),
         modalities: compactObject({ input, output }),
       });

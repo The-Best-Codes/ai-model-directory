@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-latest"
 name = "DeepSeek Latest"
+open_weights = true
 release_date = "1777766400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.04
 input = 0.66
 output = 2.5

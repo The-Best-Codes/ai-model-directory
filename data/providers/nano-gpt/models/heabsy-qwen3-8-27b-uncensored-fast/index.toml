@@ -1,5 +1,6 @@
 id = "heabsy/qwen3.8-27b-uncensored-fast"
 name = "Qwen 3.8 27B Uncensored Fast by Heabsy"
+open_weights = false
 release_date = "1792108800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.22
 input = 1
 output = 3

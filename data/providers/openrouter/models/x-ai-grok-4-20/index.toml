@@ -1,6 +1,7 @@
 id = "x-ai/grok-4.20"
 knowledge_cutoff = "1756684800"
 name = "SpaceXSI: Grok 4.20"
+open_weights = false
 release_date = "1774979019"
 
 [features]

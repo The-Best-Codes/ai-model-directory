@@ -4,6 +4,7 @@ name = "qwen3.7-plus"
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000

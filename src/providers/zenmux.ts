@@ -22,6 +22,7 @@ const apiModelSchema = z.object({
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
   context_length: z.number().nullish(),
+  max_tokens: z.number().nullish(),
   capabilities: z
     .object({
       reasoning: z.boolean().optional(),
@@ -103,6 +104,7 @@ export const zenmuxProvider: ProviderDefinition = {
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
+          output: integerGreaterThanZero(model.max_tokens),
         }),
         modalities: compactObject({ input, output }),
       });

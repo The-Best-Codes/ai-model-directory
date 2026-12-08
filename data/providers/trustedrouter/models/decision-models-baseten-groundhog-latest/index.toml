@@ -1,0 +1,16 @@
+id = "decision-models/baseten-groundhog-latest"
+name = "groundhog-1"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.036925
+output = 0

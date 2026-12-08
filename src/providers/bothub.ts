@@ -27,6 +27,13 @@ const parentSchema = z.object({
 
 const responseSchema = z.array(parentSchema);
 
+const flatModelSchema = z.object({
+  id: z.string(),
+  contextLength: z.number().nullish(),
+});
+
+const flatResponseSchema = z.array(flatModelSchema);
+
 const inputByFeature = new Map<string, ModelModality[]>([
   ["TEXT_TO_TEXT", ["text"]],
   ["IMAGE_TO_TEXT", ["image"]],
@@ -79,18 +86,31 @@ export const bothubProvider: ProviderDefinition = {
   name: "bothub",
   outputDirectory: "data/providers/bothub/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
-    const response = await fetchJson("https://bothub.chat/api/v2/model/list", {
-      schema: responseSchema,
-      label: "BotHub API error",
-    });
+    const [response, flatResponse] = await Promise.all([
+      fetchJson("https://bothub.chat/api/v2/model/list", {
+        schema: responseSchema,
+        label: "BotHub API error",
+      }),
+      fetchJson("https://bothub.chat/api/v2/model/list?children=true", {
+        schema: flatResponseSchema,
+        label: "BotHub flat model list error",
+      }),
+    ]);
+    const contextById = new Map(
+      flatResponse.map((model) => [model.id, model.contextLength]),
+    );
 
     const children = response
       .filter((parent) => !parent.disabled && !parent.disabledApi)
       .flatMap((parent) => parent.children ?? []);
 
     progress?.tick(`bothub.chat/api/v2/model/list (${children.length})`, true);
+    progress?.tick(
+      `bothub.chat/api/v2/model/list?children=true (${flatResponse.length})`,
+      true,
+    );
 
     return children.map((model) => {
       const features = new Set(model.features);
@@ -128,6 +148,9 @@ export const bothubProvider: ProviderDefinition = {
             : undefined,
         }),
         limit: compactObject({
+          context: features.has("TEXT_TO_TEXT")
+            ? integerGreaterThanZero(contextById.get(model.id))
+            : undefined,
           output: hasTextOutput
             ? integerGreaterThanZero(maxTokens?.maximum)
             : undefined,

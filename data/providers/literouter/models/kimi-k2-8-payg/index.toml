@@ -1,4 +1,13 @@
 id = "kimi-k2.8:payg"
+name = "Kimi K2.8 (Pay As You Go)"
+
+[limit]
+context = 1000000
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0081
+input = 0.0323
+output = 2.688

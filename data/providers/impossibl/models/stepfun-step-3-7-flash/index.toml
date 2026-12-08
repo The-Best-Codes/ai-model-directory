@@ -1,5 +1,10 @@
 id = "stepfun/step-3.7-flash"
 name = "Step 3.7 Flash"
+release_date = "1780012800"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 262144

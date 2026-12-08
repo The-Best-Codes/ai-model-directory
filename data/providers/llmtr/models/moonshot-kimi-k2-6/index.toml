@@ -13,6 +13,7 @@ context = 256000
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.16

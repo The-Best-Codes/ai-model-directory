@@ -7,6 +7,7 @@ import {
   pricePerMillion,
   timestampFromUnixSeconds,
 } from "../lib/model.ts";
+import { filterModalities, hasAttachmentSource } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
@@ -28,6 +29,10 @@ const apiModelSchema = z.object({
     })
     .nullish(),
   created: z.number(),
+  reasoning: z.boolean().nullish(),
+  input_modalities: z.array(z.string()).nullish(),
+  output_modalities: z.array(z.string()).nullish(),
+  default_params: z.record(z.string(), z.unknown()).nullish(),
 });
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
@@ -58,8 +63,14 @@ export const friendliProvider: ProviderDefinition = {
         name: model.name,
         release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
+          attachment: hasAttachmentSource(model.input_modalities),
+          reasoning: model.reasoning ?? undefined,
           tool_call: model.functionality?.tool_call,
           structured_output: model.functionality?.structured_output,
+          temperature:
+            model.default_params && "temperature" in model.default_params
+              ? true
+              : undefined,
         }),
         pricing: compactObject({
           input: pricePerMillion(model.pricing?.input),
@@ -69,6 +80,10 @@ export const friendliProvider: ProviderDefinition = {
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
           output: integerGreaterThanZero(model.max_completion_tokens),
+        }),
+        modalities: compactObject({
+          input: filterModalities(model.input_modalities),
+          output: filterModalities(model.output_modalities),
         }),
       }),
     );

@@ -1,5 +1,6 @@
 id = "failspy/Meta-Llama-3-70B-Instruct-abliterated-v3.5"
 name = "Llama 3 70B abliterated"
+open_weights = true
 release_date = "1753488000"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.35
 input = 0.7
 output = 0.7

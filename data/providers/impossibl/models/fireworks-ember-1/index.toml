@@ -1,5 +1,10 @@
 id = "fireworks/ember-1"
 name = "Ember-1"
+release_date = "1790121600"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

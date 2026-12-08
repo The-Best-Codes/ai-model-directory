@@ -2,11 +2,17 @@ id = "qwen/qwen3.5-35b-a3b"
 name = "Qwen3.5 35B A3B"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 260096
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0585
+cache_write = 0.20475
 input = 0.1638
 output = 1.17

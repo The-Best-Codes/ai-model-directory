@@ -18,11 +18,11 @@ const tieredPriceSchema = z.union([z.number(), z.array(z.number())]).nullish();
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().optional(),
-  capabilities: z.array(z.string()).optional(),
+  capabilities: z.array(z.string()).nullish(),
   context_window: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
-  input_modalities: z.array(z.string()).optional(),
-  output_modalities: z.array(z.string()).optional(),
+  input_modalities: z.array(z.string()).nullish(),
+  output_modalities: z.array(z.string()).nullish(),
   params: z
     .object({ temperature: z.unknown().optional() })
     .passthrough()
@@ -34,6 +34,9 @@ const apiModelSchema = z.object({
       output: tieredPriceSchema,
       cached_input: tieredPriceSchema,
       cache_creation: tieredPriceSchema,
+      reasoning: tieredPriceSchema,
+      audio_input: tieredPriceSchema,
+      audio_output: tieredPriceSchema,
     })
     .nullish(),
   release: z.object({ date: z.string().nullish() }).nullish(),
@@ -52,7 +55,7 @@ const modalityAliases = new Map<string, ModelModality>([
 ]);
 
 function normalizeModalities(
-  values: readonly string[] | undefined,
+  values: readonly string[] | null | undefined,
 ): ModelModality[] | undefined {
   return filterModalities(
     values?.map((value) => modalityAliases.get(value) ?? value),
@@ -134,6 +137,9 @@ export const opperProvider: ProviderDefinition = {
               output: basePrice(model.pricing?.output),
               cache_read: basePrice(model.pricing?.cached_input),
               cache_write: basePrice(model.pricing?.cache_creation),
+              reasoning: basePrice(model.pricing?.reasoning),
+              input_audio: basePrice(model.pricing?.audio_input),
+              output_audio: basePrice(model.pricing?.audio_output),
             })
           : undefined,
         limit: compactObject({

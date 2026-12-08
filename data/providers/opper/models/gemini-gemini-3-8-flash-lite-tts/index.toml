@@ -16,3 +16,4 @@ output = [ "audio" ]
 [pricing]
 input = 0.5
 output = 0
+output_audio = 6

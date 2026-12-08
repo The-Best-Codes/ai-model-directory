@@ -2,11 +2,16 @@ id = "tee/kimi-k2.6"
 name = "Phala: Kimi K2.6 TEE"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.481
 input = 1.417
 output = 5.98

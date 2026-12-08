@@ -1,5 +1,6 @@
 id = "command-a-03-2025"
 name = "Command A"
+release_date = "1741894342"
 
 [features]
 attachment = false

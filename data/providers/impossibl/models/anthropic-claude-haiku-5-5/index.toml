@@ -1,5 +1,10 @@
 id = "anthropic/claude-haiku-5-5"
 name = "Claude Haiku 5.5"
+release_date = "1791331200"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

@@ -1,5 +1,5 @@
 id = "zenifra/deepseek-v4-pro"
-name = "zenifra/deepseek-v4-pro"
+name = "DeepSeek V4 Pro"
 
 [features]
 attachment = false

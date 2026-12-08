@@ -1,5 +1,6 @@
 id = "mistralai/ministral-8b-2512:batch"
 name = "Mistral: Ministral 3 8B 2512 (batch)"
+open_weights = true
 release_date = "1764681654"
 
 [features]

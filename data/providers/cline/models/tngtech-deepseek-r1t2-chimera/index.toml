@@ -1,5 +1,6 @@
 id = "tngtech/deepseek-r1t2-chimera"
 name = "TNG: DeepSeek R1T2 Chimera"
+open_weights = true
 release_date = "1751986985"
 
 [features]

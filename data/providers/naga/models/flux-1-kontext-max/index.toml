@@ -1,5 +1,6 @@
 id = "flux-1-kontext-max"
 name = "Flux 1 Kontext Max"
+release_date = "1748494349"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "muse-wonder"
 name = "Muse Wonder"
+release_date = "1791807945"
 
 [features]
 attachment = true

@@ -4,6 +4,8 @@ release_date = "1777012876"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 32768
@@ -11,6 +13,7 @@ output = 32768
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.144

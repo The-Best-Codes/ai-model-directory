@@ -1,3 +1,11 @@
 id = "MusePublic/Qwen-Image-Edit"
-name = "MusePublic/Qwen-Image-Edit"
+name = "Qwen-Image-Edit"
+open_weights = true
 release_date = "1760111983"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

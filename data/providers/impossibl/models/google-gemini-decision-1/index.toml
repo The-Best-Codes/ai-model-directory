@@ -1,5 +1,10 @@
 id = "google/gemini-decision-1"
 name = "Gemini Decision 1"
+release_date = "1794355200"
+
+[features]
+attachment = true
+tool_call = false
 
 [limit]
 context = 262144

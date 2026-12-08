@@ -1,0 +1,15 @@
+id = "nex-n2.5-pro"
+name = "Nex-N2.5-Pro"
+release_date = "1788890050"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0075
+input = 0.0375
+output = 0.125

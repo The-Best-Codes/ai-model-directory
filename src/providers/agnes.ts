@@ -2,7 +2,11 @@ import * as cheerio from "cheerio";
 import { z } from "zod";
 
 import { mapWithConcurrency } from "../lib/async.ts";
-import { markdownTables, parseScaledNumber } from "../lib/docs.ts";
+import {
+  markdownTables,
+  parseScaledNumber,
+  plainMarkdown,
+} from "../lib/docs.ts";
 import { fetchJson, fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import type { ModelModality, ModelRecord } from "../schema.ts";
@@ -50,7 +54,7 @@ function parsePricingPage(text: string): PricedModel[] {
     $("tbody tr").each((_, row) => {
       const cells = $(row).children("td");
       const nameCell = cells.filter((_, cell) => $(cell).is("[rowspan]"));
-      const firstCode = cells.first().find("code").first().text().trim();
+      const firstCode = plainMarkdown(cells.first().text());
 
       if (nameCell.length > 0 || cells.length === 4) {
         const comingSoon = /coming soon/i.test(cells.first().text());
@@ -77,7 +81,7 @@ function parseModelDocs(text: string) {
   const rows = markdownTables(text).flat();
   const valueOf = (pattern: RegExp) =>
     rows.find((row) => pattern.test(row[0] ?? ""))?.[1];
-  const context = valueOf(/^context window/i);
+  const context = valueOf(/^context (window|length)/i);
   const output = valueOf(/^max(imum)? output/i);
 
   return {
@@ -85,6 +89,7 @@ function parseModelDocs(text: string) {
     context: context ? parseScaledNumber(context) : undefined,
     output: output ? parseScaledNumber(output) : undefined,
     vision: /image_url/.test(text),
+    video: /video_url/.test(text),
     tools: /`tools`/.test(text),
     reasoning: /thinking/i.test(text),
     temperature: /`temperature`/.test(text),
@@ -138,8 +143,11 @@ export const agnesProvider: ProviderDefinition = {
       const docs = await fetchModelDocs(model.id);
       progress?.tick(model.id, docs !== undefined);
       const text = model.category === "text";
-      const input: ModelModality[] =
-        !text || docs?.vision ? ["text", "image"] : ["text"];
+      const input: ModelModality[] = [
+        "text",
+        ...(!text || docs?.vision ? (["image"] as const) : []),
+        ...(text && docs?.video ? (["video"] as const) : []),
+      ];
 
       return compactObject({
         id: model.id,

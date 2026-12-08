@@ -3,7 +3,11 @@ import { z } from "zod";
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
-import { filterModalities, hasAttachmentSource } from "./helpers.ts";
+import {
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSource,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
@@ -22,8 +26,10 @@ const apiModelSchema = z.object({
     .object({
       prompt: z.string().optional(),
       completion: z.string().optional(),
+      input_cache_read: z.string().optional(),
     })
     .optional(),
+  supported_parameters: z.array(z.string()).nullish(),
 });
 
 const responseSchema = z.object({
@@ -54,6 +60,10 @@ export const orcarouterProvider: ProviderDefinition = {
       const output = filterModalities(
         model.architecture?.output_modalities ?? null,
       );
+      const parameters =
+        model.supported_parameters && model.supported_parameters.length > 0
+          ? model.supported_parameters
+          : undefined;
 
       return compactObject({
         id: model.id,
@@ -62,10 +72,31 @@ export const orcarouterProvider: ProviderDefinition = {
           attachment: hasAttachmentSource(
             model.architecture?.input_modalities ?? null,
           ),
+          reasoning: parameters
+            ? hasAnyString(
+                parameters,
+                "reasoning",
+                "reasoning_effort",
+                "include_reasoning",
+                "enable_thinking",
+                "thinking",
+                "thinking_budget",
+              )
+            : undefined,
+          tool_call: parameters
+            ? hasAnyString(parameters, "tools", "tool_choice")
+            : undefined,
+          structured_output: parameters
+            ? hasAnyString(parameters, "structured_outputs", "response_format")
+            : undefined,
+          temperature: parameters
+            ? hasAnyString(parameters, "temperature")
+            : undefined,
         }),
         pricing: compactObject({
           input: pricePerMillion(model.pricing?.prompt),
           output: pricePerMillion(model.pricing?.completion),
+          cache_read: pricePerMillion(model.pricing?.input_cache_read),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),

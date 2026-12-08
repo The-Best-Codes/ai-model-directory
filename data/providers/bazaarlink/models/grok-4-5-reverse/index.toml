@@ -1,0 +1,17 @@
+id = "grok-4.5-reverse"
+name = "Grok 4.5 Reverse"
+
+[features]
+attachment = false
+
+[limit]
+context = 500000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.2
+output = 0.6

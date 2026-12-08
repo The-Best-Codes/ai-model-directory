@@ -15,7 +15,3 @@ context = 128000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "image", "text" ]
-
-[pricing]
-input = 0
-output = 0.03

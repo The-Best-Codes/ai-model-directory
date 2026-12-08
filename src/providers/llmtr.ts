@@ -22,6 +22,7 @@ const apiModelSchema = z.object({
   name: z.string(),
   slug: z.string(),
   contextWindow: z.number().nullish(),
+  maxOutputTokens: z.number().nullish(),
   createdAt: z.string(),
   supportedOperations: z.array(z.string()),
   modalities: z.array(z.string()),
@@ -87,12 +88,20 @@ export const llmtrProvider: ProviderDefinition = {
         release_date: timestampFromDateInput(model.createdAt),
         features: compactObject({
           attachment: hasAttachmentSource(model.modalities),
-          reasoning: featureSet.has("thinking") || undefined,
+          reasoning:
+            featureSet.has("thinking") ||
+            [...featureSet].some((capability) =>
+              capability.startsWith("reasoning_"),
+            ) ||
+            undefined,
           tool_call: featureSet.has("function_calling") || undefined,
           structured_output:
             featureSet.has("structured_outputs") ||
             featureSet.has("json_mode") ||
             undefined,
+          temperature: featureSet.has("temperature_unsupported")
+            ? false
+            : undefined,
         }),
         pricing: compactObject({
           input: inputPrice,
@@ -105,8 +114,16 @@ export const llmtrProvider: ProviderDefinition = {
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.contextWindow),
+          output: integerGreaterThanZero(model.maxOutputTokens),
         }),
-        modalities: compactObject({ input }),
+        modalities: compactObject({
+          input,
+          output: filterModalities(
+            [...featureSet]
+              .filter((capability) => capability.endsWith("_output"))
+              .map((capability) => capability.replace(/_output$/, "")),
+          ),
+        }),
       });
     });
   },

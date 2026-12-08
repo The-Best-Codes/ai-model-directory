@@ -1,0 +1,23 @@
+id = "lyber/ergo-abliterated"
+name = "Ergo Abliterated/Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.34815
+input = 1.1605
+output = 3.51315

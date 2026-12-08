@@ -1,0 +1,16 @@
+id = "qwen3.8-27b"
+name = "qwen3.8-27b"
+
+[features]
+attachment = true
+reasoning = true
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06
+cache_write = 0.49
+input = 0.39
+output = 3.03

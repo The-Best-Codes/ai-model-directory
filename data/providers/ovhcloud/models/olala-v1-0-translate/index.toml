@@ -2,9 +2,19 @@ id = "Olala-v1.0-translate"
 name = "Olala-v1.0-translate"
 release_date = "1795030228"
 
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
 [limit]
 context = 8192
 output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0

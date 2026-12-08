@@ -1,0 +1,17 @@
+id = "gpt-6.1-sol-premium"
+name = "GPT-6.1 Sol Premium"
+
+[features]
+attachment = false
+
+[limit]
+context = 272000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.032
+input = 0.32
+output = 1.6

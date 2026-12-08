@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-latest"
 name = "Kimi Latest"
+open_weights = false
 release_date = "1777766400"
 
 [features]
@@ -16,5 +17,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.14
+cache_write = 1.4
 input = 1.4
 output = 7

@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-v4-pro-20260423"
 name = "DeepSeek V4 Pro (April preview)"
+open_weights = true
 release_date = "1776988800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1
 input = 1.3
 output = 2.6

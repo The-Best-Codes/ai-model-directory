@@ -1,5 +1,6 @@
 id = "openai/gpt-6-sol-pro:batch"
 name = "OpenAI: GPT-6 Sol Pro (batch)"
+open_weights = false
 release_date = "1790100781"
 
 [features]

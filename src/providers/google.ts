@@ -46,8 +46,62 @@ function parseModalities(value: string): ModelModality[] {
 }
 
 function parseInteger(value: string): number | undefined {
-  const parsed = Number(value.replace(/[,_\s]/g, ""));
+  const match = value.match(/^\s*(\d[\d,_\s]*)/)?.[1];
+  const parsed = match ? Number(match.replace(/[,_\s]/g, "")) : NaN;
   return Number.isFinite(parsed) ? parsed : undefined;
+}
+
+function markdocCellText(lines: readonly string[]): string {
+  return lines
+    .join(" ")
+    .replace(
+      /\{%\s*badge\b([^%]*?)\/%\}/g,
+      (_, attributes: string) =>
+        attributes.match(/label=([^"]*?)\s+type=/)?.[1]?.trim() ??
+        (/type="not-supported"/.test(attributes)
+          ? "Not supported"
+          : /type="supported"/.test(attributes)
+            ? "Supported"
+            : ""),
+    )
+    .replace(/\{%[^%]*%\}/g, " ")
+    .replace(/\|/g, "/")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function markdocTableToMarkdown(body: string): string {
+  const rows = body.split(/^\s*---\s*$/m).map((row) => {
+    const lines = row.split("\n");
+    const indent = lines
+      .map((line) => line.match(/^(\s*)\* /)?.[1]?.length)
+      .find((value) => value !== undefined);
+    const cells: string[][] = [];
+
+    for (const line of lines) {
+      const cellStart =
+        indent === undefined
+          ? undefined
+          : line.match(new RegExp(`^\\s{${indent}}\\* (.*)$`));
+
+      if (cellStart) {
+        cells.push([cellStart[1] ?? ""]);
+      } else if (cells.length > 0) {
+        cells[cells.length - 1]?.push(line);
+      }
+    }
+
+    return `| ${cells.map(markdocCellText).join(" | ")} |`;
+  });
+
+  return `\n${rows.join("\n")}\n\n`;
+}
+
+export function normalizeMarkdocTables(text: string): string {
+  return text.replace(
+    /\{%\s*table\b[^%]*%\}([\s\S]*?)\{%\s*\/table\s*%\}/g,
+    (_, body: string) => markdocTableToMarkdown(body),
+  );
 }
 
 function extractRow(table: string, label: RegExp): string | undefined {
@@ -100,8 +154,10 @@ function isSupported(value: string | undefined): boolean | undefined {
 }
 
 export function parseDetails(
-  text: string,
+  source: string,
 ): Omit<ModelRecord, "id"> | undefined {
+  const text = normalizeMarkdocTables(source);
+
   if (text.includes('class="devsite-404"')) {
     return undefined;
   }
@@ -137,11 +193,18 @@ export function parseDetails(
 
   if (tokenLimitsRow) {
     const inputLimit = extractField(tokenLimitsRow, "Input token limit");
-    const outputLimit = extractField(tokenLimitsRow, "Output token limit");
+    const contextLimit = extractField(tokenLimitsRow, "Context window[^*]*");
+    const outputLimit =
+      extractField(tokenLimitsRow, "Output token limit") ??
+      extractField(tokenLimitsRow, "Max output");
 
     if (inputLimit) {
       limit.input = integerGreaterThanZero(parseInteger(inputLimit));
       limit.context = limit.input;
+    }
+
+    if (contextLimit) {
+      limit.context = integerGreaterThanZero(parseInteger(contextLimit));
     }
 
     if (outputLimit) {
@@ -272,7 +335,9 @@ function parseTokenPrices(value: string): { token?: number; audio?: number } {
 }
 
 function extractSectionTable(section: string): string | undefined {
-  const standardIndex = section.search(/^###\s+Standard\b/m);
+  const standardIndex = section.search(
+    /^###\s+Standard\b|\{%\s*tab\s+title="Standard"/m,
+  );
   const start = standardIndex >= 0 ? standardIndex : 0;
   const after = section.slice(start);
   const tableMatch = after.match(/(\|[\s\S]*?)(?=\n\n|\n###\s|$)/);
@@ -280,13 +345,14 @@ function extractSectionTable(section: string): string | undefined {
 }
 
 export function parsePricingSections(
-  text: string,
+  source: string,
 ): Map<string, ModelRecord["pricing"]> {
+  const text = normalizeMarkdocTables(source);
   const result = new Map<string, ModelRecord["pricing"]>();
   const sections = text.split(/^## /m).slice(1);
 
   for (const section of sections) {
-    const idsMatch = section.match(/^\*([^\n]+)\*\s*$/m);
+    const idsMatch = section.match(/^\s*\*(\[?`[\s\S]*?)\*\s*$/m);
 
     if (!idsMatch?.[1]) {
       continue;

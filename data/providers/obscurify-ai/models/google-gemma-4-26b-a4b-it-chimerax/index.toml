@@ -2,11 +2,17 @@ id = "google/gemma-4-26b-a4b-it-chimerax"
 name = "Gemma 4 26B A4B Chimera X"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0702
+cache_write = 0.1755
 input = 0.1404
 output = 0.4446

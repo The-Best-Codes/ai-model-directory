@@ -1,5 +1,6 @@
 id = "motif-technologies/motif-3"
 name = "Motif Technologies: Motif 3"
+open_weights = true
 release_date = "1793655334"
 
 [features]

@@ -1,6 +1,7 @@
 id = "qwen/qwen3-14b"
 knowledge_cutoff = "1743379200"
 name = "Qwen: Qwen3 14B"
+open_weights = true
 release_date = "1745876478"
 
 [features]

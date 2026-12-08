@@ -1,6 +1,11 @@
 id = "Bria/fibo_edit"
 name = "Bria/fibo_edit"
+release_date = "1769622374"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

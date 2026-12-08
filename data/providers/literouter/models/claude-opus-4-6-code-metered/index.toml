@@ -1,4 +1,23 @@
 id = "claude-opus-4.6-code:metered"
+knowledge_cutoff = "1748649600"
+name = "Claude Opus 4.6 Code (Metered)"
+release_date = "1770163200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 5
+output = 25

@@ -1,5 +1,6 @@
 id = "google/gemini-omni-1.1-flash"
 name = "Google: Gemini Omni 1.1 Flash"
+open_weights = false
 release_date = "1793825668"
 
 [features]

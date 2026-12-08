@@ -9,9 +9,5 @@ input = [ "video" ]
 output = [ "video" ]
 
 [pricing]
-cache_read = 3.5
-cache_write = 3.5
 input = 3.5
-input_audio = 3.5
 output = 3.5
-output_audio = 3.5

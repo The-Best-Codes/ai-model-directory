@@ -1,0 +1,22 @@
+id = "cohere-embed-v5-fast"
+last_updated = "1790726400"
+name = "Embed 5 Fast"
+open_weights = false
+release_date = "1790726400"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 2048
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.08
+output = 0

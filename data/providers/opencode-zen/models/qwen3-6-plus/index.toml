@@ -1,5 +1,4 @@
 id = "qwen3.6-plus"
-knowledge_cutoff = "1743465600"
 last_updated = "1775088000"
 name = "Qwen3.6 Plus"
 open_weights = false

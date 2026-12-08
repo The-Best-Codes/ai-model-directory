@@ -1,9 +1,13 @@
 id = "trustedrouter/e2e"
-name = "TrustedRouter E2E"
+name = "TrustedRouter Verified (E2EE)"
 open_weights = true
 
 [features]
 attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = true
 
 [limit]
 context = 1048576
@@ -14,4 +18,4 @@ output = [ "text" ]
 
 [pricing]
 input = 0.01055
-output = 0.103179
+output = 0.07385

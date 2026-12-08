@@ -1,5 +1,6 @@
 id = "~x-ai/grok-latest"
 name = "xAI: Grok Latest"
+open_weights = false
 release_date = "1783519360"
 
 [features]

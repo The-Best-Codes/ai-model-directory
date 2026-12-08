@@ -1,6 +1,15 @@
 id = "google/gemini-embedding-2"
+knowledge_cutoff = "1761955200"
 name = "Gemini Embedding 2"
 release_date = "1773100800"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
 input = 0.2
+input_audio = 6.5

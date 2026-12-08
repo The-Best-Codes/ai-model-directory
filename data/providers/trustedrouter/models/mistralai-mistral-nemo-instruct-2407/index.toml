@@ -4,6 +4,10 @@ open_weights = false
 
 [features]
 attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = true
 
 [limit]
 context = 131072

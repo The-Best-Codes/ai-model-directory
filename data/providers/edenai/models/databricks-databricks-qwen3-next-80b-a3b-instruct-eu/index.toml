@@ -1,5 +1,7 @@
 id = "databricks/databricks-qwen3-next-80b-a3b-instruct@eu"
+knowledge_cutoff = "1759190400"
 name = "databricks/databricks-qwen3-next-80b-a3b-instruct@eu"
+open_weights = true
 release_date = "1785417770"
 
 [features]
@@ -7,6 +9,9 @@ attachment = false
 reasoning = false
 structured_output = true
 tool_call = true
+
+[limit]
+output = 262144
 
 [modalities]
 input = [ "text" ]

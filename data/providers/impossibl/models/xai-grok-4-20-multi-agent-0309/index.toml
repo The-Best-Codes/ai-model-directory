@@ -1,5 +1,9 @@
 id = "xai/grok-4.20-multi-agent-0309"
 name = "Grok 4.20 (multi-agent)"
+release_date = "1773100800"
+
+[features]
+attachment = true
 
 [limit]
 context = 1000000

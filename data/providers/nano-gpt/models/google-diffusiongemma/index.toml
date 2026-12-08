@@ -1,5 +1,6 @@
 id = "google/diffusiongemma"
 name = "DiffusionGemma"
+open_weights = true
 release_date = "1789776000"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.025
 input = 0.05
 output = 0.15

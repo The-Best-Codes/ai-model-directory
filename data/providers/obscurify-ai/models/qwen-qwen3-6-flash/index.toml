@@ -2,11 +2,17 @@ id = "qwen/qwen3.6-flash"
 name = "Alibaba: Qwen3.6 Flash"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 991808
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0234
+cache_write = 0.2808
 input = 0.2223
 output = 1.3572

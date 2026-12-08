@@ -1,5 +1,6 @@
 id = "BAAI/bge-reranker-v2-m3"
 name = "BGE-reranker-v2-m3"
+release_date = "1765571302"
 
 [features]
 attachment = false

@@ -1,0 +1,13 @@
+id = "pixverse-v3.5"
+name = "PixVerse V3.5"
+release_date = "1745366400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

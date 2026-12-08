@@ -1,6 +1,7 @@
 id = "gpt-5-pro"
 knowledge_cutoff = "1727654400"
 name = "OpenAI: GPT-5 Pro"
+open_weights = false
 release_date = "1759776663"
 
 [features]
@@ -19,5 +20,5 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 18.630351486
-output = 149.042811888
+input = 18.614318508
+output = 148.914548064

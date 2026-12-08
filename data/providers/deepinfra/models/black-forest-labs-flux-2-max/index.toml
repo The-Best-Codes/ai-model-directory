@@ -1,6 +1,11 @@
 id = "black-forest-labs/FLUX-2-max"
 name = "black-forest-labs/FLUX-2-max"
+release_date = "1765887072"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

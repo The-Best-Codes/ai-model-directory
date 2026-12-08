@@ -2,9 +2,19 @@ id = "nemotron3-nano-30b"
 name = "nemotron3-nano-30b"
 release_date = "1794912820"
 
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 262144
 output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0

@@ -8,5 +8,6 @@ attachment = false
 input = [ "text" ]
 
 [pricing]
+cache_read = 0
 input = 0
 output = 0

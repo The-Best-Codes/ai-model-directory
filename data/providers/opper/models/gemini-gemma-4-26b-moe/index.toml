@@ -16,3 +16,7 @@ output = 8192
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

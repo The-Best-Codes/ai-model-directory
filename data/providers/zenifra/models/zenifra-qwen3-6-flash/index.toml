@@ -1,5 +1,5 @@
 id = "zenifra/qwen3.6-flash"
-name = "zenifra/qwen3.6-flash"
+name = "Qwen3.6 Flash"
 
 [features]
 attachment = true

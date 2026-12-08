@@ -3,14 +3,17 @@ name = "Qwen: Qwen3.8 27B"
 release_date = "1786883740"
 
 [features]
-attachment = false
+attachment = true
+reasoning = true
+tool_call = true
 
 [limit]
 context = 65536
 output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.194

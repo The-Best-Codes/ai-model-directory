@@ -1,5 +1,9 @@
 id = "thinkingmachines/inkling-256k"
 name = "Inkling 256K"
+release_date = "1784073600"
+
+[features]
+attachment = true
 
 [limit]
 context = 262144

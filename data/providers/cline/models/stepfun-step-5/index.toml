@@ -1,5 +1,6 @@
 id = "stepfun/step-5"
 name = "StepFun: Step 5"
+open_weights = true
 release_date = "1796019325"
 
 [features]

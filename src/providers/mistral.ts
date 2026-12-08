@@ -1,7 +1,4 @@
 import * as cheerio from "cheerio";
-import Decimal from "decimal.js";
-import { mapWithConcurrency } from "../lib/async.ts";
-import { documentationTimestamp } from "../lib/docs.ts";
 import { z } from "zod";
 
 import { fetchJson, fetchText, withBearerToken } from "../lib/http.ts";
@@ -10,6 +7,7 @@ import {
   integerGreaterThanZero,
   normalizeModelId,
   nonNegativeNumber,
+  timestampFromDateInput,
 } from "../lib/model.ts";
 import type { ModelModality, ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
@@ -44,136 +42,180 @@ const responseSchema = z.object({ data: z.array(apiModelSchema) });
 
 type PricingMetadata = Omit<ModelRecord, "id">;
 
-type PricingCard = {
-  name: string;
-  url?: string;
-  open_weights?: boolean;
-  pricing?: ModelRecord["pricing"];
+const catalogModelSchema = z.object({
+  name: z.string(),
+  modelIds: z.array(z.string()),
+  aliases: z.array(z.string()).nullish(),
+  releasedAt: z.string().nullish(),
+  licence: z.unknown(),
+  weights: z.array(z.unknown()).nullish(),
+  features: z.array(z.string()).nullish(),
+  maxOutputTokens: z.number().nullish(),
+  pricing: z
+    .array(
+      z.object({
+        direction: z.string(),
+        priceUsd: z.number().nullish(),
+        unit: z.string().nullish(),
+      }),
+    )
+    .nullish(),
+});
+
+type CatalogModel = z.infer<typeof catalogModelSchema>;
+
+const openLicences = new Set([
+  "open",
+  "apache-20",
+  "modified-mit",
+  "cc-by-nc-40",
+  "mistral-ecosystem-open-weight",
+]);
+
+const pricingDirections: Record<
+  string,
+  keyof NonNullable<ModelRecord["pricing"]>
+> = {
+  input: "input",
+  inputCached: "cache_read",
+  output: "output",
 };
 
-export function parsePricingPage(html: string): PricingCard[] {
-  const $ = cheerio.load(html);
-  const cards: PricingCard[] = [];
-  $(".model-item[data-name]").each((_, element) => {
-    const card = $(element);
-    const name = card.find(".text-h5").first().text().trim();
-    if (!name) return;
-    const pricing: NonNullable<ModelRecord["pricing"]> = {};
-    card.find("mistral-atom-text-price[data-prices]").each((_, node) => {
-      const label = $(node).prev().text().trim();
-      if (!/^(Input|Output) \(\/M tokens\)$/.test(label)) return;
+function objectAt(text: string, start: number): unknown {
+  let depth = 0;
+  let quoted = false;
+  let escaped = false;
+
+  for (let index = start; index < text.length; index += 1) {
+    const character = text[index];
+
+    if (escaped) {
+      escaped = false;
+      continue;
+    }
+
+    if (quoted && character === "\\") {
+      escaped = true;
+      continue;
+    }
+
+    if (character === '"') {
+      quoted = !quoted;
+      continue;
+    }
+
+    if (quoted) continue;
+    if (character === "{") depth += 1;
+
+    if (character === "}" && --depth === 0) {
       try {
-        const value = nonNegativeNumber(
-          z
-            .object({ priceUsd: z.number() })
-            .parse(JSON.parse($(node).attr("data-prices") ?? "")).priceUsd,
-        );
-        if (label.startsWith("Input")) {
-          pricing.input = value;
-          if (
-            value !== undefined &&
-            JSON.parse($(node).attr("data-discounts") ?? "[]").includes("cache")
-          )
-            pricing.cache_read = new Decimal(value).mul("0.1").toNumber();
-        } else pricing.output = value;
-      } catch {}
-    });
-    const licence = card.attr("data-licence");
-    cards.push({
-      name,
-      url: card
-        .find('a[href^="https://docs.mistral.ai/models/"]')
-        .first()
-        .attr("href"),
-      open_weights:
-        licence &&
-        ["open", "apache-20", "modified-mit", "cc-by-nc-40"].includes(licence)
-          ? true
-          : undefined,
-      pricing: Object.keys(pricing).length ? pricing : undefined,
-    });
-  });
-  return cards;
+        return JSON.parse(text.slice(start, index + 1));
+      } catch {
+        return undefined;
+      }
+    }
+  }
+
+  return undefined;
 }
 
-export function parseModelPage(html: string): Map<string, PricingMetadata> {
-  const $ = cheerio.load(html);
-  const result = new Map<string, PricingMetadata>();
-  const main = $("main");
-  if (!main.find("h1").length) return result;
-  let names: string[] = [];
-  for (const script of $("script").toArray()) {
-    const text = $(script).text();
-    const payload = text.match(
-      /self\.__next_f\.push\(\[1,("[\s\S]*")\]\)/,
-    )?.[1];
-    if (!payload) continue;
-    try {
-      const decoded = JSON.parse(payload) as string;
-      const matches = decoded.match(/"names":(\[[^\]]+\])/);
-      if (matches?.[1]) {
-        names = z.array(z.string()).parse(JSON.parse(matches[1]));
-        break;
-      }
-    } catch {}
+function hasOpenWeights(model: CatalogModel): boolean | undefined {
+  const licence = z.object({ slug: z.string() }).safeParse(model.licence);
+  const downloadable = (model.weights ?? []).some(
+    (entry) =>
+      z.object({ available: z.boolean() }).safeParse(entry).data?.available,
+  );
+
+  return (licence.success && openLicences.has(licence.data.slug)) ||
+    downloadable
+    ? true
+    : undefined;
+}
+
+function catalogMetadata(model: CatalogModel): PricingMetadata {
+  const pricing: NonNullable<ModelRecord["pricing"]> = {};
+
+  for (const entry of model.pricing ?? []) {
+    const key = pricingDirections[entry.direction];
+
+    if (key && entry.unit === "/M Tokens") {
+      pricing[key] = nonNegativeNumber(entry.priceUsd ?? undefined);
+    }
   }
-  if (!names.length) return result;
-  const release = main
-    .find("span")
-    .toArray()
-    .map((node) => $(node).clone().children().remove().end().text().trim())
-    .find((value) => /^[A-Z][a-z]+ \d{1,2}, \d{4}$/.test(value));
-  const featureLabels = main
-    .find('span[class*="LinkItem_title"]')
-    .toArray()
-    .filter((node) => $(node).parent().text().includes("/v1/chat/completions"))
-    .map((node) => $(node).text().trim());
-  const details = compactObject({
-    release_date: documentationTimestamp(release),
+
+  const features = model.features ?? [];
+
+  return compactObject({
+    name: model.name,
+    open_weights: hasOpenWeights(model),
+    release_date: timestampFromDateInput(model.releasedAt),
     features: compactObject({
-      structured_output: featureLabels.includes("Structured Outputs")
+      structured_output: features.includes("structured-outputs")
         ? true
         : undefined,
-      tool_call: featureLabels.includes("Function Calling") ? true : undefined,
+      tool_call: features.includes("function-calling") ? true : undefined,
+    }),
+    pricing: Object.keys(compactObject(pricing)).length
+      ? compactObject(pricing)
+      : undefined,
+    limit: compactObject({
+      output: integerGreaterThanZero(model.maxOutputTokens),
     }),
   });
-  for (const name of names) result.set(name, details);
+}
+
+export function parseCatalogPage(html: string): Map<string, PricingMetadata> {
+  const $ = cheerio.load(html);
+  const payload = $("script")
+    .toArray()
+    .flatMap((script) => {
+      const match = $(script)
+        .text()
+        .match(/self\.__next_f\.push\(\[1,("[\s\S]*")\]\)/)?.[1];
+      try {
+        return match ? [JSON.parse(match) as string] : [];
+      } catch {
+        return [];
+      }
+    })
+    .join("");
+  const models: CatalogModel[] = [];
+
+  for (const match of payload.matchAll(/\{"id":\d+,"slug":"/g)) {
+    const parsed = catalogModelSchema.safeParse(objectAt(payload, match.index));
+
+    if (parsed.success) models.push(parsed.data);
+  }
+
+  const result = new Map<string, PricingMetadata>();
+
+  for (const keys of [
+    (model: CatalogModel) => model.modelIds,
+    (model: CatalogModel) => model.aliases ?? [],
+  ]) {
+    for (const model of models) {
+      const metadata = catalogMetadata(model);
+
+      for (const key of keys(model)) {
+        if (!result.has(key)) result.set(key, metadata);
+      }
+    }
+  }
+
   return result;
 }
 
 async function fetchPricing(): Promise<Map<string, PricingMetadata>> {
-  try {
-    const html = await fetchText("https://mistral.ai/pricing/api/", {
-      label: "Mistral pricing page error",
-    });
-    const cards = parsePricingPage(html);
-    const result = new Map<string, PricingMetadata>();
-    const details = await mapWithConcurrency(cards, 4, async (card) => {
-      try {
-        return card.url
-          ? parseModelPage(
-              await fetchText(card.url, { label: "Mistral model docs error" }),
-            )
-          : new Map<string, PricingMetadata>();
-      } catch {
-        return new Map<string, PricingMetadata>();
-      }
-    });
-    for (let index = 0; index < cards.length; index += 1) {
-      const card = cards[index]!;
-      const metadata = compactObject({
-        name: card.name,
-        open_weights: card.open_weights,
-        pricing: card.pricing,
-      });
-      result.set(card.name, metadata);
-      for (const [id, detail] of details[index] ?? [])
-        result.set(id, { ...metadata, ...detail });
-    }
-    return result;
-  } catch {
-    return new Map();
+  const html = await fetchText("https://docs.mistral.ai/models", {
+    label: "Mistral models docs error",
+  });
+  const catalog = parseCatalogPage(html);
+
+  if (catalog.size === 0) {
+    throw new Error("Mistral models docs contained no model catalog");
   }
+
+  return catalog;
 }
 
 function pickPricingMetadata(
@@ -327,7 +369,7 @@ export const mistralProvider: ProviderDefinition = {
     ]);
 
     progress?.tick(`api.mistral.ai/v1/models (${response.data.length})`, true);
-    progress?.tick(`mistral.ai/pricing (${pricing.size})`, true);
+    progress?.tick(`docs.mistral.ai/models (${pricing.size})`, true);
 
     const models = response.data.map((model) => {
       const metadata = pickPricingMetadata(model, pricing);
@@ -354,6 +396,7 @@ export const mistralProvider: ProviderDefinition = {
           context: integerGreaterThanZero(
             model.max_context_length ?? undefined,
           ),
+          output: metadata?.limit?.output,
         }),
         modalities,
       });

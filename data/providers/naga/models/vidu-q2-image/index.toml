@@ -1,5 +1,6 @@
 id = "vidu-q2-image"
 name = "Vidu Q2 Image"
+release_date = "1764688516"
 
 [features]
 attachment = true

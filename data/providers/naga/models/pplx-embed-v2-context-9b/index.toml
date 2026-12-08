@@ -1,0 +1,18 @@
+id = "pplx-embed-v2-context-9b"
+name = "Embed V2 Context 9B"
+release_date = "1795210495"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.06

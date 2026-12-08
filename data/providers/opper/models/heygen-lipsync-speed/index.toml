@@ -1,0 +1,9 @@
+id = "heygen/lipsync-speed"
+name = "HeyGen Lipsync Speed"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "video" ]

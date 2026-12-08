@@ -3,13 +3,18 @@ name = "Gemini 3.8 Live"
 release_date = "1789430400"
 
 [features]
-attachment = false
-reasoning = false
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
 
 [pricing]
 input = 0.75
+input_audio = 3
 output = 4.5
+output_audio = 12

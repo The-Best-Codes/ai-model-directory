@@ -1,5 +1,6 @@
 id = "eleven-turbo-v2"
 name = "Eleven Turbo v2"
+release_date = "1748193995"
 
 [features]
 attachment = false

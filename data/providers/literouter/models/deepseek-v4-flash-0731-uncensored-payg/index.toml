@@ -1,4 +1,10 @@
 id = "deepseek-v4-flash-0731-uncensored:payg"
+name = "DeepSeek V4 Flash 0731 Uncensored (Pay As You Go)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0007
+input = 0.0027
+output = 0.0249

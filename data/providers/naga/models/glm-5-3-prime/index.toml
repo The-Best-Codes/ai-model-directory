@@ -1,5 +1,6 @@
 id = "glm-5.3-prime"
 name = "GLM 5.3 Prime"
+release_date = "1790199651"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.28
-input = 1.4
-output = 4.4
+cache_read = 0.168
+input = 0.84
+output = 2.64

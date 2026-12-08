@@ -1,5 +1,6 @@
 id = "mistralai/mistral-nemo"
 name = "Mistral: Mistral Nemo"
+open_weights = true
 release_date = "1721347200"
 
 [features]

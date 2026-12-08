@@ -1,5 +1,6 @@
 id = "z-ai/glm-4.7-flash"
 name = "GLM 4.7 Flash"
+open_weights = true
 
 [features]
 attachment = false

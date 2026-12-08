@@ -1,7 +1,16 @@
 id = "openai/gpt-4o-mini-transcribe"
+knowledge_cutoff = "1717200000"
 name = "GPT-4o mini Transcribe"
 release_date = "1710288000"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
 [pricing]
 input = 1.25
+input_audio = 1.25
 output = 5

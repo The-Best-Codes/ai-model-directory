@@ -1,5 +1,7 @@
 id = "scaleway/llama-3.3-70b-instruct"
+knowledge_cutoff = "1703980800"
 name = "scaleway/llama-3.3-70b-instruct"
+open_weights = true
 release_date = "1736258559"
 
 [features]
@@ -10,11 +12,12 @@ tool_call = true
 
 [limit]
 context = 128000
+output = 16384
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.980460511408
-output = 0.980460511408
+input = 0.977849535033
+output = 0.977849535033

@@ -1,5 +1,6 @@
 id = "z-ai/glm-5-turbo"
 name = "GLM 5 Turbo"
+open_weights = true
 release_date = "1773532800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.24
 input = 1.2
 output = 4

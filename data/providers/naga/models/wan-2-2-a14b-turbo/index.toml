@@ -1,0 +1,13 @@
+id = "wan-2.2-a14b-turbo"
+name = "Wan 2.2 A14B Turbo"
+release_date = "1753920000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

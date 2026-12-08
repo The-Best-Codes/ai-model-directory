@@ -1,5 +1,6 @@
 id = "minimax-m2.5"
 name = "MiniMax M2.5"
+release_date = "1770908502"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0135
-input = 0.135
-output = 0.475
+cache_read = 0.03
+input = 0.15
+output = 0.6

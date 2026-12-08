@@ -1,0 +1,18 @@
+id = "voyage-multimodal-3.5"
+name = "voyage-multimodal-3.5"
+release_date = "1785188629"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.06

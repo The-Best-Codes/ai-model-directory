@@ -1,5 +1,6 @@
 id = "compactifai/qwen-3-8-27b@eu"
 name = "compactifai/qwen-3-8-27b@eu"
+open_weights = true
 release_date = "1788457256"
 
 [features]
@@ -7,6 +8,10 @@ attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
+
+[limit]
+context = 262000
+output = 131072
 
 [modalities]
 input = [ "image", "text" ]

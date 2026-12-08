@@ -1,5 +1,6 @@
 id = "glm-5.3-flash"
 name = "GLM 5.3 Flash"
+release_date = "1787752741"
 
 [features]
 attachment = true
@@ -17,5 +18,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.006
-input = 0.009
-output = 0.0259
+input = 0.0225
+output = 0.09

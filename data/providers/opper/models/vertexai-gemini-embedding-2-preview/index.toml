@@ -3,10 +3,10 @@ name = "Gemini Embedding 2 Preview"
 release_date = "1773100800"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "audio", "file", "image", "text", "video" ]
+input = [ "text" ]
 
 [pricing]
 input = 0.05

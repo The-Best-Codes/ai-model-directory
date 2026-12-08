@@ -1,5 +1,6 @@
 id = "mistral-small-2603"
 name = "Mistral Small 2603"
+release_date = "1773695685"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "deepseek-v4-pro-0813"
 name = "DeepSeek: DeepSeek V4 Pro 0813"
+open_weights = true
 release_date = "1786549364"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.035625744
-input = 0.42768
-output = 1.28304
+cache_read = 0.018787824
+input = 0.431904
+output = 0.863808

@@ -1,0 +1,12 @@
+id = "grok-stt-1.0"
+name = "Grok STT 1.0"
+release_date = "1784817014"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

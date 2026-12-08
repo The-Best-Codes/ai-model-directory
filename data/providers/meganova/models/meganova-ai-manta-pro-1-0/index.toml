@@ -1,5 +1,6 @@
 id = "meganova-ai/manta-pro-1.0"
 name = "Manta-Pro-1.0"
+release_date = "1762544265"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "gemini-nano-banana-2.1"
 name = "Google: Nano Banana 2.1"
+open_weights = false
 release_date = "1791300825"
 
 [features]
@@ -16,7 +17,3 @@ output = 58982
 [modalities]
 input = [ "image", "text" ]
 output = [ "image", "text" ]
-
-[pricing]
-input = 75
-output = 300

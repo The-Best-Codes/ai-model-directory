@@ -1,4 +1,9 @@
 id = "claude-haiku-4.5-thinking-stable:metered"
+name = "Claude Haiku 4.5 Thinking Stable (Metered)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 1
+output = 5

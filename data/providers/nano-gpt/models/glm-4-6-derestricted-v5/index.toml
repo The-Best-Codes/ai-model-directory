@@ -1,5 +1,6 @@
 id = "GLM-4.6-Derestricted-v5"
 name = "GLM 4.6 Derestricted v5"
+open_weights = true
 release_date = "1766448000"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2
 input = 0.4
 output = 1.5

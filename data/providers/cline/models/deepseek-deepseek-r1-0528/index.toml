@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-r1-0528"
 name = "DeepSeek: R1 0528"
+open_weights = true
 release_date = "1748455170"
 
 [features]

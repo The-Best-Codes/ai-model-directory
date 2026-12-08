@@ -1,5 +1,6 @@
 id = "Alibaba/wan2.6-t2v"
 name = "Alibaba-Wan-2.6-T2V"
+release_date = "1772052781"
 
 [features]
 attachment = false

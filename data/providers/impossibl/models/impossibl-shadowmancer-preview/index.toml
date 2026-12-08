@@ -1,6 +1,10 @@
 id = "impossibl/shadowmancer-preview"
 name = "Shadowmancer Preview"
 
+[features]
+attachment = false
+reasoning = true
+
 [limit]
 context = 1000000
 

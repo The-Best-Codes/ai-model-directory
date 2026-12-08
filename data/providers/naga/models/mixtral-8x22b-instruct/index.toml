@@ -1,0 +1,15 @@
+id = "mixtral-8x22b-instruct"
+name = "Mixtral 8x22B Instruct"
+release_date = "1713312000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 1
+output = 3

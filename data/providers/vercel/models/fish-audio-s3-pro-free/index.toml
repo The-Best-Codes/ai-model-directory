@@ -2,5 +2,12 @@ id = "fish-audio/s3-pro-free"
 name = "S3 Pro Free"
 release_date = "1796169600"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
 [pricing]
 input = 0

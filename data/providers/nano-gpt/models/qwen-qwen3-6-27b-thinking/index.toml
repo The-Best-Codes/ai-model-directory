@@ -1,5 +1,6 @@
 id = "qwen/qwen3.6-27b:thinking"
 name = "Qwen3.6 27B Thinking"
+open_weights = true
 release_date = "1776902400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1015
 input = 0.203
 output = 2.24

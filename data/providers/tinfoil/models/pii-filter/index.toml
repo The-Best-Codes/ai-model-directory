@@ -2,5 +2,15 @@ id = "pii-filter"
 name = "Privacy Filter"
 release_date = "1756512000"
 
+[features]
+attachment = false
+
 [limit]
 context = 80000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.8

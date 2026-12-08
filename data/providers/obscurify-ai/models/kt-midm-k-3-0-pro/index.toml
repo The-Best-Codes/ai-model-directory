@@ -2,11 +2,16 @@ id = "kt/midm-k-3.0-pro"
 name = "KT: Mi:dm K 3.0 Pro"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 261795
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.052
 input = 0.26
 output = 1.04

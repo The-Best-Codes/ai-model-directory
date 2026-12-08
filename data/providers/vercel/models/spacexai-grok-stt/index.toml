@@ -3,12 +3,14 @@ name = "Grok STT"
 release_date = "1773619200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 0

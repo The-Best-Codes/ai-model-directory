@@ -1,5 +1,6 @@
 id = "nousresearch/hermes-4-405b"
 name = "Nous: Hermes 4 405B"
+open_weights = true
 release_date = "1756235463"
 
 [features]

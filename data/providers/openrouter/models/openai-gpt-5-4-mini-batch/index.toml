@@ -1,6 +1,7 @@
 id = "openai/gpt-5.4-mini:batch"
 knowledge_cutoff = "1756598400"
 name = "OpenAI: GPT-5.4 Mini (batch)"
+open_weights = false
 release_date = "1773748178"
 
 [features]

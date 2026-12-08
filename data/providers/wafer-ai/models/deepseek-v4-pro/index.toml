@@ -3,6 +3,7 @@ name = "DeepSeek-V4-Pro"
 
 [features]
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
@@ -13,6 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04
+cache_read = 0.044
 input = 0.28
 output = 3.96

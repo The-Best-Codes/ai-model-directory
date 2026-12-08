@@ -1,5 +1,6 @@
 id = "hy4"
 name = "Tencent: Hy4"
+open_weights = true
 release_date = "1793766031"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03931402608
-input = 0.7800402
-output = 2.33918455176
+cache_read = 0.03037104
+input = 0.6026
+output = 1.80707688

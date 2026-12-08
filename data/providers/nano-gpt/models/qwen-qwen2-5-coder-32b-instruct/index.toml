@@ -1,5 +1,6 @@
 id = "qwen/qwen2.5-coder-32b-instruct"
 name = "Qwen 2.5 Coder 32b"
+open_weights = true
 release_date = "1751500800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1003
 input = 0.2006
 output = 0.2006

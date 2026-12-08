@@ -1,6 +1,7 @@
 id = "gpt-5.6-terra"
 knowledge_cutoff = "1771200000"
 name = "OpenAI: GPT-5.6 Terra"
+open_weights = false
 release_date = "1783590857"
 
 [features]
@@ -19,5 +20,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.5
-output = 9
+cache_read = 0.004
+cache_write = 0.05
+input = 0.04
+output = 0.24

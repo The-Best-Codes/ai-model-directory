@@ -1,4 +1,24 @@
 id = "gemini-4-neon:payg"
+knowledge_cutoff = "1774915200"
+name = "Gemini 4 Neon (Pay As You Go)"
+release_date = "1794960000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0207
+input = 0.4132
+output = 2.0646

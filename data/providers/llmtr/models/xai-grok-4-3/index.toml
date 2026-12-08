@@ -11,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.25

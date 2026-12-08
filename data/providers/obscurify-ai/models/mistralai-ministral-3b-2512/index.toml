@@ -2,11 +2,17 @@ id = "mistralai/ministral-3b-2512"
 name = "Kitani: Ministral 3B"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.0117
+cache_write = 0.14625
 input = 0.117
 output = 0.117

@@ -1,5 +1,6 @@
 id = "BruhzWater/Sapphira-L3.3-70b-0.1"
 name = "Sapphira-L3.3-70B-0.1"
+release_date = "1765571302"
 
 [features]
 attachment = false

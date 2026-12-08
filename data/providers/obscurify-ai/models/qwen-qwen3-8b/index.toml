@@ -2,11 +2,17 @@ id = "qwen/qwen3-8b"
 name = "Greenference: Qwen 3 8B"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 41000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.27495
+cache_write = 0.687375
 input = 0.5499
 output = 0.5499

@@ -7,3 +7,4 @@ attachment = true
 
 [modalities]
 input = [ "text", "video" ]
+output = [ "video" ]

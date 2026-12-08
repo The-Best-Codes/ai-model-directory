@@ -1,5 +1,6 @@
 id = "gemini-3.8-flash"
 name = "Google: Gemini 3.8 Flash"
+open_weights = false
 release_date = "1788362056"
 
 [features]

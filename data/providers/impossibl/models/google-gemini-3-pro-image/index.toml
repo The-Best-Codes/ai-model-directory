@@ -1,6 +1,10 @@
 id = "google/gemini-3-pro-image"
 name = "Gemini 3 Pro Image"
 
+[features]
+attachment = false
+tool_call = false
+
 [limit]
 context = 131072
 

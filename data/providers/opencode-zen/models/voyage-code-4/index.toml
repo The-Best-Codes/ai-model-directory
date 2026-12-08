@@ -1,0 +1,21 @@
+id = "voyage-code-4"
+last_updated = "1786579200"
+name = "voyage-code-4"
+open_weights = false
+release_date = "1786579200"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.12
+output = 0

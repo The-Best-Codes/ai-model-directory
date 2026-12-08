@@ -2,10 +2,14 @@ id = "writer/palmyra-x5"
 name = "Amazon Bedrock: Palmyra X5"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 1040000
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.78

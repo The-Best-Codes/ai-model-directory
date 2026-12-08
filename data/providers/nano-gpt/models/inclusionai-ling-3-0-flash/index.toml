@@ -1,5 +1,6 @@
 id = "inclusionai/ling-3.0-flash"
 name = "Ling 3.0 Flash"
+open_weights = false
 release_date = "1784764800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.015
 input = 0.075
 output = 0.22

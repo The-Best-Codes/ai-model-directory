@@ -4,6 +4,10 @@ open_weights = false
 
 [features]
 attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
 
 [limit]
 context = 8192
@@ -12,5 +16,5 @@ context = 8192
 input = [ "text" ]
 
 [pricing]
-input = 0.05275
+input = 0.01688
 output = 0

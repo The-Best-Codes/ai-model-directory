@@ -1,5 +1,6 @@
 id = "muse-spark-open"
 name = "Muse Spark Open"
+release_date = "1792087069"
 
 [features]
 attachment = true

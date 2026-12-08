@@ -1,0 +1,17 @@
+id = "fireworks/rune"
+name = "Rune 26B-A4B"
+release_date = "1790035200"
+
+[features]
+attachment = false
+
+[limit]
+context = 262143
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0084
+input = 0.042
+output = 0

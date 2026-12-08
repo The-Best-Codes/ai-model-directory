@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3.8-Max-Preview"
 name = "Qwen3.8-Max-Preview"
+release_date = "1784565369"
 
 [features]
 attachment = false

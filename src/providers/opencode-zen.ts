@@ -16,11 +16,25 @@ const priceSchema = z
     cache: z
       .object({
         read: z.number().optional(),
-        write: z.number().optional(),
+        write: z
+          .union([z.number(), z.record(z.string(), z.number())])
+          .optional(),
       })
       .optional(),
   })
   .optional();
+
+function cacheWritePrice(
+  write: number | Record<string, number> | undefined,
+): number | undefined {
+  if (write === undefined || typeof write === "number") {
+    return nonNegativeNumber(write);
+  }
+
+  const prices = Object.values(write);
+
+  return prices.length > 0 ? nonNegativeNumber(Math.min(...prices)) : undefined;
+}
 
 const apiModelSchema = z.object({
   id: z.string(),
@@ -123,7 +137,7 @@ export const opencodeZenProvider: ProviderDefinition = {
           input: nonNegativeNumber(text?.input?.price),
           output: nonNegativeNumber(text?.output?.price),
           cache_read: nonNegativeNumber(text?.input?.cache?.read),
-          cache_write: nonNegativeNumber(text?.input?.cache?.write),
+          cache_write: cacheWritePrice(text?.input?.cache?.write),
           input_audio: nonNegativeNumber(audio?.input?.price),
           output_audio: nonNegativeNumber(audio?.output?.price),
         }),

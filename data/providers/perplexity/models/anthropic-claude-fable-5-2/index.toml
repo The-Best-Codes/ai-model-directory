@@ -1,0 +1,7 @@
+id = "anthropic/claude-fable-5-2"
+
+[pricing]
+cache_read = 0.2
+cache_write = 10
+input = 8
+output = 40

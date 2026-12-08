@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-v4-pro-0813:thinking"
 name = "DeepSeek V4 Pro 0813 Thinking"
+open_weights = true
 release_date = "1786492800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.04
 input = 0.66
 output = 2.5

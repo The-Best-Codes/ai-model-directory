@@ -1,5 +1,6 @@
 id = "fibo-2"
 name = "FIBO 2"
+release_date = "1792413585"
 
 [features]
 attachment = true

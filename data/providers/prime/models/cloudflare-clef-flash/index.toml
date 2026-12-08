@@ -1,6 +1,5 @@
 id = "cloudflare/clef-flash"
 name = "Clef Flash"
-release_date = "1791414379"
 
 [features]
 attachment = true
@@ -16,5 +15,7 @@ context = 24576
 input = [ "image", "text" ]
 
 [pricing]
+cache_read = 0.0038
+cache_write = 0.038
 input = 0.038
 output = 0

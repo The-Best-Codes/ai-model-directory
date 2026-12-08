@@ -1,9 +1,10 @@
 id = "open-mistral-nemo-2407"
 name = "Open Mistral Nemo 2407"
+release_date = "1721347200"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00175
-input = 0.0175
-output = 0.04
+cache_read = 0.0057
+input = 0.00874
+output = 0.0114

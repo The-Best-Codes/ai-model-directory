@@ -12,13 +12,14 @@ import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
-  context_length: z.number().optional(),
-  max_output_tokens: z.number().optional(),
+  name: z.string().nullish(),
+  context_length: z.number().nullish(),
+  max_output_tokens: z.number().nullish(),
   pricing: z
     .object({
-      input: z.number().optional(),
-      output: z.number().optional(),
-      cache_read_input: z.number().optional(),
+      input: z.number().nullish(),
+      output: z.number().nullish(),
+      cache_read_input: z.number().nullish(),
       unit: z.string().optional(),
     })
     .optional(),
@@ -65,7 +66,7 @@ export const zenifraProvider: ProviderDefinition = {
 
       return compactObject({
         id: model.id,
-        name: model.id,
+        name: model.name ?? model.id,
         features: compactObject({
           attachment: hasAttachmentSource(input),
           reasoning: capabilities?.reasoning?.supported,

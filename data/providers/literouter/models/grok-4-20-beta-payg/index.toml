@@ -1,4 +1,10 @@
 id = "grok-4.20-beta:payg"
+name = "Grok 4.20 Beta (Pay As You Go)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.1146
+input = 0.7655
+output = 2.2963

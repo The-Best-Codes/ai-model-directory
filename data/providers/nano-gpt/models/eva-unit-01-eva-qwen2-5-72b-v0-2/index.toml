@@ -1,5 +1,6 @@
 id = "EVA-UNIT-01/EVA-Qwen2.5-72B-v0.2"
 name = "EVA-Qwen2.5-72B-v0.2"
+open_weights = true
 release_date = "1758758400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.3995
 input = 0.799
 output = 0.799

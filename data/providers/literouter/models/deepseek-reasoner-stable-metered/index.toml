@@ -1,4 +1,9 @@
 id = "deepseek-reasoner-stable:metered"
+name = "DeepSeek Reasoner Stable (Metered)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.4
+output = 1.7

@@ -1,5 +1,5 @@
 id = "zenifra/glm-5.2"
-name = "zenifra/glm-5.2"
+name = "GLM-5.2"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "mythomax-l2-13b"
 name = "Mythomax L2 13B"
+release_date = "1688256000"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.006
+cache_read = 0.04
 input = 0.04
 output = 0.055

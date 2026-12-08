@@ -1,0 +1,12 @@
+id = "indextts-2"
+name = "IndexTTS 2"
+release_date = "1757289600"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

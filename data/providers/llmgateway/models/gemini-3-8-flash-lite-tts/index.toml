@@ -11,6 +11,7 @@ tool_call = true
 
 [limit]
 context = 8192
+output = 8192
 
 [modalities]
 input = [ "text" ]
@@ -21,4 +22,5 @@ cache_read = 0
 cache_write = 0
 input = 1
 output = 12
+output_audio = 12
 reasoning = 0

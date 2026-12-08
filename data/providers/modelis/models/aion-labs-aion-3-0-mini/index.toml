@@ -1,5 +1,6 @@
 id = "aion-labs/aion-3.0-mini"
 name = "AionLabs: Aion-3.0-Mini"
+open_weights = false
 release_date = "1783443096"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 2.08659936643
-output = 4.17319873286
+input = 2.0848036729
+output = 4.16960734579

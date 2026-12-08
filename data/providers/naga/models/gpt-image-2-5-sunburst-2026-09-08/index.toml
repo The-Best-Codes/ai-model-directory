@@ -1,5 +1,6 @@
 id = "gpt-image-2.5-sunburst-2026-09-08"
 name = "GPT Image 2.5 Sunburst"
+release_date = "1788916368"
 
 [features]
 attachment = true

@@ -1,4 +1,9 @@
 id = "gemini-3-pro-preview-flatcost:full-context"
+name = "Gemini 3 Pro Preview Flat Cost (Full Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 2
+output = 12

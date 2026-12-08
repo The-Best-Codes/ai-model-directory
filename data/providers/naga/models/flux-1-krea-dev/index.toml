@@ -1,5 +1,6 @@
 id = "flux-1-krea-dev"
 name = "Flux 1 Krea Dev"
+release_date = "1753885469"
 
 [features]
 attachment = false

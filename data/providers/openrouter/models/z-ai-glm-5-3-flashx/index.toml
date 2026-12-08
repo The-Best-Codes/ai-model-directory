@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.3-flashx"
 name = "Z.ai: GLM 5.3 FlashX"
+open_weights = false
 release_date = "1789744020"
 
 [features]

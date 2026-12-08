@@ -1,5 +1,6 @@
 id = "minimax/minimax-01"
 name = "MiniMax 01"
+open_weights = false
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.0697
 input = 0.1394
 output = 1.122

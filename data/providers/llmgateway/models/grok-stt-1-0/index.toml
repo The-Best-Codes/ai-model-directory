@@ -11,6 +11,7 @@ tool_call = true
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0

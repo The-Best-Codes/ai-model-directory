@@ -1,5 +1,6 @@
 id = "mistralai/pixtral-large-2502"
 name = "Mistral: Pixtral Large 2502"
+open_weights = false
 release_date = "1795135865"
 
 [features]

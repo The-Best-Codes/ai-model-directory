@@ -1,5 +1,6 @@
 id = "z-ai/glm-5v-turbo"
 name = "GLM 5V Turbo"
+open_weights = true
 release_date = "1775001600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.24
 input = 1.2
 output = 4

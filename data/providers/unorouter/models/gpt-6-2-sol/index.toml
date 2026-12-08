@@ -1,5 +1,6 @@
 id = "gpt-6.2-sol"
 name = "OpenAI: GPT-6.2 Sol"
+open_weights = false
 release_date = "1794938371"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.002
-input = 0.04
-output = 0.2
+cache_read = 0.00228
+input = 0.0456
+output = 0.228

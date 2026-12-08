@@ -1,0 +1,10 @@
+id = "meshy-rigging-check"
+name = "Meshy Rigging Check"
+release_date = "1795564800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

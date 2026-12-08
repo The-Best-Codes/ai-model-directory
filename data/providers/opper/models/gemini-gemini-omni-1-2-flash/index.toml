@@ -1,0 +1,13 @@
+id = "gemini/gemini-omni-1.2-flash"
+name = "Gemini Omni 1.2 Flash"
+release_date = "1793836800"
+
+[features]
+attachment = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

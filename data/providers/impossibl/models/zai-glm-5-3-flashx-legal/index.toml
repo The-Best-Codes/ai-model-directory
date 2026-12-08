@@ -1,5 +1,10 @@
 id = "zai/glm-5.3-flashx-legal"
 name = "GLM-5.3-FlashX-Legal"
+release_date = "1793232000"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

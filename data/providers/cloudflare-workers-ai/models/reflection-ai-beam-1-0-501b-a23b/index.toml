@@ -4,6 +4,7 @@ name = "Beam 1.0 501B A23B"
 [features]
 reasoning = true
 temperature = true
+tool_call = true
 
 [limit]
 context = 262144

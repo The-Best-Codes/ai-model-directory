@@ -2,11 +2,17 @@ id = "meta-llama/llama-4-maverick"
 name = "Llama 4 Maverick"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 1048576
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.1989
+cache_write = 0.511875
 input = 0.4095
 output = 1.17

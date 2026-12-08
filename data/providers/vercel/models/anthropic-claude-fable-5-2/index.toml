@@ -5,6 +5,8 @@ release_date = "1794182400"
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = false
 tool_call = true
 
 [limit]

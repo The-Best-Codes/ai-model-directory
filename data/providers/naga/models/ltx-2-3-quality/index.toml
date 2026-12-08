@@ -1,0 +1,13 @@
+id = "ltx-2.3-quality"
+name = "LTX-2.3 Quality"
+release_date = "1772663308"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,11 +1,15 @@
 id = "qwen3-embedding-8b"
 name = "Qwen3 Embedding 8B"
+release_date = "1761680622"
 
 [features]
 attachment = false
 reasoning = false
 temperature = false
 tool_call = false
+
+[limit]
+context = 40960
 
 [modalities]
 input = [ "text" ]

@@ -1,4 +1,10 @@
 id = "claude-haiku-4.5-thinking-code:payg"
+name = "Claude Haiku 4.5 Thinking Code (Pay As You Go)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0695
+input = 0.2779
+output = 1.3895

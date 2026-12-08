@@ -3,12 +3,14 @@ name = "Gemini 3.5 Transcribe Live"
 release_date = "1787702400"
 
 [features]
-attachment = false
-reasoning = false
+attachment = true
+reasoning = true
+structured_output = false
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0001

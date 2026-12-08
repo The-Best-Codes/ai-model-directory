@@ -2,10 +2,14 @@ id = "sao10k/l3-lunaris-8b"
 name = "Parasail: Llama 3 8B Lunaris"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 8192
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.052

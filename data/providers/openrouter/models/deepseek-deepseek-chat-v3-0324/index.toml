@@ -1,6 +1,7 @@
 id = "deepseek/deepseek-chat-v3-0324"
 knowledge_cutoff = "1722384000"
 name = "DeepSeek: DeepSeek V3 0324"
+open_weights = true
 release_date = "1742824755"
 
 [features]

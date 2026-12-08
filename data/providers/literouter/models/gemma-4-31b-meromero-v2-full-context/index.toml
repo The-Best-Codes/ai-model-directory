@@ -1,4 +1,8 @@
 id = "gemma-4-31b-meromero-v2:full-context"
+name = "Gemma 4 31B Meromero V2 (Full Context)"
+
+[limit]
+context = 262000
 
 [modalities]
 output = [ "text" ]

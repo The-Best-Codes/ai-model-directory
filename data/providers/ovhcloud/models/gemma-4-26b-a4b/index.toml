@@ -2,9 +2,19 @@ id = "gemma-4-26b-a4b"
 name = "gemma-4-26b-a4b"
 release_date = "1794912820"
 
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 262144
 output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0

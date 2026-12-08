@@ -1,4 +1,5 @@
 id = "google/gemini-3.1-flash-lite-image"
+knowledge_cutoff = "1735689600"
 name = "google/gemini-3.1-flash-lite-image"
 release_date = "1782837225"
 
@@ -10,6 +11,8 @@ tool_call = false
 
 [limit]
 context = 65536
+input = 65536
+output = 65536
 
 [modalities]
 input = [ "image", "text" ]

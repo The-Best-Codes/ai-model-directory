@@ -211,22 +211,46 @@ export function parseDetails(
   });
 }
 
-async function fetchModelDetails(
-  id: string,
-): Promise<Omit<ModelRecord, "id"> | undefined> {
+const snapshotSuffixPattern = /-(?:\d{4}-\d{2}-\d{2}|\d{4})$/;
+
+async function fetchModelDocs(id: string): Promise<string | undefined> {
   try {
-    const html = await fetchText(
+    return await fetchText(
       `https://developers.openai.com/api/docs/models/${encodeURIComponent(id)}`,
       {
         init: { redirect: "follow" },
         label: "OpenAI model docs error",
       },
     );
-
-    return parseDetails(html);
   } catch {
     return undefined;
   }
+}
+
+async function fetchModelDetails(
+  id: string,
+): Promise<Omit<ModelRecord, "id"> | undefined> {
+  const html = await fetchModelDocs(id);
+
+  if (html) {
+    return parseDetails(html);
+  }
+
+  const baseId = id.replace(snapshotSuffixPattern, "");
+
+  if (baseId === id) {
+    return undefined;
+  }
+
+  const baseHtml = await fetchModelDocs(baseId);
+
+  if (!baseHtml?.includes(id)) {
+    return undefined;
+  }
+
+  const details = parseDetails(baseHtml);
+
+  return details ? { ...details, name: id } : undefined;
 }
 
 export const openaiProvider: ProviderDefinition = {

@@ -1,0 +1,13 @@
+id = "gen-4.5"
+name = "Gen-4.5"
+release_date = "1785339483"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

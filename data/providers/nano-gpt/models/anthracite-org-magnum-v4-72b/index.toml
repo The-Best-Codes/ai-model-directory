@@ -1,5 +1,6 @@
 id = "anthracite-org/magnum-v4-72b"
 name = "Magnum v4 72B"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 1.325
 input = 2.65
 output = 5.3

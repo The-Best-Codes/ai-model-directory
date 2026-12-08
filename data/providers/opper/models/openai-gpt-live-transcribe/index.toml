@@ -1,0 +1,9 @@
+id = "openai/gpt-live-transcribe"
+name = "GPT Live Transcribe"
+release_date = "1785196800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]

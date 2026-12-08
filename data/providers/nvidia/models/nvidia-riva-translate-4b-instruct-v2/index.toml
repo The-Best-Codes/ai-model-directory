@@ -1,2 +1,10 @@
 id = "nvidia/riva-translate-4b-instruct-v2"
-name = "nvidia/riva-translate-4b-instruct-v2"
+name = "Riva-Translate-4B-Instruct-v2"
+release_date = "1785110400"
+
+[features]
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

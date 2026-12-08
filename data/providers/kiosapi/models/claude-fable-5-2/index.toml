@@ -1,5 +1,6 @@
 id = "claude-fable-5-2"
 name = "Anthropic: Claude Fable 5.2"
+open_weights = false
 release_date = "1794253781"
 
 [features]
@@ -18,5 +19,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 3.75
-output = 3.75
+cache_read = 0.01
+cache_write = 0.5
+input = 0.4
+output = 2

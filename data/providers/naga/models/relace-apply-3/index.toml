@@ -1,0 +1,22 @@
+id = "relace-apply-3"
+name = "Relace Apply 3"
+release_date = "1758891572"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.425
+input = 0.425
+output = 0.625

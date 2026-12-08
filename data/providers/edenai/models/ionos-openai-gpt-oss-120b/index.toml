@@ -1,5 +1,7 @@
 id = "ionos/openai/gpt-oss-120b"
+knowledge_cutoff = "1719705600"
 name = "ionos/openai/gpt-oss-120b"
+open_weights = true
 release_date = "1786647205"
 
 [features]
@@ -16,5 +18,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.163410085235
-output = 0.70811036935
+input = 0.162974922505
+output = 0.70622466419

@@ -3,14 +3,21 @@ name = "gemini-3.5-flash-lite"
 release_date = "1786084682"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 1048576
+output = 65535
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.03
-input = 0.296
-output = 2.468
+cache_read = 0.0325684878
+cache_write = 0.08033560324
+input = 0.32134241296
+output = 2.67930092968

@@ -2,11 +2,17 @@ id = "z-ai/glm-5.3-flash-cybersecurity"
 name = "Aoru AI: GLM 5.3 Flash Cybersecurity"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1048576
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.08775
+cache_write = 0.219375
 input = 0.1755
 output = 0.585

@@ -1,5 +1,6 @@
 id = "openai/gpt-6.1-sol"
 name = "GPT-6.1 Sol"
+open_weights = false
 
 [features]
 attachment = true

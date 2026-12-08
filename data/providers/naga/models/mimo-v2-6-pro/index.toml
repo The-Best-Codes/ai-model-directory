@@ -1,5 +1,6 @@
 id = "mimo-v2.6-pro"
 name = "MiMo-V2.6-Pro"
+release_date = "1790021259"
 
 [features]
 attachment = true
@@ -17,5 +18,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.00162
-input = 0.184875
-output = 0.36975
+input = 0.1935
+output = 0.3915

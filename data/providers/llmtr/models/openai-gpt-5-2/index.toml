@@ -12,6 +12,7 @@ context = 128000
 
 [modalities]
 input = [ "audio", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.75

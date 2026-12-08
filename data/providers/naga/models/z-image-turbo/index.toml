@@ -1,5 +1,6 @@
 id = "z-image-turbo"
 name = "Z-Image Turbo"
+release_date = "1764167890"
 
 [features]
 attachment = true

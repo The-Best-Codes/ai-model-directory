@@ -43,6 +43,17 @@ export function parseModelDocs(
 ): Map<string, Omit<ModelRecord, "id">> {
   const result = new Map<string, Omit<ModelRecord, "id">>();
   for (const section of markdown.split(/^## /m)) {
+    if (/^Video models\b/.test(section)) {
+      for (const table of markdownTables(section)) {
+        const idIndex = (table[0] ?? []).indexOf("Model string for API");
+        if (idIndex < 0) continue;
+        for (const row of table.slice(1)) {
+          const id = row[idIndex];
+          if (id) result.set(id, { modalities: { output: ["video"] } });
+        }
+      }
+      continue;
+    }
     if (!/^(Chat|Vision) models\b/.test(section)) continue;
     for (const table of markdownTables(section)) {
       const headers = table[0] ?? [];

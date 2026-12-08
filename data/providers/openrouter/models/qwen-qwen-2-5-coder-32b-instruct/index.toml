@@ -1,6 +1,7 @@
 id = "qwen/qwen-2.5-coder-32b-instruct"
 knowledge_cutoff = "1719705600"
 name = "Qwen2.5 Coder 32B Instruct"
+open_weights = true
 release_date = "1731368400"
 
 [features]

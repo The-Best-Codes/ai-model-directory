@@ -2,11 +2,17 @@ id = "amazon/nova-lite-v1"
 name = "Amazon Nova Lite 1.0"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 300000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.0348075
+cache_write = 0.08701875
 input = 0.069615
 output = 0.27846

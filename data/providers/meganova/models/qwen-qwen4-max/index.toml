@@ -1,5 +1,6 @@
 id = "Qwen/Qwen4-Max"
 name = "Qwen4-Max"
+release_date = "1794861324"
 
 [features]
 attachment = true

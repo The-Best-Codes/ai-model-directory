@@ -1,5 +1,6 @@
 id = "muse-image-1.0"
 name = "Muse Image"
+release_date = "1787764532"
 
 [features]
 attachment = true

@@ -2,10 +2,14 @@ id = "tee/gpt-oss-120b"
 name = "Phala: GPT-OSS 120B TEE"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 131072
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.195

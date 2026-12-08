@@ -1,5 +1,6 @@
 id = "openrouter/pareto-code"
 name = "Pareto Code Router"
+open_weights = false
 release_date = "1776747900"
 
 [features]

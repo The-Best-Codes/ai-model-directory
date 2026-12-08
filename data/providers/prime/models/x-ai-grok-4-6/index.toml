@@ -1,5 +1,6 @@
 id = "x-ai/grok-4.6"
 name = "Grok 4.6"
+open_weights = false
 
 [features]
 attachment = true

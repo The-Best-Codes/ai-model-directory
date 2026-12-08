@@ -1,5 +1,6 @@
 id = "google/gemini-4-neon"
 name = "Gemini 4 Neon"
+open_weights = false
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "gemini-3-pro-image-preview"
 name = "Gemini 3 Pro Image Preview (Nano Banana Pro)"
+release_date = "1763653797"
 
 [features]
 attachment = true
@@ -12,11 +13,11 @@ tool_call = true
 context = 65536
 
 [modalities]
-input = [ "audio", "file", "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.05
+cache_read = 0.1
 input = 0.5
 input_audio = 1
-output = 3
+output = 6

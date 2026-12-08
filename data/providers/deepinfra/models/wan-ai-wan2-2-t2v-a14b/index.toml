@@ -1,6 +1,11 @@
 id = "Wan-AI/Wan2.2-T2V-A14B"
 name = "Wan-AI/Wan2.2-T2V-A14B"
+release_date = "1775247704"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

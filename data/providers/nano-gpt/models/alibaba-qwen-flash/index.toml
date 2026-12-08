@@ -1,5 +1,6 @@
 id = "alibaba/qwen-flash"
 name = "Qwen Flash"
+open_weights = false
 release_date = "1796601600"
 
 [features]
@@ -17,5 +18,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.01
+cache_write = 0.063
 input = 0.05
 output = 0.4

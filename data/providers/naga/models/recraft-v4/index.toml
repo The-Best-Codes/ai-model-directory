@@ -1,5 +1,6 @@
 id = "recraft-v4"
 name = "Recraft V4"
+release_date = "1778185437"
 
 [features]
 attachment = false

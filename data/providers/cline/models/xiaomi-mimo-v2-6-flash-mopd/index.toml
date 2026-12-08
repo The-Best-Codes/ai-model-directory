@@ -1,5 +1,6 @@
 id = "xiaomi/mimo-v2.6-flash-mopd"
 name = "Xiaomi: MiMo-V2.6-Flash-MOPD"
+open_weights = true
 release_date = "1795456634"
 
 [features]

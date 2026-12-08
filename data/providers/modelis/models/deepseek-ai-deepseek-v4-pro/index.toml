@@ -1,5 +1,6 @@
 id = "deepseek-ai/DeepSeek-V4-Pro"
 name = "DeepSeek: DeepSeek V4 Pro 0423"
+open_weights = true
 release_date = "1777000679"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.86514658844
-output = 3.89498548401
+input = 1.86354147356
+output = 3.89163352274

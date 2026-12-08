@@ -1,0 +1,17 @@
+id = "qwen/qwen3.6-27b:tee"
+name = "Chutes: Qwen3.6 27B (TEE)"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.03237
+input = 0.3237
+output = 3.159

@@ -1,4 +1,9 @@
 id = "ministral-3-14b-instruct"
+name = "Ministral 3 14B Instruct"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.2

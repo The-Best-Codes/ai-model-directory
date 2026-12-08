@@ -4,9 +4,12 @@ name = "Multilingual E5 Large"
 [features]
 attachment = false
 
+[limit]
+context = 512
+
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.03345
+input = 0.032538
 output = 0

@@ -17,6 +17,9 @@ const responseSchema = z.object({
       output_credit_per_1k: z.number().nonnegative(),
       cache_read_credit_per_1k: z.number().nonnegative().nullable(),
       supports_vision: z.boolean(),
+      supports_audio_input: z.boolean().nullish(),
+      supports_video_input: z.boolean().nullish(),
+      supports_pdf_input: z.boolean().nullish(),
       supports_image_generation: z.boolean(),
       supports_video_generation: z.boolean(),
       reasoning: z.boolean(),
@@ -43,9 +46,13 @@ export const nararouterProvider: ProviderDefinition = {
         ? undefined
         : new Decimal(value).mul(1000).div(response.usd_to_idr).toNumber();
     return response.data.map((model) => {
-      const input: ModelModality[] = model.supports_vision
-        ? ["text", "image"]
-        : ["text"];
+      const input: ModelModality[] = [
+        "text",
+        ...(model.supports_vision ? (["image"] as const) : []),
+        ...(model.supports_audio_input ? (["audio"] as const) : []),
+        ...(model.supports_video_input ? (["video"] as const) : []),
+        ...(model.supports_pdf_input ? (["file"] as const) : []),
+      ];
       const output: ModelModality[] = model.supports_video_generation
         ? ["video"]
         : model.supports_image_generation
@@ -55,7 +62,7 @@ export const nararouterProvider: ProviderDefinition = {
         id: model.alias,
         name: model.display_name,
         features: {
-          attachment: model.supports_vision,
+          attachment: input.length > 1,
           reasoning: model.reasoning,
         },
         limit: compactObject({

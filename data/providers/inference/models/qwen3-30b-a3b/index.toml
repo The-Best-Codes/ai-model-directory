@@ -3,6 +3,7 @@ name = "qwen3-30b-a3b"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 40960

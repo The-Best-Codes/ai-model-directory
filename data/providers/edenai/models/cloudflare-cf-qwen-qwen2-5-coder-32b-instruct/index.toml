@@ -1,5 +1,7 @@
 id = "cloudflare/@cf/qwen/qwen2.5-coder-32b-instruct"
+knowledge_cutoff = "1719705600"
 name = "cloudflare/@cf/qwen/qwen2.5-coder-32b-instruct"
+open_weights = true
 release_date = "1731368400"
 
 [features]
@@ -10,6 +12,7 @@ tool_call = false
 
 [limit]
 context = 32768
+input = 32768
 
 [modalities]
 input = [ "text" ]

@@ -1,5 +1,6 @@
 id = "gpt-oss-120b"
 name = "GPT OSS 120b"
+open_weights = true
 release_date = "1754438400"
 
 [features]

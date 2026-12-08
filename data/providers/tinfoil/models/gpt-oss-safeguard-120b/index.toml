@@ -2,5 +2,18 @@ id = "gpt-oss-safeguard-120b"
 name = "GPT-OSS Safeguard 120B"
 release_date = "1737676800"
 
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
 [limit]
 context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0.6

@@ -1,6 +1,10 @@
 id = "qwen/qwen3.7-flash"
 name = "Qwen3.7 Flash"
 
+[features]
+attachment = true
+reasoning = true
+
 [limit]
 context = 1000000
 

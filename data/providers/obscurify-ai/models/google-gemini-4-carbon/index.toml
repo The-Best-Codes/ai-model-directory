@@ -2,11 +2,17 @@ id = "google/gemini-4-carbon"
 name = "Google Vertex: Gemini 4 Carbon"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1048576
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.234
+cache_write = 5.85
 input = 4.68
 output = 23.4

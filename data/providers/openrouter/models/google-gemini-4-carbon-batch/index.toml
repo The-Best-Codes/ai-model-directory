@@ -1,5 +1,6 @@
 id = "google/gemini-4-carbon:batch"
 name = "Google: Gemini 4 Carbon (batch)"
+open_weights = false
 release_date = "1794326871"
 
 [features]

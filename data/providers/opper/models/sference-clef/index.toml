@@ -9,7 +9,7 @@ attachment = true
 context = 16384
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.24

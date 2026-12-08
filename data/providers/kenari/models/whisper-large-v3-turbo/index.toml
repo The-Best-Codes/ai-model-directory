@@ -1,5 +1,5 @@
 id = "whisper-large-v3-turbo"
-name = "whisper-large-v3-turbo"
+name = "Whisper Large V3 Turbo"
 
 [features]
 attachment = true

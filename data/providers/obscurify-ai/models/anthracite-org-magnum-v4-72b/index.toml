@@ -2,11 +2,17 @@ id = "anthracite-org/magnum-v4-72b"
 name = "Magnum v4 72B"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 16384
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 1.55025
+cache_write = 3.875625
 input = 3.1005
 output = 6.201

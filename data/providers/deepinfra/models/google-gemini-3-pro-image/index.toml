@@ -1,6 +1,11 @@
 id = "google/gemini-3-pro-image"
 name = "google/gemini-3-pro-image"
+release_date = "1778645906"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,5 +1,7 @@
 id = "ovhcloud/Qwen2.5-VL-72B-Instruct"
+knowledge_cutoff = "1719705600"
 name = "ovhcloud/Qwen2.5-VL-72B-Instruct"
+open_weights = true
 release_date = "1769507058"
 
 [features]
@@ -10,6 +12,8 @@ tool_call = false
 
 [limit]
 context = 32768
+input = 32000
+output = 32768
 
 [modalities]
 input = [ "image", "text" ]

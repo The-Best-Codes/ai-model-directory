@@ -1,6 +1,7 @@
 id = "gpt-5"
 knowledge_cutoff = "1727654400"
 name = "OpenAI: GPT-5"
+open_weights = false
 release_date = "1754587413"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15525292905
-input = 1.5525292905
-output = 12.420234324
+cache_read = 0.1551193209
+input = 1.551193209
+output = 12.409545672

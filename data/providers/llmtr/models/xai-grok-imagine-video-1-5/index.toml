@@ -7,3 +7,4 @@ attachment = true
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "video" ]

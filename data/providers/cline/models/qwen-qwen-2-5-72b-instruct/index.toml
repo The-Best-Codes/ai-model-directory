@@ -1,5 +1,6 @@
 id = "qwen/qwen-2.5-72b-instruct"
 name = "Qwen2.5 72B Instruct"
+open_weights = true
 release_date = "1726704000"
 
 [features]

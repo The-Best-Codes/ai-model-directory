@@ -1,0 +1,12 @@
+id = "jina-reranker-v3"
+name = "Jina Reranker v3"
+release_date = "1759276800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.025

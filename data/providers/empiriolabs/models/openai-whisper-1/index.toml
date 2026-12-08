@@ -4,6 +4,7 @@ release_date = "1663718400"
 
 [features]
 attachment = true
+temperature = true
 
 [modalities]
 input = [ "audio" ]

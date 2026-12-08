@@ -1,5 +1,6 @@
 id = "XiaomiMiMo/MiMo-V2.5"
 name = "MiMo-V2.5"
+release_date = "1777050508"
 
 [features]
 attachment = true

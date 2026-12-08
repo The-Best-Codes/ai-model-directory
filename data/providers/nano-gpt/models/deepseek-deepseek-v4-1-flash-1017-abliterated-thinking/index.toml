@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-v4.1-flash-1017-abliterated:thinking"
 name = "DeepSeek V4.1 Flash 1017 Abliterated Thinking"
+open_weights = false
 release_date = "1794787200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.0075
 input = 0.375
 output = 1.5

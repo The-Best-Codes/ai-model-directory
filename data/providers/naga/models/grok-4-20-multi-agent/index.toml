@@ -1,0 +1,22 @@
+id = "grok-4.20-multi-agent"
+name = "Grok 4.20 Multi-Agent"
+release_date = "1774979158"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 2000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 0.625
+output = 1.25

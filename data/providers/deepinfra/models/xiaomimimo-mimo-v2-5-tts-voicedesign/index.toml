@@ -1,6 +1,11 @@
 id = "XiaomiMiMo/MiMo-V2.5-tts-voicedesign"
 name = "XiaomiMiMo/MiMo-V2.5-tts-voicedesign"
+release_date = "1778158371"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

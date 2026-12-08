@@ -1,0 +1,12 @@
+id = "vibevoice-1.5b"
+name = "VibeVoice 1.5B"
+release_date = "1756080000"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

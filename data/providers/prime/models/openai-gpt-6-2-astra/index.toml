@@ -1,5 +1,6 @@
 id = "openai/gpt-6.2-astra"
 name = "GPT-6.2 Astra"
+open_weights = false
 
 [features]
 attachment = true

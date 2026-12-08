@@ -1,5 +1,6 @@
 id = "granite-4.2-8b"
 name = "Granite 4.2 8B"
+release_date = "1788206780"
 
 [features]
 attachment = false

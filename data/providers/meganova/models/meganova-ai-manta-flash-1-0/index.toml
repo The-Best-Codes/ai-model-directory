@@ -1,5 +1,6 @@
 id = "meganova-ai/manta-flash-1.0"
 name = "Manta-Flash-1.0"
+release_date = "1762544265"
 
 [features]
 attachment = false

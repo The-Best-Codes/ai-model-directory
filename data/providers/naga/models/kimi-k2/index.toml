@@ -1,5 +1,6 @@
 id = "kimi-k2"
 name = "Kimi K2"
+release_date = "1752263252"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.106875
-input = 0.285
-output = 1.15
+cache_read = 0.3
+input = 0.3
+output = 1.25

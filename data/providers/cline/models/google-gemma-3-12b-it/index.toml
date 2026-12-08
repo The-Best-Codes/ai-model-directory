@@ -1,5 +1,6 @@
 id = "google/gemma-3-12b-it"
 name = "Google: Gemma 3 12B"
+open_weights = true
 release_date = "1741902625"
 
 [features]

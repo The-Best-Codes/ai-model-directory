@@ -1,0 +1,15 @@
+id = "remm-slerp-l2-13b"
+name = "ReMM SLERP 13B"
+release_date = "1689984000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 0.15
+output = 0.25

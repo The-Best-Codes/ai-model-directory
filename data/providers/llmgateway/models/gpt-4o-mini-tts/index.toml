@@ -21,4 +21,5 @@ cache_read = 0
 cache_write = 0
 input = 0.6
 output = 12
+output_audio = 12
 reasoning = 0

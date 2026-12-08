@@ -1,5 +1,6 @@
 id = "claude-opus-4.1-20250805"
 name = "Claude Opus 4.1"
+release_date = "1754411591"
 
 [features]
 attachment = true
@@ -17,5 +18,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.75
+cache_write = 9.375
 input = 7.5
 output = 37.5

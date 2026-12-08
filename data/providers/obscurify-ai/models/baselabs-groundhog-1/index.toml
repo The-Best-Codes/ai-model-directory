@@ -2,11 +2,17 @@ id = "baselabs/groundhog-1"
 name = "BaseTen: Groundhog-1"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 16384
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.04095
+cache_write = 0.0511875
 input = 0.04095
 output = 0

@@ -13,8 +13,11 @@ import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
+  name: z.string().nullish(),
   endpoints: z.array(z.string()).optional(),
   context_length: z.number().nullish().optional(),
+  max_input_tokens: z.number().nullish(),
+  max_output_tokens: z.number().nullish(),
   modalities: z
     .object({
       input: z.array(z.string()).optional(),
@@ -86,7 +89,7 @@ export const kenariProvider: ProviderDefinition = {
 
       return compactObject({
         id: model.id,
-        name: model.id,
+        name: model.name ?? model.id,
         features: compactObject({
           attachment: hasAttachmentSupport(input),
           reasoning: model.reasoning ?? undefined,
@@ -111,6 +114,8 @@ export const kenariProvider: ProviderDefinition = {
             : undefined,
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
+          input: integerGreaterThanZero(model.max_input_tokens),
+          output: integerGreaterThanZero(model.max_output_tokens),
         }),
         modalities: compactObject({ input, output }),
       });

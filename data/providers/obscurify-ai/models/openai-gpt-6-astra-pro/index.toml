@@ -2,11 +2,17 @@ id = "openai/gpt-6-astra-pro"
 name = "GPT 6 Astra Pro"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1050000
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 1.17
+cache_write = 14.625
 input = 11.7
 output = 58.5

@@ -1,0 +1,9 @@
+id = "kling:sg/kling-tts"
+name = "Kling TTS"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

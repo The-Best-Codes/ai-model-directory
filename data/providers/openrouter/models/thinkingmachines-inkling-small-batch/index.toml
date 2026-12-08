@@ -1,5 +1,6 @@
 id = "thinkingmachines/inkling-small:batch"
 name = "Thinking Machines: Inkling Small (batch)"
+open_weights = true
 release_date = "1785443117"
 
 [features]

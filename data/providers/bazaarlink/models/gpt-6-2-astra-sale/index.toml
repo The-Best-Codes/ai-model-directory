@@ -1,0 +1,17 @@
+id = "gpt-6.2-astra-sale"
+name = "GPT-6.2 Astra Sale"
+
+[features]
+attachment = false
+
+[limit]
+context = 272000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.104
+input = 1.04
+output = 5.2

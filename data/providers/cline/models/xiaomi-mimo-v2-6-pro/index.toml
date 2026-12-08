@@ -1,5 +1,6 @@
 id = "xiaomi/mimo-v2.6-pro"
 name = "Xiaomi: MiMo-V2.6-Pro"
+open_weights = true
 release_date = "1790021259"
 
 [features]

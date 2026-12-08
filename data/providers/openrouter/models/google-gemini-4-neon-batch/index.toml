@@ -1,5 +1,6 @@
 id = "google/gemini-4-neon:batch"
 name = "Google: Gemini 4 Neon (batch)"
+open_weights = false
 release_date = "1795006977"
 
 [features]

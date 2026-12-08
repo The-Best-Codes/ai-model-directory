@@ -1,0 +1,9 @@
+id = "kling:sg/kling-image-o1"
+name = "Kling Image O1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

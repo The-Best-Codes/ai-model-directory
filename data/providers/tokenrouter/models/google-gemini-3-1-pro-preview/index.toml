@@ -14,4 +14,3 @@ cache_write = 0.375
 input = 2
 input_audio = 4
 output = 12
-output_audio = 2

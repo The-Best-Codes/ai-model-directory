@@ -1,5 +1,6 @@
 id = "google/lyria-3-clip-preview"
 name = "Google: Lyria 3 Clip Preview"
+open_weights = false
 release_date = "1774907255"
 
 [features]

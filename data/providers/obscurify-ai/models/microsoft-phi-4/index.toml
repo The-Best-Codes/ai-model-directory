@@ -2,10 +2,14 @@ id = "microsoft/phi-4"
 name = "DeepInfra: Phi 4"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 16384
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.091

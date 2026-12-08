@@ -7,7 +7,7 @@ import {
   pricePerMillion,
   timestampFromUnixSeconds,
 } from "../lib/model.ts";
-import type { ModelModality } from "../schema.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
@@ -16,7 +16,10 @@ const apiModelSchema = z.object({
   created: z.number(),
   context_window: z.number().nullish(),
   max_tokens: z.number().nullish(),
-  supports_images_input: z.boolean().nullish(),
+  supports_reasoning: z.boolean().nullish(),
+  supports_tools: z.boolean().nullish(),
+  input_modalities: z.array(z.string()).nullish(),
+  output_modalities: z.array(z.string()).nullish(),
   supports_prompt_cache: z.boolean().nullish(),
   input_token_price: z.number().nullish(),
   output_token_price: z.number().nullish(),
@@ -48,10 +51,7 @@ export const ioNetProvider: ProviderDefinition = {
 
     return response.data.map((model) => {
       const supportsCache = model.supports_prompt_cache === true;
-      const supportsImages = model.supports_images_input === true;
-      const input: ModelModality[] = supportsImages
-        ? ["text", "image"]
-        : ["text"];
+      const input = filterModalities(model.input_modalities);
 
       return compactObject({
         id: model.id,
@@ -61,7 +61,9 @@ export const ioNetProvider: ProviderDefinition = {
             ? timestampFromUnixSeconds(model.created)
             : undefined,
         features: compactObject({
-          attachment: supportsImages,
+          attachment: hasAttachmentSupport(input),
+          reasoning: model.supports_reasoning ?? undefined,
+          tool_call: model.supports_tools ?? undefined,
         }),
         pricing: compactObject({
           input: pricePerMillion(model.input_token_price),
@@ -79,6 +81,7 @@ export const ioNetProvider: ProviderDefinition = {
         }),
         modalities: compactObject({
           input,
+          output: filterModalities(model.output_modalities),
         }),
       });
     });

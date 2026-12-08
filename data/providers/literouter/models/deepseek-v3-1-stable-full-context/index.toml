@@ -1,4 +1,22 @@
 id = "deepseek-v3.1-stable:full-context"
+knowledge_cutoff = "1748736000"
+name = "DeepSeek V3.1 Stable (Full Context)"
+release_date = "1755734400"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 131100
+output = 163840
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.5
+output = 1.5

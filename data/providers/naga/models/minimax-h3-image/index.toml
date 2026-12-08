@@ -1,0 +1,13 @@
+id = "minimax-h3-image"
+name = "MiniMax H3 Image"
+release_date = "1794340143"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

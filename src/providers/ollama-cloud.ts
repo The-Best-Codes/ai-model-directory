@@ -62,8 +62,8 @@ async function fetchModelDetails(
 function findContextLength(
   modelInfo: Record<string, unknown>,
 ): number | undefined {
-  for (const value of Object.values(modelInfo)) {
-    if (typeof value === "number" && value > 0 && value <= 1_000_000_000) {
+  for (const [key, value] of Object.entries(modelInfo)) {
+    if (key.endsWith(".context_length") && typeof value === "number") {
       return value;
     }
   }

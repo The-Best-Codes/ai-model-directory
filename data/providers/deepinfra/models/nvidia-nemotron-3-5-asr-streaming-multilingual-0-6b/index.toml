@@ -1,6 +1,11 @@
 id = "nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b"
 name = "nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b"
+release_date = "1780488431"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

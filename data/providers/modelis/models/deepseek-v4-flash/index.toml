@@ -1,5 +1,6 @@
 id = "deepseek-v4-flash"
 name = "DeepSeek: DeepSeek V4 Flash 0423"
+open_weights = true
 release_date = "1777000666"
 
 [features]
@@ -18,6 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0238468499021
-input = 0.37260702972
-output = 1.49042811888
+cache_read = 0.0238263276902
+input = 0.37228637016
+output = 1.48914548064

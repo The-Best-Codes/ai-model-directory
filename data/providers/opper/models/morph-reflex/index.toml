@@ -1,0 +1,17 @@
+id = "morph/reflex"
+name = "reflex"
+release_date = "1792800000"
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.002
+input = 0.042
+output = 0

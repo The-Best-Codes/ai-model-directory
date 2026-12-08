@@ -2,10 +2,14 @@ id = "nimbz/gemma-4-giftige-blume-31b-v2"
 name = "Featherless: Gemma 4 Giftige Blume 31B v2"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 32768
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.624

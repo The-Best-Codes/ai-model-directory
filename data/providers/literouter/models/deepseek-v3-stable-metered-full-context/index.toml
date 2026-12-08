@@ -1,4 +1,9 @@
 id = "deepseek-v3-stable:metered:full-context"
+name = "DeepSeek V3 Stable (Metered, Full Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.27
+output = 1.12

@@ -1,5 +1,7 @@
 id = "amazon/qwen.qwen3-32b-v1:0"
+knowledge_cutoff = "1743379200"
 name = "amazon/qwen.qwen3-32b-v1:0"
+open_weights = true
 release_date = "1767692616"
 
 [features]
@@ -10,11 +12,13 @@ tool_call = true
 
 [limit]
 context = 32768
+input = 32768
+output = 8192
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.15
-output = 0.6
+input = 0.18
+output = 0.7

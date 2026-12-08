@@ -1,5 +1,6 @@
 id = "sakana/sakana-namazu"
 name = "Sakana: Sakana Namazu"
+open_weights = false
 release_date = "1786410129"
 
 [features]

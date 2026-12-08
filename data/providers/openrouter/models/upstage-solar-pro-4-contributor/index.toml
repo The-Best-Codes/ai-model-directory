@@ -1,5 +1,6 @@
 id = "upstage/solar-pro-4-contributor"
 name = "Upstage: Solar Pro 4 Contributor"
+open_weights = false
 release_date = "1795562304"
 
 [features]

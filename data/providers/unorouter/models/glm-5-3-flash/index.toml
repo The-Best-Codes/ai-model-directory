@@ -1,5 +1,6 @@
 id = "glm-5.3-flash"
 name = "Z.ai: GLM 5.3 Flash"
+open_weights = true
 release_date = "1787752741"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.003096
+cache_read = 0.00294894
 input = 0.01548
 output = 0.051599484

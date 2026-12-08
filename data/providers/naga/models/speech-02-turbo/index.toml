@@ -1,5 +1,6 @@
 id = "speech-02-turbo"
 name = "MiniMax Speech 02 Turbo"
+release_date = "1746548417"
 
 [features]
 attachment = false

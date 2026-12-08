@@ -1,4 +1,24 @@
 id = "claude-opus-4.8-stable:payg"
+knowledge_cutoff = "1769817600"
+name = "Claude Opus 4.8 Stable (Pay As You Go)"
+release_date = "1779840000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.3252
+input = 5.7288
+output = 28.644

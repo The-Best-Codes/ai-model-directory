@@ -1,0 +1,13 @@
+id = "kandinsky-6-pro"
+name = "Kandinsky 6.0 Pro"
+release_date = "1791204276"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

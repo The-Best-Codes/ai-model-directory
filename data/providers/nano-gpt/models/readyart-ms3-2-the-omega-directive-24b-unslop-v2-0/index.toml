@@ -1,5 +1,6 @@
 id = "ReadyArt/MS3.2-The-Omega-Directive-24B-Unslop-v2.0"
 name = "Omega Directive 24B Unslop v2.0"
+open_weights = true
 release_date = "1765152000"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.25
 input = 0.5
 output = 0.5

@@ -1,5 +1,6 @@
 id = "nemotron-3-nano-omni-30b-a3b-reasoning:free"
 name = "NVIDIA: Nemotron 3 Nano Omni (free)"
+open_weights = true
 release_date = "1777393095"
 
 [features]

@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3.5-397B-A17B"
 name = "Qwen: Qwen3.5 397B A17B"
+open_weights = true
 release_date = "1771223018"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.484389138636
-output = 2.90633483182
+input = 0.483972281208
+output = 2.90383368725

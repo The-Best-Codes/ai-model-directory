@@ -2,11 +2,17 @@ id = "surogate/rune-26b-a4b"
 name = "Fireworks: Rune 26B-A4B"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.00936
+cache_write = 0.061425
 input = 0.04914
 output = 0

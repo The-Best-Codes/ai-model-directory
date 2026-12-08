@@ -8,6 +8,10 @@ reasoning = false
 structured_output = false
 tool_call = false
 
+[limit]
+input = 131072
+output = 32768
+
 [modalities]
 input = [ "text" ]
 output = [ "text" ]

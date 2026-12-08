@@ -1,0 +1,19 @@
+id = "gpt-live-1"
+knowledge_cutoff = "1753920000"
+last_updated = "1788998400"
+name = "GPT-Live 1"
+open_weights = false
+release_date = "1788998400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input_audio = 0.05

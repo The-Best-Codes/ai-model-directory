@@ -1,5 +1,6 @@
 id = "nova-micro-v1"
 name = "Nova Micro v1"
+release_date = "1733437237"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.004375
+cache_read = 0.0175
 input = 0.0175
 output = 0.07

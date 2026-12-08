@@ -1,0 +1,7 @@
+id = "opper/timestral-209m"
+name = "Timestral 209M"
+release_date = "1792022400"
+
+[pricing]
+input = 0.05
+output = 0.5

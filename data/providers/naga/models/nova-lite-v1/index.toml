@@ -1,5 +1,6 @@
 id = "nova-lite-v1"
 name = "Nova Lite v1"
+release_date = "1733437363"
 
 [features]
 attachment = true
@@ -16,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0075
+cache_read = 0.03
 input = 0.03
 output = 0.12

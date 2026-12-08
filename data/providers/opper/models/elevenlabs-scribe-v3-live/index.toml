@@ -1,0 +1,9 @@
+id = "elevenlabs/scribe_v3_live"
+name = "Scribe v3 Live"
+release_date = "1794182400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]

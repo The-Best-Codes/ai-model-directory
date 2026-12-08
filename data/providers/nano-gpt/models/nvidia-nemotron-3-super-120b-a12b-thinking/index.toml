@@ -1,5 +1,6 @@
 id = "nvidia/nemotron-3-super-120b-a12b:thinking"
 name = "Nvidia Nemotron 3 Super 120B Thinking"
+open_weights = true
 release_date = "1772323200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.025
 input = 0.05
 output = 0.25

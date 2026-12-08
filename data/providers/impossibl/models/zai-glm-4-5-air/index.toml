@@ -1,5 +1,10 @@
 id = "zai/glm-4.5-air"
 name = "GLM-4.5 Air"
+release_date = "1753660800"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 128000

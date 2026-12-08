@@ -1,5 +1,6 @@
 id = "liquid/lfm-3-1.7b"
 name = "LiquidAI: LFM3-1.7B"
+open_weights = true
 release_date = "1794009477"
 
 [features]

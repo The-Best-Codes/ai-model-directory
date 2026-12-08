@@ -20,4 +20,3 @@ output = [ "text" ]
 [pricing]
 input = 0.12
 output = 0.5
-reasoning = 0

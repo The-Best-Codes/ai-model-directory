@@ -1,0 +1,13 @@
+id = "qwen/qwen3-asr-1.7b"
+name = "Qwen3-ASR-1.7B"
+open_weights = true
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

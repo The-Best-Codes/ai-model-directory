@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-k2.6"
 name = "Kimi K2.6"
+open_weights = true
 
 [features]
 attachment = true

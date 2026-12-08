@@ -1,5 +1,6 @@
 id = "arkanecloud/zai-org/GLM-5.3"
 name = "arkanecloud/zai-org/GLM-5.3"
+open_weights = true
 release_date = "1792768060"
 
 [features]
@@ -9,7 +10,8 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 1000000
+context = 1048576
+output = 128000
 
 [modalities]
 input = [ "text" ]

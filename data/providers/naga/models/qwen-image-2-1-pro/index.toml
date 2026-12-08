@@ -1,5 +1,6 @@
 id = "qwen-image-2.1-pro"
 name = "Qwen-Image 2.1 Pro"
+release_date = "1792194075"
 
 [features]
 attachment = true

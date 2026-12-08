@@ -3,14 +3,20 @@ name = "gpt-4.1"
 release_date = "1744630682"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = false
 tool_call = true
 
 [limit]
 context = 1047576
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.511
-input = 2.042
-output = 8.166
+cache_read = 0.55474990886
+input = 2.21682840292
+output = 8.86514237916

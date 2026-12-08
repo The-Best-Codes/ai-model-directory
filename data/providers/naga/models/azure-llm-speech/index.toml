@@ -1,0 +1,12 @@
+id = "azure-llm-speech"
+name = "Azure LLM Speech"
+release_date = "1796172954"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

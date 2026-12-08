@@ -2,15 +2,11 @@ id = "bytedance-seed/seedream-5.0-pro"
 name = "bytedance-seed/seedream-5.0-pro"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "image" ]
+input = [ "text" ]
 output = [ "image" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
-input_audio = 0
 output = 0.18
-output_audio = 0

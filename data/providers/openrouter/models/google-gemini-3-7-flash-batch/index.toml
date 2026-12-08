@@ -1,5 +1,6 @@
 id = "google/gemini-3.7-flash:batch"
 name = "Google: Gemini 3.7 Flash (batch)"
+open_weights = false
 release_date = "1786640581"
 
 [features]

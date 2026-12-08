@@ -2,11 +2,17 @@ id = "qwen/qwen3.8-27b-fable"
 name = "Qwen 3.8 27B Fable"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1048576
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.14625
+cache_write = 0.365625
 input = 0.2925
 output = 1.755

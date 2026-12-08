@@ -1,5 +1,6 @@
 id = "krea-2-medium"
 name = "Krea 2 Medium"
+release_date = "1784574928"
 
 [features]
 attachment = false

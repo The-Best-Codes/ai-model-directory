@@ -1,4 +1,10 @@
 id = "ministral-3-14b-instruct:payg"
+name = "Ministral 3 14B Instruct (Pay As You Go)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0061
+input = 0.0507
+output = 0.0507

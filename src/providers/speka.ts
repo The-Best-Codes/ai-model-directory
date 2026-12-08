@@ -51,7 +51,7 @@ export const spekaProvider: ProviderDefinition = {
     progress?.tick(`speka.me/models (${details.size})`, true);
     return response.data.map((model) => {
       const detail = details.get(model.id)!;
-      const image = model.endpoint === "image";
+      const image = ["image", "images"].includes(model.endpoint);
       const chat = model.endpoint === "chat";
       const input = filterModalities(
         detail.capability === "vision" ? ["text", "image"] : ["text"],

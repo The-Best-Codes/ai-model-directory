@@ -1,4 +1,9 @@
 id = "gemini-3-pro-preview-thinking:metered"
+name = "Gemini 3 Pro Preview Thinking (Metered)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 2
+output = 12

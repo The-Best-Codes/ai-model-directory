@@ -1,0 +1,9 @@
+id = "heygen/heygen-voice-1"
+name = "HeyGen Voice 1"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

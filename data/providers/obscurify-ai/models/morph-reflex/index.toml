@@ -2,11 +2,16 @@ id = "morph/reflex"
 name = "Morph: Reflex"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 65536
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0026
 input = 0.0546
 output = 0

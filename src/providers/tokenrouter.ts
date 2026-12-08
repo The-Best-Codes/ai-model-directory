@@ -33,9 +33,14 @@ const imageModality: ModelModality[] = ["image"];
 
 function priceFromRatio(
   ratio: number | undefined,
-  multiplier: number | undefined = 1,
+  multiplier: number | undefined,
 ): number | undefined {
-  if (ratio === undefined || ratio < 0 || multiplier < 0) {
+  if (
+    ratio === undefined ||
+    multiplier === undefined ||
+    ratio < 0 ||
+    multiplier < 0
+  ) {
     return undefined;
   }
 
@@ -66,7 +71,12 @@ export const tokenrouterProvider: ProviderDefinition = {
         ?.split(",")
         .map((tag) => tag.trim())
         .filter((tag) => tag.length > 0);
-      const input = filterModalities(tags) ?? textModality;
+      const generates = model.supported_endpoint_types?.some((endpoint) =>
+        endpoint.endsWith("-generation"),
+      );
+      const input = generates
+        ? textModality
+        : (filterModalities(tags) ?? textModality);
       const output = model.supported_endpoint_types?.some((endpoint) =>
         endpoint.includes("image"),
       )
@@ -82,12 +92,12 @@ export const tokenrouterProvider: ProviderDefinition = {
         pricing: compactObject({
           input:
             model.quota_type === 0
-              ? priceFromRatio(model.model_ratio)
+              ? priceFromRatio(model.model_ratio, 1)
               : undefined,
           output:
             model.quota_type === 0
               ? priceFromRatio(model.model_ratio, model.completion_ratio)
-              : priceFromRatio(model.model_price),
+              : priceFromRatio(model.model_price, 1),
           cache_read: priceFromRatio(model.model_ratio, model.cache_ratio),
           cache_write: priceFromRatio(
             model.model_ratio,

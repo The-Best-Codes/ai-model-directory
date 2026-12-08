@@ -1,5 +1,6 @@
 id = "aion-labs/aion-2.0"
 name = "AionLabs: Aion-2.0"
+open_weights = false
 release_date = "1771804800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2
 input = 0.8
 output = 1.6

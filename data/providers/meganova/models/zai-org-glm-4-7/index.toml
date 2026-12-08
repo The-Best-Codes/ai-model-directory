@@ -1,5 +1,6 @@
 id = "zai-org/GLM-4.7"
 name = "GLM-4.7"
+release_date = "1770695854"
 
 [features]
 attachment = false

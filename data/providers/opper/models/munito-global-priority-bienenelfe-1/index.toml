@@ -1,0 +1,23 @@
+id = "munito:global:priority/bienenelfe-1"
+name = "Bienenelfe 1"
+release_date = "1790985600"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.14
+input = 0.23
+output = 0.89

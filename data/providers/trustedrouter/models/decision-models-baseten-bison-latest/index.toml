@@ -1,0 +1,16 @@
+id = "decision-models/baseten-bison-latest"
+name = "bison-1"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 135168
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0

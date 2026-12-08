@@ -1,0 +1,21 @@
+id = "z-ai/glm-4-32b-base-0414"
+name = "zai-org/GLM-4-32B-Base-0414"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.1183
+output = 2.743

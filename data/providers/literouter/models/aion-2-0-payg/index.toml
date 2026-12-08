@@ -1,4 +1,23 @@
 id = "aion-2.0:payg"
+name = "Aion 2.0 (Pay As You Go)"
+release_date = "1771891200"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.2285
+input = 0.907
+output = 1.8139

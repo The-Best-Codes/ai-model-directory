@@ -1,5 +1,6 @@
 id = "mistralai/mistral-large-2512"
 name = "Mistral Large 3 2512"
+open_weights = true
 
 [features]
 attachment = true

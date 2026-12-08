@@ -2,5 +2,12 @@ id = "microsoft/mai-voice-2-flash"
 name = "MAI-Voice-2-Flash"
 release_date = "1784764800"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
 [pricing]
 input = 15

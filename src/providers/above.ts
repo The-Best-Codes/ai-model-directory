@@ -2,12 +2,16 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { integerGreaterThanZero } from "../lib/model.ts";
+import {
+  integerGreaterThanZero,
+  timestampFromUnixSeconds,
+} from "../lib/model.ts";
 import type { ModelModality } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
+  created: z.number().nullish(),
   context_length: z.number().optional(),
   max_output_tokens: z.number().optional(),
   max_completion_tokens: z.number().optional(),
@@ -48,6 +52,7 @@ export const aboveProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.id,
+        release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
           attachment: vision,
           reasoning: model.capabilities?.supports_reasoning,

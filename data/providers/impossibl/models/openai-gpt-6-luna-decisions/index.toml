@@ -1,5 +1,10 @@
 id = "openai/gpt-6-luna-decisions"
 name = "GPT-6 Luna Decisions"
+release_date = "1791244800"
+
+[features]
+attachment = true
+tool_call = false
 
 [limit]
 context = 1050000

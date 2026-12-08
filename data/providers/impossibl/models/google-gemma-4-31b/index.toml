@@ -1,5 +1,9 @@
 id = "google/gemma-4-31b"
 name = "Gemma 4 31B"
+release_date = "1775088000"
+
+[features]
+attachment = true
 
 [limit]
 context = 128000

@@ -2,9 +2,19 @@ id = "Olala-v1.0-mini-7A1B"
 name = "Olala-v1.0-mini-7A1B"
 release_date = "1795030228"
 
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 32768
 output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0

@@ -32,6 +32,8 @@ const responseSchema = z.object({
       pricing: z.object({
         prompt: z.union([z.string(), z.number()]).nullish(),
         completion: z.union([z.string(), z.number()]).nullish(),
+        input_cache_read: z.union([z.string(), z.number()]).nullish(),
+        input_cache_write: z.union([z.string(), z.number()]).nullish(),
       }),
     }),
   ),
@@ -74,6 +76,8 @@ export const bazaarlinkProvider: ProviderDefinition = {
           : compactObject({
               input: pricePerMillion(model.pricing.prompt),
               output: pricePerMillion(model.pricing.completion),
+              cache_read: pricePerMillion(model.pricing.input_cache_read),
+              cache_write: pricePerMillion(model.pricing.input_cache_write),
             }),
       });
     });

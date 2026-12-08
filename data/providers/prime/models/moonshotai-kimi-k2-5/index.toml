@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-k2.5"
 name = "Kimi K2.5"
+open_weights = true
 
 [features]
 attachment = true
@@ -10,7 +11,7 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 131072
+output = 235929
 
 [modalities]
 input = [ "image", "text" ]

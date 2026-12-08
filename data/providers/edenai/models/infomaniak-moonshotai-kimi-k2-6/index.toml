@@ -1,5 +1,6 @@
 id = "infomaniak/moonshotai/Kimi-K2.6"
 name = "infomaniak/moonshotai/Kimi-K2.6"
+open_weights = true
 release_date = "1792029544"
 
 [features]
@@ -16,5 +17,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.653640340939
-output = 3.26820170469
+input = 0.651899690022
+output = 3.25949845011

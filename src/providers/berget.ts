@@ -17,6 +17,7 @@ import type { ProviderDefinition } from "./types.ts";
 const pricingSchema = z.object({
   input: z.number().nullish().optional(),
   output: z.number().nullish().optional(),
+  cached_input: z.number().nullish(),
   unit: z.string().optional(),
   currency: z.string().optional(),
 });
@@ -38,6 +39,7 @@ const apiModelSchema = z.object({
     .optional(),
   pricing: pricingSchema.optional(),
   license: z.string().optional(),
+  reasoning_efforts: z.array(z.string()).nullish(),
   release_date: z.string().optional(),
   status: z
     .object({
@@ -126,7 +128,7 @@ function supportsOpenWeights(license: string | undefined): boolean | undefined {
     return undefined;
   }
 
-  return normalized.includes("apache");
+  return /\b(?:apache|mit|cc-by)\b/.test(normalized);
 }
 
 function isTokenPricing(unit: string | undefined): boolean {
@@ -198,6 +200,10 @@ function buildPricing(
       tokenPricePerMillion(model.pricing?.output, model.pricing?.unit),
       exchangeRate,
     ),
+    cache_read: convertCurrencyAmount(
+      tokenPricePerMillion(model.pricing?.cached_input, model.pricing?.unit),
+      exchangeRate,
+    ),
   });
 }
 
@@ -221,6 +227,9 @@ function buildRecords(
     features: compactObject({
       attachment:
         inputModalities.some((modality) => modality !== "text") || undefined,
+      reasoning: model.reasoning_efforts
+        ? model.reasoning_efforts.some((effort) => effort !== "none")
+        : undefined,
       tool_call: model.capabilities?.function_calling,
       structured_output:
         model.capabilities?.json_mode || model.capabilities?.formatted_output,

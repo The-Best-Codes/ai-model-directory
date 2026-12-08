@@ -40,77 +40,167 @@ function parseModalityList(value: string | undefined): ModelModality[] {
   );
 }
 
+function tableBlocks(section: string) {
+  const blocks: { ids: string[]; table: string[][] }[] = [];
+  let ids = codeSpans(section.split("\n")[0] ?? "");
+
+  for (const block of section.split(/\n\s*\n/)) {
+    if (block.trim().startsWith("|")) {
+      const [table] = markdownTables(block);
+      if (table) blocks.push({ ids, table });
+      continue;
+    }
+
+    const blockIds = codeSpans(block);
+    if (blockIds.length > 0) ids = blockIds;
+  }
+
+  return blocks;
+}
+
 function parsePricing(pricingPage: string) {
   const pricing = new Map<string, NonNullable<ModelRecord["pricing"]>>();
 
   for (const section of sections(pricingPage, "###")) {
-    const ids = codeSpans(section.split("\n|")[0] ?? "");
-    const [table] = markdownTables(section);
-    const [header, ...rows] = table ?? [];
-    const standardColumn = header?.findIndex((cell) =>
-      /^standard mode/i.test(cell),
-    );
-    const contributorColumn = header?.findIndex((cell) =>
-      /^contributor mode/i.test(cell),
-    );
+    for (const { ids, table } of tableBlocks(section)) {
+      const [header, ...rows] = table;
+      const standardColumn = header?.findIndex((cell) =>
+        /^(standard mode|up to)/i.test(cell),
+      );
+      const contributorColumn = header?.findIndex((cell) =>
+        /^contributor mode/i.test(cell),
+      );
 
-    if (!header || standardColumn === undefined || standardColumn < 0) {
-      continue;
-    }
-
-    for (const id of ids) {
-      const column = id.endsWith("-contributor")
-        ? contributorColumn
-        : standardColumn;
-      const modelPricing: NonNullable<ModelRecord["pricing"]> = {};
-
-      for (const row of rows) {
-        const key = pricingKeys[row[0]?.toLowerCase() ?? ""];
-        const value =
-          column !== undefined && column >= 0
-            ? parseScaledNumber(row[column] ?? "")
-            : undefined;
-
-        if (key && value !== undefined) modelPricing[key] = value;
+      if (!header || standardColumn === undefined || standardColumn < 0) {
+        continue;
       }
 
-      pricing.set(id, modelPricing);
+      for (const id of ids) {
+        const column = id.endsWith("-contributor")
+          ? contributorColumn
+          : standardColumn;
+        const modelPricing: NonNullable<ModelRecord["pricing"]> = {};
+
+        for (const row of rows) {
+          const key = pricingKeys[row[0]?.toLowerCase() ?? ""];
+          const value =
+            column !== undefined && column >= 0
+              ? parseScaledNumber(row[column] ?? "")
+              : undefined;
+
+          if (key && value !== undefined) modelPricing[key] = value;
+        }
+
+        if (Object.keys(modelPricing).length > 0) pricing.set(id, modelPricing);
+      }
     }
   }
 
   return pricing;
 }
 
-function parseModelDetails(modelsPage: string, ids: readonly string[]) {
+function listedIds(value: string | undefined): string[] {
+  return (value ?? "")
+    .split(",")
+    .map((entry) => entry.trim())
+    .filter((entry) => entry.length > 0);
+}
+
+function columnValue(
+  header: readonly string[],
+  row: readonly string[],
+  pattern: RegExp,
+): string | undefined {
+  const index = header.findIndex((cell) => pattern.test(cell));
+  return index >= 0 ? row[index] : undefined;
+}
+
+type FamilySpecs = {
+  context?: number;
+  output?: number;
+  reasoning?: boolean;
+  tool_call?: boolean;
+  structured_output?: boolean;
+};
+
+function parseFamilyPage(page: string) {
+  const specs = new Map<string, FamilySpecs>();
+  const rows = markdownTables(page).flat();
+  const value = (pattern: RegExp) =>
+    rows.find((cells) => pattern.test(cells[0] ?? ""))?.[1];
+  const ids = rows
+    .filter((cells) => /model ids?$|variants$/i.test(cells[0] ?? ""))
+    .flatMap((cells) => listedIds(cells[1]));
+  const context = value(/^context window$/i);
+  const output = value(/^max output$/i);
+
+  for (const id of ids) {
+    specs.set(id, {
+      context: context ? parseScaledNumber(context) : undefined,
+      output: output ? parseScaledNumber(output) : undefined,
+      reasoning: value(/^reasoning effort$/i) ? true : undefined,
+      tool_call: /\[tool calling\]/i.test(page) ? true : undefined,
+      structured_output: /\[structured output\]/i.test(page) ? true : undefined,
+    });
+  }
+
+  return specs;
+}
+
+function familyPageSlugs(modelsPage: string): string[] {
+  return [
+    ...new Set(
+      [
+        ...modelsPage.matchAll(
+          /See the \[[^\]]+\]\(https:\/\/dev\.meta\.ai\/docs\/([a-z0-9-]+)\) page/g,
+        ),
+      ].flatMap((match) => (match[1] ? [match[1]] : [])),
+    ),
+  ];
+}
+
+function parseModelDetails(
+  modelsPage: string,
+  familyPages: readonly string[],
+  ids: readonly string[],
+) {
   const details = new Map<string, Omit<ModelRecord, "id">>();
+  const familySpecs = new Map(
+    familyPages.flatMap((page) => [...parseFamilyPage(page)]),
+  );
 
   for (const section of sections(modelsPage, "##")) {
-    const sectionIds = ids.filter((id) => section.includes(`\`${id}\``));
+    const heading = section.split("\n")[0]?.trim();
+    const [header, ...rows] =
+      markdownTables(section).find((table) =>
+        table[0]?.some((cell) => /^model id$/i.test(cell)),
+      ) ?? [];
 
-    if (sectionIds.length === 0) continue;
+    if (!header) continue;
 
-    const rows = markdownTables(section).flat();
-    const context = section.match(/([\d,]+)-token context window/)?.[1];
-    const prose = section.match(/takes? ([^.]+?) input, returns? (\w+)/i);
+    for (const id of ids) {
+      const baseId = id.replace(/-contributor$/, "");
+      const row = rows.find((cells) => listedIds(cells[0]).includes(baseId));
 
-    for (const id of sectionIds) {
-      const row = rows.find((cells) => cells[0] === id);
-      const input = parseModalityList(prose?.[1] ?? row?.[1]);
-      const output = parseModalityList(prose?.[2] ?? row?.[2]);
-      const heading = section.split("\n")[0]?.trim();
-      const listedName = rows
-        .map((cells) => cells[0]?.match(/^(.+?)\s*\(([^)]+)\)$/))
-        .find((match) => match?.[2] === id)?.[1];
-      const version = id.match(/\d+(\.\d+)*/)?.[0];
+      if (!row) continue;
+
+      const specs = familySpecs.get(id) ?? familySpecs.get(baseId);
+      const input = parseModalityList(columnValue(header, row, /^input$/i));
+      const output = parseModalityList(columnValue(header, row, /^output$/i));
+      const context = columnValue(header, row, /^context window$/i);
+      const version = baseId.match(/\d+(\.\d+)*/)?.[0];
+      const name = heading && version ? `${heading} ${version}` : heading;
 
       details.set(
         id,
         compactObject({
           name:
-            listedName ??
-            (heading && version ? `${heading} ${version}` : heading),
+            name && id.endsWith("-contributor") ? `${name} Contributor` : name,
           limit: compactObject({
-            context: context ? parseScaledNumber(context) : undefined,
+            context:
+              specs?.context ??
+              (context ? parseScaledNumber(context) : undefined),
+            output: specs?.output,
           }),
           modalities: compactObject({
             input: input.length > 0 ? input : undefined,
@@ -119,11 +209,9 @@ function parseModelDetails(modelsPage: string, ids: readonly string[]) {
           features: compactObject({
             attachment:
               input.length > 0 ? hasAttachmentSupport(input) : undefined,
-            reasoning: /reasoning/i.test(section) ? true : undefined,
-            tool_call: /tool calling/i.test(section) ? true : undefined,
-            structured_output: /structured output/i.test(section)
-              ? true
-              : undefined,
+            reasoning: specs?.reasoning,
+            tool_call: specs?.tool_call,
+            structured_output: specs?.structured_output,
           }),
         }),
       );
@@ -160,8 +248,19 @@ export const metaProvider: ProviderDefinition = {
       label: "Meta models docs error",
     });
     progress?.tick("dev.meta.ai/docs/models", true);
+    const slugs = familyPageSlugs(modelsPage);
+    progress?.beginPhase("details", slugs.length);
+    const familyPages = await Promise.all(
+      slugs.map(async (slug) => {
+        const page = await fetchText(`${docsBaseUrl}/${slug}.md`, {
+          label: "Meta model family docs error",
+        });
+        progress?.tick(`dev.meta.ai/docs/${slug}`, true);
+        return page;
+      }),
+    );
     const pricing = parsePricing(pricingPage);
-    const details = parseModelDetails(modelsPage, ids);
+    const details = parseModelDetails(modelsPage, familyPages, ids);
 
     return response.data.map((model) =>
       compactObject({

@@ -1,5 +1,6 @@
 id = "gemini-3.5-transcribe"
 name = "Gemini 3.5 Transcribe"
+release_date = "1790295820"
 
 [features]
 attachment = true

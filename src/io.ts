@@ -62,24 +62,92 @@ async function readExtendsTarget(
   return applyExtendsOmit(target, metadata.extends.omit);
 }
 
-function detectCollisions(models: ModelRecord[]): Map<string, string[]> {
-  const seen = new Map<string, string>();
-  const collisions = new Map<string, string[]>();
+async function readExistingModelId(
+  modelDirectory: string,
+): Promise<string | null> {
+  const file = Bun.file(join(modelDirectory, "index.toml"));
+
+  if (!(await file.exists())) {
+    return null;
+  }
+
+  try {
+    return parseModelToml(await file.text()).id;
+  } catch {
+    return null;
+  }
+}
+
+function disambiguatedDirectoryName(directoryName: string, id: string) {
+  const digest = new Bun.CryptoHasher("sha256")
+    .update(id)
+    .digest("hex")
+    .slice(0, 8);
+
+  return `${directoryName}-${digest}`;
+}
+
+async function assignModelDirectories(
+  outputDirectory: string,
+  models: ModelRecord[],
+  progress: ProgressBar,
+): Promise<Map<string, ModelRecord>> {
+  const groups = new Map<string, Map<string, ModelRecord>>();
 
   for (const model of models) {
     const directoryName = normalizeModelId(model.id);
-    const existing = seen.get(directoryName);
 
-    if (!existing) {
-      seen.set(directoryName, model.id);
-      collisions.set(directoryName, [model.id]);
+    if (!directoryName) {
+      progress.log(`Skipping ${model.id}: normalized model directory is empty`);
       continue;
     }
 
-    collisions.get(directoryName)?.push(model.id);
+    const group = groups.get(directoryName) ?? new Map<string, ModelRecord>();
+    group.set(model.id, model);
+    groups.set(directoryName, group);
   }
 
-  return collisions;
+  const modelsByDirectory = new Map<string, ModelRecord>();
+
+  for (const [directoryName, group] of groups) {
+    if (group.size === 1) {
+      const [model] = group.values();
+
+      if (model) {
+        modelsByDirectory.set(directoryName, model);
+      }
+
+      continue;
+    }
+
+    const occupant = await readExistingModelId(
+      join(outputDirectory, directoryName),
+    );
+    const ids = [...group.keys()].sort();
+    const primaryId = occupant && group.has(occupant) ? occupant : ids[0];
+    const placements: string[] = [];
+
+    for (const id of ids) {
+      const model = group.get(id);
+
+      if (!model) {
+        continue;
+      }
+
+      const assignedDirectory =
+        id === primaryId
+          ? directoryName
+          : disambiguatedDirectoryName(directoryName, id);
+      modelsByDirectory.set(assignedDirectory, model);
+      placements.push(`${id} -> ${assignedDirectory}`);
+    }
+
+    progress.log(
+      `Directory collision at ${directoryName}: ${placements.join(", ")}`,
+    );
+  }
+
+  return modelsByDirectory;
 }
 
 async function removeStaleModelDirectories(
@@ -152,29 +220,12 @@ export async function writeProviderModels(
 
   await mkdir(outputDirectory, { recursive: true });
 
-  const collisions = detectCollisions(apiModels);
-  const modelsByDirectory = new Map<string, ModelRecord>();
-
-  for (const model of apiModels) {
-    const directoryName = normalizeModelId(model.id);
-
-    if (!directoryName) {
-      progress.log(`Skipping ${model.id}: normalized model directory is empty`);
-      continue;
-    }
-
-    modelsByDirectory.set(directoryName, model);
-  }
-
+  const modelsByDirectory = await assignModelDirectories(
+    outputDirectory,
+    apiModels,
+    progress,
+  );
   const models = [...modelsByDirectory.entries()];
-
-  for (const [directoryName, ids] of collisions) {
-    if (ids.length > 1) {
-      progress.log(
-        `Directory collision at ${directoryName}: ${ids.join(", ")} (using last entry ${ids[ids.length - 1]})`,
-      );
-    }
-  }
 
   progress.beginPhase("writing", models.length);
 

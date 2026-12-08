@@ -1,5 +1,6 @@
 id = "ricursiveai/ripple-65b-preview"
 name = "Ricursive: Ripple 65B Preview"
+open_weights = true
 release_date = "1793818990"
 
 [features]

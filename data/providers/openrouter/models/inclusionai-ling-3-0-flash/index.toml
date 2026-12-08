@@ -1,5 +1,6 @@
 id = "inclusionai/ling-3.0-flash"
 name = "inclusionAI: Ling 3.0 Flash"
+open_weights = true
 release_date = "1784818580"
 
 [features]

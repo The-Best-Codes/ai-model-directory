@@ -14,7 +14,13 @@ import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
+  context_window: z.number().nullish(),
+  supports_tools: z.boolean().nullish(),
+  supports_structured_output: z.boolean().nullish(),
+  supports_thinking: z.boolean().nullish(),
 });
+
+type ApiModel = z.infer<typeof apiModelSchema>;
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
 
@@ -33,6 +39,7 @@ const modalityAliases = new Map<string, ModelModality>([
   ["text", "text"],
   ["string", "text"],
   ["strings", "text"],
+  ["texts", "text"],
   ["image", "image"],
   ["images", "image"],
   ["vision", "image"],
@@ -74,7 +81,7 @@ function parseName(markdown: string, id: string): string | undefined {
 
 function extractSection(markdown: string, title: string): string | undefined {
   const pattern = new RegExp(
-    `^#{2,3}\\s+${escapeRegex(title)}:?\\s*$([\\s\\S]*?)(?=^#{2,3}\\s+|$)`,
+    `^#{2,3}\\s+${escapeRegex(title)}:?\\s*$([\\s\\S]*?)(?=^#{2,3}\\s+|(?![\\s\\S]))`,
     "gim",
   );
   const match = pattern.exec(markdown);
@@ -120,10 +127,14 @@ function parseReleaseDate(markdown: string): string | undefined {
   const candidates = [
     ...section.matchAll(/\b([A-Z][a-z]+\s+\d{1,2},\s+\d{4})\b/g),
     ...section.matchAll(/\b([A-Z][a-z]+\s+\d{4})\b/g),
-  ];
+    ...section.matchAll(/\b(\d{1,2})\/(\d{1,2})\/(\d{4})\b/g),
+  ].sort((a, b) => (a.index ?? 0) - (b.index ?? 0));
 
   for (const match of candidates) {
-    const value = match[1]?.trim();
+    const value =
+      match[3] && match[2] && match[1]
+        ? `${match[3]}-${match[1].padStart(2, "0")}-${match[2].padStart(2, "0")}`
+        : match[1]?.trim();
     const timestamp = timestampFromDateInput(value);
 
     if (timestamp) {
@@ -148,11 +159,13 @@ function parseKnowledgeCutoff(markdown: string): string | undefined {
 
 function parseContextLength(markdown: string): number | undefined {
   const labeledMatch = markdown.match(
-    /\*\*(?:Context Length|Context Window|Max Input Tokens|Input Context Length \(ISL\)):\*\*\s*([^\n\\]+)/i,
+    /\*\*(?:Context Length|Context Window|Max Input Tokens|Input Context Length \(ISL\)):\*\*\s*(\d[\d,]*(?:\.\d+)?\s*[KMBT]?)\b/i,
   );
 
   if (labeledMatch?.[1]) {
-    return integerGreaterThanZero(parseScaledInteger(labeledMatch[1]));
+    return integerGreaterThanZero(
+      parseScaledInteger(labeledMatch[1].replace(/,/g, "")),
+    );
   }
 
   const proseMatch = markdown.match(
@@ -322,7 +335,34 @@ function isMarkdownDocument(value: string): boolean {
   return !trimmed.startsWith("<!DOCTYPE html") && !trimmed.startsWith("<html");
 }
 
+function buildCatalogPaths(id: string): string[] {
+  const [publisher, ...rest] = id.toLowerCase().split("/");
+  const name = rest.join("/");
+
+  if (!publisher || !name) {
+    return [];
+  }
+
+  return [
+    ...new Set([name.replace(/\./g, "_"), name, name.replace(/\./g, "-")]),
+  ].map((slug) => `${publisher}/${slug}`);
+}
+
 async function fetchModelDoc(id: string): Promise<string | undefined> {
+  for (const path of buildCatalogPaths(id)) {
+    try {
+      const markdown = await fetchText(`https://build.nvidia.com/${path}.md`, {
+        label: `Nvidia catalog error (${id})`,
+      });
+
+      if (isMarkdownDocument(markdown)) {
+        return markdown;
+      }
+    } catch {
+      continue;
+    }
+  }
+
   for (const slug of buildDocSlugs(id)) {
     try {
       const markdown = await fetchText(
@@ -341,6 +381,24 @@ async function fetchModelDoc(id: string): Promise<string | undefined> {
   return undefined;
 }
 
+function applyApiFields(record: ModelRecord, model: ApiModel): ModelRecord {
+  return compactObject({
+    ...record,
+    features: compactObject({
+      ...record.features,
+      reasoning: model.supports_thinking ?? record.features?.reasoning,
+      tool_call: model.supports_tools ?? record.features?.tool_call,
+      structured_output:
+        model.supports_structured_output ?? record.features?.structured_output,
+    }),
+    limit: compactObject({
+      ...record.limit,
+      context:
+        integerGreaterThanZero(model.context_window) ?? record.limit?.context,
+    }),
+  });
+}
+
 export const nvidiaProvider: ProviderDefinition = {
   name: "nvidia",
   outputDirectory: "data/providers/nvidia/models",
@@ -355,18 +413,29 @@ export const nvidiaProvider: ProviderDefinition = {
       },
     );
 
-    const ids = [...new Set(response.data.map((model) => model.id))];
-    progress?.tick(`integrate.api.nvidia.com/v1/models (${ids.length})`, true);
+    const models = [
+      ...new Map(response.data.map((model) => [model.id, model])).values(),
+    ];
+    progress?.tick(
+      `integrate.api.nvidia.com/v1/models (${models.length})`,
+      true,
+    );
 
-    progress?.beginPhase("scraping", ids.length);
+    progress?.beginPhase("scraping", models.length);
 
-    return mapWithConcurrency(ids, 8, async (id) => {
-      const markdown = await fetchModelDoc(id);
-      progress?.tick(id, markdown !== undefined);
+    return mapWithConcurrency(models, 8, async (model) => {
+      const markdown = await fetchModelDoc(model.id);
+      progress?.tick(model.id, markdown !== undefined);
 
-      return markdown
-        ? ({ id, ...parseDoc(markdown, id) } satisfies ModelRecord)
-        : ({ id, name: id } satisfies ModelRecord);
+      return applyApiFields(
+        markdown
+          ? ({
+              id: model.id,
+              ...parseDoc(markdown, model.id),
+            } satisfies ModelRecord)
+          : ({ id: model.id, name: model.id } satisfies ModelRecord),
+        model,
+      );
     });
   },
 };

@@ -2,11 +2,16 @@ id = "thedrummer/cydonia-24b-v4.1"
 name = "Parasail: Cydonia 24B V4.1"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.195
 input = 0.39
 output = 0.65

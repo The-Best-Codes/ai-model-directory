@@ -1,5 +1,6 @@
 id = "ling-3.0-flash-fin"
 name = "Ling 3.0 Flash Fin"
+release_date = "1789308943"
 
 [features]
 attachment = false

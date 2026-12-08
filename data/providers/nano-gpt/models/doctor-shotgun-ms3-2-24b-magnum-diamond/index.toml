@@ -1,5 +1,6 @@
 id = "Doctor-Shotgun/MS3.2-24B-Magnum-Diamond"
 name = "MS3.2 24B Magnum Diamond"
+open_weights = true
 release_date = "1763942400"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2465
 input = 0.493
 output = 0.493

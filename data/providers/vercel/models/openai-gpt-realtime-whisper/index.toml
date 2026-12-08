@@ -1,14 +1,17 @@
 id = "openai/gpt-realtime-whisper"
+knowledge_cutoff = "1727654400"
 name = "gpt-realtime-whisper"
 release_date = "1778112000"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0002

@@ -9,9 +9,11 @@ tool_call = true
 
 [limit]
 context = 256000
+output = 8192
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.4

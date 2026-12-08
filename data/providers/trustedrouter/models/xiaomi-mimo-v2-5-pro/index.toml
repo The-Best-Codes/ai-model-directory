@@ -1,17 +1,23 @@
 id = "xiaomi/mimo-v2.5-pro"
-name = "Xiaomi: MiMo-V2.5-Pro"
+name = "MiMo V2.5 Pro"
 open_weights = true
 
 [features]
 attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
 
 [limit]
-context = 262144
+context = 1024000
+output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.01
 input = 0.458925
 output = 0.91785

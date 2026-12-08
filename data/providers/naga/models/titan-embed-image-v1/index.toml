@@ -1,0 +1,18 @@
+id = "titan-embed-image-v1"
+name = "Titan Multimodal Embeddings G1"
+release_date = "1793044729"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.4

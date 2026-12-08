@@ -1,5 +1,6 @@
 id = "claude-fable-5.1"
 name = "Claude Fable 5.1"
+release_date = "1788285838"
 
 [features]
 attachment = true
@@ -17,5 +18,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.125
+cache_write = 6.25
 input = 5
 output = 25

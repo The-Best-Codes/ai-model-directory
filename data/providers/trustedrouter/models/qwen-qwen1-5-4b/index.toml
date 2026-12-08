@@ -1,0 +1,21 @@
+id = "qwen/qwen1.5-4b"
+name = "Qwen/Qwen1.5-4B"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.422
+output = 0.844

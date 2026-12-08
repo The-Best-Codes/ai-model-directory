@@ -1,5 +1,6 @@
 id = "radixark/daisyrose-27b"
 name = "RadixArk: DaisyRose 27B"
+open_weights = true
 release_date = "1795222188"
 
 [features]

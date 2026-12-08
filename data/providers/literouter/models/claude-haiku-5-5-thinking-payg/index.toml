@@ -1,4 +1,24 @@
 id = "claude-haiku-5.5-thinking:payg"
+knowledge_cutoff = "1782777600"
+name = "Claude Haiku 5.5 Thinking (Pay As You Go)"
+release_date = "1791331200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0091
+input = 0.0362
+output = 0.1806

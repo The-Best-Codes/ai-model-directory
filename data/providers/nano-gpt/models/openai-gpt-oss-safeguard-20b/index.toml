@@ -1,5 +1,6 @@
 id = "openai/gpt-oss-safeguard-20b"
 name = "GPT OSS Safeguard 20B"
+open_weights = true
 release_date = "1771804800"
 
 [features]

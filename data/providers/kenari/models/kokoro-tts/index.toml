@@ -1,5 +1,5 @@
 id = "kokoro-tts"
-name = "kokoro-tts"
+name = "Kokoro TTS"
 
 [features]
 attachment = false

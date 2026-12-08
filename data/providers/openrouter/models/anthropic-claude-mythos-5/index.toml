@@ -1,6 +1,7 @@
 id = "anthropic/claude-mythos-5"
 knowledge_cutoff = "1767225600"
 name = "Anthropic: Claude Mythos 5"
+open_weights = false
 release_date = "1793287254"
 
 [features]

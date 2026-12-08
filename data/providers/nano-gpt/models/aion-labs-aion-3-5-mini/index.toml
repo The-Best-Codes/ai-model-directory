@@ -1,5 +1,6 @@
 id = "aion-labs/aion-3.5-mini"
 name = "AionLabs: Aion 3.5 Mini"
+open_weights = false
 release_date = "1790121600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.18
 input = 0.7
 output = 1.4

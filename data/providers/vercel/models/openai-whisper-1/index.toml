@@ -1,14 +1,17 @@
 id = "openai/whisper-1"
 name = "Whisper"
+open_weights = true
 release_date = "1663718400"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0001

@@ -1,5 +1,6 @@
 id = "voxtral-mini-transcribe-3-0"
 name = "Voxtral Mini Transcribe 3"
+release_date = "1792512796"
 
 [features]
 attachment = true

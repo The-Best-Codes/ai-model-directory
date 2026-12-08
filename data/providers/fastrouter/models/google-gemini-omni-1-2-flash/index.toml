@@ -4,7 +4,7 @@ release_date = "1793836800"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 structured_output = true
 temperature = false
 tool_call = false
@@ -20,4 +20,3 @@ output = [ "video" ]
 [pricing]
 input = 1.5
 output = 9
-reasoning = 0

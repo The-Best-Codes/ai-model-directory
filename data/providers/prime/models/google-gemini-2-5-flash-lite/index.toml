@@ -1,5 +1,7 @@
 id = "google/gemini-2.5-flash-lite"
+knowledge_cutoff = "1738281600"
 name = "Gemini 2.5 Flash Lite"
+open_weights = false
 
 [features]
 attachment = true

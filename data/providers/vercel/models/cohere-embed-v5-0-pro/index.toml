@@ -2,8 +2,15 @@ id = "cohere/embed-v5.0-pro"
 name = "Embed 5 Pro"
 release_date = "1790726400"
 
+[features]
+attachment = false
+
 [limit]
 context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.12

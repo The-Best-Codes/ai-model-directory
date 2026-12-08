@@ -1,5 +1,6 @@
 id = "amazon/ergo-1.0"
 name = "Amazon Ergo"
+open_weights = true
 release_date = "1796147413"
 
 [features]

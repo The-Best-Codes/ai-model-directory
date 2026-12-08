@@ -1,0 +1,23 @@
+id = "gemini-embedding-2"
+knowledge_cutoff = "1761955200"
+last_updated = "1776816000"
+name = "Gemini Embedding 2"
+open_weights = false
+release_date = "1776816000"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 3072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0

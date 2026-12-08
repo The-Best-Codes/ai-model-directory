@@ -1,0 +1,9 @@
+id = "veed/dubbing-pro"
+name = "VEED Dubbing Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

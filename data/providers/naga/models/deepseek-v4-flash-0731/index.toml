@@ -1,5 +1,6 @@
 id = "deepseek-v4-flash-0731"
 name = "DeepSeek V4 Flash 0731"
+release_date = "1785478908"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0014
-input = 0.01705
-output = 0.08755
+cache_read = 0.0075
+input = 0.03
+output = 0.09

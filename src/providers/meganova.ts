@@ -2,7 +2,10 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { integerGreaterThanZero } from "../lib/model.ts";
+import {
+  integerGreaterThanZero,
+  timestampFromUnixSeconds,
+} from "../lib/model.ts";
 import {
   filterModalities,
   hasAttachmentSupport,
@@ -15,6 +18,7 @@ const responseSchema = z.object({
     z.object({
       id: z.string(),
       name: z.string(),
+      created: z.number().nullish(),
       context_length: z.number().nullish(),
       hugging_face_id: z.string().nullish(),
       architecture: z.object({
@@ -74,6 +78,7 @@ export const meganovaProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name,
+        release_date: timestampFromUnixSeconds(model.created),
         open_weights: model.hugging_face_id ? true : undefined,
         limit: compactObject({
           context: integerGreaterThanZero(

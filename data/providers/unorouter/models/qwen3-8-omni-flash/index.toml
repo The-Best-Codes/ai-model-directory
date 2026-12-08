@@ -1,5 +1,6 @@
 id = "qwen3.8-omni-flash"
 name = "Qwen: Qwen3.8 Omni Flash"
+open_weights = false
 release_date = "1789959954"
 
 [features]

@@ -1,5 +1,6 @@
 id = "seed-speech-tts-2.0"
 name = "Seed Speech TTS 2.0"
+release_date = "1780619290"
 
 [features]
 attachment = false

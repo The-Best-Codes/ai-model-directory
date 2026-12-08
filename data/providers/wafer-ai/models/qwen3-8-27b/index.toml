@@ -4,10 +4,12 @@ name = "Qwen3.8-27B"
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 262144
+output = 120000
 
 [modalities]
 input = [ "image", "text" ]

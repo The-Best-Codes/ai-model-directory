@@ -1,6 +1,11 @@
 id = "ByteDance/Seedream-4"
 name = "ByteDance/Seedream-4"
+release_date = "1758725758"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

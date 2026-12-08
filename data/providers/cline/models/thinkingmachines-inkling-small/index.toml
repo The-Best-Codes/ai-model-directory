@@ -1,5 +1,6 @@
 id = "thinkingmachines/inkling-small"
 name = "Thinking Machines: Inkling Small"
+open_weights = true
 release_date = "1785443117"
 
 [features]

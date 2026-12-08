@@ -1,5 +1,6 @@
 id = "gpt-5.1"
 name = "OpenAI: GPT-5.1"
+open_weights = false
 release_date = "1763060305"
 
 [features]
@@ -18,6 +19,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.18630351486
-input = 1.8630351486
-output = 14.9042811888
+cache_read = 0.18614318508
+input = 1.8614318508
+output = 14.8914548064

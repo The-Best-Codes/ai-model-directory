@@ -1,8 +1,12 @@
 id = "nemotron-3.5-embed-8b"
 name = "Nemotron 3.5 Embed 8B"
+release_date = "1792693925"
 
 [features]
 attachment = false
+reasoning = false
+temperature = false
+tool_call = false
 
 [limit]
 context = 32768

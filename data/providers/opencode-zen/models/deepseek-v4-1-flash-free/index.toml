@@ -1,9 +1,9 @@
 id = "deepseek-v4.1-flash-free"
 knowledge_cutoff = "1746057600"
-last_updated = "1788998400"
+last_updated = "1792195200"
 name = "DeepSeek V4.1 Flash Free"
 open_weights = true
-release_date = "1788998400"
+release_date = "1792195200"
 
 [features]
 attachment = true

@@ -1,0 +1,13 @@
+id = "pixverse-v6"
+name = "PixVerse V6"
+release_date = "1774777389"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

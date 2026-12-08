@@ -1,0 +1,22 @@
+id = "mistral-embed"
+last_updated = "1702252800"
+name = "Mistral Embed"
+open_weights = false
+release_date = "1702252800"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8000
+output = 3072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

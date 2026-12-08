@@ -21,6 +21,8 @@ const apiModelSchema = z.object({
   create_cache_ratio: z.number().optional(),
   enable_groups: z.array(z.string()).optional(),
   tags: z.string().optional(),
+  billing_mode: z.string().nullish(),
+  billing_expr: z.string().nullish(),
 });
 
 const responseSchema = z.object({
@@ -28,6 +30,18 @@ const responseSchema = z.object({
   data: z.array(apiModelSchema),
   group_ratio: z.record(z.string(), z.number()),
 });
+
+const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
+const expressionTermPattern = /^(p|c|cr|cc)\s*\*\s*(\d+(?:\.\d+)?)$/;
+const ignoredExpressionTermPattern = /^cc\d+h\s*\*\s*\d+(?:\.\d+)?$/;
+const expressionKeys = new Map<string, keyof Pricing>([
+  ["p", "input"],
+  ["c", "output"],
+  ["cr", "cache_read"],
+  ["cc", "cache_write"],
+]);
+
+type Pricing = NonNullable<ModelRecord["pricing"]>;
 
 const contextTagPattern = /^(\d+(?:\.\d+)?)M$/;
 const kContextTagPattern = /^(\d+)K$/;
@@ -52,6 +66,36 @@ function priceFromRatio(
   }
 
   return priceBase.mul(ratio).mul(multiplier).mul(groupMultiplier).toNumber();
+}
+
+function expressionPricing(
+  expression: string,
+  group: Decimal,
+): Pricing | undefined {
+  const body = expression.match(firstTierPattern)?.[1];
+
+  if (!body) {
+    return undefined;
+  }
+
+  const pricing: Pricing = {};
+
+  for (const term of body.split("+").map((entry) => entry.trim())) {
+    if (ignoredExpressionTermPattern.test(term)) {
+      continue;
+    }
+
+    const match = term.match(expressionTermPattern);
+    const key = match ? expressionKeys.get(match[1]!) : undefined;
+
+    if (!match || !key) {
+      return undefined;
+    }
+
+    pricing[key] = new Decimal(match[2]!).mul(group).toNumber();
+  }
+
+  return pricing;
 }
 
 function groupMultiplier(
@@ -167,37 +211,39 @@ export const kiosapiProvider: ProviderDefinition = {
           structured_output: matched?.features?.structured_output,
           temperature: matched?.features?.temperature,
         }),
-        pricing: compactObject({
-          input: hasNonTokenPricing
-            ? undefined
-            : priceFromRatio(model.model_ratio, 1, group),
-          output: hasNonTokenPricing
-            ? priceFromRatio(model.model_price, 1, group)
-            : model.completion_ratio <= 0
-              ? undefined
-              : priceFromRatio(
-                  model.model_ratio,
-                  model.completion_ratio,
-                  group,
-                ),
-          cache_read:
-            hasNonTokenPricing ||
-            model.cache_ratio === undefined ||
-            model.cache_ratio < 0 ||
-            model.cache_ratio === 1
-              ? undefined
-              : priceFromRatio(model.model_ratio, model.cache_ratio, group),
-          cache_write:
-            hasNonTokenPricing ||
-            model.create_cache_ratio === undefined ||
-            model.create_cache_ratio <= 0
-              ? undefined
-              : priceFromRatio(
-                  model.model_ratio,
-                  model.create_cache_ratio,
-                  group,
-                ),
-        }),
+        pricing: model.billing_expr
+          ? expressionPricing(model.billing_expr, group)
+          : compactObject({
+              input: hasNonTokenPricing
+                ? undefined
+                : priceFromRatio(model.model_ratio, 1, group),
+              output: hasNonTokenPricing
+                ? priceFromRatio(model.model_price, 1, group)
+                : model.completion_ratio <= 0
+                  ? undefined
+                  : priceFromRatio(
+                      model.model_ratio,
+                      model.completion_ratio,
+                      group,
+                    ),
+              cache_read:
+                hasNonTokenPricing ||
+                model.cache_ratio === undefined ||
+                model.cache_ratio < 0 ||
+                model.cache_ratio === 1
+                  ? undefined
+                  : priceFromRatio(model.model_ratio, model.cache_ratio, group),
+              cache_write:
+                hasNonTokenPricing ||
+                model.create_cache_ratio === undefined ||
+                model.create_cache_ratio <= 0
+                  ? undefined
+                  : priceFromRatio(
+                      model.model_ratio,
+                      model.create_cache_ratio,
+                      group,
+                    ),
+            }),
         limit: compactObject({
           context: matched?.limit?.context ?? fallback.context,
           output: matched?.limit?.output,

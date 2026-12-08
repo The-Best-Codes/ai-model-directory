@@ -1,5 +1,6 @@
 id = "anthropic/claude-sonnet-4-5-20250929"
 name = "Claude-Sonnet-4.5"
+release_date = "1770695854"
 
 [features]
 attachment = true

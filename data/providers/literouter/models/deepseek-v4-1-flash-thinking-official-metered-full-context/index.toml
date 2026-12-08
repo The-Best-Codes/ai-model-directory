@@ -1,4 +1,18 @@
 id = "deepseek-v4.1-flash-thinking-official:metered:full-context"
+name = "DeepSeek V4.1 Flash Thinking Official (Metered, Full Context)"
+release_date = "1788998400"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "text" ]

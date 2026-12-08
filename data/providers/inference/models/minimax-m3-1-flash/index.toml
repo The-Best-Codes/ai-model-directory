@@ -4,6 +4,7 @@ name = "minimax-m3.1-flash"
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000

@@ -1,5 +1,6 @@
 id = "codex-auto-review"
 
 [pricing]
+cache_read = 0.02
 input = 0.2
 output = 1.2

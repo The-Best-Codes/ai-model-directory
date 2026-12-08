@@ -1,5 +1,6 @@
 id = "gemini-4-carbon"
 name = "Google: Gemini 4 Carbon"
+open_weights = false
 release_date = "1794326871"
 
 [features]
@@ -18,5 +19,7 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 15
-output = 60
+cache_read = 0.02
+cache_write = 0.0375
+input = 0.4
+output = 2

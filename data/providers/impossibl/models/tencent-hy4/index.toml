@@ -1,5 +1,10 @@
 id = "tencent/hy4"
 name = "Hunyuan 4"
+release_date = "1793750400"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

@@ -1,5 +1,6 @@
 id = "openai/gpt-chat-latest"
 name = "OpenAI: GPT Chat Latest"
+open_weights = false
 release_date = "1778000212"
 
 [features]

@@ -2,11 +2,17 @@ id = "ibm-granite/granite-4.2-8b"
 name = "Granite 4.2 8B"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.01755
+cache_write = 0.08775
 input = 0.0702
 output = 0.1755

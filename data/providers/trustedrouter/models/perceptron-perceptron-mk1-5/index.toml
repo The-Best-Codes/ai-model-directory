@@ -1,0 +1,23 @@
+id = "perceptron/perceptron-mk1.5"
+name = "Perceptron Mk1.5"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 36864
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.039563
+input = 0.15825
+output = 1.5825

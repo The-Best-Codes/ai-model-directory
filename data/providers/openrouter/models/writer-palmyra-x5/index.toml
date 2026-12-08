@@ -1,5 +1,6 @@
 id = "writer/palmyra-x5"
 name = "Writer: Palmyra X5"
+open_weights = false
 release_date = "1769003823"
 
 [features]

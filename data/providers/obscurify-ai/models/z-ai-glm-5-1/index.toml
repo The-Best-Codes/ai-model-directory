@@ -1,0 +1,17 @@
+id = "z-ai/glm-5.1"
+name = "GLM 5.1"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 204800
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.184548
+input = 0.99372
+output = 3.12312

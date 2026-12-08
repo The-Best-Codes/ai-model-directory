@@ -1,6 +1,7 @@
 id = "TheDrummer/Artemis-31B-v1.2"
 name = "Artemis-31B-v1.2"
 open_weights = true
+release_date = "1795577735"
 
 [features]
 attachment = false

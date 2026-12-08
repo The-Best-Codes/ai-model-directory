@@ -1,10 +1,13 @@
 id = "tencent/hy-mt2-plus"
 name = "Tencent Hy-MT2-Plus"
+open_weights = true
 release_date = "1781222400"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
+temperature = true
 tool_call = false
 
 [limit]

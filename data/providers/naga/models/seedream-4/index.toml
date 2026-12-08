@@ -1,5 +1,6 @@
 id = "seedream-4"
 name = "Seedream 4"
+release_date = "1757406420"
 
 [features]
 attachment = true

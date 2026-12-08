@@ -2,10 +2,14 @@ id = "nace-ai/drex-max-finance"
 name = "DeepInfra: Drex Max Finance"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 262144
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.078

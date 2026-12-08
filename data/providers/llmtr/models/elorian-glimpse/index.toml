@@ -4,12 +4,14 @@ release_date = "1792234461"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 220000
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.06

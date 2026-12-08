@@ -1,0 +1,12 @@
+id = "nemotron-3-embed-1b:free"
+name = "Nemotron 3 Embed 1B (free)"
+release_date = "1784203294"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0

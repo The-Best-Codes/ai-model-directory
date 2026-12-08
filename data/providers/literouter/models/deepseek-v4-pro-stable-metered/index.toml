@@ -1,4 +1,22 @@
 id = "deepseek-v4-pro-stable:metered"
+name = "DeepSeek V4 Pro Stable (Metered)"
+release_date = "1776988800"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 393216
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.6829
+output = 1.551

@@ -1,0 +1,16 @@
+id = "kimi-k2.7-code"
+name = "kimi-k2.7-code"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.058
+cache_write = 0.58
+input = 0.58
+output = 2.4

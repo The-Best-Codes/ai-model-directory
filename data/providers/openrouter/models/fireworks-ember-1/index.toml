@@ -1,5 +1,6 @@
 id = "fireworks/ember-1"
 name = "Fireworks: Ember-1"
+open_weights = false
 release_date = "1790208461"
 
 [features]

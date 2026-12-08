@@ -1,13 +1,20 @@
 id = "openai/gpt-oss-120b"
 name = "openai/gpt-oss-120b"
+release_date = "1754431028"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 131072
 output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0185

@@ -1,5 +1,6 @@
 id = "~z-ai/glm-latest"
 name = "Z.ai: GLM Latest"
+open_weights = false
 release_date = "1787151053"
 
 [features]

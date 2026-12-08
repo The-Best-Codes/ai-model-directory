@@ -1,6 +1,11 @@
 id = "Pixverse/Pixverse-T2V-HD"
 name = "Pixverse/Pixverse-T2V-HD"
+release_date = "1761234211"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

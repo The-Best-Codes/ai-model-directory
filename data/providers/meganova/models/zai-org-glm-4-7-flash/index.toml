@@ -1,5 +1,6 @@
 id = "zai-org/GLM-4.7-Flash"
 name = "GLM-4.7-Flash"
+release_date = "1772824518"
 
 [features]
 attachment = false

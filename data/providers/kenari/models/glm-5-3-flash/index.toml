@@ -1,5 +1,5 @@
 id = "glm-5-3-flash"
-name = "glm-5-3-flash"
+name = "GLM-5.3-Flash"
 
 [features]
 attachment = true
@@ -8,6 +8,7 @@ tool_call = true
 
 [limit]
 context = 1000000
+output = 128000
 
 [modalities]
 input = [ "file", "image", "text", "video" ]

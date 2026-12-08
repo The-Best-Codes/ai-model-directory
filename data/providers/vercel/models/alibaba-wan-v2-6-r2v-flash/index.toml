@@ -2,5 +2,9 @@ id = "alibaba/wan-v2.6-r2v-flash"
 name = "Wan v2.6 Reference-to-Video Flash"
 release_date = "1765843200"
 
+[features]
+attachment = false
+
 [modalities]
+input = [ "text" ]
 output = [ "video" ]

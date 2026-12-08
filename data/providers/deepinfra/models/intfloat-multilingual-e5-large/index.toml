@@ -1,5 +1,6 @@
 id = "intfloat/multilingual-e5-large"
 name = "intfloat/multilingual-e5-large"
+release_date = "1717501920"
 
 [features]
 attachment = false
@@ -8,6 +9,9 @@ reasoning = false
 [limit]
 context = 512
 output = 512
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.01

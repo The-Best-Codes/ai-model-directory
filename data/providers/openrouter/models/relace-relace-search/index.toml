@@ -1,5 +1,6 @@
 id = "relace/relace-search"
 name = "Relace: Relace Search"
+open_weights = false
 release_date = "1765213560"
 
 [features]

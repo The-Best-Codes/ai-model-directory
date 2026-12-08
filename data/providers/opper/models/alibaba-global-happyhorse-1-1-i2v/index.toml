@@ -1,0 +1,10 @@
+id = "alibaba:global/happyhorse-1.1-i2v"
+name = "HappyHorse 1.1 Image-to-Video"
+release_date = "1781568000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

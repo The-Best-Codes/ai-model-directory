@@ -1,5 +1,6 @@
 id = "kimi-k2-thinking"
 name = "Kimi K2 Thinking"
+release_date = "1762440622"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "qwen/qwen3.5-flash-02-23"
 name = "Qwen: Qwen3.5-Flash"
+open_weights = false
 release_date = "1772053776"
 
 [features]

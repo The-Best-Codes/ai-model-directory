@@ -1,5 +1,6 @@
 id = "deepseek-chat-0324"
 name = "DeepSeek Chat"
+release_date = "1742824755"
 
 [features]
 attachment = false
@@ -16,5 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.128
-output = 0.356
+input = 0.125
+output = 0.5

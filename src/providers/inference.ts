@@ -10,6 +10,7 @@ const apiModelSchema = z.object({
   id: z.string(),
   context_length: z.number().optional(),
   max_completion_tokens: z.number().optional(),
+  supports_tools: z.boolean().nullish(),
   reasoning_efforts: z.array(z.string()).optional(),
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
@@ -49,6 +50,7 @@ export const inferenceProvider: ProviderDefinition = {
           reasoning: model.reasoning_efforts?.some(
             (effort) => effort !== "none",
           ),
+          tool_call: model.supports_tools ?? undefined,
         }),
         pricing: compactObject({
           input: pricePerMillion(model.pricing?.prompt),

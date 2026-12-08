@@ -1,5 +1,7 @@
 id = "greenference/gpt-oss-20b"
+knowledge_cutoff = "1719705600"
 name = "greenference/gpt-oss-20b"
+open_weights = true
 release_date = "1791004468"
 
 [features]

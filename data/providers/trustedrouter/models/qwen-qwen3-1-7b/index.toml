@@ -1,0 +1,21 @@
+id = "qwen/qwen3-1.7b"
+name = "Qwen/Qwen3-1.7B"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.3376
+output = 1.688

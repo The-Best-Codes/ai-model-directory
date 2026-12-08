@@ -1,5 +1,6 @@
 id = "mistralai/ministral-8b-2512"
 name = "Ministral 8B"
+open_weights = true
 release_date = "1764806400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.015
 input = 0.15
 output = 0.15

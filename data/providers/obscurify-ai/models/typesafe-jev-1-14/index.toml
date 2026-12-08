@@ -2,10 +2,14 @@ id = "typesafe/jev-1.14"
 name = "TypeSafe: Jev 1.14"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 262144
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.0546

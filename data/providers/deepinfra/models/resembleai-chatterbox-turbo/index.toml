@@ -1,6 +1,11 @@
 id = "ResembleAI/chatterbox-turbo"
 name = "ResembleAI/chatterbox-turbo"
+release_date = "1766430344"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

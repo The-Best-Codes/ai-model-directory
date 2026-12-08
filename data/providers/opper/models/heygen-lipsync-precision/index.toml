@@ -1,0 +1,9 @@
+id = "heygen/lipsync-precision"
+name = "HeyGen Lipsync Precision"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "video" ]

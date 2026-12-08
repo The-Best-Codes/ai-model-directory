@@ -1,5 +1,6 @@
 id = "eleven-flash-v2.5"
 name = "Eleven Flash v2.5"
+release_date = "1791386250"
 
 [features]
 attachment = false

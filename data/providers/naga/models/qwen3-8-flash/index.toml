@@ -1,5 +1,6 @@
 id = "qwen3.8-flash"
 name = "Qwen3.8 Flash"
+release_date = "1787773060"
 
 [features]
 attachment = true
@@ -16,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.008
-input = 0.075
-output = 0.235
+cache_read = 0.007
+input = 0.0565
+output = 0.191

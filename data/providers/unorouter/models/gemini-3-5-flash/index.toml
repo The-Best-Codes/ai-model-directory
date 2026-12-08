@@ -1,6 +1,7 @@
 id = "gemini-3.5-flash"
 knowledge_cutoff = "1735689600"
 name = "Google: Gemini 3.5 Flash"
+open_weights = false
 release_date = "1779193800"
 
 [features]
@@ -20,6 +21,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.022275
-input = 0.22275
-output = 1.3365
+cache_read = 0.02682
+input = 0.2682
+output = 1.6092

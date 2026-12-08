@@ -1,6 +1,11 @@
 id = "Bria/Bria-3.2-vector"
 name = "Bria/Bria-3.2-vector"
+release_date = "1757595140"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

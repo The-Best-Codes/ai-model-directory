@@ -1,5 +1,5 @@
 id = "grok-imagine-image-quality"
-name = "grok-imagine-image-quality"
+name = "Grok Imagine Image Quality"
 
 [features]
 attachment = false

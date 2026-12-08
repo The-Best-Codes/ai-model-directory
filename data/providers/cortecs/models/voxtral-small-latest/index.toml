@@ -3,14 +3,20 @@ name = "voxtral-small:latest"
 release_date = "1770025993"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+structured_output = true
 tool_call = false
 
 [limit]
 context = 32000
+output = 32000
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.011
-input = 0.11
-output = 0.33
+cache_read = 0.01194177886
+input = 0.1194177886
+output = 0.3582533658

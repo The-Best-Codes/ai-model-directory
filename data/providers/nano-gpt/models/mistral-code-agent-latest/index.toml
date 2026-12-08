@@ -1,5 +1,6 @@
 id = "mistral-code-agent-latest"
 name = "Mistral Code Agent Latest"
+open_weights = true
 release_date = "1780358400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2
 input = 0.4
 output = 2

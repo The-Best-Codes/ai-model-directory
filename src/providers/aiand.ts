@@ -16,12 +16,13 @@ const apiModelSchema = z.object({
   name: z.string().optional(),
   created: z.number().optional(),
   context_window: z.number().optional(),
-  max_output_tokens: z.number().optional(),
+  max_output_tokens: z.number().nullish(),
   capabilities: z.array(z.string()).optional(),
   currency: z.string().optional(),
-  input_per_1m: z.string().optional(),
-  output_per_1m: z.string().optional(),
-  cached_input_per_1m: z.string().optional(),
+  input_per_1m: z.string().nullish(),
+  output_per_1m: z.string().nullish(),
+  cached_input_per_1m: z.string().nullish(),
+  reasoning_efforts: z.array(z.string()).nullish(),
 });
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
@@ -33,8 +34,8 @@ const modalityByCapability = new Map<string, ModelModality>([
   ["audio", "audio"],
 ]);
 
-function parsePrice(value: string | undefined): number | undefined {
-  return value === undefined ? undefined : nonNegativeNumber(Number(value));
+function parsePrice(value: string | null | undefined): number | undefined {
+  return value == null ? undefined : nonNegativeNumber(Number(value));
 }
 
 function inputModalities(
@@ -82,7 +83,8 @@ export const aiandProvider: ProviderDefinition = {
         features: compactObject({
           attachment: input ? input.length > 1 : undefined,
           reasoning: capabilities
-            ? hasAnyString(capabilities, "reasoning")
+            ? hasAnyString(capabilities, "reasoning") &&
+              !model.reasoning_efforts?.every((effort) => effort === "none")
             : undefined,
           tool_call: capabilities
             ? hasAnyString(capabilities, "tool_calling")

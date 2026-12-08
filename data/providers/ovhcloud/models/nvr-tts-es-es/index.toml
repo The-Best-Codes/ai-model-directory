@@ -2,6 +2,16 @@ id = "nvr-tts-es-es"
 name = "nvr-tts-es-es"
 release_date = "1729515876"
 
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
 [pricing]
 cache_read = 0
 cache_write = 0

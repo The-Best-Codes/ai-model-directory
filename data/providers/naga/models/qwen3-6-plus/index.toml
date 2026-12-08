@@ -1,5 +1,6 @@
 id = "qwen3.6-plus"
 name = "Qwen3.6 Plus"
+release_date = "1775133557"
 
 [features]
 attachment = true
@@ -16,6 +17,7 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0325
+cache_read = 0.1625
+cache_write = 0.203125
 input = 0.1625
 output = 0.975

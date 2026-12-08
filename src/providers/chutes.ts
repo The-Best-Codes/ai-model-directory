@@ -23,6 +23,7 @@ const apiModelSchema = z.object({
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
   supported_features: z.array(z.string()).optional(),
+  supported_sampling_parameters: z.array(z.string()).optional(),
   pricing: z
     .object({
       prompt: z.number().optional(),
@@ -64,6 +65,9 @@ export const chutesProvider: ProviderDefinition = {
           tool_call: featuresProvided ? features.has("tools") : undefined,
           structured_output: featuresProvided
             ? features.has("structured_outputs")
+            : undefined,
+          temperature: model.supported_sampling_parameters
+            ? model.supported_sampling_parameters.includes("temperature")
             : undefined,
         }),
         pricing: compactObject({

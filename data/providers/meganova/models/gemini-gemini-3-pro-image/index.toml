@@ -1,5 +1,6 @@
 id = "gemini/gemini-3-pro-image"
 name = "Nano-Banana-Pro"
+release_date = "1770695854"
 
 [features]
 attachment = false

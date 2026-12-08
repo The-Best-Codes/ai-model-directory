@@ -1,5 +1,7 @@
 id = "greenpt/gpt-oss-120b"
+knowledge_cutoff = "1719705600"
 name = "greenpt/gpt-oss-120b"
+open_weights = true
 release_date = "1791839241"
 
 [features]
@@ -10,11 +12,12 @@ tool_call = true
 
 [limit]
 context = 128000
+output = 32000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.217880113646
-output = 0.762580397762
+input = 0.217299896674
+output = 0.760549638359

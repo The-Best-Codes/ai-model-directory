@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-27b:batch"
 name = "Qwen: Qwen3.8 27B (batch)"
+open_weights = true
 release_date = "1786722910"
 
 [features]

@@ -1,5 +1,6 @@
 id = "anthropic/claude-sonnet-5"
 name = "Claude Sonnet 5"
+open_weights = false
 
 [features]
 attachment = true

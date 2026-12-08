@@ -1,0 +1,9 @@
+id = "kling:sg/kling-virtual-try-on"
+name = "Kling Virtual Try-On"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

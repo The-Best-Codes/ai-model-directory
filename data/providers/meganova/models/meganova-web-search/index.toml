@@ -1,5 +1,6 @@
 id = "MegaNova/Web-Search"
 name = "Web Search"
+release_date = "1790013191"
 
 [features]
 attachment = false

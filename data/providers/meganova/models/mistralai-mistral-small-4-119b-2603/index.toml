@@ -1,5 +1,6 @@
 id = "mistralai/Mistral-Small-4-119B-2603"
 name = "Mistral-Small-4"
+release_date = "1773779915"
 
 [features]
 attachment = true

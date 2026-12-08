@@ -1,5 +1,6 @@
 id = "TEE/deepseek-v3.2"
 name = "DeepSeek V3.2 TEE"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1
 input = 1
 output = 1

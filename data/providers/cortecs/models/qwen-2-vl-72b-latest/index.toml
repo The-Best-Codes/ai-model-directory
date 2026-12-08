@@ -3,13 +3,19 @@ name = "qwen-2-vl-72b:latest"
 release_date = "1737977882"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+structured_output = true
 tool_call = false
 
 [limit]
 context = 32000
+output = 32000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-input = 0.91
-output = 0.91
+input = 0.9879107966
+output = 0.9879107966

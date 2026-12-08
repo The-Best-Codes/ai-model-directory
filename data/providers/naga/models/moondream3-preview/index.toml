@@ -1,0 +1,15 @@
+id = "moondream3-preview"
+name = "Moondream 3 Preview"
+release_date = "1792102385"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 0.15
+output = 1.25

@@ -1,5 +1,6 @@
 id = "ricursiveai/ripple-65b-preview"
 name = "Ripple 65B Preview"
+open_weights = true
 release_date = "1793836800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.2
 output = 0.6
