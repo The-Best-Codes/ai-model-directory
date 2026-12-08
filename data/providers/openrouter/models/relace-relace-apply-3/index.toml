@@ -1,5 +1,6 @@
 id = "relace/relace-apply-3"
 name = "Relace: Relace Apply 3"
+open_weights = false
 release_date = "1758891572"
 
 [features]

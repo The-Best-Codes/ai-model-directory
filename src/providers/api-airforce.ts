@@ -111,6 +111,8 @@ function inferModalities(model: z.infer<typeof apiModelSchema>): {
   };
 }
 
+const availableStatuses = new Set(["operational", "stable"]);
+
 const nonTokenMediaTypes = new Set(["speech", "sfx", "audio", "video"]);
 
 function centsToPrice(value: number | null | undefined): number | undefined {
@@ -182,8 +184,8 @@ export const apiAirforceProvider: ProviderDefinition = {
       label: "API Airforce error",
     });
 
-    const models = response.data.filter(
-      (model) => model.status === "operational",
+    const models = response.data.filter((model) =>
+      availableStatuses.has(model.status),
     );
 
     progress?.tick(`api.airforce/v1/models (${models.length})`, true);

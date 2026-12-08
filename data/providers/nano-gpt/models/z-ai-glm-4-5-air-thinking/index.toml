@@ -1,5 +1,6 @@
 id = "z-ai/GLM-4.5-Air:thinking"
 name = "GLM 4.5 Air (Thinking)"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.025
 input = 0.13
 output = 0.85

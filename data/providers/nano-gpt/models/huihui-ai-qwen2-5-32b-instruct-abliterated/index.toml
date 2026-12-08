@@ -1,5 +1,6 @@
 id = "huihui-ai/Qwen2.5-32B-Instruct-abliterated"
 name = "Qwen 2.5 32B Abliterated"
+open_weights = true
 release_date = "1736121600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.35
 input = 0.7
 output = 0.7

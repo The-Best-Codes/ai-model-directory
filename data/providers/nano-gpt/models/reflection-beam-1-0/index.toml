@@ -1,5 +1,6 @@
 id = "reflection/beam-1.0"
 name = "Beam 1.0 501B A23B"
+open_weights = true
 release_date = "1792108800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.5
 output = 1.5

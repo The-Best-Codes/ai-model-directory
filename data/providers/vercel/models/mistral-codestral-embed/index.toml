@@ -2,6 +2,13 @@ id = "mistral/codestral-embed"
 name = "Codestral Embed"
 release_date = "1748390400"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
 cache_read = 0.015
 input = 0.15

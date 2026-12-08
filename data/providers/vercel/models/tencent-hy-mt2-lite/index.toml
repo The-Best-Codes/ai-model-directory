@@ -1,10 +1,13 @@
 id = "tencent/hy-mt2-lite"
 name = "Tencent Hy-MT2-Lite"
+open_weights = true
 release_date = "1781222400"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = false
+temperature = true
 tool_call = false
 
 [limit]

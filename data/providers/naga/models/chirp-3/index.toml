@@ -1,0 +1,12 @@
+id = "chirp-3"
+name = "Chirp 3"
+release_date = "1777997783"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

@@ -1,5 +1,6 @@
 id = "gpt-audio"
 name = "OpenAI: GPT Audio"
+open_weights = false
 release_date = "1768862569"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "audio", "text" ]
 output = [ "audio", "text" ]
 
 [pricing]
-input = 3.105058581
-output = 12.420234324
+input = 3.102386418
+output = 12.409545672

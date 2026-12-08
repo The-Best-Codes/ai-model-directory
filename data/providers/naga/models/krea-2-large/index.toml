@@ -1,5 +1,6 @@
 id = "krea-2-large"
 name = "Krea 2 Large"
+release_date = "1784574931"
 
 [features]
 attachment = false

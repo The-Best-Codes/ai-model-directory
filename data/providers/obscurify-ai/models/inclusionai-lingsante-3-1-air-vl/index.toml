@@ -2,11 +2,17 @@ id = "inclusionai/lingsante-3.1-air-vl"
 name = "DeepInfra: LingSante 3.1 Air VL"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
-input = 0.0702
-output = 0.2106
+cache_read = 0.02808
+cache_write = 0.1755
+input = 0.1404
+output = 0.4212

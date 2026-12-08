@@ -1,4 +1,23 @@
 id = "muse-ember:payg"
+name = "Muse Ember (Pay As You Go)"
+release_date = "1794268800"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0047
+input = 0.1191
+output = 0.5952

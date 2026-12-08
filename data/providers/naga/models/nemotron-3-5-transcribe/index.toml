@@ -1,5 +1,6 @@
 id = "nemotron-3.5-transcribe"
 name = "Nemotron 3.5 Transcribe"
+release_date = "1793235111"
 
 [features]
 attachment = true

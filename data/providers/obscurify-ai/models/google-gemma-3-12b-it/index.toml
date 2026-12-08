@@ -2,11 +2,16 @@ id = "google/gemma-3-12b-it"
 name = "Gemma 3 12B"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.065
 input = 0.455
 output = 0.585

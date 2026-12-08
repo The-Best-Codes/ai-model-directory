@@ -1,0 +1,16 @@
+id = "voyage/rerank-3"
+name = "rerank-3"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05275
+output = 0

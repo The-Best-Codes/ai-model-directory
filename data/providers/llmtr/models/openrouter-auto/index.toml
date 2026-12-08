@@ -11,3 +11,4 @@ context = 2000000
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]

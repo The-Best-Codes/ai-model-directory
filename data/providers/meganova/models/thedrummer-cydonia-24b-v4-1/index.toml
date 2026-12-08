@@ -1,5 +1,6 @@
 id = "TheDrummer/Cydonia-24B-v4.1"
 name = "Cydonia-24B-v4.1"
+release_date = "1765571302"
 
 [features]
 attachment = false

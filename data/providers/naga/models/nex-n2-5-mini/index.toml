@@ -1,0 +1,15 @@
+id = "nex-n2.5-mini"
+name = "Nex-N2.5-Mini"
+release_date = "1788890061"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00125
+input = 0.0125
+output = 0.05

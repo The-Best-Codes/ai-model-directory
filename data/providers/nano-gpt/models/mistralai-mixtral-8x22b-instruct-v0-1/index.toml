@@ -1,5 +1,6 @@
 id = "mistralai/mixtral-8x22b-instruct-v0.1"
 name = "Mixtral 8x22B"
+open_weights = true
 release_date = "1765411200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2
 input = 2
 output = 6

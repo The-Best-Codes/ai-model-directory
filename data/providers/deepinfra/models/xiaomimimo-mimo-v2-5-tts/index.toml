@@ -1,6 +1,11 @@
 id = "XiaomiMiMo/MiMo-V2.5-tts"
 name = "XiaomiMiMo/MiMo-V2.5-tts"
+release_date = "1778138178"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

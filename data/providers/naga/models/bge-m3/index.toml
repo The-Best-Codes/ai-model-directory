@@ -1,0 +1,18 @@
+id = "bge-m3"
+name = "bge-m3"
+release_date = "1763424372"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8194
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.005

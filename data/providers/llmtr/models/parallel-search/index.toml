@@ -7,3 +7,4 @@ attachment = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]

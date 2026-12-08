@@ -1,4 +1,10 @@
 id = "gemini-3-pro-preview-thinking:payg"
+name = "Gemini 3 Pro Preview Thinking (Pay As You Go)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.3096
+input = 1.2384
+output = 7.4305

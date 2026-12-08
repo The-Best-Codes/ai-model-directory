@@ -1,6 +1,11 @@
 id = "mistralai/Voxtral-Small-24B-2507"
 name = "mistralai/Voxtral-Small-24B-2507"
+release_date = "1752890781"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

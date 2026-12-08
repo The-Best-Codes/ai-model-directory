@@ -1,5 +1,6 @@
 id = "flux-1.1-pro-ultra"
 name = "Flux 1.1 Pro Ultra"
+release_date = "1734393600"
 
 [features]
 attachment = false

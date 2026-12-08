@@ -1,5 +1,6 @@
 id = "gemini-3.1-flash-lite-preview"
 name = "Gemini 3.1 Flash Lite Preview"
+release_date = "1772512673"
 
 [features]
 attachment = true
@@ -16,7 +17,7 @@ input = [ "audio", "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00625
-input = 0.0625
+cache_read = 0.0125
+input = 0.125
 input_audio = 0.25
-output = 0.375
+output = 0.75

@@ -2,11 +2,17 @@ id = "qwen/qwen3.5-plus:thinking"
 name = "Alibaba: Qwen3.5 Plus Thinking"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 983616
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0468
+cache_write = 0.585
 input = 0.468
 output = 2.808

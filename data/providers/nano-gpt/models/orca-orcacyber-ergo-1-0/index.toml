@@ -1,5 +1,6 @@
 id = "orca/orcacyber-ergo-1.0"
 name = "OrcaCyber Ergo 1.0"
+open_weights = false
 release_date = "1796256000"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.054
 input = 1.5
 output = 4.5

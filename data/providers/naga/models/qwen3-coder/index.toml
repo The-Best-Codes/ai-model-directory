@@ -1,5 +1,6 @@
 id = "qwen3-coder"
 name = "Qwen3 Coder"
+release_date = "1753230546"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02
+cache_read = 0.05
 input = 0.15
 output = 0.5

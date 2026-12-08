@@ -31,7 +31,8 @@ function docPageFor(id: string, pages: readonly DocPage[]) {
 function parseContext(text: string): number | undefined {
   const line =
     text.match(/\*\*Context length:?\*\*:?([^\n]*)/i)?.[1] ??
-    text.match(/\*\*context length of ([^*]+)\*\*/i)?.[1];
+    text.match(/\*\*context length of ([^*]+)\*\*/i)?.[1] ??
+    text.match(/(\d[\d,.]*\s*[KM]?)-token context window/i)?.[1];
   const values = (line?.match(/\d[\d,.]*\s*[KM]?\b/gi) ?? []).flatMap(
     (value) => parseScaledNumber(value.replace(/\s+/g, "")) ?? [],
   );
@@ -85,6 +86,7 @@ export const seaLionProvider: ProviderDefinition = {
 
       return compactObject({
         id: model.id,
+        name: model.id.slice(model.id.indexOf("/") + 1),
         limit: compactObject({ context }),
       });
     });

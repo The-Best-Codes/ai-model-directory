@@ -1,5 +1,6 @@
 id = "baidu/ernie-5.5-flash-preview"
 name = "Baidu: ERNIE-5.5-Flash-Preview"
+open_weights = true
 release_date = "1794333533"
 
 [features]

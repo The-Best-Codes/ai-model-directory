@@ -1,6 +1,6 @@
 id = "e5-large-instruct"
 name = "e5-large-instruct"
-open_weights = false
+open_weights = true
 release_date = "1745712000"
 
 [features]
@@ -11,5 +11,5 @@ tool_call = false
 input = [ "text" ]
 
 [pricing]
-input = 0.0324928611
-output = 0.0216619074
+input = 0.0325684878
+output = 0.0217123252

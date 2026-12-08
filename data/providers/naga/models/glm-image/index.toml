@@ -1,5 +1,6 @@
 id = "glm-image"
 name = "GLM-Image"
+release_date = "1768357058"
 
 [features]
 attachment = true

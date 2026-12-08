@@ -1,4 +1,5 @@
 id = "openai-gpt-oss-20b:32k-context"
+name = "Openai GPT OSS 20B (32K Context)"
 
 [modalities]
 output = [ "text" ]

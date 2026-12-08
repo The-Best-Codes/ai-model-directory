@@ -1,5 +1,5 @@
 id = "gpt-transcribe"
-name = "gpt-transcribe"
+name = "GPT Transcribe"
 
 [features]
 attachment = true

@@ -7,3 +7,4 @@ attachment = true
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

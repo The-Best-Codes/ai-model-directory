@@ -1,4 +1,9 @@
 id = "deepseek-v4-flash-uncensored:256k-context"
+name = "DeepSeek V4 Flash Uncensored (256K Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0.18

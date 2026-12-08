@@ -1,6 +1,11 @@
 id = "sesame/csm-1b"
 name = "sesame/csm-1b"
+release_date = "1742004769"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

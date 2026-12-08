@@ -3,6 +3,10 @@ name = "OpenAI: GPT-5.3-Codex"
 
 [features]
 attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
 
 [limit]
 context = 400000
@@ -13,5 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.175
 input = 1.75
 output = 14

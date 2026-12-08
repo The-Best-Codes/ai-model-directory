@@ -1,5 +1,6 @@
 id = "nvidia/nemotron-3-nano-30b-a3b"
 name = "Nvidia Nemotron 3 Nano 30B"
+open_weights = true
 release_date = "1772323200"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.012
 input = 0.06
 output = 0.24

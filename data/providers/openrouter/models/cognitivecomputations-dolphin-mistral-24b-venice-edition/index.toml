@@ -1,6 +1,7 @@
 id = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 knowledge_cutoff = "1714435200"
 name = "Venice: Uncensored"
+open_weights = true
 release_date = "1752094966"
 
 [features]

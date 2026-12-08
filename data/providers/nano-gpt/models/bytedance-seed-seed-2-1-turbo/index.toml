@@ -1,5 +1,6 @@
 id = "bytedance-seed/seed-2-1-turbo"
 name = "ByteDance Seed 2.1 Turbo"
+open_weights = false
 release_date = "1786492800"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.5
 input = 0.5
 output = 2.5

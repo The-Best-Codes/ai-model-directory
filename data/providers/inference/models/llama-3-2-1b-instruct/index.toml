@@ -3,6 +3,7 @@ name = "llama-3.2-1b-instruct"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 60000

@@ -1,0 +1,18 @@
+id = "claude-fable-5-max-standard-inject"
+name = "Claude Fable 5 Max Standard Inject"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3
+cache_write = 3.75
+input = 3
+output = 15

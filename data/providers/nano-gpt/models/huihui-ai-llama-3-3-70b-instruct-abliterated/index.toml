@@ -1,5 +1,6 @@
 id = "huihui-ai/Llama-3.3-70B-Instruct-abliterated"
 name = "Llama 3.3 70B Instruct abliterated"
+open_weights = true
 release_date = "1754611200"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.35
 input = 0.7
 output = 0.7

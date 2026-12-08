@@ -1,0 +1,9 @@
+id = "alibaba:sg/qwen-image-3.0-pro"
+name = "Qwen Image 3.0 Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -2,17 +2,18 @@ id = "green-pt/moonshotai/kimi-k3.1-pro"
 name = "green-pt/moonshotai/kimi-k3.1-pro"
 
 [features]
-attachment = false
+attachment = true
+tool_call = true
 
 [limit]
 context = 1000000
 output = 64000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.89355368025
-input = 3.574214721
-output = 17.871073605
+cache_read = 0.8956334145
+input = 3.582533658
+output = 17.91266829

@@ -1,11 +1,12 @@
 id = "gpt-5-nano-2025-08-07"
 name = "GPT-5 Nano"
+release_date = "1754587402"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
+temperature = true
 tool_call = true
 
 [limit]

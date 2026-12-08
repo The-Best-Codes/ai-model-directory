@@ -4,6 +4,7 @@ name = "nemotron-3-super"
 [features]
 attachment = false
 reasoning = true
+tool_call = true
 
 [limit]
 context = 262144

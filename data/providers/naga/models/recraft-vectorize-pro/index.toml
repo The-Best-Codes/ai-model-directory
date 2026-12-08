@@ -1,0 +1,13 @@
+id = "recraft-vectorize-pro"
+name = "Recraft Vectorize Pro"
+release_date = "1794614400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

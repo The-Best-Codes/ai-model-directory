@@ -3,15 +3,20 @@ name = "StepFun: Step-3.7-Flash"
 open_weights = false
 
 [features]
-attachment = true
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
 
 [limit]
 context = 256000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.0422
 input = 0.211
 output = 1.21325

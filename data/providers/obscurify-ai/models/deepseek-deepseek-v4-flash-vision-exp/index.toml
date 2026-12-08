@@ -2,11 +2,17 @@ id = "deepseek/deepseek-v4-flash-vision-exp"
 name = "DeepSeek V4 Flash Vision Exp"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1048576
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0080262
+cache_write = 0.348423075
 input = 0.27873846
 output = 0.83621538

@@ -1,5 +1,6 @@
 id = "nemotron-3.5-lightning"
 name = "Nemotron 3.5 Lightning"
+release_date = "1786452751"
 
 [features]
 attachment = false
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00625
-input = 0.0125
-output = 0.06
+cache_read = 0.005
+input = 0.01
+output = 0.048

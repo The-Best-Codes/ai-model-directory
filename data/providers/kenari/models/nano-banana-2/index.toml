@@ -1,5 +1,5 @@
 id = "nano-banana-2"
-name = "nano-banana-2"
+name = "Nano Banana 2"
 
 [features]
 attachment = true
@@ -8,6 +8,7 @@ tool_call = false
 
 [limit]
 context = 131072
+output = 32768
 
 [modalities]
 input = [ "image", "text" ]

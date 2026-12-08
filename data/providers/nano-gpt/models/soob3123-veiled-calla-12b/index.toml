@@ -1,5 +1,6 @@
 id = "soob3123/Veiled-Calla-12B"
 name = "Veiled Calla 12B"
+open_weights = true
 release_date = "1744502400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.15
 input = 0.3
 output = 0.3

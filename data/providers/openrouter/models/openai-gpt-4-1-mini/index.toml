@@ -1,6 +1,7 @@
 id = "openai/gpt-4.1-mini"
 knowledge_cutoff = "1719705600"
 name = "OpenAI: GPT-4.1 Mini"
+open_weights = false
 release_date = "1744651381"
 
 [features]

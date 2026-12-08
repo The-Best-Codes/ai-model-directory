@@ -1,5 +1,5 @@
 id = "muse-video"
-name = "muse-video"
+name = "Muse Video"
 
 [features]
 attachment = true

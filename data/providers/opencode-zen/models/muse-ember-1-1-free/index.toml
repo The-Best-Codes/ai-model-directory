@@ -1,0 +1,25 @@
+id = "muse-ember-1.1-free"
+last_updated = "1796688000"
+name = "Muse Ember 1.1 Free"
+open_weights = false
+release_date = "1796688000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 270000
+
+[modalities]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

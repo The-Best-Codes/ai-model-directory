@@ -2,11 +2,17 @@ id = "jaredpalmer/kev-4b"
 name = "Redpill: Kev 4B TEE"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 8192
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.04914
+cache_write = 0.061425
 input = 0.04914
 output = 0

@@ -1,6 +1,7 @@
 id = "gpt-4o"
 knowledge_cutoff = "1698710400"
 name = "OpenAI: GPT-4o"
+open_weights = false
 release_date = "1715558400"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.18630351486
-input = 1.8630351486
-output = 14.9042811888
+cache_read = 0.18614318508
+input = 1.8614318508
+output = 14.8914548064

@@ -2,12 +2,8 @@ id = "Ming-Image-0.1-Design-Layer"
 open_weights = true
 
 [features]
-attachment = false
-temperature = true
+attachment = true
 
 [modalities]
-input = [ "text" ]
-output = [ "text" ]
-
-[pricing]
-output = 0.0045000849
+input = [ "image", "text" ]
+output = [ "image" ]

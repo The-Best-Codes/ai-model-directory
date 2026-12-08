@@ -1,5 +1,6 @@
 id = "inference-net/schematron-v2-turbo"
 name = "Inference.net: Schematron V2 Turbo"
+open_weights = true
 release_date = "1789176949"
 
 [features]

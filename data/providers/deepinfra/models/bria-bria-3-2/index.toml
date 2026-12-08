@@ -1,6 +1,11 @@
 id = "Bria/Bria-3.2"
 name = "Bria/Bria-3.2"
+release_date = "1757595128"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

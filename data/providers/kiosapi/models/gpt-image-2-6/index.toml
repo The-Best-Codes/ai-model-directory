@@ -6,7 +6,3 @@ attachment = false
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 75
-output = 150

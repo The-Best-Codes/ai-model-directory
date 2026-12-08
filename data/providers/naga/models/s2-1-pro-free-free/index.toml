@@ -1,0 +1,12 @@
+id = "s2.1-pro-free:free"
+name = "S2.1 Pro Free (free)"
+release_date = "1785353733"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

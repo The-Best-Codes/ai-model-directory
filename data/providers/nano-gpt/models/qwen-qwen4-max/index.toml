@@ -1,5 +1,6 @@
 id = "qwen/qwen4-max"
 name = "Qwen 4 Max"
+open_weights = false
 release_date = "1794787200"
 
 [features]
@@ -17,5 +18,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.071
+cache_write = 1.767
 input = 1.413
 output = 4.24

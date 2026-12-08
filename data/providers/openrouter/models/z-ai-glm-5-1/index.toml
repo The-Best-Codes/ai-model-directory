@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.1"
 name = "Z.ai: GLM 5.1"
+open_weights = true
 release_date = "1775578025"
 
 [features]
@@ -18,6 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.26
-input = 1.4
-output = 4.4
+cache_read = 0.14196
+input = 0.7644
+output = 2.4024

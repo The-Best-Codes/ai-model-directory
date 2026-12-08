@@ -1,5 +1,6 @@
 id = "minimax/minimax-m3.1-flash"
 name = "MiniMax: MiniMax M3.1 Flash"
+open_weights = true
 release_date = "1792379569"
 
 [features]

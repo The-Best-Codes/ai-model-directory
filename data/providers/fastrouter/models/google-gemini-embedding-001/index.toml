@@ -4,7 +4,7 @@ release_date = "1740787200"
 
 [features]
 attachment = false
-reasoning = true
+reasoning = false
 structured_output = false
 temperature = false
 tool_call = false
@@ -20,4 +20,3 @@ cache_read = 0
 cache_write = 0
 input = 0.15
 output = 0
-reasoning = 0

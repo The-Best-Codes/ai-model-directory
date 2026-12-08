@@ -1,5 +1,5 @@
 import * as cheerio from "cheerio";
-import type Decimal from "decimal.js";
+import Decimal from "decimal.js";
 
 import { parseScaledNumber } from "../lib/docs.ts";
 import { fetchText } from "../lib/http.ts";
@@ -27,7 +27,10 @@ function parseTables(html: string): TableRow[][] {
         .first()
         .children()
         .map((_, cell) => $(cell).text().trim().toLowerCase())
-        .get();
+        .get()
+        .map((header, index, all) =>
+          header === "unit" && index > 0 ? `${all[index - 1]} unit` : header,
+        );
 
       return $(table)
         .find("tr")
@@ -51,7 +54,9 @@ function currentPrice(
   if (!cell) return undefined;
 
   const discounted = cell.find("span").last().text();
-  const value = parseScaledNumber((discounted || cell.text()).replace("¥", ""));
+  const value = parseScaledNumber(
+    (discounted || cell.text()).replace(/[¥$]/g, ""),
+  );
 
   return convertCurrencyAmount(value, exchangeRate);
 }
@@ -66,10 +71,19 @@ export const antLingProvider: ProviderDefinition = {
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 3);
     const exchangeRatePromise = fetchCurrencyExchangeRate("cny", "usd");
-    const [pricingTable] = parseTables(
+    const [pricingTable, ...otherPricingTables] = parseTables(
       await fetchText(`${docsBaseUrl}/price`, {
         label: "Ant Ling pricing docs error",
       }),
+    );
+    const usdPricing = new Map(
+      (
+        otherPricingTables.find((table) =>
+          table.some((row) =>
+            columnStartingWith(row, "input")?.text().includes("$"),
+          ),
+        ) ?? []
+      ).map((row) => [row.model?.text().trim() ?? "", row]),
     );
 
     if (!pricingTable) throw new Error("Ant Ling pricing table not found");
@@ -94,13 +108,25 @@ export const antLingProvider: ProviderDefinition = {
       if (!id) return [];
 
       const details = overview.get(id);
+      const usdRow = usdPricing.get(id);
+      const priceRow = usdRow ?? row;
+      const priceRate = usdRow ? new Decimal(1) : exchangeRate;
       const description = [
         row["use case"]?.text(),
         details?.positioning?.text(),
       ].join(" ");
-      const input: ModelModality[] = /-VL$/i.test(id)
-        ? ["text", "image", "video"]
-        : ["text"];
+      const imageModel = /^Ming-Image/i.test(id);
+      const perImage = Object.entries(row).some(
+        ([header, cell]) =>
+          header.endsWith(" unit") &&
+          cell.text().trim().toLowerCase() === "image",
+      );
+      const input: ModelModality[] =
+        /-VL$/i.test(id) || /multimodal/i.test(description)
+          ? ["text", "image", "video"]
+          : imageModel && /layer/i.test(id)
+            ? ["text", "image"]
+            : ["text"];
 
       return [
         compactObject({
@@ -109,26 +135,34 @@ export const antLingProvider: ProviderDefinition = {
           limit: compactObject({
             context: parseScaledNumber(details?.context?.text() ?? ""),
           }),
-          modalities: { input, output: ["text" as const] },
+          modalities: {
+            input,
+            output: [imageModel ? ("image" as const) : ("text" as const)],
+          },
           features: compactObject({
             attachment: hasAttachmentSupport(input),
             reasoning:
               id.startsWith("Ring-") || /reasoning/i.test(description)
                 ? true
                 : undefined,
-            temperature: true,
+            temperature: imageModel ? undefined : true,
           }),
-          pricing: compactObject({
-            input: currentPrice(columnStartingWith(row, "input"), exchangeRate),
-            output: currentPrice(
-              columnStartingWith(row, "output"),
-              exchangeRate,
-            ),
-            cache_read: currentPrice(
-              columnStartingWith(row, "cache read"),
-              exchangeRate,
-            ),
-          }),
+          pricing: perImage
+            ? undefined
+            : compactObject({
+                input: currentPrice(
+                  columnStartingWith(priceRow, "input"),
+                  priceRate,
+                ),
+                output: currentPrice(
+                  columnStartingWith(priceRow, "output"),
+                  priceRate,
+                ),
+                cache_read: currentPrice(
+                  columnStartingWith(priceRow, "cache read"),
+                  priceRate,
+                ),
+              }),
         }),
       ];
     });

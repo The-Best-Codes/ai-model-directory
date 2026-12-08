@@ -1,5 +1,6 @@
 id = "gemini-3-pro-image"
 name = "Google: Nano Banana Pro (Gemini 3 Pro Image)"
+open_weights = false
 release_date = "1781754054"
 
 [features]
@@ -16,7 +17,3 @@ output = 32768
 [modalities]
 input = [ "image", "text" ]
 output = [ "image", "text" ]
-
-[pricing]
-input = 75
-output = 4500

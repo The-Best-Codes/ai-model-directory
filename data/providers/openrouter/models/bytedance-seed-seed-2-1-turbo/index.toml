@@ -1,5 +1,6 @@
 id = "bytedance-seed/seed-2-1-turbo"
 name = "ByteDance Seed: Seed 2.1 Turbo"
+open_weights = false
 release_date = "1786552176"
 
 [features]

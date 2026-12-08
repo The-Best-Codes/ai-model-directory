@@ -1,5 +1,9 @@
 id = "openai/gpt-4o"
 name = "GPT-4o"
+release_date = "1715558400"
+
+[features]
+attachment = true
 
 [limit]
 context = 128000

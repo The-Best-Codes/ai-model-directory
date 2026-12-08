@@ -1,5 +1,6 @@
 id = "rekaai/reka-edge"
 name = "Reka Edge"
+open_weights = true
 release_date = "1774026965"
 
 [features]

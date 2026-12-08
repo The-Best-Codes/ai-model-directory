@@ -1,0 +1,13 @@
+id = "firered-image-edit-1.1"
+name = "FireRed-Image-Edit 1.1"
+release_date = "1772724572"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

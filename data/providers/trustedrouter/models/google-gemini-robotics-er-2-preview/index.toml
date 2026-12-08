@@ -1,0 +1,23 @@
+id = "google/gemini-robotics-er-2-preview"
+name = "Gemini Robotics-ER 2 Preview"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1055
+input = 1.055
+output = 5.275

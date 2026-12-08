@@ -1,5 +1,10 @@
 id = "deepseek/deepseek-v3-2-speciale"
 name = "DeepSeek V3.2 Speciale"
+release_date = "1764547200"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 163840

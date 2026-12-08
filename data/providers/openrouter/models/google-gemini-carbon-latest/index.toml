@@ -1,5 +1,6 @@
 id = "~google/gemini-carbon-latest"
 name = "Google: Gemini Carbon Latest"
+open_weights = false
 release_date = "1796076156"
 
 [features]

@@ -1,2 +1,10 @@
 id = "nvidia/nemotron-3.5-content-safety"
-name = "nvidia/nemotron-3.5-content-safety"
+name = "Nemotron 3.5 Content Safety Model"
+release_date = "1773619200"
+
+[features]
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072

@@ -1,5 +1,6 @@
 id = "gpt-6-luna"
 name = "OpenAI: GPT-6 Luna"
+open_weights = false
 release_date = "1790100786"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.001495
-input = 0.01495
-output = 0.07475
+cache_read = 0.0054
+input = 0.054
+output = 0.27

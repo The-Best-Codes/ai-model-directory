@@ -1,5 +1,5 @@
 id = "gpt-6-2-sol"
-name = "gpt-6-2-sol"
+name = "GPT-6.2 Sol"
 
 [features]
 attachment = true
@@ -8,6 +8,7 @@ tool_call = true
 
 [limit]
 context = 920000
+output = 128000
 
 [modalities]
 input = [ "file", "image", "text" ]

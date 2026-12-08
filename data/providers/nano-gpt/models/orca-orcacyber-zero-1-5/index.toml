@@ -1,5 +1,6 @@
 id = "orca/orcacyber-zero-1.5"
 name = "OrcaCyber Zero 1.5"
+open_weights = false
 release_date = "1793318400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.75
 input = 3
 output = 7.5

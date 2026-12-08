@@ -1,4 +1,23 @@
 id = "claude-opus-4.8-thinking-code:payg"
+knowledge_cutoff = "1769817600"
+name = "Claude Opus 4.8 Thinking Code (Pay As You Go)"
+release_date = "1779840000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.3548
+input = 1.419
+output = 7.095

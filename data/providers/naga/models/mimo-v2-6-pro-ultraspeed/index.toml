@@ -1,5 +1,6 @@
 id = "mimo-v2.6-pro-ultraspeed"
 name = "MiMo-V2.6-Pro-UltraSpeed"
+release_date = "1790021267"
 
 [features]
 attachment = true

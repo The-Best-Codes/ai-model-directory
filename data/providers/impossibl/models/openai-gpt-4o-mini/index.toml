@@ -1,5 +1,9 @@
 id = "openai/gpt-4o-mini"
 name = "GPT-4o mini"
+release_date = "1721260800"
+
+[features]
+attachment = true
 
 [limit]
 context = 128000

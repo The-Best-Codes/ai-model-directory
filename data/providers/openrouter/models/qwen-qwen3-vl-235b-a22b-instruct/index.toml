@@ -1,6 +1,7 @@
 id = "qwen/qwen3-vl-235b-a22b-instruct"
 knowledge_cutoff = "1743379200"
 name = "Qwen: Qwen3 VL 235B A22B Instruct"
+open_weights = true
 release_date = "1758668687"
 
 [features]

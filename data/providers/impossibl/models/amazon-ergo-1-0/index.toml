@@ -1,5 +1,9 @@
 id = "amazon/ergo-1.0"
 name = "Ergo 1.0"
+release_date = "1796083200"
+
+[features]
+attachment = false
 
 [limit]
 context = 1000000

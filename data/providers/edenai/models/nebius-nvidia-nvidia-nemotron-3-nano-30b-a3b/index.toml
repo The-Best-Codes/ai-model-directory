@@ -1,5 +1,6 @@
 id = "nebius/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B"
 name = "nebius/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B"
+open_weights = true
 release_date = "1782119040"
 
 [features]
@@ -10,12 +11,13 @@ tool_call = true
 
 [limit]
 context = 262144
+input = 262144
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06
+cache_read = 0.012
 input = 0.06
 output = 0.24

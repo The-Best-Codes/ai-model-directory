@@ -1,4 +1,12 @@
 id = "gemma-4-31b-gembrain-x-core"
+name = "Gemma 4 31B Gembrain X Core"
+
+[limit]
+context = 262000
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.6
+output = 1.2

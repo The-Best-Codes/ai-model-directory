@@ -2,14 +2,14 @@ id = "eevo:eu/eevo-1"
 name = "Eevo-1"
 
 [features]
-attachment = false
+attachment = true
 
 [limit]
-context = 8192
+context = 73728
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
-input = 0.1
+input = 0.042
 output = 0

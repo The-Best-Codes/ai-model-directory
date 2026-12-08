@@ -1,5 +1,10 @@
 id = "openai/gpt-6-astra"
 name = "GPT-6 Astra"
+release_date = "1788393600"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1050000

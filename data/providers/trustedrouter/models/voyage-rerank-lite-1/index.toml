@@ -1,0 +1,16 @@
+id = "voyage/rerank-lite-1"
+name = "rerank-lite-1"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 4000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0211
+output = 0

@@ -1,5 +1,6 @@
 id = "qwen/qwen3-30b-a3b-instruct-2507"
 name = "Qwen3 30B A3B Instruct 2507"
+open_weights = true
 release_date = "1740009600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1
 input = 0.2
 output = 0.5

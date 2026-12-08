@@ -3,6 +3,7 @@ name = "deepseek-v4-flash"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 1000000

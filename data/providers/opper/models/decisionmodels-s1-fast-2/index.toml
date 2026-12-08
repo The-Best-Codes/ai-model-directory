@@ -1,0 +1,15 @@
+id = "decisionmodels/s1-fast-2"
+name = "Blink v0.3 26B-A4B"
+
+[features]
+attachment = false
+
+[limit]
+context = 16192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.034
+output = 0

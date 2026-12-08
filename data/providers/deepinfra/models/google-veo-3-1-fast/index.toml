@@ -1,6 +1,11 @@
 id = "google/veo-3.1-fast"
 name = "google/veo-3.1-fast"
+release_date = "1760619590"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

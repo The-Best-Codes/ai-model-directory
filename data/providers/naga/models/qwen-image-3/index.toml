@@ -1,5 +1,6 @@
 id = "qwen-image-3"
 name = "Qwen Image 3"
+release_date = "1785894548"
 
 [features]
 attachment = true

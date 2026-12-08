@@ -1,5 +1,6 @@
 id = "typesafe/jev-router"
 name = "TypeSafe: Jev Router"
+open_weights = false
 release_date = "1790363560"
 
 [features]

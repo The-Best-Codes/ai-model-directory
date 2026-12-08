@@ -1,5 +1,6 @@
 id = "minimax/MiniMax-M2.5"
 name = "minimax/MiniMax-M2.5"
+open_weights = true
 release_date = "1770908502"
 
 [features]

@@ -1,0 +1,13 @@
+id = "recraft-v4-styles-vector"
+name = "Recraft V4 Styles Vector"
+release_date = "1787742635"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

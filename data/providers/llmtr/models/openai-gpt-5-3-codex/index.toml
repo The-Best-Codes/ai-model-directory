@@ -4,6 +4,7 @@ release_date = "1776880299"
 
 [features]
 attachment = true
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -12,6 +13,7 @@ context = 400000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.175

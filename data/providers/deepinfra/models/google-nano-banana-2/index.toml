@@ -1,6 +1,11 @@
 id = "google/nano-banana-2"
 name = "google/nano-banana-2"
+release_date = "1785420603"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

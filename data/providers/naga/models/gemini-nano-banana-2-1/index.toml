@@ -1,5 +1,6 @@
 id = "gemini-nano-banana-2.1"
 name = "Nano Banana 2.1"
+release_date = "1791300825"
 
 [features]
 attachment = true

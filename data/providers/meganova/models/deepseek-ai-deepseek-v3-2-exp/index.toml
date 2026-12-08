@@ -1,5 +1,6 @@
 id = "deepseek-ai/DeepSeek-V3.2-Exp"
 name = "DeepSeek-V3.2-Exp"
+release_date = "1765571302"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "mercury-3"
 name = "Mercury 3"
+release_date = "1792693869"
 
 [features]
 attachment = false

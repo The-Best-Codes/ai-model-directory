@@ -1,8 +1,10 @@
 id = "zai-org/GLM-5.3-Flash"
 name = "GLM 5.3 Flash"
+open_weights = true
 
 [features]
 attachment = false
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true

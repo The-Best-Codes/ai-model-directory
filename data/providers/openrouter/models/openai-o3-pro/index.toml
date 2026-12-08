@@ -1,6 +1,7 @@
 id = "openai/o3-pro"
 knowledge_cutoff = "1719705600"
 name = "OpenAI: o3 Pro"
+open_weights = false
 release_date = "1749598352"
 
 [features]

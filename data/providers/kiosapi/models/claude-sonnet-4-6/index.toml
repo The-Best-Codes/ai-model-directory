@@ -1,5 +1,6 @@
 id = "claude-sonnet-4-6"
 name = "Anthropic: Claude Sonnet 4.6"
+open_weights = false
 release_date = "1771342990"
 
 [features]
@@ -18,5 +19,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.5
-output = 7.5
+cache_read = 0.006
+cache_write = 0.075
+input = 0.06
+output = 0.3

@@ -1,6 +1,7 @@
 id = "microsoft/phi-4"
 knowledge_cutoff = "1719705600"
 name = "Microsoft: Phi 4"
+open_weights = true
 release_date = "1736489872"
 
 [features]

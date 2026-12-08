@@ -1,0 +1,16 @@
+id = "qwen/qwen3-reranker-0.6b"
+name = "Qwen3-Reranker-0.6B"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01055
+output = 0

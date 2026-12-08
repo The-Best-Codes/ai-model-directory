@@ -1,0 +1,17 @@
+id = "gpt-6.1-sol-sale"
+name = "GPT-6.1 Sol Sale"
+
+[features]
+attachment = false
+
+[limit]
+context = 272000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.026
+input = 0.26
+output = 1.3

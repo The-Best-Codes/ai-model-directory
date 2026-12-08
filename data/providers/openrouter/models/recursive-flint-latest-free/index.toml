@@ -1,6 +1,7 @@
 id = "~recursive/flint-latest:free"
 knowledge_cutoff = "1780272000"
 name = "Recursive: Flint Latest (free)"
+open_weights = false
 release_date = "1796252847"
 
 [features]

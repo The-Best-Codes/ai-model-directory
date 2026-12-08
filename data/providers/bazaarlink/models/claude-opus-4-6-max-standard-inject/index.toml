@@ -1,0 +1,18 @@
+id = "claude-opus-4.6-max-standard-inject"
+name = "Claude Opus 4.6 Max Standard Inject"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+cache_write = 1.875
+input = 1.5
+output = 7.5

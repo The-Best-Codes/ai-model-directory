@@ -13,6 +13,10 @@ import type { ProviderDefinition } from "./types.ts";
 
 const controlCharacterPattern = /[\u0000-\u001f\u007f]/g;
 
+const priceEntrySchema = z
+  .object({ price_per_m: z.number().nullish() })
+  .nullish();
+
 const apiModelSchema = z.object({
   created: z.number().nullish(),
   display_name: z.string().nullish(),
@@ -23,6 +27,12 @@ const apiModelSchema = z.object({
   max_output_tokens: z.number().nullish(),
   output_modalities: z.array(z.string()).nullish(),
   output_token_price_per_m: z.number().nullish(),
+  pricing: z
+    .object({
+      input_cache_read: priceEntrySchema,
+      input_cache_write: priceEntrySchema,
+    })
+    .nullish(),
   context_size: z.number().nullish(),
   title: z.string().nullish(),
 });
@@ -81,6 +91,10 @@ export const novitaProvider: ProviderDefinition = {
         pricing: compactObject({
           input: novitaPrice(model.input_token_price_per_m),
           output: novitaPrice(model.output_token_price_per_m),
+          cache_read: novitaPrice(model.pricing?.input_cache_read?.price_per_m),
+          cache_write: novitaPrice(
+            model.pricing?.input_cache_write?.price_per_m,
+          ),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_size),

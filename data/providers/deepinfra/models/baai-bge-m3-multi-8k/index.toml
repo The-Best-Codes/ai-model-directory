@@ -1,5 +1,6 @@
 id = "BAAI/bge-m3-multi-8k"
 name = "BAAI/bge-m3-multi-8k"
+release_date = "1788440830"
 
 [features]
 attachment = false
@@ -8,6 +9,9 @@ reasoning = false
 [limit]
 context = 8192
 output = 8192
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.01

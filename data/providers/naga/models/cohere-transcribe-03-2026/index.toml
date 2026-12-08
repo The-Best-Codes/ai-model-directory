@@ -1,5 +1,6 @@
 id = "cohere-transcribe-03-2026"
 name = "Cohere Transcribe"
+release_date = "1776877713"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "wan-2.7-image-pro"
 name = "Wan 2.7 Image Pro"
+release_date = "1775045909"
 
 [features]
 attachment = true

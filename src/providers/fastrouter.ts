@@ -57,7 +57,13 @@ export const fastrouterProvider: ProviderDefinition = {
     return response.data.map((model) => {
       const input = filterModalities(model.architecture.input_modalities);
       const output = filterModalities(model.architecture.output_modalities);
-      const reasoningPrice = pricePerMillion(model.pricing.internal_reasoning);
+      const internalReasoningPrice = pricePerMillion(
+        model.pricing.internal_reasoning,
+      );
+      const reasoningPrice =
+        internalReasoningPrice !== undefined && internalReasoningPrice > 0
+          ? internalReasoningPrice
+          : undefined;
 
       return compactObject({
         id: model.id,

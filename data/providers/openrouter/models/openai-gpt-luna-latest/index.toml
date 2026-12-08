@@ -1,5 +1,6 @@
 id = "~openai/gpt-luna-latest"
 name = "OpenAI: GPT Luna Latest"
+open_weights = false
 release_date = "1789130922"
 
 [features]

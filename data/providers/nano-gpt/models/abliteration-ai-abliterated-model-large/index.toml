@@ -1,5 +1,6 @@
 id = "abliteration-ai/abliterated-model-large"
 name = "Abliterated Model Large"
+open_weights = false
 release_date = "1787788800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.3
 input = 3
 output = 5

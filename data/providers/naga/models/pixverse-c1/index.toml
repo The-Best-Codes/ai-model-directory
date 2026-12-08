@@ -1,0 +1,13 @@
+id = "pixverse-c1"
+name = "PixVerse C1"
+release_date = "1775682126"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

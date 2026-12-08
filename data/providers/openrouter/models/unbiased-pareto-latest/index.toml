@@ -1,5 +1,6 @@
 id = "~unbiased/pareto-latest"
 name = "Pareto Latest"
+open_weights = false
 release_date = "1791933050"
 
 [features]

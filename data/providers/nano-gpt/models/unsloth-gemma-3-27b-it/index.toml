@@ -1,5 +1,6 @@
 id = "unsloth/gemma-3-27b-it"
 name = "Gemma 3 27B IT"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1496
 input = 0.2992
 output = 0.2992

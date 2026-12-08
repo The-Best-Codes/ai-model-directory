@@ -1,5 +1,6 @@
 id = "sdxl"
 name = "SDXL"
+release_date = "1748230528"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "sonar-pro"
 name = "Sonar Pro"
+release_date = "1741312423"
 
 [features]
 attachment = false
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 1.5
 input = 1.5
 output = 7.5

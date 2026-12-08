@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-omni-flash"
 name = "Qwen3.8 Omni Flash"
+open_weights = false
 release_date = "1789603200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.016
 input = 0.15
 output = 0.47

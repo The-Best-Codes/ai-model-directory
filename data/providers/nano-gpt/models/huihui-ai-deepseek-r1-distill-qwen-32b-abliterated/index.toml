@@ -1,5 +1,6 @@
 id = "huihui-ai/DeepSeek-R1-Distill-Qwen-32B-abliterated"
 name = "DeepSeek R1 Qwen Abliterated"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.7
 input = 1.4
 output = 1.4

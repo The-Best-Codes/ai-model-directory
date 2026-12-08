@@ -1,78 +1,122 @@
 import Decimal from "decimal.js";
-import { z } from "zod";
 
 import { fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import type { ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const tieredRateSchema = z.object({ low: z.number(), high: z.number() });
-const rateSchema = z.union([z.number(), tieredRateSchema]);
+type PriceColumn = "input" | "output" | "cache_read" | "cache_write";
 
-const docsModelSchema = z.object({
-  id: z.string(),
-  input: rateSchema,
-  output: rateSchema,
-  cache: z.union([rateSchema, z.string()]).nullish(),
-});
+const priceColumnHeaders: Record<string, PriceColumn> = {
+  input: "input",
+  output: "output",
+  "cache read": "cache_read",
+  "cache write": "cache_write",
+};
 
-const docsPricingSchema = z.object({
-  agent: z.object({ models: z.array(docsModelSchema) }),
-});
+const leadingRatePattern = /^([0-9]+(?:\.[0-9]+)?)/;
+const percentOffPattern = /^([0-9]+(?:\.[0-9]+)?)% off input$/i;
+const modelIdCellPattern = /^`([^`]+)`$/;
 
-const pricingStartMarker = "export const PRICING = ";
-const inputMultiplierPattern = /^inputx([0-9]+(?:\.[0-9]+)?)$/;
+function splitTableRow(line: string): string[] | undefined {
+  const row = line.replace(/^>\s*/, "").trim();
 
-function baseRate(rate: z.infer<typeof rateSchema>): number {
-  return typeof rate === "number" ? rate : rate.low;
-}
-
-function cacheReadPrice(
-  cache: z.infer<typeof docsModelSchema>["cache"],
-  input: number,
-): number | undefined {
-  if (cache === null || cache === undefined) {
+  if (!row.startsWith("|") || !row.endsWith("|")) {
     return undefined;
   }
 
-  if (typeof cache !== "string") {
-    return baseRate(cache);
+  return row
+    .slice(1, -1)
+    .split("|")
+    .map((cell) => cell.trim());
+}
+
+function headerColumn(cell: string): PriceColumn | undefined {
+  const label = cell
+    .replace(/\(.*\)/, "")
+    .trim()
+    .toLowerCase();
+
+  return priceColumnHeaders[label];
+}
+
+function parseRate(cell: string | undefined): number | undefined {
+  const value = cell ? leadingRatePattern.exec(cell)?.[1] : undefined;
+
+  return value === undefined ? undefined : new Decimal(value).toNumber();
+}
+
+function parseCacheRead(
+  cell: string | undefined,
+  input: number | undefined,
+): number | undefined {
+  const percentOff = cell ? percentOffPattern.exec(cell)?.[1] : undefined;
+
+  if (percentOff === undefined) {
+    return parseRate(cell);
   }
 
-  const multiplier = inputMultiplierPattern.exec(cache)?.[1];
-
-  return multiplier === undefined
+  return input === undefined
     ? undefined
-    : new Decimal(input).mul(multiplier).toNumber();
+    : new Decimal(input)
+        .mul(new Decimal(100).minus(percentOff))
+        .div(100)
+        .toNumber();
 }
 
-function extractPricingJson(text: string): unknown {
-  const start = text.indexOf(pricingStartMarker);
+function parseModelTables(text: string): ModelRecord[] {
+  const models: ModelRecord[] = [];
+  let columns: Map<PriceColumn, number> | undefined;
 
-  if (start === -1) {
-    throw new Error("Perplexity docs are missing the PRICING object");
+  for (const line of text.split("\n")) {
+    const cells = splitTableRow(line);
+
+    if (!cells) {
+      columns = undefined;
+      continue;
+    }
+
+    if (cells[0]?.toLowerCase() === "model") {
+      columns = new Map();
+
+      cells.forEach((cell, index) => {
+        const column = headerColumn(cell);
+
+        if (column) {
+          columns?.set(column, index);
+        }
+      });
+
+      continue;
+    }
+
+    const id = modelIdCellPattern.exec(cells[0] ?? "")?.[1];
+
+    if (!columns || !id) {
+      continue;
+    }
+
+    const cell = (column: PriceColumn) => {
+      const index = columns?.get(column);
+      return index === undefined ? undefined : cells[index];
+    };
+    const input = parseRate(cell("input"));
+    const pricing = compactObject({
+      input,
+      output: parseRate(cell("output")),
+      cache_read: parseCacheRead(cell("cache_read"), input),
+      cache_write: parseRate(cell("cache_write")),
+    });
+
+    models.push(
+      compactObject({
+        id,
+        pricing: Object.keys(pricing).length > 0 ? pricing : undefined,
+      }),
+    );
   }
 
-  const jsonStart = start + pricingStartMarker.length;
-  const jsonEnd = text.indexOf("\n};", jsonStart);
-
-  if (jsonEnd === -1) {
-    throw new Error("Perplexity docs PRICING object is not terminated");
-  }
-
-  return JSON.parse(text.slice(jsonStart, jsonEnd + 2));
-}
-
-function buildPricing(
-  model: z.infer<typeof docsModelSchema>,
-): ModelRecord["pricing"] {
-  const input = baseRate(model.input);
-
-  return compactObject({
-    input,
-    output: baseRate(model.output),
-    cache_read: cacheReadPrice(model.cache, input),
-  });
+  return models;
 }
 
 export const perplexityProvider: ProviderDefinition = {
@@ -88,18 +132,17 @@ export const perplexityProvider: ProviderDefinition = {
         label: "Perplexity docs error",
       },
     );
-    const { agent } = docsPricingSchema.parse(extractPricingJson(text));
+    const models = parseModelTables(text);
+
+    if (models.length === 0) {
+      throw new Error("Perplexity docs contained no model pricing tables");
+    }
 
     progress?.tick(
-      `docs.perplexity.ai/docs/agent-api/models (${agent.models.length})`,
+      `docs.perplexity.ai/docs/agent-api/models (${models.length})`,
       true,
     );
 
-    return agent.models.map((model) =>
-      compactObject({
-        id: model.id,
-        pricing: buildPricing(model),
-      }),
-    );
+    return models;
   },
 };

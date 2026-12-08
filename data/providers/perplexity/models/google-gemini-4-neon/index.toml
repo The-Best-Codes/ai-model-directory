@@ -1,0 +1,6 @@
+id = "google/gemini-4-neon"
+
+[pricing]
+cache_read = 0.15
+input = 3
+output = 15

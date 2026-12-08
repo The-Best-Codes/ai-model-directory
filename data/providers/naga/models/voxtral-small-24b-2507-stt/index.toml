@@ -1,5 +1,6 @@
 id = "voxtral-small-24b-2507-stt"
 name = "Voxtral Small 24B 2507 STT"
+release_date = "1786654002"
 
 [features]
 attachment = true

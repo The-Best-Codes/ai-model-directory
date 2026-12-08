@@ -2,7 +2,11 @@ id = "microsoft/mai-image-2.7-flash"
 name = "MAI-Image-2.7-Flash"
 release_date = "1794873600"
 
+[features]
+attachment = false
+
 [modalities]
+input = [ "text" ]
 output = [ "image" ]
 
 [pricing]

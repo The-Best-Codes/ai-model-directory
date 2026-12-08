@@ -1,6 +1,7 @@
 id = "z-ai/glm-4.6"
 knowledge_cutoff = "1743379200"
 name = "Z.ai: GLM 4.6"
+open_weights = true
 release_date = "1759235576"
 
 [features]

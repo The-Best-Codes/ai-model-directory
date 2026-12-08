@@ -10,7 +10,7 @@ context = 8192
 output = 1
 
 [modalities]
-input = [ "audio", "file", "image", "text", "video" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.2

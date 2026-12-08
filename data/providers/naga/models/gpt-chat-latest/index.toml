@@ -1,0 +1,22 @@
+id = "gpt-chat-latest"
+name = "GPT Chat Latest"
+release_date = "1778000212"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 400000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.25
+input = 2.5
+output = 15

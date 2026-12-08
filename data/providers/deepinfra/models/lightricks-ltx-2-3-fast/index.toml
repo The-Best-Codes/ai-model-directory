@@ -1,6 +1,11 @@
 id = "Lightricks/LTX-2.3-Fast"
 name = "Lightricks/LTX-2.3-Fast"
+release_date = "1794015713"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

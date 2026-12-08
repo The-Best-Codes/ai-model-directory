@@ -1,5 +1,6 @@
 id = "grok-4.6"
 name = "SpaceXSI: Grok 4.6"
+open_weights = false
 release_date = "1786548957"
 
 [features]
@@ -18,5 +19,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 3
-output = 3
+cache_read = 0.02
+input = 0.08
+output = 0.24

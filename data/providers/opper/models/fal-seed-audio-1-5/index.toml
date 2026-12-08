@@ -1,0 +1,10 @@
+id = "fal/seed-audio-1.5"
+name = "Seed Audio 1.5"
+release_date = "1795996800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio" ]

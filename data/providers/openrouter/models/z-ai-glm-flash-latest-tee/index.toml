@@ -1,5 +1,6 @@
 id = "~z-ai/glm-flash-latest:tee"
 name = "Z.ai: GLM Flash Latest (TEE)"
+open_weights = false
 release_date = "1787817633"
 
 [features]

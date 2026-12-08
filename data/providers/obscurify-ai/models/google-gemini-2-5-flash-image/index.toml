@@ -2,11 +2,17 @@ id = "google/gemini-2.5-flash-image"
 name = "Google: Nano Banana (Gemini 2.5 Flash Image)"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 32768
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.039
+cache_write = 0.108333333333
 input = 0.39
 output = 3.25

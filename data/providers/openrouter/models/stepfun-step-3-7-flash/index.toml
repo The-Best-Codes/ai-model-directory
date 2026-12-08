@@ -1,5 +1,6 @@
 id = "stepfun/step-3.7-flash"
 name = "StepFun: Step 3.7 Flash"
+open_weights = true
 release_date = "1779985069"
 
 [features]

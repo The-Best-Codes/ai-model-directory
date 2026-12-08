@@ -1,0 +1,12 @@
+id = "voxtral-mini-transcribe"
+name = "Voxtral Mini Transcribe"
+release_date = "1778877024"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

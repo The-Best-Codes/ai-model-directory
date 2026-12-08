@@ -3,6 +3,7 @@ name = "gpt-4.1-mini"
 
 [features]
 attachment = true
+tool_call = true
 
 [limit]
 context = 1047576

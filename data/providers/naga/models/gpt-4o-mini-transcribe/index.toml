@@ -1,0 +1,15 @@
+id = "gpt-4o-mini-transcribe"
+name = "GPT-4o Mini Transcribe"
+release_date = "1777658151"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+
+[pricing]
+input = 0.625

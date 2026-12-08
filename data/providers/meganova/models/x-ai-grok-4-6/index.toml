@@ -1,5 +1,6 @@
 id = "x-ai/grok-4.6"
 name = "Grok-4.6"
+release_date = "1786635972"
 
 [features]
 attachment = true

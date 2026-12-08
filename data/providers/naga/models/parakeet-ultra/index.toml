@@ -1,0 +1,12 @@
+id = "parakeet-ultra"
+name = "Parakeet Ultra"
+release_date = "1793729150"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

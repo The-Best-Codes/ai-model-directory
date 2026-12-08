@@ -1,0 +1,18 @@
+id = "claude-sonnet-5.5-max-limit-inject"
+name = "Claude Sonnet 5.5 Max Limit Inject"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.064
+cache_write = 0.8
+input = 0.64
+output = 3.2

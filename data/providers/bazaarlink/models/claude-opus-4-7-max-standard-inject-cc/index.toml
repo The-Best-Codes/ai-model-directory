@@ -1,0 +1,18 @@
+id = "claude-opus-4.7-max-standard-inject-cc"
+name = "Claude Opus 4.7 Max Standard Inject Cc"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.14
+cache_write = 1.75
+input = 1.4
+output = 7

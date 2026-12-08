@@ -1,0 +1,9 @@
+id = "kling:sg/kling-image-3.0-omni"
+name = "Kling Image 3.0 Omni"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

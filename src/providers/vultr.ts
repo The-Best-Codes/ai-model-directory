@@ -104,6 +104,7 @@ export const vultrProvider: ProviderDefinition = {
         pricing: compactObject({
           input: tokenPrice(model.input_modalities, "prompt"),
           output: tokenPrice(model.output_modalities, "completion"),
+          cache_read: tokenPrice(model.input_modalities, "cached_prompt"),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(context),

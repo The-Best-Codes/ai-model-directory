@@ -1,5 +1,6 @@
 id = "kling-image-3.0-omni"
 name = "Kling Image 3.0 Omni"
+release_date = "1770142392"
 
 [features]
 attachment = true

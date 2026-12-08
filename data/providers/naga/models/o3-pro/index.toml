@@ -1,0 +1,22 @@
+id = "o3-pro"
+name = "o3 Pro"
+release_date = "1749598352"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 10
+input = 10
+output = 40

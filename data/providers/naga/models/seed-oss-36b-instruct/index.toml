@@ -1,0 +1,21 @@
+id = "seed-oss-36b-instruct"
+name = "Seed OSS 36B Instruct"
+release_date = "1755702206"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.105
+output = 0.285

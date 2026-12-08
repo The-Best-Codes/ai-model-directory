@@ -1,6 +1,7 @@
 id = "mistralai/mistral-small-24b-instruct-2501"
 knowledge_cutoff = "1698710400"
 name = "Mistral: Mistral Small 3"
+open_weights = true
 release_date = "1738255409"
 
 [features]

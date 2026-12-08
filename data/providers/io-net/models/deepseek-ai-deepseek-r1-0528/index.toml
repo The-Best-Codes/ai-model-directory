@@ -4,12 +4,15 @@ release_date = "1748532237"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 128000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.523667

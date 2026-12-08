@@ -1,6 +1,9 @@
 id = "thinkingmachines/inkling-small"
 name = "Inkling Small"
 
+[features]
+attachment = true
+
 [limit]
 context = 65536
 

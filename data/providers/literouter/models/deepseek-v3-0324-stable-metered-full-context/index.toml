@@ -1,4 +1,21 @@
 id = "deepseek-v3-0324-stable:metered:full-context"
+knowledge_cutoff = "1756684800"
+name = "DeepSeek V3 0324 Stable (Metered, Full Context)"
+release_date = "1742774400"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = true
+
+[limit]
+context = 128000
+output = 163840
 
 [modalities]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.25
+output = 1

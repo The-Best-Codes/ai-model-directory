@@ -1,3 +1,11 @@
 id = "deepseek-ai/DeepSeek-V4-Pro-0813"
-name = "deepseek-ai/DeepSeek-V4-Pro-0813"
+name = "DeepSeek-V4-Pro-0813"
+open_weights = true
 release_date = "1787068235"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

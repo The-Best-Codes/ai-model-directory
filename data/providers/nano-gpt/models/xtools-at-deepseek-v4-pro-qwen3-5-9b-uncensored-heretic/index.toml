@@ -1,5 +1,6 @@
 id = "xtools-at/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic"
 name = "DeepSeek V4 Pro Qwen3.5 9B Uncensored Heretic"
+open_weights = true
 release_date = "1794009600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.14
 input = 0.28
 output = 0.28

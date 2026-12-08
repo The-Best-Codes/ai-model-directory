@@ -1,0 +1,15 @@
+id = "ernie-5.5-flash-preview:free"
+name = "ERNIE-5.5-Flash-Preview"
+release_date = "1794333533"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

@@ -1,5 +1,6 @@
 id = "particle-ai/particle-1:free"
 name = "Particle AI: Particle-1 (free)"
+open_weights = false
 release_date = "1793207893"
 
 [features]

@@ -1,4 +1,23 @@
 id = "gemini-3.6-flash-cheap:payg"
+name = "Gemini 3.6 Flash Cheap (Pay As You Go)"
+release_date = "1784592000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0053
+input = 0.0694
+output = 0.3465

@@ -1,5 +1,6 @@
 id = "FallenMerick/MN-Violet-Lotus-12B"
 name = "MN-Violet-Lotus-12B"
+release_date = "1765571302"
 
 [features]
 attachment = false

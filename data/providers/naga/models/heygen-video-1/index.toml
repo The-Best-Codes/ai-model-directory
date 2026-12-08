@@ -1,8 +1,12 @@
 id = "heygen-video-1"
 name = "HeyGen Video"
+release_date = "1790798684"
 
 [features]
 attachment = true
+reasoning = false
+temperature = false
+tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

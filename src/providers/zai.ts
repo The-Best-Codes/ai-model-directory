@@ -27,10 +27,14 @@ const responseSchema = z.object({
   data: z.array(z.object({ id: z.string(), created: z.number().optional() })),
 });
 
+function unquoteMarkdown(text: string): string {
+  return text.replace(/^>[ \t]?/gm, "");
+}
+
 function parsePricingPage(text: string): ModelRecord[] {
   const models: ModelRecord[] = [];
 
-  for (const section of text.split(/^\s*#{2,3} /m)) {
+  for (const section of unquoteMarkdown(text).split(/^\s*#{2,3} /m)) {
     const heading = section.split("\n")[0]?.trim().toLowerCase() ?? "";
     const input: ModelModality[] =
       heading === "vision models" ? ["text", "image"] : ["text"];
@@ -82,11 +86,20 @@ function modelNamesFromTitle(title: string): string[] {
   return [first, ...variants.map((variant) => `${prefix}${variant}`)];
 }
 
-function parseModelSpecs(text: string): ModelSpecs {
+function cardTitle(title: string): string {
+  return title
+    .trim()
+    .toLowerCase()
+    .replace(/^(input|output) modalit.*$/, "$1 modality");
+}
+
+function parseModelSpecs(page: string): ModelSpecs {
+  const text = unquoteMarkdown(page);
   const cards = new Map(
     [
       ...text.matchAll(/<Card title="([^"]+)"[^>]*>\s*([^<]*?)\s*<\/Card>/g),
-    ].map((match) => [match[1]?.toLowerCase() ?? "", match[2] ?? ""]),
+      ...text.matchAll(/^\[card\] ([^\n]+)\n\s*\n([^\n]+)$/gm),
+    ].map((match) => [cardTitle(match[1] ?? ""), match[2]?.trim() ?? ""]),
   );
   const modalities = (title: string) =>
     filterModalities(cards.get(title)?.split("/"));
@@ -104,7 +117,9 @@ function parseModelSpecs(text: string): ModelSpecs {
         text.match(/maximum output length of ([\d.]+[KM]) tokens/)?.[1] ??
         "",
     ),
-    reasoning: /thinking\.type/.test(text) ? true : undefined,
+    reasoning: /thinking\.type|capabilities\/thinking-mode/.test(text)
+      ? true
+      : undefined,
   };
 }
 

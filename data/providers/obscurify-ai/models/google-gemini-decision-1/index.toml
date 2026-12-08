@@ -2,10 +2,14 @@ id = "google/gemini-decision-1"
 name = "Google AI Studio: Gemini Decision 1"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 262144
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.13

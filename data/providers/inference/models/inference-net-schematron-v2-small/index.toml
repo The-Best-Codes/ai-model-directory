@@ -3,6 +3,7 @@ name = "inference-net/schematron-v2-small"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 128000

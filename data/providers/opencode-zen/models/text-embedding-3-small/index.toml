@@ -1,0 +1,21 @@
+id = "text-embedding-3-small"
+last_updated = "1706140800"
+name = "text-embedding-3-small"
+open_weights = false
+release_date = "1706140800"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

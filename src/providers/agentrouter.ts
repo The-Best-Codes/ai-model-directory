@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -6,9 +7,34 @@ import type { ModelRecord } from "../schema.ts";
 import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const apiModelSchema = z.object({ model_name: z.string() });
+const priceBase = new Decimal(2);
+
+const apiModelSchema = z.object({
+  model_name: z.string(),
+  quota_type: z.number().optional(),
+  model_ratio: z.number().optional(),
+  completion_ratio: z.number().optional(),
+});
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
+
+function pricingFromRatios(model: z.infer<typeof apiModelSchema>) {
+  if (
+    model.quota_type !== 0 ||
+    model.model_ratio === undefined ||
+    model.model_ratio < 0
+  ) {
+    return undefined;
+  }
+
+  const input = priceBase.mul(model.model_ratio);
+  const output =
+    model.completion_ratio !== undefined && model.completion_ratio >= 0
+      ? input.mul(model.completion_ratio).toNumber()
+      : undefined;
+
+  return compactObject({ input: input.toNumber(), output });
+}
 
 function normalizeKey(id: string): string {
   return id.split("/").at(-1)!.toLowerCase().replace(/[.:]/g, "-");
@@ -56,6 +82,7 @@ export const agentrouterProvider: ProviderDefinition = {
         release_date: matched?.release_date,
         open_weights: matched?.open_weights,
         features: matched?.features,
+        pricing: pricingFromRatios(model),
         limit: matched?.limit,
         modalities: matched?.modalities,
       });

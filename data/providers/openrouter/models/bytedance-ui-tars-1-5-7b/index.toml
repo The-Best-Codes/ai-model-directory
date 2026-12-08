@@ -1,6 +1,7 @@
 id = "bytedance/ui-tars-1.5-7b"
 knowledge_cutoff = "1738281600"
 name = "ByteDance: UI-TARS 7B "
+open_weights = true
 release_date = "1753205056"
 
 [features]

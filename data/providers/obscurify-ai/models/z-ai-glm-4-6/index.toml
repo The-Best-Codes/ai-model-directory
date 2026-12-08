@@ -2,11 +2,17 @@ id = "z-ai/glm-4.6"
 name = "GLM 4.6"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 200000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.1287
+cache_write = 0.804375
 input = 0.6435
 output = 2.574

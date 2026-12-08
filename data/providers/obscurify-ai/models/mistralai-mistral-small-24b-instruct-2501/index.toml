@@ -2,10 +2,14 @@ id = "mistralai/mistral-small-24b-instruct-2501"
 name = "DeepInfra: Mistral Small 3"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 32768
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.065

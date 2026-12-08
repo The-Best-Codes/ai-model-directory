@@ -1,0 +1,21 @@
+id = "mistralai/mistral-large-3-675b-instruct-2512-nvfp4"
+name = "Mistral-Large-3-675B-Instruct-2512-NVFP4"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.055
+output = 2.6375

@@ -2,5 +2,12 @@ id = "mistral/mistral-embed"
 name = "Mistral Embed"
 release_date = "1702252800"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
 input = 0.1

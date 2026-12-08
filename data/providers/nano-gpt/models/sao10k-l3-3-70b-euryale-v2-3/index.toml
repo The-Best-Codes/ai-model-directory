@@ -1,5 +1,6 @@
 id = "Sao10K/L3.3-70B-Euryale-v2.3"
 name = "Llama 3.3 70B Euryale"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2465
 input = 0.493
 output = 0.493

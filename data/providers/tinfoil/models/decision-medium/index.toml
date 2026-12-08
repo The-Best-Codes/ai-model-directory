@@ -4,3 +4,6 @@ release_date = "1792554331"
 
 [limit]
 context = 32768
+
+[pricing]
+input = 0.06

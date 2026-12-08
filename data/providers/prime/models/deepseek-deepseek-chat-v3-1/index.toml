@@ -1,5 +1,7 @@
 id = "deepseek/deepseek-chat-v3.1"
+knowledge_cutoff = "1743379200"
 name = "DeepSeek V3.1"
+open_weights = true
 
 [features]
 attachment = false

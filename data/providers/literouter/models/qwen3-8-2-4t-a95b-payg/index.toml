@@ -1,4 +1,23 @@
 id = "qwen3.8-2.4t-a95b:payg"
+name = "Qwen3.8 2.4T A95B (Pay As You Go)"
+release_date = "1786492800"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 900000
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0498
+input = 1.0789
+output = 3.2367

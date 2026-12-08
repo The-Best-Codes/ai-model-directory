@@ -1,0 +1,22 @@
+id = "codestral-embed"
+last_updated = "1748390400"
+name = "Codestral Embed"
+open_weights = false
+release_date = "1748390400"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 3072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0

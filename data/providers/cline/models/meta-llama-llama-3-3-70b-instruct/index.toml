@@ -1,5 +1,6 @@
 id = "meta-llama/llama-3.3-70b-instruct"
 name = "Meta: Llama 3.3 70B Instruct"
+open_weights = true
 release_date = "1733506137"
 
 [features]

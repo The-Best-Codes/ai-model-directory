@@ -1,5 +1,6 @@
 id = "inclusionai/ling-3.0-flash-sante"
 name = "Ling-3.0-flash-Sante"
+open_weights = true
 release_date = "1795651200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.015
 input = 0.075
 output = 0.22

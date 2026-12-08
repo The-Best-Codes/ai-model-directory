@@ -1,5 +1,6 @@
 id = "routerhub/qwen4-abliterated"
 name = "Qwen4 Abliterated (RouterHub)"
+open_weights = false
 release_date = "1796601600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.025
 input = 0.25
 output = 1.5

@@ -1,5 +1,6 @@
 id = "qwen/qwen3-235b-a22b-instruct-2507"
 name = "Qwen 3 235b A22B 2507"
+open_weights = true
 release_date = "1753401600"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.047475
 input = 0.09495
 output = 0.58025

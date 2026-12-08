@@ -2,5 +2,12 @@ id = "mistral/voxtral-small-transcribe-3"
 name = "Voxtral Small Transcribe 3"
 release_date = "1792454400"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
 [pricing]
 input = 0

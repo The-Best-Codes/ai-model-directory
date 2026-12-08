@@ -1,0 +1,22 @@
+id = "cydonia-24b-v4.1"
+name = "Cydonia 24B V4.1"
+release_date = "1758931878"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 0.15
+output = 0.25

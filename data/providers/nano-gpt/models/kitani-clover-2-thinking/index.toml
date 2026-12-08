@@ -1,5 +1,6 @@
 id = "kitani/clover-2:thinking"
 name = "Clover 2 Thinking"
+open_weights = false
 release_date = "1794873600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1
 input = 0.75
 output = 1.5

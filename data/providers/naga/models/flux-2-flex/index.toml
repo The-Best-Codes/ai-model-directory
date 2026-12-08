@@ -1,5 +1,6 @@
 id = "flux-2-flex"
 name = "Flux 2 Flex"
+release_date = "1764045987"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "google/gemma4-31b-splituntied"
 name = "Gemma 4 31B Split-Untied"
+open_weights = true
 release_date = "1789603200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.1
 output = 0.3

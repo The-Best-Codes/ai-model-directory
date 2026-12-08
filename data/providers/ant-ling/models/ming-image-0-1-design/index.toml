@@ -3,11 +3,7 @@ open_weights = true
 
 [features]
 attachment = false
-temperature = true
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
-
-[pricing]
-output = 0.0045000849
+output = [ "image" ]

@@ -1,5 +1,6 @@
 id = "Gemma-4-26B-A4B-MeroMero"
 name = "Gemma 4 26B A4B MeroMero"
+open_weights = true
 release_date = "1785283200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.06
 input = 0.12
 output = 0.38

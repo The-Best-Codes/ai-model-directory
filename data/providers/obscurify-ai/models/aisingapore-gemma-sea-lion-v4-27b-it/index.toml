@@ -2,11 +2,17 @@ id = "aisingapore/gemma-sea-lion-v4-27b-it"
 name = "Public AI: Gemma SEA-LION v4 27B"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.1404
+cache_write = 0.351
 input = 0.2808
 output = 0.5616

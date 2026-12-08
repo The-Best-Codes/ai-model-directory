@@ -1,5 +1,6 @@
 id = "ernie-image"
 name = "ERNIE-Image"
+release_date = "1775832075"
 
 [features]
 attachment = false

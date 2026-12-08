@@ -19,6 +19,7 @@ const endpointPricingSchema = z.object({
   completion: z.number().nullish(),
   cacheRead: z.number().nullish(),
   cacheWrite: z.number().nullish(),
+  audio: z.object({ input: z.number().nullish() }).nullish(),
 });
 
 const endpointSchema = z.object({
@@ -106,6 +107,7 @@ export const heliconeProvider: ProviderDefinition = {
           output: nonNegativeNumber(pricing?.completion),
           cache_read: nonNegativeNumber(pricing?.cacheRead),
           cache_write: nonNegativeNumber(pricing?.cacheWrite),
+          input_audio: nonNegativeNumber(pricing?.audio?.input),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.contextLength ?? undefined),

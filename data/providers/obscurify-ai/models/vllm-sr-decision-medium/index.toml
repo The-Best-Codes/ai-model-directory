@@ -2,11 +2,17 @@ id = "vllm-sr/decision-medium"
 name = "Tinfoil: d3 Flash (Decision Medium)"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 32768
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.0351
+cache_write = 0.08775
 input = 0.0702
 output = 0

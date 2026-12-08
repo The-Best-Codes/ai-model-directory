@@ -1,12 +1,17 @@
 id = "minimax/minimax-m2.1"
-name = "MiniMax: MiniMax M2.1"
+name = "minimax-m2.1"
 open_weights = false
 
 [features]
 attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
 
 [limit]
-context = 204800
+context = 196000
+output = 8000
 
 [modalities]
 input = [ "text" ]

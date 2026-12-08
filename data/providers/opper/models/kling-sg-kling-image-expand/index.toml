@@ -1,0 +1,9 @@
+id = "kling:sg/kling-image-expand"
+name = "Kling Outpainting"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

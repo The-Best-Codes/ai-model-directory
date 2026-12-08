@@ -1,5 +1,7 @@
 id = "cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct"
+knowledge_cutoff = "1698710400"
 name = "cloudflare/@cf/mistralai/mistral-small-3.1-24b-instruct"
+open_weights = true
 release_date = "1742238937"
 
 [features]
@@ -10,6 +12,8 @@ tool_call = true
 
 [limit]
 context = 128000
+input = 128000
+output = 102400
 
 [modalities]
 input = [ "image", "text" ]

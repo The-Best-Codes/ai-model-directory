@@ -1,0 +1,18 @@
+id = "claude-fable-5-max-limit-inject"
+name = "Claude Fable 5 Max Limit Inject"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.32
+cache_write = 4
+input = 3.2
+output = 16

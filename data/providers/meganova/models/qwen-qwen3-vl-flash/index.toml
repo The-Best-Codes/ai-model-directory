@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3-VL-Flash"
 name = "Qwen3-VL-Flash"
+release_date = "1771606259"
 
 [features]
 attachment = true

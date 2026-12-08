@@ -1,4 +1,9 @@
 id = "claude-haiku-4.5-thinking-cheap:metered:full-context"
+name = "Claude Haiku 4.5 Thinking Cheap (Metered, Full Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 1
+output = 5

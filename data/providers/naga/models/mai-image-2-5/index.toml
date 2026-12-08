@@ -1,5 +1,6 @@
 id = "mai-image-2.5"
 name = "MAI-Image-2.5"
+release_date = "1780424896"
 
 [features]
 attachment = true

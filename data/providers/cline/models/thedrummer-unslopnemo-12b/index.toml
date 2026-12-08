@@ -1,5 +1,6 @@
 id = "thedrummer/unslopnemo-12b"
 name = "TheDrummer: UnslopNemo 12B"
+open_weights = true
 release_date = "1731103448"
 
 [features]

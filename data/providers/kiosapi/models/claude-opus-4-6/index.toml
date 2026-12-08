@@ -1,5 +1,6 @@
 id = "claude-opus-4-6"
 name = "Anthropic: Claude Opus 4.6"
+open_weights = false
 release_date = "1770219050"
 
 [features]
@@ -18,5 +19,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.5
-output = 7.5
+cache_read = 0.01
+cache_write = 0.125
+input = 0.1
+output = 0.5

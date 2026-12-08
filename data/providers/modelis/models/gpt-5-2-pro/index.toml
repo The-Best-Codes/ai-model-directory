@@ -1,5 +1,6 @@
 id = "gpt-5.2-pro"
 name = "OpenAI: GPT-5.2 Pro"
+open_weights = false
 release_date = "1765389780"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 26.0824920804
-output = 208.659936643
+input = 26.0600459112
+output = 208.48036729

@@ -1,5 +1,6 @@
 id = "qwen/qwen3.7-max"
 name = "Qwen: Qwen3.7 Max"
+open_weights = false
 release_date = "1779376861"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 3.7260702972
-output = 11.1782108916
+input = 3.7228637016
+output = 11.1685911048

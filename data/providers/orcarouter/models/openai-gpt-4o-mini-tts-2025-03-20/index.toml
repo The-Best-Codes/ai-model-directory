@@ -2,6 +2,10 @@ id = "openai/gpt-4o-mini-tts-2025-03-20"
 
 [features]
 attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
 
 [modalities]
 input = [ "text" ]

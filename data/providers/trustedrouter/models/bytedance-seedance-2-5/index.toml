@@ -4,6 +4,10 @@ open_weights = false
 
 [features]
 attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
 
 [limit]
 context = 15000
@@ -14,4 +18,4 @@ output = [ "video" ]
 
 [pricing]
 input = 0
-output = 0
+output = 11.2885

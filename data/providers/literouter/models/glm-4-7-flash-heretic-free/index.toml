@@ -1,4 +1,9 @@
 id = "glm-4.7-flash-heretic:free"
+name = "GLM 4.7 Flash Heretic (Free)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

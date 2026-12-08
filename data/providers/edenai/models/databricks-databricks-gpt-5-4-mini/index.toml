@@ -1,4 +1,5 @@
 id = "databricks/databricks-gpt-5-4-mini"
+knowledge_cutoff = "1756598400"
 name = "databricks/databricks-gpt-5-4-mini"
 release_date = "1781107854"
 
@@ -10,6 +11,8 @@ tool_call = true
 
 [limit]
 context = 400000
+input = 272000
+output = 128000
 
 [modalities]
 input = [ "file", "image", "text" ]

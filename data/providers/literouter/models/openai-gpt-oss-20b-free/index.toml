@@ -1,4 +1,9 @@
 id = "openai-gpt-oss-20b:free"
+name = "Openai GPT OSS 20B (Free)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

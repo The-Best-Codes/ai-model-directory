@@ -2,11 +2,17 @@ id = "anthropic/claude-opus-4.1"
 name = "Claude 4.1 Opus"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 200000
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 1.755
+cache_write = 21.9375
 input = 17.55
 output = 87.75

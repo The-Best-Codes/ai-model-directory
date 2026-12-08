@@ -1,5 +1,6 @@
 id = "claude-haiku-5-5"
 name = "Anthropic: Claude Haiku 5.5"
+open_weights = false
 release_date = "1791397883"
 
 [features]
@@ -18,5 +19,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.5
-output = 1.5
+cache_read = 0.0002
+cache_write = 0.0025
+input = 0.002
+output = 0.01

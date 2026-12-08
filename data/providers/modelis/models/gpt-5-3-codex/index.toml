@@ -1,5 +1,6 @@
 id = "gpt-5.3-codex"
 name = "OpenAI: GPT-5.3-Codex"
+open_weights = false
 release_date = "1771959164"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 2.1735410067
-output = 17.3883280536
+input = 2.1716704926
+output = 17.3733639408

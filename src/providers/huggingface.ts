@@ -12,12 +12,16 @@ import type { ProviderDefinition } from "./types.ts";
 
 const providerEntrySchema = z.object({
   context_length: z.number().optional(),
+  max_completion_tokens: z.number().nullish(),
   pricing: z
     .object({
       input: z.number().optional(),
       output: z.number().optional(),
+      input_cache_read: z.number().nullish(),
+      input_cache_write: z.number().nullish(),
     })
     .optional(),
+  supported_parameters: z.array(z.string()).nullish(),
   supports_tools: z.boolean().optional(),
   supports_structured_output: z.boolean().optional(),
   is_model_author: z.boolean().optional(),
@@ -32,6 +36,7 @@ const apiModelSchema = z.object({
       output_modalities: z.array(z.string()).optional(),
     })
     .optional(),
+  reasoning: z.object({}).passthrough().nullish(),
   providers: z.array(providerEntrySchema).optional(),
 });
 
@@ -109,15 +114,28 @@ export const huggingfaceProvider: ProviderDefinition = {
         release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
           attachment: hasAttachmentSource(model.architecture?.input_modalities),
+          reasoning: model.reasoning != null,
           tool_call: capabilityProvider?.supports_tools,
           structured_output: capabilityProvider?.supports_structured_output,
+          temperature: capabilityProvider?.supported_parameters
+            ? capabilityProvider.supported_parameters.includes("temperature")
+            : undefined,
         }),
         pricing: compactObject({
           input: nonNegativeNumber(pricingProvider?.pricing?.input),
           output: nonNegativeNumber(pricingProvider?.pricing?.output),
+          cache_read: nonNegativeNumber(
+            pricingProvider?.pricing?.input_cache_read,
+          ),
+          cache_write: nonNegativeNumber(
+            pricingProvider?.pricing?.input_cache_write,
+          ),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(contextProvider?.context_length),
+          output: integerGreaterThanZero(
+            contextProvider?.max_completion_tokens,
+          ),
         }),
         modalities: compactObject({ input, output }),
       });

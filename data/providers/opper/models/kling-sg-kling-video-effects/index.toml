@@ -1,0 +1,9 @@
+id = "kling:sg/kling-video-effects"
+name = "Kling Video Effects"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

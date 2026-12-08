@@ -1,5 +1,6 @@
 id = "Pro/zai-org/GLM-5.1"
 name = "Z.ai: GLM 5.1"
+open_weights = true
 release_date = "1775578025"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.83446860965
-output = 5.7654727732
+input = 1.83288989575
+output = 5.76051110094

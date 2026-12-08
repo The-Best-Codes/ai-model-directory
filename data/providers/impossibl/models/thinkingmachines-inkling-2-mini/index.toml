@@ -1,5 +1,9 @@
 id = "thinkingmachines/inkling-2-mini"
 name = "Inkling 2 Mini"
+release_date = "1795132800"
+
+[features]
+attachment = true
 
 [limit]
 context = 1048576

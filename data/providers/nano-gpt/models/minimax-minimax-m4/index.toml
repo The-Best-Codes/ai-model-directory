@@ -1,5 +1,6 @@
 id = "minimax/minimax-m4"
 name = "MiniMax M4"
+open_weights = false
 release_date = "1796256000"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.8
 output = 3.1

@@ -1,6 +1,7 @@
 id = "meta-llama/llama-4-maverick"
 knowledge_cutoff = "1725062400"
 name = "Meta: Llama 4 Maverick"
+open_weights = true
 release_date = "1743881822"
 
 [features]
@@ -19,5 +20,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.447128435664
-output = 1.78851374266
+input = 0.446743644192
+output = 1.78697457677

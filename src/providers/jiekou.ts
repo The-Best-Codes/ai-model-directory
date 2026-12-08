@@ -16,6 +16,10 @@ import type { ProviderDefinition } from "./types.ts";
 
 const priceDivisor = new Decimal(10_000);
 
+const priceEntrySchema = z
+  .object({ price_per_m_decimal: z.string().nullish() })
+  .nullish();
+
 const apiModelSchema = z.object({
   id: z.string(),
   created: z.number().nullish(),
@@ -25,6 +29,12 @@ const apiModelSchema = z.object({
   max_output_tokens: z.number().nullish(),
   input_token_price_per_m: z.number().nullish(),
   output_token_price_per_m: z.number().nullish(),
+  pricing: z
+    .object({
+      input_cache_read: priceEntrySchema,
+      input_cache_write: priceEntrySchema,
+    })
+    .nullish(),
   features: z.array(z.string()).nullish(),
   input_modalities: z.array(z.string()).nullish(),
   output_modalities: z.array(z.string()).nullish(),
@@ -42,6 +52,20 @@ function priceFromUnits(value: number | null | undefined): number | undefined {
   }
 
   return new Decimal(value).div(priceDivisor).toNumber();
+}
+
+function priceFromDecimal(
+  entry: z.infer<typeof priceEntrySchema>,
+): number | undefined {
+  const value = entry?.price_per_m_decimal;
+
+  if (!value) {
+    return undefined;
+  }
+
+  const price = new Decimal(value);
+
+  return price.isFinite() && price.gte(0) ? price.toNumber() : undefined;
 }
 
 export const jiekouProvider: ProviderDefinition = {
@@ -95,6 +119,8 @@ export const jiekouProvider: ProviderDefinition = {
         pricing: compactObject({
           input: priceFromUnits(model.input_token_price_per_m),
           output: priceFromUnits(model.output_token_price_per_m),
+          cache_read: priceFromDecimal(model.pricing?.input_cache_read),
+          cache_write: priceFromDecimal(model.pricing?.input_cache_write),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_size),

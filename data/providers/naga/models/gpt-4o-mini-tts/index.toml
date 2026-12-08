@@ -1,5 +1,6 @@
 id = "gpt-4o-mini-tts"
 name = "GPT-4o Mini TTS"
+release_date = "1748186627"
 
 [features]
 attachment = false

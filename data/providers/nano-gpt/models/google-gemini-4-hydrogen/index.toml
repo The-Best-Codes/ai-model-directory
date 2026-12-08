@@ -1,5 +1,6 @@
 id = "google/gemini-4-hydrogen"
 name = "Gemini 4 Hydrogen"
+open_weights = false
 release_date = "1794528000"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.075
 input = 1.5
 output = 7.5

@@ -1,0 +1,16 @@
+id = "mistral/small"
+name = "mistral/small"
+open_weights = true
+release_date = "1759276800"
+
+[features]
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.325684878
+output = 0.325684878

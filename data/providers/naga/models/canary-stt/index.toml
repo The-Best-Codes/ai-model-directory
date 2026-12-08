@@ -1,8 +1,12 @@
 id = "canary-stt"
 name = "Canary Speech-to-Text"
+release_date = "1743779334"
 
 [features]
 attachment = true
+reasoning = false
+temperature = false
+tool_call = false
 
 [modalities]
 input = [ "audio" ]

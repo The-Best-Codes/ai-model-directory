@@ -1,5 +1,6 @@
 id = "google/gemini-4-neon"
 name = "Google: Gemini 4 Neon"
+open_weights = false
 release_date = "1795006977"
 
 [features]

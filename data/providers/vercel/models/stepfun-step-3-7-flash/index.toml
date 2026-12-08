@@ -1,10 +1,14 @@
 id = "stepfun/step-3.7-flash"
+knowledge_cutoff = "1772323200"
 name = "Step 3.7 Flash"
+open_weights = true
 release_date = "1779926400"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = true
 tool_call = true
 
 [limit]

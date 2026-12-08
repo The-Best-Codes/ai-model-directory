@@ -1,5 +1,6 @@
 id = "mistralai/codestral-2508"
 name = "Codestral 2508"
+open_weights = false
 release_date = "1754006400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.15
 input = 0.3
 output = 0.9

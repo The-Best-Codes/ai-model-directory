@@ -1,5 +1,6 @@
 id = "Byteplus/seedance-1-0-lite-t2v-250428"
 name = "Seedance-1.0-Lite-Text-to-Video"
+release_date = "1765571302"
 
 [features]
 attachment = false

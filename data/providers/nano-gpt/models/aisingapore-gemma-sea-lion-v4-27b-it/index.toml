@@ -1,5 +1,6 @@
 id = "aisingapore/gemma-sea-lion-v4-27b-it"
 name = "Gemma SEA-LION v4 27B"
+open_weights = false
 release_date = "1792022400"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.12
 input = 0.24
 output = 0.48

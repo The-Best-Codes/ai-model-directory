@@ -1,6 +1,7 @@
 id = "qwen/qwen-plus"
 knowledge_cutoff = "1743379200"
 name = "Qwen: Qwen-Plus"
+open_weights = false
 release_date = "1738409840"
 
 [features]

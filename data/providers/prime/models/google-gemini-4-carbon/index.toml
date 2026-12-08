@@ -1,5 +1,6 @@
 id = "google/gemini-4-carbon"
 name = "Gemini 4 Carbon"
+open_weights = false
 
 [features]
 attachment = true

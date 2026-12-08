@@ -1,0 +1,21 @@
+id = "mistralai/mistral-7b-instruct-v0.2"
+name = "mistralai/Mistral-7B-Instruct-v0.2"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0.211

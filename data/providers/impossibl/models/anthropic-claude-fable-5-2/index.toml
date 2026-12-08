@@ -1,5 +1,10 @@
 id = "anthropic/claude-fable-5-2"
 name = "Claude Fable 5.2"
+release_date = "1794182400"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

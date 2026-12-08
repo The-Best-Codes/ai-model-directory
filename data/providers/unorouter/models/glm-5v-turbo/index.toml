@@ -1,5 +1,6 @@
 id = "glm-5v-turbo"
 name = "Z.ai: GLM 5V Turbo"
+open_weights = false
 release_date = "1775061458"
 
 [features]

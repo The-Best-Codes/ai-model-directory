@@ -4,6 +4,7 @@ release_date = "1794019665"
 
 [features]
 attachment = false
+reasoning = true
 structured_output = true
 
 [limit]
@@ -11,6 +12,7 @@ context = 20000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0

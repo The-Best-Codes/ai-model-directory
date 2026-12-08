@@ -1,0 +1,13 @@
+id = "boogu-image-0.1"
+name = "Boogu-Image 0.1"
+release_date = "1781740966"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

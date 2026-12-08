@@ -1,5 +1,6 @@
 id = "~deepseek/deepseek-v4-flash-latest"
 name = "DeepSeek: DeepSeek V4 Flash Latest"
+open_weights = false
 release_date = "1785606009"
 
 [features]

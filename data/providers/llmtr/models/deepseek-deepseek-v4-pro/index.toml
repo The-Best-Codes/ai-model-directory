@@ -8,9 +8,11 @@ tool_call = true
 
 [limit]
 context = 1000000
+output = 393216
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.022

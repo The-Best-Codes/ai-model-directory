@@ -1,6 +1,11 @@
 id = "Qwen/Qwen3-TTS"
 name = "Qwen/Qwen3-TTS"
+release_date = "1772791847"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

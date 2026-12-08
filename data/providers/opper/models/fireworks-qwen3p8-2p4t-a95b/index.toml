@@ -1,5 +1,6 @@
 id = "fireworks/qwen3p8-2p4t-a95b"
 name = "Qwen3.8-2.4T-A95B"
+release_date = "1786492800"
 
 [features]
 attachment = false

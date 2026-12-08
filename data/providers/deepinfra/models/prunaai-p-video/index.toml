@@ -1,6 +1,11 @@
 id = "PrunaAI/p-video"
 name = "PrunaAI/p-video"
+release_date = "1772094772"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

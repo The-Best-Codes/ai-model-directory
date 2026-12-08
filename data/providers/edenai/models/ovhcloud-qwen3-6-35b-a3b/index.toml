@@ -1,5 +1,6 @@
 id = "ovhcloud/qwen3.6-35b-a3b"
 name = "ovhcloud/qwen3.6-35b-a3b"
+open_weights = true
 release_date = "1795583523"
 
 [features]
@@ -10,6 +11,7 @@ tool_call = false
 
 [limit]
 context = 262144
+output = 65536
 
 [modalities]
 input = [ "text" ]

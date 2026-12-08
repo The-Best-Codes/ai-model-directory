@@ -1,5 +1,6 @@
 id = "ideogram-v4"
 name = "Ideogram V4"
+release_date = "1780422549"
 
 [features]
 attachment = true

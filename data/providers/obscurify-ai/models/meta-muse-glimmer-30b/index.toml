@@ -2,11 +2,17 @@ id = "meta/muse-glimmer-30b"
 name = "Muse Glimmer 30B"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0468
+cache_write = 0.511875
 input = 0.4095
 output = 1.755

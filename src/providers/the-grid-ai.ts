@@ -31,7 +31,7 @@ const apiModelSchema = z.object({
       prompt: z.number().optional(),
       completion: z.number().optional(),
     })
-    .optional(),
+    .nullish(),
   attachments: z.boolean().optional(),
   structured_output: z.boolean().optional(),
   tool_call: z.boolean().optional(),

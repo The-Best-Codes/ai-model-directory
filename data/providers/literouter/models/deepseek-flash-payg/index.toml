@@ -1,4 +1,10 @@
 id = "deepseek-flash:payg"
+name = "DeepSeek Flash (Pay As You Go)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0171
+input = 0.0683
+output = 0.1366

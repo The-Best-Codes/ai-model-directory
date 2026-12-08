@@ -1,0 +1,21 @@
+id = "bge-m3"
+last_updated = "1706572800"
+name = "BGE M3"
+open_weights = true
+release_date = "1706572800"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01
+output = 0

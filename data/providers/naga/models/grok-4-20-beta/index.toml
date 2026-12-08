@@ -1,5 +1,6 @@
 id = "grok-4.20-beta"
 name = "Grok 4.20 Beta"
+release_date = "1773574620"
 
 [features]
 attachment = true

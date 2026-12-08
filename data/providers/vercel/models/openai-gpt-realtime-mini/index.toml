@@ -1,8 +1,19 @@
 id = "openai/gpt-realtime-mini"
+knowledge_cutoff = "1696118400"
 name = "GPT-Realtime mini"
 release_date = "1760054400"
+
+[features]
+attachment = true
+temperature = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
 
 [pricing]
 cache_read = 0.06
 input = 0.6
+input_audio = 10
 output = 2.4
+output_audio = 20

@@ -1,5 +1,10 @@
 id = "xai/grok-4.5"
 name = "Grok 4.5"
+release_date = "1783468800"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 500000

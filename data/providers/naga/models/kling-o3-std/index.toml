@@ -1,0 +1,13 @@
+id = "kling-o3-std"
+name = "Kling O3 Standard"
+release_date = "1770220124"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

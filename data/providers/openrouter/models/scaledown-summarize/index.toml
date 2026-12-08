@@ -1,5 +1,6 @@
 id = "scaledown/summarize"
 name = "ScaleDown: Summarize"
+open_weights = false
 release_date = "1791893360"
 
 [features]

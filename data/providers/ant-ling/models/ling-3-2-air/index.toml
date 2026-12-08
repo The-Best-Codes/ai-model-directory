@@ -2,7 +2,7 @@ id = "Ling-3.2-air"
 open_weights = true
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 temperature = true
 
@@ -10,10 +10,10 @@ temperature = true
 context = 1000000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.015000283
-input = 0.075001415
-output = 0.225004245
+cache_read = 0.015
+input = 0.075
+output = 0.22

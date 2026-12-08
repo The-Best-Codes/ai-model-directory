@@ -1,0 +1,13 @@
+id = "ltxv-13b-0.9.8-distilled"
+name = "LTX-Video 13B 0.9.8 Distilled"
+release_date = "1752624000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

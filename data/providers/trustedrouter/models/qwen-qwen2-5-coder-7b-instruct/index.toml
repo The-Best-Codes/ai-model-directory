@@ -1,0 +1,21 @@
+id = "qwen/qwen2.5-coder-7b-instruct"
+name = "Qwen/Qwen2.5-Coder-7B-Instruct"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.7174
+output = 0.844

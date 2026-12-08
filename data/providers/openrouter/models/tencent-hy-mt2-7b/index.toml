@@ -1,5 +1,6 @@
 id = "tencent/hy-mt2-7b"
 name = "Tencent: Hy-MT2-7B"
+open_weights = true
 release_date = "1787148797"
 
 [features]

@@ -1,5 +1,6 @@
 id = "openrouter/auto"
 name = "Auto Router"
+open_weights = false
 release_date = "1793885889"
 
 [features]

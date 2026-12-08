@@ -1,5 +1,6 @@
 id = "qwen/qwen3-235b-a22b-thinking-2507"
 name = "Qwen 3 235b A22B 2507 Thinking"
+open_weights = true
 release_date = "1757548800"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.15
 input = 0.3
 output = 0.5

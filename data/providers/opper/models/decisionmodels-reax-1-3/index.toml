@@ -1,0 +1,16 @@
+id = "decisionmodels/reax-1.3"
+name = "REAX 1.3"
+release_date = "1793664000"
+
+[features]
+attachment = false
+
+[limit]
+context = 28672
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.4
+output = 0

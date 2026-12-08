@@ -2,11 +2,17 @@ id = "inclusionai/ling-3.0-flash-vl"
 name = "Ling 3.0 Flash VL"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.01404
+cache_write = 0.08775
 input = 0.0702
 output = 0.2106

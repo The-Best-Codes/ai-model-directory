@@ -2,18 +2,19 @@ id = "auto/minimax/minimax-m3/europe"
 name = "auto/minimax/minimax-m3/europe"
 
 [features]
-attachment = false
+attachment = true
+tool_call = true
 
 [limit]
 context = 1000000
 output = 64000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1191404907
-cache_write = 0.4765619628
-input = 0.4765619628
-output = 2.382809814
+cache_read = 0.1194177886
+cache_write = 0.4776711544
+input = 0.4776711544
+output = 2.388355772

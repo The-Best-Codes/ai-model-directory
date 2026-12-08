@@ -1,6 +1,7 @@
 id = "gpt-5-nano"
 knowledge_cutoff = "1717113600"
 name = "OpenAI: GPT-5 Nano"
+open_weights = false
 release_date = "1754587402"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.006210117162
-input = 0.06210117162
-output = 0.49680937296
+cache_read = 0.006204772836
+input = 0.06204772836
+output = 0.49638182688

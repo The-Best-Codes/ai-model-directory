@@ -1,0 +1,22 @@
+id = "benthecarman/inkling-2-small-uncensored"
+name = "Inkling 2 Small Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05275
+input = 0.47475
+output = 1.5825

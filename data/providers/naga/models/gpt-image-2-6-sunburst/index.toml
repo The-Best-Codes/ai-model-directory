@@ -1,0 +1,16 @@
+id = "gpt-image-2.6-sunburst"
+name = "GPT Image 2.6 Sunburst"
+release_date = "1793835357"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 2.5

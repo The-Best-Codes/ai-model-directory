@@ -2,11 +2,17 @@ id = "minimax/minimax-m2"
 name = "MiniMax M2"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 200000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.09945
+cache_write = 0.248625
 input = 0.1989
 output = 1.7901

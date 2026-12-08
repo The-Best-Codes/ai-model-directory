@@ -2,10 +2,14 @@ id = "microsoft/microsoft-decision-1.1"
 name = "Azure: Microsoft-Decision-1.1"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 32768
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.0546

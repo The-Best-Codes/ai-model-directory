@@ -1,5 +1,6 @@
 id = "scaledown/toolcall:free"
 name = "ScaleDown: Toolcall (free)"
+open_weights = false
 release_date = "1796133865"
 
 [features]

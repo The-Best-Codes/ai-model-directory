@@ -4,7 +4,7 @@ release_date = "1699228800"
 
 [features]
 attachment = false
-reasoning = true
+reasoning = false
 structured_output = true
 temperature = true
 tool_call = true
@@ -20,4 +20,3 @@ output = [ "text" ]
 [pricing]
 input = 1
 output = 2
-reasoning = 0

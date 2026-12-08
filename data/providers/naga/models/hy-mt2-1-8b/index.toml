@@ -1,0 +1,22 @@
+id = "hy-mt2-1.8b"
+name = "Hy-MT2-1.8B"
+release_date = "1787231581"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.022
+input = 0.022
+output = 0.0885

@@ -1,0 +1,13 @@
+id = "iris-z"
+name = "Iris-Z"
+release_date = "1794787200"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,22 @@
+id = "heabsy/qwen38-obl"
+name = "Qwen3.8 27B Obliterated"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 524288
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.153
+input = 0.17
+output = 1.19

@@ -1,0 +1,9 @@
+id = "recraft-ai/recraft-v3-svg"
+name = "Recraft V3 SVG"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

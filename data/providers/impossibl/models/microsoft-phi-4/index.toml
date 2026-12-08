@@ -1,5 +1,10 @@
 id = "microsoft/phi-4"
 name = "Phi-4"
+release_date = "1733961600"
+
+[features]
+attachment = false
+tool_call = false
 
 [limit]
 context = 16000

@@ -1,0 +1,18 @@
+id = "claude-sonnet-5-max-standard-inject-cc"
+name = "Claude Sonnet 5 Max Standard Inject Cc"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.056
+cache_write = 0.7
+input = 0.56
+output = 2.8

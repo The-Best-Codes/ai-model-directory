@@ -1,0 +1,13 @@
+id = "kling-v4.0"
+name = "Kling 4.0"
+release_date = "1792163914"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

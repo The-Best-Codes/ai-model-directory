@@ -1,17 +1,23 @@
 id = "moonshotai/kimi-k2.7-code-highspeed"
-name = "moonshotai/Kimi: K2.7-Code-Highspeed"
+name = "Kimi K2.7 Code HighSpeed"
 open_weights = true
 
 [features]
 attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
 
 [limit]
 context = 262144
+output = 262144
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.4009
 input = 2.0045
 output = 8.44

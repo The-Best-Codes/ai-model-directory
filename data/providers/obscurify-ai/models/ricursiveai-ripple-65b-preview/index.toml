@@ -2,11 +2,17 @@ id = "ricursiveai/ripple-65b-preview"
 name = "Gmicloud: Ripple 65B Preview"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 16384
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.0585
+cache_write = 0.2925
 input = 0.234
 output = 0.702

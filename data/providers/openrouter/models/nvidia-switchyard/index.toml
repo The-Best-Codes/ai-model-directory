@@ -1,5 +1,6 @@
 id = "nvidia/switchyard"
 name = "NVIDIA: Switchyard"
+open_weights = false
 release_date = "1790025947"
 
 [features]

@@ -1,2 +1,5 @@
 id = "nvidia/nv-embedqa-mistral-7b-v2"
 name = "nvidia/nv-embedqa-mistral-7b-v2"
+
+[modalities]
+input = [ "text" ]

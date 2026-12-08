@@ -1,4 +1,9 @@
 id = "ministral-3-14b-instruct:full-context"
+name = "Ministral 3 14B Instruct (Full Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.2

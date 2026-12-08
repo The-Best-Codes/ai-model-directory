@@ -1,0 +1,12 @@
+id = "transcribe-1-pro"
+name = "Transcribe 1 Pro"
+release_date = "1790278301"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

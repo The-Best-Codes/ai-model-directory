@@ -3,14 +3,20 @@ name = "orion-pro"
 release_date = "1795596032"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 262144
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.033
-input = 0.132
-output = 1.375
+cache_read = 0.03582533658
+input = 0.14330134632
+output = 1.4927223575

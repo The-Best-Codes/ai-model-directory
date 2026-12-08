@@ -1,5 +1,6 @@
 id = "mimo-v2.6-flash"
 name = "Xiaomi: MiMo-V2.6-Flash"
+open_weights = true
 release_date = "1790021264"
 
 [features]
@@ -18,5 +19,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 11.25
-output = 11.25
+cache_read = 0.00042
+input = 0.021
+output = 0.042

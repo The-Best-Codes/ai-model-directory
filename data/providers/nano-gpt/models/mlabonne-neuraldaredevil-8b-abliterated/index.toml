@@ -1,5 +1,6 @@
 id = "mlabonne/NeuralDaredevil-8B-abliterated"
 name = "Neural Daredevil 8B abliterated"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.22
 input = 0.44
 output = 0.44

@@ -37,24 +37,22 @@ function parsePrice(value: string): number | undefined {
   return Number.isFinite(result) && result >= 0 ? result : undefined;
 }
 
-function parsePricing(html: string): Map<string, PricingInfo> {
-  const result = new Map<string, PricingInfo>();
-  const section = html.match(
-    /children\\?":\\?"Fugu Ultra[\s\S]*?children\\?":\\?"Usage field details/,
-  )?.[0];
+const pricingSections = [
+  { slug: "fugu", heading: "Fugu", next: "Fugu Ultra" },
+  { slug: "fugu-ultra", heading: "Fugu Ultra", next: "Fugu Max" },
+  { slug: "fugu-max", heading: "Fugu Max", next: "Fugu Cyber" },
+] as const;
 
-  if (!section) {
-    return result;
-  }
+const pricingRows = [
+  { key: "input", label: "Input" },
+  { key: "output", label: "Output" },
+  { key: "cache_read", label: "Cached input" },
+] as const;
 
+function parseSectionPricing(section: string): PricingInfo {
   const pricing: PricingInfo = {};
-  const rows = [
-    { key: "input", label: "Input" },
-    { key: "output", label: "Output" },
-    { key: "cache_read", label: "Cached input" },
-  ] as const;
 
-  for (const row of rows) {
+  for (const row of pricingRows) {
     const match = section.match(
       new RegExp(
         `children\\\\?":\\\\?"${row.label}[\\s\\S]*?children\\\\?":\\\\?"(\\$+[^"\\\\]+)`,
@@ -67,8 +65,23 @@ function parsePricing(html: string): Map<string, PricingInfo> {
     }
   }
 
-  if (Object.keys(pricing).length > 0) {
-    result.set("fugu-ultra", pricing);
+  return pricing;
+}
+
+function parsePricing(html: string): Map<string, PricingInfo> {
+  const result = new Map<string, PricingInfo>();
+
+  for (const { slug, heading, next } of pricingSections) {
+    const section = html.match(
+      new RegExp(
+        `children\\\\?":\\\\?"${heading}\\\\?"[\\s\\S]*?children\\\\?":\\\\?"${next}\\\\?"`,
+      ),
+    )?.[0];
+    const pricing = section ? parseSectionPricing(section) : {};
+
+    if (Object.keys(pricing).length > 0) {
+      result.set(slug, pricing);
+    }
   }
 
   return result;

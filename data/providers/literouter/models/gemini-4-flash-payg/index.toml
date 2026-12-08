@@ -1,4 +1,10 @@
 id = "gemini-4-flash:payg"
+name = "Gemini 4 Flash (Pay As You Go)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0207
+input = 0.0827
+output = 0.4914

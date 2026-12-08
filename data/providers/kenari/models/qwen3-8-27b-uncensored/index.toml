@@ -1,5 +1,5 @@
 id = "qwen3-8-27b-uncensored"
-name = "qwen3-8-27b-uncensored"
+name = "Qwen3.8 27B Uncensored"
 
 [features]
 attachment = true
@@ -8,6 +8,7 @@ tool_call = true
 
 [limit]
 context = 262144
+output = 32768
 
 [modalities]
 input = [ "file", "image", "text", "video" ]

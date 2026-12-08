@@ -39,6 +39,9 @@ const apiModelSchema = z.object({
   context_length: z.number().nullable().optional(),
   max_output_tokens: z.number().nullable().optional(),
   model_released_at: z.string().nullable().optional(),
+  supported_parameters: z
+    .array(z.union([z.string(), z.object({ name: z.string() })]))
+    .nullish(),
   capabilities: z
     .object({
       reasoning: z.boolean().optional(),
@@ -107,6 +110,11 @@ export const empiriolabsProvider: ProviderDefinition = {
       const features = new Set(
         model.features?.map((feature) => feature.trim().toLowerCase()),
       );
+      const parameters = new Set(
+        model.supported_parameters?.map((parameter) =>
+          typeof parameter === "string" ? parameter : parameter.name,
+        ),
+      );
 
       return compactObject({
         id: model.id,
@@ -131,6 +139,7 @@ export const empiriolabsProvider: ProviderDefinition = {
             features.has("json_mode")
               ? true
               : undefined,
+          temperature: parameters.has("temperature") ? true : undefined,
         }),
         pricing:
           pricing && hasTokenPricing(pricing)

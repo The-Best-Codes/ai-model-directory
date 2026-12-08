@@ -1,5 +1,6 @@
 id = "amazon/nova-pro-v1"
 name = "Amazon Nova Pro 1.0"
+open_weights = false
 release_date = "1733184000"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.3995
 input = 0.799
 output = 3.196

@@ -1,0 +1,15 @@
+id = "magnum-v4-72b"
+name = "Magnum v4 72B"
+release_date = "1729555200"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.25
+input = 1.25
+output = 2.5

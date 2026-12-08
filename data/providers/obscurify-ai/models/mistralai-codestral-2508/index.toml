@@ -2,11 +2,17 @@ id = "mistralai/codestral-2508"
 name = "Codestral 2508"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 256000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.1755
+cache_write = 0.43875
 input = 0.351
 output = 1.053

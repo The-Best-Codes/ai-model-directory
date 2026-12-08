@@ -2,10 +2,14 @@ id = "ateron/gemma-4-dark-thoughts-v2-31b"
 name = "Featherless: Gemma 4 Dark Thoughts V2 31B"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 32768
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.624

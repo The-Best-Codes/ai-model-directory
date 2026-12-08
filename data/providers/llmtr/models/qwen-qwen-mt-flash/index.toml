@@ -7,9 +7,11 @@ attachment = false
 
 [limit]
 context = 256000
+output = 32768
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.16

@@ -1,0 +1,11 @@
+id = "fastino/gliner2-pii"
+name = "fastino/gliner2-pii"
+release_date = "1794787200"
+
+[features]
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

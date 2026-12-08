@@ -1,5 +1,6 @@
 id = "TEE/glm-5.3"
 name = "GLM 5.3 TEE"
+open_weights = true
 release_date = "1788134400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.45
 input = 1.8
 output = 5.75

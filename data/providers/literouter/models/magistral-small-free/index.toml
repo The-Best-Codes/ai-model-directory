@@ -1,4 +1,12 @@
 id = "magistral-small:free"
+name = "Magistral Small (Free)"
+
+[limit]
+context = 128000
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

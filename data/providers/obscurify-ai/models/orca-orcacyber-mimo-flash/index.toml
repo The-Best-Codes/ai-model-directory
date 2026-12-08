@@ -2,11 +2,17 @@ id = "orca/orcacyber-mimo-flash"
 name = "OrcaRouter: OrcaCyber MiMo V2.6 Flash"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 1048064
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.1755
+cache_write = 1.17
 input = 0.936
 output = 1.872

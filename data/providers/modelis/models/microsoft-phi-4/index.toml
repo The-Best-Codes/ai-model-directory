@@ -1,6 +1,7 @@
 id = "microsoft/phi-4"
 knowledge_cutoff = "1719705600"
 name = "Microsoft: Phi 4"
+open_weights = true
 release_date = "1736489872"
 
 [features]
@@ -19,5 +20,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.193755655454
-output = 0.417310930718
+input = 0.193588912483
+output = 0.416951799706

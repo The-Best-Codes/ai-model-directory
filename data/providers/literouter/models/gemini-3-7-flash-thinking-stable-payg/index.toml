@@ -1,4 +1,24 @@
 id = "gemini-3.7-flash-thinking-stable:payg"
+knowledge_cutoff = "1785542400"
+name = "Gemini 3.7 Flash Thinking Stable (Pay As You Go)"
+release_date = "1786579200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.1311
+input = 0.5244
+output = 2.6219

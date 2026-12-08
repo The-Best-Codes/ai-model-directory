@@ -5,6 +5,8 @@ release_date = "1782777600"
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = true
 tool_call = false
 
 [limit]
@@ -13,8 +15,9 @@ output = 57920
 
 [modalities]
 input = [ "file", "image", "text", "video" ]
-output = [ "text" ]
+output = [ "text", "video" ]
 
 [pricing]
 input = 1.5
+input_audio = 1.5
 output = 9

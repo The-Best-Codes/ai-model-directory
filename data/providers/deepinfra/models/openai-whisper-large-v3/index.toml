@@ -1,6 +1,11 @@
 id = "openai/whisper-large-v3"
 name = "openai/whisper-large-v3"
+release_date = "1721252959"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

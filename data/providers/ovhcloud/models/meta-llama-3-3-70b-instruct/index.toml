@@ -2,9 +2,19 @@ id = "Meta-Llama-3_3-70B-Instruct"
 name = "Meta-Llama-3_3-70B-Instruct"
 release_date = "1743520231"
 
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
 [limit]
 context = 131072
 output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0

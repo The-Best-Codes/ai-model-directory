@@ -1,5 +1,6 @@
 id = "qwen3.7-max"
 name = "Qwen3.7 Max"
+release_date = "1779376861"
 
 [features]
 attachment = false
@@ -17,5 +18,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.1475
+cache_write = 0.921875
 input = 0.7375
 output = 2.2125

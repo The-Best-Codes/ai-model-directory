@@ -1,4 +1,5 @@
 id = "dreamshaper-v1"
+name = "Dreamshaper V1"
 
 [modalities]
 output = [ "image" ]

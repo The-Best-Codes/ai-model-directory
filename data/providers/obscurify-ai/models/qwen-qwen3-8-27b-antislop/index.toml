@@ -2,11 +2,17 @@ id = "qwen/qwen3.8-27b-antislop"
 name = "Qwen 3.8 27B Antislop"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0585
+cache_write = 0.14625
 input = 0.117
 output = 0.702

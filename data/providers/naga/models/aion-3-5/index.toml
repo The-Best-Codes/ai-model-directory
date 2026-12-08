@@ -1,5 +1,6 @@
 id = "aion-3.5"
 name = "Aion 3.5"
+release_date = "1790170961"
 
 [features]
 attachment = false

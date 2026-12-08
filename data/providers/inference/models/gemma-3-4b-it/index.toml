@@ -3,6 +3,7 @@ name = "gemma-3-4b-it"
 
 [features]
 attachment = true
+tool_call = false
 
 [limit]
 context = 131072

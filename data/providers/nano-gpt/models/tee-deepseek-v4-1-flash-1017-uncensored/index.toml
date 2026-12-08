@@ -1,5 +1,6 @@
 id = "TEE/deepseek-v4.1-flash-1017-uncensored"
 name = "DeepSeek V4.1 Flash 1017 Uncensored TEE"
+open_weights = true
 release_date = "1795910400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.025
 input = 0.25
 output = 1.07

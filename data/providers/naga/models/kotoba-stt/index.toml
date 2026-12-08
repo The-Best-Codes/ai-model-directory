@@ -1,5 +1,6 @@
 id = "kotoba-stt"
 name = "Kotoba STT"
+release_date = "1791555408"
 
 [features]
 attachment = true

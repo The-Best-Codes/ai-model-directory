@@ -1,5 +1,6 @@
 id = "gpt-image-2.5-flare-2026-09-08"
 name = "GPT Image 2.5 Flare"
+release_date = "1788916350"
 
 [features]
 attachment = true

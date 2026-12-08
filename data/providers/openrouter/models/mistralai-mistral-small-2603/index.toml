@@ -1,5 +1,6 @@
 id = "mistralai/mistral-small-2603"
 name = "Mistral: Mistral Small 4"
+open_weights = true
 release_date = "1773695685"
 
 [features]

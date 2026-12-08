@@ -1,3 +1,11 @@
 id = "XGenerationLab/XiYanSQL-QwenCoder-32B-2412"
-name = "XGenerationLab/XiYanSQL-QwenCoder-32B-2412"
+name = "XiYanSQL-QwenCoder-32B-2412"
+open_weights = true
 release_date = "1732517497"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

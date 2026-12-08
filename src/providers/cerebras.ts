@@ -14,6 +14,7 @@ const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().optional(),
   created: z.number(),
+  hugging_face_id: z.string().nullish(),
   pricing: z
     .object({
       prompt: z.string().optional(),
@@ -73,6 +74,7 @@ export const cerebrasProvider: ProviderDefinition = {
           model.created > 0
             ? timestampFromUnixSeconds(model.created)
             : undefined,
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: vision,
           reasoning: model.capabilities?.reasoning,

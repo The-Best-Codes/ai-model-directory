@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-k3:batch"
 name = "MoonshotAI: Kimi K3 (batch)"
+open_weights = true
 release_date = "1784215858"
 
 [features]

@@ -2,11 +2,17 @@ id = "openai/gpt-4.1-mini"
 name = "GPT 4.1 Mini"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1047576
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.117
+cache_write = 0.585
 input = 0.468
 output = 1.872

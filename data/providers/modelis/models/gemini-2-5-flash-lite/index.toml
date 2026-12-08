@@ -1,6 +1,7 @@
 id = "gemini-2.5-flash-lite"
 knowledge_cutoff = "1738281600"
 name = "Google: Gemini 2.5 Flash Lite"
+open_weights = false
 release_date = "1753200276"
 
 [features]
@@ -19,5 +20,5 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.12420234324
-output = 0.49680937296
+input = 0.12409545672
+output = 0.49638182688

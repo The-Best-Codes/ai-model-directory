@@ -1,4 +1,24 @@
 id = "grok-4.6-cheap:payg"
+knowledge_cutoff = "1772323200"
+name = "Grok 4.6 Cheap (Pay As You Go)"
+release_date = "1786492800"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 500000
+output = 450000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0576
+input = 0.2304
+output = 0.6912

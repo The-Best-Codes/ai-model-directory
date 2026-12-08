@@ -1,5 +1,7 @@
 id = "mistralai/mistral-nemo"
+knowledge_cutoff = "1714435200"
 name = "Mistral Nemo"
+open_weights = true
 
 [features]
 attachment = false

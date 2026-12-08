@@ -1,10 +1,12 @@
 id = "alibaba/qwen3-embedding-8b"
 name = "Qwen3 Embedding 8B"
+open_weights = true
 release_date = "1749081600"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = false
 tool_call = false
 
 [limit]
@@ -13,6 +15,7 @@ output = 32768
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.01

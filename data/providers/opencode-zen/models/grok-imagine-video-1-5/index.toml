@@ -1,0 +1,18 @@
+id = "grok-imagine-video-1.5"
+last_updated = "1780099200"
+name = "Grok Imagine Video 1.5"
+open_weights = false
+release_date = "1780099200"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1024
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

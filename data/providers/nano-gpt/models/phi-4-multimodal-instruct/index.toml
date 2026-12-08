@@ -1,5 +1,6 @@
 id = "phi-4-multimodal-instruct"
 name = "Phi 4 Multimodal"
+open_weights = true
 release_date = "1753488000"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.0349999995
 input = 0.069999999
 output = 0.109999996

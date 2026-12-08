@@ -1,5 +1,6 @@
 id = "anthropic/claude-opus-5.5"
 name = "Claude Opus 5.5"
+open_weights = false
 
 [features]
 attachment = true

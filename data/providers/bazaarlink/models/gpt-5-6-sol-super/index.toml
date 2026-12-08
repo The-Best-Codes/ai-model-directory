@@ -1,0 +1,17 @@
+id = "gpt-5.6-sol-super"
+name = "GPT-5.6 Sol Super"
+
+[features]
+attachment = false
+
+[limit]
+context = 272000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.125
+input = 1.25
+output = 7.5

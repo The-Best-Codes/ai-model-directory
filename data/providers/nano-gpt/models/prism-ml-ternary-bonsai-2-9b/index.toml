@@ -1,5 +1,6 @@
 id = "prism-ml/ternary-bonsai-2-9b"
 name = "Ternary Bonsai2 9B"
+open_weights = true
 release_date = "1792713600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.04
 input = 0.08
 output = 0.13

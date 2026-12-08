@@ -1,6 +1,6 @@
 id = "novita/inclusionai/ling-3.1-flash"
 name = "Ling 3.1 Flash"
-release_date = "1790812800"
+release_date = "1792627200"
 
 [features]
 attachment = false

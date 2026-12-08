@@ -1,5 +1,6 @@
 id = "gemini/gemini-4-carbon"
 name = "Gemini-4-Carbon"
+release_date = "1794428403"
 
 [features]
 attachment = true

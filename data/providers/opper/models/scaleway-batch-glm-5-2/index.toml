@@ -1,0 +1,22 @@
+id = "scaleway-batch/glm-5.2"
+name = "GLM-5.2"
+release_date = "1781568000"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.97614
+output = 2.92842

@@ -22,11 +22,11 @@ const apiModelSchema = z.object({
       output: z.number().optional(),
     })
     .optional(),
-  capabilities: z
+  reasoning: z
     .object({
-      reasoning_effort: z.boolean().optional(),
+      modes: z.object({ supported: z.array(z.string()).optional() }).nullish(),
     })
-    .optional(),
+    .nullish(),
   modalities: z
     .object({
       input: z.array(z.string()).optional(),
@@ -65,7 +65,9 @@ export const incoProvider: ProviderDefinition = {
           : undefined,
         features: compactObject({
           attachment: hasAttachmentSource(model.modalities?.input),
-          reasoning: model.capabilities?.reasoning_effort,
+          reasoning: model.reasoning
+            ? (model.reasoning.modes?.supported?.includes("enabled") ?? true)
+            : undefined,
         }),
         pricing: compactObject({
           input: nonNegativeNumber(model.pricing?.input),

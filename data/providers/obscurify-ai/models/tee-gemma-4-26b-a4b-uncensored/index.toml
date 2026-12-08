@@ -2,11 +2,16 @@ id = "tee/gemma-4-26b-a4b-uncensored"
 name = "Phala: Gemma 4 26B A4B Uncensored TEE"
 
 [features]
+attachment = false
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.065
 input = 0.195
 output = 0.91

@@ -1,5 +1,6 @@
 id = "TEE/qwen3.8-27b"
 name = "Qwen3.8 27B TEE"
+open_weights = true
 release_date = "1787529600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.2
 output = 2.5

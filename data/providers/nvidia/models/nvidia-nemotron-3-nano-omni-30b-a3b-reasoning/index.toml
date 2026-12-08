@@ -1,2 +1,15 @@
 id = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-name = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+name = "Log in once; the token is cached at ~/.cache/huggingface/token"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]

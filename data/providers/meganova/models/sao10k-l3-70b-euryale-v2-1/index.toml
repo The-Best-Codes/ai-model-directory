@@ -1,5 +1,6 @@
 id = "Sao10K/L3-70B-Euryale-v2.1"
 name = "L3-70B-Euryale-v2.1"
+release_date = "1765571302"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "mistralai/ministral-3b-2512"
 name = "Mistral: Ministral 3 3B 2512"
+open_weights = true
 release_date = "1764681560"
 
 [features]

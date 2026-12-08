@@ -1,5 +1,6 @@
 id = "eleven-multilingual-v2"
 name = "Eleven Multilingual v2"
+release_date = "1748186652"
 
 [features]
 attachment = false

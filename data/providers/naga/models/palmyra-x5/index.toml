@@ -1,0 +1,22 @@
+id = "palmyra-x5"
+name = "Palmyra X5"
+release_date = "1769003823"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 1040000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3
+input = 0.3
+output = 3

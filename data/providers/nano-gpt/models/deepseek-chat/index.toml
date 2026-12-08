@@ -1,5 +1,6 @@
 id = "deepseek-chat"
 name = "DeepSeek V3-0324"
+open_weights = true
 release_date = "1740614400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.29
 input = 0.29
 output = 1.16

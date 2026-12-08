@@ -13,18 +13,18 @@ function tokenPrices(text: string): ModelRecord["pricing"] {
     input: [
       /^Input text$/,
       /^Input$/,
-      /^Input <=\d+k$/,
+      /^Input <=?\d+k$/,
       /^Short-context input$/,
     ],
     output: [
       /^Output text$/,
       /^Output$/,
-      /^Output <=\d+k$/,
+      /^Output <=?\d+k$/,
       /^Short-context output$/,
     ],
     cache_read: [
       /^Cached input$/,
-      /^Cached input <=\d+k$/,
+      /^Cached input <=?\d+k$/,
       /^Short-context cached input$/,
     ],
     cache_write: [/^Cache creation$/, /^Short-context cache write$/],
@@ -47,6 +47,8 @@ function tokenPrices(text: string): ModelRecord["pricing"] {
   }
   return compactObject(pricing);
 }
+
+const toolTags = ["Function Calling", "Tool Calling", "Tool Use"];
 
 export const cloudflareWorkersAiProvider: ProviderDefinition = {
   name: "cloudflare-workers-ai",
@@ -175,10 +177,12 @@ export const cloudflareWorkersAiProvider: ProviderDefinition = {
               ? capabilities.includes("Reasoning") ||
                 (thirdParty ? undefined : false)
               : undefined,
-          tool_call: capabilities
-            ? capabilities.includes("Function calling") ||
-              (thirdParty ? undefined : false)
-            : undefined,
+          tool_call: toolTags.some((tag) => tags.includes(tag))
+            ? true
+            : capabilities
+              ? capabilities.includes("Function calling") ||
+                (thirdParty ? undefined : false)
+              : undefined,
           structured_output:
             /response_format/.test(schemaText) &&
             /json_schema|json_object/.test(schemaText)

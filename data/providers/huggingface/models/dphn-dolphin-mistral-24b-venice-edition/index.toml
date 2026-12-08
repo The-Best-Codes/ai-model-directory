@@ -4,11 +4,14 @@ release_date = "1749706156"
 
 [features]
 attachment = false
+reasoning = false
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]
 context = 128000
+output = 8192
 
 [modalities]
 input = [ "text" ]

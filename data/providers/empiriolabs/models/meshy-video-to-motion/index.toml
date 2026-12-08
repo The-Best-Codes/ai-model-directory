@@ -1,0 +1,10 @@
+id = "meshy-video-to-motion"
+name = "Meshy Video to Motion"
+release_date = "1796342400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "image" ]

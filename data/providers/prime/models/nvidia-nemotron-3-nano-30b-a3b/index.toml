@@ -1,5 +1,6 @@
 id = "nvidia/nemotron-3-nano-30b-a3b"
 name = "Nemotron 3 Nano 30B A3B"
+open_weights = true
 
 [features]
 attachment = false

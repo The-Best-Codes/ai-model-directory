@@ -1,5 +1,6 @@
 id = "speakleash/bielik-11b-v3.0-instruct"
 name = "Bielik 11B v3.0"
+open_weights = true
 release_date = "1792022400"
 
 [features]
@@ -16,5 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.24
 input = 0.48
 output = 0.48

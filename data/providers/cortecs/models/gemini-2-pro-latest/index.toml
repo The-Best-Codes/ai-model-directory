@@ -3,14 +3,21 @@ name = "gemini-2-pro:latest"
 release_date = "1742125082"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 1048576
+output = 65535
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.217
-input = 1.342
-output = 8.944
+cache_read = 0.23557872842
+cache_write = 0.4233903414
+input = 1.45689702092
+output = 9.70975182944

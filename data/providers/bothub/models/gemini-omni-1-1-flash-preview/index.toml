@@ -8,6 +8,7 @@ temperature = true
 tool_call = false
 
 [limit]
+context = 65536
 output = 32000
 
 [modalities]

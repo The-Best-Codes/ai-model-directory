@@ -1,5 +1,6 @@
 id = "seed-2.0-mini"
 name = "Seed-2.0-Mini"
+release_date = "1772131107"
 
 [features]
 attachment = true
@@ -16,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01
+cache_read = 0.05
 input = 0.05
 output = 0.2

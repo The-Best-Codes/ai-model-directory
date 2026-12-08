@@ -1,0 +1,18 @@
+id = "gemini-embedding-2-preview"
+name = "Gemini Embedding 2 Preview"
+release_date = "1776436465"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+
+[pricing]
+input = 0.1

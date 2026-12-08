@@ -3,14 +3,21 @@ name = "claude-haiku-4:latest"
 release_date = "1760547600"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 200000
+output = 64000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.102
-input = 1.021
-output = 5.105
+cache_read = 0.11073285852
+cache_write = 1.38524634776
+input = 1.10841420146
+output = 5.5420710073

@@ -1,6 +1,7 @@
 id = "z-ai/glm-4.5v"
 knowledge_cutoff = "1735603200"
 name = "Z.ai: GLM 4.5V"
+open_weights = true
 release_date = "1754922288"
 
 [features]

@@ -1,5 +1,5 @@
 id = "vertexai/gemini-3-pro-image"
-name = "Gemini 3 Pro Image Preview"
+name = "Gemini 3 Pro Image"
 release_date = "1763596800"
 
 [features]

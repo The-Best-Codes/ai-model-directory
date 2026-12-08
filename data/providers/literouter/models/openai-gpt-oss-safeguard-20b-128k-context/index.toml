@@ -1,4 +1,5 @@
 id = "openai-gpt-oss-safeguard-20b:128k-context"
+name = "Openai GPT OSS Safeguard 20B (128K Context)"
 
 [modalities]
 output = [ "text" ]

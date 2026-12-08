@@ -2,10 +2,14 @@ id = "reka/reka-flash-3"
 name = "Reka: Reka Flash 3"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 65536
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.12285

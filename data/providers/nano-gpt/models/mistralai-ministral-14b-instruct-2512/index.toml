@@ -1,5 +1,6 @@
 id = "mistralai/ministral-14b-instruct-2512"
 name = "Ministral 3 14B"
+open_weights = true
 release_date = "1764633600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.02
 input = 0.2
 output = 0.2

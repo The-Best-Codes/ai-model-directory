@@ -1,5 +1,6 @@
 id = "elorian/glimpse"
 name = "Elorian: Glimpse"
+open_weights = false
 release_date = "1792206629"
 
 [features]

@@ -1,0 +1,22 @@
+id = "xiaomi/mimo-v2.6-flash-mopd"
+name = "XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.5275
+output = 1.055

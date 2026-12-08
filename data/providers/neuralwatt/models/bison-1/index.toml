@@ -1,0 +1,20 @@
+id = "bison-1"
+name = "bison-1"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 65521
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.018
+input = 0.18
+output = 0

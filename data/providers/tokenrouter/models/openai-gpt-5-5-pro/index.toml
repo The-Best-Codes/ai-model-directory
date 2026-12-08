@@ -9,9 +9,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 30
-cache_write = 30
 input = 30
-input_audio = 30
 output = 180
-output_audio = 30

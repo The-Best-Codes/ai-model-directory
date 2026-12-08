@@ -1,5 +1,9 @@
 id = "mistral/mistral-large-3"
 name = "Mistral Large 3"
+release_date = "1764633600"
+
+[features]
+attachment = true
 
 [limit]
 context = 128000

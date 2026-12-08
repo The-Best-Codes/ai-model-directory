@@ -1,5 +1,6 @@
 id = "~google/gemini-hydrogen-latest"
 name = "Google: Gemini Hydrogen Latest"
+open_weights = false
 release_date = "1796076157"
 
 [features]

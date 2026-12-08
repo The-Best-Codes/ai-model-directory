@@ -1,5 +1,10 @@
 id = "openai/gpt-6-luna"
 name = "GPT-6 Luna"
+release_date = "1790035200"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1050000

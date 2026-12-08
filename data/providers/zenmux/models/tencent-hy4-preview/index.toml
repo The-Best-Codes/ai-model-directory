@@ -8,6 +8,7 @@ reasoning = true
 
 [limit]
 context = 1048576
+output = 64000
 
 [modalities]
 input = [ "text" ]

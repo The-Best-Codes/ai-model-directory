@@ -1,0 +1,6 @@
+id = "google/gemini-4-carbon"
+
+[pricing]
+cache_read = 0.2
+input = 4
+output = 20

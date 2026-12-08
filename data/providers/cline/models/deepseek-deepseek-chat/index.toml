@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-chat"
 name = "DeepSeek: DeepSeek V3"
+open_weights = true
 release_date = "1735241320"
 
 [features]

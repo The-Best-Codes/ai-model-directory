@@ -1,5 +1,7 @@
 id = "deepinfra/microsoft/phi-4"
+knowledge_cutoff = "1719705600"
 name = "deepinfra/microsoft/phi-4"
+open_weights = true
 release_date = "1736489872"
 
 [features]
@@ -10,6 +12,8 @@ tool_call = false
 
 [limit]
 context = 16384
+input = 4096
+output = 16384
 
 [modalities]
 input = [ "text" ]

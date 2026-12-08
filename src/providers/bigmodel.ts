@@ -39,7 +39,9 @@ function parseModalityLabels(value: string): ModelModality[] {
 function parsePricingRows(text: string): PricingRow[] {
   const rows: PricingRow[] = [];
 
-  for (const section of text.split(/^#{2,3} /m)) {
+  const unquoted = text.replace(/^>\s?/gm, "");
+
+  for (const section of unquoted.split(/^#{2,3} /m)) {
     const heading = section.split("\n")[0]?.trim() ?? "";
     const sectionModalities: ModelModality[] =
       heading === "视觉理解" ? ["text", "image"] : ["text"];

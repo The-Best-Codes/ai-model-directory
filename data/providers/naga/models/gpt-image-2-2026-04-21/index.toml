@@ -1,5 +1,6 @@
 id = "gpt-image-2-2026-04-21"
 name = "GPT Image 2"
+release_date = "1776803853"
 
 [features]
 attachment = true

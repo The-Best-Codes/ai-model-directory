@@ -1,0 +1,19 @@
+id = "nvidia/nvidia-nemotron-3.5-transcribe-30b-a4b"
+name = "nvidia/nvidia-nemotron-3.5-transcribe-30b-a4b"
+release_date = "1795155475"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.25
+output = 1

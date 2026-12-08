@@ -2,8 +2,14 @@ id = "paperinstruments/ultramarine-1-flash"
 name = "Ultramarine 1 Flash"
 
 [features]
+attachment = true
 tool_call = true
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0351
+cache_write = 0.219375
 input = 0.1755
 output = 0.585

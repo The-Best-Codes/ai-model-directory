@@ -1,5 +1,10 @@
 id = "typesafe-ai/jev"
 name = "Jev"
+release_date = "1789430400"
+
+[features]
+attachment = true
+tool_call = false
 
 [limit]
 context = 32000

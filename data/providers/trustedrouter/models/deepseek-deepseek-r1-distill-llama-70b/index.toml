@@ -1,0 +1,21 @@
+id = "deepseek/deepseek-r1-distill-llama-70b"
+name = "deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.743
+output = 3.165

@@ -1,6 +1,7 @@
 id = "nousresearch/hermes-4-405b"
 knowledge_cutoff = "1725062400"
 name = "Nous: Hermes 4 405B"
+open_weights = true
 release_date = "1756235463"
 
 [features]

@@ -2,5 +2,9 @@ id = "klingai/kling-v2.5-turbo-i2v"
 name = "Kling v2.5 Turbo Image-to-Video"
 release_date = "1758585600"
 
+[features]
+attachment = false
+
 [modalities]
+input = [ "text" ]
 output = [ "video" ]

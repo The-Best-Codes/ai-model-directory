@@ -1,5 +1,6 @@
 id = "gpt-4o-transcribe"
 name = "GPT-4o Transcribe"
+release_date = "1748324775"
 
 [features]
 attachment = true

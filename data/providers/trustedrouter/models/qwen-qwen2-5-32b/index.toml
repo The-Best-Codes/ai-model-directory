@@ -1,0 +1,21 @@
+id = "qwen/qwen2.5-32b"
+name = "Qwen/Qwen2.5-32B"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.8696
+output = 5.064

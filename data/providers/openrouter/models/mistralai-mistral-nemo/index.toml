@@ -1,6 +1,7 @@
 id = "mistralai/mistral-nemo"
 knowledge_cutoff = "1714435200"
 name = "Mistral: Mistral Nemo"
+open_weights = true
 release_date = "1721347200"
 
 [features]

@@ -1,0 +1,12 @@
+id = "transcribe-1"
+name = "Transcribe 1"
+release_date = "1785353735"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

@@ -1,0 +1,13 @@
+id = "vidu-q3-turbo"
+name = "Vidu Q3 Turbo"
+release_date = "1770409375"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

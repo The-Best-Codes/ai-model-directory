@@ -1,0 +1,15 @@
+id = "weaver"
+name = "Weaver (alpha)"
+release_date = "1690934400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 0.15
+output = 0.25

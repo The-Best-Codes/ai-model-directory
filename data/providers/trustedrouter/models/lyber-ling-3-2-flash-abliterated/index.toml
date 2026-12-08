@@ -1,0 +1,23 @@
+id = "lyber/ling-3.2-flash-abliterated"
+name = "Ling 3.2 Flash Abliterated/Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.024476
+input = 0.24476
+output = 0.83556

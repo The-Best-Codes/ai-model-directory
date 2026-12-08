@@ -1,5 +1,6 @@
 id = "muse-wonder"
 name = "Meta: Muse Wonder"
+open_weights = false
 release_date = "1791807945"
 
 [features]

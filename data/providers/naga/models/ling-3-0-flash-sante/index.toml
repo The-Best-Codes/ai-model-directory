@@ -1,5 +1,6 @@
 id = "ling-3.0-flash-sante"
 name = "Ling 3.0 Flash Sante"
+release_date = "1791706472"
 
 [features]
 attachment = false

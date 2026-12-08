@@ -1,5 +1,6 @@
 id = "speech-2.8-hd"
 name = "MiniMax Speech 2.8 HD"
+release_date = "1784164001"
 
 [features]
 attachment = false

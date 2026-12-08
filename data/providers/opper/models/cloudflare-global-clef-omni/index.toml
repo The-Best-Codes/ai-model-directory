@@ -3,13 +3,13 @@ name = "Clef-omni"
 release_date = "1791504000"
 
 [features]
-attachment = false
+attachment = true
 
 [limit]
 context = 64000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.15

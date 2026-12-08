@@ -1,5 +1,6 @@
 id = "deepinfra-batch/inclusionAI/Ling-3.0-flash-VL"
 name = "Ling-3.0-flash-VL"
+release_date = "1788998400"
 
 [features]
 attachment = true

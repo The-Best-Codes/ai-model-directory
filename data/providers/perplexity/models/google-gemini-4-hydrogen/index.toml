@@ -1,0 +1,6 @@
+id = "google/gemini-4-hydrogen"
+
+[pricing]
+cache_read = 0.075
+input = 1.5
+output = 7.5

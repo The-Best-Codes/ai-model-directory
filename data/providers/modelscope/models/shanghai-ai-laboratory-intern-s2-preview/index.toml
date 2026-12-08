@@ -1,3 +1,11 @@
 id = "Shanghai_AI_Laboratory/Intern-S2-Preview"
-name = "Shanghai_AI_Laboratory/Intern-S2-Preview"
+name = "Intern-S2-Preview"
+open_weights = true
 release_date = "1778878118"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

@@ -1,5 +1,10 @@
 id = "openai/gpt-6.2-sol"
 name = "GPT-6.2 Sol"
+release_date = "1794873600"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1050000

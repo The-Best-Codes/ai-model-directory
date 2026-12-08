@@ -1,5 +1,6 @@
 id = "TEE/llama3-3-70b"
 name = "Llama 3.3 70B"
+open_weights = true
 release_date = "1751500800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 1.75
 input = 1.75
 output = 2.75

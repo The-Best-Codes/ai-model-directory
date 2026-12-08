@@ -3,14 +3,21 @@ name = "claude-4-5-sonnet"
 release_date = "1759145882"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 200000
+output = 64000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.306
-input = 3.062
-output = 15.312
+cache_read = 0.33219857556
+cache_write = 4.15573904328
+input = 3.32415698812
+output = 16.6229561731

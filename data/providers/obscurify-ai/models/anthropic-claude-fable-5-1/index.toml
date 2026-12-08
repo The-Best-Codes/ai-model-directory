@@ -2,11 +2,17 @@ id = "anthropic/claude-fable-5.1"
 name = "Claude Fable 5.1"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1000000
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.2925
+cache_write = 14.625
 input = 11.7
 output = 58.5

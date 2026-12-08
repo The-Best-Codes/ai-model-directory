@@ -1,2 +1,10 @@
 id = "nvidia/nemotron-3.5-embed-1b"
-name = "nvidia/nemotron-3.5-embed-1b"
+name = "Nemotron 3.5 Embed 1B Overview"
+release_date = "1792454400"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]

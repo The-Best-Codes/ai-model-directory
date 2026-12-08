@@ -1,5 +1,6 @@
 id = "seed-2.0-code"
 name = "Seed-2.0-Code"
+release_date = "1786550701"
 
 [features]
 attachment = true

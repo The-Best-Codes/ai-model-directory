@@ -1,8 +1,10 @@
 id = "moonshotai/Kimi-K2.7-Code"
 name = "Kimi K2.7 Code"
+open_weights = true
 
 [features]
 attachment = true
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true

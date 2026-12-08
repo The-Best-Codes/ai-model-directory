@@ -6,7 +6,3 @@ attachment = true
 
 [modalities]
 input = [ "file", "image", "text" ]
-
-[pricing]
-input = 75
-output = 150

@@ -1,5 +1,6 @@
 id = "meta/muse-ember"
 name = "Meta: Muse Ember"
+open_weights = false
 release_date = "1794247648"
 
 [features]

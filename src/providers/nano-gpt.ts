@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -16,6 +17,7 @@ const apiModelSchema = z.object({
   name: z.string().nullish(),
   context_length: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
+  open_weights: z.boolean().nullish(),
   architecture: z
     .object({
       input_modalities: z.array(z.string()).nullish(),
@@ -33,6 +35,9 @@ const apiModelSchema = z.object({
     .object({
       prompt: z.number().nullish(),
       completion: z.number().nullish(),
+      cacheReadInputPer1kTokens: z.number().nullish(),
+      cacheWriteInputPer1kTokens: z.number().nullish(),
+      audio_input: z.number().nullish(),
       currency: z.string().nullish(),
       unit: z.string().nullish(),
     })
@@ -51,6 +56,18 @@ function parseTokenPrice(
   }
 
   return nonNegativeNumber(value);
+}
+
+function parsePer1kTokenPrice(
+  value: number | null | undefined,
+  currency: string | null | undefined,
+  unit: string | null | undefined,
+): number | undefined {
+  const price = parseTokenPrice(value, currency, unit);
+
+  return price === undefined
+    ? undefined
+    : new Decimal(price).mul(1_000).toNumber();
 }
 
 export const nanoGptProvider: ProviderDefinition = {
@@ -80,6 +97,7 @@ export const nanoGptProvider: ProviderDefinition = {
         id: model.id,
         name: model.name ?? model.id,
         release_date: timestampFromUnixSeconds(model.created ?? undefined),
+        open_weights: model.open_weights ?? undefined,
         features: compactObject({
           attachment: hasAttachmentSupport(input),
           reasoning: model.capabilities?.reasoning ?? undefined,
@@ -94,6 +112,21 @@ export const nanoGptProvider: ProviderDefinition = {
           ),
           output: parseTokenPrice(
             model.pricing?.completion,
+            model.pricing?.currency,
+            model.pricing?.unit,
+          ),
+          cache_read: parsePer1kTokenPrice(
+            model.pricing?.cacheReadInputPer1kTokens,
+            model.pricing?.currency,
+            model.pricing?.unit,
+          ),
+          cache_write: parsePer1kTokenPrice(
+            model.pricing?.cacheWriteInputPer1kTokens,
+            model.pricing?.currency,
+            model.pricing?.unit,
+          ),
+          input_audio: parseTokenPrice(
+            model.pricing?.audio_input,
             model.pricing?.currency,
             model.pricing?.unit,
           ),

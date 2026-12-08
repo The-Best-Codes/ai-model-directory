@@ -1,3 +1,11 @@
 id = "nex-agi/Nex-N2.5-mini"
-name = "nex-agi/Nex-N2.5-mini"
+name = "Nex-N2.5-mini"
+open_weights = true
 release_date = "1789153448"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,22 @@
+id = "hunyuan-a13b-instruct"
+name = "Hunyuan A13B Instruct"
+release_date = "1751987664"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.07
+input = 0.07
+output = 0.285

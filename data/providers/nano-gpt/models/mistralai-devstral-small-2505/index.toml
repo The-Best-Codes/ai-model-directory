@@ -1,5 +1,6 @@
 id = "mistralai/devstral-small-2505"
 name = "Mistral Devstral Small 2505"
+open_weights = true
 release_date = "1754092800"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.03
 input = 0.06
 output = 0.06

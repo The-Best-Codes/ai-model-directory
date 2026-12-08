@@ -1,5 +1,6 @@
 id = "~anthropic/claude-haiku-latest"
 name = "Anthropic: Claude Haiku Latest"
+open_weights = false
 release_date = "1777318492"
 
 [features]

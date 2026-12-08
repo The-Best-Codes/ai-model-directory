@@ -1,5 +1,6 @@
 id = "minimax-m3.1-flash"
 name = "MiniMax: MiniMax M3.1 Flash"
+open_weights = true
 release_date = "1792379569"
 
 [features]
@@ -18,5 +19,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 11.25
-output = 11.25
+cache_read = 0.00225
+input = 0.0225
+output = 0.09

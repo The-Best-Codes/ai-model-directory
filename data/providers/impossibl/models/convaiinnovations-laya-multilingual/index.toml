@@ -1,5 +1,10 @@
 id = "convaiinnovations/laya-multilingual"
 name = "Laya Multilingual"
+release_date = "1789776000"
+
+[features]
+attachment = false
+tool_call = false
 
 [limit]
 context = 8192

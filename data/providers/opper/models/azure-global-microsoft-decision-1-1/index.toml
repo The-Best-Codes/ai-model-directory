@@ -1,0 +1,16 @@
+id = "azure:global/microsoft-decision-1.1"
+name = "Microsoft Decision 1.1"
+release_date = "1794873600"
+
+[features]
+attachment = true
+
+[limit]
+context = 32767
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.042
+output = 0

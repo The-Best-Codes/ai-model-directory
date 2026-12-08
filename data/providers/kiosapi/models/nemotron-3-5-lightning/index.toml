@@ -1,5 +1,6 @@
 id = "nemotron-3.5-lightning"
 name = "NVIDIA: Nemotron 3.5 Lightning"
+open_weights = true
 release_date = "1786452751"
 
 [features]
@@ -18,5 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0
 input = 0
 output = 0

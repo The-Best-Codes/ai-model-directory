@@ -1,5 +1,6 @@
 id = "phi-4"
 name = "Phi-4"
+release_date = "1736489872"
 
 [features]
 attachment = false
@@ -16,5 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.028
-output = 0.056
+input = 0.035
+output = 0.07

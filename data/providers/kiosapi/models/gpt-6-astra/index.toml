@@ -1,5 +1,6 @@
 id = "gpt-6-astra"
 name = "OpenAI: GPT-6 Astra"
+open_weights = false
 release_date = "1788552838"
 
 [features]
@@ -18,5 +19,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.5
-output = 3
+cache_read = 0.02
+cache_write = 0.25
+input = 0.2
+output = 1

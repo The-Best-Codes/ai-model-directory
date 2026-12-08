@@ -1,6 +1,11 @@
 id = "PrunaAI/p-image"
 name = "PrunaAI/p-image"
+release_date = "1764592268"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

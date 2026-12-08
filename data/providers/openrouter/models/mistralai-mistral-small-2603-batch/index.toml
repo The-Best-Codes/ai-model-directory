@@ -1,5 +1,6 @@
 id = "mistralai/mistral-small-2603:batch"
 name = "Mistral: Mistral Small 4 (batch)"
+open_weights = true
 release_date = "1773695685"
 
 [features]

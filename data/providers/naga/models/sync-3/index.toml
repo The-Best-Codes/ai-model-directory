@@ -1,0 +1,13 @@
+id = "sync-3"
+name = "sync-3"
+release_date = "1782086400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

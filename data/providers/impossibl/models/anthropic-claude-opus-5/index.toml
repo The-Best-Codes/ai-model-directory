@@ -1,5 +1,10 @@
 id = "anthropic/claude-opus-5"
 name = "Claude Opus 5"
+release_date = "1784851200"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

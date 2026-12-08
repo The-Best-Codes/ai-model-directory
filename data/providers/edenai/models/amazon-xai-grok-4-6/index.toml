@@ -10,6 +10,7 @@ tool_call = true
 
 [limit]
 context = 500000
+input = 500000
 
 [modalities]
 input = [ "image", "text" ]

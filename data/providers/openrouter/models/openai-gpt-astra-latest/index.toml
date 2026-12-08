@@ -1,5 +1,6 @@
 id = "~openai/gpt-astra-latest"
 name = "OpenAI: GPT Astra Latest"
+open_weights = false
 release_date = "1789130932"
 
 [features]

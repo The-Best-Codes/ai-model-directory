@@ -2,11 +2,17 @@ id = "google/gemma-4-26b-a4b-it"
 name = "Gemma 4 26B A4B"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.020709
+cache_write = 0.0517725
 input = 0.041418
 output = 0.110331

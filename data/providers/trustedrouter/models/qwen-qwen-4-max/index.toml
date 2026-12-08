@@ -1,0 +1,23 @@
+id = "qwen/qwen-4-max"
+name = "Qwen 4 Max"
+open_weights = true
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 262144
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.098907
+input = 1.978125
+output = 5.934375

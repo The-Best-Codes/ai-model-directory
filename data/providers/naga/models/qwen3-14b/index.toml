@@ -1,5 +1,6 @@
 id = "qwen3-14b"
 name = "Qwen3 14B"
+release_date = "1745876478"
 
 [features]
 attachment = false
@@ -16,5 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.05
-output = 0.11
+input = 0.06
+output = 0.12

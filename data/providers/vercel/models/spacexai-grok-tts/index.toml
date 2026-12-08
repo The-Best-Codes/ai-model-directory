@@ -2,5 +2,12 @@ id = "spacexai/grok-tts"
 name = "Grok TTS"
 release_date = "1773619200"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
 [pricing]
 input = 15

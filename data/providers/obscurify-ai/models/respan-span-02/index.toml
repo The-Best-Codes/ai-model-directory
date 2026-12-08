@@ -2,10 +2,14 @@ id = "respan/span-02"
 name = "Respan: Span-02"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 131072
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.013

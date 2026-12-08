@@ -1,0 +1,17 @@
+id = "gpt-5.5-reverse"
+name = "GPT-5.5 Reverse"
+
+[features]
+attachment = false
+
+[limit]
+context = 272000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 1
+output = 6

@@ -1,5 +1,6 @@
 id = "meta/muse-spark-open"
 name = "Muse Spark Open"
+open_weights = true
 
 [features]
 attachment = true

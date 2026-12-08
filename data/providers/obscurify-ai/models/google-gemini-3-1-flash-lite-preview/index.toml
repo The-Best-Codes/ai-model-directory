@@ -2,11 +2,17 @@ id = "google/gemini-3.1-flash-lite-preview"
 name = "Google AI Studio: Gemini 3.1 Flash Lite Preview"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 1048576
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.0325
+cache_write = 0.108333333333
 input = 0.325
 output = 1.95

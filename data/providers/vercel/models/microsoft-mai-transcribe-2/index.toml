@@ -2,5 +2,12 @@ id = "microsoft/mai-transcribe-2"
 name = "MAI-Transcribe 2"
 release_date = "1788393600"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
 [pricing]
 input = 0

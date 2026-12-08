@@ -26,6 +26,7 @@ const apiModelSchema = z.object({
       max_completion_tokens: z.number().nullable().optional(),
     })
     .optional(),
+  context_length: z.number().nullish(),
   pricing: z
     .object({
       prompt: z.string().optional(),
@@ -97,7 +98,10 @@ export const kiloProvider: ProviderDefinition = {
           cache_write: pricePerMillion(model.pricing?.input_cache_write),
         }),
         limit: compactObject({
-          context: model.top_provider?.context_length ?? undefined,
+          context:
+            model.top_provider?.context_length ??
+            model.context_length ??
+            undefined,
           output: model.top_provider?.max_completion_tokens ?? undefined,
         }),
         modalities: compactObject({ input, output }),

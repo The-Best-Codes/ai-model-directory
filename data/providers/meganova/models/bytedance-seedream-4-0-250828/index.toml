@@ -1,5 +1,6 @@
 id = "Bytedance/seedream-4-0-250828"
 name = "Bytedance-Seedream-4.0"
+release_date = "1765571302"
 
 [features]
 attachment = false

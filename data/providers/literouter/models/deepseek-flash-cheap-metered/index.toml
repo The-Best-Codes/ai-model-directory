@@ -1,4 +1,9 @@
 id = "deepseek-flash-cheap:metered"
+name = "DeepSeek Flash Cheap (Metered)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0.18

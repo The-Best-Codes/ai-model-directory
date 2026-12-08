@@ -2,11 +2,17 @@ id = "moonshotai/kimi-k2.7-code"
 name = "Kimi K2.7 Code"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.1404
+cache_write = 0.8775
 input = 0.702
 output = 3.51

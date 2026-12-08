@@ -1,5 +1,6 @@
 id = "TEE/gemma-4-26b-a4b-uncensored"
 name = "Gemma 4 26B A4B Uncensored TEE"
+open_weights = true
 release_date = "1779494400"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.05
 input = 0.15
 output = 0.7

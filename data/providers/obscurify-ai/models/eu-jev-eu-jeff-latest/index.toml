@@ -2,11 +2,17 @@ id = "eu-jev/eu-jeff-latest"
 name = "eu/jev Jeff Latest"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 32768
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.0243614475
+cache_write = 0.06090361875
 input = 0.048722895
 output = 0

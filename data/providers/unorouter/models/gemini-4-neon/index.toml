@@ -1,5 +1,6 @@
 id = "gemini-4-neon"
 name = "Google: Gemini 4 Neon"
+open_weights = false
 release_date = "1795006977"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0405
-input = 0.81
-output = 4.05
+cache_read = 0.023625
+input = 0.4725
+output = 2.3625

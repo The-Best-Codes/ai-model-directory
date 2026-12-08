@@ -3,6 +3,7 @@ name = "deepseek-v3.2"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 163840

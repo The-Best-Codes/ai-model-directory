@@ -1,4 +1,24 @@
 id = "claude-opus-5.5-cheap:payg"
+knowledge_cutoff = "1782777600"
+name = "Claude Opus 5.5 Cheap (Pay As You Go)"
+release_date = "1790035200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0413
+input = 0.8257
+output = 4.128

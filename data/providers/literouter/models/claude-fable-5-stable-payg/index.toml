@@ -1,4 +1,24 @@
 id = "claude-fable-5-stable:payg"
+knowledge_cutoff = "1769817600"
+name = "Claude Fable 5 Stable (Pay As You Go)"
+release_date = "1780963200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.6046
+input = 7.1081
+output = 35.5402

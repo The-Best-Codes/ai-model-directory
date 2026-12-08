@@ -1,5 +1,6 @@
 id = "hidream-o1-image-dev"
 name = "HiDream-O1-Image Dev"
+release_date = "1778365588"
 
 [features]
 attachment = true

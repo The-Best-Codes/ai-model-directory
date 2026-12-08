@@ -1,5 +1,6 @@
 id = "routerhub/glm-5.3-flash-uncensored-roleplay"
 name = "GLM 5.3 Flash Uncensored Roleplay (RouterHub)"
+open_weights = false
 release_date = "1796601600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.12
 input = 0.3
 output = 1

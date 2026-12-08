@@ -1,8 +1,10 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash-1017"
 name = "DeepSeek V4.1 Flash 1017"
+open_weights = true
 
 [features]
 attachment = true
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true

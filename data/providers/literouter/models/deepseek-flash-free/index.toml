@@ -1,4 +1,9 @@
 id = "deepseek-flash:free"
+name = "DeepSeek Flash (Free)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

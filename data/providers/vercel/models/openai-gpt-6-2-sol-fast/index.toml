@@ -1,10 +1,13 @@
 id = "openai/gpt-6.2-sol-fast"
+knowledge_cutoff = "1780272000"
 name = "GPT-6.2 Sol (Fast)"
 release_date = "1794873600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = false
 tool_call = true
 
 [limit]

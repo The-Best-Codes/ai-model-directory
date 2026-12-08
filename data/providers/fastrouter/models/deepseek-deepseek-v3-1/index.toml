@@ -20,4 +20,3 @@ output = [ "text" ]
 cache_read = 0.13
 input = 0.25
 output = 0.95
-reasoning = 0

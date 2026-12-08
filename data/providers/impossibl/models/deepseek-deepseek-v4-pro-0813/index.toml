@@ -1,5 +1,10 @@
 id = "deepseek/deepseek-v4-pro-0813"
 name = "DeepSeek V4 Pro 0813"
+release_date = "1786579200"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 1048576

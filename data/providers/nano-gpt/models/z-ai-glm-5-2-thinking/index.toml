@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.2:thinking"
 name = "GLM 5.2 Thinking"
+open_weights = true
 release_date = "1781481600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.1
 input = 0.53
 output = 1.79

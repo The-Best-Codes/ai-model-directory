@@ -1,5 +1,6 @@
 id = "gemini-3.8-flash-lite-tts"
 name = "Gemini 3.8 Flash-Lite TTS"
+release_date = "1790200276"
 
 [features]
 attachment = false

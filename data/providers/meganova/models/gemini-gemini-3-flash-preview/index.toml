@@ -1,5 +1,6 @@
 id = "gemini/gemini-3-flash-preview"
 name = "Gemini-3-Flash-Preview"
+release_date = "1770695854"
 
 [features]
 attachment = true

@@ -1,0 +1,20 @@
+id = "ovhcloud/Qwen3Guard-Gen-0.6B"
+name = "Qwen3Guard-Gen-0.6B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

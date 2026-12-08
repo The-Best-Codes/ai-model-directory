@@ -1,5 +1,5 @@
 id = "openai-gpt-6-astra"
-last_updated = "1789719255"
+last_updated = "1795599650"
 name = "gpt-6-astra"
 release_date = "1788772550"
 
@@ -17,5 +17,7 @@ input = [ "file", "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]
+cache_read = 1
+cache_write = 12.5
 input = 10
 output = 50

@@ -20,6 +20,7 @@ const apiModelSchema = z.object({
   created: z.number(),
   context_length: z.number(),
   knowledge_cutoff: z.string().nullable().optional(),
+  is_open_weight: z.boolean().nullish(),
   architecture: z.object({
     input_modalities: z.array(z.string()),
     output_modalities: z.array(z.string()),
@@ -68,6 +69,7 @@ export const openrouterProvider: ProviderDefinition = {
         name: model.name,
         knowledge_cutoff: timestampFromDateInput(model.knowledge_cutoff),
         release_date: timestampFromUnixSeconds(model.created),
+        open_weights: model.is_open_weight ?? undefined,
         features: {
           attachment:
             hasAttachmentSource(model.architecture.input_modalities) ?? false,

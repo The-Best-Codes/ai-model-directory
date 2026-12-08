@@ -4,6 +4,7 @@ name = "StepAudio 2.5 Chat"
 [features]
 attachment = true
 structured_output = true
+temperature = true
 
 [limit]
 context = 262144

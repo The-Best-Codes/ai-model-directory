@@ -1,6 +1,11 @@
 id = "Bria/fibo-2.0"
 name = "Bria/fibo-2.0"
+release_date = "1792506948"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

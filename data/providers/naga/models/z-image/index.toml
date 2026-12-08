@@ -1,5 +1,6 @@
 id = "z-image"
 name = "Z-Image"
+release_date = "1769534656"
 
 [features]
 attachment = false

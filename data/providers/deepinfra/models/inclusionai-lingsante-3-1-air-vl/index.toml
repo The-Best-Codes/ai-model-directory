@@ -1,13 +1,20 @@
 id = "inclusionAI/LingSante-3.1-air-VL"
 name = "inclusionAI/LingSante-3.1-air-VL"
+release_date = "1795694488"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 131072
 output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.024

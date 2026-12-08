@@ -1,0 +1,21 @@
+id = "trustedrouter/liberty-4.1"
+name = "TrustedRouter Liberty 4.1"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.3165
+output = 1.055

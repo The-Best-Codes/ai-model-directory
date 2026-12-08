@@ -1,5 +1,6 @@
 id = "meta-llama/llama-3.2-3b-instruct"
 name = "Llama 3.2 3b Instruct"
+open_weights = true
 release_date = "1704067200"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.025
 input = 0.05
 output = 0.33

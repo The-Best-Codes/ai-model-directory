@@ -1,0 +1,26 @@
+id = "gpt-6-luna-decision"
+knowledge_cutoff = "1779062400"
+last_updated = "1790035200"
+name = "GPT-6 Luna Decision"
+open_weights = false
+release_date = "1790035200"
+
+[features]
+attachment = true
+reasoning = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.01
+cache_write = 0.125
+input = 0.1
+output = 0

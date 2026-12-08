@@ -1,5 +1,6 @@
 id = "longcat-2.0"
 name = "LongCat 2.0"
+open_weights = true
 release_date = "1782777600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.015
 input = 0.75
 output = 3

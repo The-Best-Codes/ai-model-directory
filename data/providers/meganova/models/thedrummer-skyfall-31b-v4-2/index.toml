@@ -1,6 +1,7 @@
 id = "TheDrummer/Skyfall-31B-v4.2"
 name = "Skyfall-31B-v4.2"
 open_weights = true
+release_date = "1795577735"
 
 [features]
 attachment = false

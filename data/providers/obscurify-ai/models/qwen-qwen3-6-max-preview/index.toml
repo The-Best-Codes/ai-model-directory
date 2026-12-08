@@ -2,11 +2,17 @@ id = "qwen/qwen3.6-max-preview"
 name = "Alibaba: Qwen3.6 Max Preview"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 245760
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.6084
+cache_write = 1.521
 input = 1.2168
 output = 7.3008

@@ -1,5 +1,6 @@
 id = "lightonai/LightOnOCR-2-1B"
 name = "LightOnOCR 2"
+open_weights = true
 release_date = "1788998400"
 
 [features]

@@ -1,5 +1,6 @@
 id = "anthropic/claude-haiku-5-5"
 name = "Claude-Haiku-5.5"
+release_date = "1791476315"
 
 [features]
 attachment = true

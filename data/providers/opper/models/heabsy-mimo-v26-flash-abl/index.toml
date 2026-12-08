@@ -1,0 +1,22 @@
+id = "heabsy/mimo-v26-flash-abl"
+name = "MiMo V2.6 Flash MOPD Heretic"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2186
+input = 0.4048
+output = 1.2143

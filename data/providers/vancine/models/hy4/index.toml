@@ -1,5 +1,6 @@
 id = "hy4"
 name = "Tencent: Hy4"
+open_weights = true
 release_date = "1793766031"
 
 [features]

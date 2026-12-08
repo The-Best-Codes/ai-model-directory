@@ -1,5 +1,6 @@
 id = "gemini/gemini-3.1-flash-image"
 name = "Nano-Banana-2"
+release_date = "1772743391"
 
 [features]
 attachment = false

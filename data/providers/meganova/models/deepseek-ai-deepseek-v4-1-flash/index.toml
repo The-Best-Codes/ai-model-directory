@@ -1,5 +1,6 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash"
 name = "DeepSeek-V4.1-Flash"
+release_date = "1789055410"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "minimax-image-01"
 name = "MiniMax Image-01"
+release_date = "1746547872"
 
 [features]
 attachment = true

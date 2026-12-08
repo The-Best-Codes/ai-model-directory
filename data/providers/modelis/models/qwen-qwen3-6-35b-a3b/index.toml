@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3.6-35B-A3B"
 name = "Qwen: Qwen3.6 35B A3B"
+open_weights = true
 release_date = "1777260255"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.173883280536
-output = 1.24203088454
+input = 0.173733639408
+output = 1.24096201293

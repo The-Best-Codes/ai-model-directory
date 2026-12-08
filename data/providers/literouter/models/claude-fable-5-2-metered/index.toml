@@ -1,4 +1,25 @@
 id = "claude-fable-5.2:metered"
+knowledge_cutoff = "1782777600"
+name = "Claude Fable 5.2 (Metered)"
+release_date = "1794182400"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.8
+cache_write = 10
+input = 8
+output = 40

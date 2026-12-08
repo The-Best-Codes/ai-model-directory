@@ -2,8 +2,17 @@ id = "bge-multilingual-gemma2"
 name = "bge-multilingual-gemma2"
 release_date = "1742826442"
 
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
 [limit]
 context = 8192
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 cache_read = 0

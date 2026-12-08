@@ -8,6 +8,7 @@ reasoning = false
 
 [limit]
 context = 256000
+output = 256000
 
 [modalities]
 input = [ "file", "image", "text" ]

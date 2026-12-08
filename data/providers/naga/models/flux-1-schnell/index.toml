@@ -1,5 +1,6 @@
 id = "flux-1-schnell"
 name = "Flux 1 Schnell"
+release_date = "1732492800"
 
 [features]
 attachment = false

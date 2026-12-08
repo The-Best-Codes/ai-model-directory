@@ -3,6 +3,7 @@ name = "qwen3-14b"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 131072

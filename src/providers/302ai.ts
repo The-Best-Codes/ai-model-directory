@@ -14,6 +14,9 @@ const pageSize = 20;
 const priceInfoSchema = z.object({
   input_price: z.number().nullable().optional(),
   output_price: z.number().nullable().optional(),
+  cache_read_price: z.number().nullable().optional(),
+  cache_write_price: z.number().nullable().optional(),
+  suffix: z.string().nullable().optional(),
   context_length: z.number().nullable().optional(),
   file_support_type: z.union([z.number(), z.boolean()]).nullable().optional(),
 });
@@ -140,30 +143,25 @@ export const ai302Provider: ProviderDefinition = {
         },
         undefined,
       );
-      const inputPrice = pricingEntries.reduce<number | undefined>(
-        (current, entry) => {
-          const next = nonNegativeNumber(entry.input_price);
+      const tokenPricingEntries = pricingEntries.filter(
+        (entry) => !entry.suffix || /1M tokens/i.test(entry.suffix),
+      );
+      const minPrice = (
+        field:
+          | "input_price"
+          | "output_price"
+          | "cache_read_price"
+          | "cache_write_price",
+      ) =>
+        tokenPricingEntries.reduce<number | undefined>((current, entry) => {
+          const next = nonNegativeNumber(entry[field]);
 
           if (next === undefined) {
             return current;
           }
 
           return current === undefined ? next : Math.min(current, next);
-        },
-        undefined,
-      );
-      const outputPrice = pricingEntries.reduce<number | undefined>(
-        (current, entry) => {
-          const next = nonNegativeNumber(entry.output_price);
-
-          if (next === undefined) {
-            return current;
-          }
-
-          return current === undefined ? next : Math.min(current, next);
-        },
-        undefined,
-      );
+        }, undefined);
       const inputModalities = filterModalities([
         "text",
         ...(product.model_capabilities?.audio ? ["audio"] : []),
@@ -200,8 +198,10 @@ export const ai302Provider: ProviderDefinition = {
               : undefined,
         }),
         pricing: compactObject({
-          input: inputPrice,
-          output: outputPrice,
+          input: minPrice("input_price"),
+          output: minPrice("output_price"),
+          cache_read: minPrice("cache_read_price"),
+          cache_write: minPrice("cache_write_price"),
         }),
         limit: compactObject({
           context: maxContext,

@@ -3,12 +3,14 @@ name = "GPT Transcribe"
 release_date = "1785196800"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 0

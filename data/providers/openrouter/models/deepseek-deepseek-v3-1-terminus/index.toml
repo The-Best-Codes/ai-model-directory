@@ -1,6 +1,7 @@
 id = "deepseek/deepseek-v3.1-terminus"
 knowledge_cutoff = "1743379200"
 name = "DeepSeek: DeepSeek V3.1 Terminus"
+open_weights = true
 release_date = "1758548275"
 
 [features]

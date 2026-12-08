@@ -1,5 +1,6 @@
 id = "flux-1-kontext-pro"
 name = "Flux 1 Kontext Pro"
+release_date = "1748457052"
 
 [features]
 attachment = true

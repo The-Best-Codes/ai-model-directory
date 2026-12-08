@@ -1,5 +1,6 @@
 id = "openrouter/fusion"
 name = "OpenRouter: Fusion"
+open_weights = false
 release_date = "1781371647"
 
 [features]

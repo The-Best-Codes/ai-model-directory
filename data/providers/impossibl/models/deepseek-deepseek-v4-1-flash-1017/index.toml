@@ -1,5 +1,10 @@
 id = "deepseek/deepseek-v4.1-flash-1017"
 name = "DeepSeek V4.1 Flash 1017"
+release_date = "1792195200"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

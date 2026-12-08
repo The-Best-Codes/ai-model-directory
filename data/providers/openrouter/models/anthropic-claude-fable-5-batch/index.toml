@@ -1,5 +1,6 @@
 id = "anthropic/claude-fable-5:batch"
 name = "Anthropic: Claude Fable 5 (batch)"
+open_weights = false
 release_date = "1781007515"
 
 [features]

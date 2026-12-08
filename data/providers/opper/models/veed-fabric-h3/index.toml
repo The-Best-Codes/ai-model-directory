@@ -1,0 +1,9 @@
+id = "veed/fabric-h3"
+name = "VEED Fabric H3"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

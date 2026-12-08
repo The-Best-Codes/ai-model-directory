@@ -1,5 +1,6 @@
 id = "recraft-v4.1-flash"
 name = "Recraft V4.1 Flash"
+release_date = "1790177946"
 
 [features]
 attachment = false

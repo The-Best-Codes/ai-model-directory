@@ -11,3 +11,4 @@ context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]

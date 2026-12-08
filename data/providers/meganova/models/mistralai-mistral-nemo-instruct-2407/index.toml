@@ -1,5 +1,6 @@
 id = "mistralai/Mistral-Nemo-Instruct-2407"
 name = "Mistral-Nemo-Instruct-2407"
+release_date = "1770695854"
 
 [features]
 attachment = false

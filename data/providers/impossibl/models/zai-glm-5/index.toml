@@ -1,5 +1,10 @@
 id = "zai/glm-5"
 name = "GLM-5"
+release_date = "1770768000"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 200000

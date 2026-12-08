@@ -1,4 +1,5 @@
 id = "databricks/databricks-claude-sonnet-4-5"
+knowledge_cutoff = "1738281600"
 name = "databricks/databricks-claude-sonnet-4-5"
 release_date = "1769507058"
 
@@ -10,6 +11,8 @@ tool_call = true
 
 [limit]
 context = 200000
+input = 200000
+output = 64000
 
 [modalities]
 input = [ "file", "image", "text" ]

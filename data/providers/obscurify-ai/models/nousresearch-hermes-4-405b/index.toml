@@ -2,11 +2,16 @@ id = "nousresearch/hermes-4-405b"
 name = "Nebius: Hermes 4 405B"
 
 [features]
+attachment = false
 tool_call = false
 
 [limit]
 context = 131072
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
+cache_read = 0.26
 input = 1.3
 output = 3.9

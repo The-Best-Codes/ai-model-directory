@@ -1,5 +1,6 @@
 id = "qwen/qwen3-coder"
 name = "Qwen: Qwen3 Coder 480B A35B"
+open_weights = true
 release_date = "1753230546"
 
 [features]

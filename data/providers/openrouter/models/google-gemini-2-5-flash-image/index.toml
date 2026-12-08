@@ -1,6 +1,7 @@
 id = "google/gemini-2.5-flash-image"
 knowledge_cutoff = "1738281600"
 name = "Google: Nano Banana (Gemini 2.5 Flash Image)"
+open_weights = false
 release_date = "1759870431"
 
 [features]

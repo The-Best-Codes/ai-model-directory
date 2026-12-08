@@ -1,5 +1,6 @@
 id = "anthropic/claude-fable-5.1"
 name = "Claude Fable 5.1"
+open_weights = false
 
 [features]
 attachment = true

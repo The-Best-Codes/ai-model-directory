@@ -59,7 +59,6 @@ import { kosmikProvider } from "./kosmik.ts";
 import { kunavoProvider } from "./kunavo.ts";
 import { literouterProvider } from "./literouter.ts";
 import { llmgatewayProvider } from "./llmgateway.ts";
-import { llmtechProvider } from "./llmtech.ts";
 import { llmtrProvider } from "./llmtr.ts";
 import { lowrouterProvider } from "./lowrouter.ts";
 import { meganovaProvider } from "./meganova.ts";
@@ -193,7 +192,6 @@ export const providers: ProviderDefinition[] = [
   kunavoProvider,
   literouterProvider,
   llmgatewayProvider,
-  llmtechProvider,
   llmtrProvider,
   lowrouterProvider,
   meganovaProvider,

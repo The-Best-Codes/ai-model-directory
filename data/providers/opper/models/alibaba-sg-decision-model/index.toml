@@ -1,0 +1,15 @@
+id = "alibaba:sg/decision-model"
+name = "Alibaba Decision Model"
+
+[features]
+attachment = true
+
+[limit]
+context = 268288
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.042
+output = 0

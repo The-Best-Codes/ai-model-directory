@@ -1,8 +1,19 @@
 id = "openai/gpt-realtime-1.5"
+knowledge_cutoff = "1727654400"
 name = "GPT-Realtime-1.5"
 release_date = "1771804800"
+
+[features]
+attachment = true
+temperature = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
 
 [pricing]
 cache_read = 0.4
 input = 4
+input_audio = 32
 output = 16
+output_audio = 64

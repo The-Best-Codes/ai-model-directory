@@ -3,14 +3,20 @@ name = "gpt-4.1-mini"
 release_date = "1744630682"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = false
 tool_call = true
 
 [limit]
 context = 1047576
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.102
-input = 0.408
-output = 1.633
+cache_read = 0.11073285852
+input = 0.44293143408
+output = 1.77281135258

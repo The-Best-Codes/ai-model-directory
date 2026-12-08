@@ -2,11 +2,17 @@ id = "radixark/daisyrose-27b"
 name = "DeepInfra: DaisyRose 27B"
 
 [features]
+attachment = true
 tool_call = true
 
 [limit]
 context = 262144
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.043875
+cache_write = 0.219375
 input = 0.1755
 output = 2.19375

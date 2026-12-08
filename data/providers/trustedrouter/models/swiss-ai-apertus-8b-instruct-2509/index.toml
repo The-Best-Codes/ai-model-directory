@@ -1,0 +1,22 @@
+id = "swiss-ai/apertus-8b-instruct-2509"
+name = "swiss-ai/Apertus-8B-Instruct-2509"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.113729
+output = 0.2954

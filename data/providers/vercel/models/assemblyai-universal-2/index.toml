@@ -2,5 +2,12 @@ id = "assemblyai/universal-2"
 name = "Universal-2"
 release_date = "1795737600"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
 [pricing]
 input = 0

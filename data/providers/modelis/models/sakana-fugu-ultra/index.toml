@@ -1,5 +1,6 @@
 id = "sakana/fugu-ultra"
 name = "Sakana: Fugu Ultra"
+open_weights = false
 release_date = "1782276303"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 14.9042811888
-output = 89.4256871328
+input = 14.8914548064
+output = 89.3487288384

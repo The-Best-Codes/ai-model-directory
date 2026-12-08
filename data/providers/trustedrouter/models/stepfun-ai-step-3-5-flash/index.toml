@@ -1,0 +1,22 @@
+id = "stepfun-ai/step-3.5-flash"
+name = "stepfun-ai/Step-3.5-Flash"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0.3165

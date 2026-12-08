@@ -1,6 +1,7 @@
 id = "amazon/nova-pro-v1"
 knowledge_cutoff = "1730332800"
 name = "Amazon: Nova Pro 1.0"
+open_weights = false
 release_date = "1733436303"
 
 [features]

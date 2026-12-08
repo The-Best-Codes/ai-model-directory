@@ -1,4 +1,5 @@
 id = "glm-4.7-flash-heretic:metered:full-context"
+name = "GLM 4.7 Flash Heretic (Metered, Full Context)"
 
 [modalities]
 output = [ "text" ]

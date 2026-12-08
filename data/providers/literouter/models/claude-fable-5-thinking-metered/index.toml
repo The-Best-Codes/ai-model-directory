@@ -1,4 +1,23 @@
 id = "claude-fable-5-thinking:metered"
+knowledge_cutoff = "1769817600"
+name = "Claude Fable 5 Thinking (Metered)"
+release_date = "1780963200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 10
+output = 50

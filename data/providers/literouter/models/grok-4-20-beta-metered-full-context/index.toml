@@ -1,4 +1,9 @@
 id = "grok-4.20-beta:metered:full-context"
+name = "Grok 4.20 Beta (Metered, Full Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 2
+output = 6

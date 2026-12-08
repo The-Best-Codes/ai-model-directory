@@ -3,14 +3,20 @@ name = "kimi-k2:latest"
 release_date = "1781599082"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 256000
+output = 256000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.162
-input = 0.589
-output = 2.962
+cache_read = 0.17586983412
+input = 0.63942797714
+output = 3.21559536212

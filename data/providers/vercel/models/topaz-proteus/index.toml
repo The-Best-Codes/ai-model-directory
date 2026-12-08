@@ -2,5 +2,9 @@ id = "topaz/proteus"
 name = "Proteus"
 release_date = "1791244800"
 
+[features]
+attachment = false
+
 [modalities]
+input = [ "text" ]
 output = [ "video" ]

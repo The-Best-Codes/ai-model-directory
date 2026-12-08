@@ -1,5 +1,6 @@
 id = "qwen/qwen3-coder-next"
 name = "Qwen: Qwen3 Coder Next"
+open_weights = true
 release_date = "1770164101"
 
 [features]

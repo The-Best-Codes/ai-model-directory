@@ -1,5 +1,6 @@
 id = "BAAI/bge-base-en-v1.5"
 name = "BAAI/bge-base-en-v1.5"
+release_date = "1700682958"
 
 [features]
 attachment = false
@@ -8,6 +9,9 @@ reasoning = false
 [limit]
 context = 512
 output = 512
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.005

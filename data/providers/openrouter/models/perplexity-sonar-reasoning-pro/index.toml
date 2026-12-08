@@ -1,5 +1,6 @@
 id = "perplexity/sonar-reasoning-pro"
 name = "Perplexity: Sonar Reasoning Pro"
+open_weights = false
 release_date = "1741313308"
 
 [features]

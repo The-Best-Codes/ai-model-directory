@@ -1,6 +1,7 @@
 id = "meta-llama/llama-guard-4-12b"
 knowledge_cutoff = "1725062400"
 name = "Meta: Llama Guard 4 12B"
+open_weights = true
 release_date = "1745975193"
 
 [features]

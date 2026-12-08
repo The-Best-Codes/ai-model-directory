@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3-Embedding-8B"
 name = "Qwen/Qwen3-Embedding-8B"
+release_date = "1749560622"
 
 [features]
 attachment = false
@@ -8,6 +9,9 @@ reasoning = false
 [limit]
 context = 32768
 output = 32768
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.01

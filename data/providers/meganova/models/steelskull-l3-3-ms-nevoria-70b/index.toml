@@ -1,5 +1,6 @@
 id = "Steelskull/L3.3-MS-Nevoria-70b"
 name = "L3.3-MS-Nevoria-70B"
+release_date = "1765571302"
 
 [features]
 attachment = false

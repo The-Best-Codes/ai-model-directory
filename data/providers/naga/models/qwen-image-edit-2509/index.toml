@@ -1,5 +1,6 @@
 id = "qwen-image-edit-2509"
 name = "Qwen Image Edit 2509"
+release_date = "1758583239"
 
 [features]
 attachment = true

@@ -1,6 +1,11 @@
 id = "Qwen/Qwen3-TTS-VoiceDesign"
 name = "Qwen/Qwen3-TTS-VoiceDesign"
+release_date = "1772838434"
 
 [features]
 attachment = false
 reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

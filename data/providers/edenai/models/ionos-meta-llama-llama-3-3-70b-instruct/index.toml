@@ -1,5 +1,7 @@
 id = "ionos/meta-llama/Llama-3.3-70B-Instruct"
+knowledge_cutoff = "1703980800"
 name = "ionos/meta-llama/Llama-3.3-70B-Instruct"
+open_weights = true
 release_date = "1786647205"
 
 [features]
@@ -16,5 +18,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.70811036935
-output = 0.70811036935
+input = 0.70622466419
+output = 0.70622466419

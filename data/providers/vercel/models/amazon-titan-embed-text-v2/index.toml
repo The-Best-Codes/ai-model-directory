@@ -2,5 +2,12 @@ id = "amazon/titan-embed-text-v2"
 name = "Titan Text Embeddings V2"
 release_date = "1714435200"
 
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
 input = 0.02

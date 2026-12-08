@@ -1,5 +1,6 @@
 id = "uni-1-max"
 name = "Uni-1 Max"
+release_date = "1781004643"
 
 [features]
 attachment = true

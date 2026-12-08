@@ -1,5 +1,10 @@
 id = "stepfun/step-5"
 name = "Step 5"
+release_date = "1795910400"
+
+[features]
+attachment = true
+reasoning = true
 
 [limit]
 context = 1024000

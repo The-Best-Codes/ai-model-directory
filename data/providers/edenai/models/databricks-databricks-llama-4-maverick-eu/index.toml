@@ -1,5 +1,7 @@
 id = "databricks/databricks-llama-4-maverick@eu"
+knowledge_cutoff = "1725062400"
 name = "databricks/databricks-llama-4-maverick@eu"
+open_weights = true
 release_date = "1769507058"
 
 [features]
@@ -10,6 +12,7 @@ tool_call = true
 
 [limit]
 context = 128000
+input = 128000
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,0 +1,13 @@
+id = "hy-image-3.5-preview"
+name = "HY-Image 3.5 Preview"
+release_date = "1791232017"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

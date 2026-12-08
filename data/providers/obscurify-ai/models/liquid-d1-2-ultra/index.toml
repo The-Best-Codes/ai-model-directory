@@ -2,10 +2,14 @@ id = "liquid/d1.2-ultra"
 name = "Liquid: d1.2-ultra"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 65536
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.0546

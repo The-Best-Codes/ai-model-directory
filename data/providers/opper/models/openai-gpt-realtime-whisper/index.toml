@@ -1,0 +1,9 @@
+id = "openai/gpt-realtime-whisper"
+name = "GPT Realtime Whisper"
+release_date = "1778112000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]

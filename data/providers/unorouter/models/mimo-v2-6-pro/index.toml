@@ -1,5 +1,6 @@
 id = "mimo-v2.6-pro"
 name = "Xiaomi: MiMo-V2.6-Pro"
+open_weights = true
 release_date = "1790021259"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.007221
-input = 0.87
-output = 1.74
+cache_read = 0.0031541328
+input = 0.380016
+output = 0.760032

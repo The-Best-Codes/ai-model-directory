@@ -1,5 +1,9 @@
 id = "openai/chat-latest"
 name = "GPT Chat Latest"
+release_date = "1777939200"
+
+[features]
+attachment = true
 
 [limit]
 context = 400000

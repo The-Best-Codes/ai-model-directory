@@ -1,0 +1,9 @@
+id = "recraft-ai/recraft-crisp-upscale"
+name = "Recraft Crisp Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

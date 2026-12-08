@@ -1,6 +1,7 @@
 id = "zai-org/GLM-4.5V"
 knowledge_cutoff = "1735603200"
 name = "Z.ai: GLM 4.5V"
+open_weights = true
 release_date = "1754922288"
 
 [features]
@@ -19,5 +20,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.74521405944
-output = 2.23564217832
+input = 0.74457274032
+output = 2.23371822096

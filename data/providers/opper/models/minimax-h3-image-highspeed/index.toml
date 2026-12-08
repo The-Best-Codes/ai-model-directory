@@ -1,0 +1,13 @@
+id = "minimax/h3-image-highspeed"
+name = "MiniMax H3 Image Highspeed"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 2.3
+output = 7.6

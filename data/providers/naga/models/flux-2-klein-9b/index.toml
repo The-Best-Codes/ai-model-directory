@@ -1,5 +1,6 @@
 id = "flux-2-klein-9b"
 name = "Flux 2 Klein 9B"
+release_date = "1768479858"
 
 [features]
 attachment = true

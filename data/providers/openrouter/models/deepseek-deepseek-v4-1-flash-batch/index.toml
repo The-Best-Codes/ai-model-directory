@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-v4.1-flash:batch"
 name = "DeepSeek: DeepSeek V4.1 Flash (batch)"
+open_weights = true
 release_date = "1789021285"
 
 [features]

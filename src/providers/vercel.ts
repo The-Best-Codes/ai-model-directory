@@ -5,6 +5,7 @@ import { compactObject } from "../lib/object.ts";
 import {
   integerGreaterThanZero,
   pricePerMillion,
+  timestampFromDateInput,
   timestampFromUnixSeconds,
 } from "../lib/model.ts";
 import { filterModalities, hasAnyString } from "./helpers.ts";
@@ -20,17 +21,35 @@ const apiModelSchema = z.object({
   max_tokens: z.number().nullish(),
   type: z.string().optional(),
   tags: z.array(z.string()).optional(),
+  knowledge: z.string().nullish(),
+  temperature: z.boolean().nullish(),
+  reasoning_options: z.array(z.unknown()).nullish(),
+  supported_parameters: z.array(z.string()).nullish(),
+  modalities: z
+    .object({
+      input: z.array(z.string()).nullish(),
+      output: z.array(z.string()).nullish(),
+    })
+    .nullish(),
   pricing: z
     .object({
       input: z.string().nullish(),
       output: z.string().nullish(),
       input_cache_read: z.string().nullish(),
       input_cache_write: z.string().nullish(),
+      audio_input_token_cost: z.string().nullish(),
+      audio_output_token_cost: z.string().nullish(),
     })
     .nullish(),
 });
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
+
+function normalizeModalitySources(
+  values: readonly string[] | null | undefined,
+): string[] | undefined {
+  return values?.map((value) => (value === "pdf" ? "file" : value));
+}
 
 function getInputModalities(
   tags: readonly string[] | undefined,
@@ -77,16 +96,18 @@ export const vercelProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const inputSources = getInputModalities(model.tags);
-      const input = filterModalities(inputSources);
+      const input =
+        filterModalities(normalizeModalitySources(model.modalities?.input)) ??
+        filterModalities(getInputModalities(model.tags));
       const output: ModelModality[] | undefined =
-        model.type === "language"
+        filterModalities(model.modalities?.output) ??
+        (model.type === "language"
           ? ["text"]
           : model.type === "image"
             ? ["image"]
             : model.type === "video"
               ? ["video"]
-              : undefined;
+              : undefined);
       const hasAttachment = input
         ? input.some((modality) => modality !== "text")
         : undefined;
@@ -94,23 +115,34 @@ export const vercelProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
+        open_weights: model.tags
+          ? hasAnyString(model.tags, "open-weights") || undefined
+          : undefined,
+        knowledge_cutoff: timestampFromDateInput(model.knowledge),
         release_date:
           timestampFromUnixSeconds(model.released) ??
           timestampFromUnixSeconds(model.created),
         features: compactObject({
           attachment: hasAttachment,
           reasoning: model.tags
-            ? hasAnyString(model.tags, "reasoning")
+            ? hasAnyString(model.tags, "reasoning") ||
+              (model.reasoning_options?.length ?? 0) > 0
             : undefined,
           tool_call: model.tags
             ? hasAnyString(model.tags, "tool-use", "tools")
             : undefined,
+          structured_output: model.tags
+            ? hasAnyString(model.tags, "structured-output")
+            : undefined,
+          temperature: model.temperature ?? undefined,
         }),
         pricing: compactObject({
           input: pricePerMillion(model.pricing?.input),
           output: pricePerMillion(model.pricing?.output),
           cache_read: pricePerMillion(model.pricing?.input_cache_read),
           cache_write: pricePerMillion(model.pricing?.input_cache_write),
+          input_audio: pricePerMillion(model.pricing?.audio_input_token_cost),
+          output_audio: pricePerMillion(model.pricing?.audio_output_token_cost),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_window),

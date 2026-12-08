@@ -1,0 +1,21 @@
+id = "nvidia/nemotron-3-embed-1b-bf16"
+name = "Nemotron-3-Embed-1B-BF16"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.015825
+output = 0

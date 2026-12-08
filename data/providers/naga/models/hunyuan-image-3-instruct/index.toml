@@ -1,5 +1,6 @@
 id = "hunyuan-image-3-instruct"
 name = "Hunyuan Image 3 Instruct"
+release_date = "1769610952"
 
 [features]
 attachment = true

@@ -5,12 +5,18 @@ release_date = "1792655311"
 [features]
 attachment = false
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 262144
+output = 81920
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.075
-input = 0.15
-output = 0.55
+cache_read = 0.0814212195
+input = 0.162842439
+output = 0.597088943

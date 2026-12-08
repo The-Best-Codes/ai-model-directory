@@ -2,11 +2,17 @@ id = "z-ai/glm-4.6v"
 name = "GLM 4.6V"
 
 [features]
+attachment = true
 tool_call = false
 
 [limit]
 context = 128000
 
+[modalities]
+input = [ "image", "text" ]
+
 [pricing]
+cache_read = 0.06435
+cache_write = 0.43875
 input = 0.351
 output = 1.053

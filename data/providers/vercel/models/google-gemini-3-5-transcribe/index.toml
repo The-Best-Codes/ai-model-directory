@@ -2,6 +2,14 @@ id = "google/gemini-3.5-transcribe"
 name = "Gemini 3.5 Transcribe"
 release_date = "1787702400"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
 [pricing]
 input = 2
+input_audio = 2
 output = 12

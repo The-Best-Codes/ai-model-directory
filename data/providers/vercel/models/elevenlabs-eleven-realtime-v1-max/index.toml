@@ -2,6 +2,14 @@ id = "elevenlabs/eleven-realtime-v1-max"
 name = "Eleven Realtime v1 Max"
 release_date = "1793059200"
 
+[features]
+attachment = true
+temperature = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
+
 [pricing]
 cache_read = 0.18
 input = 1.8

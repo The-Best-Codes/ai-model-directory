@@ -1,5 +1,7 @@
 id = "openai/gpt-4o-mini"
+knowledge_cutoff = "1698710400"
 name = "GPT-4o-mini"
+open_weights = false
 
 [features]
 attachment = true

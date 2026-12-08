@@ -1,5 +1,6 @@
 id = "gemini-3.1-pro-preview"
 name = "Google: Gemini 3.1 Pro Preview"
+open_weights = false
 release_date = "1771509627"
 
 [features]
@@ -18,6 +19,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24840468648
-input = 2.4840468648
-output = 14.9042811888
+cache_read = 0.24819091344
+input = 2.4819091344
+output = 14.8914548064

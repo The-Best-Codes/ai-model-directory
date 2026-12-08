@@ -1,5 +1,6 @@
 id = "amazon/ergo-1.0"
 name = "Amazon Ergo 1.0"
+open_weights = false
 release_date = "1796169600"
 
 [features]
@@ -17,5 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.03
 input = 1
 output = 3

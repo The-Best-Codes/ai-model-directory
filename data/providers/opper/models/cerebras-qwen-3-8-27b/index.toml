@@ -1,5 +1,6 @@
 id = "cerebras/qwen-3.8-27b"
 name = "Qwen3.8 27B"
+release_date = "1786665600"
 
 [features]
 attachment = true

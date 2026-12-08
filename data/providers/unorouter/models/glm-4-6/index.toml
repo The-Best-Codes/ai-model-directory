@@ -1,6 +1,7 @@
 id = "glm-4.6"
 knowledge_cutoff = "1743379200"
 name = "Z.ai: GLM 4.6"
+open_weights = true
 release_date = "1759235576"
 
 [features]
@@ -20,6 +21,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.034709688
-input = 0.18936
-output = 0.694326312
+cache_read = 0.032972004
+input = 0.17988
+output = 0.659565996

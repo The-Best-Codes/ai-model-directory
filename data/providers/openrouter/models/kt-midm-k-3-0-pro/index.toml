@@ -1,5 +1,6 @@
 id = "kt/midm-k-3.0-pro"
 name = "KT: Mi:dm K 3.0 Pro"
+open_weights = false
 release_date = "1793897701"
 
 [features]

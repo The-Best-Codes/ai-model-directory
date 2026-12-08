@@ -1,0 +1,13 @@
+id = "riverflow-v2-pro"
+name = "Riverflow V2 Pro"
+release_date = "1770051427"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

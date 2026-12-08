@@ -1,6 +1,7 @@
 id = "google/gemma-3-27b-it"
 knowledge_cutoff = "1725062400"
 name = "Google: Gemma 3 27B"
+open_weights = true
 release_date = "1741756359"
 
 [features]

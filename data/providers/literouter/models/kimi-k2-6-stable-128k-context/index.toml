@@ -1,4 +1,23 @@
 id = "kimi-k2.6-stable:128k-context"
+knowledge_cutoff = "1764547200"
+name = "Kimi K2.6 Stable (128K Context)"
+release_date = "1776643200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 235929
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.95
+output = 4

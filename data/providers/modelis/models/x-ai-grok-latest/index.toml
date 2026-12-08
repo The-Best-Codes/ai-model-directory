@@ -1,5 +1,6 @@
 id = "~x-ai/grok-latest"
 name = "xAI: Grok Latest"
+open_weights = false
 release_date = "1783519360"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 5.96171247552
-output = 17.8851374266
+input = 5.95658192256
+output = 17.8697457677

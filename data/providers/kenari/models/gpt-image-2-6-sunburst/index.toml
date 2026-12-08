@@ -1,5 +1,5 @@
 id = "gpt-image-2-6-sunburst"
-name = "gpt-image-2-6-sunburst"
+name = "GPT Image 2.6 Sunburst"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "kimi-k2.7-code"
 name = "MoonshotAI: Kimi K2.7 Code"
+open_weights = true
 release_date = "1781266361"
 
 [features]
@@ -19,6 +20,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.030381
-input = 0.151905
-output = 0.6395960025
+cache_read = 0.029925
+input = 0.149625
+output = 0.6299960625

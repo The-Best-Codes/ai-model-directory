@@ -4,6 +4,7 @@ release_date = "1768953600"
 
 [features]
 attachment = false
+temperature = true
 
 [modalities]
 input = [ "text" ]

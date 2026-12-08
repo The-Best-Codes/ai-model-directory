@@ -1,5 +1,6 @@
 id = "deepseek-ai/DeepSeek-V3.2"
 name = "DeepSeek: DeepSeek V3.2"
+open_weights = true
 release_date = "1764594642"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.366893721931
-output = 0.550340582896
+input = 0.366577979151
+output = 0.549866968726

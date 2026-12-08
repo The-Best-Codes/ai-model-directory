@@ -1,5 +1,6 @@
 id = "MiniMaxAI/MiniMax-M2.5"
 name = "MiniMax: MiniMax M2.5"
+open_weights = true
 release_date = "1770908502"
 
 [features]
@@ -18,5 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.37260702972
-output = 1.49042811888
+input = 0.37228637016
+output = 1.48914548064
