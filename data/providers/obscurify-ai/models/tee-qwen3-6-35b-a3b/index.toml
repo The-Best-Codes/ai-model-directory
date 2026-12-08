@@ -1,5 +1,5 @@
 id = "tee/qwen3.6-35b-a3b"
-name = "Qwen: Qwen3.6 35B A3B TEE"
+name = "Phala: Qwen3.6 35B A3B TEE"
 
 [features]
 tool_call = true

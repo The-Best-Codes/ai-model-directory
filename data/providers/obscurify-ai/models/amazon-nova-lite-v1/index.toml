@@ -1,5 +1,5 @@
 id = "amazon/nova-lite-v1"
-name = "Amazon: Amazon Nova Lite 1.0"
+name = "Amazon Nova Lite 1.0"
 
 [features]
 tool_call = false

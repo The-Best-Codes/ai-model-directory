@@ -1,5 +1,5 @@
 id = "thedrummer/unslopnemo-12b"
-name = "TheDrummer: UnslopNemo 12B"
+name = "Parasail: UnslopNemo 12B"
 
 [features]
 tool_call = false

@@ -1,0 +1,12 @@
+id = "thinkingmachines/inkling-2-mini:tee"
+name = "Chutes: Inkling 2 Mini (TEE)"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+input = 0.0325
+output = 0.13

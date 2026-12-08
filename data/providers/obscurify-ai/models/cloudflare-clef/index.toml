@@ -1,5 +1,5 @@
 id = "cloudflare/clef"
-name = "Cloudflare: Clef"
+name = "Clef"
 
 [features]
 tool_call = false

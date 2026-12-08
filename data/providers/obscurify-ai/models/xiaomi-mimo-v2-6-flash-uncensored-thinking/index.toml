@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-flash-uncensored:thinking"
-name = "Xiaomi: MiMo V2.6 Flash Uncensored Thinking"
+name = "Heabsy: MiMo V2.6 Flash Uncensored Thinking"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "google/gemma-4-12b-it-station-keeper"
-name = "Google: Gemma 4 12B StationKeeper"
+name = "Aoru AI: Gemma 4 12B StationKeeper"
 
 [features]
 tool_call = true

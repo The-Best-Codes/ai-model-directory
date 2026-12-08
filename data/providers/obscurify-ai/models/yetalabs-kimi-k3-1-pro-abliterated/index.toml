@@ -1,5 +1,5 @@
 id = "yetalabs/kimi-k3.1-pro-abliterated"
-name = "Yetalabs: Kimi K3.1 Pro Abliterated (YetaLabs)"
+name = "RouterHub: Kimi K3.1 Pro Abliterated (YetaLabs)"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 1.638
-output = 3.276
+input = 1.71990000197
+output = 3.43980000393

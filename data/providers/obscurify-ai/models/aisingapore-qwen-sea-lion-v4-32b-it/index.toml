@@ -1,5 +1,5 @@
 id = "aisingapore/qwen-sea-lion-v4-32b-it"
-name = "Aisingapore: Qwen SEA-LION v4 32B"
+name = "Public AI: Qwen SEA-LION v4 32B"
 
 [features]
 tool_call = true

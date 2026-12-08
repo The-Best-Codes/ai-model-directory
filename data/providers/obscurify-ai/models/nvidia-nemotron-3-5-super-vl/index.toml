@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3.5-super-vl"
-name = "NVIDIA: Nvidia Nemotron 3.5 Super VL"
+name = "Nvidia Nemotron 3.5 Super VL"
 
 [features]
 tool_call = true

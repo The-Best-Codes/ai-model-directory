@@ -1,5 +1,5 @@
 id = "tee/deepseek-v3.2"
-name = "DeepSeek: DeepSeek V3.2 TEE"
+name = "Phala: DeepSeek V3.2 TEE"
 
 [features]
 tool_call = true

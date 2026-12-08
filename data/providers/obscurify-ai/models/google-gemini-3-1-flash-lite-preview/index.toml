@@ -1,5 +1,5 @@
 id = "google/gemini-3.1-flash-lite-preview"
-name = "Google: Gemini 3.1 Flash Lite Preview"
+name = "Google AI Studio: Gemini 3.1 Flash Lite Preview"
 
 [features]
 tool_call = true

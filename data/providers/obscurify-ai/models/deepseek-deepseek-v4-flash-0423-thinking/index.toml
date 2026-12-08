@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-flash-0423:thinking"
-name = "DeepSeek: DeepSeek V4 Flash 0423 (Thinking)"
+name = "Wafer: DeepSeek V4 Flash 0423 (Thinking)"
 
 [features]
 tool_call = true

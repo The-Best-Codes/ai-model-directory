@@ -1,5 +1,5 @@
 id = "tencent/hy4-preview"
-name = "Tencent: Hy4 preview"
+name = "SiliconFlow: Hy4 preview"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "vllm-sr/decision-medium"
-name = "Vllm Sr: d3 Flash (Decision Medium)"
+name = "Tinfoil: d3 Flash (Decision Medium)"
 
 [features]
 tool_call = false

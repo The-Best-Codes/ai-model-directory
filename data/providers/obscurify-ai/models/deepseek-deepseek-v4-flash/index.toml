@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-flash"
-name = "DeepSeek: DeepSeek V4 Flash"
+name = "DeepSeek V4 Flash"
 
 [features]
 tool_call = true

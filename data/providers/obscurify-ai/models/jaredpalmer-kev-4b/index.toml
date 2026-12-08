@@ -1,5 +1,5 @@
 id = "jaredpalmer/kev-4b"
-name = "Jared Palmer: Kev 4B TEE"
+name = "Redpill: Kev 4B TEE"
 
 [features]
 tool_call = false

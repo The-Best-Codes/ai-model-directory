@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash"
-name = "Z.ai: GLM 5.3 Flash"
+name = "GLM 5.3 Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.0845
-output = 0.312
+input = 0.0585
+output = 0.2392

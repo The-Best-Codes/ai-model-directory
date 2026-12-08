@@ -1,5 +1,5 @@
 id = "google/gemma-2-27b-it"
-name = "Google: Gemma 2 27B"
+name = "NextBit: Gemma 2 27B"
 
 [features]
 tool_call = false

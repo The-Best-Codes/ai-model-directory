@@ -1,5 +1,5 @@
 id = "amazon/ergo-1.0"
-name = "Amazon: Amazon Ergo"
+name = "Amazon Ergo"
 
 [features]
 tool_call = true

@@ -1,0 +1,12 @@
+id = "alibaba/qwen-flash"
+name = "Alibaba: Qwen Flash"
+
+[features]
+tool_call = true
+
+[limit]
+context = 995904
+
+[pricing]
+input = 0.0585
+output = 0.468

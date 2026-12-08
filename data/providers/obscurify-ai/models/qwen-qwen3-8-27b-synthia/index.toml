@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-synthia"
-name = "Qwen: Qwen 3.8 27B Synthia"
+name = "Aoru AI: Qwen 3.8 27B Synthia"
 
 [features]
 tool_call = false

@@ -1,0 +1,18 @@
+id = "auto/aleph-alpha/kolibri-1/europe"
+name = "auto/aleph-alpha/kolibri-1/europe"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01949571666
+cache_write = 0.0758166759
+input = 0.0758166759
+output = 0.3032667036

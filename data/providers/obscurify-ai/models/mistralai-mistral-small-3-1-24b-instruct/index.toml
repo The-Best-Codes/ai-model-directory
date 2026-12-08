@@ -1,5 +1,5 @@
 id = "mistralai/mistral-small-3.1-24b-instruct"
-name = "Mistral: Mistral Small 3.1 24B (2503)"
+name = "Mistral Small 3.1 24B (2503)"
 
 [features]
 tool_call = false

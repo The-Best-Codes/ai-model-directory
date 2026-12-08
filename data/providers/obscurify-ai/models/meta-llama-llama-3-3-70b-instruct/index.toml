@@ -1,5 +1,5 @@
 id = "meta-llama/llama-3.3-70b-instruct"
-name = "Meta: Llama 3.3 70b Instruct"
+name = "Llama 3.3 70b Instruct"
 
 [features]
 tool_call = true

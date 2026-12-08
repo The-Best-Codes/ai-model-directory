@@ -1,5 +1,5 @@
 id = "minimax/minimax-m4"
-name = "MiniMax: MiniMax M4"
+name = "MiniMax M4"
 
 [features]
 tool_call = true

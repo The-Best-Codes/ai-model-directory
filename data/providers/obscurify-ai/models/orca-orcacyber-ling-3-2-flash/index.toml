@@ -1,5 +1,5 @@
 id = "orca/orcacyber-ling-3.2-flash"
-name = "Orca: OrcaCyber Ling 3.2 Flash"
+name = "OrcaRouter: OrcaCyber Ling 3.2 Flash"
 
 [features]
 tool_call = true

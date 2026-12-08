@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-flash-abliterated"
-name = "Xiaomi: MiMo V2.6 Flash Abliterated"
+name = "Heabsy: MiMo V2.6 Flash Abliterated"
 
 [features]
 tool_call = true

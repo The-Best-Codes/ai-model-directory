@@ -1,5 +1,5 @@
 id = "moonshotai/kimi-k2.7-code"
-name = "MoonshotAI: Kimi K2.7 Code"
+name = "Kimi K2.7 Code"
 
 [features]
 tool_call = true

@@ -1,0 +1,18 @@
+id = "auto/inclusionai/ling-3.2-flash/us"
+name = "auto/inclusionai/ling-3.2-flash/us"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0607800628783
+cache_write = 0.303897065105
+input = 0.303897065105
+output = 0.911690112221

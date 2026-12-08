@@ -1,5 +1,5 @@
 id = "meta-llama/llama-4-maverick"
-name = "Meta: Llama 4 Maverick"
+name = "Llama 4 Maverick"
 
 [features]
 tool_call = false

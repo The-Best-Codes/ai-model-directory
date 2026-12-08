@@ -1,5 +1,5 @@
 id = "sakana/fugu-max"
-name = "Sakana: Fugu Max"
+name = "Fugu Max"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.0-flash-sante"
-name = "inclusionAI: Ling-3.0-flash-Sante"
+name = "Novita: Ling-3.0-flash-Sante"
 
 [features]
 tool_call = true

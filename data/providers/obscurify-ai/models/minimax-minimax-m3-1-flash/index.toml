@@ -1,5 +1,5 @@
 id = "minimax/minimax-m3.1-flash"
-name = "MiniMax: MiniMax M3.1 Flash"
+name = "MiniMax M3.1 Flash"
 
 [features]
 tool_call = true

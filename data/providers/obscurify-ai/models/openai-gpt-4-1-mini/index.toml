@@ -1,5 +1,5 @@
 id = "openai/gpt-4.1-mini"
-name = "OpenAI: GPT 4.1 Mini"
+name = "GPT 4.1 Mini"
 
 [features]
 tool_call = true

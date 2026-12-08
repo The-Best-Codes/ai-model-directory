@@ -11,8 +11,3 @@ context = 1000000
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-cache_write = 0.761374479162
-input = 0.761374479162
-output = 3.80687022976

@@ -1,5 +1,5 @@
 id = "upstage/solar-pro4:thinking"
-name = "Upstage: Solar Pro 4 Thinking"
+name = "Solar Pro 4 Thinking"
 
 [features]
 tool_call = true

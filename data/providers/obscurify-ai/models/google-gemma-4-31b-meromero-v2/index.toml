@@ -1,5 +1,5 @@
 id = "google/gemma-4-31b-meromero-v2"
-name = "Google: Gemma 4 31B MeroMero v2"
+name = "Gemma 4 31B MeroMero v2"
 
 [features]
 tool_call = true

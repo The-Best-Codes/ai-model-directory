@@ -8,7 +8,7 @@ attachment = true
 input = [ "audio", "file", "image", "text", "video" ]
 
 [pricing]
-cache_read = 0.203033988663
-cache_write = 0.203033988663
-input = 0.203033988663
+cache_read = 0.202598404435
+cache_write = 0.202598404435
+input = 0.202598404435
 output = 0

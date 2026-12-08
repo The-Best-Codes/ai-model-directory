@@ -1,5 +1,5 @@
 id = "abliteration-ai/abliterated-model"
-name = "Abliteration Ai: Abliterated Model"
+name = "Abliteration.ai: Abliterated Model"
 
 [features]
 tool_call = false

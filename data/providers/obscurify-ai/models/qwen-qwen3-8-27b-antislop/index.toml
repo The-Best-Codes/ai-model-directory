@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-antislop"
-name = "Qwen: Qwen 3.8 27B Antislop"
+name = "Qwen 3.8 27B Antislop"
 
 [features]
 tool_call = true

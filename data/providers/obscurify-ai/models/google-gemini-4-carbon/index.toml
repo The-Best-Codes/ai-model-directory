@@ -1,5 +1,5 @@
 id = "google/gemini-4-carbon"
-name = "Google: Gemini 4 Carbon"
+name = "Google Vertex: Gemini 4 Carbon"
 
 [features]
 tool_call = true

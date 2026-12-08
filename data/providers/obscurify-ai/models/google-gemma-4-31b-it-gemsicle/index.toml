@@ -1,0 +1,12 @@
+id = "google/gemma-4-31b-it-gemsicle"
+name = "Gemma 4 31B Gemsicle"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+input = 0.117
+output = 0.5265

@@ -1,5 +1,5 @@
 id = "pqhaz/deepseek-v4.1-flash-1017-heretic:thinking"
-name = "Pqhaz: DeepSeek V4.1 Flash Heretic Thinking"
+name = "Sable: DeepSeek V4.1 Flash Heretic Thinking"
 
 [features]
 tool_call = true

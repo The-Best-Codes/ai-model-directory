@@ -1,5 +1,5 @@
 id = "inclusionai/lingsante-3.1-air-vl"
-name = "inclusionAI: LingSante 3.1 Air VL"
+name = "DeepInfra: LingSante 3.1 Air VL"
 
 [features]
 tool_call = true

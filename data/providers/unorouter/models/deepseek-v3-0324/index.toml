@@ -4,12 +4,12 @@ release_date = "1742774400"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 tool_call = true
 
 [limit]
 context = 128000
-input = 163840
+input = 163800
 output = 163840
 
 [modalities]

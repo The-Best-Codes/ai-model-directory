@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-pro-0813"
-name = "DeepSeek: DeepSeek V4 Pro 0813"
+name = "DeepSeek V4 Pro 0813"
 
 [features]
 tool_call = true

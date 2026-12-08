@@ -1,5 +1,5 @@
 id = "bytedance-seed/seed-2.0-code"
-name = "ByteDance Seed: ByteDance Seed 2.0 Code"
+name = "Zenmux: ByteDance Seed 2.0 Code"
 
 [features]
 tool_call = true

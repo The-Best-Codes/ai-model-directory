@@ -1,5 +1,5 @@
 id = "anthropic/claude-sonnet-5.5:thinking"
-name = "Anthropic: Claude Sonnet 5.5 Thinking"
+name = "Claude Sonnet 5.5 Thinking"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "anthracite-org/magnum-v4-72b"
-name = "Anthracite Org: Magnum v4 72B"
+name = "Magnum v4 72B"
 
 [features]
 tool_call = false

@@ -1,5 +1,5 @@
 id = "orca/orcacyber-zero-1.5"
-name = "Orca: OrcaCyber Zero 1.5"
+name = "OrcaRouter: OrcaCyber Zero 1.5"
 
 [features]
 tool_call = true

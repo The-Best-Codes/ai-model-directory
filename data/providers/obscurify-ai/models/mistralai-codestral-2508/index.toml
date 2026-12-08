@@ -1,5 +1,5 @@
 id = "mistralai/codestral-2508"
-name = "Mistral: Codestral 2508"
+name = "Codestral 2508"
 
 [features]
 tool_call = false

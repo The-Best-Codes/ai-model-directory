@@ -1,5 +1,5 @@
 id = "paperinstruments/ultramarine-1-flash"
-name = "Paperinstruments: Ultramarine 1 Flash"
+name = "Ultramarine 1 Flash"
 
 [features]
 tool_call = true

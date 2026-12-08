@@ -1,5 +1,5 @@
 id = "stepfun/step-5-preview"
-name = "StepFun: Step 5 Preview"
+name = "Step 5 Preview"
 
 [features]
 tool_call = true

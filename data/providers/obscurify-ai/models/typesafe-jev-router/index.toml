@@ -1,5 +1,5 @@
 id = "typesafe/jev-router"
-name = "TypeSafe: Jev Router"
+name = "Jev Router"
 
 [features]
 tool_call = true

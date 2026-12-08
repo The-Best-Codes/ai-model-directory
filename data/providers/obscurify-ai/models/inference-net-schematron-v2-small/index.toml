@@ -1,5 +1,5 @@
 id = "inference-net/schematron-v2-small"
-name = "Inference.net: Schematron V2 Small"
+name = "Schematron V2 Small"
 
 [features]
 tool_call = false

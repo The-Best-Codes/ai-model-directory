@@ -1,5 +1,5 @@
 id = "moonshotai/kimi-k3"
-name = "MoonshotAI: Kimi K3"
+name = "Kimi K3"
 
 [features]
 tool_call = true

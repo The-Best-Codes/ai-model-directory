@@ -1,5 +1,5 @@
 id = "tencent/hy4-flash"
-name = "Tencent: Tencent Hy4 Flash"
+name = "Tencent Hy4 Flash"
 
 [features]
 tool_call = true

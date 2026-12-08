@@ -1,5 +1,5 @@
 id = "qwen/qwen3-coder-next"
-name = "Qwen: Qwen3 Coder Next"
+name = "Qwen3 Coder Next"
 
 [features]
 tool_call = true

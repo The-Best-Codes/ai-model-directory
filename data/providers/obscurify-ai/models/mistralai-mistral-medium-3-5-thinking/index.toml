@@ -1,5 +1,5 @@
 id = "mistralai/mistral-medium-3.5:thinking"
-name = "Mistral: Mistral Medium 3.5 Thinking"
+name = "Mistral Medium 3.5 Thinking"
 
 [features]
 tool_call = true

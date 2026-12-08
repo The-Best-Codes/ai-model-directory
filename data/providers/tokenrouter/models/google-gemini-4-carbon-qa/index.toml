@@ -1,0 +1,17 @@
+id = "google/gemini-4-carbon-QA"
+name = "google/gemini-4-carbon-QA"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.375
+cache_write = 4
+input = 4
+input_audio = 4
+output = 4
+output_audio = 4

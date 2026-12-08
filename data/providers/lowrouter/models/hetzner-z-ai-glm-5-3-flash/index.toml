@@ -1,0 +1,17 @@
+id = "hetzner/z-ai/glm-5.3-flash"
+name = "hetzner/z-ai/glm-5.3-flash"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02707738425
+input = 0.108309537
+output = 0.433238148

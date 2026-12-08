@@ -1,5 +1,5 @@
 id = "anthropic/claude-opus-4.5"
-name = "Anthropic: Claude 4.5 Opus"
+name = "Claude 4.5 Opus"
 
 [features]
 tool_call = true

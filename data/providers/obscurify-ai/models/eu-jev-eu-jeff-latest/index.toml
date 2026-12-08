@@ -1,5 +1,5 @@
 id = "eu-jev/eu-jeff-latest"
-name = "Eu Jev: eu/jev Jeff Latest"
+name = "eu/jev Jeff Latest"
 
 [features]
 tool_call = false

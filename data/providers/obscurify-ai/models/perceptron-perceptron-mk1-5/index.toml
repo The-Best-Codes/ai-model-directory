@@ -1,5 +1,5 @@
 id = "perceptron/perceptron-mk1.5"
-name = "Perceptron: Perceptron Mk1.5"
+name = "Perceptron Mk1.5"
 
 [features]
 tool_call = true

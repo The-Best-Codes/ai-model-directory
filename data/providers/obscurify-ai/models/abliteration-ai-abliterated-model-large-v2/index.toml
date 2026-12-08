@@ -1,5 +1,5 @@
 id = "abliteration-ai/abliterated-model-large-v2"
-name = "Abliteration Ai: Abliterated Model Large V2"
+name = "Abliteration.ai: Abliterated Model Large V2"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "orca/orcacyber-inkling-2-mini"
-name = "Orca: OrcaCyber Inkling 2 Mini"
+name = "OrcaRouter: OrcaCyber Inkling 2 Mini"
 
 [features]
 tool_call = true

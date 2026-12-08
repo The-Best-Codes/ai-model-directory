@@ -1,5 +1,5 @@
 id = "nace-ai/drex-max-finance"
-name = "Nace.AI: Drex Max Finance"
+name = "DeepInfra: Drex Max Finance"
 
 [features]
 tool_call = false

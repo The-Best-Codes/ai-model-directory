@@ -11,8 +11,8 @@ temperature = true
 tool_call = false
 
 [limit]
-context = 32768
-input = 32768
+context = 32800
+input = 32800
 output = 32768
 
 [modalities]

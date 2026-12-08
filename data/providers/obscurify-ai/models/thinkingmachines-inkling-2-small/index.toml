@@ -1,5 +1,5 @@
 id = "thinkingmachines/inkling-2-small"
-name = "Thinking Machines: Inkling 2 Small"
+name = "Inkling 2 Small"
 
 [features]
 tool_call = true

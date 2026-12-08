@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-max:thinking"
-name = "Qwen: Qwen3.8 Max Thinking"
+name = "Qwen3.8 Max Thinking"
 
 [features]
 tool_call = true

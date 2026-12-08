@@ -1,5 +1,5 @@
 id = "baselabs/groundhog-1"
-name = "Baselabs: Groundhog-1"
+name = "BaseTen: Groundhog-1"
 
 [features]
 tool_call = false

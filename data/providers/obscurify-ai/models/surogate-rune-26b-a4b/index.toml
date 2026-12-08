@@ -1,5 +1,5 @@
 id = "surogate/rune-26b-a4b"
-name = "Surogate: Rune 26B-A4B"
+name = "Fireworks: Rune 26B-A4B"
 
 [features]
 tool_call = false

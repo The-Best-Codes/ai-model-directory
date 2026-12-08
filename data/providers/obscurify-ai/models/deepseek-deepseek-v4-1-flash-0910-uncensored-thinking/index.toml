@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-0910-uncensored:thinking"
-name = "DeepSeek: DeepSeek V4.1 Flash 0910 Uncensored Thinking"
+name = "Sable: DeepSeek V4.1 Flash 0910 Uncensored Thinking"
 
 [features]
 tool_call = true

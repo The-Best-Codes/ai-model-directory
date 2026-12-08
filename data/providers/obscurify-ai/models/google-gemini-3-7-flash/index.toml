@@ -1,5 +1,5 @@
 id = "google/gemini-3.7-flash"
-name = "Google: Gemini 3.7 Flash"
+name = "Gemini 3.7 Flash"
 
 [features]
 tool_call = true

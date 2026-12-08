@@ -1,0 +1,12 @@
+id = "subq-savant-1.4-free"
+name = "subq-savant-1.4-free"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

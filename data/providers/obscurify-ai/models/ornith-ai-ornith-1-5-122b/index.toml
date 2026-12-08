@@ -1,5 +1,5 @@
 id = "ornith-ai/ornith-1.5-122b"
-name = "Ornith Ai: Ornith 1.5 122B"
+name = "Ornith 1.5 122B"
 
 [features]
 tool_call = true

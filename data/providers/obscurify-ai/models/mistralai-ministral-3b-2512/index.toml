@@ -1,5 +1,5 @@
 id = "mistralai/ministral-3b-2512"
-name = "Mistral: Ministral 3B"
+name = "Kitani: Ministral 3B"
 
 [features]
 tool_call = false

@@ -1,5 +1,5 @@
 id = "google/gemma-4-12b-it-starry-ocean"
-name = "Google: Gemma 4 12B Starry Ocean"
+name = "Aoru AI: Gemma 4 12B Starry Ocean"
 
 [features]
 tool_call = true

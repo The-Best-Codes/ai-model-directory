@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-pro-ultraspeed"
-name = "Xiaomi: MiMo V2.6 Pro UltraSpeed"
+name = "MiMo V2.6 Pro UltraSpeed"
 
 [features]
 tool_call = true

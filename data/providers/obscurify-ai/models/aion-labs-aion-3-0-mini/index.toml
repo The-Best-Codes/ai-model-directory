@@ -1,5 +1,5 @@
 id = "aion-labs/aion-3.0-mini"
-name = "AionLabs: Aion 3.0 Mini"
+name = "Aion: Aion 3.0 Mini"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "amazon/nova-2-lite-v1"
-name = "Amazon: Nova 2 Lite"
+name = "Amazon Bedrock: Nova 2 Lite"
 
 [features]
 tool_call = true

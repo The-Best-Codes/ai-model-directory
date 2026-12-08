@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.0-flash-vl"
-name = "inclusionAI: Ling 3.0 Flash VL"
+name = "Ling 3.0 Flash VL"
 
 [features]
 tool_call = true

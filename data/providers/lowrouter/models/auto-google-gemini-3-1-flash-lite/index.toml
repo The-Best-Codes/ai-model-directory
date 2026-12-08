@@ -12,8 +12,3 @@ output = 65536
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-cache_write = 0.253792215072
-input = 0.253792215072
-output = 1.5227478753

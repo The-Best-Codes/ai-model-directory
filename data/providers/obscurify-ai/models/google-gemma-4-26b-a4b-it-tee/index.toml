@@ -1,0 +1,12 @@
+id = "google/gemma-4-26b-a4b-it:tee"
+name = "Chutes: Gemma 4 26B A4B (TEE)"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+
+[pricing]
+input = 0.0585
+output = 0.2145

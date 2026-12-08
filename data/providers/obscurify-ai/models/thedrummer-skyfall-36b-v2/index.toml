@@ -1,5 +1,5 @@
 id = "thedrummer/skyfall-36b-v2"
-name = "TheDrummer: Skyfall 36B V2"
+name = "Parasail: Skyfall 36B V2"
 
 [features]
 tool_call = false

@@ -1,5 +1,5 @@
 id = "lightonai/lightonocr-2-1b"
-name = "Lightonai: LightOnOCR 2"
+name = "IONOS: LightOnOCR 2"
 
 [features]
 tool_call = true

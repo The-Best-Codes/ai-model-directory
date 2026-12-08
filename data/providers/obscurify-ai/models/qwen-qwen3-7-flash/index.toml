@@ -1,5 +1,5 @@
 id = "qwen/qwen3.7-flash"
-name = "Qwen: Qwen3.7 Flash"
+name = "Alibaba: Qwen3.7 Flash"
 
 [features]
 tool_call = true

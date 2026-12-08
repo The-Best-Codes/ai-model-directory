@@ -1,5 +1,5 @@
 id = "qwen/qwen3.6-plus"
-name = "Qwen: Qwen 3.6 Plus"
+name = "Qwen 3.6 Plus"
 
 [features]
 tool_call = true

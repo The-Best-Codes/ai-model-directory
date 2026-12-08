@@ -1,5 +1,5 @@
 id = "google/gemma-4-31b-it-isometry"
-name = "Google: Gemma 4 31B Isometry"
+name = "Gemma 4 31B Isometry"
 
 [features]
 tool_call = true

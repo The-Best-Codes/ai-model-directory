@@ -1,5 +1,5 @@
 id = "hemmingway/hemmingway-1"
-name = "Hemmingway: Hemmingway-1"
+name = "Hemmingway-1"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-fimi"
-name = "Qwen: Qwen 3.8 27B Fimi"
+name = "Aoru AI: Qwen 3.8 27B Fimi"
 
 [features]
 tool_call = true

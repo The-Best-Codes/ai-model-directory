@@ -1,5 +1,5 @@
 id = "qwen/qwen3-vl-30b-a3b-instruct"
-name = "Qwen: Qwen3 VL 30B A3B Instruct"
+name = "DeepInfra: Qwen3 VL 30B A3B Instruct"
 
 [features]
 tool_call = true

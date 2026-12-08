@@ -1,5 +1,5 @@
 id = "google/gemma-4-12b-it-semancer"
-name = "Google: Gemma 4 12B Semancer"
+name = "Aoru AI: Gemma 4 12B Semancer"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "bytedance/ui-tars-1.5-7b"
-name = "ByteDance: UI-TARS 7B"
+name = "Parasail: UI-TARS 7B"
 
 [features]
 tool_call = false

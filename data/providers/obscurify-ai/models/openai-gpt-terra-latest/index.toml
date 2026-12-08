@@ -1,5 +1,5 @@
 id = "openai/gpt-terra-latest"
-name = "OpenAI: GPT Terra Latest"
+name = "Novita: GPT Terra Latest"
 
 [features]
 tool_call = true

@@ -1,5 +1,5 @@
 id = "nimbz/gemma-4-giftige-blume-31b-v2"
-name = "Nimbz: Gemma 4 Giftige Blume 31B v2"
+name = "Featherless: Gemma 4 Giftige Blume 31B v2"
 
 [features]
 tool_call = false

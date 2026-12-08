@@ -1,5 +1,5 @@
 id = "vllm-sr/decision-large"
-name = "Vllm Sr: d3 (Decision Large)"
+name = "Tinfoil: d3 (Decision Large)"
 
 [features]
 tool_call = false

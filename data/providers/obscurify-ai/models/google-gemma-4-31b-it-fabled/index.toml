@@ -1,5 +1,5 @@
 id = "google/gemma-4-31b-it-fabled"
-name = "Google: Gemma 4 31B Fabled"
+name = "Gemma 4 31B Fabled"
 
 [features]
 tool_call = true

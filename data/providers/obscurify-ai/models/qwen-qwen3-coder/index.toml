@@ -1,5 +1,5 @@
 id = "qwen/qwen3-coder"
-name = "Qwen: Qwen 3 Coder 480B"
+name = "Venice: Qwen 3 Coder 480B"
 
 [features]
 tool_call = true

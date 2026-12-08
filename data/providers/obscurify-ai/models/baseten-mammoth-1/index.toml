@@ -1,5 +1,5 @@
 id = "baseten/mammoth-1"
-name = "Baseten: Mammoth 1"
+name = "BaseTen: Mammoth 1"
 
 [features]
 tool_call = false

@@ -12,5 +12,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.203033988663
-output = 2.5379134865
+input = 0.202598404435
+output = 2.53247301532

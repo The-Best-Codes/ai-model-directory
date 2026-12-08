@@ -1,5 +1,5 @@
 id = "meta/muse-spark-open"
-name = "Meta: Muse Spark Open"
+name = "Muse Spark Open"
 
 [features]
 tool_call = true

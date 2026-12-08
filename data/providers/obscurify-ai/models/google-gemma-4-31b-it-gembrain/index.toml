@@ -1,5 +1,5 @@
 id = "google/gemma-4-31b-it-gembrain"
-name = "Google: Gemma 4 31B Gembrain"
+name = "Gemma 4 31B Gembrain"
 
 [features]
 tool_call = true

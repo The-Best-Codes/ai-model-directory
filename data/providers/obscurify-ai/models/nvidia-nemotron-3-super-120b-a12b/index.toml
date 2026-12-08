@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-super-120b-a12b"
-name = "NVIDIA: Nvidia Nemotron 3 Super 120B"
+name = "Nvidia Nemotron 3 Super 120B"
 
 [features]
 tool_call = true

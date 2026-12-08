@@ -1,5 +1,5 @@
 id = "elorian/glimpse"
-name = "Elorian: Elorian Glimpse"
+name = "Together: Elorian Glimpse"
 
 [features]
 tool_call = true

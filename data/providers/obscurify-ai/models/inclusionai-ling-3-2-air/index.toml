@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.2-air"
-name = "inclusionAI: Ling 3.2 Air"
+name = "Ling 3.2 Air"
 
 [features]
 tool_call = true

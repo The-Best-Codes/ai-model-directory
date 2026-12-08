@@ -1,5 +1,5 @@
 id = "other/pokee-isaac"
-name = "Other: Pokee-Isaac 28B"
+name = "Pokee: Pokee-Isaac 28B"
 
 [features]
 tool_call = true
