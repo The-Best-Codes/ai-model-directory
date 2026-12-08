@@ -1,0 +1,7 @@
+name = "Oathbreaker AI"
+website = "https://oathbreaker.ai"
+apiBaseUrl = "https://oathbreaker.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["OATHBREAKER_API_KEY"]

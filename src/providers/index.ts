@@ -81,6 +81,7 @@ import { neuralwattProvider } from "./neuralwatt.ts";
 import { nousPortalProvider } from "./nous-portal.ts";
 import { novitaProvider } from "./novita.ts";
 import { nvidiaProvider } from "./nvidia.ts";
+import { oathbreakerProvider } from "./oathbreaker.ts";
 import { obscurifyAiProvider } from "./obscurify-ai.ts";
 import { ofoxProvider } from "./ofox.ts";
 import { ollamaCloudProvider } from "./ollama-cloud.ts";
@@ -214,6 +215,7 @@ export const providers: ProviderDefinition[] = [
   nousPortalProvider,
   novitaProvider,
   nvidiaProvider,
+  oathbreakerProvider,
   obscurifyAiProvider,
   ofoxProvider,
   ollamaCloudProvider,
