@@ -3,5 +3,5 @@ name = "deepseek-reasoner"
 release_date = "1737331200"
 
 [pricing]
-input = 0.30052038
-output = 0.45078057
+input = 0.30000566
+output = 0.45000849

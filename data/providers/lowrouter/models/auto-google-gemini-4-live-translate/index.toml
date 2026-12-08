@@ -1,0 +1,14 @@
+id = "auto/google/gemini-4-live-translate"
+name = "auto/google/gemini-4-live-translate"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+
+[pricing]
+cache_read = 3.54546178821
+cache_write = 3.54546178821
+input = 3.54546178821
+output = 21.27276748

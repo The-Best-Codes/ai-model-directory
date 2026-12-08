@@ -1,5 +1,5 @@
 id = "abliteration-ai/abliterated-model-large-flash"
-name = "Abliteration Ai: Abliterated Large Flash"
+name = "Abliteration.ai: Abliterated Large Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 1.105
-output = 2.21
+input = 1.17
+output = 2.34

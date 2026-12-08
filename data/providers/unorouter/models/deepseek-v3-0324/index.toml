@@ -4,12 +4,12 @@ release_date = "1742774400"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 tool_call = true
 
 [limit]
 context = 128000
-input = 163840
+input = 163800
 output = 163840
 
 [modalities]
@@ -17,6 +17,6 @@ input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2812455
-input = 0.499992
-output = 1.87497
+cache_read = 0.299997
+input = 0.533328
+output = 1.99998

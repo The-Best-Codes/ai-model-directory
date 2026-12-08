@@ -3,7 +3,7 @@ name = "Gemini Omni 1.2 Flash"
 release_date = "1793836800"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 structured_output = true
 temperature = true
@@ -13,7 +13,7 @@ tool_call = true
 context = 131072
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]
 
 [pricing]

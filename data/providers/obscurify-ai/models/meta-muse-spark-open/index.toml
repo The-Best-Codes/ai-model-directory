@@ -1,5 +1,5 @@
 id = "meta/muse-spark-open"
-name = "Meta: Muse Spark Open"
+name = "Muse Spark Open"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 1.38125
-output = 4.69625
+input = 1.4625
+output = 4.9725

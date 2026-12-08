@@ -1,0 +1,9 @@
+id = "qwen-image-3.0"
+name = "Alibaba: Qwen-Image 3.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

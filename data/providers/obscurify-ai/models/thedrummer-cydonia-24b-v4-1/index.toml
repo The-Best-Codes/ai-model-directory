@@ -1,5 +1,5 @@
 id = "thedrummer/cydonia-24b-v4.1"
-name = "TheDrummer: Cydonia 24B V4.1"
+name = "Parasail: Cydonia 24B V4.1"
 
 [features]
 tool_call = false

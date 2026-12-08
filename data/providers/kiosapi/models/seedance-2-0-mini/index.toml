@@ -1,0 +1,12 @@
+id = "seedance-2.0-mini"
+name = "seedance-2.0-mini"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 75
+output = 75

@@ -1,0 +1,17 @@
+id = "hetzner/aleph-alpha/kolibri-1"
+name = "hetzner/aleph-alpha/kolibri-1"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01949571666
+input = 0.0758166759
+output = 0.3032667036

@@ -1,0 +1,8 @@
+id = "embed-multilingual-v3.0"
+name = "Embed Multilingual V3"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

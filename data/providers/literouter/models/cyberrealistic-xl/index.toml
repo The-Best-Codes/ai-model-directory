@@ -1,4 +1,0 @@
-id = "cyberrealistic-xl"
-
-[modalities]
-output = [ "image" ]

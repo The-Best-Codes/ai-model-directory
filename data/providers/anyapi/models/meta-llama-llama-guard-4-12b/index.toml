@@ -1,4 +1,5 @@
 id = "meta-llama/llama-guard-4-12b"
+knowledge_cutoff = "1743465600"
 name = "Meta: Llama Guard 4 12B"
 
 [features]

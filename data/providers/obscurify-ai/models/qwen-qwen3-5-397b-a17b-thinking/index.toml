@@ -1,5 +1,5 @@
 id = "qwen/qwen3.5-397b-a17b:thinking"
-name = "Qwen: Qwen3.5 397B A17B Thinking"
+name = "Qwen3.5 397B A17B Thinking"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.49725
-output = 3.315
+input = 0.5265
+output = 3.51

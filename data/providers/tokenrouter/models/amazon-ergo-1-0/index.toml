@@ -1,0 +1,17 @@
+id = "amazon/ergo-1.0"
+name = "amazon/ergo-1.0"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.033
+cache_write = 1.1
+input = 1.1
+input_audio = 1.1
+output = 3.3
+output_audio = 1.1

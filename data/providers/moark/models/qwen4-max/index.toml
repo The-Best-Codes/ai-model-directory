@@ -1,5 +1,5 @@
 id = "Qwen4-Max"
-last_updated = "1794797630"
+last_updated = "1796090919"
 name = "Qwen4-Max"
 release_date = "1794797600"
 
@@ -14,5 +14,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.5026019
-output = 4.5078057
+input = 1.5000283
+output = 4.5000849

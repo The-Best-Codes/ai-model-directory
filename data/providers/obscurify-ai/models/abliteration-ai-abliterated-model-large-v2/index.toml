@@ -1,5 +1,5 @@
 id = "abliteration-ai/abliterated-model-large-v2"
-name = "Abliteration Ai: Abliterated Model Large V2"
+name = "Abliteration.ai: Abliterated Model Large V2"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1000000
 
 [pricing]
-input = 3.315
-output = 5.525
+input = 3.51
+output = 5.85

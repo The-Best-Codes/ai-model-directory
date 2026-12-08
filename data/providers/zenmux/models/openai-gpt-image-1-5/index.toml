@@ -4,7 +4,6 @@ release_date = "1767689330"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 10000
@@ -12,8 +11,3 @@ context = 10000
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]
-
-[pricing]
-cache_read = 1.25
-input = 5
-output = 10

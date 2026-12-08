@@ -3,9 +3,9 @@ name = "xing4.0-29b-a4b-free"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = false
-tool_call = false
+tool_call = true
 
 [limit]
 context = 262144

@@ -2,7 +2,7 @@ id = "gemma-4-26b-a4b"
 name = "Gemma 4 26B A4B"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 tool_call = true
 
@@ -10,9 +10,9 @@ tool_call = true
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0675
-output = 0.225
+input = 0.04455
+output = 0.16335

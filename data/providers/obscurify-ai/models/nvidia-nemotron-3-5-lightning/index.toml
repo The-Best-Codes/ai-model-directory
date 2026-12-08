@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3.5-lightning"
-name = "NVIDIA: Nvidia Nemotron 3.5 Lightning"
+name = "Nvidia Nemotron 3.5 Lightning"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.05525
-output = 0.221
+input = 0.0585
+output = 0.234

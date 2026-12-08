@@ -1,5 +1,5 @@
 id = "qwen/qwen3.7-flash"
-name = "Qwen: Qwen3.7 Flash"
+name = "Alibaba: Qwen3.7 Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 991808
 
 [pricing]
-input = 0.03315
-output = 0.14365
+input = 0.0351
+output = 0.1521

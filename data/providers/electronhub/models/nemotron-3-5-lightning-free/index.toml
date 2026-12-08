@@ -1,5 +1,5 @@
 id = "nemotron-3.5-lightning:free"
-name = "NVIDIA: Nemotron 3.5 Lightning (free)"
+name = "NVIDIA: Nemotron 3.5 Lightning 30B (free)"
 
 [features]
 attachment = false
@@ -7,8 +7,8 @@ reasoning = true
 tool_call = true
 
 [limit]
-context = 64000
-input = 64000
+context = 40000
+input = 40000
 
 [modalities]
 input = [ "text" ]

@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1017-abliterated"
-name = "DeepSeek: DeepSeek V4.1 Flash 1017 Abliterated"
+name = "Sable: DeepSeek V4.1 Flash 1017 Abliterated"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1000000
 
 [pricing]
-input = 0.414375
-output = 1.6575
+input = 0.43875
+output = 1.755

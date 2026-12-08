@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-flash-0423"
-name = "DeepSeek: DeepSeek V4 Flash 0423"
+name = "Wafer: DeepSeek V4 Flash 0423"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.1547
-output = 0.3094
+input = 0.1638
+output = 0.3276

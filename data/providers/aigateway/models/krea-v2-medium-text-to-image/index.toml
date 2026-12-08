@@ -1,7 +1,7 @@
 id = "krea/v2/medium/text-to-image"
 name = "Krea 2 Medium"
 open_weights = true
-release_date = "1782777600"
+release_date = "1795478400"
 
 [features]
 attachment = false

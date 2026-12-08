@@ -1,5 +1,5 @@
 id = "orca/orcacyber-step-5-preview"
-name = "Orca: OrcaCyber Step 5 Preview"
+name = "OrcaRouter: OrcaCyber Step 5 Preview"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 999488
 
 [pricing]
-input = 2.21
-output = 5.967
+input = 2.34
+output = 6.318

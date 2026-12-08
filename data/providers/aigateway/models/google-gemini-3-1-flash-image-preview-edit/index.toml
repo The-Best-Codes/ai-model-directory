@@ -1,7 +1,7 @@
 id = "google/gemini-3.1-flash-image-preview-edit"
 name = "Gemini 3.1 Flash Image Preview Edit"
 open_weights = true
-release_date = "1794268800"
+release_date = "1794873600"
 
 [features]
 attachment = true

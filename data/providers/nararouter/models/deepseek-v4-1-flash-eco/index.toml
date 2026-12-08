@@ -1,0 +1,18 @@
+id = "deepseek-v4.1-flash-eco"
+name = "DeepSeek v4.1 Flash Eco"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00538925704137
+input = 0.0152695616172
+output = 0.169761596912

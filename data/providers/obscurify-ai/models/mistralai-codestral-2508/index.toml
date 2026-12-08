@@ -1,5 +1,5 @@
 id = "mistralai/codestral-2508"
-name = "Mistral: Codestral 2508"
+name = "Codestral 2508"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 256000
 
 [pricing]
-input = 0.3315
-output = 0.9945
+input = 0.351
+output = 1.053

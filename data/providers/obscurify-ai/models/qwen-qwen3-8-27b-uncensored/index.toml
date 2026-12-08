@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-uncensored"
-name = "Qwen: Qwen 3.8 27B Uncensored"
+name = "Qwen 3.8 27B Uncensored"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 1.105
-output = 3.315
+input = 1.17
+output = 3.51

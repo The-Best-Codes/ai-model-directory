@@ -1,0 +1,17 @@
+id = "liquid/d1.3-ultra"
+name = "d1.3-ultra"
+release_date = "1796114439"
+
+[features]
+attachment = true
+structured_output = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "audio", "image", "text" ]
+
+[pricing]
+input = 0.042
+output = 0

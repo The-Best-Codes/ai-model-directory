@@ -1,5 +1,5 @@
 id = "liquid/lfm-3-1.7b"
-name = "LiquidAI: LFM3-1.7B"
+name = "Liquid: LFM3-1.7B"
 
 [features]
 tool_call = true

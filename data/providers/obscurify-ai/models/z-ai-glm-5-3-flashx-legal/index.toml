@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flashx-legal"
-name = "Z.ai: GLM 5.3 FlashX Legal"
+name = "GLM 5.3 FlashX Legal"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.40885
-output = 1.38125
+input = 0.4329
+output = 1.4625

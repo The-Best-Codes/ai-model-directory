@@ -1,5 +1,5 @@
 id = "meta-llama/llama-3.1-8b-instruct"
-name = "Meta: Llama 3.1 8b Instruct"
+name = "Llama 3.1 8b Instruct"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 131072
 
 [pricing]
-input = 0.0221
-output = 0.0442
+input = 0.0234
+output = 0.0468

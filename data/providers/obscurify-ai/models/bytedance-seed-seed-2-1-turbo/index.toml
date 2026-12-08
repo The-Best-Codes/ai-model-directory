@@ -1,5 +1,5 @@
 id = "bytedance-seed/seed-2-1-turbo"
-name = "ByteDance Seed: ByteDance Seed 2.1 Turbo"
+name = "ByteDance Seed 2.1 Turbo"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.5525
-output = 2.7625
+input = 0.585
+output = 2.925

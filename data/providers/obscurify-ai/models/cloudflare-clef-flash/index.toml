@@ -1,5 +1,5 @@
 id = "cloudflare/clef-flash"
-name = "Cloudflare: Clef Flash"
+name = "Clef Flash"
 
 [features]
 tool_call = false

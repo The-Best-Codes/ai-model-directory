@@ -1,5 +1,5 @@
 id = "openai/gpt-4.1-mini"
-name = "OpenAI: GPT 4.1 Mini"
+name = "GPT 4.1 Mini"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1047576
 
 [pricing]
-input = 0.442
-output = 1.768
+input = 0.468
+output = 1.872

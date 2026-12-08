@@ -1,7 +1,7 @@
 id = "pixverse/pixverse-lipsync"
 name = "PixVerse Lipsync"
 open_weights = true
-release_date = "1782259200"
+release_date = "1794355200"
 
 [features]
 attachment = true

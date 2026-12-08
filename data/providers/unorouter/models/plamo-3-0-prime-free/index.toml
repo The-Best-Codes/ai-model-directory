@@ -1,0 +1,18 @@
+id = "plamo-3.0-prime:free"
+name = "plamo-3.0-prime:free"
+release_date = "1779840000"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

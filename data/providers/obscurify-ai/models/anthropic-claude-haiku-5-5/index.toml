@@ -1,5 +1,5 @@
 id = "anthropic/claude-haiku-5.5"
-name = "Anthropic: Claude Haiku 5.5"
+name = "Claude Haiku 5.5"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1000000
 
 [pricing]
-input = 0.1105
-output = 0.5525
+input = 0.117
+output = 0.585

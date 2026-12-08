@@ -1,5 +1,5 @@
 id = "google/gemini-decision-1"
-name = "Google: Gemini Decision 1"
+name = "Google AI Studio: Gemini Decision 1"
 
 [features]
 tool_call = false

@@ -1,0 +1,11 @@
+id = "speridlabs/idol/max"
+name = "Idol Max"
+open_weights = true
+release_date = "1795046400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "file" ]

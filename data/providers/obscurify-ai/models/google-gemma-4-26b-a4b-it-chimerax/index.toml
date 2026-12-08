@@ -1,5 +1,5 @@
 id = "google/gemma-4-26b-a4b-it-chimerax"
-name = "Google: Gemma 4 26B A4B Chimera X"
+name = "Gemma 4 26B A4B Chimera X"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.1326
-output = 0.4199
+input = 0.1404
+output = 0.4446

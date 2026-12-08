@@ -1,0 +1,19 @@
+id = "qwen4-35b-a3b"
+name = "qwen4-35b-a3b"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.00589
+input = 0.1178
+output = 0.7068

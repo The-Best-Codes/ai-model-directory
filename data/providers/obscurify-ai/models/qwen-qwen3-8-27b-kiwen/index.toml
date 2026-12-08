@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-kiwen"
-name = "Qwen: Qwen 3.8 27B Kiwen"
+name = "Aoru AI: Qwen 3.8 27B Kiwen"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.1105
-output = 0.663
+input = 0.117
+output = 0.702

@@ -1,6 +1,0 @@
-id = "microsoft/phi-4-mini-instruct"
-name = "microsoft/phi-4-mini-instruct"
-
-[pricing]
-input = 0.238877639654
-output = 1.04508967349

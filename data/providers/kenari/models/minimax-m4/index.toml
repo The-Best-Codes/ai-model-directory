@@ -1,0 +1,19 @@
+id = "minimax-m4"
+name = "minimax-m4"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.054313228
+input = 0.869011648
+output = 3.25879368

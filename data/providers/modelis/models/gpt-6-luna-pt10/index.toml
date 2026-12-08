@@ -2,5 +2,5 @@ id = "gpt-6-luna__pt10"
 name = "gpt-6-luna__pt10"
 
 [pricing]
-input = 0.136856981052
-output = 0.68428490526
+input = 0.136622577564
+output = 0.68311288782

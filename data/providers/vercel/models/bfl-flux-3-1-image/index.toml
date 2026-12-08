@@ -1,0 +1,12 @@
+id = "bfl/flux-3.1-image"
+name = "FLUX 3.1 Image"
+release_date = "1796256000"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

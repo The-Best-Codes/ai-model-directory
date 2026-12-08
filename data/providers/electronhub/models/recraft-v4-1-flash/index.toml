@@ -1,0 +1,9 @@
+id = "recraft-v4.1-flash"
+name = "Recraft: Recraft V4.1 Flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

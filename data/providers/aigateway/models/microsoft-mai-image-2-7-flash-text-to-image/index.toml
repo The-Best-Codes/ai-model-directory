@@ -1,0 +1,11 @@
+id = "microsoft/mai-image-2.7/flash/text-to-image"
+name = "MAI-Image-2.7 Flash"
+open_weights = true
+release_date = "1795651200"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

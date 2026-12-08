@@ -1,0 +1,17 @@
+id = "minimax/minimax-m4"
+name = "MiniMax: MiniMax M4"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 524288
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.8
+output = 3.1

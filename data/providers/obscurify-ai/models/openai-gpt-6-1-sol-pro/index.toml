@@ -1,5 +1,5 @@
 id = "openai/gpt-6.1-sol-pro"
-name = "OpenAI: GPT 6.1 Sol Pro"
+name = "GPT 6.1 Sol Pro"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1050000
 
 [pricing]
-input = 2.21
-output = 11.05
+input = 2.34
+output = 11.7

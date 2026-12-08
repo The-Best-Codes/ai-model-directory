@@ -1,0 +1,21 @@
+id = "routerhub/gemma-4-26b-uncensored"
+name = "Gemma 4 26B Uncensored (RouterHub)"
+release_date = "1796601600"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.19
+output = 0.88

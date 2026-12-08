@@ -1,5 +1,5 @@
 id = "orca/orcacyber-ultra-1.0"
-name = "Orca: OrcaCyber Ultra 1.0"
+name = "OrcaRouter: OrcaCyber Ultra 1.0"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048064
 
 [pricing]
-input = 5.525
-output = 11.05
+input = 5.85
+output = 11.7

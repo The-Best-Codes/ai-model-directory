@@ -1,0 +1,11 @@
+id = "speridlabs/iris-z/small/depth-to-image"
+name = "Iris-Z Small Depth to Image"
+open_weights = true
+release_date = "1794787200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

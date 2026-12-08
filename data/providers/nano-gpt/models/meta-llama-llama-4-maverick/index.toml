@@ -6,7 +6,7 @@ release_date = "1757030400"
 attachment = true
 reasoning = false
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1048576

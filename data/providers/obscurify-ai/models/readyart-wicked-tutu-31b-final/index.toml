@@ -1,5 +1,5 @@
 id = "readyart/wicked-tutu-31b-final"
-name = "ReadyArt: Wicked Tutu 31B"
+name = "Featherless: Wicked Tutu 31B"
 
 [features]
 tool_call = false

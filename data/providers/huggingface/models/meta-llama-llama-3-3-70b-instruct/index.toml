@@ -4,8 +4,8 @@ release_date = "1732637327"
 
 [features]
 attachment = false
-structured_output = true
-tool_call = true
+structured_output = false
+tool_call = false
 
 [limit]
 context = 131072
@@ -15,5 +15,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.2
-output = 0.52
+input = 0.72
+output = 0.72

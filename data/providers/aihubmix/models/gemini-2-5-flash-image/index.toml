@@ -4,7 +4,7 @@ name = "gemini-2.5-flash-image"
 [features]
 attachment = true
 reasoning = false
-structured_output = false
+structured_output = true
 tool_call = false
 
 [limit]

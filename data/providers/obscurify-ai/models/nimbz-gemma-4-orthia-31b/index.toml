@@ -1,5 +1,5 @@
 id = "nimbz/gemma-4-orthia-31b"
-name = "Nimbz: Gemma 4 Orthia 31B"
+name = "Featherless: Gemma 4 Orthia 31B"
 
 [features]
 tool_call = false

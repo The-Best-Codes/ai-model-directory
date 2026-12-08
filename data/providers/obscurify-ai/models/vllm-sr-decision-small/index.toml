@@ -1,5 +1,5 @@
 id = "vllm-sr/decision-small"
-name = "Vllm Sr: d3 Mini (Decision Small)"
+name = "Tinfoil: d3 Mini (Decision Small)"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 32768
 
 [pricing]
-input = 0.0221
+input = 0.0234
 output = 0

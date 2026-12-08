@@ -1,9 +1,0 @@
-id = "mj_pan"
-name = "mj_pan"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

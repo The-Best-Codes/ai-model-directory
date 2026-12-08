@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-pro-20260423:thinking"
-name = "DeepSeek: DeepSeek V4 Pro (April preview, Thinking)"
+name = "DeepInfra: DeepSeek V4 Pro (April preview, Thinking)"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 1.0511202
-output = 1.98465735
+input = 1.521
+output = 3.042

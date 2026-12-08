@@ -1,5 +1,5 @@
 id = "anthropic/claude-opus-4.6"
-name = "Anthropic: Claude 4.6 Opus"
+name = "Claude 4.6 Opus"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1000000
 
 [pricing]
-input = 5.525
-output = 27.625
+input = 5.85
+output = 29.25

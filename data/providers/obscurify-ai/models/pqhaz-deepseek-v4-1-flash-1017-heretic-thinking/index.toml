@@ -1,5 +1,5 @@
 id = "pqhaz/deepseek-v4.1-flash-1017-heretic:thinking"
-name = "Pqhaz: DeepSeek V4.1 Flash Heretic Thinking"
+name = "Sable: DeepSeek V4.1 Flash Heretic Thinking"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 512000
 
 [pricing]
-input = 0.21879
-output = 0.87516
+input = 0.23166
+output = 0.92664

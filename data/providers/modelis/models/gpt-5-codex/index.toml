@@ -1,6 +1,0 @@
-id = "gpt-5-codex"
-name = "gpt-5-codex"
-
-[pricing]
-input = 1.5551929665
-output = 12.441543732

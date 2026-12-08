@@ -1,5 +1,5 @@
 id = "ateron/gemma-4-dark-thoughts-v2-31b"
-name = "Ateron: Gemma 4 Dark Thoughts V2 31B"
+name = "Featherless: Gemma 4 Dark Thoughts V2 31B"
 
 [features]
 tool_call = false

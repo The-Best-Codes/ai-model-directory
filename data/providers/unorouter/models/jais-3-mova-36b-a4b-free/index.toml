@@ -1,0 +1,13 @@
+id = "jais-3-mova-36b-a4b:free"
+name = "jais-3-mova-36b-a4b:free"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

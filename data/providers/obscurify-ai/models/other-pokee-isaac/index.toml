@@ -1,5 +1,5 @@
 id = "other/pokee-isaac"
-name = "Other: Pokee-Isaac 28B"
+name = "Pokee: Pokee-Isaac 28B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 250000
 
 [pricing]
-input = 0.16575
-output = 1.105
+input = 0.1755
+output = 1.17

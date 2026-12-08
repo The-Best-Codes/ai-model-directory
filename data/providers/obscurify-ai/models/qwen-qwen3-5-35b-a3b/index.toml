@@ -1,5 +1,5 @@
 id = "qwen/qwen3.5-35b-a3b"
-name = "Qwen: Qwen3.5 35B A3B"
+name = "Qwen3.5 35B A3B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 260096
 
 [pricing]
-input = 0.1547
-output = 1.105
+input = 0.1638
+output = 1.17

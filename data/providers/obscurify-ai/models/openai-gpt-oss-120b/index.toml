@@ -1,5 +1,5 @@
 id = "openai/gpt-oss-120b"
-name = "OpenAI: GPT OSS 120B"
+name = "GPT OSS 120B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 128000
 
 [pricing]
-input = 0.03315
-output = 0.16575
+input = 0.0351
+output = 0.1989

@@ -1,0 +1,17 @@
+id = "gemini-4-neon"
+name = "gemini-4-neon"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = true
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.165
+cache_write = 1.65
+input = 1.65
+output = 8.25

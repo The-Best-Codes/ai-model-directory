@@ -1,5 +1,5 @@
 id = "perceptron/perceptron-mk1.5"
-name = "Perceptron: Perceptron Mk1.5"
+name = "Perceptron Mk1.5"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 36864
 
 [pricing]
-input = 0.16575
-output = 1.6575
+input = 0.1755
+output = 1.755

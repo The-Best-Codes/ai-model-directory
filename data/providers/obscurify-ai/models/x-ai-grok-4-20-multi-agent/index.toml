@@ -1,12 +1,12 @@
 id = "x-ai/grok-4.20-multi-agent"
-name = "X Ai: Grok 4.20 Multi-Agent"
+name = "SpaceXAI: Grok 4.20 Multi-Agent"
 
 [features]
-tool_call = true
+tool_call = false
 
 [limit]
 context = 2000000
 
 [pricing]
-input = 1.38125
-output = 2.7625
+input = 1.4625
+output = 2.925

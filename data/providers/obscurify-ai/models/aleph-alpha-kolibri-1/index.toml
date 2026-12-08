@@ -1,5 +1,5 @@
 id = "aleph-alpha/kolibri-1"
-name = "Aleph Alpha: Kolibri 1"
+name = "Munito: Kolibri 1"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.18564
-output = 0.64974
+input = 0.19656
+output = 0.68796

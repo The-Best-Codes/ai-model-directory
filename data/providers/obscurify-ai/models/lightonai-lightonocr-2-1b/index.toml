@@ -1,5 +1,5 @@
 id = "lightonai/lightonocr-2-1b"
-name = "Lightonai: LightOnOCR 2"
+name = "IONOS: LightOnOCR 2"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 32768
 
 [pricing]
-input = 0.1972425
-output = 0.3828825
+input = 0.208845
+output = 0.405405

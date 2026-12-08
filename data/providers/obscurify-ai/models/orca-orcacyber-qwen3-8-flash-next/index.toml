@@ -1,5 +1,5 @@
 id = "orca/orcacyber-qwen3.8-flash-next"
-name = "Orca: OrcaCyber Qwen3.8 Flash Next"
+name = "OrcaRouter: OrcaCyber Qwen3.8 Flash Next"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 261632
 
 [pricing]
-input = 0.884
-output = 1.768
+input = 0.936
+output = 1.872

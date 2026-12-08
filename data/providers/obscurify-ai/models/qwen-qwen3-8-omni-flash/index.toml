@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-omni-flash"
-name = "Qwen: Qwen3.8 Omni Flash"
+name = "Alibaba: Qwen3.8 Omni Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 991808
 
 [pricing]
-input = 0.16575
-output = 0.51935
+input = 0.1755
+output = 0.5499

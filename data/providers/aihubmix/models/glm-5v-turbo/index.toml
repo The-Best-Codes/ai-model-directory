@@ -3,7 +3,7 @@ name = "glm-5v-turbo"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = false
 tool_call = false
 

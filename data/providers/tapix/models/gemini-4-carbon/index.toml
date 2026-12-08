@@ -3,5 +3,5 @@ name = "gemini-4-carbon"
 release_date = "1794528000"
 
 [pricing]
-input = 0.934993
-output = 4.684125
+input = 2.403787
+output = 12.042485

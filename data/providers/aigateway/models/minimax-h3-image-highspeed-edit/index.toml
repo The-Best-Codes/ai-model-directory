@@ -1,7 +1,7 @@
 id = "minimax/h3-image/highspeed/edit"
 name = "MiniMax H3 Image Highspeed Edit"
 open_weights = true
-release_date = "1794268800"
+release_date = "1794528000"
 
 [features]
 attachment = true

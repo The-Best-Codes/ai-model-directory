@@ -3,5 +3,5 @@ name = "deepseek-v4.1-flash"
 release_date = "1794182400"
 
 [pricing]
-input = 0.085916
-output = 0.343374
+input = 0.086836
+output = 0.347046

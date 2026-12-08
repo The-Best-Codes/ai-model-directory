@@ -1,0 +1,16 @@
+id = "glm-5.4"
+name = "glm-5.4"
+release_date = "1796284682"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.145
+input = 1.445
+output = 4.542

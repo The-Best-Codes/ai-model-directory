@@ -1,4 +1,0 @@
-id = "hy4-cheap:metered"
-
-[modalities]
-output = [ "text" ]

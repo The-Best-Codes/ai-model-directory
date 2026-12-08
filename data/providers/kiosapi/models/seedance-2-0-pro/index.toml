@@ -1,0 +1,12 @@
+id = "seedance-2.0-pro"
+name = "seedance-2.0-pro"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 75
+output = 75

@@ -1,5 +1,5 @@
 id = "openai/gpt-5-mini"
-name = "OpenAI: GPT 5 Mini"
+name = "GPT 5 Mini"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 400000
 
 [pricing]
-input = 0.27625
-output = 2.21
+input = 0.2925
+output = 2.34

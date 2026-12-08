@@ -1,4 +1,0 @@
-id = "persona"
-
-[modalities]
-output = [ "image" ]

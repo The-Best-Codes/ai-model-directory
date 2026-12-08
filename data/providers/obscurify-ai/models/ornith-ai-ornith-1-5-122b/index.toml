@@ -1,5 +1,5 @@
 id = "ornith-ai/ornith-1.5-122b"
-name = "Ornith Ai: Ornith 1.5 122B"
+name = "Ornith 1.5 122B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.2873
-output = 2.2984
+input = 0.3042
+output = 2.4336

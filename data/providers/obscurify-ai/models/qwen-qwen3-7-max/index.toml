@@ -1,5 +1,5 @@
 id = "qwen/qwen3.7-max"
-name = "Qwen: Qwen3.7 Max"
+name = "Alibaba: Qwen3.7 Max"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1000000
 
 [pricing]
-input = 1.629875
-output = 4.889625
+input = 1.72575
+output = 5.17725

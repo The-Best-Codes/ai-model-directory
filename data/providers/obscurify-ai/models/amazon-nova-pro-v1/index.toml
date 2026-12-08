@@ -1,5 +1,5 @@
 id = "amazon/nova-pro-v1"
-name = "Amazon: Amazon Nova Pro 1.0"
+name = "Amazon Nova Pro 1.0"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 300000
 
 [pricing]
-input = 0.882895
-output = 3.53158
+input = 0.93483
+output = 3.73932

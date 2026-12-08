@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3.5-super-vl"
-name = "NVIDIA: Nvidia Nemotron 3.5 Super VL"
+name = "Nvidia Nemotron 3.5 Super VL"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.16575
-output = 0.5525
+input = 0.1755
+output = 0.585

@@ -3,7 +3,7 @@ name = "Seedance 2.5 Flash"
 release_date = "1794700800"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 structured_output = true
 temperature = true
@@ -13,7 +13,7 @@ tool_call = true
 context = 2000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]
 
 [pricing]

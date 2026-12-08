@@ -74,6 +74,7 @@ export const mnn = modelDirectory["mnn"]!;
 export const moark = modelDirectory["moark"]!;
 export const modelis = modelDirectory["modelis"]!;
 export const modelscope = modelDirectory["modelscope"]!;
+export const morse = modelDirectory["morse"]!;
 export const naga = modelDirectory["naga"]!;
 export const nanoGpt = modelDirectory["nano-gpt"]!;
 export const nararouter = modelDirectory["nararouter"]!;

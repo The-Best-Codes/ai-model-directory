@@ -2,5 +2,5 @@ id = "auto-basic__gpt4omini"
 name = "auto-basic__gpt4omini"
 
 [pricing]
-input = 0.391908627558
-output = 3.26590522965
+input = 0.391237381206
+output = 3.26031151005

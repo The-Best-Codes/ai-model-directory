@@ -1,5 +1,5 @@
 id = "google/gemma-4-12b-it"
-name = "Google: Gemma 4 12B Instruct"
+name = "Gemma 4 12B Instruct"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 131072
 
 [pricing]
-input = 0.05525
-output = 0.27625
+input = 0.0585
+output = 0.2925

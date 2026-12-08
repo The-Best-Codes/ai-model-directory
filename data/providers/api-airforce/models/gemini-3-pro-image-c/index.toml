@@ -1,9 +1,0 @@
-id = "gemini-3-pro-image-c"
-name = "gemini-3-pro-image-c"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

@@ -1,0 +1,11 @@
+id = "hunyuan-3d/v3.6/image-to-3d"
+name = "Hunyuan 3D v3.6 Image to 3D"
+open_weights = true
+release_date = "1795737600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "file" ]

@@ -1,5 +1,5 @@
 id = "nace-ai/drex-max"
-name = "Nace.AI: Drex Max"
+name = "DeepInfra: Drex Max"
 
 [features]
 tool_call = false

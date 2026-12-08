@@ -1,5 +1,5 @@
 id = "orca/orcacyber-k3.1-pro"
-name = "Orca: OrcaCyber K3.1 Pro"
+name = "OrcaRouter: OrcaCyber K3.1 Pro"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048064
 
 [pricing]
-input = 2.21
-output = 5.525
+input = 2.34
+output = 5.85

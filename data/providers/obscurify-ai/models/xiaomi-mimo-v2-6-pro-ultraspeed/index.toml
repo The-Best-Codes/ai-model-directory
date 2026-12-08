@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-pro-ultraspeed"
-name = "Xiaomi: MiMo V2.6 Pro UltraSpeed"
+name = "MiMo V2.6 Pro UltraSpeed"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 4.80675
-output = 9.6135
+input = 5.0895
+output = 10.179

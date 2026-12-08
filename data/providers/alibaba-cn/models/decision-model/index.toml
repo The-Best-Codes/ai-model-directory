@@ -1,0 +1,18 @@
+id = "decision-model"
+last_updated = "1796005281"
+name = "Decision Model"
+release_date = "1796005281"
+
+[features]
+attachment = true
+
+[limit]
+context = 268288
+input = 268288
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.042

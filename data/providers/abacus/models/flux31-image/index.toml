@@ -1,0 +1,9 @@
+id = "flux31_image"
+name = "FLUX 3.1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,9 +1,0 @@
-id = "gemini-3.1-flash-image"
-name = "gemini-3.1-flash-image"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

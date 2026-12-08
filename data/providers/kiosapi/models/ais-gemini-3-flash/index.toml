@@ -1,0 +1,12 @@
+id = "[AIS]gemini-3-flash"
+name = "[AIS]gemini-3-flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 75
+output = 75

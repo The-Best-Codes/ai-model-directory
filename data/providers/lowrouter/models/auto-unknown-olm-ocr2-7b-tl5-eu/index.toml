@@ -1,0 +1,19 @@
+id = "auto/unknown/olm-ocr2-7b-tl5/eu"
+name = "auto/unknown/olm-ocr2-7b-tl5/eu"
+
+[features]
+attachment = false
+
+[limit]
+context = 128000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1624643055
+cache_write = 0.1624643055
+input = 0.1624643055
+output = 0.541547685

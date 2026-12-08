@@ -1,5 +1,5 @@
 id = "openai/gpt-5-pro"
-name = "OpenAI: GPT 5 Pro"
+name = "GPT 5 Pro"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 400000
 
 [pricing]
-input = 16.575
-output = 132.6
+input = 17.55
+output = 140.4

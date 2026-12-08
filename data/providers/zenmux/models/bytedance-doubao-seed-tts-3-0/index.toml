@@ -1,0 +1,10 @@
+id = "bytedance/doubao-seed-tts-3.0"
+name = "ByteDance: Doubao-Seed-TTS-3.0"
+release_date = "1796032880"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]

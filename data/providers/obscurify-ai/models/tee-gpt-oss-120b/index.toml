@@ -1,5 +1,5 @@
 id = "tee/gpt-oss-120b"
-name = "OpenAI: GPT-OSS 120B TEE"
+name = "Phala: GPT-OSS 120B TEE"
 
 [features]
 tool_call = false

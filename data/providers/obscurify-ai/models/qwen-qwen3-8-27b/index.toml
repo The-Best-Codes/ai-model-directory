@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b"
-name = "Qwen: Qwen3.8 27B"
+name = "Qwen3.8 27B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.16575
-output = 0.7735
+input = 0.1755
+output = 0.819

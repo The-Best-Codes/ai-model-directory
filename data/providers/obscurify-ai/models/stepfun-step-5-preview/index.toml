@@ -1,5 +1,5 @@
 id = "stepfun/step-5-preview"
-name = "StepFun: Step 5 Preview"
+name = "Step 5 Preview"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 1.105
-output = 2.9835
+input = 1.17
+output = 3.159

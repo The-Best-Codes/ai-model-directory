@@ -1,0 +1,16 @@
+id = "mistral-nemo"
+name = "mistral-nemo"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.015
+input = 0.023
+output = 0.03

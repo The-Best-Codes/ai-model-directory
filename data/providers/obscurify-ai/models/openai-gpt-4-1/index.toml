@@ -1,5 +1,5 @@
 id = "openai/gpt-4.1"
-name = "OpenAI: GPT 4.1"
+name = "GPT 4.1"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1047576
 
 [pricing]
-input = 2.21
-output = 8.84
+input = 2.34
+output = 9.36

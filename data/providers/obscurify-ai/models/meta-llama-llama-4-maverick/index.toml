@@ -1,12 +1,12 @@
 id = "meta-llama/llama-4-maverick"
-name = "Meta: Llama 4 Maverick"
+name = "Llama 4 Maverick"
 
 [features]
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1048576
 
 [pricing]
-input = 0.38675
-output = 1.105
+input = 0.4095
+output = 1.17

@@ -1,0 +1,20 @@
+id = "bedrock/gpt-oss-safeguard-120b@eu-west-2"
+name = "bedrock/gpt-oss-safeguard-120b@eu-west-2"
+release_date = "1761696000"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.23
+output = 0.93

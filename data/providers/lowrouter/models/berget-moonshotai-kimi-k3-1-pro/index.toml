@@ -5,11 +5,15 @@ name = "berget/moonshotai/kimi-k3.1-pro"
 attachment = true
 tool_call = true
 
+[limit]
+context = 327680
+output = 32768
+
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.987608376
-input = 3.29202792
-output = 10.9734264
+cache_read = 0.974785833
+input = 3.24928611
+output = 10.8309537

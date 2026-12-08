@@ -1,5 +1,5 @@
 id = "qwen/qwen3-coder"
-name = "Qwen: Qwen 3 Coder 480B"
+name = "Venice: Qwen 3 Coder 480B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262000
 
 [pricing]
-input = 0.3315
-output = 1.105
+input = 0.351
+output = 1.17

@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-chat-v3-0324"
-name = "DeepSeek: DeepSeek V3 0324"
+name = "Featherless: DeepSeek V3 0324"
 
 [features]
 tool_call = true

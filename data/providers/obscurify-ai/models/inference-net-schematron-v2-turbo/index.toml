@@ -1,5 +1,5 @@
 id = "inference-net/schematron-v2-turbo"
-name = "Inference.net: Schematron V2 Turbo"
+name = "Schematron V2 Turbo"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 128000
 
 [pricing]
-input = 0.03315
-output = 0.16575
+input = 0.0351
+output = 0.1755

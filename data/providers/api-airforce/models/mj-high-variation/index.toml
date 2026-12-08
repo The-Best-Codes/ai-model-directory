@@ -1,9 +1,0 @@
-id = "mj_high_variation"
-name = "mj_high_variation"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

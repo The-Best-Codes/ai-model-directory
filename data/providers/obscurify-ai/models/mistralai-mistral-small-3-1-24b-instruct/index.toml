@@ -1,5 +1,5 @@
 id = "mistralai/mistral-small-3.1-24b-instruct"
-name = "Mistral: Mistral Small 3.1 24B (2503)"
+name = "Mistral Small 3.1 24B (2503)"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 128000
 
 [pricing]
-input = 0.1105
-output = 0.3315
+input = 0.117
+output = 0.351

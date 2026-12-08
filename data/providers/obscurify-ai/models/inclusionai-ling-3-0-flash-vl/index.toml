@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.0-flash-vl"
-name = "inclusionAI: Ling 3.0 Flash VL"
+name = "Ling 3.0 Flash VL"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.0663
-output = 0.1989
+input = 0.0702
+output = 0.2106

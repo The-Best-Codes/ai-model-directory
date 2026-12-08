@@ -1,0 +1,9 @@
+id = "ideogram-4.6"
+name = "Ideogram: Ideogram 4.6"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

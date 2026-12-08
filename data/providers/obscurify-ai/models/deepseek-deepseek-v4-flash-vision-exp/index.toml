@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-flash-vision-exp"
-name = "DeepSeek: DeepSeek V4 Flash Vision Exp"
+name = "DeepSeek V4 Flash Vision Exp"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.26325299
-output = 0.78975897
+input = 0.27873846
+output = 0.83621538

@@ -1,0 +1,4 @@
+id = "deepseek-flash-cheap"
+
+[modalities]
+output = [ "text" ]

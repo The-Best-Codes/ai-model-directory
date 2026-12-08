@@ -1,0 +1,12 @@
+id = "[M]gemini-4-hydrogen"
+name = "[M]gemini-4-hydrogen"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 75
+output = 75

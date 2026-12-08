@@ -1,0 +1,18 @@
+id = "baidu/unlimited-svg"
+name = "Baidu: Unlimited-SVG"
+release_date = "1796613116"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.3
+output = 1.2

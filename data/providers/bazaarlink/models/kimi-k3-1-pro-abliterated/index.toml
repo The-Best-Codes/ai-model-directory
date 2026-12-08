@@ -1,0 +1,16 @@
+id = "kimi-k3.1-pro-abliterated"
+name = "Kimi K3.1 Pro Abliterated"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.65
+output = 3.3

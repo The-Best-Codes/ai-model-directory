@@ -1,5 +1,5 @@
 id = "minimax/minimax-m2.1"
-name = "MiniMax: MiniMax M2.1"
+name = "MiniMax M2.1"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 200000
 
 [pricing]
-input = 0.36465
-output = 1.4586
+input = 0.3861
+output = 1.5444

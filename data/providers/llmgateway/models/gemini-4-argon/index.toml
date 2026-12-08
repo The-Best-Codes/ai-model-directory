@@ -1,6 +1,6 @@
 id = "gemini-4-argon"
 name = "Gemini 4 Argon"
-release_date = "1790726400"
+release_date = "1791849600"
 
 [features]
 attachment = true
@@ -18,7 +18,7 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.2
-cache_write = 0.375
+cache_write = 5
 input = 4
 output = 20
 reasoning = 0

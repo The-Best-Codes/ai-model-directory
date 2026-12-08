@@ -7,5 +7,5 @@ structured_output = false
 tool_call = false
 
 [pricing]
-input = 0.02
-output = 0.2
+input = 0.020546
+output = 0.20546

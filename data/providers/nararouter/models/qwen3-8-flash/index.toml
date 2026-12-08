@@ -3,7 +3,7 @@ name = "Qwen 3.8 Flash"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0124437288939
-input = 0.0362265569446
-output = 0.113509878492
+cache_read = 0.0123844300696
+input = 0.0360539244278
+output = 0.112968963272

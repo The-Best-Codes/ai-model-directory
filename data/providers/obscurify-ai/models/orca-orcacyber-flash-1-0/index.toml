@@ -1,5 +1,5 @@
 id = "orca/orcacyber-flash-1.0"
-name = "Orca: OrcaCyber DeepSeek V4.1 Flash"
+name = "OrcaRouter: OrcaCyber DeepSeek V4.1 Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048064
 
 [pricing]
-input = 0.884
-output = 1.768
+input = 0.936
+output = 1.872

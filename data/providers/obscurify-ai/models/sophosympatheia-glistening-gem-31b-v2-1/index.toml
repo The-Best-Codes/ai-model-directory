@@ -1,5 +1,5 @@
 id = "sophosympatheia/glistening-gem-31b-v2.1"
-name = "Sophosympatheia: Glistening Gem 31B v2.1"
+name = "Featherless: Glistening Gem 31B v2.1"
 
 [features]
 tool_call = false

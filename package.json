@@ -2,7 +2,7 @@
   "name": "ai-model-directory-monorepo",
   "version": "0.4.0",
   "private": true,
-  "packageManager": "bun@1.4.3",
+  "packageManager": "bun@1.4.5",
   "workspaces": [
     "packages/*"
   ],
@@ -13,7 +13,7 @@
   "type": "module",
   "module": "src/index.ts",
   "devDependencies": {
-    "@types/bun": "^1.4.2",
+    "@types/bun": "^1.4.5",
     "@types/cli-progress": "^3.11.6"
   },
   "peerDependencies": {
@@ -23,8 +23,8 @@
     "cheerio": "^1.2.0",
     "cli-progress": "^3.12.0",
     "decimal.js": "^10.6.0",
-    "dotenv": "^18.0.5",
-    "smol-toml": "^1.9.0",
-    "zod": "^4.6.5"
+    "dotenv": "^18.0.10",
+    "smol-toml": "^1.9.1",
+    "zod": "^4.6.7"
   }
 }

@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v3.2"
-name = "DeepSeek: DeepSeek V3.2"
+name = "DeepSeek V3.2"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 163000
 
 [pricing]
-input = 0.2873
-output = 0.4199
+input = 0.3042
+output = 0.4446

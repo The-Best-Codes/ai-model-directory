@@ -8,9 +8,3 @@ tool_call = true
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.076634020607
-cache_write = 0.766332524672
-input = 0.766332524672
-output = 3.83166262336

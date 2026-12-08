@@ -1,5 +1,5 @@
 id = "google/gemini-3.7-flash"
-name = "Google: Gemini 3.7 Flash"
+name = "Gemini 3.7 Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.82875
-output = 4.14375
+input = 0.8775
+output = 4.3875

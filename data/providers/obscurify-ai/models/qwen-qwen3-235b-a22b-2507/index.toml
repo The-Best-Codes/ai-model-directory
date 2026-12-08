@@ -1,5 +1,5 @@
 id = "qwen/qwen3-235b-a22b-2507"
-name = "Qwen: Qwen3 235B A22B Instruct 2507"
+name = "Qwen3 235B A22B Instruct 2507"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.195
+input = 0.182
 output = 1.04

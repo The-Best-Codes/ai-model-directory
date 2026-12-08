@@ -1,0 +1,11 @@
+id = "bytedance/seedream/v5/pro/us/edit"
+name = "Seedream 5.0 Pro US Image Editing"
+open_weights = false
+release_date = "1794960000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

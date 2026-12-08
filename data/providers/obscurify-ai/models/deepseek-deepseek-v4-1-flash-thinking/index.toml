@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash:thinking"
-name = "DeepSeek: DeepSeek V4.1 Flash Thinking"
+name = "DeepSeek V4.1 Flash Thinking"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.0427635
-output = 0.442
+input = 0.045279
+output = 0.468

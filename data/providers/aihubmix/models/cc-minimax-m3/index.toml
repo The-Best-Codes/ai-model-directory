@@ -3,7 +3,7 @@ name = "cc-minimax-m3"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

@@ -4,7 +4,7 @@ name = "nemotron-3-ultra-550b-a55b-free"
 [features]
 attachment = false
 reasoning = false
-structured_output = false
+structured_output = true
 tool_call = false
 
 [limit]

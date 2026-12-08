@@ -56,6 +56,7 @@ import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
 import { kiosapiProvider } from "./kiosapi.ts";
 import { kosmikProvider } from "./kosmik.ts";
+import { kunavoProvider } from "./kunavo.ts";
 import { literouterProvider } from "./literouter.ts";
 import { llmgatewayProvider } from "./llmgateway.ts";
 import { llmtechProvider } from "./llmtech.ts";
@@ -69,6 +70,7 @@ import { mnnProvider } from "./mnn.ts";
 import { moarkProvider } from "./moark.ts";
 import { modelisProvider } from "./modelis.ts";
 import { modelscopeProvider } from "./modelscope.ts";
+import { morseProvider } from "./morse.ts";
 import { nagaProvider } from "./naga.ts";
 import { nanoGptProvider } from "./nano-gpt.ts";
 import { nararouterProvider } from "./nararouter.ts";
@@ -188,6 +190,7 @@ export const providers: ProviderDefinition[] = [
   kiloProvider,
   kiosapiProvider,
   kosmikProvider,
+  kunavoProvider,
   literouterProvider,
   llmgatewayProvider,
   llmtechProvider,
@@ -201,6 +204,7 @@ export const providers: ProviderDefinition[] = [
   moarkProvider,
   modelisProvider,
   modelscopeProvider,
+  morseProvider,
   nagaProvider,
   nanoGptProvider,
   nararouterProvider,

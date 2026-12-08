@@ -1,5 +1,5 @@
 id = "inclusionai/lingsante-3.1-air-vl"
-name = "inclusionAI: LingSante 3.1 Air VL"
+name = "DeepInfra: LingSante 3.1 Air VL"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 131072
 
 [pricing]
-input = 0.0663
-output = 0.1989
+input = 0.0702
+output = 0.2106

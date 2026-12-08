@@ -1,5 +1,5 @@
 id = "prism-ml/ternary-bonsai-2-27b"
-name = "PrismML: Ternary Bonsai 2 27B"
+name = "Darkbloom: Ternary Bonsai 2 27B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.082875
-output = 0.5525
+input = 0.08775
+output = 0.585

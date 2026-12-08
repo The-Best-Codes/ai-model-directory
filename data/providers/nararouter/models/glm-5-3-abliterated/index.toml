@@ -2,17 +2,17 @@ id = "glm-5.3-abliterated"
 name = "GLM 5.3 Abliterated"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 
 [limit]
 context = 1000000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.093821343349
-input = 0.227267058584
-output = 0.840134926219
+cache_read = 0.0933742510498
+input = 0.226184049663
+output = 0.836131382438

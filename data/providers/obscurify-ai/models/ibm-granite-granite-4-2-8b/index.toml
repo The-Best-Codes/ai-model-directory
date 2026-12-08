@@ -1,5 +1,5 @@
 id = "ibm-granite/granite-4.2-8b"
-name = "IBM: Granite 4.2 8B"
+name = "Granite 4.2 8B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 131072
 
 [pricing]
-input = 0.0663
-output = 0.16575
+input = 0.0702
+output = 0.1755

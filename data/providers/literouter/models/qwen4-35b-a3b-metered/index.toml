@@ -1,0 +1,4 @@
+id = "qwen4-35b-a3b:metered"
+
+[modalities]
+output = [ "text" ]

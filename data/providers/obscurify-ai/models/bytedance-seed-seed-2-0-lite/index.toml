@@ -1,5 +1,5 @@
 id = "bytedance-seed/seed-2.0-lite"
-name = "ByteDance Seed: ByteDance Seed 2.0 Lite"
+name = "Zenmux: ByteDance Seed 2.0 Lite"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 262144
 
 [pricing]
-input = 0.27625
-output = 2.21
+input = 0.2925
+output = 2.34

@@ -1,5 +1,5 @@
 id = "baselabs/bison-1"
-name = "Baselabs: Bison-1"
+name = "BaseTen: Bison-1"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 32768
 
 [pricing]
-input = 0.1105
+input = 0.117
 output = 0

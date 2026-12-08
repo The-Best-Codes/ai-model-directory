@@ -1,0 +1,19 @@
+id = "inclusionai/lingsante-3.1-air-vl"
+name = "inclusionAI: LingSante-3.1-air-VL"
+release_date = "1796005699"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

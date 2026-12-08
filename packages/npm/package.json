@@ -1,6 +1,6 @@
 {
   "name": "ai-model-directory",
-  "version": "0.1.231",
+  "version": "0.1.240",
   "description": "Bundled AI model directory dataset with a compact typed payload",
   "license": "MIT",
   "repository": {
@@ -29,7 +29,7 @@
     "prepack": "bun run build"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
+    "@types/bun": "^1.4.5",
     "typescript": "^7.0.2"
   }
 }

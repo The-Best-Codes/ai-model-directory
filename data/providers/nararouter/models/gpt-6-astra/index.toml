@@ -3,7 +3,7 @@ name = "GPT 6 Astra"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.193208303814
-input = 1.38629279167
-output = 5.83988346564
+cache_read = 0.192287597057
+input = 1.37968661008
+output = 5.81205432963

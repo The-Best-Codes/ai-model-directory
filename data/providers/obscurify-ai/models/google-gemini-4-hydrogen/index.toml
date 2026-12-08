@@ -1,5 +1,5 @@
 id = "google/gemini-4-hydrogen"
-name = "Google: Gemini 4 Hydrogen"
+name = "Google Vertex: Gemini 4 Hydrogen"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 1.6575
-output = 8.2875
+input = 1.755
+output = 8.775

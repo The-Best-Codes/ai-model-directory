@@ -1,5 +1,5 @@
 id = "aisingapore/qwen-sea-lion-v4-32b-it"
-name = "Aisingapore: Qwen SEA-LION v4 32B"
+name = "Public AI: Qwen SEA-LION v4 32B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 131072
 
 [pricing]
-input = 0.3315
-output = 0.663
+input = 0.351
+output = 0.702

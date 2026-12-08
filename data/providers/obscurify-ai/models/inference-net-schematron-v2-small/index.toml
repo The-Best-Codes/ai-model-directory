@@ -1,5 +1,5 @@
 id = "inference-net/schematron-v2-small"
-name = "Inference.net: Schematron V2 Small"
+name = "Schematron V2 Small"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 128000
 
 [pricing]
-input = 0.05525
-output = 0.25415
+input = 0.0585
+output = 0.2691

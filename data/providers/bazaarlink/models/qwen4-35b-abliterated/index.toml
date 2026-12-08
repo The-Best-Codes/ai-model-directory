@@ -1,0 +1,16 @@
+id = "qwen4-35b-abliterated"
+name = "Qwen4 35B Abliterated"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.055
+output = 0.176

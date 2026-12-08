@@ -1,5 +1,5 @@
 id = "qwen/qwen3-8b"
-name = "Qwen: Qwen 3 8B"
+name = "Greenference: Qwen 3 8B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 41000
 
 [pricing]
-input = 0.51935
-output = 0.51935
+input = 0.5499
+output = 0.5499

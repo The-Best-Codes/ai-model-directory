@@ -1,5 +1,5 @@
 id = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
-name = "Cognitivecomputations: Uncensored"
+name = "Venice: Uncensored"
 
 [features]
 tool_call = false

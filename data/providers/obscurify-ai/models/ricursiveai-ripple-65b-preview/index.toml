@@ -1,5 +1,5 @@
 id = "ricursiveai/ripple-65b-preview"
-name = "Ricursive: Ripple 65B Preview"
+name = "Gmicloud: Ripple 65B Preview"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 16384
 
 [pricing]
-input = 0.221
-output = 0.663
+input = 0.234
+output = 0.702

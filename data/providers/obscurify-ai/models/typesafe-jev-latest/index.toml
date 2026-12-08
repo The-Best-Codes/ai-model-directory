@@ -1,5 +1,5 @@
 id = "typesafe/jev-latest"
-name = "TypeSafe: Jev Latest"
+name = "Jev Latest"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 32000
 
 [pricing]
-input = 0.04641
+input = 0.04914
 output = 0

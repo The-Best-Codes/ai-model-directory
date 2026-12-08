@@ -1,5 +1,5 @@
 id = "mistralai/mistral-large-4"
-name = "Mistral: Mistral Large 4"
+name = "Ollama: Mistral Large 4"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 524288
 
 [pricing]
-input = 0.7514
-output = 2.30945
+input = 0.7956
+output = 2.4453

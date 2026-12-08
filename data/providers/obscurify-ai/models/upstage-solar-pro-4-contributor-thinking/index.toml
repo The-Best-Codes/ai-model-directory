@@ -1,5 +1,5 @@
 id = "upstage/solar-pro-4-contributor:thinking"
-name = "Upstage: Solar Pro 4 Contributor Thinking"
+name = "Solar Pro 4 Contributor Thinking"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 524288
 
 [pricing]
-input = 0.09945
-output = 0.3978
+input = 0.1053
+output = 0.4212

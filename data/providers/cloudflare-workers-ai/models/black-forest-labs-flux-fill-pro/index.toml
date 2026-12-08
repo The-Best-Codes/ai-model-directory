@@ -1,0 +1,9 @@
+id = "black-forest-labs/flux-fill-pro"
+name = "FLUX.1 Fill [pro]"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

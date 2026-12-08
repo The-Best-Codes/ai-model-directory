@@ -1,5 +1,5 @@
 id = "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
-name = "Jcartu: DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)"
+name = "Munito: DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.348075
-output = 1.16025
+input = 0.36855
+output = 1.2285

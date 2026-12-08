@@ -1,5 +1,5 @@
 id = "aisingapore/gemma-sea-lion-v4-27b-it"
-name = "Aisingapore: Gemma SEA-LION v4 27B"
+name = "Public AI: Gemma SEA-LION v4 27B"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 131072
 
 [pricing]
-input = 0.2652
-output = 0.5304
+input = 0.2808
+output = 0.5616

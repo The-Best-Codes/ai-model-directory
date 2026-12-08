@@ -5,13 +5,13 @@ name = "kimi-k3.1-pro"
 attachment = true
 
 [limit]
-context = 1113088
+context = 1048576
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14
-input = 1.4
-output = 7
+cache_read = 0.12
+input = 0.24
+output = 6

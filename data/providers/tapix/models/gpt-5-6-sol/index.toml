@@ -3,5 +3,5 @@ name = "gpt-5.6-sol"
 release_date = "1794182400"
 
 [pricing]
-input = 2.8
-output = 14
+input = 5.969617
+output = 35.810652

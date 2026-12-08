@@ -1,5 +1,5 @@
 id = "mistralai/pixtral-large-2502"
-name = "Mistral: Pixtral Large 2502"
+name = "Amazon Bedrock: Pixtral Large 2502"
 
 [features]
 tool_call = false

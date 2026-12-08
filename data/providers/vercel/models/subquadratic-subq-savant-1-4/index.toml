@@ -1,0 +1,20 @@
+id = "subquadratic/subq-savant-1.4"
+name = "SubQ Savant 1.4"
+release_date = "1796169600"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 4194304
+output = 4194304
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

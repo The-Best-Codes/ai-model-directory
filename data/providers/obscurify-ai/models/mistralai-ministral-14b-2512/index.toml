@@ -1,5 +1,5 @@
 id = "mistralai/ministral-14b-2512"
-name = "Mistral: Ministral 14B"
+name = "Kitani: Ministral 14B"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 262144
 
 [pricing]
-input = 0.221
-output = 0.221
+input = 0.234
+output = 0.234

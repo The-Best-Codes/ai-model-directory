@@ -1,5 +1,5 @@
 id = "openai/gpt-6.2-astra-pro"
-name = "OpenAI: GPT 6.2 Astra Pro"
+name = "GPT 6.2 Astra Pro"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 922000
 
 [pricing]
-input = 8.84
-output = 44.2
+input = 9.36
+output = 46.8

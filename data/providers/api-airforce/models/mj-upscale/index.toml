@@ -1,9 +1,0 @@
-id = "mj_upscale"
-name = "mj_upscale"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

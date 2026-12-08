@@ -1,5 +1,5 @@
 id = "orca/orcacyber-minimax-m3.1-flash"
-name = "Orca: OrcaCyber MiniMax M3.1 Flash"
+name = "OrcaRouter: OrcaCyber MiniMax M3.1 Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 261632
 
 [pricing]
-input = 0.884
-output = 1.768
+input = 0.936
+output = 1.872

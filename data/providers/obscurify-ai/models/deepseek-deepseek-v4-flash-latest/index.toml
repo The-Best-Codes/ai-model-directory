@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-flash-latest"
-name = "DeepSeek: DeepSeek Flash Latest"
+name = "DeepSeek Flash Latest"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.1105
-output = 0.663
+input = 0.117
+output = 0.702

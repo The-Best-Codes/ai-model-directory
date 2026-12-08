@@ -1,0 +1,21 @@
+id = "qwen/qwen4-35b-a3b-abliterated"
+name = "Qwen4 35B A3B Abliterated"
+release_date = "1796428800"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = true
+
+[limit]
+context = 524288
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 1.2

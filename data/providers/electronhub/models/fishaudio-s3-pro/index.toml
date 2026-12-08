@@ -1,0 +1,12 @@
+id = "fishaudio-s3-pro"
+name = "Fish Audio: S3 Pro TTS"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 5

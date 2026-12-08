@@ -8,12 +8,12 @@ structured_output = true
 tool_call = false
 
 [limit]
-context = 8192
+context = 4096
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.3
-output = 0.5
+input = 0.08
+output = 0.11

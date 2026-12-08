@@ -3,5 +3,5 @@ name = "claude-fable-5-2"
 release_date = "1794355200"
 
 [pricing]
-input = 2.09136
-output = 10.219221
+input = 2.404475
+output = 12.022698

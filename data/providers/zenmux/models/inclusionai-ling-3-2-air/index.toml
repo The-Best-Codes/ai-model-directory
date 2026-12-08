@@ -1,0 +1,19 @@
+id = "inclusionai/ling-3.2-air"
+name = "inclusionAI: Ling-3.2-Air"
+release_date = "1796608499"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0042
+input = 0.021
+output = 0.0616

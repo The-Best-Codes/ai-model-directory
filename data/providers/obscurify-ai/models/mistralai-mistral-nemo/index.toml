@@ -1,5 +1,5 @@
 id = "mistralai/mistral-nemo"
-name = "Mistral: Mistral Nemo"
+name = "Mistral Nemo"
 
 [features]
 tool_call = true

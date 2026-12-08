@@ -1,8 +1,0 @@
-id = "mistral-moderation-2411"
-name = "Mistral: Mistral Moderation 24.11"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

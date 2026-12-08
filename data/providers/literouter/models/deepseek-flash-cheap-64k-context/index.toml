@@ -1,0 +1,4 @@
+id = "deepseek-flash-cheap:64k-context"
+
+[modalities]
+output = [ "text" ]

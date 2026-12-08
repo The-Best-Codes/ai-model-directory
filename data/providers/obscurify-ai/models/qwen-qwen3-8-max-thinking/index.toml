@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-max:thinking"
-name = "Qwen: Qwen3.8 Max Thinking"
+name = "Qwen3.8 Max Thinking"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 991000
 
 [pricing]
-input = 2.21
-output = 6.63
+input = 2.34
+output = 7.02

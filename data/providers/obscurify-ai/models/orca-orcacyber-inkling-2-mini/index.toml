@@ -1,5 +1,5 @@
 id = "orca/orcacyber-inkling-2-mini"
-name = "Orca: OrcaCyber Inkling 2 Mini"
+name = "OrcaRouter: OrcaCyber Inkling 2 Mini"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048064
 
 [pricing]
-input = 0.221
-output = 0.5525
+input = 0.234
+output = 0.585

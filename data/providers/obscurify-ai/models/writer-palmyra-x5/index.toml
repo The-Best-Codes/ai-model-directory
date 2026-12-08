@@ -1,5 +1,5 @@
 id = "writer/palmyra-x5"
-name = "Writer: Palmyra X5"
+name = "Amazon Bedrock: Palmyra X5"
 
 [features]
 tool_call = false

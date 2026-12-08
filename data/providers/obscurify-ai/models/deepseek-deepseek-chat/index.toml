@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-chat"
-name = "DeepSeek: DeepSeek V3"
+name = "DeepInfra: DeepSeek V3"
 
 [features]
 tool_call = true

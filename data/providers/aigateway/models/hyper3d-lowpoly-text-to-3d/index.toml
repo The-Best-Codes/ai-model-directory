@@ -1,0 +1,11 @@
+id = "hyper3d/lowpoly/text-to-3d"
+name = "Hyper3D Low Poly Text to 3D"
+open_weights = true
+release_date = "1795478400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "file" ]

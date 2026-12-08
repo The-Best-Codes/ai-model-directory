@@ -1,5 +1,5 @@
 id = "orca/orcacyber-hy4-flash"
-name = "Orca: OrcaCyber Hy4 Flash"
+name = "OrcaRouter: OrcaCyber Hy4 Flash"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048064
 
 [pricing]
-input = 0.07735
-output = 0.310505
+input = 0.0819
+output = 0.32877

@@ -1,0 +1,4 @@
+id = "qwen4-35b-a3b:full-context"
+
+[modalities]
+output = [ "text" ]

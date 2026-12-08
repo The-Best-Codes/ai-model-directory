@@ -1,0 +1,14 @@
+id = "alibaba/happywan-prime"
+name = "Alibaba: HappyWan-Prime"
+release_date = "1796716335"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 20000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

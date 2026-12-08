@@ -1,0 +1,19 @@
+id = "amazon/ergo"
+name = "Ergo"
+release_date = "1796472690"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 1
+output = 3

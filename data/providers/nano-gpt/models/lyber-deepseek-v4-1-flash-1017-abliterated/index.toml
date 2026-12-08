@@ -3,7 +3,7 @@ name = "DeepSeek V4.1 Flash 1017 Abliterated (Lyber)"
 release_date = "1794787200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = false
 tool_call = true
@@ -13,7 +13,7 @@ context = 1048576
 output = 126976
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

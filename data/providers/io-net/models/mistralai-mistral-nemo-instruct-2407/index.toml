@@ -6,7 +6,7 @@ release_date = "1755108289"
 attachment = false
 
 [limit]
-context = 128000
+context = 131072
 
 [modalities]
 input = [ "text" ]

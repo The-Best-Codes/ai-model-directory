@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash-apex"
-name = "Z.ai: Apex Flash 1"
+name = "Aoru AI: Apex Flash 1"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.16575
-output = 0.5525
+input = 0.1755
+output = 0.585

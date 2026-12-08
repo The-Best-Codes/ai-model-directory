@@ -1,0 +1,12 @@
+id = "kimi-k3.1-pro-abliterated"
+name = "kimi-k3.1-pro-abliterated"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 112.5
+output = 112.5

@@ -1,5 +1,5 @@
 id = "anthropic/claude-sonnet-4.6"
-name = "Anthropic: Claude Sonnet 4.6"
+name = "Claude Sonnet 4.6"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1000000
 
 [pricing]
-input = 3.315
-output = 16.575
+input = 3.51
+output = 17.55

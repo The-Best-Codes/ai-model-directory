@@ -1,5 +1,5 @@
 id = "google/gemma-4-31b-it-gembrain"
-name = "Google: Gemma 4 31B Gembrain"
+name = "Gemma 4 31B Gembrain"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.1105
-output = 0.49725
+input = 0.117
+output = 0.5265

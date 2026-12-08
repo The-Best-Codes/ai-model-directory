@@ -1,5 +1,5 @@
 id = "anthropic/claude-fable-5.1"
-name = "Anthropic: Claude Fable 5.1"
+name = "Claude Fable 5.1"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1000000
 
 [pricing]
-input = 11.05
-output = 55.25
+input = 11.7
+output = 58.5

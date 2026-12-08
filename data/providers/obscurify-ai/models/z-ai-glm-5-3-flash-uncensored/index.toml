@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash-uncensored"
-name = "Z.ai: GLM 5.3 Flash Uncensored"
+name = "GLM 5.3 Flash Uncensored"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.221
-output = 0.884
+input = 0.234
+output = 0.936

@@ -1,0 +1,9 @@
+id = "seed-asr-2-0"
+name = "Seed ASR 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

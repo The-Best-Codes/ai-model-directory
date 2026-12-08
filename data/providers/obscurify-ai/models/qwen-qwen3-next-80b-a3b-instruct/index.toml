@@ -1,5 +1,5 @@
 id = "qwen/qwen3-next-80b-a3b-instruct"
-name = "Qwen: Qwen3 Next 80B A3B (Instruct)"
+name = "Qwen3 Next 80B A3B (Instruct)"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.09945
-output = 1.2155
+input = 0.1053
+output = 1.287

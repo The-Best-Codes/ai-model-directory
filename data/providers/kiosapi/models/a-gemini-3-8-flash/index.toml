@@ -1,0 +1,12 @@
+id = "[A]gemini-3-8-flash"
+name = "[A]gemini-3-8-flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 75
+output = 75

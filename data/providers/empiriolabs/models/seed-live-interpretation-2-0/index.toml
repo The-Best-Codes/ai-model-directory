@@ -1,0 +1,14 @@
+id = "seed-live-interpretation-2-0"
+name = "Seed Live Interpretation 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio", "text" ]
+
+[pricing]
+cache_read = 15
+input = 15
+output = 15

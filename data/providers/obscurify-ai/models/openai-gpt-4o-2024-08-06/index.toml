@@ -1,5 +1,5 @@
 id = "openai/gpt-4o-2024-08-06"
-name = "OpenAI: GPT-4o (2024-08-06)"
+name = "GPT-4o (2024-08-06)"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 128000
 
 [pricing]
-input = 2.7625
-output = 11.05
+input = 2.925
+output = 11.7

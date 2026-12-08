@@ -1,5 +1,5 @@
 id = "aion-labs/aion-3.0-mini"
-name = "AionLabs: Aion 3.0 Mini"
+name = "Aion: Aion 3.0 Mini"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 131072
 
 [pricing]
-input = 0.7735
-output = 1.547
+input = 0.819
+output = 1.638

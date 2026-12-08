@@ -1,5 +1,5 @@
 id = "moonshotai/kimi-k3"
-name = "MoonshotAI: Kimi K3"
+name = "Kimi K3"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.49725
-output = 10.608
+input = 0.5265
+output = 11.232

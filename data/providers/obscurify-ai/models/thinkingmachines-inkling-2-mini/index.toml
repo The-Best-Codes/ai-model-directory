@@ -1,5 +1,5 @@
 id = "thinkingmachines/inkling-2-mini"
-name = "Thinking Machines: Inkling 2 Mini"
+name = "Chutes: Inkling 2 Mini"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 1048576
 
 [pricing]
-input = 0.0414375
-output = 0.16575
+input = 0.043875
+output = 0.1755

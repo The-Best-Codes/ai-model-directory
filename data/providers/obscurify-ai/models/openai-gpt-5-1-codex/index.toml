@@ -1,5 +1,5 @@
 id = "openai/gpt-5.1-codex"
-name = "OpenAI: GPT 5.1 Codex"
+name = "GPT 5.1 Codex"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 400000
 
 [pricing]
-input = 1.38125
-output = 11.05
+input = 1.4625
+output = 11.7

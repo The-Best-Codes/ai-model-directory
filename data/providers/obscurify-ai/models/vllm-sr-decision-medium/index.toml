@@ -1,5 +1,5 @@
 id = "vllm-sr/decision-medium"
-name = "Vllm Sr: d3 Flash (Decision Medium)"
+name = "Tinfoil: d3 Flash (Decision Medium)"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 32768
 
 [pricing]
-input = 0.0663
+input = 0.0702
 output = 0

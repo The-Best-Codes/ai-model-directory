@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-ultra-550b-a55b"
-name = "NVIDIA: Nvidia Nemotron 3 Ultra 550B"
+name = "Nvidia Nemotron 3 Ultra 550B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 512288
 
 [pricing]
-input = 0.5525
-output = 2.7625
+input = 0.585
+output = 2.925

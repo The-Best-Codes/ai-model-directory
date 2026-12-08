@@ -1,0 +1,24 @@
+id = "amazon/ergo-1.0:US"
+name = "Amazon Ergo (US)"
+open_weights = true
+release_date = "1796147413"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.033
+input = 1.1
+output = 3.3

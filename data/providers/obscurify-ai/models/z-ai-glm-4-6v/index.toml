@@ -1,5 +1,5 @@
 id = "z-ai/glm-4.6v"
-name = "Z.ai: GLM 4.6V"
+name = "GLM 4.6V"
 
 [features]
 tool_call = false
@@ -8,5 +8,5 @@ tool_call = false
 context = 128000
 
 [pricing]
-input = 0.3315
-output = 0.9945
+input = 0.351
+output = 1.053

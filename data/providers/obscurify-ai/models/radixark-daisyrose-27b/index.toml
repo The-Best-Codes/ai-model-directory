@@ -1,5 +1,5 @@
 id = "radixark/daisyrose-27b"
-name = "RadixArk: DaisyRose 27B"
+name = "DeepInfra: DaisyRose 27B"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 262144
 
 [pricing]
-input = 0.16575
-output = 2.071875
+input = 0.1755
+output = 2.19375

@@ -1,0 +1,22 @@
+id = "google/gemini-4-hydrogen"
+name = "Gemini 4 Hydrogen"
+release_date = "1796444023"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 1.5
+output = 7.5

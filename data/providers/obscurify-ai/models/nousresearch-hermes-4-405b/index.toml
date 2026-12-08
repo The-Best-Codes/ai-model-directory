@@ -1,5 +1,5 @@
 id = "nousresearch/hermes-4-405b"
-name = "Nous: Hermes 4 405B"
+name = "Nebius: Hermes 4 405B"
 
 [features]
 tool_call = false

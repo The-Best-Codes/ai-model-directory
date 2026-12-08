@@ -1,5 +1,5 @@
 id = "tee/deepseek-v4.1-flash-1017-uncensored:thinking"
-name = "DeepSeek: DeepSeek V4.1 Flash 1017 Uncensored TEE (Thinking)"
+name = "Phala: DeepSeek V4.1 Flash 1017 Uncensored TEE (Thinking)"
 
 [features]
 tool_call = true

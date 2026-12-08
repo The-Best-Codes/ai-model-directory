@@ -1,0 +1,16 @@
+id = "step-5"
+name = "step-5"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.108
+input = 1.08
+output = 3.0888

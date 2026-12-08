@@ -1,5 +1,5 @@
 id = "meta-llama/llama-4-scout"
-name = "Meta: Llama 4 Scout"
+name = "DeepInfra: Llama 4 Scout"
 
 [features]
 tool_call = true

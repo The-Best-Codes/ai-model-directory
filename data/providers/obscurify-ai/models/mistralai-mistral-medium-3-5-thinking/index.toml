@@ -1,5 +1,5 @@
 id = "mistralai/mistral-medium-3.5:thinking"
-name = "Mistral: Mistral Medium 3.5 Thinking"
+name = "Mistral Medium 3.5 Thinking"
 
 [features]
 tool_call = true
@@ -8,5 +8,5 @@ tool_call = true
 context = 256000
 
 [pricing]
-input = 1.6575
-output = 8.2875
+input = 1.755
+output = 8.775
