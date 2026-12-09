@@ -1,5 +1,5 @@
 id = "whisper-1"
-name = "whisper-1"
+name = "Whisper 1"
 
 [features]
 attachment = true

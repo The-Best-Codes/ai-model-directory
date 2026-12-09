@@ -1,0 +1,7 @@
+id = "elevenlabs/forced-alignment"
+name = "ElevenLabs Forced Alignment"
+release_date = "1788871505"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

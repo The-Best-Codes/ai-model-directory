@@ -1,6 +1,6 @@
 id = "qwen3.8-flash:128k-context"
 name = "Qwen3.8 Flash (128K Context)"
-release_date = "1787702400"
+release_date = "1787788800"
 
 [features]
 attachment = true
@@ -18,7 +18,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.016005
+cache_read = 0.016
 cache_write = 0.2
 input = 0.113
 output = 0.382

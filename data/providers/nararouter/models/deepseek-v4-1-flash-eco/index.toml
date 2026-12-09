@@ -3,7 +3,7 @@ name = "DeepSeek v4.1 Flash Eco"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000

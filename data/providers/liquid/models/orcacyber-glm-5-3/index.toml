@@ -1,6 +1,6 @@
 id = "orcacyber-glm-5.3"
 name = "orcacyber-glm-5.3"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3005001
-input = 3.005001
-output = 5.008335
+cache_read = 0.2999586
+input = 2.999586
+output = 4.99931

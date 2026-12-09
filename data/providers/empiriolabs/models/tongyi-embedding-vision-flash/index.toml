@@ -12,6 +12,6 @@ context = 1024
 input = [ "image", "text", "video" ]
 
 [pricing]
-cache_read = 0.09
-input = 0.09
+cache_read = 0.113
+input = 0.113
 output = 0

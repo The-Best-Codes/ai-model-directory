@@ -1,0 +1,13 @@
+id = "deepseek-v4-flash-thinking:payg"
+name = "DeepSeek V4 Flash Thinking (Pay As You Go)"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0024
+input = 0.0093
+output = 0.0165

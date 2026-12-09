@@ -1,0 +1,6 @@
+id = "gemini-nano-banana-3"
+name = "Nano Banana 3"
+
+[pricing]
+input = 0.945
+output = 18.9

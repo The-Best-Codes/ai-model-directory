@@ -1,6 +1,6 @@
 id = "nvidia/nemotron-3-super-120b-a12b"
 name = "NVIDIA: Nemotron 3 Super"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = false

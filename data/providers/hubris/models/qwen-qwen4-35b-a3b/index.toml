@@ -1,6 +1,6 @@
 id = "qwen/qwen4-35b-a3b"
 name = "Qwen: Qwen4 35B A3B"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00461875799167
-input = 0.0921320673075
-output = 0.552427765056
+cache_read = 0.00182319394408
+input = 0.0368285176704
+output = 0.220971106022

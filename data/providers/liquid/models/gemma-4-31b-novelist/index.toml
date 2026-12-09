@@ -1,6 +1,6 @@
 id = "gemma-4-31b-novelist"
 name = "gemma-4-31b-novelist"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.153013311
-input = 0.306026622
-output = 0.306026622
+cache_read = 0.153118575
+input = 0.30623715
+output = 0.30623715

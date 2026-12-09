@@ -5,6 +5,6 @@ name = "Gemini 4 Flash (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.021
-input = 0.0838
-output = 0.5024
+cache_read = 0.0378
+input = 0.151
+output = 0.7545

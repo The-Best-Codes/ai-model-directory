@@ -1,6 +1,6 @@
 id = "fugu-ultra-v1.1"
 name = "fugu-ultra-v1.1"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4989595
-input = 4.989595
-output = 29.93757
+cache_read = 0.5000645
+input = 5.000645
+output = 30.00387

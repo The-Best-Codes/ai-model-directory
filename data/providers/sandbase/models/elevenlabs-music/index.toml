@@ -1,0 +1,7 @@
+id = "elevenlabs/music"
+name = "ElevenLabs Music"
+release_date = "1766416976"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,7 @@
+id = "elevenlabs/text-to-dialogue"
+name = "Text To Dialogue"
+release_date = "1757421010"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

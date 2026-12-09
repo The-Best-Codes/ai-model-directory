@@ -1,0 +1,13 @@
+id = "deepseek-v4-flash-thinking:64k-context"
+name = "DeepSeek V4 Flash Thinking (64K Context)"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.014
+input = 0.44
+output = 1.32

@@ -1,6 +1,6 @@
 id = "grayline-qwen3-8b"
 name = "grayline-qwen3-8b"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1499373
-input = 0.2998746
-output = 0.2998746
+cache_read = 0.1500528
+input = 0.3001056
+output = 0.3001056

@@ -1,6 +1,6 @@
 id = "openai/gpt-audio"
 name = "OpenAI: GPT Audio"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

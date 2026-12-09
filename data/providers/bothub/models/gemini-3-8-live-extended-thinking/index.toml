@@ -1,5 +1,5 @@
 id = "gemini-3.8-live-extended-thinking"
-name = "gemini-3.8-live-extended-thinking"
+name = "Gemini 3.8 Live Extended Thinking"
 
 [features]
 attachment = false

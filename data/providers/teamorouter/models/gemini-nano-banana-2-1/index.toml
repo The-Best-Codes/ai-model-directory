@@ -5,5 +5,5 @@ name = "Nano Banana 2.1"
 output = 32768
 
 [pricing]
-input = 0.825
-output = 16.5
+input = 0.6
+output = 12

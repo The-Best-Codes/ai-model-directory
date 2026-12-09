@@ -1,5 +1,5 @@
 id = "gemini-omni-flash-preview"
-name = "gemini-omni-flash-preview"
+name = "Gemini Omni Flash Preview"
 
 [features]
 attachment = true

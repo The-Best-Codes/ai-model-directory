@@ -1,5 +1,5 @@
 id = "qwen/qwen-audio-3.1-tts-flash"
-name = "Qwen-Audio-3.1-TTS-Flash"
+name = "Qwen: Qwen-Audio-3.1-TTS-Flash"
 release_date = "1796716003"
 
 [features]

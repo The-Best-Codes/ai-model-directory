@@ -1,6 +1,6 @@
 id = "mistral-saba"
 name = "mistral-saba"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.099243641
-input = 0.198487283
-output = 0.593765375
+cache_read = 0.099501813
+input = 0.199003627
+output = 0.595309995

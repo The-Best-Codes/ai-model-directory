@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-novelist"
 name = "qwen3.8-27b-novelist"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04995085
-input = 0.0999017
-output = 0.5994102
+cache_read = 0.0499662
+input = 0.0999324
+output = 0.5995944

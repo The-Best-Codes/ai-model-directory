@@ -1,5 +1,5 @@
 id = "gemini-3.8-live"
-name = "gemini-3.8-live"
+name = "Gemini 3.8 Live"
 
 [features]
 attachment = false

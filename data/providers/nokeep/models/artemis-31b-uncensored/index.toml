@@ -1,0 +1,20 @@
+id = "artemis-31b-uncensored"
+name = "Artemis 31B Uncensored"
+release_date = "1792454400"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 65536
+output = 16384
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.2
+output = 0.6

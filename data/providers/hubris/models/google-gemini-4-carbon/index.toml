@@ -1,6 +1,6 @@
 id = "google/gemini-4-carbon"
 name = "Google: Gemini 4 Carbon"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

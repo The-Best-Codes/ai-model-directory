@@ -1,5 +1,5 @@
 id = "gemini-robotics-er-2-streaming-preview"
-name = "gemini-robotics-er-2-streaming-preview"
+name = "Gemini Robotics Er 2 Streaming Preview"
 
 [features]
 attachment = true

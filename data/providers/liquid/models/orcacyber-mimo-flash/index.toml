@@ -1,6 +1,6 @@
 id = "orcacyber-mimo-flash"
 name = "orcacyber-mimo-flash"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15025035
-input = 0.8013352
-output = 1.6026704
+cache_read = 0.14988345
+input = 0.7993784
+output = 1.5987568

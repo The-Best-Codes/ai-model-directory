@@ -1,0 +1,7 @@
+id = "elevenlabs/scribe-v2"
+name = "Scribe V2"
+release_date = "1768401010"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

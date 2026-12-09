@@ -1,6 +1,6 @@
 id = "text-embedding-v4"
 name = "text-embedding-v4"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [limit]
 context = 8192
@@ -11,4 +11,4 @@ output = 8192
 input = [ "text" ]
 
 [pricing]
-input = 0.07
+input = 0.088

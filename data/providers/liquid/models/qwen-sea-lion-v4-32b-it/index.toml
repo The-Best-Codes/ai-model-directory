@@ -1,6 +1,6 @@
 id = "qwen-sea-lion-v4-32b-it"
 name = "qwen-sea-lion-v4-32b-it"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14976825
-input = 0.2995365
-output = 0.599073
+cache_read = 0.1496808
+input = 0.2993616
+output = 0.5987232

@@ -1,6 +1,6 @@
 id = "orcacyber-hy4-flash"
 name = "orcacyber-hy4-flash"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.003007092
-input = 0.07016548
-output = 0.281664284
+cache_read = 0.003001641
+input = 0.07003829
+output = 0.281153707

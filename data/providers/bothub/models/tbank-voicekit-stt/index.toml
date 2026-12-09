@@ -1,5 +1,5 @@
 id = "tbank-voicekit-stt"
-name = "tbank-voicekit-stt"
+name = "Voicekit STT"
 
 [features]
 attachment = true

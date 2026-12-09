@@ -1,0 +1,23 @@
+id = "tngtech/deepseek-r1t2-chimera"
+name = "tngtech/DeepSeek-TNG-R1T2-Chimera"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0211
+input = 1.055
+output = 2.769375

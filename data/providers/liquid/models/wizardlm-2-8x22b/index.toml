@@ -1,6 +1,6 @@
 id = "wizardlm-2-8x22b"
 name = "wizardlm-2-8x22b"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.246613637
-input = 0.493227273
-output = 0.493227273
+cache_read = 0.246295405
+input = 0.49259081
+output = 0.49259081

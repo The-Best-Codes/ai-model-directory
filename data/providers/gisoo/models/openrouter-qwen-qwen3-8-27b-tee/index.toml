@@ -1,0 +1,22 @@
+id = "openrouter/qwen/qwen3.8-27b:tee"
+name = "Qwen: Qwen3.8 27B (TEE)"
+release_date = "1796789416"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.024967
+input = 0.052012
+output = 1.912188

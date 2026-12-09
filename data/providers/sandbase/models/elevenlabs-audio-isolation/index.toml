@@ -1,0 +1,7 @@
+id = "elevenlabs/audio-isolation"
+name = "ElevenLabs Audio Isolation"
+release_date = "1740614400"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

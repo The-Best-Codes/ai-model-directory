@@ -1,6 +1,6 @@
 id = "tongyi-embedding-vision-plus"
 name = "tongyi-embedding-vision-plus"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [limit]
 context = 1024
@@ -11,4 +11,4 @@ output = 1024
 input = [ "text" ]
 
 [pricing]
-input = 0.09
+input = 0.113

@@ -1,0 +1,7 @@
+id = "elevenlabs/speech-to-text"
+name = "ElevenLabs Speech to Text"
+release_date = "1740614400"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

@@ -1,0 +1,13 @@
+id = "elevenlabs/eleven-flash-v2"
+name = "ElevenLabs: Eleven Flash V2"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

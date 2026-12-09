@@ -1,5 +1,5 @@
 id = "qwen3-235b-a22b-fp8/latest"
-name = "qwen3-235b-a22b-fp8/latest"
+name = "Qwen3 235B"
 
 [features]
 attachment = true

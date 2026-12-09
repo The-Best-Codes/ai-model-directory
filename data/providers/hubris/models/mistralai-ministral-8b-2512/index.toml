@@ -1,6 +1,6 @@
 id = "mistralai/ministral-8b-2512"
 name = "Mistral: Ministral 3 8B 2512"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

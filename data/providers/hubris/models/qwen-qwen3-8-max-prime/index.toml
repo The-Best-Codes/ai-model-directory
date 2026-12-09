@@ -1,6 +1,6 @@
 id = "qwen/qwen3.8-max-prime"
 name = "Qwen: Qwen3.8 Max Prime"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

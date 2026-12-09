@@ -5,5 +5,5 @@ name = "Gemini 4 Flash (Metered)"
 output = [ "text" ]
 
 [pricing]
-input = 0.5
-output = 3
+input = 0.825
+output = 4.125

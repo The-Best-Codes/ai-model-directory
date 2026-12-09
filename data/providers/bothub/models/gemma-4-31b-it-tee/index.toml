@@ -1,5 +1,5 @@
 id = "gemma-4-31b-it:tee"
-name = "gemma-4-31b-it:tee"
+name = "Gemma 4 31B Instruct"
 
 [features]
 attachment = true

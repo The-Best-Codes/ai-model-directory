@@ -1,0 +1,13 @@
+id = "dreamina-seedance-2-0-seed"
+name = "dreamina-seedance-2-0-seed"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 75
+output = 75

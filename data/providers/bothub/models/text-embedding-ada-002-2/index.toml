@@ -1,5 +1,5 @@
 id = "text-embedding-ada-002-2"
-name = "text-embedding-ada-002-2"
+name = "Text Embedding Ada 002 2"
 
 [features]
 attachment = false

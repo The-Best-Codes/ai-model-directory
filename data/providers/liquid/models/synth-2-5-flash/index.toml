@@ -1,6 +1,6 @@
 id = "synth-2.5-flash"
 name = "synth-2.5-flash"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01499799
-input = 0.02999598
-output = 0.0999866
+cache_read = 0.015020235
+input = 0.03004047
+output = 0.1001349

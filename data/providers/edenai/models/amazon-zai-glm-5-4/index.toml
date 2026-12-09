@@ -1,0 +1,25 @@
+id = "amazon/zai.glm-5.4"
+name = "amazon/zai.glm-5.4"
+open_weights = true
+release_date = "1796787137"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 872000
+input = 872000
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.26
+cache_write = 1.75
+input = 1.4
+output = 4.4

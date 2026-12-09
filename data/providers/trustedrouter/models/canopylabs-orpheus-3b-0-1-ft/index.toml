@@ -1,0 +1,13 @@
+id = "canopylabs/orpheus-3b-0.1-ft"
+name = "orpheus-3b-0.1-ft"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

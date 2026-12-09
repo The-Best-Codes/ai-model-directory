@@ -1,6 +1,6 @@
 id = "tencent/hy-mt2-1.8b"
 name = "Tencent: Hy-MT2-1.8B"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = false

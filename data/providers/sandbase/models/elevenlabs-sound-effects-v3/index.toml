@@ -1,0 +1,7 @@
+id = "elevenlabs/sound-effects-v3"
+name = "Sound Effects V3"
+release_date = "1793661657"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,6 +1,6 @@
 id = "hermes-high"
 name = "hermes-high"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2004048
-input = 0.6012144
-output = 1.1022264
+cache_read = 0.1997296
+input = 0.5991888
+output = 1.0985128

@@ -1,6 +1,6 @@
 id = "perceptron-mk1"
 name = "perceptron-mk1"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.074814075
-input = 0.14962815
-output = 1.4962815
+cache_read = 0.074824725
+input = 0.14964945
+output = 1.4964945

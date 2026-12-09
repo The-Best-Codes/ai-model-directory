@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-opusdistill"
 name = "gemma-4-26b-a4b-it-opusdistill"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06004752
-input = 0.12009504
-output = 0.38030096
+cache_read = 0.05989884
+input = 0.11979768
+output = 0.37935932

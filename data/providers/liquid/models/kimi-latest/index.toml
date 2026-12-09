@@ -1,6 +1,6 @@
 id = "kimi-latest"
 name = "kimi-latest"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14020132
-input = 1.4020132
-output = 7.010066
+cache_read = 0.1403101
+input = 1.403101
+output = 7.015505

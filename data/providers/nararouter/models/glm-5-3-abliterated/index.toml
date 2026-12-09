@@ -2,14 +2,14 @@ id = "glm-5.3-abliterated"
 name = "GLM 5.3 Abliterated"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 
 [limit]
 context = 1000000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

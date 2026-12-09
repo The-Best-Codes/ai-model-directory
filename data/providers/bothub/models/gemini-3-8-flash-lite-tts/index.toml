@@ -1,5 +1,5 @@
 id = "gemini-3.8-flash-lite-tts"
-name = "gemini-3.8-flash-lite-tts"
+name = "Gemini 3.8 Flash Lite TTS"
 
 [features]
 attachment = true

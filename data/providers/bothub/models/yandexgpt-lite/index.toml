@@ -1,5 +1,5 @@
 id = "yandexgpt-lite"
-name = "yandexgpt-lite"
+name = "YandexGPT Lite"
 
 [features]
 attachment = true

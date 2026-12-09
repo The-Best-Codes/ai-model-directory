@@ -1,0 +1,22 @@
+id = "openrouter/amazon/ergo-1.0:tee"
+name = "Amazon Ergo (TEE)"
+release_date = "1796789415"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.039206
+input = 1.170259
+output = 3.648454

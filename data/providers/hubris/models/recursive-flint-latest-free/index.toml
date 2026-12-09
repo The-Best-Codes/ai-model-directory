@@ -1,6 +1,6 @@
 id = "~recursive/flint-latest:free"
 name = "Recursive: Flint Latest (free)"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = false

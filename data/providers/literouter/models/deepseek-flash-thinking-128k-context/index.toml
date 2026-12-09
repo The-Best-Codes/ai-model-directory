@@ -1,0 +1,5 @@
+id = "deepseek-flash-thinking:128k-context"
+name = "DeepSeek Flash Thinking (128K Context)"
+
+[modalities]
+output = [ "text" ]

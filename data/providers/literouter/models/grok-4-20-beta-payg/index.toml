@@ -5,6 +5,6 @@ name = "Grok 4.20 Beta (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1146
-input = 0.7688
-output = 2.3064
+cache_read = 0.1909
+input = 0.9744
+output = 2.9232

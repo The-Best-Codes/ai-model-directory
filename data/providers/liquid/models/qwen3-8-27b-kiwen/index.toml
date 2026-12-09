@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-kiwen"
 name = "qwen3.8-27b-kiwen"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05001565
-input = 0.1000313
-output = 0.6001878
+cache_read = 0.05006165
+input = 0.1001233
+output = 0.6007398

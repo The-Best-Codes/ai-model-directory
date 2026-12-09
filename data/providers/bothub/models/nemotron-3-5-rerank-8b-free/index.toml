@@ -1,5 +1,5 @@
 id = "nemotron-3.5-rerank-8b:free"
-name = "nemotron-3.5-rerank-8b:free"
+name = "Nemotron 3.5 Rerank 8B"
 
 [features]
 attachment = false

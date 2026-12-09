@@ -1,0 +1,22 @@
+id = "deepseek-v4.1-flash-thinking:32k-context"
+name = "DeepSeek V4.1 Flash Thinking (32K Context)"
+release_date = "1788998400"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 393216
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.12
+output = 0.48

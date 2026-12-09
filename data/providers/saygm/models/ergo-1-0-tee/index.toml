@@ -1,0 +1,15 @@
+id = "ergo-1.0-tee"
+name = "Ergo 1.0"
+
+[features]
+attachment = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.030005
+input = 1
+output = 3

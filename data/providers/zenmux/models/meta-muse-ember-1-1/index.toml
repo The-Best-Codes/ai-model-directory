@@ -1,0 +1,20 @@
+id = "meta/muse-ember-1.1"
+name = "Meta: Muse Ember 1.1"
+release_date = "1796795321"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 524288
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

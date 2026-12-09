@@ -1,5 +1,5 @@
 id = "qwen3.8-27b:tee"
-name = "qwen3.8-27b:tee"
+name = "Qwen3.8 27B"
 
 [features]
 attachment = true

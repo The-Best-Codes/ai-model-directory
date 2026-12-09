@@ -1,6 +1,6 @@
 id = "meta/muse-spark-1.1"
 name = "Meta: Muse Spark 1.1"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

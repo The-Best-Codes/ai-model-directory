@@ -1,0 +1,11 @@
+id = "stepfun-ai/Step-5-Preview"
+name = "StepFun: Step-5-Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 1
+output = 2.7

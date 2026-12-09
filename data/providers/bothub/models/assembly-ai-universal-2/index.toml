@@ -1,5 +1,5 @@
 id = "assembly-ai-universal-2"
-name = "assembly-ai-universal-2"
+name = "AssemblyAI Universal 2"
 
 [features]
 attachment = true

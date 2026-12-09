@@ -1,6 +1,6 @@
 id = "ling-3.0-flash:thinking"
 name = "ling-3.0-flash:thinking"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.015033315
-input = 0.075166575
-output = 0.22048862
+cache_read = 0.01499691
+input = 0.07498455
+output = 0.21995468

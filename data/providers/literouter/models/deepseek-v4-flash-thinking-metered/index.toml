@@ -1,0 +1,13 @@
+id = "deepseek-v4-flash-thinking:metered"
+name = "DeepSeek V4 Flash Thinking (Metered)"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.014
+input = 0.44
+output = 1.32

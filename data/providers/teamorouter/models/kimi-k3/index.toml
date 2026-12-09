@@ -5,6 +5,6 @@ name = "Kimi K3"
 context = 1000000
 
 [pricing]
-cache_read = 0.15
-input = 1.5
-output = 7.5
+cache_read = 0.165
+input = 1.65
+output = 8.25

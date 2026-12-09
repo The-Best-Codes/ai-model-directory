@@ -1,5 +1,5 @@
 id = "gemini-3.5-transcribe"
-name = "gemini-3.5-transcribe"
+name = "Gemini 3.5 Transcribe"
 
 [features]
 attachment = true

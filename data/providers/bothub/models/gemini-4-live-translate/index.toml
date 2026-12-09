@@ -1,5 +1,5 @@
 id = "gemini-4-live-translate"
-name = "gemini-4-live-translate"
+name = "Gemini 4 Live Translate"
 
 [features]
 attachment = false

@@ -1,0 +1,5 @@
+id = "deepseek-flash-thinking"
+name = "DeepSeek Flash Thinking"
+
+[modalities]
+output = [ "text" ]

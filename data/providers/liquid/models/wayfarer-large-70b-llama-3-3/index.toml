@@ -1,6 +1,6 @@
 id = "wayfarer-large-70b-llama-3.3"
 name = "wayfarer-large-70b-llama-3.3"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.350011554
-input = 0.700023107
-output = 0.700023107
+cache_read = 0.349748704
+input = 0.699497407
+output = 0.699497407

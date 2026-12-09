@@ -1,6 +1,6 @@
 id = "xiaomi/mimo-v2.6-pro"
 name = "Xiaomi: MiMo-V2.6-Pro"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

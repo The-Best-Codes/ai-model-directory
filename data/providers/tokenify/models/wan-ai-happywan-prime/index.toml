@@ -1,0 +1,10 @@
+id = "wan-ai/happywan-prime"
+name = "HappyWan Prime"
+
+[limit]
+context = 131072
+output = 8192
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

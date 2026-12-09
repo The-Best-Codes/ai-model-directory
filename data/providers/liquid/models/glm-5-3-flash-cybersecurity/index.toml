@@ -1,6 +1,6 @@
 id = "glm-5.3-flash-cybersecurity"
 name = "glm-5.3-flash-cybersecurity"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0749742
-input = 0.1499484
-output = 0.499828
+cache_read = 0.07511235
+input = 0.1502247
+output = 0.500749

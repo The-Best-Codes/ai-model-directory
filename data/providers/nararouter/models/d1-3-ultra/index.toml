@@ -1,0 +1,18 @@
+id = "d1.3-ultra"
+name = "Liquid D1.3 Ultra"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 64000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0.0163310105466
+output = 0

@@ -1,0 +1,18 @@
+id = "lfm3-1.7b"
+name = "Liquid LFM 3-1.7b"
+
+[features]
+attachment = false
+reasoning = true
+
+[limit]
+context = 262000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00599999999227
+input = 0.0240000000235
+output = 0.0599999999771

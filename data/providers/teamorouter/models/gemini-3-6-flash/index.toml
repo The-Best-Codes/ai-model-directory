@@ -6,6 +6,6 @@ context = 1000000
 output = 65536
 
 [pricing]
-cache_read = 0.039375
-input = 0.39375
-output = 1.96875
+cache_read = 0.04635
+input = 0.4635
+output = 2.3175

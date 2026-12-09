@@ -1,6 +1,6 @@
 id = "inference-net/schematron-v2-turbo"
 name = "Inference.net: Schematron V2 Turbo"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = false

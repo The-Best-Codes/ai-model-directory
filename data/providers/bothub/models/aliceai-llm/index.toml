@@ -1,5 +1,5 @@
 id = "aliceai-llm"
-name = "aliceai-llm"
+name = "Alice AI LLM"
 
 [features]
 attachment = true

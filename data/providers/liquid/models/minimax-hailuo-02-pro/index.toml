@@ -1,6 +1,6 @@
 id = "minimax-hailuo-02-pro"
 name = "minimax-hailuo-02-pro"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [limit]
 context = 32000

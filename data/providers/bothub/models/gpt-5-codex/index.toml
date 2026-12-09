@@ -1,5 +1,5 @@
 id = "gpt-5-codex"
-name = "gpt-5-codex"
+name = "GPT 5 Codex"
 
 [features]
 attachment = true

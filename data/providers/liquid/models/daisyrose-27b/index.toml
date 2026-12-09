@@ -1,6 +1,6 @@
 id = "daisyrose-27b"
 name = "daisyrose-27b"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1502772
-input = 0.1502772
-output = 1.878465
+cache_read = 0.037501875
+input = 0.1500075
+output = 1.87509375

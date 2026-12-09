@@ -1,6 +1,6 @@
 id = "o1"
 name = "o1"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 7.5076725
-input = 15.015345
-output = 60.06138
+cache_read = 7.5123225
+input = 15.024645
+output = 60.09858

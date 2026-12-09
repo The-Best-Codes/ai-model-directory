@@ -1,0 +1,13 @@
+id = "google/gemini-nano-banana-3"
+name = "google/gemini-nano-banana-3"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

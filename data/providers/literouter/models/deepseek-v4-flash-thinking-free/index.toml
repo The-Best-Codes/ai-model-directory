@@ -1,0 +1,12 @@
+id = "deepseek-v4-flash-thinking:free"
+name = "DeepSeek V4 Flash Thinking (Free)"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

@@ -1,6 +1,6 @@
 id = "qwen/qwen4-max"
 name = "Qwen: Qwen4 Max"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

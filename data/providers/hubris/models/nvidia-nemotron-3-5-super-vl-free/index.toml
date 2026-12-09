@@ -1,6 +1,6 @@
 id = "nvidia/nemotron-3.5-super-vl:free"
 name = "NVIDIA: Nemotron 3.5 Super VL (free)"
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true

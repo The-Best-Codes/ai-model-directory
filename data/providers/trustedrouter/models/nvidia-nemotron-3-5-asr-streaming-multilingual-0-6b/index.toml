@@ -1,0 +1,13 @@
+id = "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b"
+name = "Nemotron-3.5-ASR-Streaming-Multilingual-0.6b"
+open_weights = true
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

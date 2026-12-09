@@ -1,6 +1,6 @@
 id = "nvidia/nemotron-3.5-super-vl:thinking"
 name = "nvidia/nemotron-3.5-super-vl:thinking"
-release_date = "1796783629"
+release_date = "1796812550"
 
 [features]
 attachment = true

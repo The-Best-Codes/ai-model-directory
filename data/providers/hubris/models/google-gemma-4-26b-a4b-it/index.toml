@@ -1,6 +1,6 @@
 id = "google/gemma-4-26b-a4b-it"
 name = "Google: Gemma 4 26B A4B "
-release_date = "1796781061"
+release_date = "1796811021"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0587068449993
-input = 0.117413689999
-output = 0.352241069996
+cache_read = 0.0690382773491
+input = 0.138198100961
+output = 0.414351210358
