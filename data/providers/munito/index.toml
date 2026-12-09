@@ -1,0 +1,7 @@
+name = "Munito AI"
+website = "https://munito.ai"
+apiBaseUrl = "https://api.munito.ai/inference/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["MUNITO_API_KEY"]
