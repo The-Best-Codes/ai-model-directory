@@ -1,0 +1,5 @@
+id = "gemini-4-argon"
+name = "gemini-4-argon"
+
+[features]
+tool_call = true

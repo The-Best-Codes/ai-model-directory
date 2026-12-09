@@ -1,0 +1,6 @@
+id = "longcat-2.0-uncensored"
+name = "longcat-2.0-uncensored"
+
+[features]
+structured_output = true
+tool_call = true

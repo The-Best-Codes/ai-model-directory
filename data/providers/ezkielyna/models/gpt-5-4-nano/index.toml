@@ -1,0 +1,25 @@
+id = "gpt-5.4-nano"
+knowledge_cutoff = "1756598400"
+name = "OpenAI: GPT-5.4 Nano"
+open_weights = false
+release_date = "1773748187"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 400000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0469410038487
+input = 0.469410038487
+output = 2.93381274054

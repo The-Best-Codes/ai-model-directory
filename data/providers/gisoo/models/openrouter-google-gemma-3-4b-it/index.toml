@@ -1,0 +1,22 @@
+id = "openrouter/google/gemma-3-4b-it"
+name = "Google: Gemma 3 4B"
+release_date = "1788039866"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.030595
+input = 0.06119
+output = 0.076488

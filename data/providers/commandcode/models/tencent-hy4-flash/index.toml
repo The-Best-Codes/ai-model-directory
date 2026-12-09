@@ -1,0 +1,5 @@
+id = "tencent/hy4-flash"
+name = "Tencent Hy4 Flash"
+
+[limit]
+context = 1024000

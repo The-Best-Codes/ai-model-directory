@@ -1,0 +1,11 @@
+id = "kling/kling-v3-omni-image-generation"
+last_updated = "1774532739"
+name = "Kling Image 3.0 Omni"
+release_date = "1774532739"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

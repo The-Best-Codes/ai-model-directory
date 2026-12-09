@@ -1,0 +1,22 @@
+id = "gemma-4-e4b"
+name = "Gemma 4 E4B"
+release_date = "1775088000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0.1

@@ -1,0 +1,7 @@
+id = "heygen/heygen-avatar4/image-to-video"
+name = "HeyGen Avatar 4 Image to Video"
+release_date = "1771871624"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

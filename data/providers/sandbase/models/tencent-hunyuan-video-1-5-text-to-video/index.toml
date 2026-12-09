@@ -1,0 +1,7 @@
+id = "tencent/hunyuan-video/1.5/text-to-video"
+name = "Hunyuan Video 1.5 Text to Video"
+release_date = "1763727584"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

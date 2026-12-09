@@ -1,0 +1,7 @@
+id = "p-video-avatar"
+name = "p-video-avatar"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

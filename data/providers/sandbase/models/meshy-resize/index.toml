@@ -1,0 +1,6 @@
+id = "meshy/resize"
+name = "Meshy Resize"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

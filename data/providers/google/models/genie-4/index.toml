@@ -1,0 +1,22 @@
+id = "genie-4"
+last_updated = "1793491200"
+name = "Genie 4"
+
+[features]
+attachment = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1048576
+input = 1048576
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]
+
+[pricing]
+input = 1.5
+output = 9
+output_audio = 17.5

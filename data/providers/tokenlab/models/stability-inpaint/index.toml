@@ -1,0 +1,7 @@
+id = "stability-inpaint"
+name = "stability-inpaint"
+release_date = "1796083917"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

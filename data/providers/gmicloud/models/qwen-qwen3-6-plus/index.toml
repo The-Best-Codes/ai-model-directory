@@ -1,0 +1,6 @@
+id = "Qwen/Qwen3.6-Plus"
+name = "Qwen3.6 Plus"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

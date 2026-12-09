@@ -1,0 +1,15 @@
+id = "qwen3.7-text-rerank"
+last_updated = "1786942014"
+name = "qwen3.7-text-rerank"
+release_date = "1786942014"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+input = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

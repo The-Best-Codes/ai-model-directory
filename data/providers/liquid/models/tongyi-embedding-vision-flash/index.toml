@@ -1,0 +1,14 @@
+id = "tongyi-embedding-vision-flash"
+name = "tongyi-embedding-vision-flash"
+release_date = "1796783629"
+
+[limit]
+context = 1024
+input = 1024
+output = 1024
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.09

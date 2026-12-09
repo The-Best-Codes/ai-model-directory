@@ -1,0 +1,7 @@
+id = "blackforestlabs/flux-2-pro-preview"
+name = "FLUX.2 Pro Preview"
+release_date = "1781222400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

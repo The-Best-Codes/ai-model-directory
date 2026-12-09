@@ -1,0 +1,11 @@
+id = "qwen3-asr-flash-realtime"
+last_updated = "1761559246"
+name = "Qwen3-ASR-Flash-Realtime"
+release_date = "1761559246"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

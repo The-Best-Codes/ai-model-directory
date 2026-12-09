@@ -1,0 +1,13 @@
+id = "qwen3.7-text-embedding"
+name = "qwen3.7-text-embedding"
+release_date = "1784073600"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.073529411765
+output = 0

@@ -1,0 +1,15 @@
+id = "deepseek-v4-pro"
+name = "DeepSeek V4 Pro"
+release_date = "1786579200"
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0134987575865
+input = 0.404962728
+output = 1.214888184

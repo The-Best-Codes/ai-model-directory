@@ -1,0 +1,15 @@
+id = "gemini-3-pro-image"
+name = "Nano Banana Pro (Gemini 3 Pro Image)"
+release_date = "1788273412"
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 2.8
+output = 168

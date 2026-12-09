@@ -1,0 +1,15 @@
+id = "olm-ocr2-7b-tl5"
+name = "OlmOCR2 7B TL5"
+open_weights = true
+release_date = "1759752399"
+
+[limit]
+context = 128000
+output = 65536
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.15

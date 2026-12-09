@@ -1,0 +1,6 @@
+id = "gemini/gemini-3.1-pro-preview"
+name = "gemini/gemini-3.1-pro-preview"
+
+[pricing]
+input = 2.6
+output = 15.6

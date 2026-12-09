@@ -1,0 +1,12 @@
+id = "text-embedding-ada-002"
+name = "Text Embedding Ada 002"
+release_date = "1788039471"
+
+[limit]
+context = 8191
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.14

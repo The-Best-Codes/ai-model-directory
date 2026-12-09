@@ -1,0 +1,7 @@
+id = "aai/slam-1"
+name = "Slam 1"
+release_date = "1767052800"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

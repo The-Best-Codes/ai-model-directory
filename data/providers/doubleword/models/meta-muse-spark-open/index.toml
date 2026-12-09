@@ -1,0 +1,12 @@
+id = "meta/muse-spark-open"
+name = "Muse Spark Open"
+
+[features]
+attachment = false
+reasoning = true
+
+[pricing]
+cache_read = 0.15
+cache_write = 1.25
+input = 1.25
+output = 4.25

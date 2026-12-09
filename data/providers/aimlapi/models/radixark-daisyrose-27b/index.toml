@@ -1,0 +1,11 @@
+id = "radixark/daisyrose-27b"
+name = "DaisyRose 27B"
+release_date = "1795219200"
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

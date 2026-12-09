@@ -1,0 +1,7 @@
+id = "lightricks/ltx-2.3-pro/video-extend"
+name = "LTX 2.3 Pro Video Extend"
+release_date = "1772724300"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

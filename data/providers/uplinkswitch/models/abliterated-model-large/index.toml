@@ -1,0 +1,7 @@
+id = "abliterated-model-large"
+name = "abliterated-model-large"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

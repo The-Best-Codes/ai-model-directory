@@ -1,0 +1,7 @@
+id = "beeble/switchx-video-to-video"
+name = "SwitchX Video to Video"
+release_date = "1781481600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

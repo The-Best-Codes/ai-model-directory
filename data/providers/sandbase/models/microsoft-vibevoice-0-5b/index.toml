@@ -1,0 +1,7 @@
+id = "microsoft/vibevoice/0.5b"
+name = "VibeVoice 0.5B"
+release_date = "1765993793"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

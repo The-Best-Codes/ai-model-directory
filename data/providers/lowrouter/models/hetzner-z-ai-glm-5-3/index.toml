@@ -3,6 +3,7 @@ name = "hetzner/z-ai/glm-5.3"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 1048576

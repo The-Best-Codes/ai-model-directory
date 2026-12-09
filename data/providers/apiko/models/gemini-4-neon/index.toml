@@ -1,0 +1,12 @@
+id = "gemini-4-neon"
+name = "Gemini 4 Neon"
+release_date = "1794960000"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1115
+input = 2.23
+output = 11.15

@@ -1,0 +1,5 @@
+id = "gemini-4-hydrogen-uncensored"
+name = "gemini-4-hydrogen-uncensored"
+
+[features]
+tool_call = true

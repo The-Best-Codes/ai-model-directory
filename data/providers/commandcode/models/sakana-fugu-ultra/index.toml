@@ -1,0 +1,5 @@
+id = "sakana/fugu-ultra"
+name = "Fugu Ultra"
+
+[limit]
+context = 1000000

@@ -1,0 +1,11 @@
+id = "wan2.6-r2v-flash"
+last_updated = "1769681701"
+name = "Wan2.6-R2V-Flash"
+release_date = "1769681701"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "audio", "video" ]

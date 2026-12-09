@@ -1,0 +1,5 @@
+id = "deepseek-flash"
+name = "deepseek-flash"
+
+[features]
+tool_call = true

@@ -1,0 +1,7 @@
+id = "heygen/video-translation-precision"
+name = "HeyGen Video Translation Precision"
+release_date = "1793750400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

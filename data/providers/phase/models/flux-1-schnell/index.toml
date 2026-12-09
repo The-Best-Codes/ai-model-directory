@@ -1,0 +1,6 @@
+id = "flux-1-schnell"
+name = "FLUX 1 Schnell"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

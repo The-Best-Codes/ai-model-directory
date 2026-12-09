@@ -1,0 +1,7 @@
+id = "hy-image-v3.5-preview"
+name = "hy-image-v3.5-preview"
+release_date = "1790035200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,24 @@
+id = "kimi-k2.6"
+name = "kimi"
+open_weights = true
+release_date = "1776699402"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.115497179274
+input = 0.682607442517
+output = 2.83541479473

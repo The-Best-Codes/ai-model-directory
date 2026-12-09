@@ -1,0 +1,6 @@
+id = "tencent/hunyuan-3d/3.6/image-to-3d"
+name = "Hunyuan 3D 3.6 Image to 3D"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

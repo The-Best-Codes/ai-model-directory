@@ -1,0 +1,6 @@
+id = "deepseek-ai/DeepSeek-Prover-V2-671B"
+name = "DeepSeek: DeepSeek Prover V2 671B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

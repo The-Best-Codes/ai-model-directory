@@ -1,0 +1,14 @@
+id = "qwen3-235b-a22b-instruct-2507"
+name = "qwen3-235b-a22b-instruct-2507"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.814212195
+output = 2.442636585

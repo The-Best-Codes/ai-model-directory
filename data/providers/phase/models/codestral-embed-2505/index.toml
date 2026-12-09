@@ -1,0 +1,11 @@
+id = "codestral-embed-2505"
+name = "Codestral Embed 2505"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1646

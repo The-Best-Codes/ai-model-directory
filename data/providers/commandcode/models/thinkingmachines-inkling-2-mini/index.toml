@@ -1,0 +1,5 @@
+id = "thinkingmachines/inkling-2-mini"
+name = "Inkling 2 Mini"
+
+[limit]
+context = 1048576

@@ -1,0 +1,13 @@
+id = "openrouter/perplexity/pplx-embed-v1-0.6b"
+name = "Perplexity: Embed V1 0.6B"
+release_date = "1791480342"
+
+[limit]
+context = 32000
+output = 28800
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.006119

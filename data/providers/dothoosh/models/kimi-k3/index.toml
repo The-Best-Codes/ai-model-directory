@@ -1,0 +1,22 @@
+id = "kimi-k3"
+name = "Kimi K3"
+release_date = "1796720783"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.385001
+input = 3.850001
+output = 19.250003

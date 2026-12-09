@@ -1,0 +1,7 @@
+id = "bytedance/seedvr/upscale/video"
+name = "SeedVR2 Video Upscale"
+release_date = "1758565789"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,6 @@
+id = "tripo3d/tripo-h3.5-preview/text-to-3d"
+name = "Tripo H3.5 Preview Text to 3D"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

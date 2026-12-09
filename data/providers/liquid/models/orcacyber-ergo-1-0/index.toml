@@ -1,0 +1,22 @@
+id = "orcacyber-ergo-1.0"
+name = "orcacyber-ergo-1.0"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048064
+input = 1048064
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.053910252
+input = 1.497507
+output = 4.492521

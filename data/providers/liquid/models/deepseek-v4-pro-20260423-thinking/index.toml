@@ -1,0 +1,23 @@
+id = "deepseek-v4-pro-20260423:thinking"
+name = "deepseek-v4-pro-20260423:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.17880779
+input = 0.948893291
+output = 1.791639095

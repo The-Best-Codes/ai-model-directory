@@ -1,0 +1,13 @@
+id = "openrouter/baai/bge-base-en-v1.5"
+name = "BAAI: bge-base-en-v1.5"
+release_date = "1791480343"
+
+[limit]
+context = 512
+output = 460
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.007649

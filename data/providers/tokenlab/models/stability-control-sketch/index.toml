@@ -1,0 +1,7 @@
+id = "stability-control-sketch"
+name = "stability-control-sketch"
+release_date = "1714435200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

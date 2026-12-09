@@ -1,0 +1,11 @@
+id = "wanx2.1-imageedit"
+last_updated = "1742887323"
+name = "Wan2.1-ImageEdit"
+release_date = "1742887323"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

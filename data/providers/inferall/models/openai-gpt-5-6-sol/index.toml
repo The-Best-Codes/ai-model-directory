@@ -1,0 +1,6 @@
+id = "openai/gpt-5.6-sol"
+name = "openai/gpt-5.6-sol"
+
+[pricing]
+input = 5.2
+output = 26

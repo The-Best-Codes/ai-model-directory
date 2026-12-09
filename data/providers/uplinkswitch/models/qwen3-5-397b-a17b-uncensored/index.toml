@@ -1,0 +1,7 @@
+id = "qwen3.5-397b-a17b-uncensored"
+name = "qwen3.5-397b-a17b-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

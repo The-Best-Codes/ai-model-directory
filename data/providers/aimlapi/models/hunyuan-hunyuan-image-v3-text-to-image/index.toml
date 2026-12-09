@@ -1,0 +1,7 @@
+id = "hunyuan/hunyuan-image-v3-text-to-image"
+name = "Hunyuan Image V3"
+release_date = "1760313600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

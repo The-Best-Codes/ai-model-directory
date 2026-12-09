@@ -1,0 +1,5 @@
+id = "qwen3.8-27b-synthia"
+name = "qwen3.8-27b-synthia"
+
+[features]
+tool_call = true

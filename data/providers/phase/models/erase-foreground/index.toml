@@ -1,0 +1,6 @@
+id = "erase-foreground"
+name = "Erase Foreground"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

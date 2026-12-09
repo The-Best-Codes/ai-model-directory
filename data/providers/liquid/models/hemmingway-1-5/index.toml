@@ -1,0 +1,22 @@
+id = "hemmingway-1.5"
+name = "hemmingway-1.5"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.72084528
+input = 0.72084528
+output = 2.7031698

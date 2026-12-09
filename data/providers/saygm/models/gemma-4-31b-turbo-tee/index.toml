@@ -1,0 +1,15 @@
+id = "gemma-4-31b-turbo-tee"
+name = "Gemma 4 31B turbo"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.011742
+input = 0.11742
+output = 0.362045

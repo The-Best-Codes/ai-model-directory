@@ -1,0 +1,11 @@
+id = "upstage/solar-mini4"
+name = "Solar Mini 4"
+release_date = "1790035200"
+
+[limit]
+context = 524288
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

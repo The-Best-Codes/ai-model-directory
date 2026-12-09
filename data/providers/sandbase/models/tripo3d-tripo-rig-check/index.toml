@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/rig-check"
+name = "Tripo Rig Check"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,15 @@
+id = "kimi-k3"
+name = "kimi-k3"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.27501
+input = 2.7501
+output = 13.7505

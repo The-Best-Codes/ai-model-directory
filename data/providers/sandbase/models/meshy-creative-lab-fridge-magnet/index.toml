@@ -1,0 +1,6 @@
+id = "meshy/creative-lab/fridge-magnet"
+name = "Meshy Creative Lab Fridge Magnet"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "vidu/q3/text-to-video/turbo"
+name = "Vidu Q3 Text to Video Turbo"
+release_date = "1770409375"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

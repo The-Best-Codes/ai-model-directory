@@ -1,0 +1,13 @@
+id = "moonshotai/Kimi-K2.6"
+name = "moonshotai/Kimi-K2.6"
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.70240323
+output = 3.51201615

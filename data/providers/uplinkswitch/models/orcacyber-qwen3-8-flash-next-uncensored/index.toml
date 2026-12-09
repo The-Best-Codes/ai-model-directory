@@ -1,0 +1,7 @@
+id = "orcacyber-qwen3.8-flash-next-uncensored"
+name = "orcacyber-qwen3.8-flash-next-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

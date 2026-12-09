@@ -1,0 +1,7 @@
+id = "bytedance/seedream/5.0/flash"
+name = "Seedream 5.0 Flash Text to Image"
+release_date = "1789430400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

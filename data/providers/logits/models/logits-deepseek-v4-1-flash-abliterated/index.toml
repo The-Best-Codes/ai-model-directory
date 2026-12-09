@@ -1,0 +1,14 @@
+id = "logits/deepseek-v4.1-flash-abliterated"
+name = "logits/deepseek-v4.1-flash-abliterated"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 393216
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

@@ -1,0 +1,12 @@
+id = "whisper-1"
+name = "whisper-1"
+release_date = "1796783629"
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

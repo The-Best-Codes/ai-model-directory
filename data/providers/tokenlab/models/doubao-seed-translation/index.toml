@@ -1,0 +1,11 @@
+id = "doubao-seed-translation"
+name = "doubao-seed-translation"
+release_date = "1796083917"
+
+[limit]
+context = 4096
+output = 3072
+
+[pricing]
+input = 0.17647059
+output = 0.52941176

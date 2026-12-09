@@ -1,0 +1,6 @@
+id = "tencent/miora-3d/1.2/image-to-3d"
+name = "Miora 3D 1.2 Image to 3D"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

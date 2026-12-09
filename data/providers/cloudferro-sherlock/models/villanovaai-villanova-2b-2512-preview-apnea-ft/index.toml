@@ -1,0 +1,21 @@
+id = "VillanovaAI/Villanova-2B-2512-Preview-Apnea-FT"
+name = "Villanova 2B 2512 Preview Apnea FT"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.1
+output = 0.15

@@ -1,0 +1,6 @@
+id = "stable-image-search-replace"
+name = "Stable Image Search and Replace"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

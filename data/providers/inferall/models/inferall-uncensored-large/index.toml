@@ -1,0 +1,6 @@
+id = "inferall-uncensored-large"
+name = "inferall-uncensored-large"
+
+[pricing]
+input = 12
+output = 20

@@ -1,0 +1,11 @@
+id = "qwen-audio-3.0-tts-plus"
+last_updated = "1784020755"
+name = "Qwen-Audio-3.0-TTS-Plus"
+release_date = "1784020755"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

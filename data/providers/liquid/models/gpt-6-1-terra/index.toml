@@ -1,0 +1,22 @@
+id = "gpt-6.1-terra"
+name = "gpt-6.1-terra"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 272000
+input = 272000
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04995465
+input = 0.999093
+output = 4.995465

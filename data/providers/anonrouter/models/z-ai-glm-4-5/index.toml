@@ -1,0 +1,22 @@
+id = "z-ai/glm-4.5"
+name = "GLM 4.5"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 96000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.18
+cache_write = 0.99
+input = 0.99
+output = 3.6

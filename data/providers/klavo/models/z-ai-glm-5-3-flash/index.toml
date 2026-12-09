@@ -1,0 +1,19 @@
+id = "z-ai/glm-5.3-flash"
+name = "GLM 5.3 Flash"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.029950895
+cache_write = 0.155744654
+input = 0.155744654
+output = 0.527135752

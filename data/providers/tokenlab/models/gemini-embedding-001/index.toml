@@ -1,0 +1,13 @@
+id = "gemini-embedding-001"
+name = "gemini-embedding-001"
+release_date = "1752451200"
+
+[limit]
+context = 2048
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.075
+output = 0

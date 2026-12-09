@@ -1,0 +1,22 @@
+id = "coding-router:max"
+name = "coding-router:max"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4990305
+input = 4.990305
+output = 29.94183

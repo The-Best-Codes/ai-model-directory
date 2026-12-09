@@ -1,0 +1,9 @@
+id = "anthropic/voyage-large-2-instruct"
+name = "Voyage Large 2 Instruct"
+release_date = "1765584000"
+
+[limit]
+context = 16000
+
+[modalities]
+input = [ "text" ]

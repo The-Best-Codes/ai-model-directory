@@ -1,0 +1,18 @@
+id = "gpt-5.6-luna"
+name = "gpt-5.6-luna"
+
+[features]
+attachment = true
+
+[limit]
+context = 258000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0156
+cache_write = 0.1557
+input = 0.1557
+output = 0.7784

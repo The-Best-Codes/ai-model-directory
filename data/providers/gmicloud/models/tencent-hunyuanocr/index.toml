@@ -1,0 +1,6 @@
+id = "tencent/HunyuanOCR"
+name = "Tencent: HunyuanOCR"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

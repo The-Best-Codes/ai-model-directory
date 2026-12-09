@@ -1,0 +1,5 @@
+id = "codex-auto-review"
+name = "codex-auto-review"
+
+[features]
+tool_call = true

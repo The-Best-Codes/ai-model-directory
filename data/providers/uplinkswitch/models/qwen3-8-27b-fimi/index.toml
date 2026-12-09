@@ -1,0 +1,6 @@
+id = "qwen3.8-27b-fimi"
+name = "qwen3.8-27b-fimi"
+
+[features]
+reasoning = true
+tool_call = true

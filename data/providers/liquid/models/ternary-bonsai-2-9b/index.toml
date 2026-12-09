@@ -1,0 +1,22 @@
+id = "ternary-bonsai-2-9b"
+name = "ternary-bonsai-2-9b"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04006772
+input = 0.08013544
+output = 0.13022009

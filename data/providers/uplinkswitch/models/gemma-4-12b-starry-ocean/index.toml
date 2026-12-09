@@ -1,0 +1,6 @@
+id = "gemma-4-12b-starry-ocean"
+name = "gemma-4-12b-starry-ocean"
+
+[features]
+reasoning = true
+tool_call = true

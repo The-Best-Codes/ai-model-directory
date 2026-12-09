@@ -1,0 +1,5 @@
+id = "google/gemini-3.5-flash-lite"
+name = "Gemini 3.5 Flash Lite"
+
+[limit]
+context = 1000000

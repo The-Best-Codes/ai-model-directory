@@ -1,0 +1,15 @@
+id = "nodecode-decide-v1"
+name = "Decide v1 (classifier model)"
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+input = 0.04
+output = 0

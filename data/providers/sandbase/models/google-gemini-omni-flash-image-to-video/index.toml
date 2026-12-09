@@ -1,0 +1,7 @@
+id = "google/gemini-omni-flash/image-to-video"
+name = "Gemini Omni Flash Image to Video"
+release_date = "1782840374"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

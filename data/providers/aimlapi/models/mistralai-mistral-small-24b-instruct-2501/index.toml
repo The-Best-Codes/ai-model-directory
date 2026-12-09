@@ -1,0 +1,11 @@
+id = "mistralai/mistral-small-24b-instruct-2501"
+name = "Small 3"
+release_date = "1738195200"
+
+[limit]
+context = 32768
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,6 @@
+id = "bytedance/seedance-2.0/fast/text-to-video"
+name = "bytedance/seedance-2.0/fast/text-to-video"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

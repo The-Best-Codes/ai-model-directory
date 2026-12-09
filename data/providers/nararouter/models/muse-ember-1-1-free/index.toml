@@ -1,0 +1,17 @@
+id = "muse-ember-1.1-free"
+name = "Muse Ember 1.1 Free"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

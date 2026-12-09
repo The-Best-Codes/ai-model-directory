@@ -1,0 +1,16 @@
+id = "qwen-flash-character"
+name = "Qwen Flash Character"
+release_date = "1792140117"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07
+output = 0.56

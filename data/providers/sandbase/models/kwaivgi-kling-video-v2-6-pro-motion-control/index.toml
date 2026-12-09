@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/v2.6/pro/motion-control"
+name = "Kling V2.6 Pro Motion Control"
+release_date = "1766350254"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

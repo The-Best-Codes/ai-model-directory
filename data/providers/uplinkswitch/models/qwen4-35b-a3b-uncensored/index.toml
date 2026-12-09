@@ -1,0 +1,5 @@
+id = "qwen4-35b-a3b-uncensored"
+name = "qwen4-35b-a3b-uncensored"
+
+[features]
+tool_call = true

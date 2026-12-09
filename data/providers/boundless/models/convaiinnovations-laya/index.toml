@@ -1,0 +1,14 @@
+id = "convaiinnovations/laya"
+name = "Laya"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,11 @@
+id = "wanx-virtualmodel"
+last_updated = "1719328760"
+name = "虚拟模特"
+release_date = "1719328760"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

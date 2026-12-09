@@ -1,0 +1,11 @@
+id = "wanx2.1-i2v-turbo"
+last_updated = "1740623040"
+name = "Wan2.1-I2V-Turbo"
+release_date = "1740623040"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

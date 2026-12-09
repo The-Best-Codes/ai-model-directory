@@ -1,0 +1,16 @@
+id = "infer/grok-4.7:low-cost"
+name = "grok-4.7 (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.11
+input = 0.44
+output = 1.3

@@ -1,0 +1,11 @@
+id = "deepseek/deepseek-chat-v3-0324"
+name = "DeepSeek V3"
+release_date = "1756339200"
+
+[limit]
+context = 128000
+output = 124000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

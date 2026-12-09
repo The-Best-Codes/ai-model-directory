@@ -1,0 +1,7 @@
+id = "magic/image-to-video"
+name = "Magic Image to Video"
+release_date = "1766707200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

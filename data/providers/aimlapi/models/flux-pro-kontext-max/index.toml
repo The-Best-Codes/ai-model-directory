@@ -1,0 +1,7 @@
+id = "flux-pro/kontext/max"
+name = "Flux Kontext Max Image to Image"
+release_date = "1760313600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

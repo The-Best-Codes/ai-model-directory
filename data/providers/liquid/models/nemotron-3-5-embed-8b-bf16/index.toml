@@ -1,0 +1,14 @@
+id = "nemotron-3.5-embed-8b-bf16"
+name = "nemotron-3.5-embed-8b-bf16"
+release_date = "1796783629"
+
+[limit]
+context = 32768
+input = 32768
+output = 1
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.03494932

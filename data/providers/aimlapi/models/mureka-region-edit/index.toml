@@ -1,0 +1,6 @@
+id = "mureka/region-edit"
+name = "Mureka Region Edit"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

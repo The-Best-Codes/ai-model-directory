@@ -1,0 +1,12 @@
+id = "claude-opus-5"
+name = "Claude Opus 5"
+release_date = "1784851200"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.112489313515
+input = 1.12489313515
+output = 5.62446567576

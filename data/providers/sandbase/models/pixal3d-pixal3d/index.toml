@@ -1,0 +1,7 @@
+id = "pixal3d/pixal3d"
+name = "Pixal3D"
+release_date = "1778704536"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

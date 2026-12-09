@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/create-voice"
+name = "Kling Create Voice"
+release_date = "1765899124"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

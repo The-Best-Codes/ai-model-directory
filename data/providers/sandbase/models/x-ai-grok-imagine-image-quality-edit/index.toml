@@ -1,0 +1,7 @@
+id = "x-ai/grok-imagine-image/quality/edit"
+name = "Grok Imagine Image Quality Edit"
+release_date = "1778114910"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "writer/palmyra-x5"
+name = "Palmyra X5"
+release_date = "1768953600"
+
+[limit]
+context = 1040000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

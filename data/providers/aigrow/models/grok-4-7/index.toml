@@ -1,0 +1,9 @@
+id = "grok-4.7"
+name = "Grok 4.7"
+
+[limit]
+context = 500000
+
+[pricing]
+input = 0.5
+output = 1.5

@@ -1,0 +1,12 @@
+id = "soulx-podcast"
+name = "soulx-podcast"
+release_date = "1796783629"
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

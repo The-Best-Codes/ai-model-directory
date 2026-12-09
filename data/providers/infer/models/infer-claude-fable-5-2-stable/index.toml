@@ -1,0 +1,17 @@
+id = "infer/claude-fable-5-2:stable"
+name = "claude-fable-5-2 (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.18
+cache_write = 8.74
+input = 7
+output = 34.96

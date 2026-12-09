@@ -1,0 +1,6 @@
+id = "wan2.7-t2v"
+name = "Wan 2.7 T2V"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

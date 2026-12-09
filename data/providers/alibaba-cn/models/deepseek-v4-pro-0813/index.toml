@@ -1,7 +1,7 @@
 id = "deepseek-v4-pro-0813"
-last_updated = "1786684788"
+last_updated = "1786680380"
 name = "DeepSeek-V4-Pro-0813"
-release_date = "1786684788"
+release_date = "1786680380"
 
 [features]
 attachment = false
@@ -19,6 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.127
-input = 1.272
-output = 3.816
+cache_read = 0.134886366
+input = 1.34886366
+output = 4.04659098

@@ -1,0 +1,10 @@
+id = "Tripo/Tripo-ImageToSplat"
+last_updated = "1792552865"
+name = "Tripo-Image to Splat"
+release_date = "1792552865"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]

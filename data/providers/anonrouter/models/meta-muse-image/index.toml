@@ -1,0 +1,7 @@
+id = "meta/muse-image"
+name = "Muse Image"
+release_date = "1788393600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

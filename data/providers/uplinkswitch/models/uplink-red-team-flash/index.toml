@@ -1,0 +1,5 @@
+id = "uplink-red-team-flash"
+name = "uplink-red-team-flash"
+
+[features]
+tool_call = true

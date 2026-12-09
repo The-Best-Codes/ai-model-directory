@@ -1,0 +1,22 @@
+id = "minimax-01"
+name = "minimax-01"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000192
+input = 1000192
+output = 32768
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.069730668
+input = 0.139461336
+output = 1.12249368

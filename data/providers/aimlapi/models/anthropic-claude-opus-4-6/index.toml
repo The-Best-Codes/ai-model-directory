@@ -1,0 +1,11 @@
+id = "anthropic/claude-opus-4-6"
+name = "Claude 4.6 Opus"
+release_date = "1770336000"
+
+[limit]
+context = 200000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

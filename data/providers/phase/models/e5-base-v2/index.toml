@@ -1,0 +1,11 @@
+id = "e5-base-v2"
+name = "E5 Base V2"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052

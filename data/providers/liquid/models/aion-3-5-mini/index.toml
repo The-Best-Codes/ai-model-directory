@@ -1,0 +1,22 @@
+id = "aion-3.5-mini"
+name = "aion-3.5-mini"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.17976168
+input = 0.6990732
+output = 1.3981464

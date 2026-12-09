@@ -1,0 +1,23 @@
+id = "ergo"
+name = "ergo"
+release_date = "1796783629"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.029548
+input = 0.984944
+output = 2.954831

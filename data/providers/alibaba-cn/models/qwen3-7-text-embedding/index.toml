@@ -1,0 +1,15 @@
+id = "qwen3.7-text-embedding"
+last_updated = "1784082273"
+name = "Qwen3.7-Text-Embedding"
+release_date = "1784082273"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+input = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

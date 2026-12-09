@@ -1,0 +1,6 @@
+id = "tencent/hunyuan-3d/format"
+name = "Hunyuan 3D Format"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,25 @@
+id = "claude-opus-5-5"
+name = "Anthropic: Claude Opus 5.5"
+open_weights = false
+release_date = "1790094732"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0233403665091
+cache_write = 0.583508428557
+input = 0.466807330276
+output = 2.33404154912

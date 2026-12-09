@@ -1,0 +1,11 @@
+id = "moonshotai/kimi-k3"
+name = "moonshotai/Kimi: K3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3
+input = 3
+output = 15

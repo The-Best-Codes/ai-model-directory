@@ -1,0 +1,22 @@
+id = "mn-12b-mag-mell-r1"
+name = "mn-12b-mag-mell-r1"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 16384
+input = 16384
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.246156379
+input = 0.492312758
+output = 0.492312758

@@ -1,0 +1,7 @@
+id = "juggernaut-z"
+name = "juggernaut-z"
+release_date = "1777420800"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "pplx-embed-v1-4b"
+name = "Embed V1 4B"
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.033

@@ -1,0 +1,22 @@
+id = "gpt-5.4"
+name = "gpt-5.4"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 272000
+input = 272000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.25
+input = 2.5
+output = 15

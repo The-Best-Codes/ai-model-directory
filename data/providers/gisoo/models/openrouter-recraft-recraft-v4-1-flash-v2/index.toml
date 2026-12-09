@@ -1,0 +1,11 @@
+id = "openrouter/recraft/recraft-v4.1-flash-v2"
+name = "Recraft: Recraft V4.1 Flash V2"
+release_date = "1794629409"
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

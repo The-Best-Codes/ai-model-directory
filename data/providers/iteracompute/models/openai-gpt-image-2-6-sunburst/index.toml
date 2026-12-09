@@ -1,0 +1,7 @@
+id = "openai/gpt-image-2.6-sunburst"
+name = "openai/gpt-image-2.6-sunburst"
+
+[pricing]
+cache_read = 1.25
+input = 5
+output = 0

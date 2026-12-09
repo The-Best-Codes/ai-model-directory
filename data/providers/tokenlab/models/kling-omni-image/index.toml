@@ -1,0 +1,7 @@
+id = "kling-omni-image"
+name = "kling-omni-image"
+release_date = "1770336000"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

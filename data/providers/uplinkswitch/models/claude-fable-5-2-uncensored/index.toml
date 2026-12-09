@@ -1,0 +1,5 @@
+id = "claude-fable-5.2-uncensored"
+name = "claude-fable-5.2-uncensored"
+
+[features]
+tool_call = true

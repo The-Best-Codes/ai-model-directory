@@ -1,0 +1,5 @@
+id = "gpt-6.2-sol-uncensored"
+name = "gpt-6.2-sol-uncensored"
+
+[features]
+tool_call = true

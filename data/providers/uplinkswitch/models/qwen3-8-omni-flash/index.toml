@@ -1,0 +1,5 @@
+id = "qwen3.8-omni-flash"
+name = "qwen3.8-omni-flash"
+
+[features]
+tool_call = true

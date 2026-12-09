@@ -1,0 +1,11 @@
+id = "openrouter/google/gemini-3.5-transcribe"
+name = "Google: Gemini 3.5 Transcribe"
+release_date = "1791480341"
+
+[limit]
+context = 98304
+output = 32768
+
+[pricing]
+input = 3.0595
+output = 18.357

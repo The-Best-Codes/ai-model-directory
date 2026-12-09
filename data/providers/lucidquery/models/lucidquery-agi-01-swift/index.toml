@@ -1,0 +1,17 @@
+id = "lucidquery-agi-01-swift"
+name = "lucidquery-agi-01-swift"
+release_date = "1781568000"
+
+[limit]
+context = 300000
+output = 264000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 2.71404065
+input = 2.71404065
+output = 16.2842439
+reasoning = 16.2842439

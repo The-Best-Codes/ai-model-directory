@@ -1,0 +1,6 @@
+id = "meshy/v6/image-to-3d"
+name = "Meshy 6 Image to 3D"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

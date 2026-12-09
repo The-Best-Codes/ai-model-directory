@@ -1,0 +1,11 @@
+id = "wan2.7-i2v-2026-04-25"
+last_updated = "1777193285"
+name = "Wan2.7-I2V-2026-04-25"
+release_date = "1777193285"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

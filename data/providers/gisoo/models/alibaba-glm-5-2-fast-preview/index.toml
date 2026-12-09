@@ -1,0 +1,17 @@
+id = "alibaba/glm-5.2-fast-preview"
+name = "GLM-5.2 Fast Preview"
+release_date = "1792140117"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.92
+output = 12.32

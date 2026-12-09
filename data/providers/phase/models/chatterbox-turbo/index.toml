@@ -1,0 +1,6 @@
+id = "chatterbox-turbo"
+name = "Chatterbox Turbo"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

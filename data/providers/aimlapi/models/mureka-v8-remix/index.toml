@@ -1,0 +1,6 @@
+id = "mureka/v8/remix"
+name = "Mureka 8 Remix"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

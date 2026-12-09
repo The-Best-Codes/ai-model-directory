@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/convert"
+name = "Tripo Convert"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

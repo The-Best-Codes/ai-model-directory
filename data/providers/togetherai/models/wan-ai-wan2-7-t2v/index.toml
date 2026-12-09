@@ -1,3 +1,6 @@
 id = "Wan-AI/wan2.7-t2v"
 name = "Wan 2.7 T2V"
 release_date = "1775245808"
+
+[modalities]
+output = [ "video" ]

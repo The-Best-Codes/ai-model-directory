@@ -1,0 +1,11 @@
+id = "facechain-finetune"
+last_updated = "1712650402"
+name = "FaceChain人物形象训练"
+release_date = "1712650402"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

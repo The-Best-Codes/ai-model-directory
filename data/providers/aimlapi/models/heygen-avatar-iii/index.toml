@@ -1,0 +1,7 @@
+id = "heygen/avatar-iii"
+name = "HeyGen Avatar III"
+release_date = "1793664000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

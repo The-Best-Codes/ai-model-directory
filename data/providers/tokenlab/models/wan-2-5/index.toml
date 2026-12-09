@@ -1,0 +1,7 @@
+id = "wan-2.5"
+name = "wan-2.5"
+release_date = "1758240000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

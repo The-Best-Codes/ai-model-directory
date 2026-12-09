@@ -1,0 +1,7 @@
+id = "tencent/hunyuan-3d/3.1/smart-topology"
+name = "Hunyuan 3D 3.1 Smart Topology"
+release_date = "1769556702"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

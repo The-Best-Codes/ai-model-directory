@@ -1,0 +1,7 @@
+id = "flux-2-max"
+name = "flux-2-max"
+release_date = "1765843200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

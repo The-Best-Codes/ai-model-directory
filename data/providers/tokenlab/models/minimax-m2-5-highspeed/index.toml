@@ -1,0 +1,23 @@
+id = "minimax-m2.5-highspeed"
+name = "minimax-m2.5-highspeed"
+release_date = "1770854400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[limit]
+context = 204800
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+cache_write = 0.375
+input = 0.6
+output = 2.4

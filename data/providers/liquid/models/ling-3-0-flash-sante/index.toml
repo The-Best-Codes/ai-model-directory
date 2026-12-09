@@ -1,0 +1,22 @@
+id = "ling-3.0-flash-sante"
+name = "ling-3.0-flash-sante"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01499109
+input = 0.07495545
+output = 0.21986932

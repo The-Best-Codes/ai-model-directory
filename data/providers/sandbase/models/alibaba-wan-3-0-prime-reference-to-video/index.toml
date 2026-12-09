@@ -1,0 +1,7 @@
+id = "alibaba/wan/3.0/prime/reference-to-video"
+name = "Wan 3.0 Prime Reference to Video"
+release_date = "1787551401"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

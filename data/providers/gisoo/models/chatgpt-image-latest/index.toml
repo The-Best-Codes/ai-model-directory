@@ -1,0 +1,11 @@
+id = "chatgpt-image-latest"
+name = "ChatGPT Image latest"
+release_date = "1788273412"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 11.2
+output = 44.8

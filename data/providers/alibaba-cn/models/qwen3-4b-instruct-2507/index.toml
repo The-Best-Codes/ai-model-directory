@@ -1,0 +1,11 @@
+id = "qwen3-4b-instruct-2507"
+last_updated = "1762963200"
+name = "Qwen3-4B-Instruct-2507"
+release_date = "1762963200"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

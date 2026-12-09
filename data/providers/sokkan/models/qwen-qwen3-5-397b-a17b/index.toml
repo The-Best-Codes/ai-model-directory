@@ -1,0 +1,11 @@
+id = "qwen/qwen3.5-397b-a17b"
+name = "Qwen3.5-397B-A17B"
+
+[limit]
+context = 262144
+output = 32768
+
+[pricing]
+cache_read = 1
+input = 1
+output = 6

@@ -1,0 +1,11 @@
+id = "wan2.7-image-pro"
+last_updated = "1775021536"
+name = "Wan2.7-Image-Pro"
+release_date = "1775021536"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "video-01-live2d"
+name = "Video 01 Live2D"
+release_date = "1764288000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

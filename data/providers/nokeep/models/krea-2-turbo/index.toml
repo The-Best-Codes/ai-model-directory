@@ -1,0 +1,7 @@
+id = "krea-2-turbo"
+name = "Krea 2 Turbo"
+release_date = "1793923200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

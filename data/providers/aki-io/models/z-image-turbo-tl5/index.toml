@@ -1,0 +1,11 @@
+id = "z-image-turbo-tl5"
+name = "Z-Image Turbo TL5"
+open_weights = true
+release_date = "1769177062"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

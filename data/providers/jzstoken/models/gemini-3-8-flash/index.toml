@@ -1,0 +1,15 @@
+id = "gemini-3.8-flash"
+name = "gemini-3.8-flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0234
+cache_write = 0.2335
+input = 0.2335
+output = 1.1677

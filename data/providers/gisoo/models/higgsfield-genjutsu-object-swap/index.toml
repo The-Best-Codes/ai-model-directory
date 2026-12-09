@@ -1,0 +1,7 @@
+id = "higgsfield/genjutsu-object-swap"
+name = "Higgsfield: Genjutsu Object Swap"
+release_date = "1794316130"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

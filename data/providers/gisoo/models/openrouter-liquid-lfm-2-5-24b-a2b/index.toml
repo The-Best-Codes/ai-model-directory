@@ -1,0 +1,22 @@
+id = "openrouter/liquid/lfm-2.5-24b-a2b"
+name = "LiquidAI: LFM2.5-24B-A2B"
+release_date = "1791951014"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.038244
+input = 0.076488
+output = 1.070825

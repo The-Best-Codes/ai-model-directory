@@ -1,0 +1,14 @@
+id = "qwen-text-embedding-v4"
+name = "qwen-text-embedding-v4"
+release_date = "1796783629"
+
+[limit]
+context = 8192
+input = 8192
+output = 1
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.07001155

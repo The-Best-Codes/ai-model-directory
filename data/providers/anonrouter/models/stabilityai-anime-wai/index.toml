@@ -1,0 +1,7 @@
+id = "stabilityai/anime-wai"
+name = "WAI-Illustrious-SDXL"
+release_date = "1736553600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/3/small/music/text-to-audio"
+name = "Stable Audio 3 Small Music"
+release_date = "1780529914"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

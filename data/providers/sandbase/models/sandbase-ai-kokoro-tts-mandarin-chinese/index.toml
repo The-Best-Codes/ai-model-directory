@@ -1,0 +1,7 @@
+id = "sandbase-ai/kokoro-tts/mandarin-chinese"
+name = "Kokoro TTS Mandarin Chinese"
+release_date = "1739491200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

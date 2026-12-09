@@ -1,0 +1,11 @@
+id = "openrouter/google/gemini-2.5-pro-tts"
+name = "Google: Gemini 2.5 Pro TTS"
+release_date = "1795147809"
+
+[limit]
+context = 8192
+output = 7372
+
+[pricing]
+input = 1.52975
+output = 30.595

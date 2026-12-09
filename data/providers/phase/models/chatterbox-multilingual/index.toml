@@ -1,0 +1,6 @@
+id = "chatterbox-multilingual"
+name = "Chatterbox Multilingual"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

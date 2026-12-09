@@ -1,0 +1,5 @@
+id = "gemma-4-26b-a4b-it-moonlight"
+name = "gemma-4-26b-a4b-it-moonlight"
+
+[features]
+tool_call = true

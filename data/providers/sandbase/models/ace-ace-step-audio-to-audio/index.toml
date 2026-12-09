@@ -1,0 +1,7 @@
+id = "ace/ace-step/audio-to-audio"
+name = "ACE-Step Audio to Audio"
+release_date = "1746986011"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

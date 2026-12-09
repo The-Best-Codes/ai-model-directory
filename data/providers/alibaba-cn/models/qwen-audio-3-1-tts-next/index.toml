@@ -1,0 +1,11 @@
+id = "qwen-audio-3.1-tts-next"
+last_updated = "1790006125"
+name = "Qwen-Audio-3.1-TTS-Next"
+release_date = "1790006125"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

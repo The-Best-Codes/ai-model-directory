@@ -1,0 +1,8 @@
+id = "gpt-5-nano-2025-08-07"
+name = "gpt-5-nano-2025-08-07"
+
+[pricing]
+cache_read = 0.001094078302
+cache_write = 0.013675978775
+input = 0.01094078302
+output = 0.08752626416

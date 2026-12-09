@@ -1,0 +1,5 @@
+id = "claude-haiku-5-5-uncensored"
+name = "claude-haiku-5-5-uncensored"
+
+[features]
+tool_call = true

@@ -1,0 +1,5 @@
+id = "minimax/minimax-m3.1-flash"
+name = "MiniMax M3.1 Flash"
+
+[limit]
+context = 1000000

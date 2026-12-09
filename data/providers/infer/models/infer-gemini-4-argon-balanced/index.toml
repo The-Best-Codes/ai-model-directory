@@ -1,0 +1,16 @@
+id = "infer/gemini-4-argon:balanced"
+name = "gemini-4-argon (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.08
+input = 1.53
+output = 7.64

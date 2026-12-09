@@ -1,0 +1,5 @@
+id = "claude-sonnet-5-5"
+name = "claude-sonnet-5-5"
+
+[features]
+tool_call = true

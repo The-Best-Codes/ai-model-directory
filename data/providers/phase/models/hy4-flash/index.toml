@@ -1,0 +1,20 @@
+id = "hy4-flash"
+name = "Hy4 Flash"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0728
+output = 0.2923

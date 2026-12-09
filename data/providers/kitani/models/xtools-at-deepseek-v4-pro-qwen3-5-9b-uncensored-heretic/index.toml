@@ -1,0 +1,20 @@
+id = "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic"
+name = "DeepSeek V4 Pro Qwen3.5 9B UNCENSORED Heretic"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.28
+output = 0.28

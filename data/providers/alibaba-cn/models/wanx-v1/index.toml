@@ -1,0 +1,11 @@
+id = "wanx-v1"
+last_updated = "1704443180"
+name = "wanx-t2i"
+release_date = "1704443180"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

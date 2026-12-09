@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/3/small/sfx/text-to-audio"
+name = "Stable Audio 3 Small SFX Text to Audio"
+release_date = "1780529906"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,5 @@
+id = "kimi-k3-uncensored"
+name = "kimi-k3-uncensored"
+
+[features]
+tool_call = true

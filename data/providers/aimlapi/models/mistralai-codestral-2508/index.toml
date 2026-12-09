@@ -1,0 +1,10 @@
+id = "mistralai/codestral-2508"
+name = "Codestral 2508"
+release_date = "1754006400"
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

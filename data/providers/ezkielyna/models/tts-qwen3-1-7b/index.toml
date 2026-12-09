@@ -1,0 +1,6 @@
+id = "tts-qwen3-1.7b"
+name = "tts-qwen3-1.7b"
+
+[pricing]
+input = 194.506922025
+output = 194.506922025

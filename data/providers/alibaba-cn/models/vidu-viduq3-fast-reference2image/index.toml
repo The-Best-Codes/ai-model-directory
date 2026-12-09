@@ -1,0 +1,11 @@
+id = "vidu/viduq3-fast_reference2image"
+last_updated = "1783582059"
+name = "ViduQ3-fast_reference2image"
+release_date = "1783582059"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

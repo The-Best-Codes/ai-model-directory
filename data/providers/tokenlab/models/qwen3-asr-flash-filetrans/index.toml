@@ -1,0 +1,7 @@
+id = "qwen3-asr-flash-filetrans"
+name = "qwen3-asr-flash-filetrans"
+release_date = "1763337600"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

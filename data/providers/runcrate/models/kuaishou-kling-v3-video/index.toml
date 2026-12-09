@@ -1,0 +1,7 @@
+id = "kuaishou/kling-v3-video"
+name = "Kling 3 Video"
+release_date = "1776905959"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

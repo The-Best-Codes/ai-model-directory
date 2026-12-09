@@ -1,0 +1,5 @@
+id = "ibm/slate-30m-english-rtrvr-v2"
+name = "slate-30m-english-rtrvr-v2"
+
+[limit]
+context = 512

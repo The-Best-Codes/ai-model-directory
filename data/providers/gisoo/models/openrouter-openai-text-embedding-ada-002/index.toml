@@ -1,0 +1,13 @@
+id = "openrouter/openai/text-embedding-ada-002"
+name = "OpenAI: Text Embedding Ada 002"
+release_date = "1791480343"
+
+[limit]
+context = 8192
+output = 7372
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.152975

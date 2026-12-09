@@ -1,0 +1,5 @@
+id = "claude-sonnet-4-6-uncensored"
+name = "claude-sonnet-4-6-uncensored"
+
+[features]
+tool_call = true

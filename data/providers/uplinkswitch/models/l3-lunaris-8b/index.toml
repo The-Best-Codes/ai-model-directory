@@ -1,0 +1,5 @@
+id = "l3-lunaris-8b"
+name = "l3-lunaris-8b"
+
+[features]
+tool_call = true

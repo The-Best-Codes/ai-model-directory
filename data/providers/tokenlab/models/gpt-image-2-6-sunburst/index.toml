@@ -1,0 +1,12 @@
+id = "gpt-image-2.6-sunburst"
+name = "gpt-image-2.6-sunburst"
+release_date = "1793750400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0.875
+input = 3.5
+output = 21

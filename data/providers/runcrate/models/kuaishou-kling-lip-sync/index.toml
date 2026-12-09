@@ -1,0 +1,7 @@
+id = "kuaishou/kling-lip-sync"
+name = "Kling Lip Sync"
+release_date = "1778611742"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

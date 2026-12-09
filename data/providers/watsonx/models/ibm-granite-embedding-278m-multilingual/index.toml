@@ -1,0 +1,5 @@
+id = "ibm/granite-embedding-278m-multilingual"
+name = "granite-embedding-278m-multilingual"
+
+[limit]
+context = 512

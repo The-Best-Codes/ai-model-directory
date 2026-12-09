@@ -1,0 +1,11 @@
+id = "mancer/weaver"
+name = "Weaver (alpha)"
+release_date = "1690934400"
+
+[limit]
+context = 8000
+output = 2000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

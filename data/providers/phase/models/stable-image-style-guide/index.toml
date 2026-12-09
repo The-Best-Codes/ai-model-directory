@@ -1,0 +1,6 @@
+id = "stable-image-style-guide"
+name = "Stable Image Style Guide"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

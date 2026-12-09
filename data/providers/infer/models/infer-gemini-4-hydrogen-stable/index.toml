@@ -1,0 +1,16 @@
+id = "infer/gemini-4-hydrogen:stable"
+name = "gemini-4-hydrogen (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+input = 0.63
+output = 3.13

@@ -1,0 +1,16 @@
+id = "infer/deepseek-v4.1-flash:low-cost"
+name = "deepseek-v4.1-flash (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.21
+output = 0.83

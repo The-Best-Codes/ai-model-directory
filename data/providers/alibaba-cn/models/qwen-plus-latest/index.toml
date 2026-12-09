@@ -1,0 +1,23 @@
+id = "qwen-plus-latest"
+last_updated = "1753891200"
+name = "Qwen-Plus-Latest"
+release_date = "1753891200"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 995904
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.119898992
+output = 0.29974748

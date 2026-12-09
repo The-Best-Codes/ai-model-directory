@@ -1,0 +1,5 @@
+id = "gemini-4-hydrogen"
+name = "gemini-4-hydrogen"
+
+[features]
+tool_call = true

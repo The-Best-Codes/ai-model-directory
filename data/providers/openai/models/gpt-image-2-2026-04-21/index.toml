@@ -1,3 +1,12 @@
 id = "gpt-image-2-2026-04-21"
 name = "gpt-image-2-2026-04-21"
 release_date = "1776399994"
+
+[features]
+attachment = true
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

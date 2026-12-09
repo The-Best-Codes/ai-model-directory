@@ -1,0 +1,6 @@
+id = "bria-3.2-vector"
+name = "Bria 3.2 Vector"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

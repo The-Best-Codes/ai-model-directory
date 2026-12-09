@@ -1,0 +1,6 @@
+id = "clarityai/crystal-video-upscaler"
+name = "Crystal Video Upscaler"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

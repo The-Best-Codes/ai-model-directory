@@ -1,0 +1,7 @@
+id = "alibaba/wan/2.6/flash/reference-to-video"
+name = "Wan 2.6 Flash Reference to Video"
+release_date = "1770400897"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

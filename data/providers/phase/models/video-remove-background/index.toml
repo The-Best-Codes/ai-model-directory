@@ -1,0 +1,6 @@
+id = "video-remove-background"
+name = "Video Remove Background"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

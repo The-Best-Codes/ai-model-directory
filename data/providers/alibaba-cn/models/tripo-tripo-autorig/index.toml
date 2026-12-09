@@ -1,0 +1,7 @@
+id = "Tripo/Tripo-AutoRig"
+last_updated = "1792553141"
+name = "Tripo-Auto Rig"
+release_date = "1792553141"
+
+[features]
+attachment = true

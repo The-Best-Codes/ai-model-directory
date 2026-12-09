@@ -1,0 +1,22 @@
+id = "seed-2.0-code"
+name = "seed-2.0-code"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = true
+
+[limit]
+context = 32000
+input = 32000
+output = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.11
+input = 0.55
+output = 3.3

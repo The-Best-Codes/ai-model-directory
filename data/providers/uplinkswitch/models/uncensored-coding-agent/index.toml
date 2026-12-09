@@ -1,0 +1,5 @@
+id = "uncensored-coding-agent"
+name = "uncensored-coding-agent"
+
+[features]
+tool_call = true

@@ -1,0 +1,5 @@
+id = "deepseek/deepseek-v4-flash-fast"
+name = "DeepSeek V4 Flash Fast"
+
+[limit]
+context = 1000000

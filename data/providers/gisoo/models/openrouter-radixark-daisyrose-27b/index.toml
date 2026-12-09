@@ -1,0 +1,22 @@
+id = "openrouter/radixark/daisyrose-27b"
+name = "RadixArk: DaisyRose 27B"
+release_date = "1795234212"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.057367
+input = 0.229463
+output = 2.868282

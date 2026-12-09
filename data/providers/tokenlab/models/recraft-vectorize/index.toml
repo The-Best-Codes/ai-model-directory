@@ -1,0 +1,7 @@
+id = "recraft-vectorize"
+name = "recraft-vectorize"
+release_date = "1730246400"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

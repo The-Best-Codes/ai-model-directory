@@ -1,0 +1,21 @@
+id = "tongyi-xiaomi-analysis-pro"
+name = "tongyi-xiaomi-analysis-pro"
+release_date = "1767916800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 28672
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.147058823529
+output = 0.397058823529

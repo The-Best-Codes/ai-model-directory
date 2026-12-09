@@ -1,0 +1,7 @@
+id = "kling-video-3-0-omni-pro"
+name = "kling-video-3-0-omni-pro"
+release_date = "1770249600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

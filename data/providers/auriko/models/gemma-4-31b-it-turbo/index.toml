@@ -1,0 +1,22 @@
+id = "gemma-4-31b-it-turbo"
+name = "Gemma 4 31B Instruct Turbo"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 262144
+output = 16384
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.09
+output = 0.34

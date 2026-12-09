@@ -1,0 +1,6 @@
+id = "gemma-4-31b-gembrain-x-core-uncensored"
+name = "gemma-4-31b-gembrain-x-core-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

@@ -1,0 +1,11 @@
+id = "gpt-6-sol"
+name = "GPT-6 Sol"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.037
+cache_write = 0.4625
+input = 0.37
+output = 1.85

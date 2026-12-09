@@ -1,0 +1,6 @@
+id = "zai-org/GLM-4.7-Flash"
+name = "ZAI: GLM-4.7-Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

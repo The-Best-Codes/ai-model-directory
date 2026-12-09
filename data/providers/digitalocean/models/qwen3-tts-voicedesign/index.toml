@@ -1,0 +1,8 @@
+id = "qwen3-tts-voicedesign"
+name = "Qwen3 TTS"
+open_weights = true
+release_date = "1776717589"
+
+[limit]
+context = 32768
+output = 1

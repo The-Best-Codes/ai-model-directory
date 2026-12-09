@@ -1,0 +1,6 @@
+id = "hy-image-v3.5-preview"
+name = "Hy Image 3.5 Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

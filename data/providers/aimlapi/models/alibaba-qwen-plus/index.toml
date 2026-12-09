@@ -1,0 +1,11 @@
+id = "alibaba/qwen-plus"
+name = "Qwen Plus"
+release_date = "1757376000"
+
+[limit]
+context = 131000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

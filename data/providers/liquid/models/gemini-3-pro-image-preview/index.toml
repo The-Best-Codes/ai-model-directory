@@ -1,0 +1,22 @@
+id = "gemini-3-pro-image-preview"
+name = "gemini-3-pro-image-preview"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 65536
+input = 65536
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2003972
+input = 2.003972
+output = 12.023832

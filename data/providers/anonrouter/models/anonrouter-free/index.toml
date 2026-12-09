@@ -1,0 +1,16 @@
+id = "anonrouter/free"
+name = "Free Models Router"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

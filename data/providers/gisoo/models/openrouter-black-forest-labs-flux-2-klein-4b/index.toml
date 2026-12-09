@@ -1,0 +1,11 @@
+id = "openrouter/black-forest-labs/flux.2-klein-4b"
+name = "Black Forest Labs: FLUX.2 Klein 4B"
+release_date = "1791480342"
+
+[limit]
+context = 40960
+output = 36864
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

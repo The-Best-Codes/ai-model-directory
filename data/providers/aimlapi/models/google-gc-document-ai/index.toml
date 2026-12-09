@@ -1,0 +1,7 @@
+id = "google/gc-document-ai"
+name = "GC Document AI"
+release_date = "1765843200"
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]

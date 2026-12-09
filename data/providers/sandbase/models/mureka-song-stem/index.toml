@@ -1,0 +1,7 @@
+id = "mureka/song/stem"
+name = "Mureka Stem Separation"
+release_date = "1793394832"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

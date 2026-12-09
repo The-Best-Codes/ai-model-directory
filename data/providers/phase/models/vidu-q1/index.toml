@@ -1,0 +1,6 @@
+id = "vidu-q1"
+name = "Vidu Q1"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,5 @@
+id = "mimo-v2.5-pro"
+name = "mimo-v2.5-pro"
+
+[features]
+tool_call = true

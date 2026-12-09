@@ -1,0 +1,11 @@
+id = "kling/kling-v3-video-generation"
+last_updated = "1774532728"
+name = "Kling Video 3.0"
+release_date = "1774532728"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

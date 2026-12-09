@@ -1,16 +1,17 @@
 id = "qwen-flash"
-last_updated = "1754026691"
+last_updated = "1754323200"
 name = "Qwen-Flash"
-release_date = "1754026691"
+release_date = "1754323200"
 
 [features]
 attachment = false
 reasoning = true
 structured_output = true
+tool_call = true
 
 [limit]
 context = 1000000
-input = 995904
+input = 997952
 output = 32768
 
 [modalities]
@@ -18,7 +19,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.002
-cache_write = 0.028
-input = 0.022
-output = 0.216
+cache_read = 0.0022481061
+cache_write = 0.02817626312
+input = 0.022481061
+output = 0.22481061

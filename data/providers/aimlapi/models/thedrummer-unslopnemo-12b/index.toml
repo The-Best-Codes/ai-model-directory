@@ -1,0 +1,11 @@
+id = "thedrummer/unslopnemo-12b"
+name = "UnslopNemo 12B"
+release_date = "1731024000"
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

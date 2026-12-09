@@ -1,0 +1,5 @@
+id = "nvidia/nemotron-3.5-super-vl"
+name = "Nemotron 3.5 Super VL"
+
+[limit]
+context = 262144

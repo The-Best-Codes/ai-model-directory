@@ -1,0 +1,10 @@
+id = "Tripo/Tripo-Texture"
+last_updated = "1792552950"
+name = "Tripo-Texture"
+release_date = "1792552950"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]

@@ -1,0 +1,5 @@
+id = "gemma-4-31b-split-untied-uncensored"
+name = "gemma-4-31b-split-untied-uncensored"
+
+[features]
+tool_call = true

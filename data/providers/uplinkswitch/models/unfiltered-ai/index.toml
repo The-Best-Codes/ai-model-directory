@@ -1,0 +1,5 @@
+id = "unfiltered-ai"
+name = "unfiltered-ai"
+
+[features]
+tool_call = true

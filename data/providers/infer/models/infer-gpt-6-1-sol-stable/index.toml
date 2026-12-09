@@ -1,0 +1,17 @@
+id = "infer/gpt-6.1-sol:stable"
+name = "gpt-6.1-sol (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+cache_write = 1.11
+input = 0.89
+output = 3.33

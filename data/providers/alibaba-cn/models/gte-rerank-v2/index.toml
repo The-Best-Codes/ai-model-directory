@@ -1,0 +1,15 @@
+id = "gte-rerank-v2"
+last_updated = "1742459520"
+name = "GTE-ReRank-V2"
+release_date = "1742459520"
+
+[features]
+attachment = false
+
+[limit]
+context = 30000
+input = 30000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

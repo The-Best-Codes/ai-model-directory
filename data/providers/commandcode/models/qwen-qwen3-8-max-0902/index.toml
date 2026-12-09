@@ -1,0 +1,5 @@
+id = "Qwen/Qwen3.8-Max-0902"
+name = "Qwen 3.8 Max 0902"
+
+[limit]
+context = 1000000

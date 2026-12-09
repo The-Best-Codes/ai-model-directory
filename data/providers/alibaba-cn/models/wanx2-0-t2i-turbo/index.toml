@@ -1,0 +1,11 @@
+id = "wanx2.0-t2i-turbo"
+last_updated = "1737343768"
+name = "Wan2.0-T2I-Turbo"
+release_date = "1737343768"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

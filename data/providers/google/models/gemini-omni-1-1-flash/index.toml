@@ -12,5 +12,4 @@ output = 65536
 
 [pricing]
 input = 1.5
-input_audio = 1.5
 output = 9

@@ -1,0 +1,6 @@
+id = "bytedance/seedream/5.5"
+name = "Seedream 5.5 Text to Image"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

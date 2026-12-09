@@ -1,0 +1,11 @@
+id = "alibaba/qwen4-35b-a3b-tee"
+name = "Qwen4 35B A3B (TEE)"
+release_date = "1796342400"
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

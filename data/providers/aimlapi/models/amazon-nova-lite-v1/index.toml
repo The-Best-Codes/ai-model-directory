@@ -1,0 +1,11 @@
+id = "amazon/nova-lite-v1"
+name = "Nova Lite 1.0"
+release_date = "1733356800"
+
+[limit]
+context = 300000
+output = 5120
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

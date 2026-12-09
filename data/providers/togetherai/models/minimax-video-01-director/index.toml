@@ -1,3 +1,6 @@
 id = "minimax/video-01-director"
 name = "MiniMax 01 Director"
 release_date = "1759884960"
+
+[modalities]
+output = [ "video" ]

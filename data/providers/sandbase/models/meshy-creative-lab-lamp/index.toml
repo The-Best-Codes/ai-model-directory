@@ -1,0 +1,6 @@
+id = "meshy/creative-lab/lamp"
+name = "Meshy Creative Lab Lamp"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

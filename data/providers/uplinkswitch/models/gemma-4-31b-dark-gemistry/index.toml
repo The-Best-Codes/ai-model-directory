@@ -1,0 +1,5 @@
+id = "gemma-4-31b-dark-gemistry"
+name = "gemma-4-31b-dark-gemistry"
+
+[features]
+tool_call = true

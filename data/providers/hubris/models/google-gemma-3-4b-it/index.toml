@@ -1,0 +1,23 @@
+id = "google/gemma-3-4b-it"
+name = "Google: Gemma 3 4B"
+release_date = "1796781061"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0306296582605
+input = 0.061380862784
+output = 0.0768172381772

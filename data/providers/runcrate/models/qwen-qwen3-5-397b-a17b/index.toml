@@ -1,0 +1,24 @@
+id = "Qwen/Qwen3.5-397B-A17B"
+name = "Qwen3.5 397B A17B"
+release_date = "1778591192"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 81920
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.231
+cache_write = 0.4725
+input = 0.4725
+output = 3.15

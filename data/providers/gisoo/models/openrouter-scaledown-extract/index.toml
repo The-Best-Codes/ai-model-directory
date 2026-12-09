@@ -1,0 +1,21 @@
+id = "openrouter/scaledown/extract"
+name = "ScaleDown: Extract"
+release_date = "1791951014"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 900000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.06119
+output = 0

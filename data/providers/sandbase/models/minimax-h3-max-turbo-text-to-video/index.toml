@@ -1,0 +1,7 @@
+id = "minimax/h3-max-turbo/text-to-video"
+name = "MiniMax H3 Max Turbo Text to Video"
+release_date = "1788371719"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

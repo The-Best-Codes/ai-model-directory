@@ -1,0 +1,6 @@
+id = "zai-org/GLM-4.5-Air-FP8"
+name = "GLM-4.5-Air-FP8"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

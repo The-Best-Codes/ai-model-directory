@@ -1,0 +1,11 @@
+id = "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored"
+name = "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored"
+
+[limit]
+context = 1048576
+output = 393216
+
+[pricing]
+cache_read = 0.01
+input = 0.3
+output = 1

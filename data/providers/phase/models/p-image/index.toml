@@ -1,0 +1,6 @@
+id = "p-image"
+name = "P Image"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

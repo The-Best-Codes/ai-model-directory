@@ -1,0 +1,5 @@
+id = "gemini-4-neon"
+name = "gemini-4-neon"
+
+[features]
+tool_call = true

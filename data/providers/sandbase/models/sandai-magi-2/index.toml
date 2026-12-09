@@ -1,0 +1,7 @@
+id = "sandai/magi-2"
+name = "MAGI-2"
+release_date = "1795564800"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

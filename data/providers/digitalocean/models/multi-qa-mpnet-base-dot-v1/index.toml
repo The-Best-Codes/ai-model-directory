@@ -1,0 +1,10 @@
+id = "multi-qa-mpnet-base-dot-v1"
+name = "Multi QA MPNet Base Dot v1"
+open_weights = true
+release_date = "1727124486"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.009

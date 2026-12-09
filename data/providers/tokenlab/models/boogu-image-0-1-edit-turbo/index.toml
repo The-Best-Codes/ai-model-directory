@@ -1,0 +1,7 @@
+id = "boogu-image-0-1-edit-turbo"
+name = "boogu-image-0-1-edit-turbo"
+release_date = "1782777600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

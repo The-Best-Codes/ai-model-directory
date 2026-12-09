@@ -1,0 +1,5 @@
+id = "google/gemini-4-neon"
+name = "Gemini 4 Neon"
+
+[limit]
+context = 1000000

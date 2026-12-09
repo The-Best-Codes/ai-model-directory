@@ -1,0 +1,7 @@
+id = "qwen3.8-2.4t-a95b-uncensored"
+name = "qwen3.8-2.4t-a95b-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

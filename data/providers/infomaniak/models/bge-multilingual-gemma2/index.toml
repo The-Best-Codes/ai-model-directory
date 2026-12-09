@@ -1,0 +1,8 @@
+id = "bge_multilingual_gemma2"
+name = "Bge Multilingual Gemma2"
+
+[limit]
+context = 8000
+
+[pricing]
+input = 0.07609368325

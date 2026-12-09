@@ -1,0 +1,23 @@
+id = "vanchin/deepseek-r1"
+last_updated = "1775552191"
+name = "Vanchin/DeepSeek-R1"
+release_date = "1775552191"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 131072
+input = 98304
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.239797984
+input = 0.59949496
+output = 2.39797984

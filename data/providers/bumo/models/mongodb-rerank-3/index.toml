@@ -1,0 +1,9 @@
+id = "mongodb/rerank-3"
+name = "mongodb/rerank-3"
+release_date = "1796783550"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.053

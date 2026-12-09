@@ -1,0 +1,20 @@
+id = "qwen3.5-ocr"
+last_updated = "1781596816"
+name = "Qwen3.5-OCR"
+release_date = "1781596816"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+input = 49152
+output = 16384
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07493687
+output = 0.29974748

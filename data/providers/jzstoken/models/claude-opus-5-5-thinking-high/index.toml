@@ -1,0 +1,15 @@
+id = "claude-opus-5.5-thinking-high"
+name = "claude-opus-5.5-thinking-high"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1168
+cache_write = 1.4596
+input = 1.1677
+output = 5.8383

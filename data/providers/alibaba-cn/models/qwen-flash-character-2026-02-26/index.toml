@@ -1,0 +1,21 @@
+id = "qwen-flash-character-2026-02-26"
+last_updated = "1772267382"
+name = "Qwen-Flash-Character-2026-02-26"
+release_date = "1772267382"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+input = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00539545464
+input = 0.0269772732
+output = 0.22481061

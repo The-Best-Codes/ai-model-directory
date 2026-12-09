@@ -1,0 +1,8 @@
+id = "gemini-3.5-thinking"
+name = "gemini 3.5"
+
+[pricing]
+cache_read = 0.0472102281
+cache_write = 0.59012785125
+input = 0.472102281
+output = 2.832613686

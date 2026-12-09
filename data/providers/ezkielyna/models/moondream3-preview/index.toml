@@ -1,0 +1,7 @@
+id = "moondream3-preview"
+name = "moondream3-preview"
+
+[pricing]
+cache_read = 0.0704115057731
+input = 0.469410038487
+output = 3.91173467372

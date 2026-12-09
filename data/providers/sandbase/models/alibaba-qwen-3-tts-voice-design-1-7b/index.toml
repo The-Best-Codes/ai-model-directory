@@ -1,0 +1,7 @@
+id = "alibaba/qwen-3-tts/voice-design/1.7b"
+name = "Qwen 3 TTS - Voice Design [1.7B]"
+release_date = "1769444915"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

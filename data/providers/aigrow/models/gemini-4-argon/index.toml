@@ -1,0 +1,9 @@
+id = "gemini-4-argon"
+name = "Gemini 4 Argon"
+
+[limit]
+context = 1048576
+
+[pricing]
+input = 1
+output = 5

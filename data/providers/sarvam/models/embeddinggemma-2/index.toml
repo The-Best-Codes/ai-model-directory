@@ -1,0 +1,5 @@
+id = "embeddinggemma-2"
+name = "EmbeddingGemma 2"
+
+[limit]
+context = 8192

@@ -1,0 +1,7 @@
+id = "kling-video/v1/standard/ai-avatar"
+name = "Kling Avatar Standard"
+release_date = "1763942400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

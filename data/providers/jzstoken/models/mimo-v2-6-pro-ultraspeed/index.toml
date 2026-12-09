@@ -1,0 +1,15 @@
+id = "mimo-v2.6-pro-ultraspeed"
+name = "mimo-v2.6-pro-ultraspeed"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0778
+cache_write = 0.7784
+input = 0.7784
+output = 3.8922

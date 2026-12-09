@@ -1,0 +1,11 @@
+id = "gemini-4-hydrogen-free"
+name = "Gemini 4 Hydrogen福利版"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.000075
+input = 0.0015
+output = 0.0075

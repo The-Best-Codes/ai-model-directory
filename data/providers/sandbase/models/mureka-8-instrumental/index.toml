@@ -1,0 +1,7 @@
+id = "mureka/8/instrumental"
+name = "Mureka 8 Instrumental"
+release_date = "1793394888"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

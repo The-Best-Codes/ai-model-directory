@@ -1,0 +1,6 @@
+id = "gemma-4-12b-it"
+name = "gemma-4-12b-it"
+
+[features]
+structured_output = true
+tool_call = true

@@ -1,0 +1,6 @@
+id = "mureka/describe"
+name = "Mureka Describe"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,22 @@
+id = "openrouter/qwen/qwen3-coder-flash"
+name = "Qwen: Qwen3 Coder Flash"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.059661
+input = 0.298302
+output = 1.491507

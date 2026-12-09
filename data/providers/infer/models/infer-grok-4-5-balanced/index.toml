@@ -1,0 +1,16 @@
+id = "infer/grok-4.5:balanced"
+name = "grok-4.5 (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.14
+input = 0.56
+output = 1.68

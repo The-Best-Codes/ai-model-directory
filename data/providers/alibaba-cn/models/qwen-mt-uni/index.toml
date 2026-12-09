@@ -1,0 +1,16 @@
+id = "qwen-mt-uni"
+last_updated = "1789870407"
+name = "Qwen-MT-Uni"
+release_date = "1789870407"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+input = 800000
+output = 800000
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "audio", "image", "text" ]

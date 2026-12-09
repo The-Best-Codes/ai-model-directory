@@ -1,0 +1,11 @@
+id = "emo"
+last_updated = "1715347950"
+name = "悦动人像EMO-deployment"
+release_date = "1715347950"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

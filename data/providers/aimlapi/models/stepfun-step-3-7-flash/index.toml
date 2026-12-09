@@ -1,0 +1,11 @@
+id = "stepfun/step-3.7-flash"
+name = "Step 3.7 Flash"
+release_date = "1780272000"
+
+[limit]
+context = 256000
+output = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

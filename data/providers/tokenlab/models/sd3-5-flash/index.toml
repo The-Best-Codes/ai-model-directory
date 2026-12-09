@@ -1,0 +1,7 @@
+id = "sd3.5-flash"
+name = "sd3.5-flash"
+release_date = "1758844800"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

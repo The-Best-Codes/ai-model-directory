@@ -1,0 +1,9 @@
+id = "openai/text-embedding-ada-002"
+name = "Text Embedding Ada 002"
+release_date = "1765497600"
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]

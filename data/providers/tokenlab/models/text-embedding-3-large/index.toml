@@ -1,0 +1,13 @@
+id = "text-embedding-3-large"
+name = "text-embedding-3-large"
+release_date = "1706140800"
+
+[limit]
+context = 8191
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.091
+output = 0

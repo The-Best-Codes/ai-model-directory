@@ -3,6 +3,7 @@ name = "auto/mistralai/mistral-small-24b-instruct-2501"
 
 [features]
 attachment = true
+tool_call = false
 
 [limit]
 context = 32768

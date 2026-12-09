@@ -1,0 +1,5 @@
+id = "unrestricted-ai"
+name = "unrestricted-ai"
+
+[features]
+tool_call = true

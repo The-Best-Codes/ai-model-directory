@@ -1,0 +1,11 @@
+id = "openrouter/qwen/qwen-image-2.1-turbo"
+name = "Qwen: Qwen Image 2.1 Turbo"
+release_date = "1792210209"
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

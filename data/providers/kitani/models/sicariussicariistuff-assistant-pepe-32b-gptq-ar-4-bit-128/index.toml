@@ -1,0 +1,19 @@
+id = "sicariussicariistuff/assistant_pepe_32b_gptq_ar_4-bit-128"
+name = "Assistant Pepe 32B"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 40960
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0.45

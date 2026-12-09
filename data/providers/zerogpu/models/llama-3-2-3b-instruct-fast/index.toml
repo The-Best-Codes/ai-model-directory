@@ -1,0 +1,23 @@
+id = "llama-3.2-3b-instruct-fast"
+name = "llama-3.2-3b-instruct-fast"
+release_date = "1791401718"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.025
+input = 0.05
+output = 0.3

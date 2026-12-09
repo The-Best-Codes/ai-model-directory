@@ -1,0 +1,5 @@
+id = "moonshotai/Kimi-K2.6"
+name = "Kimi K2.6"
+
+[limit]
+context = 256000

@@ -1,0 +1,7 @@
+id = "mureka/lyrics-video"
+name = "Mureka Lyrics Video"
+release_date = "1791365981"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "video" ]

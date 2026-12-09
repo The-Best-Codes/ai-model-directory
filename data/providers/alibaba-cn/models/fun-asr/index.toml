@@ -1,0 +1,11 @@
+id = "fun-asr"
+last_updated = "1763654400"
+name = "Fun-ASR"
+release_date = "1763654400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

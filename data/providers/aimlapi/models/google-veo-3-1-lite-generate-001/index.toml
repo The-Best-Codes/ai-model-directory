@@ -1,0 +1,7 @@
+id = "google/veo-3.1-lite-generate-001"
+name = "Veo 3.1 Lite Generate Preview"
+release_date = "1775433600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

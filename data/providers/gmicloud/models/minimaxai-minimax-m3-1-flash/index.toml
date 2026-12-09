@@ -1,0 +1,11 @@
+id = "MiniMaxAI/MiniMax-M3.1-Flash"
+name = "MiniMaxAI/MiniMax-M3.1-Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015
+input = 0.15
+output = 0.6

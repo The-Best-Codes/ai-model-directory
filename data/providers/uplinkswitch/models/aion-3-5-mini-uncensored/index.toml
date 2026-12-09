@@ -1,0 +1,6 @@
+id = "aion-3.5-mini-uncensored"
+name = "aion-3.5-mini-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

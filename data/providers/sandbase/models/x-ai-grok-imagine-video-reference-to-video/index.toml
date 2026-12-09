@@ -1,0 +1,7 @@
+id = "x-ai/grok-imagine-video/reference-to-video"
+name = "Grok Imagine Video Reference to Video"
+release_date = "1774374941"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

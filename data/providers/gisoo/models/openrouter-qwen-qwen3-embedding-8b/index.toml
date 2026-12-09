@@ -1,0 +1,13 @@
+id = "openrouter/qwen/qwen3-embedding-8b"
+name = "Qwen: Qwen3 Embedding 8B"
+release_date = "1791480343"
+
+[limit]
+context = 40960
+output = 29491
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.015298

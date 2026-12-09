@@ -1,0 +1,7 @@
+id = "mureka/files/upload"
+name = "Mureka File Upload"
+release_date = "1793394193"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

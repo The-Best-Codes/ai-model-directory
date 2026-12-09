@@ -1,0 +1,7 @@
+id = "ltx-2-5-fast"
+name = "ltx-2-5-fast"
+release_date = "1786406400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

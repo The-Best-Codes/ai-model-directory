@@ -1,0 +1,22 @@
+id = "doubao-seed-character"
+name = "doubao-seed-character"
+release_date = "1796083917"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 98304
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02352941
+input = 0.11764706
+output = 0.29411765

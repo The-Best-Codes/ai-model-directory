@@ -1,0 +1,7 @@
+id = "bfl/flux-3.1/text-to-image"
+name = "Flux 3.1 Text to Image"
+release_date = "1796321472"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

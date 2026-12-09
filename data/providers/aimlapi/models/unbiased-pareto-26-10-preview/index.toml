@@ -1,0 +1,11 @@
+id = "unbiased/pareto-26.10-preview"
+name = "Pareto 26.10 Preview"
+release_date = "1790812800"
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

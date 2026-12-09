@@ -1,0 +1,6 @@
+id = "meshy/creative-lab/fidget-collapsible"
+name = "Meshy Creative Lab Collapsible Fidget"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

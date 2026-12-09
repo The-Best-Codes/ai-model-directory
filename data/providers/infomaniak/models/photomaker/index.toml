@@ -1,0 +1,6 @@
+id = "photomaker"
+name = "Photomaker V2"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

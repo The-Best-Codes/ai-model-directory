@@ -1,0 +1,7 @@
+id = "minimax/minimax-speech-02-hd"
+name = "MiniMax Speech-02 HD"
+release_date = "1776384000"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

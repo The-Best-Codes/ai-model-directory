@@ -1,0 +1,11 @@
+id = "wan-2.2"
+name = "Wan 2.2"
+open_weights = true
+release_date = "1796767691"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

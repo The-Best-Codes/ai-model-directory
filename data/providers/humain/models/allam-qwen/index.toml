@@ -1,0 +1,13 @@
+id = "allam-qwen"
+name = "allam-qwen"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+output = [ "text" ]

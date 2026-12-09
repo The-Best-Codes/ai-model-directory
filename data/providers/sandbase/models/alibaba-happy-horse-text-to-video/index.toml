@@ -1,0 +1,7 @@
+id = "alibaba/happy-horse/text-to-video"
+name = "Happy Horse Text to Video"
+release_date = "1777285880"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

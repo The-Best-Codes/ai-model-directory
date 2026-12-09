@@ -1,0 +1,11 @@
+id = "openrouter/black-forest-labs/flux.2-flex"
+name = "Black Forest Labs: FLUX.2 Flex"
+release_date = "1791480343"
+
+[limit]
+context = 67344
+output = 60609
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

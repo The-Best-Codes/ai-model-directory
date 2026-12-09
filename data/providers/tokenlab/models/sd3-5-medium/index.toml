@@ -1,0 +1,7 @@
+id = "sd3.5-medium"
+name = "sd3.5-medium"
+release_date = "1730160000"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

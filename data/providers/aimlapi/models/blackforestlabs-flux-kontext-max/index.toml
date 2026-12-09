@@ -1,0 +1,7 @@
+id = "blackforestlabs/flux-kontext-max"
+name = "FLUX.1 Kontext Max"
+release_date = "1781222400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

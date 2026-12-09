@@ -1,7 +1,7 @@
 id = "happyoyster-1.0-adventure"
-last_updated = "1789110342"
+last_updated = "1789110520"
 name = "HappyOyster-1.0-Adventure"
-release_date = "1789110342"
+release_date = "1789110520"
 
 [features]
 attachment = true

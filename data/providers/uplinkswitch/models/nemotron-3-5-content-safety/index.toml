@@ -1,0 +1,5 @@
+id = "nemotron-3.5-content-safety"
+name = "nemotron-3.5-content-safety"
+
+[features]
+reasoning = true

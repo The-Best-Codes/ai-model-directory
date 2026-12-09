@@ -1,0 +1,5 @@
+id = "gpt-6.2-astra"
+name = "GPT-6.2 Astra"
+
+[limit]
+context = 1050000

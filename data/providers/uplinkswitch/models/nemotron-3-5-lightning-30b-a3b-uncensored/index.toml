@@ -1,0 +1,5 @@
+id = "nemotron-3.5-lightning-30b-a3b-uncensored"
+name = "nemotron-3.5-lightning-30b-a3b-uncensored"
+
+[features]
+tool_call = true

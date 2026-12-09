@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/smart-uv"
+name = "Tripo Smart UV"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

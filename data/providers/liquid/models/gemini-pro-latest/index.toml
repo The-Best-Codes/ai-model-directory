@@ -1,0 +1,22 @@
+id = "gemini-pro-latest"
+name = "gemini-pro-latest"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2000918
+input = 2.000918
+output = 12.005508

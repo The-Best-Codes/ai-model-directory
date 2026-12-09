@@ -1,0 +1,11 @@
+id = "claude-opus-4-7"
+name = "Claude Opus 4.7"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.151
+cache_write = 1.8875
+input = 1.51
+output = 7.55

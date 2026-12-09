@@ -1,0 +1,7 @@
+id = "kuaishou/kling-v2.6"
+name = "Kling 2.6"
+release_date = "1776905959"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

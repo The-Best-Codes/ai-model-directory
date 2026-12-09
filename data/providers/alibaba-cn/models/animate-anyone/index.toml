@@ -1,0 +1,11 @@
+id = "animate-anyone"
+last_updated = "1715347811"
+name = "舞动人像AnimateAnyone-deployment"
+release_date = "1715347811"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

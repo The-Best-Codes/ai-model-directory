@@ -1,0 +1,9 @@
+id = "alibaba/qwen-text-embedding-v3"
+name = "Qwen Text Embedding v3"
+release_date = "1765584000"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]

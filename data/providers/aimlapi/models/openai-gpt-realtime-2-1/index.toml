@@ -1,0 +1,6 @@
+id = "openai/gpt-realtime-2.1"
+name = "GPT Realtime 2.1"
+
+[limit]
+context = 32000
+output = 4096

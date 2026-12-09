@@ -1,0 +1,14 @@
+id = "qwen3-embedding-8b"
+name = "qwen3-embedding-8b"
+release_date = "1796783629"
+
+[limit]
+context = 32768
+input = 32768
+output = 1
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0100124

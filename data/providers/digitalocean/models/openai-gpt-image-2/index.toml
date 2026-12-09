@@ -1,0 +1,14 @@
+id = "openai-gpt-image-2"
+name = "OpenAI GPT Image 2"
+release_date = "1776952170"
+
+[limit]
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 8
+output = 30

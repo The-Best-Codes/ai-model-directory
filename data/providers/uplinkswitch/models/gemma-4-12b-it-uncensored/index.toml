@@ -1,0 +1,6 @@
+id = "gemma-4-12b-it-uncensored"
+name = "gemma-4-12b-it-uncensored"
+
+[features]
+structured_output = true
+tool_call = true

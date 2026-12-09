@@ -1,0 +1,24 @@
+id = "mimo-v2.6-pro"
+name = "Xiaomi: MiMo-V2.6-Pro"
+open_weights = true
+release_date = "1790021259"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.16043615593
+input = 0.64174462372
+output = 3.2087231186

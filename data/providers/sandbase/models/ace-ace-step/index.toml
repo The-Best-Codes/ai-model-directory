@@ -1,0 +1,7 @@
+id = "ace/ace-step"
+name = "ACE-Step"
+release_date = "1746740826"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

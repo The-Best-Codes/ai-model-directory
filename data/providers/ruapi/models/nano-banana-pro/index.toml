@@ -1,0 +1,6 @@
+id = "nano-banana-pro"
+name = "nano-banana-pro"
+
+[pricing]
+input = 2.4
+output = 14.4

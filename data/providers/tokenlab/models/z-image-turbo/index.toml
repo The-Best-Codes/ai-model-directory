@@ -1,0 +1,7 @@
+id = "z-image-turbo"
+name = "z-image-turbo"
+release_date = "1764115200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

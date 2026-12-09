@@ -1,0 +1,11 @@
+id = "pplx-embed-v1-0.6b"
+name = "Embed V1 0.6B"
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.004389

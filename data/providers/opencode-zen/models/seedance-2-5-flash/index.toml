@@ -1,0 +1,15 @@
+id = "seedance-2.5-flash"
+last_updated = "1794441600"
+name = "Seedance 2.5 Flash"
+open_weights = false
+release_date = "1794441600"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "video" ]

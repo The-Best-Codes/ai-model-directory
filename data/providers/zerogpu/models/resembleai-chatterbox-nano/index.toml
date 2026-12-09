@@ -1,0 +1,8 @@
+id = "resembleai/chatterbox-nano"
+name = "Chatterbox Nano"
+open_weights = true
+release_date = "1789139773"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

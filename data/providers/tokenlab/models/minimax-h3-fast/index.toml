@@ -1,0 +1,7 @@
+id = "minimax-h3-fast"
+name = "minimax-h3-fast"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

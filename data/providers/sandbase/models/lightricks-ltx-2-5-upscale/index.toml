@@ -1,0 +1,6 @@
+id = "lightricks/ltx-2.5/upscale"
+name = "Ltx 2.5 Upscale"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

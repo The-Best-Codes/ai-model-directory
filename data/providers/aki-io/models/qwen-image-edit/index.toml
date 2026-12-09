@@ -1,0 +1,8 @@
+id = "qwen-image-edit"
+name = "Qwen Image Edit TL5"
+open_weights = true
+release_date = "1769177053"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,15 @@
+id = "openai/whisper-tiny"
+name = "whisper-tiny"
+open_weights = true
+release_date = "1788532648"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

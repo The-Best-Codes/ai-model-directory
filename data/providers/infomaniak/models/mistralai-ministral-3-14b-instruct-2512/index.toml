@@ -1,0 +1,13 @@
+id = "mistralai/Ministral-3-14B-Instruct-2512"
+name = "mistralai/Ministral-3-14B-Instruct-2512"
+
+[limit]
+context = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.351201615
+output = 0.46826882

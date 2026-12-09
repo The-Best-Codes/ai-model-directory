@@ -1,0 +1,19 @@
+id = "qwen4-35b-a3b"
+name = "Qwen4 35b A3b"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+cache_write = 0.075
+input = 0.06
+output = 0.36

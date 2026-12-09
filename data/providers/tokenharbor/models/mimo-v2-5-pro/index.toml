@@ -1,0 +1,18 @@
+id = "mimo-v2.5-pro"
+name = "MiMo V2.5 Pro"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0036
+input = 0.435
+output = 0.87

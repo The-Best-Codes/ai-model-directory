@@ -1,0 +1,7 @@
+id = "alibaba/happywan/prime/video-edit"
+name = "HappyWan Prime Video Edit"
+release_date = "1796601600"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

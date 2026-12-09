@@ -1,0 +1,7 @@
+id = "paraformer-v2"
+name = "paraformer-v2"
+release_date = "1725580800"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,7 @@
+id = "gpt-5.6"
+name = "gpt-5.6"
+
+[pricing]
+cache_read = 0.0149381316115
+input = 0.149381316115
+output = 0.896287896691

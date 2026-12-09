@@ -1,0 +1,14 @@
+id = "gpt-oss-120b"
+name = "gpt-oss-120b"
+
+[features]
+attachment = false
+reasoning = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.162842439
+output = 0.651369756

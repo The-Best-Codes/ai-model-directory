@@ -1,0 +1,7 @@
+id = "bytedance/seed-audio/1.5/video-dubbing"
+name = "Seed Audio 1.5 Video Dubbing"
+release_date = "1795996800"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

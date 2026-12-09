@@ -1,0 +1,11 @@
+id = "qwen/qwen3.8-27b"
+name = "Qwen3.8-27B"
+
+[limit]
+context = 131072
+output = 32768
+
+[pricing]
+cache_read = 0.05
+input = 0.2
+output = 2.5

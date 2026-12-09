@@ -1,0 +1,12 @@
+id = "glm-5.3-flash"
+name = "GLM-5.3 Flash"
+release_date = "1787702400"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015523532025
+input = 0.053994894
+output = 0.188982129

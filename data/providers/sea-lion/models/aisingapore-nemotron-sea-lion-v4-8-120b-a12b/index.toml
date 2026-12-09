@@ -1,4 +1,5 @@
 id = "aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
+name = "Nemotron-SEA-LION-v4.8-120B-A12B"
 
 [limit]
 context = 262000

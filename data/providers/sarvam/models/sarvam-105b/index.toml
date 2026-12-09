@@ -1,0 +1,14 @@
+id = "sarvam-105b"
+name = "Sarvam 105B"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

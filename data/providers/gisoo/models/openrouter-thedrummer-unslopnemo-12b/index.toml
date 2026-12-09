@@ -1,0 +1,21 @@
+id = "openrouter/thedrummer/unslopnemo-12b"
+name = "TheDrummer: UnslopNemo 12B"
+release_date = "1788039866"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 1024000
+output = 819200
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.6119
+output = 0.6119

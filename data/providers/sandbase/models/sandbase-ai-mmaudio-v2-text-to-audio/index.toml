@@ -1,0 +1,7 @@
+id = "sandbase-ai/mmaudio-v2/text-to-audio"
+name = "MMAudio V2 Text to Audio"
+release_date = "1734652800"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

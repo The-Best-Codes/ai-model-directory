@@ -1,0 +1,13 @@
+id = "mistralai/Mistral-Small-4-119B-2603"
+name = "mistralai/Mistral-Small-4-119B-2603"
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.23413441
+output = 0.8780040375

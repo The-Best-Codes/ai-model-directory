@@ -1,0 +1,7 @@
+id = "sandbase-ai/kokoro-tts/hindi"
+name = "Kokoro TTS Hindi"
+release_date = "1739491200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

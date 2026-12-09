@@ -1,0 +1,21 @@
+id = "hunyuan-3"
+name = "Hunyuan 3"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+input = 262144
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.035
+input = 0.14
+output = 0.58

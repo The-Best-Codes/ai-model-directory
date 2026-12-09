@@ -1,0 +1,6 @@
+id = "realtime-tts-2"
+name = "Realtime Tts 2"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

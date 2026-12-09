@@ -1,0 +1,6 @@
+id = "juggernaut-pro-flux"
+name = "Juggernaut Pro Flux by RunDiffusion 1.0.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

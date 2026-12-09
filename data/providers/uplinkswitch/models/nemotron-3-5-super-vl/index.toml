@@ -1,0 +1,5 @@
+id = "nemotron-3.5-super-vl"
+name = "nemotron-3.5-super-vl"
+
+[features]
+tool_call = true

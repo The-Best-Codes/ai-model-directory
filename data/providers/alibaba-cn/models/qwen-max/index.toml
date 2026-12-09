@@ -1,0 +1,23 @@
+id = "qwen-max"
+last_updated = "1728970760"
+name = "Qwen-Max"
+release_date = "1728970760"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+input = 30720
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0719393952
+input = 0.359696976
+output = 1.438787904

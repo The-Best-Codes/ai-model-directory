@@ -1,0 +1,12 @@
+id = "Qwen/Qwen3.5-35B-A3B-FP8-dottxt"
+name = "Qwen3.5 35B A3B dottxt"
+
+[features]
+attachment = true
+reasoning = true
+
+[pricing]
+cache_read = 0.19999
+cache_write = 0.4375
+input = 0.35
+output = 1.2

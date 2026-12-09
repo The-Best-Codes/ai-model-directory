@@ -1,0 +1,19 @@
+id = "minimax/minimax-m3.1-flash"
+name = "MiniMax M3.1 Flash"
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+output = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.029950895
+cache_write = 0.287528592
+input = 0.287528592
+output = 1.13813401

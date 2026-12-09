@@ -1,0 +1,10 @@
+id = "e5-large-v2"
+name = "E5 Large V2"
+open_weights = true
+release_date = "1774281191"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

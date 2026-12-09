@@ -1,5 +1,6 @@
 id = "mistral-ocr-3"
-name = "Mistral OCR 3.0"
+name = "OCR 3"
+release_date = "1766016000"
 
 [features]
 attachment = true

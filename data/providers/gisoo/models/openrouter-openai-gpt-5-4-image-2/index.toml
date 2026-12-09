@@ -1,0 +1,22 @@
+id = "openrouter/openai/gpt-5.4-image-2"
+name = "OpenAI: GPT-5.4 Image 2"
+release_date = "1788039864"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 272000
+output = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 3.0595
+input = 12.238
+output = 22.94625

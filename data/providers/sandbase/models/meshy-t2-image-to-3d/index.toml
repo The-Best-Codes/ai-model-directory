@@ -1,0 +1,7 @@
+id = "meshy/t2/image-to-3d"
+name = "Meshy T2 Image to 3D"
+release_date = "1794000032"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

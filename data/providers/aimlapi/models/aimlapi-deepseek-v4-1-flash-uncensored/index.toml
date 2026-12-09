@@ -1,0 +1,11 @@
+id = "aimlapi/deepseek-v4.1-flash-uncensored"
+name = "DeepSeek V4.1 Flash Uncensored"
+release_date = "1796083200"
+
+[limit]
+context = 1048576
+output = 384000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

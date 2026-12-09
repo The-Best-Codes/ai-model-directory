@@ -1,0 +1,7 @@
+id = "openrouter/heygen/heygen-video-1"
+name = "HeyGen: HeyGen Video"
+release_date = "1791480341"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

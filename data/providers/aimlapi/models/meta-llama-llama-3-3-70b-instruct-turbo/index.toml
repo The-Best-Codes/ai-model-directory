@@ -1,0 +1,11 @@
+id = "meta-llama/Llama-3.3-70B-Instruct-Turbo"
+name = "Llama 3.3 70B Instruct Turbo"
+release_date = "1759190400"
+
+[limit]
+context = 128000
+output = 127000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

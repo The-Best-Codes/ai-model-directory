@@ -1,0 +1,7 @@
+id = "bfl/flux-2/flex/edit"
+name = "Flux 2 Flex Edit"
+release_date = "1764038160"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

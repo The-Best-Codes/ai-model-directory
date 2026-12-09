@@ -1,0 +1,7 @@
+id = "openrouter/bytedance-seed/seedream-5-0-lite"
+name = "ByteDance Seed: Seedream 5.0 Lite"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "google/veo3.1/fast/reference-to-video"
+name = "Veo 3.1 Fast Reference to Video"
+release_date = "1778513825"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

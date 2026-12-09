@@ -1,0 +1,7 @@
+id = "bytedance/seedance/2.5/flash/image-to-video"
+name = "Seedance 2.5 Flash Image to Video"
+release_date = "1794787200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

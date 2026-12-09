@@ -1,0 +1,20 @@
+id = "reka-flash-3"
+name = "Reka Flash 3"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1098
+output = 0.2195

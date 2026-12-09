@@ -1,0 +1,7 @@
+id = "meta/sam-3/image"
+name = "SAM 3 Image"
+release_date = "1763667911"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-upscale"
+last_updated = "1784009977"
+name = "pixverse/pixverse-upscale"
+release_date = "1784009977"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

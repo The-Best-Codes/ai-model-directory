@@ -1,0 +1,7 @@
+id = "x-ai/grok-imagine-video/1.5/text-to-video"
+name = "Grok Imagine Video 1.5 Text to Video"
+release_date = "1785547866"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

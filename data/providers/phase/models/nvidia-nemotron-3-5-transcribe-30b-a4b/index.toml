@@ -1,0 +1,6 @@
+id = "nvidia-nemotron-3.5-transcribe-30b-a4b"
+name = "NVIDIA Nemotron 3.5 Transcribe 30B A4B"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

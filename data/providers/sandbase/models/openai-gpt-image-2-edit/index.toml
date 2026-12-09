@@ -1,0 +1,7 @@
+id = "openai/gpt-image-2/edit"
+name = "GPT Image 2 Edit"
+release_date = "1776798907"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

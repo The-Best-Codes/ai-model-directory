@@ -1,0 +1,6 @@
+id = "doubao-seed-character"
+name = "doubao-seed-character"
+
+[features]
+reasoning = true
+tool_call = true

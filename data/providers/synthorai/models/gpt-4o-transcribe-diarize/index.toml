@@ -1,0 +1,5 @@
+id = "gpt-4o-transcribe-diarize"
+name = "GPT-4o Transcribe Diarize"
+
+[limit]
+input = 16000

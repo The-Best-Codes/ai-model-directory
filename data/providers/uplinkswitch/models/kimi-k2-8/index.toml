@@ -1,0 +1,5 @@
+id = "kimi-k2.8"
+name = "kimi-k2.8"
+
+[features]
+tool_call = true

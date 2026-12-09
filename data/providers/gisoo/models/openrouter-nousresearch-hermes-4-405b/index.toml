@@ -1,0 +1,22 @@
+id = "openrouter/nousresearch/hermes-4-405b"
+name = "Nous: Hermes 4 405B"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.30595
+input = 1.52975
+output = 4.58925

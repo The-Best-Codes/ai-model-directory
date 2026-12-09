@@ -1,0 +1,7 @@
+id = "bfl/flux-3/image-to-video"
+name = "Flux 3 Image to Video"
+release_date = "1785864889"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

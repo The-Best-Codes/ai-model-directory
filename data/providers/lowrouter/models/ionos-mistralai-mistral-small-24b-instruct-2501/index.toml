@@ -3,6 +3,7 @@ name = "ionos/mistralai/mistral-small-24b-instruct-2501"
 
 [features]
 attachment = true
+tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

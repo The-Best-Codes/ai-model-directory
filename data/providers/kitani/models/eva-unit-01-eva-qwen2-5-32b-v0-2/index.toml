@@ -1,0 +1,19 @@
+id = "EVA-UNIT-01/EVA-Qwen2.5-32B-v0.2"
+name = "EVA-Qwen2.5-32B-v0.2"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.779
+output = 0.779

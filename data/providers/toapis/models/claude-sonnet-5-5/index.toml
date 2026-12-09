@@ -1,0 +1,25 @@
+id = "claude-sonnet-5-5"
+name = "Claude Sonnet 5.5"
+open_weights = false
+release_date = "1790618686"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0629469708
+cache_write = 0.786837135
+input = 0.629469708
+output = 3.14734854

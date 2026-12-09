@@ -1,0 +1,23 @@
+id = "z-ai/glm-5.1:tee"
+name = "Z.ai: GLM 5.1 (TEE)"
+release_date = "1796781061"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 202752
+output = 65535
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.130419140133
+input = 1.30431294759
+output = 4.21960006418

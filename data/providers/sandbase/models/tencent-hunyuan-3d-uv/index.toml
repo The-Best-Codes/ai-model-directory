@@ -1,0 +1,6 @@
+id = "tencent/hunyuan-3d/uv"
+name = "Hunyuan 3D UV"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

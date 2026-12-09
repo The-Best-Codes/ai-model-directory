@@ -1,0 +1,7 @@
+id = "grok-stt"
+name = "grok-stt"
+release_date = "1776384000"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

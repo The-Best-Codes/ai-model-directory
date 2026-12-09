@@ -1,0 +1,13 @@
+id = "openrouter/google/gemini-embedding-2-preview"
+name = "Google: Gemini Embedding 2 Preview"
+release_date = "1791480342"
+
+[limit]
+context = 8192
+output = 7372
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.30595

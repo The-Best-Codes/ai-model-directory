@@ -1,0 +1,7 @@
+id = "google/veo-3.0-audio"
+name = "Veo 3.0 Audio"
+release_date = "1776015681"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

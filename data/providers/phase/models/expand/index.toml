@@ -1,0 +1,6 @@
+id = "expand"
+name = "Expand"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

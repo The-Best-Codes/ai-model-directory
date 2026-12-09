@@ -1,5 +1,5 @@
 id = "claude-opus-5.5-max-no-inject"
-name = "Claude Opus 5.5 Max No Inject"
+name = "Claude Opus 5.5 Max Reverse (No Prompt Injection)"
 
 [features]
 attachment = true

@@ -1,0 +1,13 @@
+id = "multimodal-embedding-v1"
+last_updated = "1734954931"
+name = "Multimodal-Embedding-V1"
+release_date = "1734954931"
+
+[features]
+attachment = true
+
+[limit]
+input = 512
+
+[modalities]
+input = [ "image", "text", "video" ]

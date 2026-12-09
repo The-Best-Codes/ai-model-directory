@@ -1,0 +1,11 @@
+id = "aion-labs/aion-3.5"
+name = "Aion-3.5"
+release_date = "1790121600"
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

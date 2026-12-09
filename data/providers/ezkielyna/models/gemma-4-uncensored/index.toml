@@ -1,0 +1,7 @@
+id = "gemma-4-uncensored"
+name = "gemma-4-uncensored"
+
+[pricing]
+cache_read = 0.0381905482254
+input = 0.254264635322
+output = 0.782346856423

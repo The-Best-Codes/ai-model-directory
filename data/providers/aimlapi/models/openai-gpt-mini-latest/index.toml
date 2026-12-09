@@ -1,0 +1,11 @@
+id = "openai/gpt-mini-latest"
+name = "GPT Mini Latest"
+release_date = "1777248000"
+
+[limit]
+context = 400000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

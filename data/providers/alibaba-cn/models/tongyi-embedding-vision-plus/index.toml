@@ -1,0 +1,10 @@
+id = "tongyi-embedding-vision-plus"
+last_updated = "1758618571"
+name = "Embedding-Vision-Plus"
+release_date = "1758618571"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]

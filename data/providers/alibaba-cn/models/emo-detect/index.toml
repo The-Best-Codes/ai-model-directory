@@ -1,0 +1,10 @@
+id = "emo-detect"
+last_updated = "1715347988"
+name = "悦动人像EMO-detect-deployment"
+release_date = "1715347988"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]

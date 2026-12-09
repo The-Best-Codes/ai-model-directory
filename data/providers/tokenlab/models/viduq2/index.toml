@@ -1,0 +1,7 @@
+id = "viduq2"
+name = "viduq2"
+release_date = "1758672000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

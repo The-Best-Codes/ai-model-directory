@@ -1,0 +1,6 @@
+id = "Qwen/Qwen3.5-27B"
+name = "Qwen3.5 27B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

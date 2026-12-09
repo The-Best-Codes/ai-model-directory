@@ -1,0 +1,11 @@
+id = "claude-sonnet-4-6"
+name = "Claude Sonnet 4.6"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.0873
+cache_write = 1.09125
+input = 0.873
+output = 4.365

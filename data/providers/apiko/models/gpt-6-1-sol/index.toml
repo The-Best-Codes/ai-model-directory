@@ -1,0 +1,12 @@
+id = "gpt-6.1-sol"
+name = "GPT-6.1 Sol"
+release_date = "1790640000"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.2
+output = 1

@@ -1,0 +1,11 @@
+id = "aimlapi/qwen4-35b-a3b-uncensored"
+name = "Qwen4 35B A3B Uncensored"
+release_date = "1796342400"
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

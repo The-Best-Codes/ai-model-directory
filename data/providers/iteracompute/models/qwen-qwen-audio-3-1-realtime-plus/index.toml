@@ -1,0 +1,12 @@
+id = "qwen/qwen-audio-3.1-realtime-plus"
+name = "qwen/qwen-audio-3.1-realtime-plus"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

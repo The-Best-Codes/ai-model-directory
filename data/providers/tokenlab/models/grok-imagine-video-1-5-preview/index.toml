@@ -1,0 +1,7 @@
+id = "grok-imagine-video-1.5-preview"
+name = "grok-imagine-video-1.5-preview"
+release_date = "1780444800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

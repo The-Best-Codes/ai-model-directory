@@ -1,0 +1,7 @@
+id = "gemini-3.8-flash-tts"
+name = "Gemini 3.8 Flash TTS"
+release_date = "1790799871"
+
+[pricing]
+input = 0.7
+output = 12.6

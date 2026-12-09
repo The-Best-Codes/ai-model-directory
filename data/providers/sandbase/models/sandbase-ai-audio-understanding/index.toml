@@ -1,0 +1,7 @@
+id = "sandbase-ai/audio-understanding"
+name = "Audio Understanding"
+release_date = "1761324837"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

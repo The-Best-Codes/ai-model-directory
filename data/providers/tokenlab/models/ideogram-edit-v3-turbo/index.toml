@@ -1,0 +1,7 @@
+id = "ideogram-edit-v3-turbo"
+name = "ideogram-edit-v3-turbo"
+release_date = "1746057600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

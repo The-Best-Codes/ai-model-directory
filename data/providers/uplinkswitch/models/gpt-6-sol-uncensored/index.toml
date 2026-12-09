@@ -1,0 +1,7 @@
+id = "gpt-6-sol-uncensored"
+name = "gpt-6-sol-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

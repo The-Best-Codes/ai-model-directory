@@ -1,0 +1,11 @@
+id = "vidu/viduq2-pro_start-end2video"
+last_updated = "1774532762"
+name = "ViduQ2-Pro_start-end2video"
+release_date = "1774532762"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

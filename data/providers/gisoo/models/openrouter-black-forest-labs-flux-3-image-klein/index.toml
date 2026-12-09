@@ -1,0 +1,11 @@
+id = "openrouter/black-forest-labs/flux-3-image-klein"
+name = "Black Forest Labs: FLUX 3 Image Klein"
+release_date = "1792123812"
+
+[limit]
+context = 46864
+output = 42177
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

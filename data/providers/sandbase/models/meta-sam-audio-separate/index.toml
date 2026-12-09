@@ -1,0 +1,7 @@
+id = "meta/sam-audio/separate"
+name = "SAM Audio Separate"
+release_date = "1767112684"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

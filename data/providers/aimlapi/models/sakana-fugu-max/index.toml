@@ -1,0 +1,11 @@
+id = "sakana/fugu-max"
+name = "Fugu Max"
+release_date = "1789084800"
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

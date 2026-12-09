@@ -1,0 +1,24 @@
+id = "ling-3.1-flash"
+name = "inclusionAI: Ling 3.1 Flash"
+open_weights = true
+release_date = "1790950024"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0140823011546
+input = 0.0704115057731
+output = 0.211234517319

@@ -1,0 +1,11 @@
+id = "perplexity/sonar"
+name = "Sonar"
+release_date = "1757376000"
+
+[limit]
+context = 128000
+output = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

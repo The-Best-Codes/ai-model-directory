@@ -1,0 +1,7 @@
+id = "p-image-edit"
+name = "p-image-edit"
+release_date = "1796083917"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

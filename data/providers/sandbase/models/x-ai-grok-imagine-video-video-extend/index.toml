@@ -1,0 +1,7 @@
+id = "x-ai/grok-imagine-video/video-extend"
+name = "Grok Imagine Video Extend"
+release_date = "1774374849"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "gpt-image-2.6-flare"
+name = "GPT Image 2.6 Flare"
+
+[limit]
+context = 32000
+
+[pricing]
+input = 3.5
+output = 21

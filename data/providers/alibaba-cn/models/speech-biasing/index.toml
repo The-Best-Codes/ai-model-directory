@@ -1,0 +1,11 @@
+id = "speech-biasing"
+last_updated = "1726156800"
+name = "语音识别热词"
+release_date = "1726156800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

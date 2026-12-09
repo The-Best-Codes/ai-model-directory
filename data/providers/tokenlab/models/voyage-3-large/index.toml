@@ -1,0 +1,13 @@
+id = "voyage-3-large"
+name = "voyage-3-large"
+release_date = "1736208000"
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.18
+output = 0

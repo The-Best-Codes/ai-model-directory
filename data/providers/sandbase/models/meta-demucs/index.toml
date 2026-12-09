@@ -1,0 +1,7 @@
+id = "meta/demucs"
+name = "Demucs"
+release_date = "1761601253"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

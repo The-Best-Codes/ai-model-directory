@@ -1,0 +1,7 @@
+id = "stabilityai/lustify-sdxl"
+name = "Lustify SDXL"
+release_date = "1738627200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

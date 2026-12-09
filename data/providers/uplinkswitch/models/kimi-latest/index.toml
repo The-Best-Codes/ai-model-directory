@@ -1,0 +1,7 @@
+id = "kimi-latest"
+name = "kimi-latest"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

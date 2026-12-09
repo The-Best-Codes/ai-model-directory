@@ -1,0 +1,11 @@
+id = "alibaba/qwen3.8-2.4t-a95b"
+name = "Qwen3.8 2.4T A95B"
+release_date = "1786492800"
+
+[limit]
+context = 262144
+output = 52429
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

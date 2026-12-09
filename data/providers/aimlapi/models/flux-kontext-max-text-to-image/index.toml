@@ -1,0 +1,7 @@
+id = "flux/kontext-max/text-to-image"
+name = "Flux Kontext Max"
+release_date = "1760313600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

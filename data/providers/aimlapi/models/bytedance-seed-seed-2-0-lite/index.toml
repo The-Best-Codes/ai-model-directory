@@ -1,0 +1,11 @@
+id = "bytedance-seed/seed-2.0-lite"
+name = "Seed-2.0-Lite"
+release_date = "1773100800"
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

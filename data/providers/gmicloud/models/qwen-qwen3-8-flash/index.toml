@@ -1,0 +1,11 @@
+id = "Qwen/Qwen3.8-Flash"
+name = "Qwen3.8 Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.016
+input = 0.16
+output = 0.47

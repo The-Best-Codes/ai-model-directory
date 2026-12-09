@@ -1,0 +1,10 @@
+id = "moss-tts-1.5"
+name = "MOSS-TTS 1.5"
+open_weights = true
+release_date = "1796764299"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

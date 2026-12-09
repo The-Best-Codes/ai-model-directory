@@ -1,0 +1,11 @@
+id = "google/gemini-4-neon"
+name = "Gemini-4-Neon"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 3
+output = 15

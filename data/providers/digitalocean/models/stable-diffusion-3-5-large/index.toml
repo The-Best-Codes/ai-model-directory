@@ -1,0 +1,12 @@
+id = "stable-diffusion-3.5-large"
+name = "Stable Diffusion 3.5 Large"
+open_weights = true
+release_date = "1776529563"
+
+[limit]
+context = 256
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

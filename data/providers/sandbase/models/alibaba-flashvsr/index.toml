@@ -1,0 +1,6 @@
+id = "alibaba/flashvsr"
+name = "FlashVSR"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

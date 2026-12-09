@@ -1,0 +1,10 @@
+id = "GPT-Image-2.6-Flare"
+name = "GPT-Image-2.6-Flare"
+release_date = "1796372417"
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

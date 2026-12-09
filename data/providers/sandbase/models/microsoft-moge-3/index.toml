@@ -1,0 +1,7 @@
+id = "microsoft/moge-3"
+name = "MoGe-3"
+release_date = "1793994624"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

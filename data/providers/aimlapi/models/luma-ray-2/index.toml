@@ -1,0 +1,7 @@
+id = "luma/ray-2"
+name = "Luma Dream Machine Ray-2"
+release_date = "1764633600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,21 @@
+id = "openrouter/rekaai/reka-flash-3"
+name = "Reka Flash 3"
+release_date = "1788039866"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.152975
+output = 0.30595

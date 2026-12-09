@@ -1,0 +1,7 @@
+id = "blackforestlabs/flux-pro-1.1-ultra"
+name = "FLUX 1.1 Pro Ultra"
+release_date = "1781222400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

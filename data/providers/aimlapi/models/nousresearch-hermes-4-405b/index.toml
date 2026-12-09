@@ -1,0 +1,11 @@
+id = "nousresearch/hermes-4-405b"
+name = "Hermes 4 405B"
+release_date = "1759363200"
+
+[limit]
+context = 131072
+output = 16000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

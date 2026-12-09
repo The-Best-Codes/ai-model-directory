@@ -1,0 +1,24 @@
+id = "ember-1"
+name = "Fireworks: Ember-1"
+open_weights = false
+release_date = "1790208461"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.469410038487
+input = 4.69410038487
+output = 23.4705019244

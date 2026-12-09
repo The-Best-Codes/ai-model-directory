@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/2.5/text-to-audio"
+name = "Stable Audio 2.5 Text to Audio"
+release_date = "1757505027"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

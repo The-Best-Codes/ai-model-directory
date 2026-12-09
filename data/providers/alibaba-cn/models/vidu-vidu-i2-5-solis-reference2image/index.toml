@@ -1,0 +1,11 @@
+id = "vidu/vidu-i2.5-solis_reference2image"
+last_updated = "1796257340"
+name = "Vidu-i2.5-solis_reference2image"
+release_date = "1796257340"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

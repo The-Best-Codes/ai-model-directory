@@ -1,0 +1,13 @@
+id = "openrouter/baai/bge-m3"
+name = "BAAI: bge-m3"
+release_date = "1791480343"
+
+[limit]
+context = 8194
+output = 7374
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.015298

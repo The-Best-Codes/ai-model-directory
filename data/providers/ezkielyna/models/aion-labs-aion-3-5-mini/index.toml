@@ -1,0 +1,7 @@
+id = "aion-labs-aion-3-5-mini"
+name = "aion-labs-aion-3-5-mini"
+
+[pricing]
+cache_read = 0.35199885261
+input = 1.36911261225
+output = 2.73822522451

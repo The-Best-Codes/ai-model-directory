@@ -1,0 +1,22 @@
+id = "ministral-8b-2512"
+name = "ministral-8b-2512"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015001935
+input = 0.15001935
+output = 0.15001935

@@ -1,0 +1,11 @@
+id = "bge-m3"
+name = "BGE-M3 embeddings"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0104

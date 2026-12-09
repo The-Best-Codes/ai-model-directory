@@ -1,0 +1,16 @@
+id = "claude-haiku-4-5"
+name = "claude-haiku-4-5"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.08755
+cache_write = 1.094375
+input = 0.8755
+output = 4.3775

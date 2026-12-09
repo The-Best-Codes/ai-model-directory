@@ -1,0 +1,11 @@
+id = "vidu/vidu-i2.5-fos_reference2image"
+last_updated = "1796257361"
+name = "Vidu-i2.5-fos_reference2image"
+release_date = "1796257361"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

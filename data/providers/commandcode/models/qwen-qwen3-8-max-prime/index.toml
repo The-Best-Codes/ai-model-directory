@@ -1,0 +1,5 @@
+id = "Qwen/Qwen3.8-Max-Prime"
+name = "Qwen 3.8 Max Prime"
+
+[limit]
+context = 1000000

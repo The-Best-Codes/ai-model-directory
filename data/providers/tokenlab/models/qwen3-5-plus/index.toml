@@ -1,0 +1,23 @@
+id = "qwen3.5-plus"
+name = "qwen3.5-plus"
+release_date = "1771113600"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 991808
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+cache_write = 0.5
+input = 0.4
+output = 2.4

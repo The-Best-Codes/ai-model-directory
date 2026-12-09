@@ -1,0 +1,12 @@
+id = "glm-5.3"
+name = "GLM-5.3"
+release_date = "1787097600"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.13
+input = 0.7
+output = 2.2

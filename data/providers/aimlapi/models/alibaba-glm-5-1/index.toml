@@ -1,0 +1,11 @@
+id = "alibaba/glm-5.1"
+name = "GLM 5.1"
+release_date = "1775606400"
+
+[limit]
+context = 200000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

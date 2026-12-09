@@ -1,0 +1,8 @@
+id = "claude-opus-4-5-20251101"
+name = "claude-opus-4-5-20251101"
+
+[pricing]
+cache_read = 0.6
+cache_write = 7.5
+input = 6
+output = 30

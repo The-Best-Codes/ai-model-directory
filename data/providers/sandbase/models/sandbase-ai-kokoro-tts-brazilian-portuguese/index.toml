@@ -1,0 +1,7 @@
+id = "sandbase-ai/kokoro-tts/brazilian-portuguese"
+name = "Kokoro TTS Brazilian Portuguese"
+release_date = "1739491200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

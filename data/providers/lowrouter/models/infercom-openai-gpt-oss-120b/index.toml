@@ -3,6 +3,7 @@ name = "infercom/openai/gpt-oss-120b"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 131072

@@ -1,0 +1,5 @@
+id = "qwen3-next-80b-a3b-instruct-uncensored"
+name = "qwen3-next-80b-a3b-instruct-uncensored"
+
+[features]
+tool_call = true

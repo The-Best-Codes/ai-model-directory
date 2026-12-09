@@ -1,0 +1,11 @@
+id = "google/gemini-2.5-flash-lite"
+name = "Gemini 2.5 Flash Lite"
+release_date = "1757376000"
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

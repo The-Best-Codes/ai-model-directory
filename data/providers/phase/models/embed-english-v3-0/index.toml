@@ -1,0 +1,11 @@
+id = "embed-english-v3.0"
+name = "Embed English V3"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1098

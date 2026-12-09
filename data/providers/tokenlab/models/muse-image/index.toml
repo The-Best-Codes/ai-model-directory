@@ -1,0 +1,7 @@
+id = "muse-image"
+name = "muse-image"
+release_date = "1783382400"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

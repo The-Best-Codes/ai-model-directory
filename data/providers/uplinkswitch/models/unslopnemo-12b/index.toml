@@ -1,0 +1,5 @@
+id = "unslopnemo-12b"
+name = "unslopnemo-12b"
+
+[features]
+tool_call = true

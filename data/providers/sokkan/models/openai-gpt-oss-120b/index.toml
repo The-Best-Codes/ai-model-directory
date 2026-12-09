@@ -1,0 +1,11 @@
+id = "openai/gpt-oss-120b"
+name = "gpt-oss-120b"
+
+[limit]
+context = 131072
+output = 32768
+
+[pricing]
+cache_read = 0.1
+input = 0.1
+output = 0.5

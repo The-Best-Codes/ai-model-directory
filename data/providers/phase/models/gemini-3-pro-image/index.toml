@@ -1,0 +1,6 @@
+id = "gemini-3-pro-image"
+name = "Gemini 3 Pro Image"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

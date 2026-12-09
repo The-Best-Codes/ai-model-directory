@@ -1,0 +1,22 @@
+id = "l3-8b-lunaris-v1"
+name = "l3-8b-lunaris-v1"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04005844
+input = 0.04005844
+output = 0.05007305

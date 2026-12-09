@@ -1,0 +1,14 @@
+id = "qwen3.6-35b-a3b"
+name = "qwen3.6-35b-a3b"
+
+[features]
+attachment = true
+reasoning = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.271404065
+output = 1.62842439

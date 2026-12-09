@@ -1,0 +1,15 @@
+id = "ergo-1.0"
+name = "Ergo 1.0"
+
+[features]
+attachment = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0254925
+input = 0.84975
+output = 2.54925

@@ -1,0 +1,7 @@
+id = "alibaba/wan2.5-t2v-preview"
+name = "Wan 2.5 Preview Text to Video"
+release_date = "1763596800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

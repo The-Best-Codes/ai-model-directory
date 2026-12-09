@@ -1,0 +1,17 @@
+id = "infer/claude-fable-5-2:low-cost"
+name = "claude-fable-5-2 (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 4.91
+input = 3.93
+output = 19.62

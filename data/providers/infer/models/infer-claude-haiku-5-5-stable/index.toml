@@ -1,0 +1,17 @@
+id = "infer/claude-haiku-5-5:stable"
+name = "claude-haiku-5-5 (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+cache_write = 0.55
+input = 0.44
+output = 2.19

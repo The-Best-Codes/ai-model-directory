@@ -1,5 +1,6 @@
 id = "mistral-moderation-2603"
-name = "mistral-moderation-2603"
+name = "Mistral Moderation 2"
+release_date = "1772323200"
 
 [features]
 attachment = false
@@ -13,3 +14,6 @@ context = 131072
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0

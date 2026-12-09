@@ -3,6 +3,7 @@ name = "vertex/x-ai/grok-4-20-reasoning"
 
 [features]
 attachment = true
+tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

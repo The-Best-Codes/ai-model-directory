@@ -1,0 +1,11 @@
+id = "nemotron-3-embed-8b"
+name = "Nemotron 3 Embed 8B"
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0364

@@ -1,0 +1,6 @@
+id = "gpt-image-2.6-sunburst-4k-upscale"
+name = "GPT Image 2.6 Sunburst 4K Upscale"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

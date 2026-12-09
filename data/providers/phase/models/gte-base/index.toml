@@ -1,0 +1,11 @@
+id = "gte-base"
+name = "Gte Base"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052

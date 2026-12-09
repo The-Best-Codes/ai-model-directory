@@ -1,0 +1,11 @@
+id = "openai/gpt-6.1-sol"
+name = "GPT-6.1 Sol"
+release_date = "1790640000"
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

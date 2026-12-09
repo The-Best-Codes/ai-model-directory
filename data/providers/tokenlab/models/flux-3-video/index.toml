@@ -1,0 +1,7 @@
+id = "flux-3-video"
+name = "flux-3-video"
+release_date = "1785801600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

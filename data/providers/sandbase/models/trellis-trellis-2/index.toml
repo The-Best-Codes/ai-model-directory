@@ -1,0 +1,7 @@
+id = "trellis/trellis-2"
+name = "TRELLIS.2"
+release_date = "1766008168"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

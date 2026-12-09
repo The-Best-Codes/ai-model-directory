@@ -1,0 +1,12 @@
+id = "meta-llama/llama-4-maverick-17b-128e-instruct-fp8"
+name = "llama-4-maverick-17b-128e-instruct-fp8"
+
+[features]
+attachment = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

@@ -1,0 +1,22 @@
+id = "qwen3-30b-a3b"
+name = "qwen3-30b-a3b"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.054625
+input = 0.10925
+output = 0.32775

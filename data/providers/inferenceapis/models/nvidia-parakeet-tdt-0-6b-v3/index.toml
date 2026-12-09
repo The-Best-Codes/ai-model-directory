@@ -1,0 +1,6 @@
+id = "nvidia/parakeet-tdt-0.6b-v3"
+name = "nvidia/parakeet-tdt-0.6b-v3"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

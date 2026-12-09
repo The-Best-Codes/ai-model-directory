@@ -1,0 +1,6 @@
+id = "openai/gpt-4.1-mini"
+name = "openai/gpt-4.1-mini"
+
+[pricing]
+input = 0.52
+output = 2.08

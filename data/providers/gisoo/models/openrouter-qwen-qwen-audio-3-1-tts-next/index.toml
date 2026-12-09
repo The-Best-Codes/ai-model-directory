@@ -1,0 +1,7 @@
+id = "openrouter/qwen/qwen-audio-3.1-tts-next"
+name = "Qwen: Qwen-Audio-3.1-TTS Next"
+release_date = "1796703015"
+
+[pricing]
+input = 1.422668
+output = 2.860633

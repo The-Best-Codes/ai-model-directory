@@ -1,0 +1,22 @@
+id = "orcacyber-hy4-flash"
+name = "orcacyber-hy4-flash"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048064
+input = 1048064
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003007092
+input = 0.07016548
+output = 0.281664284

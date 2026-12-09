@@ -1,0 +1,16 @@
+id = "infer/gemini-4-neon:low-cost"
+name = "gemini-4-neon (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.89
+output = 4.42

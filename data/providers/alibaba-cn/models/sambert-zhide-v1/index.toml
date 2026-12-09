@@ -1,0 +1,11 @@
+id = "sambert-zhide-v1"
+last_updated = "1742264417"
+name = "Sambert语音合成-知德"
+release_date = "1742264417"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

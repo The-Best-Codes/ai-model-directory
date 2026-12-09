@@ -1,0 +1,6 @@
+id = "liquid/d1"
+name = "d1"
+release_date = "1790640000"
+
+[limit]
+context = 32768

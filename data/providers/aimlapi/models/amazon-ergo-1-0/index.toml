@@ -1,0 +1,11 @@
+id = "amazon/ergo-1.0"
+name = "Ergo 1.0"
+release_date = "1796083200"
+
+[limit]
+context = 1048568
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

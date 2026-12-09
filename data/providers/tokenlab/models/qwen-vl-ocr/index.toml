@@ -1,0 +1,21 @@
+id = "qwen-vl-ocr"
+name = "qwen-vl-ocr"
+release_date = "1731542400"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 30000
+output = 8192
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07
+output = 0.16

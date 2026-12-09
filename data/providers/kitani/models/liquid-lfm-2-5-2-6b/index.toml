@@ -1,0 +1,20 @@
+id = "liquid/lfm-2.5-2.6b"
+name = "LFM2.5 2.6B"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0.18

@@ -1,0 +1,23 @@
+id = "MiniMax/MiniMax-M2.5"
+last_updated = "1770912000"
+name = "MiniMax/MiniMax-M2.5"
+release_date = "1770912000"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 204800
+input = 204800
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0314734854
+input = 0.314734854
+output = 1.258939416

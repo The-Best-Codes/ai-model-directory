@@ -1,0 +1,24 @@
+id = "kimi/kimi-k2.7-code-highspeed"
+last_updated = "1781695413"
+name = "kimi/kimi-k2.7-code-highspeed"
+release_date = "1781695413"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.389671724
+input = 1.94835862
+output = 8.09318196

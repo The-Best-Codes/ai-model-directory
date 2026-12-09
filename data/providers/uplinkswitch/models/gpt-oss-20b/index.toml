@@ -1,0 +1,5 @@
+id = "gpt-oss-20b"
+name = "gpt-oss-20b"
+
+[features]
+tool_call = true

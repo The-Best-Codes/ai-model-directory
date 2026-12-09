@@ -1,0 +1,7 @@
+id = "bfl/flux-2/turbo/edit"
+name = "Flux 2 Turbo Edit"
+release_date = "1765894023"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

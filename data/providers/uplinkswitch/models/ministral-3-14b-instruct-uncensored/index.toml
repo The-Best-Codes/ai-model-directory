@@ -1,0 +1,5 @@
+id = "ministral-3-14b-instruct-uncensored"
+name = "ministral-3-14b-instruct-uncensored"
+
+[features]
+tool_call = true

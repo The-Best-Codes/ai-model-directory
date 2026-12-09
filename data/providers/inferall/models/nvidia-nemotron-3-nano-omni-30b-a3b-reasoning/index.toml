@@ -1,0 +1,6 @@
+id = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+name = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+
+[pricing]
+input = 0
+output = 0

@@ -1,0 +1,11 @@
+id = "qwen-image-tl5"
+name = "Qwen Image TL5"
+open_weights = true
+release_date = "1769176947"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

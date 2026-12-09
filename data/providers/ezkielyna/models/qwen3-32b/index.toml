@@ -1,0 +1,25 @@
+id = "qwen3-32b"
+knowledge_cutoff = "1743379200"
+name = "Qwen: Qwen3 32B"
+open_weights = true
+release_date = "1745875945"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 40960
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0187764015395
+input = 0.125176010263
+output = 0.438116035921

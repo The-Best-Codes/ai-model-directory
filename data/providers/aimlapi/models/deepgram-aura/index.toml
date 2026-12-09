@@ -1,0 +1,7 @@
+id = "deepgram/aura"
+name = "Aura"
+release_date = "1782432000"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

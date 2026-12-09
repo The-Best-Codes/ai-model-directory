@@ -1,0 +1,23 @@
+id = "kolibri-1-tl5"
+name = "Kolibri 1 TL5"
+open_weights = true
+release_date = "1791024353"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 81920
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 0.15
+output = 0.55

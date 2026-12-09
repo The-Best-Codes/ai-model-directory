@@ -1,0 +1,22 @@
+id = "command-r-plus-08-2024"
+name = "command-r-plus-08-2024"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+input = 128000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.426474896
+input = 2.852949792
+output = 14.230785272

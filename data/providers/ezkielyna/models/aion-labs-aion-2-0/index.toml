@@ -1,0 +1,7 @@
+id = "aion-labs.aion-2-0"
+name = "aion-labs.aion-2-0"
+
+[pricing]
+cache_read = 0.312940025658
+input = 1.25176010263
+output = 2.50352020526

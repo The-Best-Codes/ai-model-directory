@@ -1,0 +1,6 @@
+id = "krea-2-medium"
+name = "Krea 2 Medium"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

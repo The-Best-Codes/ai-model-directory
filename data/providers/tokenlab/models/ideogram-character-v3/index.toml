@@ -1,0 +1,7 @@
+id = "ideogram-character-v3"
+name = "ideogram-character-v3"
+release_date = "1753747200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

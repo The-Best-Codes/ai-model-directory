@@ -1,0 +1,21 @@
+id = "infer/claude-haiku-5-5:official"
+name = "claude-haiku-5-5 (official)"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 99999
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0125
+cache_write = 0.15625
+input = 0.125
+output = 0.625

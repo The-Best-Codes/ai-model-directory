@@ -1,0 +1,10 @@
+id = "openai/o3-pro"
+name = "o3 Pro"
+release_date = "1749513600"
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

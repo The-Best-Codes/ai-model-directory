@@ -1,0 +1,7 @@
+id = "bytedance/seedvr/upscale/image"
+name = "SeedVR2 Image Upscale"
+release_date = "1758565168"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

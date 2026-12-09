@@ -1,0 +1,5 @@
+id = "qwen3.7-max-uncensored"
+name = "qwen3.7-max-uncensored"
+
+[features]
+tool_call = true

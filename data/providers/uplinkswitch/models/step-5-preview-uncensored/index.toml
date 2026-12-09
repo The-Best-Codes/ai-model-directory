@@ -1,0 +1,7 @@
+id = "step-5-preview-uncensored"
+name = "step-5-preview-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

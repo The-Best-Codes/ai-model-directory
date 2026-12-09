@@ -1,0 +1,5 @@
+id = "nomic-ai/nomic-embed-text"
+name = "Nomic Embed Text"
+
+[limit]
+context = 8192

@@ -1,0 +1,23 @@
+id = "aion-labs/aion-3.5"
+name = "AionLabs: Aion 3.5"
+release_date = "1796781061"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.1508000175
+input = 4.60307852375
+output = 9.2061570475

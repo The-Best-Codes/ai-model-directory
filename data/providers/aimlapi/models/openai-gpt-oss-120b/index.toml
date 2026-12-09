@@ -1,0 +1,11 @@
+id = "openai/gpt-oss-120b"
+name = "GPT OSS 120B"
+release_date = "1757376000"
+
+[limit]
+context = 131000
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

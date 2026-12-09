@@ -1,0 +1,22 @@
+id = "clef-flash"
+name = "Clef Flash"
+release_date = "1790812800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 24576
+output = 24576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.038
+output = 0

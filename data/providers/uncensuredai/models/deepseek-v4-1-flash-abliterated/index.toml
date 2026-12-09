@@ -1,0 +1,8 @@
+id = "deepseek-v4.1-flash-abliterated"
+name = "deepseek-v4.1-flash-abliterated"
+
+[pricing]
+cache_read = 0.06
+cache_write = 0.27
+input = 0.27
+output = 0.95

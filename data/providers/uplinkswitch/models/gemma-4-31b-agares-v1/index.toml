@@ -1,0 +1,6 @@
+id = "gemma-4-31b-agares-v1"
+name = "gemma-4-31b-agares-v1"
+
+[features]
+reasoning = true
+tool_call = true

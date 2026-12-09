@@ -1,0 +1,7 @@
+id = "deepseek-v4.1-flash-uncensored-thinking"
+name = "deepseek-v4.1-flash-uncensored-thinking"
+
+[pricing]
+cache_read = 0.0232787048209
+input = 0.349178826419
+output = 1.39671530568

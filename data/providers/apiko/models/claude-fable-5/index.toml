@@ -1,0 +1,12 @@
+id = "claude-fable-5"
+name = "Claude Fable 5"
+release_date = "1780963200"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.22497862703
+input = 2.2497862703
+output = 11.2489313515

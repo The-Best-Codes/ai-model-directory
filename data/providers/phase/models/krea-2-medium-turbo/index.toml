@@ -1,0 +1,6 @@
+id = "krea-2-medium-turbo"
+name = "Krea 2 Medium Turbo"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "all-minilm-l12-v2"
+name = "All MiniLM L12 V2"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052

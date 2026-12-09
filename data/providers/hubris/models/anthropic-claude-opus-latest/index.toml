@@ -1,0 +1,24 @@
+id = "~anthropic/claude-opus-latest"
+name = "Anthropic: Claude Opus Latest"
+release_date = "1796781061"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.30690431392
+cache_write = 7.67175702416
+input = 6.13747854708
+output = 30.6871496429

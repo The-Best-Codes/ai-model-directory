@@ -1,0 +1,12 @@
+id = "claude-sonnet-4-6"
+name = "Claude Sonnet 4.6"
+release_date = "1771286400"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0674935882
+input = 0.674935882
+output = 3.37467941

@@ -1,0 +1,24 @@
+id = "xiaomi/mimo-v2.6-pro-ultraspeed"
+last_updated = "1792374532"
+name = "xiaomi/mimo-v2.6-pro-ultraspeed"
+release_date = "1792374532"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 131072
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.037468435
+input = 4.4962122
+output = 8.9924244

@@ -1,0 +1,11 @@
+id = "sambert-zhiying-v1"
+last_updated = "1742264263"
+name = "Sambert语音合成-知颖"
+release_date = "1742264263"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

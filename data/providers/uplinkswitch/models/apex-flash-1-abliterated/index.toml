@@ -1,0 +1,7 @@
+id = "apex-flash-1-abliterated"
+name = "apex-flash-1-abliterated"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

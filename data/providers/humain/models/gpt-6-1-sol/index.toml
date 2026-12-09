@@ -1,0 +1,13 @@
+id = "gpt-6.1-sol"
+name = "gpt-6.1-sol"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+output = [ "text" ]

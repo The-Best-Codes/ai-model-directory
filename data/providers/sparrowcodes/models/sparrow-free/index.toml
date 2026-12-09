@@ -1,0 +1,19 @@
+id = "sparrow/free"
+name = "SparrowCodes Free"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 64000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

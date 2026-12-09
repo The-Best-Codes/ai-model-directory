@@ -1,0 +1,7 @@
+id = "klingai/video-v3-omni-720p-image-to-video"
+name = "Kling 3.0 Omni 720p Image to Video"
+release_date = "1786579200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

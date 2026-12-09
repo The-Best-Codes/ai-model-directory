@@ -1,0 +1,13 @@
+id = "bge-m3-tl5"
+name = "BGE-M3 Embedding TL5"
+open_weights = true
+release_date = "1769177062"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01

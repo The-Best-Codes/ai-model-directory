@@ -1,0 +1,20 @@
+id = "mistralai/voxtral-small-24b-2507"
+name = "Voxtral Small 24B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.24
+output = 0.72

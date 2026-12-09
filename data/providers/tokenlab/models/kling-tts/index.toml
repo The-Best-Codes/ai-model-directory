@@ -1,0 +1,7 @@
+id = "kling-tts"
+name = "kling-tts"
+release_date = "1757894400"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

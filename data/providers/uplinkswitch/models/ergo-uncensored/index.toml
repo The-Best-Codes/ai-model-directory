@@ -1,0 +1,5 @@
+id = "ergo-uncensored"
+name = "ergo-uncensored"
+
+[features]
+tool_call = true

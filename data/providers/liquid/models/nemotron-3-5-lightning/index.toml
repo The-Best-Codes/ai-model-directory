@@ -1,0 +1,22 @@
+id = "nemotron-3.5-lightning"
+name = "nemotron-3.5-lightning"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.05
+output = 0.15

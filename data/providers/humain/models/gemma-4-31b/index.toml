@@ -1,0 +1,13 @@
+id = "gemma-4-31b"
+name = "gemma-4-31b"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 256000
+output = 32768
+
+[modalities]
+output = [ "text" ]

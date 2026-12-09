@@ -1,0 +1,11 @@
+id = "moonshotai/kimi-k2-0905"
+name = "Kimi K2 0905"
+release_date = "1756944000"
+
+[limit]
+context = 262144
+output = 98304
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,11 @@
+id = "thinkingmachines/inkling-2-small"
+name = "Inkling 2 Small"
+release_date = "1794009600"
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,7 @@
+id = "deepseek-v3.1-terminus-uncensored"
+name = "deepseek-v3.1-terminus-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

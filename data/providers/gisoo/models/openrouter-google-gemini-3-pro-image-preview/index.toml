@@ -1,0 +1,22 @@
+id = "openrouter/google/gemini-3-pro-image-preview"
+name = "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)"
+release_date = "1788039865"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.30595
+input = 3.0595
+output = 18.357

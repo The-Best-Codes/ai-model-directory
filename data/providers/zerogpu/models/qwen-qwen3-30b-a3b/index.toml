@@ -1,0 +1,24 @@
+id = "qwen/qwen3-30b-a3b"
+name = "qwen3-30b-a3b-fp8"
+open_weights = true
+release_date = "1784325348"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 32768
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.1
+output = 0.45

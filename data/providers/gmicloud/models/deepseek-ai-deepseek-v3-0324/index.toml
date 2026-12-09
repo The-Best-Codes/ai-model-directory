@@ -1,0 +1,11 @@
+id = "deepseek-ai/DeepSeek-V3-0324"
+name = "DeepSeek V3 0324"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.11
+input = 0.29
+output = 1.14

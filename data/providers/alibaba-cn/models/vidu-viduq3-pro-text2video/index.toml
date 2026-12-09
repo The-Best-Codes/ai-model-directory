@@ -1,0 +1,11 @@
+id = "vidu/viduq3-pro_text2video"
+last_updated = "1774532757"
+name = "ViduQ3-Pro_text2video"
+release_date = "1774532757"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

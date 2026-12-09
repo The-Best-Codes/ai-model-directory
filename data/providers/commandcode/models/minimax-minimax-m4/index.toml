@@ -1,0 +1,5 @@
+id = "minimax/minimax-m4"
+name = "MiniMax M4"
+
+[limit]
+context = 1000000

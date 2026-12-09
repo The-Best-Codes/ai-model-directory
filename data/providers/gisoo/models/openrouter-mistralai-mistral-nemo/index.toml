@@ -1,0 +1,21 @@
+id = "openrouter/mistralai/mistral-nemo"
+name = "Mistral: Mistral Nemo"
+release_date = "1788039866"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.044363
+output = 0.045893

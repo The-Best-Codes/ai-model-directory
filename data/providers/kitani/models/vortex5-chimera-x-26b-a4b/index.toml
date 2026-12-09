@@ -1,0 +1,20 @@
+id = "vortex5/chimera-x-26b-a4b"
+name = "Gemma 4 26B A4B Chimera X"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0.35

@@ -1,0 +1,7 @@
+id = "ideogram-generate-v3"
+name = "ideogram-generate-v3"
+release_date = "1742947200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,12 @@
+id = "google/gemma-4-31B-it"
+name = "Gemma 4 31B IT"
+
+[features]
+attachment = true
+reasoning = true
+
+[pricing]
+cache_read = 0.12
+cache_write = 0.15
+input = 0.12
+output = 0.35

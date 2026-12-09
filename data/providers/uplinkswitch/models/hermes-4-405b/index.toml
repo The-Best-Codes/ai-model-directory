@@ -1,0 +1,5 @@
+id = "hermes-4-405b"
+name = "hermes-4-405b"
+
+[features]
+tool_call = true

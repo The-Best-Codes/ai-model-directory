@@ -1,0 +1,7 @@
+id = "meta/muse-image-edit"
+name = "Meta Muse Image Edit"
+release_date = "1783641600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

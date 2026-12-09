@@ -1,7 +1,7 @@
 id = "qwen-image-3.0-pro"
-last_updated = "1792073829"
+last_updated = "1784556143"
 name = "Qwen-Image-3.0-Pro"
-release_date = "1792073829"
+release_date = "1784556143"
 
 [features]
 attachment = true

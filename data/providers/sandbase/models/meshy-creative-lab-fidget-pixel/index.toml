@@ -1,0 +1,6 @@
+id = "meshy/creative-lab/fidget-pixel"
+name = "Meshy Creative Lab Fidget Pixel"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

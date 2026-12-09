@@ -1,0 +1,11 @@
+id = "openrouter/bytedance-seed/seedream-4.5"
+name = "ByteDance Seed: Seedream 4.5"
+release_date = "1791480343"
+
+[limit]
+context = 4096
+output = 3686
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

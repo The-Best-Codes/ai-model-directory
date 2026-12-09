@@ -1,0 +1,7 @@
+id = "deepseek-flash"
+name = "deepseek-flash"
+
+[pricing]
+cache_read = 0.00194835862
+input = 0.097417931
+output = 0.389671724

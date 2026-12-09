@@ -1,0 +1,7 @@
+id = "Tripo/Tripo-MeshCompletion"
+last_updated = "1792553046"
+name = "Tripo-Mesh Completion"
+release_date = "1792553046"
+
+[features]
+attachment = true

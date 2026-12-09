@@ -1,0 +1,11 @@
+id = "relace/relace-search"
+name = "Search"
+release_date = "1765152000"
+
+[limit]
+context = 256000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

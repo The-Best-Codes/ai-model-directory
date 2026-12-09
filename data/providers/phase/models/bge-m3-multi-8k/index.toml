@@ -1,0 +1,11 @@
+id = "bge-m3-multi-8k"
+name = "Bge M3 Multi 8K"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0104

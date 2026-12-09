@@ -1,0 +1,6 @@
+id = "gemma-4-31b-novelist-uncensored"
+name = "gemma-4-31b-novelist-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

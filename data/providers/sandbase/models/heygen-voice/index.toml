@@ -1,0 +1,7 @@
+id = "heygen/voice"
+name = "HeyGen Voice"
+release_date = "1792616466"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

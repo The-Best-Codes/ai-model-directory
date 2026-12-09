@@ -1,0 +1,6 @@
+id = "gemma-4-31b-dark-gemistry-uncensored"
+name = "gemma-4-31b-dark-gemistry-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

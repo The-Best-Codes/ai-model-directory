@@ -1,0 +1,7 @@
+id = "bytedance/dreamactor/2.0"
+name = "ByteDance DreamActor 2.0"
+release_date = "1770382086"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

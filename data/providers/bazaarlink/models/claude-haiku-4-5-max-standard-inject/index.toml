@@ -1,5 +1,5 @@
 id = "claude-haiku-4.5-max-standard-inject"
-name = "Claude Haiku 4.5 Max Standard Inject"
+name = "Claude Haiku 4.5 Max Reverse (Prompt Injected)"
 
 [features]
 attachment = true

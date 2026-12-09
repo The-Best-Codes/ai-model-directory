@@ -1,0 +1,21 @@
+id = "qwen-3-vl-30b-a3b-thinking"
+name = "Qwen 3 VL 30B A3B Thinking"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262000
+output = 262000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.29
+output = 1

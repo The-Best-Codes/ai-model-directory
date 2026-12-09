@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-v6-max-t2v"
+last_updated = "1794303535"
+name = "PixVerse-V6-Max-t2v"
+release_date = "1794303535"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

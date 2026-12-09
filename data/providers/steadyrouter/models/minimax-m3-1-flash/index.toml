@@ -1,0 +1,25 @@
+id = "MiniMax-M3.1-Flash"
+name = "MiniMax: MiniMax M3.1 Flash"
+open_weights = true
+release_date = "1792379569"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 524288
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0145877106897
+cache_write = 0.182346383621
+input = 0.145877106897
+output = 0.583508427587

@@ -1,0 +1,22 @@
+id = "openrouter/z-ai/glm-4.5"
+name = "Z.ai: GLM 4.5"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 98304
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.168273
+input = 0.91785
+output = 3.36545

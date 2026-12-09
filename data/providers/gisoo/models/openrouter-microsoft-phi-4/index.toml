@@ -1,0 +1,21 @@
+id = "openrouter/microsoft/phi-4"
+name = "Microsoft: Phi 4"
+release_date = "1788039866"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 16384
+output = 14745
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.107083
+output = 0.214165

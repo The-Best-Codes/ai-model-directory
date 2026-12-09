@@ -1,0 +1,20 @@
+id = "nvidia/nemotron-3-nano-30b-a3b"
+name = "Nvidia Nemotron 3 Nano 30B"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.153
+output = 0.66

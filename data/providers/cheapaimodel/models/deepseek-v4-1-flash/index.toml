@@ -1,0 +1,20 @@
+id = "deepseek-v4-1-flash"
+name = "DeepSeek-V4.1-Flash"
+open_weights = true
+release_date = "1788998400"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 384000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.004203936
+input = 0.2101968
+output = 0.8407872

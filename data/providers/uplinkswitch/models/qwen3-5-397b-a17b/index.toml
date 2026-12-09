@@ -1,0 +1,5 @@
+id = "qwen3.5-397b-a17b"
+name = "qwen3.5-397b-a17b"
+
+[features]
+tool_call = true

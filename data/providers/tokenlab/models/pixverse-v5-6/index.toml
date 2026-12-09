@@ -1,0 +1,7 @@
+id = "pixverse-v5.6"
+name = "pixverse-v5.6"
+release_date = "1769385600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

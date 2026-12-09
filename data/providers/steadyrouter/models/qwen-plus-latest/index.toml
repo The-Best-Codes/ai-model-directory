@@ -1,0 +1,8 @@
+id = "qwen-plus-latest"
+name = "qwen-plus-latest"
+
+[pricing]
+cache_read = 0.116701685517
+cache_write = 0.145877106897
+input = 0.116701685517
+output = 0.291754213794

@@ -1,0 +1,22 @@
+id = "openrouter/google/gemini-3.6-flash"
+name = "Google: Gemini 3.6 Flash"
+release_date = "1788039864"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.114732
+input = 1.147313
+output = 5.736563

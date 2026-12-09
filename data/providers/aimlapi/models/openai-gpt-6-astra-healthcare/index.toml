@@ -1,0 +1,11 @@
+id = "openai/gpt-6-astra-healthcare"
+name = "GPT-6 Astra Healthcare"
+release_date = "1795478400"
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

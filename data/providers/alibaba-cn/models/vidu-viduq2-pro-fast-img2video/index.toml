@@ -1,0 +1,11 @@
+id = "vidu/viduq2-pro-fast_img2video"
+last_updated = "1777291765"
+name = "ViduQ2-Pro-fast_img2video"
+release_date = "1777291765"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

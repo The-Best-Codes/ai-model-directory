@@ -1,0 +1,7 @@
+id = "minimax/preview/speech-2.5-turbo"
+name = "MiniMax Speech 2.5 Turbo Preview"
+release_date = "1754904792"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

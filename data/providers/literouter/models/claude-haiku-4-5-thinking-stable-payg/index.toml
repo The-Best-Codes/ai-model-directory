@@ -1,0 +1,10 @@
+id = "claude-haiku-4.5-thinking-stable:payg"
+name = "Claude Haiku 4.5 Thinking Stable (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0517
+input = 0.2065
+output = 1.0321

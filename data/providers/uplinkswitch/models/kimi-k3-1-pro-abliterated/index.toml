@@ -1,0 +1,5 @@
+id = "kimi-k3.1-pro-abliterated"
+name = "kimi-k3.1-pro-abliterated"
+
+[features]
+tool_call = true

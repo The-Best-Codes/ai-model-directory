@@ -1,5 +1,6 @@
 id = "codestral-embed-2505"
-name = "codestral-embed"
+name = "Codestral Embed"
+release_date = "1748390400"
 
 [features]
 attachment = false
@@ -12,3 +13,6 @@ context = 8192
 
 [modalities]
 input = [ "text" ]
+
+[pricing]
+input = 0.15

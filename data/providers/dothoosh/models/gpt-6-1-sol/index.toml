@@ -1,0 +1,24 @@
+id = "gpt-6.1-sol"
+name = "GPT-6.1 Sol"
+release_date = "1790552874"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.128336
+cache_write = 3.208334
+input = 2.566667
+output = 12.833334

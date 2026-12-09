@@ -1,0 +1,11 @@
+id = "anthropic/claude-haiku-latest"
+name = "Claude Haiku Latest"
+release_date = "1777248000"
+
+[limit]
+context = 200000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

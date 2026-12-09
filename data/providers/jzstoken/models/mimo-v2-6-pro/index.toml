@@ -1,0 +1,15 @@
+id = "mimo-v2.6-pro"
+name = "mimo-v2.6-pro"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0311
+cache_write = 0.3114
+input = 0.3114
+output = 1.5569

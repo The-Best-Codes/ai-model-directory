@@ -1,0 +1,7 @@
+id = "stable-image-ultra"
+name = "stable-image-ultra"
+release_date = "1717545600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "mureka/podcast"
+name = "Mureka Podcast"
+release_date = "1791366028"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

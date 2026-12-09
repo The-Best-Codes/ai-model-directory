@@ -1,0 +1,17 @@
+id = "qwen-plus-character"
+name = "Qwen Plus Character"
+release_date = "1792140117"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.7
+output = 1.96

@@ -1,0 +1,7 @@
+id = "hailuo-h3-max"
+name = "hailuo-h3-max"
+release_date = "1787702400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

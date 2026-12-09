@@ -1,0 +1,11 @@
+id = "qwen-image-2.0-pro-2026-04-22"
+last_updated = "1776952803"
+name = "Qwen-Image-2.0-Pro-2026-04-22"
+release_date = "1776952803"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

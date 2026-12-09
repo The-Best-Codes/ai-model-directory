@@ -1,0 +1,7 @@
+id = "sandai/magi-2/text-to-video"
+name = "MAGI-2 Text to Video"
+release_date = "1795564800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

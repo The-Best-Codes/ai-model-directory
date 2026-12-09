@@ -1,0 +1,7 @@
+id = "bytedance/seedance/2.0/fast/text-to-video"
+name = "Seedance 2.0 Fast Text to Video"
+release_date = "1775069258"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,21 @@
+id = "qwen/qwen-3-next-80b"
+name = "Qwen 3 Next 80B"
+release_date = "1745884800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 256000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.41
+output = 2.2

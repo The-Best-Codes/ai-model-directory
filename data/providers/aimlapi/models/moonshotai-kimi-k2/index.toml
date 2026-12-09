@@ -1,0 +1,11 @@
+id = "moonshotai/kimi-k2"
+name = "Kimi K2 0711"
+release_date = "1752192000"
+
+[limit]
+context = 131072
+output = 98304
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

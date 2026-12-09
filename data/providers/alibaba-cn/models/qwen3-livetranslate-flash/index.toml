@@ -1,0 +1,16 @@
+id = "qwen3-livetranslate-flash"
+last_updated = "1764850917"
+name = "Qwen3-LiveTranslate-Flash"
+release_date = "1764850917"
+
+[features]
+attachment = true
+
+[limit]
+context = 53248
+input = 49152
+output = 4096
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "audio", "text" ]

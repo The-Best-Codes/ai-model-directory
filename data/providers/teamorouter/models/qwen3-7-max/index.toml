@@ -1,0 +1,12 @@
+id = "qwen3.7-max"
+name = "Qwen 3.7 Max"
+
+[limit]
+context = 1000000
+output = 131072
+
+[pricing]
+cache_read = 0.17145
+cache_write = 1.07145
+input = 0.85715
+output = 2.57145

@@ -1,0 +1,21 @@
+id = "speakleash/Bielik-11B-v3.2-Instruct"
+name = "Bielik 11B v3.2 Instruct"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.2
+output = 0.3

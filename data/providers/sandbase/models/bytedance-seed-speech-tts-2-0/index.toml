@@ -1,0 +1,7 @@
+id = "bytedance/seed-speech/tts/2.0"
+name = "Bytedance Seed Speech Text to Speech"
+release_date = "1780619381"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

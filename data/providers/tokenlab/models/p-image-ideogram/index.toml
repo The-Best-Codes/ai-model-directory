@@ -1,0 +1,7 @@
+id = "p-image-ideogram"
+name = "p-image-ideogram"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

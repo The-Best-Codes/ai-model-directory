@@ -1,0 +1,23 @@
+id = "openrouter/google/gemini-3.1-flash-lite-preview"
+name = "Google: Gemini 3.1 Flash Lite Preview"
+release_date = "1788039865"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.038244
+input = 0.382438
+input_audio = 0.764875
+output = 2.294625

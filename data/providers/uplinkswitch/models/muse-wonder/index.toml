@@ -1,0 +1,5 @@
+id = "muse-wonder"
+name = "muse-wonder"
+
+[features]
+tool_call = true

@@ -1,0 +1,8 @@
+id = "speech-02-hd"
+name = "speech-02-hd"
+
+[pricing]
+cache_read = 0.663740836419
+cache_write = 0.829676045524
+input = 0.663740836419
+output = 0.663740836419

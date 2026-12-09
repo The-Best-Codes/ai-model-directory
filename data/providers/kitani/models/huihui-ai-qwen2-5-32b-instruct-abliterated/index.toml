@@ -1,0 +1,19 @@
+id = "huihui-ai/Qwen2.5-32B-Instruct-abliterated"
+name = "Qwen 2.5 32B Abliterated"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.68
+output = 0.68

@@ -1,0 +1,5 @@
+id = "Qwen/Qwen3.8-Omni-Flash"
+name = "Qwen 3.8 Omni Flash"
+
+[limit]
+context = 1000000

@@ -1,0 +1,7 @@
+id = "ace/ace-step/audio-inpaint"
+name = "ACE-Step Audio Inpaint"
+release_date = "1746986155"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

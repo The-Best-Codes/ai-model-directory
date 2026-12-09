@@ -1,0 +1,21 @@
+id = "openrouter/relace/relace-apply-3"
+name = "Relace: Relace Apply 3"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 256000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.300288
+output = 1.912188

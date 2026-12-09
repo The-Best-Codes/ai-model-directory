@@ -1,0 +1,6 @@
+id = "stable-image-search-recolor"
+name = "Stable Image Search and Recolor"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,10 @@
+id = "mistralai/voxtral-small-24b-2507"
+name = "Voxtral Small 24B 2507"
+release_date = "1761782400"
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

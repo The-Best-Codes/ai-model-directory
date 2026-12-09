@@ -1,0 +1,7 @@
+id = "stability-upscale-fast"
+name = "stability-upscale-fast"
+release_date = "1725926400"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

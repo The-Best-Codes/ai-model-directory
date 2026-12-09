@@ -1,0 +1,9 @@
+id = "fal-ai/minimax/speech-02-hd"
+name = "fal-ai/minimax/speech-02-hd"
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

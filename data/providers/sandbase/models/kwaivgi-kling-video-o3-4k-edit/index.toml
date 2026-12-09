@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/o3/4k/edit"
+name = "Kling O3 4K Video Edit"
+release_date = "1791173945"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

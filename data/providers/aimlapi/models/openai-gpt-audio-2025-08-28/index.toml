@@ -1,0 +1,10 @@
+id = "openai/gpt-audio-2025-08-28"
+name = "Chat GPT audio"
+release_date = "1756339200"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

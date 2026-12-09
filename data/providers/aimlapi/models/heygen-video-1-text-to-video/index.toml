@@ -1,0 +1,7 @@
+id = "heygen/video-1-text-to-video"
+name = "HeyGen Video 1 Text to Video"
+release_date = "1793664000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

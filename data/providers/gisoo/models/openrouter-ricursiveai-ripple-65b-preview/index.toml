@@ -1,0 +1,22 @@
+id = "openrouter/ricursiveai/ripple-65b-preview"
+name = "Ricursive: Ripple 65B Preview"
+release_date = "1793851812"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.030595
+input = 0.30595
+output = 0.91785

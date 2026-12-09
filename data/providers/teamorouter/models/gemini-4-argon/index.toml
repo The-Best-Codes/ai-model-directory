@@ -1,0 +1,12 @@
+id = "gemini-4-argon"
+name = "Gemini 4 Argon"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.058
+cache_write = 1.16
+input = 1.16
+output = 5.8

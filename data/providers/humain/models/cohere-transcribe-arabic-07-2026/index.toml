@@ -1,0 +1,6 @@
+id = "cohere-transcribe-arabic-07-2026"
+name = "cohere-transcribe-arabic-07-2026"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

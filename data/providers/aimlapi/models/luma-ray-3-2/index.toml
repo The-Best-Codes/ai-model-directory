@@ -1,0 +1,7 @@
+id = "luma/ray-3.2"
+name = "Luma Ray-3.2"
+release_date = "1780963200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

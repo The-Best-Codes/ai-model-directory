@@ -1,0 +1,7 @@
+id = "minimax/hailuo-2.3"
+name = "Hailuo 2.3"
+release_date = "1764288000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

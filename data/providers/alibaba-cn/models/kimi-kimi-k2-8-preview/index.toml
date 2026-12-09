@@ -1,0 +1,24 @@
+id = "kimi/kimi-k2.8-preview"
+last_updated = "1789524422"
+name = "kimi/kimi-k2.8-preview"
+release_date = "1789524422"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 1048576
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.254785358
+input = 0.97417931
+output = 4.04659098

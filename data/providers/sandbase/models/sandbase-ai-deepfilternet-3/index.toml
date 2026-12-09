@@ -1,0 +1,7 @@
+id = "sandbase-ai/deepfilternet-3"
+name = "DeepFilterNet 3"
+release_date = "1767828862"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

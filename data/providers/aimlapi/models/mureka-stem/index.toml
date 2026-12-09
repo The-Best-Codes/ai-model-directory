@@ -1,0 +1,6 @@
+id = "mureka/stem"
+name = "Mureka Stem Separation"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

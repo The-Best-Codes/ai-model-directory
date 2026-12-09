@@ -1,0 +1,11 @@
+id = "text2vec-base-chinese"
+name = "Text2vec Base Chinese"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052

@@ -1,0 +1,16 @@
+id = "infer/deepseek-v4-pro:balanced"
+name = "deepseek-v4-pro (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 1.21
+output = 3.63

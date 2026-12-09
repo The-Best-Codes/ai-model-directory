@@ -1,0 +1,7 @@
+id = "kimi-latest-uncensored"
+name = "kimi-latest-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

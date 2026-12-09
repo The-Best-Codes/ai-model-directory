@@ -1,0 +1,14 @@
+id = "gpt-5.5-pro"
+name = "GPT-5.5 Pro"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 29.973
+output = 179.838

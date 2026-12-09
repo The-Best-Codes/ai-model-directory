@@ -1,0 +1,7 @@
+id = "gemini-4-argon-uncensored"
+name = "gemini-4-argon-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

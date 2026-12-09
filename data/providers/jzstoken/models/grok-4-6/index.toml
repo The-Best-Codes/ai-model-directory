@@ -1,0 +1,15 @@
+id = "grok-4.6"
+name = "grok-4.6"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4865
+cache_write = 0.3892
+input = 0.3892
+output = 1.9461

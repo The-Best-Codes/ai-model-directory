@@ -1,0 +1,6 @@
+id = "fal-ai/speech-to-text"
+name = "fal-ai/speech-to-text"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

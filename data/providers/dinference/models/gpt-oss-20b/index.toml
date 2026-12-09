@@ -1,0 +1,6 @@
+id = "gpt-oss-20b"
+name = "GPT OSS 20B"
+
+[pricing]
+input = 0.0525
+output = 0.1875

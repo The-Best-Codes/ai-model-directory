@@ -1,0 +1,12 @@
+id = "deepseek-ai/DeepSeek-V4.1-Flash"
+name = "DeepSeek V4.1 Flash"
+
+[features]
+attachment = true
+reasoning = true
+
+[pricing]
+cache_read = 0.003
+cache_write = 0.1875
+input = 0.15
+output = 0.6

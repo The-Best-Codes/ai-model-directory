@@ -1,0 +1,21 @@
+id = "qwen-mt-lite"
+name = "qwen-mt-lite"
+release_date = "1763510400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.12
+output = 0.36

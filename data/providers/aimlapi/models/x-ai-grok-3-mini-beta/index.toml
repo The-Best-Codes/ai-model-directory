@@ -1,0 +1,11 @@
+id = "x-ai/grok-3-mini-beta"
+name = "Grok 3 Beta Mini"
+release_date = "1757376000"
+
+[limit]
+context = 131000
+output = 130000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

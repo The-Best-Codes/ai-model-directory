@@ -1,0 +1,9 @@
+id = "gemini-3.1-flash-image"
+name = "Gemini 3.1 Flash Image"
+
+[limit]
+output = 32768
+
+[pricing]
+input = 0.1575
+output = 18.9

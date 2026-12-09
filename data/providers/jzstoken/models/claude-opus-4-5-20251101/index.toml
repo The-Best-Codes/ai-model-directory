@@ -1,0 +1,15 @@
+id = "claude-opus-4-5-20251101"
+name = "claude-opus-4-5-20251101"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0156
+cache_write = 1.9461
+input = 1.5569
+output = 7.7844

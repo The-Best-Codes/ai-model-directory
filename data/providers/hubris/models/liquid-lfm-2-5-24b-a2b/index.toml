@@ -1,0 +1,23 @@
+id = "liquid/lfm-2.5-24b-a2b"
+name = "LiquidAI: LFM2.5-24B-A2B"
+release_date = "1796781061"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0384086190886
+input = 0.0768172381772
+output = 1.07410432559

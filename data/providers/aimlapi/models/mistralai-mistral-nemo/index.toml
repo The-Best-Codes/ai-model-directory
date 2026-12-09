@@ -1,0 +1,11 @@
+id = "mistralai/mistral-nemo"
+name = "Mistral NeMo"
+release_date = "1757376000"
+
+[limit]
+context = 128000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,9 @@
+id = "fal-ai/flux-2-pro"
+name = "fal-ai/flux-2-pro"
+
+[limit]
+context = 2048
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

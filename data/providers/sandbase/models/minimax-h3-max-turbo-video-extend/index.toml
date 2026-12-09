@@ -1,0 +1,7 @@
+id = "minimax/h3-max-turbo/video-extend"
+name = "MiniMax H3 Max Turbo Video Extend"
+release_date = "1790890894"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

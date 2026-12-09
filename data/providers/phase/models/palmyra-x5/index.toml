@@ -1,0 +1,20 @@
+id = "palmyra-x5"
+name = "Writer: Palmyra X5"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1040000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.6584
+output = 6.5832

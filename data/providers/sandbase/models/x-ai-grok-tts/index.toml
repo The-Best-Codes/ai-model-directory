@@ -1,0 +1,7 @@
+id = "x-ai/grok-tts"
+name = "xAI Text to Speech"
+release_date = "1773706903"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

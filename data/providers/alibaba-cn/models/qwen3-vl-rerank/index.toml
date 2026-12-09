@@ -1,0 +1,14 @@
+id = "qwen3-vl-rerank"
+last_updated = "1769682222"
+name = "Qwen3-VL-Rerank"
+release_date = "1769682222"
+
+[features]
+attachment = true
+
+[limit]
+input = 120000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]

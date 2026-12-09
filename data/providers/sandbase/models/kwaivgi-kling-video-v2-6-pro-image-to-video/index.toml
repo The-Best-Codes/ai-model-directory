@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/v2.6/pro/image-to-video"
+name = "Kling V2.6 Pro Image to Video"
+release_date = "1764666106"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

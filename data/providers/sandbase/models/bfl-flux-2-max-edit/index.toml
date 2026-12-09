@@ -1,0 +1,7 @@
+id = "bfl/flux-2/max/edit"
+name = "Flux 2 Max Edit"
+release_date = "1765892823"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

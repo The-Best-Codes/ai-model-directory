@@ -1,0 +1,22 @@
+id = "openrouter/nvidia/nemotron-3-nano-30b-a3b"
+name = "NVIDIA: Nemotron 3 Nano 30B A3B"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.018357
+input = 0.091785
+output = 0.36714

@@ -1,0 +1,13 @@
+id = "openrouter/mongodb/voyage-4-lite"
+name = "VoyageAI by MongoDB: voyage-4-lite"
+release_date = "1793765411"
+
+[limit]
+context = 32000
+output = 28800
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.030595

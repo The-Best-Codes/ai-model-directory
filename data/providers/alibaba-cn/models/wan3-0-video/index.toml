@@ -1,7 +1,7 @@
 id = "wan3.0-video"
-last_updated = "1785999600"
+last_updated = "1785997492"
 name = "Wan3.0-Video"
-release_date = "1785999600"
+release_date = "1785997492"
 
 [features]
 attachment = true

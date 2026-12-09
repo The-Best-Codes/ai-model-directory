@@ -1,0 +1,8 @@
+id = "o1"
+name = "o1"
+
+[pricing]
+cache_read = 0.722091679416
+cache_write = 1.80522919998
+input = 1.44418335883
+output = 5.77673343533

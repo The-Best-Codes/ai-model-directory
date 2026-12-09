@@ -1,0 +1,7 @@
+id = "minimax/hailuo/2.3/standard/image-to-video"
+name = "MiniMax Hailuo 2.3 Standard Image to Video"
+release_date = "1761570679"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

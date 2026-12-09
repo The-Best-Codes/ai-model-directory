@@ -1,0 +1,11 @@
+id = "kling/kling-v3-image-generation"
+last_updated = "1774532734"
+name = "Kling Image 3.0"
+release_date = "1774532734"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

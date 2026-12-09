@@ -1,0 +1,7 @@
+id = "topaz/upscale/image"
+name = "Topaz Upscale"
+release_date = "1751055774"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

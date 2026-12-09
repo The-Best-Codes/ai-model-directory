@@ -3,6 +3,7 @@ name = "auto/mistralai/mistral-small-24b-instruct-2501/eu-sovereign"
 
 [features]
 attachment = true
+tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,0 +1,11 @@
+id = "claude-haiku-5-5"
+name = "claude-haiku-5-5"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.005
+cache_write = 0.0625
+input = 0.05
+output = 0.25

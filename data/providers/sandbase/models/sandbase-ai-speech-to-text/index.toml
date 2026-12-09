@@ -1,0 +1,7 @@
+id = "sandbase-ai/speech-to-text"
+name = "Canary Speech to Text"
+release_date = "1743779334"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

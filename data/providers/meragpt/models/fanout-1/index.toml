@@ -1,0 +1,14 @@
+id = "fanout-1"
+name = "Fanout 1.1"
+
+[limit]
+context = 4096
+output = 160
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.04
+output = 0.16

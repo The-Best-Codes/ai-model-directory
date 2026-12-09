@@ -1,0 +1,7 @@
+id = "elevenlabs/v3_alpha"
+name = "Eleven v3 Alpha"
+release_date = "1767571200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

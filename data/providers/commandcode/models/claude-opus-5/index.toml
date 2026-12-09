@@ -1,0 +1,5 @@
+id = "claude-opus-5"
+name = "Claude Opus 5"
+
+[limit]
+context = 1000000

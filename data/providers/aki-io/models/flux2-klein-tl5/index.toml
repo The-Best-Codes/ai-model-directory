@@ -1,0 +1,11 @@
+id = "flux2-klein-tl5"
+name = "Flux.2 [klein] TL5"
+open_weights = true
+release_date = "1769177058"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

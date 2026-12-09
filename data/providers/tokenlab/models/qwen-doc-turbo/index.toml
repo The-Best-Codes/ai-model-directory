@@ -1,0 +1,23 @@
+id = "qwen-doc-turbo"
+name = "qwen-doc-turbo"
+release_date = "1753228800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 253952
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0174
+cache_write = 0.10875
+input = 0.087
+output = 0.144

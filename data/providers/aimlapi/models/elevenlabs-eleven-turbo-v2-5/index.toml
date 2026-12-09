@@ -1,0 +1,7 @@
+id = "elevenlabs/eleven_turbo_v2_5"
+name = "Eleven Turbo v2.5"
+release_date = "1767571200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

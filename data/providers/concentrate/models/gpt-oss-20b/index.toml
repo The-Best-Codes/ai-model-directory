@@ -1,0 +1,22 @@
+id = "gpt-oss-20b"
+name = "OpenAI gpt-oss 20B"
+release_date = "1754352000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 16384
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07
+output = 0.3

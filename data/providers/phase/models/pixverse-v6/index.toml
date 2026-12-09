@@ -1,0 +1,6 @@
+id = "pixverse-v6"
+name = "PixVerse v6"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

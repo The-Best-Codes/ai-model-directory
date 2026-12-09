@@ -1,0 +1,20 @@
+id = "skyfall-36b-v2"
+name = "TheDrummer: Skyfall 36B V2"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.6035
+output = 0.8778

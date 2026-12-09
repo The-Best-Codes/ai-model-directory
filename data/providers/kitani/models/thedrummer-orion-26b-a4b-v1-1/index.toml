@@ -1,0 +1,20 @@
+id = "TheDrummer/Orion-26B-A4B-v1.1"
+name = "Orion 26B A4B v1.1"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 16384
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0.45

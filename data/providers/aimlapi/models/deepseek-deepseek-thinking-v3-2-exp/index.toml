@@ -1,0 +1,11 @@
+id = "deepseek/deepseek-thinking-v3.2-exp"
+name = "DeepSeek V3.2 Exp"
+release_date = "1759449600"
+
+[limit]
+context = 128000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

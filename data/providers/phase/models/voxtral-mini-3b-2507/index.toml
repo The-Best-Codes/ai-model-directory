@@ -1,0 +1,6 @@
+id = "voxtral-mini-3b-2507"
+name = "Voxtral Mini 3B 2507"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

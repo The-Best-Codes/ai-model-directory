@@ -1,0 +1,19 @@
+id = "infer/gemini-3.1-flash-lite-image:official"
+name = "gemini-3.1-flash-lite-image (official)"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.3125
+output = 1.875

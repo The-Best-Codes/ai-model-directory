@@ -1,0 +1,22 @@
+id = "perplexity-sonar-pro"
+name = "perplexity-sonar-pro"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 919328
+input = 919328
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 7.2
+input = 7.2
+output = 36

@@ -1,0 +1,5 @@
+id = "gpt-6.1-terra"
+name = "gpt-6.1-terra"
+
+[features]
+tool_call = true

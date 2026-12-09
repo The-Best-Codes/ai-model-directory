@@ -1,0 +1,8 @@
+id = "llama-3.1-70b"
+name = "llama-3.1-70b"
+
+[pricing]
+cache_read = 4.376313208
+cache_write = 5.47039151
+input = 4.376313208
+output = 8.752626416

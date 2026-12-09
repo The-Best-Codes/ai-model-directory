@@ -1,0 +1,10 @@
+id = "all-minilm-l6-v2"
+name = "all-minilm-l6-v2"
+open_weights = true
+release_date = "1786460141"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]

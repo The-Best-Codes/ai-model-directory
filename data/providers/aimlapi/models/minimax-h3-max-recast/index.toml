@@ -1,0 +1,7 @@
+id = "minimax/h3-max-recast"
+name = "MiniMax H3 Max Recast"
+release_date = "1790812800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

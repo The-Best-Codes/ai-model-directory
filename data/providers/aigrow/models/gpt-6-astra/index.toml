@@ -1,0 +1,9 @@
+id = "gpt-6-astra"
+name = "GPT-6 Astra"
+
+[limit]
+context = 1050000
+
+[pricing]
+input = 2.5
+output = 12.5

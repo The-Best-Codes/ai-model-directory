@@ -1,0 +1,24 @@
+id = "minimax-m2.7"
+name = "MiniMax: MiniMax M2.7"
+open_weights = true
+release_date = "1773836697"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 196608
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00612048447972
+input = 0.0306024223986
+output = 0.122409689594

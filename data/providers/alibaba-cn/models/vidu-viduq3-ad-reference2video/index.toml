@@ -1,0 +1,11 @@
+id = "vidu/viduq3-ad_reference2video"
+last_updated = "1783582010"
+name = "ViduQ3-Ad_reference2video"
+release_date = "1783582010"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

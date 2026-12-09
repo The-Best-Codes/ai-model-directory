@@ -1,0 +1,11 @@
+id = "wanx-v1-0521"
+last_updated = "1716386246"
+name = "万相-文本生成图像-2024-05-21"
+release_date = "1716386246"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

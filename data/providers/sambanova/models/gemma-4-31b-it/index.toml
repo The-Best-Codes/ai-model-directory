@@ -1,0 +1,10 @@
+id = "gemma-4-31B-it"
+name = "gemma-4-31B-it"
+
+[limit]
+context = 131072
+output = 131072
+
+[pricing]
+input = 0.38
+output = 1.15

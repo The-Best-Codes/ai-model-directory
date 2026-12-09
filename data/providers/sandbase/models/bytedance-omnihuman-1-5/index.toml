@@ -1,0 +1,7 @@
+id = "bytedance/omnihuman/1.5"
+name = "ByteDance OmniHuman 1.5"
+release_date = "1758636056"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

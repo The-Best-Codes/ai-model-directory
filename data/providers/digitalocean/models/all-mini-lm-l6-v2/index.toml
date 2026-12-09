@@ -1,0 +1,10 @@
+id = "all-mini-lm-l6-v2"
+name = "All MiniLM L6 v2"
+open_weights = true
+release_date = "1727124486"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.009

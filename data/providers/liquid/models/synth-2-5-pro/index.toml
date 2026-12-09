@@ -1,0 +1,22 @@
+id = "synth-2.5-pro"
+name = "synth-2.5-pro"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 30000
+input = 30000
+output = 30000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0499371
+input = 0.0998742
+output = 0.1997484

@@ -1,0 +1,11 @@
+id = "gemini-3.1-flash-lite-preview"
+name = "Gemini 3.1 Flash Lite Preview"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.0068
+input = 0.068
+output = 0.408

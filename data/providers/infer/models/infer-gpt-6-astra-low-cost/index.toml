@@ -1,0 +1,17 @@
+id = "infer/gpt-6-astra:low-cost"
+name = "gpt-6-astra (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12
+cache_write = 1.48
+input = 1.18
+output = 4.42

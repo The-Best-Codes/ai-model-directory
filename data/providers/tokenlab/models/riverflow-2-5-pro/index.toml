@@ -1,0 +1,7 @@
+id = "riverflow-2-5-pro"
+name = "riverflow-2-5-pro"
+release_date = "1780617600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,5 @@
+id = "intfloat/multilingual-e5-large"
+name = "multilingual-e5-large"
+
+[limit]
+context = 512

@@ -5,6 +5,6 @@ name = "Ministral 3 14B Instruct (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0061
-input = 0.0507
-output = 0.0507
+cache_read = 0.002
+input = 0.0549
+output = 0.0549

@@ -1,0 +1,14 @@
+id = "olmOCR-2-7B-1025"
+name = "olmOCR 2 7B 1025"
+open_weights = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.25
+output = 0.5

@@ -1,0 +1,7 @@
+id = "klingai/video-o1-video-to-video-edit"
+name = "Kling Video O1 Video to Video Edit"
+release_date = "1764720000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,10 @@
+id = "glm-5.3-flash-free"
+name = "GLM 5.3 Flash福利版"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.00003
+input = 0.000114
+output = 0.0004

@@ -1,0 +1,5 @@
+id = "remm-slerp-l2-13b"
+name = "remm-slerp-l2-13b"
+
+[features]
+tool_call = true

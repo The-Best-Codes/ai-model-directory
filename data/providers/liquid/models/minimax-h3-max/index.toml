@@ -1,0 +1,12 @@
+id = "MiniMax-H3-Max"
+name = "MiniMax-H3-Max"
+release_date = "1796783629"
+
+[limit]
+context = 20000
+input = 20000
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

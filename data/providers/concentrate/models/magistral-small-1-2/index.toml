@@ -1,0 +1,22 @@
+id = "magistral-small-1.2"
+name = "Magistral Small 1.2"
+release_date = "1758153600"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 40000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.5
+output = 1.5

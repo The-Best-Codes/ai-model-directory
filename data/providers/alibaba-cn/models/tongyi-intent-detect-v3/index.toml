@@ -1,0 +1,20 @@
+id = "tongyi-intent-detect-v3"
+last_updated = "1734003205"
+name = "Intent-Detect-V3"
+release_date = "1734003205"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+input = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.059949496
+output = 0.14987374

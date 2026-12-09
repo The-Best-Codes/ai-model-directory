@@ -1,0 +1,23 @@
+id = "qwen3.7-max:thinking"
+name = "qwen3.7-max:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.29531388
+input = 1.4765694
+output = 4.4297082

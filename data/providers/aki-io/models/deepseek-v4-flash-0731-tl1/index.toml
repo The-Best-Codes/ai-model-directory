@@ -1,0 +1,23 @@
+id = "deepseek-v4-flash-0731-tl1"
+name = "Deepseek V4 Flash 0731 TL1"
+open_weights = true
+release_date = "1789049049"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 81920
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.15
+output = 0.5

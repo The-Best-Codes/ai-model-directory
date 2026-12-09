@@ -1,0 +1,13 @@
+id = "minimax-m2.7"
+name = "minimax-m2.7"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 204800
+output = 131072
+
+[modalities]
+output = [ "text" ]

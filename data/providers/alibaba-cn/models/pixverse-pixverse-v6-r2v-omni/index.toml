@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-v6-r2v-omni"
+last_updated = "1786442972"
+name = "PixVerse-V6-r2v-omni"
+release_date = "1786442972"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

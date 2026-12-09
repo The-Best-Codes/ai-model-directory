@@ -3,6 +3,7 @@ name = "infercom/google/gemma-4-31b-it"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 131072

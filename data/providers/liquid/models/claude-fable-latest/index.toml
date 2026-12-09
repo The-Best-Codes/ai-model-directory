@@ -1,0 +1,22 @@
+id = "claude-fable-latest"
+name = "claude-fable-latest"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1998844
+input = 7.995376
+output = 39.97688

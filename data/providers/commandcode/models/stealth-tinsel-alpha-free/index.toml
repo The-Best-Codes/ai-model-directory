@@ -1,0 +1,5 @@
+id = "stealth/tinsel-alpha:free"
+name = "Tinsel Alpha"
+
+[limit]
+context = 1048576

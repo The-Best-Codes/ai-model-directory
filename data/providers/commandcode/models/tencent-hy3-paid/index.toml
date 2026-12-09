@@ -1,0 +1,5 @@
+id = "tencent/hy3-paid"
+name = "Tencent Hy3"
+
+[limit]
+context = 262144

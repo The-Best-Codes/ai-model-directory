@@ -1,0 +1,20 @@
+id = "TheDrummer/Skyfall-31B-v4.2"
+name = "Skyfall 31B v4.2"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 16384
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.108
+output = 0.135

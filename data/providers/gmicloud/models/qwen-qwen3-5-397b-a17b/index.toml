@@ -1,0 +1,6 @@
+id = "Qwen/Qwen3.5-397B-A17B"
+name = "Qwen3.5 397B A17B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

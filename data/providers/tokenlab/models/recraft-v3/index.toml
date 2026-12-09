@@ -1,0 +1,7 @@
+id = "recraft-v3"
+name = "recraft-v3"
+release_date = "1730246400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

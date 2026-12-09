@@ -1,5 +1,5 @@
 id = "claude-fable-5-max-limit-inject"
-name = "Claude Fable 5 Max Limit Inject"
+name = "Claude Fable 5 Max Reverse Limit (Prompt Injected)"
 
 [features]
 attachment = true

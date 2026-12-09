@@ -1,0 +1,11 @@
+id = "wan2.2-i2v-flash"
+last_updated = "1754884380"
+name = "Wan2.2-I2V-Flash"
+release_date = "1754884380"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

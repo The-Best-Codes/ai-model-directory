@@ -1,0 +1,19 @@
+id = "qwen/qwen3.6-35b-a3b"
+name = "Qwen3.6 35B A3B"
+
+[features]
+attachment = false
+
+[limit]
+context = 208192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.071882148
+cache_write = 0.335450024
+input = 0.335450024
+output = 2.03666086

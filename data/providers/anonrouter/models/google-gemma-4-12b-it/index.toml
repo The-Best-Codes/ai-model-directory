@@ -1,0 +1,21 @@
+id = "google/gemma-4-12b-it"
+name = "Gemma 4 12B Instruct"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 15872
+output = 15872
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.173
+input = 0.35
+output = 2.3

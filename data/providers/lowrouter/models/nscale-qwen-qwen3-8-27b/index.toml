@@ -3,6 +3,7 @@ name = "nscale/qwen/qwen3.8-27b"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 1048576
@@ -12,5 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.202857168727
-output = 2.53570538135
+input = 0.202900593378
+output = 2.53624818948

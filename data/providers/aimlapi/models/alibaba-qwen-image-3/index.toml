@@ -1,0 +1,7 @@
+id = "alibaba/qwen-image-3"
+name = "Qwen Image 3"
+release_date = "1784678400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

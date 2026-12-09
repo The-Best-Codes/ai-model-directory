@@ -1,0 +1,7 @@
+id = "reconviagen/reconviagen-0.5"
+name = "ReconViaGen 0.5"
+release_date = "1775531907"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

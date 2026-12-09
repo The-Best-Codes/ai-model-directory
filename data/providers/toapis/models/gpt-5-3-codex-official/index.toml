@@ -1,0 +1,7 @@
+id = "gpt-5.3-codex-official"
+name = "GPT-5.3 Codex Official"
+
+[pricing]
+cache_read = 0.1468762652
+input = 1.468762652
+output = 11.750101216

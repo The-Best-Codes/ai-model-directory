@@ -1,0 +1,11 @@
+id = "bge-base-en-v1.5"
+name = "Bge Base En V1.5"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052

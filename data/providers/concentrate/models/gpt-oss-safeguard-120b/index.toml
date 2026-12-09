@@ -1,0 +1,22 @@
+id = "gpt-oss-safeguard-120b"
+name = "OpenAI gpt-oss Safeguard 120B"
+release_date = "1761696000"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 16384
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0.6

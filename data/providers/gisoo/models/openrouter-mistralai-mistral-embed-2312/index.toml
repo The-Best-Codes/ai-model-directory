@@ -1,0 +1,13 @@
+id = "openrouter/mistralai/mistral-embed-2312"
+name = "Mistral: Mistral Embed 2312"
+release_date = "1791480343"
+
+[limit]
+context = 8192
+output = 6553
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.152975

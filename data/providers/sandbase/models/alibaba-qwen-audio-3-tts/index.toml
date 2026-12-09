@@ -1,0 +1,7 @@
+id = "alibaba/qwen-audio-3-tts"
+name = "Qwen Audio 3.0 TTS Flash"
+release_date = "1785358988"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

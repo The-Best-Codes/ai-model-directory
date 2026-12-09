@@ -1,0 +1,5 @@
+id = "gemini-3.7-flash-uncensored"
+name = "gemini-3.7-flash-uncensored"
+
+[features]
+tool_call = true

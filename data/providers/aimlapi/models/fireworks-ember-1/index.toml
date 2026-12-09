@@ -1,0 +1,11 @@
+id = "fireworks/ember-1"
+name = "Ember-1"
+release_date = "1790121600"
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,10 @@
+id = "deepseek-v4-flash-fast"
+name = "deepseek-v4-flash-fast"
+
+[limit]
+context = 400000
+output = 65536
+
+[pricing]
+input = 0.03971
+output = 0.07941

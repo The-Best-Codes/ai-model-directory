@@ -1,0 +1,22 @@
+id = "inclusionai/ling-3.1-flash"
+name = "Ling 3.1 Flash"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.13
+cache_write = 0.13
+input = 0.13
+output = 0.38

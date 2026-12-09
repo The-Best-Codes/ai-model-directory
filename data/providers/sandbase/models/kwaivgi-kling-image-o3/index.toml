@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-image/o3"
+name = "Kling Image O3 Text to Image"
+release_date = "1770142392"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

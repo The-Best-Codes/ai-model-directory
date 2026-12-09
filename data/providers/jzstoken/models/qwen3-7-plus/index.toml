@@ -1,0 +1,18 @@
+id = "qwen3.7-plus"
+name = "qwen3.7-plus"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0311
+cache_write = 0.3114
+input = 0.3114
+output = 1.5569

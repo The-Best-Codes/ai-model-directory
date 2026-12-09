@@ -1,0 +1,7 @@
+id = "seedream-5.0-pro"
+name = "seedream-5.0-pro"
+release_date = "1783468800"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

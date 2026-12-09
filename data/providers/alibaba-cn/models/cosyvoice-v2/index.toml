@@ -1,0 +1,11 @@
+id = "cosyvoice-v2"
+last_updated = "1748340642"
+name = "CosyVoice-v2"
+release_date = "1748340642"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

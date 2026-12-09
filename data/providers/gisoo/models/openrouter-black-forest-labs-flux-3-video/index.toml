@@ -1,0 +1,7 @@
+id = "openrouter/black-forest-labs/flux-3-video"
+name = "Black Forest Labs: FLUX 3 Video"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

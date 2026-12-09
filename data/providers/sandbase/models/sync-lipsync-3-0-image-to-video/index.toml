@@ -1,0 +1,7 @@
+id = "sync/lipsync/3.0/image-to-video"
+name = "Sync 3 Avatar Image to Video"
+release_date = "1782153744"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

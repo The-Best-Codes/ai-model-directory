@@ -1,0 +1,22 @@
+id = "openrouter/inclusionai/ling-3.0-flash"
+name = "inclusionAI: Ling 3.0 Flash"
+release_date = "1788039864"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.006425
+input = 0.032125
+output = 0.096375

@@ -1,0 +1,5 @@
+id = "skyfall-36b-v2"
+name = "skyfall-36b-v2"
+
+[features]
+tool_call = true

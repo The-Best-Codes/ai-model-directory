@@ -1,0 +1,6 @@
+id = "flux-3"
+name = "FLUX 3"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

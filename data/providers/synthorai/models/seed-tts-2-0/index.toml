@@ -1,0 +1,5 @@
+id = "seed-tts-2.0"
+name = "BytePlus Seed TTS 2.0"
+
+[limit]
+input = 4096

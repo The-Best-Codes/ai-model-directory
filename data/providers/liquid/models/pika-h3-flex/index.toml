@@ -1,0 +1,12 @@
+id = "pika-h3-flex"
+name = "pika-h3-flex"
+release_date = "1796783629"
+
+[limit]
+context = 16384
+input = 16384
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

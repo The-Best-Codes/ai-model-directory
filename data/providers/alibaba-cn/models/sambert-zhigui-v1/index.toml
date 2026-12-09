@@ -1,0 +1,11 @@
+id = "sambert-zhigui-v1"
+last_updated = "1742264475"
+name = "Sambert语音合成-知柜"
+release_date = "1742264475"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

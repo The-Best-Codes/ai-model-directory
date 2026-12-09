@@ -1,0 +1,11 @@
+id = "minimax/m1"
+name = "MiniMax M1"
+release_date = "1757376000"
+
+[limit]
+context = 1000000
+output = 40960
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

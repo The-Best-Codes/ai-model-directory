@@ -1,0 +1,11 @@
+id = "sambert-camila-v1"
+last_updated = "1742264427"
+name = "Sambert语音合成-Camila"
+release_date = "1742264427"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

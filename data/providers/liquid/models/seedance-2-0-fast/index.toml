@@ -1,0 +1,12 @@
+id = "seedance-2-0-fast"
+name = "seedance-2-0-fast"
+release_date = "1796783629"
+
+[limit]
+context = 37888
+input = 37888
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

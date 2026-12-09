@@ -1,0 +1,7 @@
+id = "google/gemini-tts"
+name = "Gemini 2.5 TTS"
+release_date = "1774031983"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

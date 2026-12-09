@@ -1,0 +1,6 @@
+id = "flux-2-klein-9b"
+name = "FLUX 2 Klein 9B"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

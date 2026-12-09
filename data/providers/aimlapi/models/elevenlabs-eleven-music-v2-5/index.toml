@@ -1,0 +1,7 @@
+id = "elevenlabs/eleven_music_v2_5"
+name = "Eleven Music v2.5"
+release_date = "1789344000"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

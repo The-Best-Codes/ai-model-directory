@@ -1,0 +1,22 @@
+id = "doubao-seed-2.0-code-preview-260215"
+name = "doubao-seed-2.0-code-preview-260215"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 127999
+input = 127999
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.391340561
+input = 0.782681122
+output = 3.896390803

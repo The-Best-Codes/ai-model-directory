@@ -3,15 +3,16 @@ name = "GLM-5.3-Flash"
 release_date = "1786636800"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 temperature = true
 
 [limit]
 context = 1000000
+output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

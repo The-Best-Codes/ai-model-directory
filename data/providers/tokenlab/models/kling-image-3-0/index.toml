@@ -1,0 +1,7 @@
+id = "kling-image-3-0"
+name = "kling-image-3-0"
+release_date = "1770249600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

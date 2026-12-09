@@ -1,0 +1,22 @@
+id = "orcacyber-minimax-m3.1-flash"
+name = "orcacyber-minimax-m3.1-flash"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 261632
+input = 261632
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1500558
+input = 0.8002976
+output = 1.6005952

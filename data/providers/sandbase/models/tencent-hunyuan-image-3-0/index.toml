@@ -1,0 +1,7 @@
+id = "tencent/hunyuan-image/3.0"
+name = "Hunyuan Image 3.0 Text to Image"
+release_date = "1759039493"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "wan-22-vace-fun-a14b/reframe"
+name = "Wan 2.2 Vace Reframe"
+release_date = "1763942400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

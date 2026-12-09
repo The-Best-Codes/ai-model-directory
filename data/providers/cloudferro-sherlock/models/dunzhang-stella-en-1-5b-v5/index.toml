@@ -1,0 +1,12 @@
+id = "dunzhang/stella_en_1.5B_v5"
+name = "Stella EN 1.5B v5"
+open_weights = true
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05

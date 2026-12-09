@@ -1,0 +1,12 @@
+id = "gemini-4-carbon"
+name = "Gemini 4 Carbon"
+release_date = "1794268800"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0675
+input = 1.35
+output = 6.75

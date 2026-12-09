@@ -1,0 +1,18 @@
+id = "claude-haiku-4-5-20251001"
+name = "claude-haiku-4-5-20251001"
+
+[features]
+attachment = true
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0156
+cache_write = 0.2335
+input = 0.1557
+output = 0.7784

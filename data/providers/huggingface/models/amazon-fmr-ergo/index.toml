@@ -6,11 +6,11 @@ release_date = "1795463965"
 attachment = false
 reasoning = true
 structured_output = true
-temperature = true
+temperature = false
 tool_call = true
 
 [limit]
-context = 1048576
+context = 1048568
 output = 131072
 
 [modalities]

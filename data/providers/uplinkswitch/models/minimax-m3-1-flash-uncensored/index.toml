@@ -1,0 +1,6 @@
+id = "minimax-m3.1-flash-uncensored"
+name = "minimax-m3.1-flash-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

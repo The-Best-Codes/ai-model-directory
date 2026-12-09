@@ -1,0 +1,6 @@
+id = "mj_imagine"
+name = "Midjourney MJ"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

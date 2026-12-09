@@ -1,0 +1,12 @@
+id = "seed-tts-2-0"
+name = "seed-tts-2-0"
+release_date = "1796783629"
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

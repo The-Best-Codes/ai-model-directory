@@ -1,5 +1,6 @@
 id = "voxtral-mini-tts-3"
-name = "Voxtral Mini TTS 3.0"
+name = "Voxtral Mini TTS 3"
+release_date = "1792454400"
 
 [features]
 attachment = false

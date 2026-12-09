@@ -1,7 +1,7 @@
 id = "qwen3-asr-flash"
-last_updated = "1787894903"
+last_updated = "1757309942"
 name = "Qwen3-ASR-Flash"
-release_date = "1787894903"
+release_date = "1757309942"
 
 [features]
 attachment = true

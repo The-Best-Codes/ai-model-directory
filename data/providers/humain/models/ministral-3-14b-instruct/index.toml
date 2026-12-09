@@ -1,0 +1,13 @@
+id = "ministral-3-14b-instruct"
+name = "ministral-3-14b-instruct"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 128000
+output = 8000
+
+[modalities]
+output = [ "text" ]

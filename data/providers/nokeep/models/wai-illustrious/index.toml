@@ -1,0 +1,7 @@
+id = "wai-illustrious"
+name = "WAI Illustrious"
+release_date = "1793923200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,6 @@
+id = "gemma-4-31b-isometry"
+name = "gemma-4-31b-isometry"
+
+[features]
+reasoning = true
+tool_call = true

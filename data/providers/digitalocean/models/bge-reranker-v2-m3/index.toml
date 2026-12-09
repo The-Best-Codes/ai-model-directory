@@ -1,0 +1,7 @@
+id = "bge-reranker-v2-m3"
+name = "BGE Reranker v2 m3"
+open_weights = true
+release_date = "1775636284"
+
+[pricing]
+input = 0.01

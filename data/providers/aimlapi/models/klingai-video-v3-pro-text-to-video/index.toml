@@ -1,0 +1,7 @@
+id = "klingai/video-v3-pro-text-to-video"
+name = "Kling 3.0 Pro Text to Video"
+release_date = "1770249600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

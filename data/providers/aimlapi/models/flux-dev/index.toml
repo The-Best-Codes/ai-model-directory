@@ -1,0 +1,7 @@
+id = "flux/dev"
+name = "Flux Dev"
+release_date = "1755475200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

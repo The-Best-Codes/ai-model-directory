@@ -1,0 +1,7 @@
+id = "cosyvoice-v3.5-plus"
+name = "cosyvoice-v3.5-plus"
+release_date = "1772150400"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

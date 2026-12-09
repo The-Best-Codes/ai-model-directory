@@ -1,0 +1,10 @@
+id = "gpt-5.4-mini"
+name = "GPT-5.4-Mini"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.045
+input = 0.45
+output = 2.7

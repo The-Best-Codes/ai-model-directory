@@ -1,0 +1,11 @@
+id = "tencent/hy3-preview"
+name = "tencent/hy3-preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06
+input = 0.18
+output = 0.6

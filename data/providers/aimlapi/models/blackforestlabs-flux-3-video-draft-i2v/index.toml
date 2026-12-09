@@ -1,0 +1,7 @@
+id = "blackforestlabs/flux-3-video-draft-i2v"
+name = "FLUX 3 Video Draft Image to Video"
+release_date = "1786492800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

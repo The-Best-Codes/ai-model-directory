@@ -1,0 +1,11 @@
+id = "gpt-5.6-luna"
+name = "gpt-5.6-luna"
+
+[limit]
+context = 1050000
+
+[pricing]
+cache_read = 0.014
+cache_write = 0.175
+input = 0.14
+output = 0.84

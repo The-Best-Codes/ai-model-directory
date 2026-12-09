@@ -1,0 +1,5 @@
+id = "google-tts-standard"
+name = "Google TTS Standard"
+
+[limit]
+input = 4096

@@ -1,0 +1,7 @@
+id = "klingai/image-o1"
+name = "Kling Image O1"
+release_date = "1764720000"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

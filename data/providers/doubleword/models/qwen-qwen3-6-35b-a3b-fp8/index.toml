@@ -1,0 +1,12 @@
+id = "Qwen/Qwen3.6-35B-A3B-FP8"
+name = "Qwen3.6 35B A3B"
+
+[features]
+attachment = true
+reasoning = true
+
+[pricing]
+cache_read = 0.14
+cache_write = 0.175
+input = 0.14
+output = 1

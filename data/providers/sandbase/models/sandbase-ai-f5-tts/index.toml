@@ -1,0 +1,7 @@
+id = "sandbase-ai/f5-tts"
+name = "F5 TTS"
+release_date = "1729123200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

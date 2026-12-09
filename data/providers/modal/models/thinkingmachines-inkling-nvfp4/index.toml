@@ -1,0 +1,14 @@
+id = "thinkingmachines/Inkling-NVFP4"
+name = "Inkling NVFP4"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.27
+input = 1.2
+output = 5

@@ -1,0 +1,6 @@
+id = "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8"
+name = "Qwen: Qwen3-VL-235B-A22B-Instruct-FP8"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

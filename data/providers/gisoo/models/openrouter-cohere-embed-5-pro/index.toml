@@ -1,0 +1,13 @@
+id = "openrouter/cohere/embed-5-pro"
+name = "Cohere: Embed 5 Pro"
+release_date = "1793765410"
+
+[limit]
+context = 128000
+output = 115200
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.18357

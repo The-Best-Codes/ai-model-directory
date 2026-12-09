@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/v4/flash/image-to-video"
+name = "Kling V4 Flash Image to Video"
+release_date = "1794787200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

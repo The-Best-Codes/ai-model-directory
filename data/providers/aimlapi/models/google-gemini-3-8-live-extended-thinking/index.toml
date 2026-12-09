@@ -1,0 +1,6 @@
+id = "google/gemini-3.8-live-extended-thinking"
+name = "Gemini 3.8 Live Extended Thinking"
+
+[limit]
+context = 131072
+output = 65536

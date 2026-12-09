@@ -1,0 +1,7 @@
+id = "alibaba/wan2.2-i2v-plus"
+name = "Wan 2.2 Plus Image to Video"
+release_date = "1763596800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

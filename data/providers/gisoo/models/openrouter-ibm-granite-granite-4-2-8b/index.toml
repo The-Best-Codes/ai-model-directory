@@ -1,0 +1,22 @@
+id = "openrouter/ibm-granite/granite-4.2-8b"
+name = "IBM: Granite 4.2 8B"
+release_date = "1788273754"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.022947
+input = 0.091785
+output = 0.229463

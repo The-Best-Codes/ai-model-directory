@@ -1,0 +1,23 @@
+id = "flux-1.1-pro-eu"
+name = "FLUX 1.1 Pro (EU)"
+release_date = "1789567088"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0.01
+cache_write = 0.01
+input = 0.01
+output = 0.4

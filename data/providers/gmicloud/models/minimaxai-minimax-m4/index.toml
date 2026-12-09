@@ -1,0 +1,11 @@
+id = "MiniMaxAI/MiniMax-M4"
+name = "MiniMaxAI/MiniMax-M4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.8
+output = 3.1

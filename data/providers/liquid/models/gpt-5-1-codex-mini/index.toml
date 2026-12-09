@@ -1,0 +1,22 @@
+id = "gpt-5.1-codex-mini"
+name = "gpt-5.1-codex-mini"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 400000
+input = 400000
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02494065
+input = 0.2494065
+output = 1.995252

@@ -1,0 +1,6 @@
+id = "Qwen/Qwen3-32B-FP8"
+name = "Qwen3 32B FP8"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

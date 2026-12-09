@@ -1,0 +1,22 @@
+id = "glm5.4-tl1"
+name = "GLM 5.4 TL1"
+release_date = "1796123827"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 81920
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3
+input = 1.5
+output = 4.5

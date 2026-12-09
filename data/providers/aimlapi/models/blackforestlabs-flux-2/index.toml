@@ -1,0 +1,7 @@
+id = "blackforestlabs/flux-2"
+name = "Flux 2"
+release_date = "1764115200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

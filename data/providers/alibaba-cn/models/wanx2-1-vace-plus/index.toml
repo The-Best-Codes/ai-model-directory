@@ -1,0 +1,11 @@
+id = "wanx2.1-vace-plus"
+last_updated = "1747152000"
+name = "Wan2.1-VACE-Plus"
+release_date = "1747152000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

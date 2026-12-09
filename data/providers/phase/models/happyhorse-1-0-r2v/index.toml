@@ -1,0 +1,6 @@
+id = "happyhorse-1.0-r2v"
+name = "HappyHorse 1.0 R2V"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

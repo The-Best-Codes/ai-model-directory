@@ -1,0 +1,7 @@
+id = "orcacyber-glm-5.3-flash"
+name = "orcacyber-glm-5.3-flash"
+
+[pricing]
+cache_read = 0.234705019244
+input = 1.25176010263
+output = 2.50352020526

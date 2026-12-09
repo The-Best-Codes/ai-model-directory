@@ -1,0 +1,6 @@
+id = "gemma-4-31b-garnet-v2"
+name = "gemma-4-31b-garnet-v2"
+
+[features]
+reasoning = true
+tool_call = true

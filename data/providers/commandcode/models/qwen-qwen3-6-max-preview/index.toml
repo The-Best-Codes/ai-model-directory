@@ -1,0 +1,5 @@
+id = "Qwen/Qwen3.6-Max-Preview"
+name = "Qwen 3.6 Max Preview"
+
+[limit]
+context = 200000

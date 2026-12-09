@@ -1,0 +1,8 @@
+id = "gpt-6.2-astra-official"
+name = "gpt-6.2-astra-official"
+
+[pricing]
+cache_read = 0.3357171776
+cache_write = 8.39292944
+input = 6.714343552
+output = 33.57171776

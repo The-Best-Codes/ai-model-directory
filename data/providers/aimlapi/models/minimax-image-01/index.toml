@@ -1,0 +1,6 @@
+id = "minimax/image-01"
+name = "MiniMax Image 01"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

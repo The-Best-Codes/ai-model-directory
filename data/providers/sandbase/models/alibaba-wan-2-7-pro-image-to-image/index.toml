@@ -1,0 +1,7 @@
+id = "alibaba/wan/2.7/pro/image-to-image"
+name = "Wan 2.7 Pro Image to Image"
+release_date = "1775046261"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

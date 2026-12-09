@@ -1,0 +1,7 @@
+id = "sonilo/1.1/text-to-sound-effects"
+name = "Sonilo 1.1 Text to Sound Effects"
+release_date = "1784627055"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

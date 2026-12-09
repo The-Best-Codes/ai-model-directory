@@ -1,0 +1,5 @@
+id = "claude-opus-5-uncensored"
+name = "claude-opus-5-uncensored"
+
+[features]
+tool_call = true

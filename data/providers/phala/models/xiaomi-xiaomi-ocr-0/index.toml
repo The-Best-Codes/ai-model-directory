@@ -1,0 +1,24 @@
+id = "xiaomi/xiaomi-ocr-0"
+name = "Xiaomi: Xiaomi-OCR-0"
+open_weights = true
+release_date = "1795348284"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.03
+output = 0.03

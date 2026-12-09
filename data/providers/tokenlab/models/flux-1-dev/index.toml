@@ -1,0 +1,11 @@
+id = "flux-1-dev"
+name = "flux-1-dev"
+release_date = "1722470400"
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

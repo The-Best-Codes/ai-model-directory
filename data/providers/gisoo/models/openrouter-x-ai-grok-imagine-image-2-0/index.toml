@@ -1,0 +1,11 @@
+id = "openrouter/x-ai/grok-imagine-image-2.0"
+name = "xAI: Grok Imagine Image 2.0"
+release_date = "1791480342"
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

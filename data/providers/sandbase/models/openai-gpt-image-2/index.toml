@@ -1,0 +1,7 @@
+id = "openai/gpt-image-2"
+name = "GPT Image 2 Text to Image"
+release_date = "1776798920"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

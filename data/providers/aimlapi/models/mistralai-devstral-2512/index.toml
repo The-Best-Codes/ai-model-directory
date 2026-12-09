@@ -1,0 +1,10 @@
+id = "mistralai/devstral-2512"
+name = "Devstral 2 2512"
+release_date = "1765238400"
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,12 @@
+id = "mistralai/mistral-small-3-1-24b-instruct-2503"
+name = "mistral-small-3-1-24b-instruct-2503"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

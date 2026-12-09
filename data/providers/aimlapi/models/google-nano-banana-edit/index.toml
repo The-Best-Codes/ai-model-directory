@@ -1,0 +1,7 @@
+id = "google/nano-banana-edit"
+name = "Nano Banana Edit"
+release_date = "1772150400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

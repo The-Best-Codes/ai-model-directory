@@ -1,0 +1,13 @@
+id = "magistral-small-2509"
+name = "magistral-small-2509"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 128000
+output = 40000
+
+[modalities]
+output = [ "text" ]

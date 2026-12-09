@@ -1,0 +1,11 @@
+id = "gpt-6-astra"
+name = "gpt-6-astra"
+
+[limit]
+context = 1050000
+
+[pricing]
+cache_read = 0.7
+cache_write = 8.75
+input = 7
+output = 35

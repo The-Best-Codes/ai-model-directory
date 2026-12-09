@@ -1,0 +1,7 @@
+id = "openai/tts-1"
+name = "TTS-1"
+release_date = "1767571200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

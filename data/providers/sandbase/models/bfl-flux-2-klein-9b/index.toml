@@ -1,0 +1,7 @@
+id = "bfl/flux-2/klein/9b"
+name = "Flux 2 Klein 9B Text to Image"
+release_date = "1768479858"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

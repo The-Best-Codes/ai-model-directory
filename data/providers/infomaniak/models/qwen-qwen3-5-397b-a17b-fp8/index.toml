@@ -1,0 +1,13 @@
+id = "Qwen/Qwen3.5-397B-A17B-FP8"
+name = "Qwen/Qwen3.5-397B-A17B-FP8"
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.93653764
+output = 4.21441938

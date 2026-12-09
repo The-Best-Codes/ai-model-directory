@@ -1,0 +1,17 @@
+id = "infer/kimi-k3.1-pro:balanced"
+name = "kimi-k3.1-pro (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.33
+cache_write = 3.24
+input = 3.24
+output = 16.94

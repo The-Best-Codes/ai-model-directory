@@ -1,0 +1,16 @@
+id = "qwen3.5-livetranslate-flash-realtime-2026-05-19"
+last_updated = "1779179141"
+name = "Qwen3.5-LiveTranslate-Flash-Realtime-2026-05-19"
+release_date = "1779179141"
+
+[features]
+attachment = true
+
+[limit]
+context = 53248
+input = 49152
+output = 4096
+
+[modalities]
+input = [ "audio", "image" ]
+output = [ "audio", "text" ]

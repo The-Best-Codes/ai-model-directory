@@ -1,0 +1,10 @@
+id = "mistralai/mistral-medium-3-5"
+name = "Medium 3.5"
+release_date = "1777507200"
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,11 @@
+id = "wanx2.1-i2v-plus"
+last_updated = "1737343802"
+name = "Wan2.1-I2V-Plus"
+release_date = "1737343802"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

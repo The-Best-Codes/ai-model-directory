@@ -1,0 +1,20 @@
+id = "whisper-1-us"
+name = "Whisper 1 (US)"
+release_date = "1789567106"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 0
+output = 0

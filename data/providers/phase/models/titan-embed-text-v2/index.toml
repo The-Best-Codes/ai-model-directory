@@ -1,0 +1,11 @@
+id = "titan-embed-text-v2"
+name = "Titan Text Embeddings V2"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.022

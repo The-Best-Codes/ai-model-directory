@@ -1,0 +1,11 @@
+id = "deepseek-ai/DeepSeek-V4-Pro"
+name = "DeepSeek-V4-Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.07975
+input = 0.957
+output = 1.914

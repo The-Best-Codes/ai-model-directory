@@ -1,0 +1,7 @@
+id = "stabilityai/venice-sd35"
+name = "Stable Diffusion 3.5 Large"
+release_date = "1743033600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

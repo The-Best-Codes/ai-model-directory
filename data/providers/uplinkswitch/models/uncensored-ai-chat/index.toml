@@ -1,0 +1,5 @@
+id = "uncensored-ai-chat"
+name = "uncensored-ai-chat"
+
+[features]
+tool_call = true

@@ -1,0 +1,7 @@
+id = "klingai/video-v3-motion-control"
+name = "Kling 3.0 Motion Control"
+release_date = "1781049600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,6 @@
+id = "gemini-3-pro-preview"
+name = "gemini-3-pro-preview"
+
+[pricing]
+input = 1.3128939624
+output = 7.8773637744

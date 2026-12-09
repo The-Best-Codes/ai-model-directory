@@ -1,0 +1,7 @@
+id = "bytedance/seedream-v5-lite"
+name = "Seedream 5.0 Lite"
+release_date = "1771804800"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

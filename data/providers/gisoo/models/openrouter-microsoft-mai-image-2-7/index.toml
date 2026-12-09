@@ -1,0 +1,15 @@
+id = "openrouter/microsoft/mai-image-2.7"
+name = "Microsoft AI: MAI-Image-2.7"
+release_date = "1794975009"
+
+[limit]
+context = 4096
+output = 1024
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 7.64875
+output = 52.0115

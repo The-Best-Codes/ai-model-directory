@@ -1,0 +1,8 @@
+id = "qwen-plus-character"
+name = "qwen-plus-character"
+
+[pricing]
+cache_read = 0.547039151
+cache_write = 0.68379893875
+input = 0.547039151
+output = 1.53170962335

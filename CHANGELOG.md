@@ -1,5 +1,13790 @@
 # Changelog
 
+## Run at 1796783850
+
+### Summary
+
+- **Total models currently tracked: 34343** across 238 providers
+- Providers with changes this run: 234
+- Total models added: 9166
+- Total models removed: 88
+- Total field changes: 4806
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 27 | 61 |
+| `knowledge_cutoff` | 2 | 25 | 0 |
+| `release_date` | 0 | 50 | 51 |
+| `last_updated` | 2 | 0 | 50 |
+| `open_weights` | 0 | 23 | 0 |
+| `features.attachment` | 2 | 47 | 3 |
+| `features.reasoning` | 0 | 24 | 0 |
+| `features.structured_output` | 2 | 57 | 218 |
+| `features.temperature` | 0 | 7 | 4 |
+| `features.tool_call` | 2 | 78 | 3 |
+| `pricing.input` | 2 | 64 | 1163 |
+| `pricing.output` | 2 | 55 | 1024 |
+| `pricing.reasoning` | 0 | 1 | 0 |
+| `pricing.cache_read` | 18 | 30 | 944 |
+| `pricing.cache_write` | 3 | 6 | 430 |
+| `pricing.input_audio` | 2 | 5 | 0 |
+| `pricing.output_audio` | 0 | 6 | 0 |
+| `limit.context` | 0 | 39 | 16 |
+| `limit.input` | 0 | 0 | 8 |
+| `limit.output` | 0 | 34 | 89 |
+| `modalities.input` | 2 | 47 | 4 |
+| `modalities.output` | 2 | 72 | 0 |
+
+<details>
+<summary><strong>Full details</strong></summary>
+
+<details>
+<summary><strong>302ai</strong> — 285 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 285
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>abacus</strong> — 138 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 138
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `gemini-nano-banana-3`
+- `nano_banana3`
+- `nano_banana3_upscale`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>abliteratedllm</strong> — 17 models, 17 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 17
+- Models added: 17
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (17)</summary>
+
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-1017-ultrafast`
+- `deepseek-v4.1-flash-original`
+- `ember-1`
+- `glm-5.3`
+- `glm-5.3-cyber-abliterated`
+- `glm-5.3-fast`
+- `glm-5.3-flash`
+- `glm-5.3-flash-abliterated`
+- `kimi-k3`
+- `kimi-k3-fast`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-abliterated`
+- `minimax-m3`
+- `muse-spark-open`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>above</strong> — 9 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>adzuki</strong> — 12 models, 12 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 12
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (12)</summary>
+
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-TP`
+- `deepseek-v4.1-flash`
+- `doubao-seed-2.0-lite`
+- `doubao-seed-2.1-lite`
+- `doubao-seed-2.1-pro`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `minimax-m3`
+- `qwen3.8-max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>agnes</strong> — 14 models, 0 added, 0 removed, 78 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 0
+- Models removed: 0
+- Total field changes: 78
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 10 | 0 |
+| `features.attachment` | 0 | 10 | 0 |
+| `features.reasoning` | 0 | 5 | 0 |
+| `features.temperature` | 0 | 5 | 0 |
+| `features.tool_call` | 0 | 5 | 0 |
+| `pricing.input` | 0 | 5 | 0 |
+| `pricing.output` | 0 | 5 | 0 |
+| `pricing.cache_read` | 0 | 5 | 0 |
+| `limit.context` | 0 | 4 | 0 |
+| `limit.output` | 0 | 4 | 0 |
+| `modalities.input` | 0 | 10 | 0 |
+| `modalities.output` | 0 | 10 | 0 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ai-router</strong> — 5 models, 5 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 5
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (5)</summary>
+
+- `gpt-5.4`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aiand</strong> — 13 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>aigateway</strong> — 1136 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1136
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>aigrow</strong> — 19 models, 19 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 19
+- Models added: 19
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (19)</summary>
+
+- `claude-fable-5.1`
+- `claude-fable-5.2`
+- `claude-haiku-5.5`
+- `claude-opus-5.5`
+- `claude-sonnet-5.5`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-2.6-flare`
+- `grok-4.7`
+- `kimi-k3.1-pro`
+- `qwen3.8-max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aihubmix</strong> — 1008 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1008
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `gemini-nano-banana-3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aimlapi</strong> — 813 models, 813 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 813
+- Models added: 813
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (813)</summary>
+
+- `aai/slam-1`
+- `aai/universal`
+- `aimlapi/deepseek-v4.1-flash-uncensored`
+- `aimlapi/dynamic-router`
+- `aimlapi/inkling-2-mini-uncensored`
+- `aimlapi/qwen4-35b-a3b-uncensored`
+- `aimlapi/seedance-2.5-flash-uncensored`
+- `aimlapi/seedance-2.5-uncensored`
+- `aimlapi/seedream-5.5-uncensored`
+- `aion-labs/aion-2.0`
+- `aion-labs/aion-3.0`
+- `aion-labs/aion-3.0-mini`
+- `aion-labs/aion-3.5`
+- `aion-labs/aion-3.5-mini`
+- `aion-labs/aion-rp-llama-3.1-8b`
+- `alibaba/custom:happyhorse-1.0`
+- `alibaba/custom:happyhorse-1.1`
+- `alibaba/glm-5.1`
+- `alibaba/glm-5.2`
+- `alibaba/glm-5.2-fast-preview`
+- `alibaba/happy-wan`
+- `alibaba/happyhorse-1-0`
+- `alibaba/happyhorse-1-1`
+- `alibaba/happyhorse-1.0-i2v`
+- `alibaba/happyhorse-1.0-r2v`
+- `alibaba/happyhorse-1.0-t2v`
+- `alibaba/happyhorse-1.0-video-edit`
+- `alibaba/kimi-k3`
+- `alibaba/qwen-image`
+- `alibaba/qwen-image-2-0`
+- `alibaba/qwen-image-2-0-pro`
+- `alibaba/qwen-image-2.0`
+- `alibaba/qwen-image-2.0-pro`
+- `alibaba/qwen-image-3`
+- `alibaba/qwen-image-3-edit`
+- `alibaba/qwen-max`
+- `alibaba/qwen-plus`
+- `alibaba/qwen-text-embedding-v3`
+- `alibaba/qwen-text-embedding-v4`
+- `alibaba/qwen3-32b`
+- `alibaba/qwen3-next-80b-a3b-instruct`
+- `alibaba/qwen3-tts-flash`
+- `alibaba/qwen3-vl-plus`
+- `alibaba/qwen3.5-flash`
+- `alibaba/qwen3.5-omni-flash`
+- `alibaba/qwen3.5-omni-plus`
+- `alibaba/qwen3.5-plus`
+- `alibaba/qwen3.5-plus-20260218`
+- `alibaba/qwen3.6-27b`
+- `alibaba/qwen3.6-35b-a3b`
+- `alibaba/qwen3.6-flash`
+- `alibaba/qwen3.6-plus`
+- `alibaba/qwen3.7-max`
+- `alibaba/qwen3.7-plus`
+- `alibaba/qwen3.8-2.4t-a95b`
+- `alibaba/qwen3.8-27b`
+- `alibaba/qwen3.8-flash`
+- `alibaba/qwen3.8-max`
+- `alibaba/qwen3.8-max-prime`
+- `alibaba/qwen3.8-omni-flash`
+- `alibaba/qwen4-35b-a3b`
+- `alibaba/qwen4-35b-a3b-tee`
+- `alibaba/qwen4-max`
+- `alibaba/text-embedding-v3`
+- `alibaba/text-embedding-v4`
+- `alibaba/wan-2-6-i2v`
+- `alibaba/wan-2-6-image`
+- `alibaba/wan-2-6-image-to-video-flash`
+- `alibaba/wan-2-6-r2v`
+- `alibaba/wan-2-6-t2v`
+- `alibaba/wan-2-7-i2v`
+- `alibaba/wan-2-7-image`
+- `alibaba/wan-2-7-image-pro`
+- `alibaba/wan-2-7-r2v`
+- `alibaba/wan-2-7-t2v`
+- `alibaba/wan-3-0-video`
+- `alibaba/wan2.1-t2v-plus`
+- `alibaba/wan2.1-t2v-turbo`
+- `alibaba/wan2.2-14b-animate-move`
+- `alibaba/wan2.2-14b-animate-replace`
+- `alibaba/wan2.2-i2v-plus`
+- `alibaba/wan2.2-t2i-flash`
+- `alibaba/wan2.2-t2i-plus`
+- `alibaba/wan2.2-t2v-plus`
+- `alibaba/wan2.2-vace-fun-a14b-depth`
+- `alibaba/wan2.2-vace-fun-a14b-inpainting`
+- `alibaba/wan2.2-vace-fun-a14b-outpainting`
+- `alibaba/wan2.2-vace-fun-a14b-pose`
+- `alibaba/wan2.2-vace-fun-a14b-reframe`
+- `alibaba/wan2.5-i2v-preview`
+- `alibaba/wan2.5-t2i-preview`
+- `alibaba/wan2.5-t2v-preview`
+- `alibaba/wan2.6-i2v`
+- `alibaba/wan2.6-i2v-flash`
+- `alibaba/wan2.6-image`
+- `alibaba/wan2.6-r2v`
+- `alibaba/wan2.6-t2v`
+- `alibaba/wan2.7-i2v`
+- `alibaba/wan2.7-image`
+- `alibaba/wan2.7-image-pro`
+- `alibaba/wan2.7-r2v`
+- `alibaba/wan2.7-t2v`
+- `alibaba/wan3.0-video`
+- `alibaba/z-image-turbo`
+- `alibaba/z-image-turbo-lora`
+- `amazon/ergo-1.0`
+- `amazon/nova-2-lite-v1`
+- `amazon/nova-lite-v1`
+- `amazon/nova-micro-v1`
+- `amazon/nova-pro-v1`
+- `anthropic/claude-fable-5`
+- `anthropic/claude-fable-5-1`
+- `anthropic/claude-fable-5-2`
+- `anthropic/claude-fable-5.1`
+- `anthropic/claude-fable-5.2`
+- `anthropic/claude-fable-latest`
+- `anthropic/claude-haiku-4-5-20251001`
+- `anthropic/claude-haiku-4.5`
+- `anthropic/claude-haiku-5-5`
+- `anthropic/claude-haiku-5.5`
+- `anthropic/claude-haiku-latest`
+- `anthropic/claude-opus-4-5-20251101`
+- `anthropic/claude-opus-4-6`
+- `anthropic/claude-opus-4-7`
+- `anthropic/claude-opus-4-8`
+- `anthropic/claude-opus-4.1`
+- `anthropic/claude-opus-4.5`
+- `anthropic/claude-opus-4.7`
+- `anthropic/claude-opus-4.8`
+- `anthropic/claude-opus-5`
+- `anthropic/claude-opus-5-5`
+- `anthropic/claude-opus-5.5`
+- `anthropic/claude-opus-latest`
+- `anthropic/claude-sonnet-4-5-20250929`
+- `anthropic/claude-sonnet-4-6`
+- `anthropic/claude-sonnet-4.5`
+- `anthropic/claude-sonnet-4.6`
+- `anthropic/claude-sonnet-5`
+- `anthropic/claude-sonnet-5-5`
+- `anthropic/claude-sonnet-5.5`
+- `anthropic/claude-sonnet-latest`
+- `anthropic/voyage-2`
+- `anthropic/voyage-code-2`
+- `anthropic/voyage-finance-2`
+- `anthropic/voyage-large-2`
+- `anthropic/voyage-large-2-instruct`
+- `anthropic/voyage-law-2`
+- `anthropic/voyage-multilingual-2`
+- `beeble/switchx-image-to-image`
+- `beeble/switchx-video-to-video`
+- `blackforestlabs/flux-2`
+- `blackforestlabs/flux-2-edit`
+- `blackforestlabs/flux-2-flex`
+- `blackforestlabs/flux-2-klein-4b`
+- `blackforestlabs/flux-2-klein-9b`
+- `blackforestlabs/flux-2-klein-9b-preview`
+- `blackforestlabs/flux-2-lora`
+- `blackforestlabs/flux-2-lora-edit`
+- `blackforestlabs/flux-2-max`
+- `blackforestlabs/flux-2-max-edit`
+- `blackforestlabs/flux-2-pro`
+- `blackforestlabs/flux-2-pro-edit`
+- `blackforestlabs/flux-2-pro-preview`
+- `blackforestlabs/flux-3-video-draft-i2v`
+- `blackforestlabs/flux-3-video-draft-t2v`
+- `blackforestlabs/flux-3-video-draft-v2v`
+- `blackforestlabs/flux-3-video-i2v`
+- `blackforestlabs/flux-3-video-t2v`
+- `blackforestlabs/flux-3-video-v2v`
+- `blackforestlabs/flux-dev`
+- `blackforestlabs/flux-erase`
+- `blackforestlabs/flux-expand`
+- `blackforestlabs/flux-fill`
+- `blackforestlabs/flux-kontext-max`
+- `blackforestlabs/flux-kontext-pro`
+- `blackforestlabs/flux-outpainting`
+- `blackforestlabs/flux-pro-1.1`
+- `blackforestlabs/flux-pro-1.1-ultra`
+- `blackforestlabs/flux-vto`
+- `bytedance-seed/seed-2-1-turbo`
+- `bytedance-seed/seed-2.0-lite`
+- `bytedance-seed/seed-2.0-mini`
+- `bytedance/dola-seed-2-0-code`
+- `bytedance/dola-seed-2-0-pro`
+- `bytedance/dola-seedream-5-0-pro`
+- `bytedance/dreamina-creative-upscale`
+- `bytedance/dreamina-seedance-2-0`
+- `bytedance/dreamina-seedance-2-0-fast`
+- `bytedance/dreamina-seedance-2-0-mini`
+- `bytedance/dreamina-seedance-2-5`
+- `bytedance/omnihuman`
+- `bytedance/omnihuman/v1.5`
+- `bytedance/seed-2-0-code-preview`
+- `bytedance/seed-2-0-pro`
+- `bytedance/seed-audio-1-0`
+- `bytedance/seedance-1-0-pro`
+- `bytedance/seedance-1-0-pro-fast`
+- `bytedance/seedance-1-0-pro-i2v`
+- `bytedance/seedance-1-0-pro-t2v`
+- `bytedance/seedance-2-0`
+- `bytedance/seedance-2-0-fast`
+- `bytedance/seedance-2-0-mini`
+- `bytedance/seedance-2-5`
+- `bytedance/seedream-4-5`
+- `bytedance/seedream-5-0-lite`
+- `bytedance/seedream-5-0-lite-preview`
+- `bytedance/seedream-5-0-pro`
+- `bytedance/seedream-v4-edit`
+- `bytedance/seedream-v4-text-to-image`
+- `bytedance/seedream/v4/edit`
+- `bytedance/seedream/v4/text-to-image`
+- `bytedance/uso`
+- `cognitivecomputations/dolphin-mistral-24b-venice-edition`
+- `cohere/command-a`
+- `cohere/command-r-08-2024`
+- `cohere/command-r-plus-08-2024`
+- `cohere/command-r7b-12-2024`
+- `deepgram/aura`
+- `deepgram/aura-2`
+- `deepgram/nova-2-automotive`
+- `deepgram/nova-2-conversationalai`
+- `deepgram/nova-2-drivethru`
+- `deepgram/nova-2-finance`
+- `deepgram/nova-2-general`
+- `deepgram/nova-2-medical`
+- `deepgram/nova-2-meeting`
+- `deepgram/nova-2-phonecall`
+- `deepgram/nova-2-video`
+- `deepgram/nova-2-voicemail`
+- `deepgram/nova-3`
+- `deepgram/nova-3-general`
+- `deepgram/nova-3-medical`
+- `deepgram/whisper-base`
+- `deepgram/whisper-large`
+- `deepgram/whisper-medium`
+- `deepgram/whisper-small`
+- `deepgram/whisper-tiny`
+- `deepseek/deepseek-chat`
+- `deepseek/deepseek-chat-v3-0324`
+- `deepseek/deepseek-chat-v3.1`
+- `deepseek/deepseek-non-reasoner-v3.1-terminus`
+- `deepseek/deepseek-non-thinking-v3.2-exp`
+- `deepseek/deepseek-r1`
+- `deepseek/deepseek-reasoner`
+- `deepseek/deepseek-reasoner-v3.1-terminus`
+- `deepseek/deepseek-thinking-v3.2-exp`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-flash-latest`
+- `deepseek/deepseek-v4-flash-vision-exp`
+- `deepseek/deepseek-v4-pro`
+- `deepseek/deepseek-v4-pro-0813`
+- `deepseek/deepseek-v4.1-flash`
+- `elevenlabs/eleven_multilingual_v2`
+- `elevenlabs/eleven_music`
+- `elevenlabs/eleven_music_v2_5`
+- `elevenlabs/eleven_turbo_v2_5`
+- `elevenlabs/eleven_v4`
+- `elevenlabs/eleven_v4_turbo`
+- `elevenlabs/scribe_v2`
+- `elevenlabs/v3_alpha`
+- `elorian/glimpse`
+- `fireworks/ember-1`
+- `flux-2`
+- `flux-2-max`
+- `flux-2-max/edit`
+- `flux-2-pro/edit`
+- `flux-2/edit`
+- `flux-2/lora`
+- `flux-2/lora/edit`
+- `flux-pro`
+- `flux-pro/kontext`
+- `flux-pro/kontext/max`
+- `flux-pro/kontext/max/text-to-image`
+- `flux-pro/kontext/text-to-image`
+- `flux-realism`
+- `flux/dev`
+- `flux/dev/image-to-image`
+- `flux/kontext-max/image-to-image`
+- `flux/kontext-max/text-to-image`
+- `flux/kontext-pro/image-to-image`
+- `flux/kontext-pro/text-to-image`
+- `flux/schnell`
+- `flux/srpo`
+- `flux/srpo/image-to-image`
+- `gemini-25-flash-image`
+- `gemini-25-flash-image/edit`
+- `gemini-3-pro-image-preview/edit`
+- `google/gc-document-ai`
+- `google/gemini-2.5-flash`
+- `google/gemini-2.5-flash-image`
+- `google/gemini-2.5-flash-image-edit`
+- `google/gemini-2.5-flash-lite`
+- `google/gemini-2.5-flash-lite-preview`
+- `google/gemini-2.5-pro`
+- `google/gemini-2.5-pro-preview`
+- `google/gemini-3-1-flash-lite`
+- `google/gemini-3-1-flash-lite-image`
+- `google/gemini-3-1-flash-lite-preview`
+- `google/gemini-3-5-flash`
+- `google/gemini-3-5-flash-lite`
+- `google/gemini-3-6-flash`
+- `google/gemini-3-7-flash`
+- `google/gemini-3-8-flash`
+- `google/gemini-3-flash-preview`
+- `google/gemini-3-pro-image`
+- `google/gemini-3-pro-image-edit`
+- `google/gemini-3-pro-image-preview`
+- `google/gemini-3-pro-image-preview-edit`
+- `google/gemini-3.1-flash-image`
+- `google/gemini-3.1-flash-image-preview`
+- `google/gemini-3.1-flash-lite`
+- `google/gemini-3.1-flash-lite-image`
+- `google/gemini-3.1-flash-lite-preview`
+- `google/gemini-3.1-pro-preview`
+- `google/gemini-3.1-pro-preview-customtools`
+- `google/gemini-3.5-flash`
+- `google/gemini-3.5-flash-lite`
+- `google/gemini-3.5-transcribe`
+- `google/gemini-3.6-flash`
+- `google/gemini-3.7-flash`
+- `google/gemini-3.8-flash`
+- `google/gemini-3.8-live`
+- `google/gemini-3.8-live-extended-thinking`
+- `google/gemini-4-argon`
+- `google/gemini-4-carbon`
+- `google/gemini-4-hydrogen`
+- `google/gemini-4-neon`
+- `google/gemini-decision-1`
+- `google/gemini-flash-latest`
+- `google/gemini-nano-banana-2.1`
+- `google/gemini-nano-banana-3`
+- `google/gemini-omni-1.1-flash`
+- `google/gemini-omni-1.2-flash`
+- `google/gemini-omni-flash-preview`
+- `google/gemini-pro-latest`
+- `google/gemma-2-27b-it`
+- `google/gemma-3-12b-it`
+- `google/gemma-3-27b-it`
+- `google/gemma-3-4b-it`
+- `google/gemma-4-26b-a4b-it`
+- `google/gemma-4-26b-a4b-it-maas`
+- `google/gemma-4-31b-it`
+- `google/lyria2`
+- `google/nano-banana`
+- `google/nano-banana-edit`
+- `google/nano-banana-pro`
+- `google/nano-banana-pro-edit`
+- `google/text-multilingual-embedding-002`
+- `google/veo-3-1-lite-generate-preview`
+- `google/veo-3.1-fast-generate-001`
+- `google/veo-3.1-first-last-image-to-video`
+- `google/veo-3.1-first-last-image-to-video-fast`
+- `google/veo-3.1-generate-001`
+- `google/veo-3.1-i2v`
+- `google/veo-3.1-i2v-fast`
+- `google/veo-3.1-lite-generate-001`
+- `google/veo-3.1-reference-to-video`
+- `google/veo-3.1-t2v`
+- `google/veo-3.1-t2v-fast`
+- `google/veo3-1-extend-video`
+- `google/veo3-1-fast-extend-video`
+- `gryphe/mythomax-l2-13b`
+- `heygen/avatar-6`
+- `heygen/avatar-6-turbo`
+- `heygen/avatar-iii`
+- `heygen/avatar-iv`
+- `heygen/avatar-v`
+- `heygen/decision-1`
+- `heygen/decision-1-turbo`
+- `heygen/image-to-video`
+- `heygen/lipsync-precision`
+- `heygen/lipsync-speed`
+- `heygen/video-1-image-to-video`
+- `heygen/video-1-reference-to-video`
+- `heygen/video-1-text-to-video`
+- `heygen/video-translation-audio-only`
+- `heygen/video-translation-precision`
+- `heygen/video-translation-speed`
+- `heygen/voice-1`
+- `heygen/voice-1-turbo`
+- `hunyuan-image/v3/text-to-image`
+- `hunyuan/hunyuan-image-v3-text-to-image`
+- `ibm-granite/granite-4.2-8b`
+- `inclusionai/ling-3.0-flash`
+- `inclusionai/ling-3.0-flash-vl`
+- `inclusionai/ling-3.1-flash`
+- `inclusionai/ling-3.2-air`
+- `inclusionai/lingsante-3.1-air-vl`
+- `inference-net/schematron-v2-small`
+- `inference-net/schematron-v2-turbo`
+- `inworld/tts-1`
+- `inworld/tts-1-5-max`
+- `inworld/tts-1-5-mini`
+- `inworld/tts-1-max`
+- `kling-image/o1`
+- `kling-video/o1/image-to-video`
+- `kling-video/o1/reference-to-video`
+- `kling-video/o1/video-to-video/edit`
+- `kling-video/o1/video-to-video/reference`
+- `kling-video/v1/pro/ai-avatar`
+- `kling-video/v1/standard/ai-avatar`
+- `kling-video/v2.5-turbo/pro/image-to-video`
+- `kling-video/v2.5-turbo/pro/text-to-video`
+- `kling-video/v2.6/pro/image-to-video`
+- `kling-video/v2.6/pro/text-to-video`
+- `kling-video/v3/pro/image-to-video`
+- `kling-video/v3/pro/text-to-video`
+- `kling-video/v3/standard/image-to-video`
+- `kling-video/v3/standard/text-to-video`
+- `kling-video/v3/turbo/pro/image-to-video`
+- `kling-video/v3/turbo/pro/text-to-video`
+- `kling-video/v3/turbo/standard/image-to-video`
+- `kling-video/v3/turbo/standard/text-to-video`
+- `kling-video/v4/image-to-video`
+- `kling-video/v4/reference-to-video`
+- `kling-video/v4/text-to-video`
+- `kling-video/v4/video-to-video/edit`
+- `klingai/avatar-pro`
+- `klingai/avatar-standard`
+- `klingai/image-o1`
+- `klingai/image-v4-image-to-image`
+- `klingai/image-v4-text-to-image`
+- `klingai/v2.5-turbo/pro/image-to-video`
+- `klingai/v2.5-turbo/pro/text-to-video`
+- `klingai/video-o1-image-to-video`
+- `klingai/video-o1-reference-to-video`
+- `klingai/video-o1-video-to-video-edit`
+- `klingai/video-o1-video-to-video-reference`
+- `klingai/video-v2-6-motion-control`
+- `klingai/video-v2-6-pro-image-to-video`
+- `klingai/video-v2-6-pro-text-to-video`
+- `klingai/video-v3-motion-control`
+- `klingai/video-v3-omni-1080p-image-to-video`
+- `klingai/video-v3-omni-1080p-text-to-video`
+- `klingai/video-v3-omni-720p-image-to-video`
+- `klingai/video-v3-omni-720p-text-to-video`
+- `klingai/video-v3-pro-image-to-video`
+- `klingai/video-v3-pro-text-to-video`
+- `klingai/video-v3-standard-image-to-video`
+- `klingai/video-v3-standard-text-to-video`
+- `klingai/video-v3-standard-turbo-image-to-video`
+- `klingai/video-v3-standard-turbo-text-to-video`
+- `klingai/video-v3-turbo-pro-image-to-video`
+- `klingai/video-v3-turbo-pro-text-to-video`
+- `klingai/video-v4-image-to-video`
+- `klingai/video-v4-reference-to-video`
+- `klingai/video-v4-text-to-video`
+- `klingai/video-v4-video-to-video-edit`
+- `krea-wan-14b/text-to-video`
+- `krea-wan-14b/video-to-video`
+- `krea/krea-wan-14b/text-to-video`
+- `krea/krea-wan-14b/video-to-video`
+- `liquid/d1`
+- `liquid/d1-router`
+- `liquid/d1-ultra`
+- `liquid/d1.1`
+- `liquid/d1.2`
+- `liquid/d1.2-ultra`
+- `liquid/lfm-2.5-24b-a2b`
+- `ltxv-2`
+- `ltxv-2/fast`
+- `ltxv-2/image-to-video`
+- `ltxv-2/image-to-video/fast`
+- `ltxv-2/text-to-video`
+- `ltxv-2/text-to-video/fast`
+- `ltxv/ltxv-2`
+- `ltxv/ltxv-2-fast`
+- `luma/ray-2`
+- `luma/ray-3.2`
+- `luma/ray-flash-2`
+- `luma/uni-1`
+- `luma/uni-1-max`
+- `lyria2`
+- `magic/image-to-3d`
+- `magic/image-to-video`
+- `magic/text-to-video`
+- `magic/video-to-video`
+- `mancer/weaver`
+- `meituan/longcat-2.0`
+- `meshy/meshy-6-image-to-3d`
+- `meshy/v6/image-to-3d`
+- `meta-llama/Llama-3.3-70B-Instruct-Turbo`
+- `meta/muse-ember`
+- `meta/muse-glimmer-30b`
+- `meta/muse-image`
+- `meta/muse-image-edit`
+- `meta/muse-spark-1.1`
+- `meta/muse-spark-1.2`
+- `meta/muse-spark-1.3`
+- `meta/muse-spark-open`
+- `meta/muse-wonder`
+- `microsoft/vibevoice-1.5b`
+- `microsoft/vibevoice-7b`
+- `minimax-music`
+- `minimax/h3`
+- `minimax/h3-highspeed`
+- `minimax/h3-image`
+- `minimax/h3-image-highspeed`
+- `minimax/h3-lite`
+- `minimax/h3-max`
+- `minimax/h3-max-recast`
+- `minimax/hailuo-02`
+- `minimax/hailuo-2.3`
+- `minimax/hailuo-2.3-fast`
+- `minimax/image-01`
+- `minimax/m1`
+- `minimax/m2`
+- `minimax/m2-1`
+- `minimax/m2-1-highspeed`
+- `minimax/m2-5-20260218`
+- `minimax/m2-5-highspeed-20260218`
+- `minimax/m2-7-20260402`
+- `minimax/m2-7-highspeed`
+- `minimax/m2-her`
+- `minimax/minimax-m3`
+- `minimax/minimax-m3.1-flash`
+- `minimax/minimax-m4`
+- `minimax/music-1.5`
+- `minimax/music-2.0`
+- `minimax/music-2.6`
+- `minimax/music-cover`
+- `minimax/speech-2.5-hd-preview`
+- `minimax/speech-2.5-turbo-preview`
+- `minimax/speech-2.6-hd`
+- `minimax/speech-2.6-turbo`
+- `minimax/speech-2.8-hd`
+- `minimax/speech-2.8-turbo`
+- `mistral/mistral-ocr-2512`
+- `mistral/mistral-ocr-3`
+- `mistral/mistral-ocr-4`
+- `mistral/mistral-ocr-4-0`
+- `mistral/mistral-ocr-4-1`
+- `mistral/mistral-ocr-latest`
+- `mistralai/codestral-2508`
+- `mistralai/devstral-2512`
+- `mistralai/ministral-14b-2512`
+- `mistralai/ministral-3b-2512`
+- `mistralai/ministral-8b-2512`
+- `mistralai/mistral-large`
+- `mistralai/mistral-large-2407`
+- `mistralai/mistral-large-2512`
+- `mistralai/mistral-large-4-0`
+- `mistralai/mistral-medium-3-5`
+- `mistralai/mistral-nemo`
+- `mistralai/mistral-saba`
+- `mistralai/mistral-small-24b-instruct-2501`
+- `mistralai/mistral-small-2603`
+- `mistralai/mistral-small-3.1-24b-instruct`
+- `mistralai/mistral-small-3.2-24b-instruct`
+- `mistralai/pixtral-large-2502`
+- `mistralai/voxtral-small-24b-2507`
+- `moondream/moondream3.1-9b-a2b`
+- `moonshot/kimi-k2-6`
+- `moonshot/kimi-k2-7-code`
+- `moonshot/kimi-k2-7-code-highspeed`
+- `moonshot/kimi-k3`
+- `moonshot/kimi-k3-1-pro`
+- `moonshot/kimi-k3-1-pro-highspeed`
+- `moonshotai/kimi-k2`
+- `moonshotai/kimi-k2-0905`
+- `moonshotai/kimi-k2.5`
+- `moonshotai/kimi-latest`
+- `morph/morph-v3-fast`
+- `morph/morph-v3-large`
+- `motif-technologies/motif-3`
+- `mureka/describe`
+- `mureka/file-upload`
+- `mureka/recognize`
+- `mureka/region-edit`
+- `mureka/stem`
+- `mureka/transcribe`
+- `mureka/v8/extend`
+- `mureka/v8/remix`
+- `mureka/v9.5`
+- `mureka/v9.5/instrumental`
+- `mureka/v9.5/remix`
+- `mureka/vocal-clone`
+- `nano-banana-2`
+- `nousresearch/hermes-4-405b`
+- `nvidia/nemotron-3-nano-30b-a3b`
+- `nvidia/nemotron-3-super-120b-a12b`
+- `nvidia/nemotron-3-ultra-550b-a55b`
+- `nvidia/nemotron-3.5-lightning`
+- `nvidia/nemotron-3.5-super-vl`
+- `openai/gpt-3.5-turbo-16k`
+- `openai/gpt-4.1`
+- `openai/gpt-4.1-2025-04-14`
+- `openai/gpt-4.1-mini`
+- `openai/gpt-4.1-mini-2025-04-14`
+- `openai/gpt-4o`
+- `openai/gpt-4o-2024-05-13`
+- `openai/gpt-4o-2024-08-06`
+- `openai/gpt-4o-2024-11-20`
+- `openai/gpt-4o-mini`
+- `openai/gpt-4o-mini-2024-07-18`
+- `openai/gpt-4o-mini-transcribe`
+- `openai/gpt-4o-mini-tts`
+- `openai/gpt-4o-transcribe`
+- `openai/gpt-5`
+- `openai/gpt-5-1`
+- `openai/gpt-5-2`
+- `openai/gpt-5-2-pro`
+- `openai/gpt-5-2025-08-07`
+- `openai/gpt-5-3-codex`
+- `openai/gpt-5-4`
+- `openai/gpt-5-4-pro`
+- `openai/gpt-5-5`
+- `openai/gpt-5-5-pro`
+- `openai/gpt-5-image`
+- `openai/gpt-5-image-mini`
+- `openai/gpt-5-mini`
+- `openai/gpt-5-mini-2025-08-07`
+- `openai/gpt-5-nano`
+- `openai/gpt-5-nano-2025-08-07`
+- `openai/gpt-5-pro`
+- `openai/gpt-5.1-2025-11-13`
+- `openai/gpt-5.1-codex`
+- `openai/gpt-5.1-codex-max`
+- `openai/gpt-5.1-codex-mini`
+- `openai/gpt-5.2-2025-12-11`
+- `openai/gpt-5.2-codex`
+- `openai/gpt-5.2-pro`
+- `openai/gpt-5.2-pro-2025-12-11`
+- `openai/gpt-5.3-codex`
+- `openai/gpt-5.4-2026-03-05`
+- `openai/gpt-5.4-image-2`
+- `openai/gpt-5.4-mini`
+- `openai/gpt-5.4-nano`
+- `openai/gpt-5.4-pro`
+- `openai/gpt-5.4-pro-2026-03-05`
+- `openai/gpt-5.5-2026-04-23`
+- `openai/gpt-5.5-pro`
+- `openai/gpt-5.5-pro-2026-04-23`
+- `openai/gpt-5.6-luna`
+- `openai/gpt-5.6-luna-pro`
+- `openai/gpt-5.6-sol`
+- `openai/gpt-5.6-sol-pro`
+- `openai/gpt-5.6-terra`
+- `openai/gpt-5.6-terra-pro`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-astra-healthcare`
+- `openai/gpt-6-luna`
+- `openai/gpt-6-sol`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-sol-healthcare`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-6.1-terra-pro`
+- `openai/gpt-6.2-astra`
+- `openai/gpt-6.2-astra-healthcare`
+- `openai/gpt-6.2-sol`
+- `openai/gpt-6.2-sol-healthcare`
+- `openai/gpt-audio`
+- `openai/gpt-audio-2025-08-28`
+- `openai/gpt-audio-mini`
+- `openai/gpt-chat-latest`
+- `openai/gpt-image-2`
+- `openai/gpt-image-2.5-flare`
+- `openai/gpt-image-2.5-sunburst`
+- `openai/gpt-image-2.6-flare`
+- `openai/gpt-image-2.6-sunburst`
+- `openai/gpt-latest`
+- `openai/gpt-live-1`
+- `openai/gpt-live-1.1`
+- `openai/gpt-mini-latest`
+- `openai/gpt-oss-120b`
+- `openai/gpt-oss-20b`
+- `openai/gpt-oss-safeguard-20b`
+- `openai/gpt-realtime-2.1`
+- `openai/gpt-realtime-2.1-mini`
+- `openai/o3-2025-04-16`
+- `openai/o3-pro`
+- `openai/text-embedding-3-large`
+- `openai/text-embedding-3-small`
+- `openai/text-embedding-ada-002`
+- `openai/tts-1`
+- `openai/tts-1-hd`
+- `perceptron/perceptron-mk1`
+- `perceptron/perceptron-mk1.5`
+- `perplexity/sonar`
+- `perplexity/sonar-pro`
+- `pixverse/lip-sync`
+- `pixverse/swap`
+- `pixverse/v5.5/image-to-video`
+- `pixverse/v5.5/text-to-video`
+- `pixverse/v5/image-to-video`
+- `pixverse/v5/text-to-video`
+- `pixverse/v5/transition`
+- `pixverse/v6-max/image-to-video`
+- `pixverse/v6-max/text-to-video`
+- `prism-ml/ternary-bonsai-2-27b`
+- `prism-ml/ternary-bonsai-2-9b`
+- `qwen-image`
+- `qwen/qwen-audio-3.1-live`
+- `qwen/qwen3-tts-flash-realtime`
+- `radixark/daisyrose-27b`
+- `recraft-v3`
+- `reflection/beam-1.0-501b-a23b`
+- `rekaai/reka-edge`
+- `rekaai/reka-flash-3`
+- `relace/relace-apply-3`
+- `relace/relace-search`
+- `runway/act_two`
+- `runway/gen4_turbo`
+- `sakana/fugu-max`
+- `sakana/fugu-ultra`
+- `sakana/fugu-ultra-v2`
+- `sao10k/l3-lunaris-8b`
+- `scaledown/classify`
+- `scaledown/extract`
+- `scaledown/summarize`
+- `scaledown/toolcall`
+- `stable-audio`
+- `stable-diffusion-v3-medium`
+- `stable-diffusion-v35-large`
+- `stepfun/step-3.7-flash`
+- `stepfun/step-5`
+- `tencent/hy-mt2-1.8b`
+- `tencent/hy-mt2-30b-a3b`
+- `tencent/hy-mt2-7b`
+- `tencent/hy3`
+- `tencent/hy4`
+- `tencent/hy4-flash`
+- `tencent/hy4-preview`
+- `thedrummer/cydonia-24b-v4.1`
+- `thedrummer/skyfall-36b-v2`
+- `thedrummer/unslopnemo-12b`
+- `thinkingmachines/inkling`
+- `thinkingmachines/inkling-2-small`
+- `thinkingmachines/inkling-small`
+- `tngtech/deepseek-r1t2-chimera`
+- `topaz-labs/sharpen`
+- `topaz-labs/sharpen-gen`
+- `typesafe/jev`
+- `typesafe/jev-1.13`
+- `typesafe/jev-1.14`
+- `typesafe/jev-router`
+- `unbiased/pareto`
+- `unbiased/pareto-26.10-preview`
+- `upstage/solar-mini4`
+- `upstage/solar-pro4`
+- `uso`
+- `veed/fabric-1.0`
+- `veed/fabric-1.0/fast`
+- `veo3.1`
+- `veo3.1/extend-video`
+- `veo3.1/fast`
+- `veo3.1/fast/extend-video`
+- `veo3.1/fast/first-last-frame-to-video`
+- `veo3.1/fast/image-to-video`
+- `veo3.1/first-last-frame-to-video`
+- `veo3.1/image-to-video`
+- `veo3.1/lite`
+- `veo3.1/lite/first-last-frame-to-video`
+- `veo3.1/lite/image-to-video`
+- `veo3.1/reference-to-video`
+- `vibevoice`
+- `vibevoice/7b`
+- `video-01`
+- `video-01-live2d`
+- `wan-22-vace-fun-a14b/depth`
+- `wan-22-vace-fun-a14b/inpainting`
+- `wan-22-vace-fun-a14b/outpainting`
+- `wan-22-vace-fun-a14b/pose`
+- `wan-22-vace-fun-a14b/reframe`
+- `wan/v2.2-14b/animate/move`
+- `wan/v2.2-14b/animate/replace`
+- `writer/palmyra-x5`
+- `x-ai/grok-3-beta`
+- `x-ai/grok-3-mini-beta`
+- `x-ai/grok-4-1-fast-non-reasoning`
+- `x-ai/grok-4-1-fast-reasoning`
+- `x-ai/grok-4-20-0309-non-reasoning`
+- `x-ai/grok-4-20-0309-reasoning`
+- `x-ai/grok-4-3`
+- `x-ai/grok-4-5`
+- `x-ai/grok-4-6`
+- `x-ai/grok-4-7`
+- `x-ai/grok-4-fast-non-reasoning`
+- `x-ai/grok-4-fast-reasoning`
+- `x-ai/grok-build-0-1`
+- `x-ai/grok-imagine-image`
+- `x-ai/grok-imagine-image-2.0`
+- `x-ai/grok-imagine-image-pro`
+- `x-ai/grok-imagine-video`
+- `x-ai/grok-imagine-video-1.5-preview`
+- `x-ai/grok-voice-think-fast-2.0`
+- `xiaomi/mimo-v2.5`
+- `xiaomi/mimo-v2.6-flash`
+- `xiaomi/mimo-v2.6-pro`
+- `xiaomi/mimo-v2.6-pro-ultraspeed`
+- `z-ai/glm-4.5v`
+- `z-ai/glm-4.6v`
+- `z-ai/glm-4.7-flash`
+- `z-ai/glm-5-turbo`
+- `z-ai/glm-5.3-flash`
+- `z-ai/glm-5.3-flashx`
+- `z-ai/glm-5v-turbo`
+- `z-image/turbo`
+- `z-image/turbo/lora`
+- `zhipu/glm-4.5`
+- `zhipu/glm-4.5-air`
+- `zhipu/glm-4.6`
+- `zhipu/glm-4.7`
+- `zhipu/glm-5`
+- `zhipu/glm-5-1`
+- `zhipu/glm-5-2`
+- `zhipu/glm-5-2-fast-preview`
+- `zhipu/glm-5-3`
+- `zhipu/glm-5.1`
+- `zhipu/glm-5.2`
+- `zhipu/glm-5.3`
+- `zhipu/glm-5.4`
+- `zhipu/glm-ocr`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ainetcafe</strong> — 11 models, 11 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 11
+- Models added: 11
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (11)</summary>
+
+- `Kimi-K3`
+- `MiniMax-H3`
+- `Seedance 2.0`
+- `Seedance 2.0 Fast`
+- `Seedance 2.0 Mini`
+- `Seedance 2.5`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-sonnet-5`
+- `gpt-6-astra`
+- `gpt-image-2`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aion</strong> — 6 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>aipg</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `auto`
+- `gpt-oss-120b`
+- `qwen3.5:9b`
+- `qwen4-35b-a3b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aki-io</strong> — 36 models, 36 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 36
+- Models added: 36
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (36)</summary>
+
+- `bge-m3-tl5`
+- `deepseek-v4-flash-0731-tl1`
+- `deepseek-v4-pro-0813-tl1`
+- `deepseek-v4.1-flash-1017-tl0`
+- `deepseek-v4.1-flash-1017-tl1`
+- `deepseek-v4.1-flash-1017-tl5`
+- `flux2-klein-tl5`
+- `gemma4-26b-tl5`
+- `gemma4-31b-tl3`
+- `glm5.3-flash-tl3`
+- `glm5.3-flash-tl4`
+- `glm5.3-tl1`
+- `glm5.3-tl4`
+- `glm5.3-tl5`
+- `glm5.4-tl1`
+- `gpt-oss-120b-tl5`
+- `kimi-k3-tl0`
+- `kimi-k3-tl1`
+- `kimi-k3.1-pro-tl1`
+- `kolibri-1-tl5`
+- `mistral4-119b-tl5`
+- `olm-ocr2-7b-tl5`
+- `qwen-image-edit`
+- `qwen-image-tl5`
+- `qwen3-vl-embedding-8b-tl5`
+- `qwen3-vl-ocr-8b-tl5`
+- `qwen3.6-27b-tl0`
+- `qwen3.6-27b-tl3`
+- `qwen3.8-2.4t-a95b-tl1`
+- `qwen3.8-27b-tl5`
+- `qwen3.8-flash-tl1`
+- `qwen3.8-max-0902-tl0`
+- `qwen3.8-max-0902-tl1`
+- `qwen4-35b-a3b-tl1`
+- `qwen4-max-tl1`
+- `z-image-turbo-tl5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>alibaba-cn</strong> — 406 models, 330 added, 2 removed, 289 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 406
+- Models added: 330
+- Models removed: 2
+- Total field changes: 289
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 50 |
+| `last_updated` | 0 | 0 | 50 |
+| `features.structured_output` | 0 | 2 | 0 |
+| `features.tool_call` | 0 | 7 | 0 |
+| `pricing.input` | 0 | 0 | 54 |
+| `pricing.output` | 0 | 0 | 53 |
+| `pricing.cache_read` | 0 | 0 | 36 |
+| `pricing.cache_write` | 0 | 1 | 25 |
+| `limit.context` | 0 | 0 | 3 |
+| `limit.input` | 0 | 0 | 6 |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (330)</summary>
+
+- `MiniMax-M2.5`
+- `MiniMax/MiniMax-H3`
+- `MiniMax/MiniMax-M2.1`
+- `MiniMax/MiniMax-M2.5`
+- `MiniMax/MiniMax-M2.7`
+- `MiniMax/MiniMax-M3`
+- `MiniMax/MiniMax-M3.1-Flash`
+- `MiniMax/MiniMax-M4`
+- `MiniMax/speech-02-hd`
+- `MiniMax/speech-02-turbo`
+- `MiniMax/speech-2.8-hd`
+- `MiniMax/speech-2.8-turbo`
+- `Tripo/Tripo-AnimationRetarget`
+- `Tripo/Tripo-AutoRig`
+- `Tripo/Tripo-ConvertFormat`
+- `Tripo/Tripo-H3.1`
+- `Tripo/Tripo-ImageToSplat`
+- `Tripo/Tripo-MeshCompletion`
+- `Tripo/Tripo-P1.0`
+- `Tripo/Tripo-Retopology`
+- `Tripo/Tripo-RigCheck`
+- `Tripo/Tripo-Segmentation`
+- `Tripo/Tripo-SmartSegmentation`
+- `Tripo/Tripo-Texture`
+- `Xing/Xing4.1-Preview`
+- `ZHIPU/GLM-5`
+- `ZHIPU/GLM-5.1`
+- `ZHIPU/GLM-5.2`
+- `ZHIPU/GLM-5.3`
+- `ZHIPU/GLM-5.3-Flash`
+- `ZHIPU/GLM-5.3-FlashX`
+- `ZHIPU/GLM-5.4`
+- `animate-anyone`
+- `animate-anyone-detect`
+- `antdigital/Ling-3.1-flash`
+- `cosyvoice-v2`
+- `cosyvoice-v3-flash`
+- `cosyvoice-v3-plus`
+- `cosyvoice-v3.5-flash`
+- `cosyvoice-v3.5-plus`
+- `decision-model-preview`
+- `deepseek-r1-distill-qwen-1.5b`
+- `emo`
+- `emo-detect`
+- `facechain-finetune`
+- `fun-asr`
+- `fun-asr-flash-2026-06-15`
+- `fun-asr-flash-8k-realtime`
+- `fun-asr-flash-8k-realtime-2026-01-28`
+- `fun-asr-realtime`
+- `fun-asr-realtime-2026-02-28`
+- `glm-5`
+- `glm-5.2-fast-preview`
+- `glm-5.3-prime`
+- `gte-rerank-v2`
+- `gui-plus`
+- `gui-plus-2026-02-26`
+- `image-erase-completion`
+- `image-instance-segmentation`
+- `kimi-k2.6`
+- `kimi-k3.1-pro-prime`
+- `kimi/kimi-k2.6`
+- `kimi/kimi-k2.7-code`
+- `kimi/kimi-k2.7-code-highspeed`
+- `kimi/kimi-k2.8-preview`
+- `kimi/kimi-k3`
+- `kimi/kimi-k3.1-pro`
+- `kimi/kimi-k3.1-pro-highspeed`
+- `kling/kling-v3-image-generation`
+- `kling/kling-v3-omni-image-generation`
+- `kling/kling-v3-omni-video-generation`
+- `kling/kling-v3-turbo-video-generation`
+- `kling/kling-v3-video-generation`
+- `kling/kling-v4-image-generation`
+- `kling/kling-v4-long-image-generation`
+- `kling/kling-v4-omni-reference-video-generation`
+- `kling/kling-v4-video-generation`
+- `multimodal-embedding-v1`
+- `paraformer-8k-v2`
+- `paraformer-realtime-8k-v2`
+- `paraformer-realtime-v2`
+- `paraformer-v2`
+- `pixverse/pixverse-c1-it2v`
+- `pixverse/pixverse-c1-kf2v`
+- `pixverse/pixverse-c1-r2v`
+- `pixverse/pixverse-c1-t2v`
+- `pixverse/pixverse-lipsync`
+- `pixverse/pixverse-motioncontrol`
+- `pixverse/pixverse-upscale`
+- `pixverse/pixverse-v5.6-it2v`
+- `pixverse/pixverse-v5.6-kf2v`
+- `pixverse/pixverse-v5.6-r2v`
+- `pixverse/pixverse-v5.6-t2v`
+- `pixverse/pixverse-v6-it2v`
+- `pixverse/pixverse-v6-kf2v`
+- `pixverse/pixverse-v6-max-it2v`
+- `pixverse/pixverse-v6-max-t2v`
+- `pixverse/pixverse-v6-r2v`
+- `pixverse/pixverse-v6-r2v-omni`
+- `pixverse/pixverse-v6-t2v`
+- `qwen-audio-3.0-asr-flash`
+- `qwen-audio-3.0-asr-flash-filetrans`
+- `qwen-audio-3.0-asr-flash-streaming`
+- `qwen-audio-3.0-realtime-flash`
+- `qwen-audio-3.0-realtime-plus`
+- `qwen-audio-3.0-tts-flash`
+- `qwen-audio-3.0-tts-plus`
+- `qwen-audio-3.1-asr-flash`
+- `qwen-audio-3.1-asr-flash-filetrans`
+- `qwen-audio-3.1-asr-flash-message`
+- `qwen-audio-3.1-asr-flash-streaming`
+- `qwen-audio-3.1-captioner`
+- `qwen-audio-3.1-live`
+- `qwen-audio-3.1-realtime-flash`
+- `qwen-audio-3.1-realtime-plus`
+- `qwen-audio-3.1-tts-flash`
+- `qwen-audio-3.1-tts-next`
+- `qwen-audio-3.1-tts-plus`
+- `qwen-audio-3.1-understanding`
+- `qwen-deep-research`
+- `qwen-deep-research-2025-12-15`
+- `qwen-doc-turbo`
+- `qwen-flash-character-2026-02-26`
+- `qwen-image-2.0`
+- `qwen-image-2.0-2026-03-03`
+- `qwen-image-2.0-pro`
+- `qwen-image-2.0-pro-2026-03-03`
+- `qwen-image-2.0-pro-2026-04-22`
+- `qwen-image-2.0-pro-2026-06-22`
+- `qwen-long`
+- `qwen-max`
+- `qwen-mt-image`
+- `qwen-mt-image-2.0`
+- `qwen-mt-uni`
+- `qwen-plus-2025-01-25`
+- `qwen-plus-2025-04-28`
+- `qwen-plus-2025-07-14`
+- `qwen-plus-character-2025-11-06`
+- `qwen-plus-latest`
+- `qwen-voice-enrollment`
+- `qwen2.5-vl-embedding`
+- `qwen3-4b-instruct-2507`
+- `qwen3-asr-flash-filetrans`
+- `qwen3-asr-flash-realtime`
+- `qwen3-livetranslate-flash`
+- `qwen3-livetranslate-flash-2025-12-01`
+- `qwen3-omni-flash`
+- `qwen3-omni-flash-realtime-2025-09-15`
+- `qwen3-rerank`
+- `qwen3-tts-flash`
+- `qwen3-tts-flash-realtime`
+- `qwen3-vl-1b-base`
+- `qwen3-vl-4b-instruct`
+- `qwen3-vl-8b-base`
+- `qwen3-vl-embedding`
+- `qwen3-vl-rerank`
+- `qwen3.5-livetranslate-flash-realtime`
+- `qwen3.5-livetranslate-flash-realtime-2026-05-19`
+- `qwen3.5-ocr`
+- `qwen3.5-omni-flash`
+- `qwen3.5-omni-flash-2026-03-15`
+- `qwen3.5-omni-flash-realtime`
+- `qwen3.5-omni-flash-realtime-2026-03-15`
+- `qwen3.5-omni-plus`
+- `qwen3.5-omni-plus-2026-03-15`
+- `qwen3.5-omni-plus-realtime`
+- `qwen3.5-omni-plus-realtime-2026-03-15`
+- `qwen3.5-plus-2026-04-20`
+- `qwen3.6-27b`
+- `qwen3.7-max-2026-05-17`
+- `qwen3.7-max-preview`
+- `qwen3.7-text-embedding`
+- `qwen3.7-text-embedding-flash`
+- `qwen3.7-text-rerank`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-27b`
+- `qwen3.8-livetranslate-flash-realtime`
+- `qwen3.8-omni-flash-realtime`
+- `sambert-beth-v1`
+- `sambert-betty-v1`
+- `sambert-brian-v1`
+- `sambert-cally-v1`
+- `sambert-camila-v1`
+- `sambert-cindy-v1`
+- `sambert-clara-v1`
+- `sambert-donna-v1`
+- `sambert-eva-v1`
+- `sambert-hanna-v1`
+- `sambert-indah-v1`
+- `sambert-perla-v1`
+- `sambert-waan-v1`
+- `sambert-zhichu-v1`
+- `sambert-zhida-v1`
+- `sambert-zhide-v1`
+- `sambert-zhifei-v1`
+- `sambert-zhigui-v1`
+- `sambert-zhihao-v1`
+- `sambert-zhijia-v1`
+- `sambert-zhijing-v1`
+- `sambert-zhilun-v1`
+- `sambert-zhimao-v1`
+- `sambert-zhimiao-emo-v1`
+- `sambert-zhiming-v1`
+- `sambert-zhimo-v1`
+- `sambert-zhina-v1`
+- `sambert-zhinan-v1`
+- `sambert-zhiqi-v1`
+- `sambert-zhiqian-v1`
+- `sambert-zhiru-v1`
+- `sambert-zhishu-v1`
+- `sambert-zhishuo-v1`
+- `sambert-zhistella-v1`
+- `sambert-zhiting-v1`
+- `sambert-zhiwei-v1`
+- `sambert-zhixiang-v1`
+- `sambert-zhixiao-v1`
+- `sambert-zhiya-v1`
+- `sambert-zhiye-v1`
+- `sambert-zhiying-v1`
+- `sambert-zhiyuan-v1`
+- `sambert-zhiyue-v1`
+- `shoemodel-v1`
+- `siliconflow/deepseek-r1-0528`
+- `siliconflow/deepseek-v3-0324`
+- `siliconflow/deepseek-v3.1-terminus`
+- `siliconflow/deepseek-v3.2`
+- `speech-biasing`
+- `stepfun/step-3.7-flash`
+- `stepfun/step-5`
+- `stepfun/step-5-preview`
+- `text-embedding-async-v1`
+- `text-embedding-async-v2`
+- `text-embedding-v1`
+- `text-embedding-v2`
+- `text-embedding-v3`
+- `text-embedding-v4`
+- `tongyi-embedding-vision-flash`
+- `tongyi-embedding-vision-flash-2026-03-06`
+- `tongyi-embedding-vision-plus`
+- `tongyi-embedding-vision-plus-2026-03-06`
+- `tongyi-intent-detect-v3`
+- `tongyi-xiaomi-analysis-flash`
+- `tongyi-xiaomi-analysis-pro`
+- `unisound/unisound-u2`
+- `vanchin/deepseek-r1`
+- `vanchin/deepseek-v3`
+- `vanchin/deepseek-v4-pro`
+- `vanchin/deepseek-v4-pro-0813`
+- `vanchin/deepseek-v4.1-flash`
+- `vanchin/deepseek-v4.1-flash-1017`
+- `video-style-transform`
+- `videoretalk`
+- `vidu/vidu-i2.5-fos_reference2image`
+- `vidu/vidu-i2.5-solis_reference2image`
+- `vidu/vidu-image-lite_reference2image`
+- `vidu/vidu-image-pro_reference2image`
+- `vidu/vidu-image_reference2image`
+- `vidu/viduq2-fast_reference2image`
+- `vidu/viduq2-pro-fast_img2video`
+- `vidu/viduq2-pro_img2video`
+- `vidu/viduq2-pro_reference2image`
+- `vidu/viduq2-pro_reference2video`
+- `vidu/viduq2-pro_start-end2video`
+- `vidu/viduq2-turbo_img2video`
+- `vidu/viduq2-turbo_start-end2video`
+- `vidu/viduq2_reference2video`
+- `vidu/viduq2_text2video`
+- `vidu/viduq3-ad_reference2video`
+- `vidu/viduq3-drama_reference2video`
+- `vidu/viduq3-fast_reference2image`
+- `vidu/viduq3-mix_reference2video`
+- `vidu/viduq3-pro-fast_img2video`
+- `vidu/viduq3-pro_img2video`
+- `vidu/viduq3-pro_start-end2video`
+- `vidu/viduq3-pro_text2video`
+- `vidu/viduq3-turbo_img2video`
+- `vidu/viduq3-turbo_reference2video`
+- `vidu/viduq3-turbo_start-end2video`
+- `vidu/viduq3-turbo_text2video`
+- `vidu/viduq3.1-fast_reference2image`
+- `vidu/viduq3_reference2video`
+- `vidu/viduq4-preview_img2video`
+- `vidu/viduq4-preview_reference2video`
+- `virtualmodel-v2`
+- `voice-enrollment`
+- `wan2.2-animate-mix`
+- `wan2.2-animate-move`
+- `wan2.2-i2v-flash`
+- `wan2.2-i2v-plus`
+- `wan2.2-kf2v-flash`
+- `wan2.2-s2v`
+- `wan2.2-s2v-detect`
+- `wan2.2-t2i-flash`
+- `wan2.2-t2i-plus`
+- `wan2.2-t2v-plus`
+- `wan2.5-i2i-preview`
+- `wan2.5-i2v-preview`
+- `wan2.5-t2i-preview`
+- `wan2.5-t2v-preview`
+- `wan2.6-i2v-flash`
+- `wan2.6-r2v-flash`
+- `wan2.7-i2v`
+- `wan2.7-i2v-2026-04-25`
+- `wan2.7-image`
+- `wan2.7-image-pro`
+- `wan2.7-r2v`
+- `wan2.7-r2v-2026-06-12`
+- `wan2.7-t2v`
+- `wan2.7-t2v-2026-04-25`
+- `wan2.7-t2v-2026-06-12`
+- `wan2.7-videoedit`
+- `wanx-poster-generation-v1`
+- `wanx-sketch-to-image-lite`
+- `wanx-style-repaint-v1`
+- `wanx-v1`
+- `wanx-v1-0521`
+- `wanx-virtualmodel`
+- `wanx-x-painting`
+- `wanx2.0-t2i-turbo`
+- `wanx2.1-i2v-plus`
+- `wanx2.1-i2v-turbo`
+- `wanx2.1-imageedit`
+- `wanx2.1-kf2v-plus`
+- `wanx2.1-t2i-plus`
+- `wanx2.1-t2i-turbo`
+- `wanx2.1-t2v-plus`
+- `wanx2.1-t2v-turbo`
+- `wanx2.1-vace-plus`
+- `xiaomi/mimo-v2.6-pro-ultraspeed`
+- `z-image-turbo`
+
+</details>
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `happyoyster-1.0-directing`
+- `happywan-prime-us`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>alibaba-coding-plan</strong> — 6 models, 6 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 6
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (6)</summary>
+
+- `MiniMax-M2.5`
+- `glm-5`
+- `kimi-k2.5`
+- `qwen3.5-plus`
+- `qwen3.6-plus`
+- `qwen3.7-plus`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>alibaba-coding-plan-cn</strong> — 6 models, 6 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 6
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (6)</summary>
+
+- `MiniMax-M2.5`
+- `glm-5`
+- `kimi-k2.5`
+- `qwen3.5-plus`
+- `qwen3.6-plus`
+- `qwen3.7-plus`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ambient</strong> — 5 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>anonrouter</strong> — 301 models, 301 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 301
+- Models added: 301
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (301)</summary>
+
+- `aion-labs/aion-3.0`
+- `aion-labs/aion-3.0-mini`
+- `aion-labs/aion-3.5`
+- `aion-labs/aion-3.5-mini`
+- `aleph-alpha/kolibri-1`
+- `alibaba/wan-2.7-pro-t2i`
+- `alibaba/wan-2.7-t2i`
+- `alibaba/z-image-turbo`
+- `amazon/ergo-1.0`
+- `amazon/ergo-1.0-cyber`
+- `anonrouter/cheap`
+- `anonrouter/coding`
+- `anonrouter/fast`
+- `anonrouter/free`
+- `anonrouter/tee`
+- `anonrouter/uncensored`
+- `anthropic/claude-fable-5`
+- `anthropic/claude-fable-5.1`
+- `anthropic/claude-fable-5.2`
+- `anthropic/claude-haiku-4-5`
+- `anthropic/claude-haiku-5.5`
+- `anthropic/claude-opus-4.6`
+- `anthropic/claude-opus-4.7`
+- `anthropic/claude-opus-4.8`
+- `anthropic/claude-opus-4.8-fast`
+- `anthropic/claude-opus-5`
+- `anthropic/claude-opus-5-fast`
+- `anthropic/claude-opus-5.5`
+- `anthropic/claude-opus-5.5-fast`
+- `anthropic/claude-sonnet-4.5`
+- `anthropic/claude-sonnet-4.6`
+- `anthropic/claude-sonnet-5`
+- `anthropic/claude-sonnet-5.5`
+- `baai/bge-en-icl`
+- `baai/bge-m3`
+- `black-forest-labs/chroma1-hd`
+- `black-forest-labs/flux-2-max`
+- `black-forest-labs/flux-2-pro`
+- `bytedance/seed-2.0-code`
+- `bytedance/seed-2.0-pro`
+- `bytedance/seed-2.1-turbo`
+- `bytedance/seedream-v4.5`
+- `bytedance/seedream-v5-lite`
+- `canopylabs/orpheus-tts`
+- `deepseek/deepseek-r1-0528`
+- `deepseek/deepseek-v3`
+- `deepseek/deepseek-v3.1`
+- `deepseek/deepseek-v3.2`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-flash-0731`
+- `deepseek/deepseek-v4-flash-0731-fast`
+- `deepseek/deepseek-v4-flash-vision-exp`
+- `deepseek/deepseek-v4-pro`
+- `deepseek/deepseek-v4-pro-0813`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `deepseek/deepseek-v4.1-flash-1017-ultrafast`
+- `deepseek/deepseek-v4.1-flash-1017-uncensored`
+- `deepseek/deepseek-v4.1-flash-fast`
+- `deepseek/deepseek-v4.1-flash-uncensored`
+- `elevenlabs/elevenlabs-turbo-v2.5`
+- `google/gemini-2.5-flash`
+- `google/gemini-2.5-flash-lite`
+- `google/gemini-2.5-pro`
+- `google/gemini-3-flash-preview`
+- `google/gemini-3.1-flash-lite`
+- `google/gemini-3.1-flash-tts`
+- `google/gemini-3.1-pro-preview`
+- `google/gemini-3.5-flash`
+- `google/gemini-3.5-flash-lite`
+- `google/gemini-3.6-flash`
+- `google/gemini-3.7-flash`
+- `google/gemini-3.8-flash`
+- `google/gemini-4-argon`
+- `google/gemini-4-carbon`
+- `google/gemini-4-hydrogen`
+- `google/gemini-4-neon`
+- `google/gemini-embedding-2-preview`
+- `google/gemma-3-12b-it`
+- `google/gemma-3-27b-it`
+- `google/gemma-3-4b-it`
+- `google/gemma-4-12b-it`
+- `google/gemma-4-26b-a4b-it`
+- `google/gemma-4-26b-a4b-it:free`
+- `google/gemma-4-26b-a4b-uncensored`
+- `google/gemma-4-31b-instruct`
+- `google/gemma-4-31b-it-nvfp4`
+- `google/gemma-4-31b-it-turbo`
+- `google/gemma-4-31b-it-ultra`
+- `google/nano-banana-2-lite`
+- `gradium/gradium-tts`
+- `hexgrad/kokoro-82m`
+- `ideogram/ideogram-v4`
+- `ideogram/ideogram-v4.5`
+- `inclusionai/ling-3.0-flash-vl`
+- `inclusionai/ling-3.1-flash`
+- `inworld/inworld-tts-1.5-max`
+- `krea/krea-v2-large`
+- `krea/krea-v2-medium`
+- `luma/luma-uni-1`
+- `luma/luma-uni-1-max`
+- `meta/llama-3.1-8b-instruct-turbo`
+- `meta/llama-3.1-8b-instruct:free`
+- `meta/llama-3.2-3b`
+- `meta/llama-3.3-70b`
+- `meta/llama-3.3-70b-instruct-turbo`
+- `meta/llama-4-scout-17b-16e-instruct`
+- `meta/llama-guard-4-12b`
+- `meta/muse-glimmer-30b`
+- `meta/muse-image`
+- `meta/muse-spark-1.1`
+- `meta/muse-spark-1.2`
+- `meta/muse-spark-1.3`
+- `meta/muse-spark-open`
+- `meta/muse-wonder`
+- `microsoft/multilingual-e5-large-instruct`
+- `minimax/minimax-m2`
+- `minimax/minimax-m2.1`
+- `minimax/minimax-m2.5`
+- `minimax/minimax-m2.7`
+- `minimax/minimax-m3`
+- `minimax/minimax-m3.1-flash`
+- `minimax/minimax-m4`
+- `minimax/minimax-speech-02-hd`
+- `mistralai/devstral-2-123b`
+- `mistralai/magistral-small-2509`
+- `mistralai/ministral-3-14b-instruct`
+- `mistralai/ministral-3-3b-instruct`
+- `mistralai/ministral-3-8b-instruct`
+- `mistralai/mistral-large-3-675b-instruct`
+- `mistralai/mistral-large-4`
+- `mistralai/mistral-nemo-instruct-2407`
+- `mistralai/mistral-small-24b-instruct-2501`
+- `mistralai/mistral-small-3.1-24b-instruct:free`
+- `mistralai/mistral-small-3.2-24b-instruct-2506`
+- `mistralai/mistral-small-4`
+- `mistralai/mistral-uncensored-1.2`
+- `mistralai/mistral-uncensored-roleplay`
+- `mistralai/voxtral-mini-3b-2507`
+- `mistralai/voxtral-small-24b-2507`
+- `moonshotai/kimi-k2-thinking`
+- `moonshotai/kimi-k2.5`
+- `moonshotai/kimi-k2.6`
+- `moonshotai/kimi-k2.7-code`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3-fast`
+- `moonshotai/kimi-k3.1-pro`
+- `moonshotai/kimi-k3.1-pro-highspeed`
+- `moonshotai/kimi-k3.1-pro-uncensored`
+- `nomic-ai/nomic-embed-text`
+- `nvidia/nemotron-embed-vl-1b-v2`
+- `nvidia/nvidia-nemotron-3-nano-30b`
+- `nvidia/nvidia-nemotron-3-super-120b-a12b`
+- `nvidia/nvidia-nemotron-3.5-lightning`
+- `nvidia/nvidia-nemotron-3.5-super-vl`
+- `nvidia/nvidia-nemotron-nano-12b-v2-vl`
+- `nvidia/nvidia-nemotron-nano-9b-v2`
+- `openai/gpt-4.1`
+- `openai/gpt-4.1-mini`
+- `openai/gpt-4.1-nano`
+- `openai/gpt-5`
+- `openai/gpt-5-mini`
+- `openai/gpt-5-nano`
+- `openai/gpt-5.1`
+- `openai/gpt-5.2`
+- `openai/gpt-5.4`
+- `openai/gpt-5.4-mini`
+- `openai/gpt-5.4-nano`
+- `openai/gpt-5.4-pro`
+- `openai/gpt-5.5`
+- `openai/gpt-5.5-pro`
+- `openai/gpt-5.6-luna`
+- `openai/gpt-5.6-luna-pro`
+- `openai/gpt-5.6-sol`
+- `openai/gpt-5.6-sol-pro`
+- `openai/gpt-5.6-terra`
+- `openai/gpt-5.6-terra-pro`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-astra-pro`
+- `openai/gpt-6-luna`
+- `openai/gpt-6-sol`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-sol-ultrafast`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-6.2-astra`
+- `openai/gpt-6.2-astra-fast`
+- `openai/gpt-6.2-astra-pro`
+- `openai/gpt-6.2-sol`
+- `openai/gpt-6.2-sol-fast`
+- `openai/gpt-6.2-sol-pro`
+- `openai/gpt-image-1.5`
+- `openai/gpt-oss-120b`
+- `openai/gpt-oss-120b-ultra`
+- `openai/gpt-oss-120b:free`
+- `openai/gpt-oss-20b`
+- `openai/gpt-oss-20b:free`
+- `openai/gpt-oss-safeguard-120b`
+- `openai/gpt-oss-safeguard-20b`
+- `openai/o3`
+- `openai/o3-mini`
+- `openai/o4-mini`
+- `openai/text-embedding-3-large`
+- `openai/text-embedding-3-small`
+- `qwen/qwen-2.5-7b`
+- `qwen/qwen-3-235b-a22b-instruct-2507`
+- `qwen/qwen-3-coder-480b`
+- `qwen/qwen-3-coder-480b-turbo`
+- `qwen/qwen-3-next-80b`
+- `qwen/qwen-3-tts-0.6b`
+- `qwen/qwen-3-tts-1.7b`
+- `qwen/qwen-3.5-35b-a3b`
+- `qwen/qwen-3.5-397b`
+- `qwen/qwen-3.5-9b`
+- `qwen/qwen-3.6-27b`
+- `qwen/qwen-3.6-35b-a3b`
+- `qwen/qwen-3.6-plus-uncensored`
+- `qwen/qwen-3.7-max`
+- `qwen/qwen-3.7-plus`
+- `qwen/qwen-3.8-2.4t`
+- `qwen/qwen-3.8-27b`
+- `qwen/qwen-3.8-flash`
+- `qwen/qwen-3.8-max`
+- `qwen/qwen-3.8-omni-flash`
+- `qwen/qwen-4-max`
+- `qwen/qwen-image`
+- `qwen/qwen-image-2`
+- `qwen/qwen-image-2-pro`
+- `qwen/qwen-image-2.1-pro`
+- `qwen/qwen-image-2.1-turbo`
+- `qwen/qwen-image-3`
+- `qwen/qwen2.5-72b-instruct`
+- `qwen/qwen3-14b`
+- `qwen/qwen3-30b-a3b`
+- `qwen/qwen3-30b-a3b:free`
+- `qwen/qwen3-32b`
+- `qwen/qwen3-coder-30b-a3b-instruct`
+- `qwen/qwen3-coder-next`
+- `qwen/qwen3-embedding-0.6b`
+- `qwen/qwen3-embedding-8b`
+- `qwen/qwen3-vl-235b`
+- `qwen/qwen3-vl-235b-a22b-thinking`
+- `qwen/qwen3-vl-30b-a3b`
+- `qwen/qwen3-vl-30b-a3b-thinking`
+- `qwen/qwen3.5-27b`
+- `qwen/qwen4-35b-a3b-uncensored`
+- `radixark/daisyrose-27b`
+- `recraft/recraft-v4`
+- `recraft/recraft-v4-pro`
+- `reflection/beam-1.0`
+- `reflection/beam:free`
+- `resemble-ai/chatterbox-hd`
+- `stabilityai/anime-wai`
+- `stabilityai/lustify-sdxl`
+- `stabilityai/lustify-v7`
+- `stabilityai/lustify-v8`
+- `stabilityai/venice-sd35`
+- `stepfun-ai/step-5-preview`
+- `tencent/hunyuan-image-3.0`
+- `tencent/hy3`
+- `tencent/hy4`
+- `tencent/hy4-flash`
+- `tencent/hy4-uncensored`
+- `thinking-machines/inkling`
+- `thinking-machines/inkling-2-mini`
+- `thinking-machines/inkling-2-small`
+- `thinking-machines/inkling-small`
+- `writer/palmyra-vision-7b`
+- `x-ai/grok-4.20`
+- `x-ai/grok-4.20-multi-agent`
+- `x-ai/grok-4.3`
+- `x-ai/grok-4.5`
+- `x-ai/grok-4.6`
+- `x-ai/grok-4.7`
+- `x-ai/xai-tts-v1`
+- `xiaomi/mimo-v2.6-flash`
+- `xiaomi/mimo-v2.6-pro`
+- `z-ai/glm-4.5`
+- `z-ai/glm-4.5-air`
+- `z-ai/glm-4.5-flash:free`
+- `z-ai/glm-4.6`
+- `z-ai/glm-4.7`
+- `z-ai/glm-4.7-flash`
+- `z-ai/glm-4.7-flash-heretic`
+- `z-ai/glm-5`
+- `z-ai/glm-5-turbo`
+- `z-ai/glm-5.1`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.2-fast`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-fast`
+- `z-ai/glm-5.3-flash-uncensored`
+- `z-ai/glm-5.3-uncensored`
+- `z-ai/glm-5.4`
+- `z-ai/glm-5v-turbo`
+- `~deepseek/deepseek-flash-latest`
+- `~deepseek/deepseek-pro-latest`
+- `~minimax/minimax-latest`
+- `~moonshotai/kimi-latest`
+- `~qwen/qwen-coder-latest`
+- `~qwen/qwen-latest`
+- `~z-ai/glm-latest`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ant-ling</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>anthropic</strong> — 14 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>anyapi</strong> — 197 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 197
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>api-airforce</strong> — 390 models, 0 added, 0 removed, 13 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 390
+- Models added: 0
+- Models removed: 0
+- Total field changes: 13
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 2 |
+| `pricing.cache_read` | 0 | 0 | 7 |
+| `pricing.cache_write` | 0 | 0 | 2 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>apiko</strong> — 44 models, 44 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 44
+- Models added: 44
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (44)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-v4-pro`
+- `deepseek-v4.1-flash-1017`
+- `gemini-3.1-pro-preview`
+- `gemini-3.6-flash`
+- `gemini-3.8-flash`
+- `gemini-3.8-flash-tts`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-neon`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `grok-4.6`
+- `grok-4.7`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `minimax-m3.1-flash`
+- `minimax-m4`
+- `qwen3.8-max`
+- `qwen4-max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>auriko</strong> — 200 models, 200 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 200
+- Models added: 200
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (200)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-haiku-4-5-20251001`
+- `claude-opus-4-5-20251101`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-5-20250929`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-flash`
+- `deepseek-r1-0528`
+- `deepseek-v3`
+- `deepseek-v3.1`
+- `deepseek-v3.1-terminus`
+- `deepseek-v3.2`
+- `deepseek-v3.2-exp`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-0423`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0423`
+- `deepseek-v4.1-flash`
+- `ember-1`
+- `gemini-2.5-flash`
+- `gemini-2.5-flash-lite`
+- `gemini-2.5-pro`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-image`
+- `gemini-3-pro-image-preview`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-image-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-image`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.1-pro-preview`
+- `gemini-3.1-pro-preview-customtools`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-flash-latest`
+- `gemini-flash-lite-latest`
+- `gemini-pro-latest`
+- `gemini-robotics-er-2-preview`
+- `gemma-3-12b-it`
+- `gemma-3-27b-it`
+- `gemma-3-4b-it`
+- `gemma-4-12b-it`
+- `gemma-4-26b-a4b-it`
+- `gemma-4-31b-it`
+- `gemma-4-31b-it-turbo`
+- `gemma-4-31b-it-ultra`
+- `glm-4-32b-0414-128k`
+- `glm-4.5`
+- `glm-4.5-air`
+- `glm-4.5-airx`
+- `glm-4.5-flash`
+- `glm-4.5-x`
+- `glm-4.5v`
+- `glm-4.6`
+- `glm-4.6v`
+- `glm-4.6v-flash`
+- `glm-4.6v-flashx`
+- `glm-4.7`
+- `glm-4.7-flash`
+- `glm-5`
+- `glm-5.1`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.3-flashx`
+- `glm-5v-turbo`
+- `gpt-4.1-2025-04-14`
+- `gpt-4.1-mini-2025-04-14`
+- `gpt-4.1-nano-2025-04-14`
+- `gpt-4o-2024-05-13`
+- `gpt-4o-2024-08-06`
+- `gpt-4o-2024-11-20`
+- `gpt-4o-mini-2024-07-18`
+- `gpt-5-2025-08-07`
+- `gpt-5-mini-2025-08-07`
+- `gpt-5-nano-2025-08-07`
+- `gpt-5-pro-2025-10-06`
+- `gpt-5.1-2025-11-13`
+- `gpt-5.2-2025-12-11`
+- `gpt-5.2-pro-2025-12-11`
+- `gpt-5.4-2026-03-05`
+- `gpt-5.4-mini-2026-03-17`
+- `gpt-5.4-nano-2026-03-17`
+- `gpt-5.4-pro-2026-03-05`
+- `gpt-5.5-2026-04-23`
+- `gpt-5.5-pro-2026-04-23`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-oss-120b`
+- `gpt-oss-120b-turbo`
+- `gpt-oss-120b-ultra`
+- `gpt-oss-20b`
+- `granite-4.2-8b`
+- `grok-4.20-0309-non-reasoning`
+- `grok-4.20-0309-reasoning`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `grok-build-0.1`
+- `hermes-3-llama-3.1-405b`
+- `hermes-3-llama-3.1-70b`
+- `hunyuan-a13b-instruct`
+- `hy3`
+- `hy4-preview`
+- `inkling`
+- `inkling-small`
+- `kimi-k2.5`
+- `kimi-k2.6`
+- `kimi-k2.7-code`
+- `kimi-k2.7-code-highspeed`
+- `kimi-k3`
+- `ling-3.0-flash`
+- `ling-3.0-flash-vl`
+- `ling-flash-2.0`
+- `llama-3.1-70b-instruct-turbo`
+- `llama-3.1-8b-instruct-turbo`
+- `llama-3.3-70b-instruct-fp8`
+- `llama-4-scout-17b-16e-instruct`
+- `llama-guard-4-12b`
+- `longcat-2.0`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `minimax-m2`
+- `minimax-m2-1`
+- `minimax-m2-1-highspeed`
+- `minimax-m2-5`
+- `minimax-m2-5-highspeed`
+- `minimax-m2-7`
+- `minimax-m2-7-highspeed`
+- `minimax-m3`
+- `mistral-nemo-instruct-2407`
+- `mistral-small-3.2-24b-instruct-2506`
+- `muse-glimmer-30b`
+- `mythomax-l2-13b`
+- `nemotron-3-super-120b-a12b`
+- `nemotron-3-ultra-550b-a55b`
+- `nemotron-3.5-lightning-30b-a3b`
+- `o1-pro-2025-03-19`
+- `o3-2025-04-16`
+- `o3-mini-2025-01-31`
+- `o3-pro-2025-06-10`
+- `o4-mini-2025-04-16`
+- `phi-4`
+- `qwen-2-1.5b-instruct`
+- `qwen-2.5-72b-instruct`
+- `qwen-2.5-7b-instruct`
+- `qwen-3-14b`
+- `qwen-3-235b-a22b-instruct-2507-fp8`
+- `qwen-3-30b-a3b`
+- `qwen-3-30b-a3b-instruct-2507`
+- `qwen-3-32b`
+- `qwen-3-8b`
+- `qwen-3-coder-30b-a3b-instruct`
+- `qwen-3-coder-480b-a35b-instruct`
+- `qwen-3-next-80b-a3b-instruct`
+- `qwen-3-vl-235b-a22b-instruct`
+- `qwen-3-vl-30b-a3b-instruct`
+- `qwen-3-vl-30b-a3b-thinking`
+- `qwen-3-vl-32b-instruct`
+- `qwen-3-vl-32b-thinking`
+- `qwen-3-vl-8b-instruct`
+- `qwen-3.5-122b-a10b`
+- `qwen-3.5-27b`
+- `qwen-3.5-35b-a3b`
+- `qwen-3.5-397b-a17b`
+- `qwen-3.5-9b-fp8`
+- `qwen-3.6-27b`
+- `qwen-3.6-35b-a3b`
+- `qwen-3.6-plus`
+- `qwen-3.7-max`
+- `qwen-3.7-plus`
+- `qwen-3.8-2.4t-a95b`
+- `qwen-3.8-27b`
+- `qwen-3.8-flash`
+- `qwen-3.8-max`
+- `sao10k-l3-8b-lunaris-v1`
+- `sao10k-l3.1-70b-euryale-v2.2`
+- `seed-1.8`
+- `seed-2.0-code`
+- `seed-2.0-mini`
+- `seed-2.0-pro`
+- `seed-oss-36b-instruct`
+- `step-3.5-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>avian</strong> — 19 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 19
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>baseten</strong> — 24 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>bazaarlink</strong> — 237 models, 5 added, 44 removed, 14 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 237
+- Models added: 5
+- Models removed: 44
+- Total field changes: 14
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 14 |
+
+</details>
+
+<details>
+<summary>Added models (5)</summary>
+
+- `claude-haiku-4.5-max-limit-inject`
+- `claude-opus-4.5-max-limit-inject`
+- `claude-opus-4.5-max-standard-inject`
+- `claude-opus-4.8-max-no-inject`
+- `claude-opus-4.8-max-standard-inject`
+
+</details>
+
+<details>
+<summary>Removed models (44)</summary>
+
+- `claude-fable-5-max-standard-inject`
+- `claude-fable-5-max-standard-inject-cc`
+- `claude-fable-5.1-max-limit-inject`
+- `claude-fable-5.1-max-no-inject`
+- `claude-fable-5.1-max-standard-inject`
+- `claude-fable-5.1-max-standard-inject-cc`
+- `claude-fable-5.2-max-limit-inject`
+- `claude-fable-5.2-max-no-inject`
+- `claude-fable-5.2-max-standard-inject`
+- `claude-fable-5.2-max-standard-inject-cc`
+- `claude-haiku-5.5-max-standard-inject`
+- `claude-opus-4.6-max-no-inject`
+- `claude-opus-4.6-max-standard-inject`
+- `claude-opus-4.7-max-no-inject`
+- `claude-opus-4.7-max-standard-inject`
+- `claude-opus-5-max-limit-inject`
+- `claude-opus-5-max-no-inject`
+- `claude-opus-5-max-standard-inject`
+- `claude-opus-5.5-max-limit-inject`
+- `claude-opus-5.5-max-standard-inject-cc`
+- `claude-sonnet-4.5-max-standard-inject`
+- `claude-sonnet-4.5-max-standard-inject-cc`
+- `claude-sonnet-4.6-max-limit-inject`
+- `claude-sonnet-4.6-max-no-inject`
+- `claude-sonnet-5-max-limit-inject`
+- `claude-sonnet-5-max-no-inject`
+- `claude-sonnet-5-max-standard-inject-cc`
+- `claude-sonnet-5.5-max-standard-inject-cc`
+- `gemini-4-hydrogen-reverse`
+- `gpt-5.4-mini-reverse`
+- `gpt-5.6-sol-premium`
+- `gpt-5.6-sol-sale`
+- `gpt-5.6-terra-sale`
+- `gpt-5.6-terra-super`
+- `gpt-6-astra-premium`
+- `gpt-6.1-sol-premium`
+- `gpt-6.1-sol-reverse`
+- `gpt-6.1-sol-super`
+- `gpt-6.2-astra-premium`
+- `gpt-6.2-astra-sale`
+- `gpt-6.2-astra-super`
+- `gpt-6.2-sol-eco`
+- `grok-4.5-reverse`
+- `kimi-k2.7-code`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>bee</strong> — 13 models, 13 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 13
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (13)</summary>
+
+- `bee-brood`
+- `bee-brood-20260710-r1`
+- `bee-buzz`
+- `bee-buzz-20260710-r1`
+- `bee-cell`
+- `bee-cell-20260710-r1`
+- `bee-comb`
+- `bee-comb-20260710-r1`
+- `bee-comb-20260827-r1`
+- `bee-hive`
+- `bee-hive-20260710-r1`
+- `bee-swarm`
+- `bee-swarm-20260710-r1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>berget</strong> — 59 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 59
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>bigmodel</strong> — 34 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 34
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>bothub</strong> — 550 models, 0 added, 0 removed, 2 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 550
+- Models added: 0
+- Models removed: 0
+- Total field changes: 2
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>boundless</strong> — 23 models, 23 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 23
+- Models added: 23
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (23)</summary>
+
+- `amazon/ergo`
+- `anthropic/claude-fable-5.2`
+- `anthropic/claude-haiku-5.5`
+- `anthropic/claude-opus-5.5`
+- `anthropic/claude-sonnet-5.5`
+- `boundless/deepseek-v4.1-flash-1017-abliterated`
+- `boundless/glm-5.3-flash-abliterated`
+- `boundless/inkling-2-mini-abliterated`
+- `boundless/kimi-k3.1-pro-abliterated`
+- `boundless/qwen4-35b-a3b-uncensored`
+- `convaiinnovations/laya`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `harness-hub/inkling-2-mini-pi-adapted`
+- `moonshotai/kimi-k3.1-pro`
+- `openai/gpt-6-luna`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-6.2-astra`
+- `openai/gpt-6.2-sol`
+- `qwen/qwen4-35b-a3b`
+- `thinkingmachines/inkling-2-mini`
+- `xiaomi/mimo-v2.6-flash`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>bumo</strong> — 40 models, 40 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 40
+- Models added: 40
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (40)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5-5`
+- `claude-sonnet-4-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `gemini-3.1-pro-preview`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `google/gemini-nano-banana-2.1`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6.1-sol`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-2`
+- `gpt-image-2-2026-04-21`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `mo`
+- `mongodb/rerank-3`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cerebras</strong> — 2 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>cheapaimodel</strong> — 5 models, 5 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 5
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (5)</summary>
+
+- `deepseek-v4-1-flash`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `grok-4.7`
+- `kimi-k3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cheapest-token</strong> — 9 models, 9 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 9
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (9)</summary>
+
+- `deepseek-v4-pro-0813`
+- `deepseek-v4.1-flash-1017`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `minimax-m3.1-flash`
+- `nemotron-3.5-super-vl`
+- `qwen3.8-max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cheapllm</strong> — 1 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1017`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>chutes</strong> — 26 models, 0 added, 1 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 26
+- Models added: 0
+- Models removed: 1
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 0 | 0 | 4 |
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `coder3101/gemma-4-31B-it-heretic-TEE`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cline</strong> — 246 models, 0 added, 0 removed, 23 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 246
+- Models added: 0
+- Models removed: 0
+- Total field changes: 23
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 7 |
+| `pricing.output` | 0 | 0 | 4 |
+| `pricing.cache_read` | 0 | 0 | 7 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 4 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cloudcode</strong> — 8 models, 8 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 8
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (8)</summary>
+
+- `deepseek-v4-pro`
+- `deepseek-v4.1-flash`
+- `glm-4.6v-flash`
+- `glm-4.7-flash`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `kimi-k3.1-pro`
+- `mistral-large-4`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cloudferro-sherlock</strong> — 16 models, 16 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 16
+- Models added: 16
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (16)</summary>
+
+- `BAAI/bge-multilingual-gemma2`
+- `CYFRAGOVPL/PLLuM-12B-instruct`
+- `Remek/basal-omni-1.0-ultra`
+- `VillanovaAI/Villanova-2B-2512-Preview-Apnea-FT`
+- `dunzhang/stella_en_1.5B_v5`
+- `google/gemma-4-31B-it`
+- `intfloat/e5-mistral-7b-instruct`
+- `meta-llama/Llama-3.1-8B-Instruct`
+- `meta-llama/Llama-3.3-70B-Instruct`
+- `mistralai/Mistral-Small-4-119B-2603`
+- `olmOCR-2-7B-1025`
+- `openai/gpt-oss-120b`
+- `sdadas/stella-pl-retrieval-8k`
+- `speakleash/Bielik-11B-v3.0-Instruct`
+- `speakleash/Bielik-11B-v3.2-Instruct`
+- `zai-org/GLM-5.3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cloudflare-workers-ai</strong> — 327 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 327
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `google/nano-banana-3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cohere</strong> — 39 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 39
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>commandcode</strong> — 116 models, 116 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 116
+- Models added: 116
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (116)</summary>
+
+- `MiniMaxAI/MiniMax-M2.5`
+- `MiniMaxAI/MiniMax-M2.7`
+- `MiniMaxAI/MiniMax-M3`
+- `Qwen/Qwen3.6-Max-Preview`
+- `Qwen/Qwen3.6-Plus`
+- `Qwen/Qwen3.7-Flash`
+- `Qwen/Qwen3.7-Max`
+- `Qwen/Qwen3.7-Plus`
+- `Qwen/Qwen3.8-27B`
+- `Qwen/Qwen3.8-Flash`
+- `Qwen/Qwen3.8-Max`
+- `Qwen/Qwen3.8-Max-0902`
+- `Qwen/Qwen3.8-Max-Prime`
+- `Qwen/Qwen3.8-Omni-Flash`
+- `Qwen/Qwen4-Max`
+- `amazon/ergo-1.0`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-flash-fast`
+- `deepseek/deepseek-v4-flash-vision-exp`
+- `deepseek/deepseek-v4-pro`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-fast`
+- `deepseek/deepseek-v4.1-flash-ultrafast`
+- `google/gemini-3.1-flash-lite`
+- `google/gemini-3.5-flash`
+- `google/gemini-3.5-flash-lite`
+- `google/gemini-3.6-flash`
+- `google/gemini-3.7-flash`
+- `google/gemini-3.8-flash`
+- `google/gemini-4-argon`
+- `google/gemini-4-carbon`
+- `google/gemini-4-neon`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `inclusionai/ling-3.1-flash`
+- `inclusionai/ling-3.1-flash-1019`
+- `meituan/LongCat-2.0`
+- `meta/muse-ember`
+- `meta/muse-ember-1.1`
+- `meta/muse-ember-1.1:free`
+- `meta/muse-spark-1.1`
+- `meta/muse-spark-1.2`
+- `meta/muse-spark-1.2-contributor`
+- `meta/muse-spark-1.3`
+- `meta/muse-spark-1.3-contributor`
+- `meta/muse-spark-open`
+- `meta/muse-wonder-1.0`
+- `minimax/minimax-m3.1-flash`
+- `minimax/minimax-m4`
+- `mistral/mistral-large-4`
+- `moonshotai/Kimi-K2.5`
+- `moonshotai/Kimi-K2.6`
+- `moonshotai/Kimi-K2.7-Code`
+- `moonshotai/Kimi-K2.7-Code-Highspeed`
+- `moonshotai/Kimi-K3`
+- `moonshotai/Kimi-K3.1-Pro`
+- `nvidia/nemotron-3-ultra-550b-a55b`
+- `nvidia/nemotron-3.5-super-vl`
+- `ornith/ornith-1.5-122b`
+- `recursive/flint-v1.1:free`
+- `reflection/beam-contributor:free`
+- `sakana/fugu-ultra`
+- `stealth/crux-alpha:free`
+- `stealth/glyph-cluster:free`
+- `stealth/tinsel-alpha:free`
+- `stepfun/Step-3.5-Flash`
+- `stepfun/Step-3.7-Flash`
+- `stepfun/Step-5`
+- `subquadratic/subq-savant-1.4`
+- `subquadratic/subq-savant-1.4:free`
+- `tencent/hy3-paid`
+- `tencent/hy4`
+- `tencent/hy4-flash`
+- `tencent/hy4-preview`
+- `thinkingmachines/inkling`
+- `thinkingmachines/inkling-2-mini`
+- `thinkingmachines/inkling-2-small`
+- `thinkingmachines/inkling-small`
+- `xai/grok-4.5`
+- `xai/grok-4.6`
+- `xai/grok-4.7`
+- `xiaomi/mimo-v2.6-flash`
+- `xiaomi/mimo-v2.6-pro`
+- `xiaomi/mimo-v2.6-pro-ultraspeed`
+- `z-ai/glm-5.3-flash`
+- `z-ai/glm-5.3-flashx`
+- `zai-org/GLM-5`
+- `zai-org/GLM-5.1`
+- `zai-org/GLM-5.2`
+- `zai-org/GLM-5.2-Fast`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.4`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>concentrate</strong> — 213 models, 213 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 213
+- Models added: 213
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (213)</summary>
+
+- `beam-1.0-501b-a23b`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-1`
+- `claude-opus-4-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `clef`
+- `clef-flash`
+- `codestral`
+- `command-a`
+- `deepseek-r1`
+- `deepseek-r1-0528`
+- `deepseek-v3-1`
+- `deepseek-v3-2`
+- `deepseek-v4-1-fast`
+- `deepseek-v4-1-flash`
+- `deepseek-v4-1-flash-1017`
+- `deepseek-v4-1-flash-fast`
+- `deepseek-v4-flash-0423`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0813`
+- `elephant-1`
+- `ergo-1.0`
+- `gemini-2.5-flash`
+- `gemini-2.5-flash-lite`
+- `gemini-2.5-pro`
+- `gemini-3-flash-preview`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-decision-1`
+- `gemma-3-12b`
+- `gemma-3-27b`
+- `gemma-3-4b`
+- `gemma-4-26b`
+- `gemma-4-31b`
+- `gemma-4-e4b`
+- `glm-4.5`
+- `glm-4.5v`
+- `glm-4.6`
+- `glm-4.6v`
+- `glm-4.7`
+- `glm-4.7-flash`
+- `glm-5`
+- `glm-5.1`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.3-flashx-legal`
+- `glm-5.4`
+- `gpt-4.1`
+- `gpt-4.1-mini`
+- `gpt-4o`
+- `gpt-4o-mini`
+- `gpt-5`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5.1`
+- `gpt-5.2`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.4-pro`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-luna-decisions`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `gpt-oss-safeguard-120b`
+- `gpt-oss-safeguard-20b`
+- `grok-4.20-0309-reasoning`
+- `grok-4.20-multi-agent-0309`
+- `grok-4.20-non-reasoning`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `hy3`
+- `hy4`
+- `ibm-granite-micro`
+- `inkling-2-mini`
+- `inkling-2-small`
+- `jev-1.13.0`
+- `jev-1.14.0`
+- `kimi-k2-5`
+- `kimi-k2-6`
+- `kimi-k2-7-code`
+- `kimi-k2-thinking`
+- `kimi-k3`
+- `kimi-k3-1-pro`
+- `kimi-k3-1-pro-highspeed`
+- `ling-3.1-flash`
+- `ling-3.2-flash`
+- `llama-3-70b-instruct`
+- `llama-3-8b-instruct`
+- `llama-3.1-70b-instruct`
+- `llama-3.1-8b-instruct`
+- `llama-3.3-70b-instruct`
+- `llama-4-maverick`
+- `llama-4-scout`
+- `magistral-small-1.2`
+- `mammoth-1`
+- `mercury-3`
+- `mercury-decide`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `minimax-m2`
+- `minimax-m2-1`
+- `minimax-m2-7-highspeed`
+- `minimax-m3`
+- `minimax-m3-1-flash`
+- `minimax-m4`
+- `ministral-3-14b`
+- `ministral-3-3b`
+- `ministral-3-8b`
+- `mistral-large-3`
+- `mistral-large-4`
+- `mistral-nemo`
+- `mistral-small-3.1`
+- `mistral-small-3.2`
+- `muse-ember`
+- `muse-ember-1.1`
+- `muse-spark-1.1`
+- `muse-spark-1.2`
+- `muse-spark-1.2-contributor`
+- `muse-spark-1.3`
+- `muse-spark-1.3-contributor`
+- `muse-spark-open`
+- `muse-wonder`
+- `nemotron-3-120b`
+- `nemotron-3-nano-30b`
+- `nemotron-3-ultra-nvfp4`
+- `nemotron-3.5-super-vl`
+- `nemotron-lightning-3.5-30b`
+- `nova-2-lite`
+- `nova-lite`
+- `nova-micro`
+- `nova-pro`
+- `o3`
+- `palmyra-x4`
+- `palmyra-x5`
+- `qwen-flash`
+- `qwen-plus`
+- `qwen3-14b`
+- `qwen3-235b-a22b-instruct`
+- `qwen3-30b`
+- `qwen3-30b-a3b-instruct`
+- `qwen3-32b`
+- `qwen3-coder-30b-a3b`
+- `qwen3-coder-480b-a35b`
+- `qwen3-coder-flash`
+- `qwen3-coder-next`
+- `qwen3-max`
+- `qwen3-max-thinking`
+- `qwen3-next-80b-a3b`
+- `qwen3-vl-235b-a22b`
+- `qwen3-vl-30b-a3b`
+- `qwen3-vl-plus`
+- `qwen3.5-122b-a10b`
+- `qwen3.5-27b`
+- `qwen3.5-35b-a3b`
+- `qwen3.5-397b-a17b`
+- `qwen3.5-9b`
+- `qwen3.5-flash`
+- `qwen3.5-plus`
+- `qwen3.6-27b`
+- `qwen3.6-35b`
+- `qwen3.6-flash`
+- `qwen3.6-plus`
+- `qwen3.7-flash`
+- `qwen3.7-max`
+- `qwen3.7-plus`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-27b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen3.8-omni-flash`
+- `qwen4-35b-a3b`
+- `qwen4-max`
+- `redact-v1`
+- `step-3-7-flash`
+- `ultramarine-1-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>confidential-ai</strong> — 1 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>coralbricks</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `coralbricks/amazon-ergo-1.0-value`
+- `coralbricks/deepseek-v4.1-flash`
+- `coralbricks/deepseek-v4.1-flash-fast`
+- `coralbricks/deepseek-v4.1-flash-value`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cortecs</strong> — 203 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 203
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>crossmodel</strong> — 84 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 84
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>deepinfra</strong> — 166 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 166
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>deepseek</strong> — 2 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>digitalocean</strong> — 72 models, 72 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 72
+- Models added: 72
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (72)</summary>
+
+- `all-mini-lm-l6-v2`
+- `anthropic-claude-4.6-sonnet`
+- `anthropic-claude-5-sonnet`
+- `anthropic-claude-5.5-haiku`
+- `anthropic-claude-fable-5`
+- `anthropic-claude-fable-5.1`
+- `anthropic-claude-fable-5.2`
+- `anthropic-claude-haiku-4.5`
+- `anthropic-claude-opus-4.5`
+- `anthropic-claude-opus-4.6`
+- `anthropic-claude-opus-4.7`
+- `anthropic-claude-opus-4.8`
+- `anthropic-claude-opus-5`
+- `anthropic-claude-opus-5.5`
+- `anthropic-claude-sonnet-5.5`
+- `bge-m3`
+- `bge-reranker-v2-m3`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `e5-large-v2`
+- `fal-ai/elevenlabs/tts/multilingual-v2`
+- `fal-ai/fast-sdxl`
+- `fal-ai/flux/schnell`
+- `fal-ai/stable-audio-25/text-to-audio`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `gte-large-en-v1.5`
+- `kimi-k2.6`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `minimax-m2.5`
+- `minimax-m3.1-flash`
+- `mistral-3-14B`
+- `multi-qa-mpnet-base-dot-v1`
+- `nemotron-3.5-super-vl`
+- `openai-gpt-4.1`
+- `openai-gpt-4o`
+- `openai-gpt-4o-mini`
+- `openai-gpt-5`
+- `openai-gpt-5-mini`
+- `openai-gpt-5-nano`
+- `openai-gpt-5.2`
+- `openai-gpt-5.2-pro`
+- `openai-gpt-5.3-codex`
+- `openai-gpt-5.4`
+- `openai-gpt-5.4-mini`
+- `openai-gpt-5.4-nano`
+- `openai-gpt-5.4-pro`
+- `openai-gpt-5.5`
+- `openai-gpt-5.6-luna`
+- `openai-gpt-5.6-sol`
+- `openai-gpt-5.6-terra`
+- `openai-gpt-6-1-sol`
+- `openai-gpt-6-astra`
+- `openai-gpt-6-luna`
+- `openai-gpt-6-sol`
+- `openai-gpt-6.1-terra`
+- `openai-gpt-6.2-astra`
+- `openai-gpt-6.2-sol`
+- `openai-gpt-image-2`
+- `openai-gpt-oss-120b`
+- `openai-o3`
+- `qwen3-embedding-0.6b`
+- `qwen3-tts-voicedesign`
+- `qwen3.8-max`
+- `reflection-beam`
+- `stable-diffusion-3.5-large`
+- `typesafe-jev-1.13.0`
+- `wan2-2-t2v-a14b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>dinference</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `glm-4.7`
+- `glm-5`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>dothoosh</strong> — 14 models, 14 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 14
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (14)</summary>
+
+- `deepseek-flash`
+- `deepseek-v4-pro`
+- `gemini-3.5-flash-lite`
+- `gemini-3.8-flash`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `kimi-k2.6`
+- `kimi-k2.7-code`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>doubleword</strong> — 21 models, 21 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 21
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (21)</summary>
+
+- `Amazon-FMR/Ergo`
+- `Qwen/Qwen3-Embedding-8B`
+- `Qwen/Qwen3-VL-235B-A22B-Instruct-FP8`
+- `Qwen/Qwen3.5-35B-A3B-FP8-dottxt`
+- `Qwen/Qwen3.6-35B-A3B-FP8`
+- `Qwen/Qwen3.8-27B-FP8`
+- `RecursiveSI/flint`
+- `deepseek-ai/DeepSeek-V4-Flash-0731`
+- `deepseek-ai/DeepSeek-V4-Pro-0813`
+- `deepseek-ai/DeepSeek-V4.1-Flash`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017`
+- `google/gemma-4-31B-it`
+- `lightonai/LightOnOCR-2-1B-bbox-soup`
+- `meta-models/Muse-Glimmer-30B`
+- `meta/muse-spark-open`
+- `moonshotai/Kimi-K3.1-Pro`
+- `moonshotai/kimi-k3`
+- `nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4`
+- `zai-org/GLM-5.2-FP8`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.3-Flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>echo</strong> — 3 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `echo`
+- `echo-chat-lite`
+- `echo-lite`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>edenai</strong> — 1316 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1316
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>electronhub</strong> — 530 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 530
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>empiriolabs</strong> — 259 models, 0 added, 0 removed, 5 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 259
+- Models added: 0
+- Models removed: 0
+- Total field changes: 5
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 0 | 0 | 2 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>engy</strong> — 12 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>entrim</strong> — 8 models, 8 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 8
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (8)</summary>
+
+- `Qwen/Qwen3-Embedding-8B`
+- `Qwen/Qwen3.8-27B`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.3-Flash`
+- `zai-org/GLM-5.3-Flash-Uncensored`
+- `zai-org/GLM-5.3-Uncensored`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ezkielyna</strong> — 271 models, 271 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 271
+- Models added: 271
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (271)</summary>
+
+- `LongCat-2.0`
+- `abliteration-abliterated-model-large-flash`
+- `abliteration-abliterated-model-large-v2`
+- `aion-labs-aion-3-0`
+- `aion-labs-aion-3-0-mini`
+- `aion-labs-aion-3-5`
+- `aion-labs-aion-3-5-mini`
+- `aion-labs.aion-2-0`
+- `auto`
+- `balanced-model`
+- `beam-1.0-501b-a23b`
+- `claude-fable-5`
+- `claude-fable-5.1`
+- `claude-fable-5.2`
+- `claude-haiku-4.5`
+- `claude-haiku-5-5`
+- `claude-opus-4.6`
+- `claude-opus-4.7`
+- `claude-opus-4.8`
+- `claude-opus-5`
+- `claude-opus-5.5`
+- `claude-sonnet-4.6`
+- `claude-sonnet-5`
+- `claude-sonnet-5.5`
+- `command-a-plus`
+- `deepseek-v3.1`
+- `deepseek-v3.2`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-abliterated`
+- `deepseek-v4.1-flash-abliterated-fast`
+- `deepseek-v4.1-flash-uncensored`
+- `deepseek-v4.1-flash-uncensored-thinking`
+- `devstral-2-123b`
+- `doubao-seedance-2.0`
+- `doubao-seedance-2.0-fast`
+- `doubao-seedance-2.0-mini`
+- `doubao-seedance-2.5`
+- `doubao-seedream-5`
+- `ember-1`
+- `flux-3-image`
+- `flux-3-image-klein`
+- `flux.2-max`
+- `fugu-max`
+- `fugu-ultra-v2`
+- `gemini-2.5-flash`
+- `gemini-2.5-pro`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.1-pro`
+- `gemini-3.1-pro-preview`
+- `gemini-3.1-pro-preview-low`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-embedding-2-preview`
+- `gemini-omni-1.1-flash`
+- `gemma-3-12b-it`
+- `gemma-3-27b-it`
+- `gemma-3-4b-it`
+- `gemma-4-26b-a4b-it`
+- `gemma-4-31b`
+- `gemma-4-31b-it`
+- `gemma-4-e2b`
+- `gemma-4-uncensored`
+- `glimpse`
+- `glm-4.5`
+- `glm-4.5-air`
+- `glm-4.6`
+- `glm-4.7`
+- `glm-4.7-flash-heretic`
+- `glm-5`
+- `glm-5-turbo`
+- `glm-5.3`
+- `glm-5.3-abliterated`
+- `glm-5.3-flash`
+- `glm-5.3-flash-abliterated`
+- `glm-5.3-flash-uncensored`
+- `glm-5.3-flashx`
+- `glm-5.3-flashx-legal`
+- `glm-5.3-prime`
+- `google-imagen-4`
+- `gpt-4o`
+- `gpt-4o-mini`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5.2`
+- `gpt-5.2-chat-latest`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.4-pro`
+- `gpt-5.5`
+- `gpt-5.5-pro`
+- `gpt-5.6`
+- `gpt-5.6-luna`
+- `gpt-5.6-luna-pro`
+- `gpt-5.6-sol`
+- `gpt-5.6-sol-pro`
+- `gpt-5.6-terra`
+- `gpt-5.6-terra-pro`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-luna-pro`
+- `gpt-6-sol`
+- `gpt-6-sol-pro`
+- `gpt-6.1-sol`
+- `gpt-6.1-sol-pro`
+- `gpt-6.1-terra`
+- `gpt-6.1-terra-pro`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-1`
+- `gpt-image-2`
+- `gpt-image-2.5`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `grok-4.20-0309-reasoning`
+- `grok-4.20-beta`
+- `grok-4.20-multi-agent-beta`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `grok-4.7-build-fast`
+- `grok-imagine-image-edit`
+- `grok-imagine-image-lite`
+- `grok-imagine-video-1.5`
+- `happyhorse-1.1`
+- `ideogram-4`
+- `inkling`
+- `inkling-2-small`
+- `kimi-k2`
+- `kimi-k2-thinking`
+- `kimi-k2.5`
+- `kimi-k2.8`
+- `kimi-k3`
+- `kimi-k3-fast-api`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-abliterated`
+- `kling-2.6`
+- `kling-3.0`
+- `kling-3.0-omni`
+- `kling-3.0-turbo`
+- `kling-4`
+- `kling-video-o1`
+- `lfm-2.5-24b-a2b`
+- `ling-3.1-flash`
+- `llama-3.2-3b-instruct`
+- `llama-3.3-70b-instruct`
+- `longcat-2.5-preview`
+- `magistral-small-2509`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `mimo-v2.6-pro-ultraspeed`
+- `minimax-m2`
+- `minimax-m2.5`
+- `minimax-m2.7`
+- `minimax-m3`
+- `minimax-m3-preview`
+- `minimax-m3.1-flash`
+- `ministral-3-14b-instruct`
+- `ministral-3-3b-instruct`
+- `ministral-3-8b-instruct`
+- `mistral-large`
+- `mistral-large-3`
+- `mistral-large-4-0`
+- `mistral-small-3.2-24b-instruct`
+- `mistral-small-4`
+- `moondream3-preview`
+- `moondream3.1-9b-a2b`
+- `muse-ember`
+- `muse-glimmer-30b`
+- `muse-spark-1.2-contributor`
+- `muse-spark-1.3-contributor`
+- `muse-spark-open`
+- `nano-banana`
+- `nano-banana-2`
+- `nano-banana-2.1`
+- `nano-banana-pro`
+- `nemotron-3.5-super-vl`
+- `nvidia-nemotron-3-5-lightning-30b-a3b`
+- `nvidia-nemotron-3-nano-30b-a3b`
+- `nvidia-nemotron-3-super-120b`
+- `nvidia-nemotron-3-ultra-550b-a55b`
+- `nvidia-nemotron-nano-12b-v2`
+- `nvidia-nemotron-nano-9b-v2`
+- `openai-gpt-oss-120b`
+- `openai-gpt-oss-20b`
+- `openai-gpt-oss-safeguard-120b`
+- `openai-gpt-oss-safeguard-20b`
+- `orcacyber-flash-1.0`
+- `orcacyber-glm-5.3-flash`
+- `orcacyber-minimax-m3.1-flash`
+- `orcacyber-qwen3.8-flash-next`
+- `palmyra-vision-7b`
+- `pareto-26.9`
+- `particle-1`
+- `qwen3-235b-a22b-2507`
+- `qwen3-235b-a22b-thinking-2507`
+- `qwen3-30b-a3b`
+- `qwen3-32b`
+- `qwen3-5-35b-a3b`
+- `qwen3-6-35b-a3b`
+- `qwen3-coder`
+- `qwen3-coder-30b-a3b-instruct`
+- `qwen3-coder-next`
+- `qwen3-coder-turbo`
+- `qwen3-next-80b-a3b-instruct`
+- `qwen3-vl-235b-a22b-instruct`
+- `qwen3-vl-235b-a22b-thinking`
+- `qwen3-vl-30b-a3b-thinking`
+- `qwen3.5-397b-a17b`
+- `qwen3.6-27b`
+- `qwen3.6-plus-uncensored`
+- `qwen3.7-flash`
+- `qwen3.7-plus`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen3.8-max-0902`
+- `qwen3.8-max-preview`
+- `qwen3.8-max-prime`
+- `qwen3.8-omni-flash`
+- `qwen4-max`
+- `ripple-65b-preview`
+- `seed-2-1-turbo`
+- `seed-2.0-code`
+- `sora-2`
+- `step-5-preview`
+- `stt-elevenlabs-scribe-v2`
+- `stt-xai-v1`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+- `text-embedding-ada-002`
+- `trinity-large-thinking`
+- `tts-chatterbox-hd`
+- `tts-elevenlabs-turbo-v2.5`
+- `tts-gemini-3.1-flash`
+- `tts-inworld-1.5-max`
+- `tts-kokoro`
+- `tts-minimax-speech-02-hd`
+- `tts-qwen3-0.6b`
+- `tts-qwen3-1.7b`
+- `tts-xai-v1`
+- `venice-uncensored`
+- `venice-uncensored-1.2`
+- `venice-uncensored-role-play`
+- `veo-3.1`
+- `veo-3.1-fast`
+- `veo-3.1-lite`
+- `viduq3-pro`
+- `viduq3-turbo`
+- `wan3.0-video`
+- `wan3.0-video-prime`
+- `whisper-large-v3`
+- `xiaomi-mimo-v2-5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>fastino</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>fastrouter</strong> — 299 models, 0 added, 0 removed, 15 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 299
+- Models added: 0
+- Models removed: 0
+- Total field changes: 15
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.reasoning` | 0 | 1 | 0 |
+| `pricing.cache_read` | 3 | 3 | 2 |
+| `pricing.cache_write` | 3 | 2 | 0 |
+| `pricing.input_audio` | 0 | 1 | 0 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>fireworks-ai</strong> — 310 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 310
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>fortytwo</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1017`
+- `deepseek/deepseek-v4.1-flash-1017:free`
+- `nvidia/nemotron-3.5-super-vl`
+- `qwen/qwen3.8-27b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>freemodel</strong> — 12 models, 12 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 12
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (12)</summary>
+
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>friendli</strong> — 5 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>gisoo</strong> — 725 models, 725 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 725
+- Models added: 725
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (725)</summary>
+
+- `alibaba/deepseek-v4-flash-0731`
+- `alibaba/deepseek-v4-pro`
+- `alibaba/deepseek-v4-pro-0813`
+- `alibaba/deepseek-v4.1-flash`
+- `alibaba/deepseek-v4.1-flash-1017`
+- `alibaba/glm-5.1`
+- `alibaba/glm-5.2`
+- `alibaba/glm-5.2-fast-preview`
+- `alibaba/glm-5.3`
+- `alibaba/kimi-k2.7-code`
+- `alibaba/kimi-k3`
+- `alibaba/kimi-k3.1-pro`
+- `chat-latest`
+- `chatgpt-image-latest`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-flash`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `eleven-english-sts-v2`
+- `eleven-flash-v2`
+- `eleven-flash-v2.5`
+- `eleven-multilingual-sts-v2`
+- `eleven-multilingual-v2`
+- `eleven-music-v1`
+- `eleven-sound-effects-v2`
+- `eleven-sound-effects-v3`
+- `eleven-turbo-v2`
+- `eleven-turbo-v2.5`
+- `eleven-v3`
+- `eleven-v3-conversational`
+- `eleven-v4`
+- `eleven-v4-turbo`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-image`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-image`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.5-transcribe`
+- `gemini-3.6-flash`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-3.8-flash-lite-tts`
+- `gemini-3.8-flash-tts`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-embedding-001`
+- `gemini-embedding-2`
+- `gemini-nano-banana-2.1`
+- `gpt-4.1`
+- `gpt-4.1-mini`
+- `gpt-4o`
+- `gpt-4o-mini`
+- `gpt-4o-mini-transcribe`
+- `gpt-4o-mini-tts`
+- `gpt-4o-transcribe`
+- `gpt-4o-transcribe-diarize`
+- `gpt-5`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5-pro`
+- `gpt-5-search-api`
+- `gpt-5.1`
+- `gpt-5.2`
+- `gpt-5.2-pro`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.4-pro`
+- `gpt-5.5`
+- `gpt-5.5-pro`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-1-mini`
+- `gpt-image-1.5`
+- `gpt-image-2`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `gpt-transcribe`
+- `groq/qwen3.8-27b`
+- `higgsfield/genjutsu-light-motion-transfer`
+- `higgsfield/genjutsu-motion-transfer`
+- `higgsfield/genjutsu-object-swap`
+- `higgsfield/kling-3.0-motion-control`
+- `higgsfield/kling-3.0-motion-control-pro`
+- `higgsfield/kling-3.0-turbo`
+- `lyria-3-clip-preview`
+- `lyria-3-pro-preview`
+- `lyria-3.5`
+- `o3`
+- `o3-pro`
+- `openrouter/aion-labs/aion-2.0`
+- `openrouter/aion-labs/aion-3.0`
+- `openrouter/aion-labs/aion-3.0-mini`
+- `openrouter/aion-labs/aion-3.5`
+- `openrouter/aion-labs/aion-3.5-mini`
+- `openrouter/aion-labs/aion-rp-llama-3.1-8b`
+- `openrouter/alibaba/happyhorse-1.0`
+- `openrouter/alibaba/happyhorse-1.1`
+- `openrouter/alibaba/happywan`
+- `openrouter/alibaba/happywan-prime`
+- `openrouter/alibaba/wan-3.0`
+- `openrouter/alibaba/wan-3.0-prime`
+- `openrouter/amazon/ergo-1.0`
+- `openrouter/amazon/nova-2-lite-v1`
+- `openrouter/amazon/nova-lite-v1`
+- `openrouter/amazon/nova-micro-v1`
+- `openrouter/amazon/nova-pro-v1`
+- `openrouter/amazon/titan-embed-image-v1`
+- `openrouter/amazon/titan-embed-text-v1`
+- `openrouter/amazon/titan-embed-text-v2`
+- `openrouter/anthropic/claude-fable-5`
+- `openrouter/anthropic/claude-fable-5.1`
+- `openrouter/anthropic/claude-fable-5.2`
+- `openrouter/anthropic/claude-haiku-4.5`
+- `openrouter/anthropic/claude-haiku-5.5`
+- `openrouter/anthropic/claude-opus-4.1`
+- `openrouter/anthropic/claude-opus-4.5`
+- `openrouter/anthropic/claude-opus-4.6`
+- `openrouter/anthropic/claude-opus-4.7`
+- `openrouter/anthropic/claude-opus-4.8`
+- `openrouter/anthropic/claude-opus-5`
+- `openrouter/anthropic/claude-opus-5.5`
+- `openrouter/anthropic/claude-sonnet-4.5`
+- `openrouter/anthropic/claude-sonnet-4.6`
+- `openrouter/anthropic/claude-sonnet-5`
+- `openrouter/anthropic/claude-sonnet-5.5`
+- `openrouter/assemblyai/assemblyai-tts-1`
+- `openrouter/assemblyai/assemblyai-tts-1-1`
+- `openrouter/assemblyai/universal-3-5-pro`
+- `openrouter/assemblyai/universal-3-6-pro`
+- `openrouter/baai/bge-base-en-v1.5`
+- `openrouter/baai/bge-large-en-v1.5`
+- `openrouter/baai/bge-m3`
+- `openrouter/baidu/ernie-5.5-flash-preview`
+- `openrouter/baidu/ernie-light-dt-1.0-intl`
+- `openrouter/black-forest-labs/flux-3-1-image`
+- `openrouter/black-forest-labs/flux-3-image`
+- `openrouter/black-forest-labs/flux-3-image-klein`
+- `openrouter/black-forest-labs/flux-3-video`
+- `openrouter/black-forest-labs/flux.2-flex`
+- `openrouter/black-forest-labs/flux.2-klein-4b`
+- `openrouter/black-forest-labs/flux.2-max`
+- `openrouter/black-forest-labs/flux.2-pro`
+- `openrouter/bytedance-seed/seed-2-1-turbo`
+- `openrouter/bytedance-seed/seed-2.0-lite`
+- `openrouter/bytedance-seed/seed-2.0-mini`
+- `openrouter/bytedance-seed/seed-audio-1-0`
+- `openrouter/bytedance-seed/seed-audio-1-5`
+- `openrouter/bytedance-seed/seed-tts-3-0`
+- `openrouter/bytedance-seed/seedream-4.5`
+- `openrouter/bytedance-seed/seedream-5-0-flash`
+- `openrouter/bytedance-seed/seedream-5-0-lite`
+- `openrouter/bytedance-seed/seedream-5-0-pro`
+- `openrouter/bytedance-seed/seedream-5-5`
+- `openrouter/bytedance/seedance-2.0`
+- `openrouter/bytedance/seedance-2.0-fast`
+- `openrouter/bytedance/seedance-2.0-mini`
+- `openrouter/bytedance/seedance-2.5`
+- `openrouter/bytedance/seedance-2.5-flash`
+- `openrouter/bytedance/ui-tars-1.5-7b`
+- `openrouter/canopylabs/orpheus-3b-0.1-ft`
+- `openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition`
+- `openrouter/cohere/command-a`
+- `openrouter/cohere/command-a-plus`
+- `openrouter/cohere/command-r-08-2024`
+- `openrouter/cohere/command-r-plus-08-2024`
+- `openrouter/cohere/command-r7b-12-2024`
+- `openrouter/cohere/embed-5-fast`
+- `openrouter/cohere/embed-5-pro`
+- `openrouter/cohere/embed-english-v3.0`
+- `openrouter/cohere/embed-multilingual-v3.0`
+- `openrouter/cohere/embed-v4`
+- `openrouter/deepgram/aura-2`
+- `openrouter/deepgram/flux-tts`
+- `openrouter/deepgram/nova-3`
+- `openrouter/deepseek/deepseek-chat`
+- `openrouter/deepseek/deepseek-chat-v3-0324`
+- `openrouter/deepseek/deepseek-chat-v3.1`
+- `openrouter/deepseek/deepseek-r1-0528`
+- `openrouter/deepseek/deepseek-v3.1-terminus`
+- `openrouter/deepseek/deepseek-v3.2`
+- `openrouter/deepseek/deepseek-v3.2-exp`
+- `openrouter/deepseek/deepseek-v4-flash`
+- `openrouter/deepseek/deepseek-v4-flash-0731`
+- `openrouter/deepseek/deepseek-v4-flash-vision-exp`
+- `openrouter/deepseek/deepseek-v4-pro`
+- `openrouter/deepseek/deepseek-v4-pro-0813`
+- `openrouter/deepseek/deepseek-v4.1-flash`
+- `openrouter/deepseek/deepseek-v4.1-flash-1017`
+- `openrouter/deepseek/deepseek-v4.1-flash-1017:tee`
+- `openrouter/elevenlabs/eleven-flash-v2`
+- `openrouter/elevenlabs/eleven-flash-v2.5`
+- `openrouter/elevenlabs/eleven-multilingual-v2`
+- `openrouter/elevenlabs/eleven-turbo-v2`
+- `openrouter/elevenlabs/eleven-turbo-v2.5`
+- `openrouter/elevenlabs/eleven-v3`
+- `openrouter/elevenlabs/eleven-v3-conversational`
+- `openrouter/elevenlabs/eleven-v4`
+- `openrouter/elevenlabs/eleven-v4-turbo`
+- `openrouter/elevenlabs/scribe-v2`
+- `openrouter/elevenlabs/scribe-v2-medical`
+- `openrouter/elorian/glimpse`
+- `openrouter/fireworks/ember-1`
+- `openrouter/fish-audio/drama-3`
+- `openrouter/fish-audio/s1`
+- `openrouter/fish-audio/s2-pro`
+- `openrouter/fish-audio/s2.1-pro`
+- `openrouter/fish-audio/transcribe-1`
+- `openrouter/fish-audio/transcribe-1-pro`
+- `openrouter/google/chirp-3`
+- `openrouter/google/gemini-2.5-flash-image`
+- `openrouter/google/gemini-2.5-flash-lite`
+- `openrouter/google/gemini-2.5-flash-tts`
+- `openrouter/google/gemini-2.5-pro-preview`
+- `openrouter/google/gemini-2.5-pro-tts`
+- `openrouter/google/gemini-3-flash-preview`
+- `openrouter/google/gemini-3-pro-image`
+- `openrouter/google/gemini-3-pro-image-preview`
+- `openrouter/google/gemini-3.1-flash-image`
+- `openrouter/google/gemini-3.1-flash-image-preview`
+- `openrouter/google/gemini-3.1-flash-lite`
+- `openrouter/google/gemini-3.1-flash-lite-image`
+- `openrouter/google/gemini-3.1-flash-lite-preview`
+- `openrouter/google/gemini-3.1-flash-tts-preview`
+- `openrouter/google/gemini-3.1-pro-preview`
+- `openrouter/google/gemini-3.1-pro-preview-customtools`
+- `openrouter/google/gemini-3.5-flash`
+- `openrouter/google/gemini-3.5-flash-lite`
+- `openrouter/google/gemini-3.5-transcribe`
+- `openrouter/google/gemini-3.6-flash`
+- `openrouter/google/gemini-3.7-flash`
+- `openrouter/google/gemini-3.8-flash`
+- `openrouter/google/gemini-3.8-flash-lite-tts`
+- `openrouter/google/gemini-3.8-flash-tts`
+- `openrouter/google/gemini-4-argon`
+- `openrouter/google/gemini-4-carbon`
+- `openrouter/google/gemini-4-hydrogen`
+- `openrouter/google/gemini-4-neon`
+- `openrouter/google/gemini-embedding-001`
+- `openrouter/google/gemini-embedding-2`
+- `openrouter/google/gemini-embedding-2-preview`
+- `openrouter/google/gemini-nano-banana-2.1`
+- `openrouter/google/gemini-omni-1.1-flash`
+- `openrouter/google/gemini-omni-1.2-flash`
+- `openrouter/google/gemma-2-27b-it`
+- `openrouter/google/gemma-3-12b-it`
+- `openrouter/google/gemma-3-27b-it`
+- `openrouter/google/gemma-3-4b-it`
+- `openrouter/google/gemma-4-26b-a4b-it`
+- `openrouter/google/gemma-4-26b-a4b-it:tee`
+- `openrouter/google/gemma-4-31b-it`
+- `openrouter/google/lyria-3-clip-preview`
+- `openrouter/google/lyria-3-pro-preview`
+- `openrouter/google/veo-3.1`
+- `openrouter/google/veo-3.1-fast`
+- `openrouter/google/veo-3.1-lite`
+- `openrouter/gryphe/mythomax-l2-13b`
+- `openrouter/hexgrad/kokoro-82m`
+- `openrouter/heygen/heygen-video-1`
+- `openrouter/heygen/heygen-voice-1`
+- `openrouter/heygen/heygen-voice-1-turbo`
+- `openrouter/ibm-granite/granite-4.2-8b`
+- `openrouter/inclusionai/ling-3.0-flash`
+- `openrouter/inclusionai/ling-3.0-flash-vl`
+- `openrouter/inclusionai/ling-3.2-air`
+- `openrouter/inclusionai/ling-3.2-flash`
+- `openrouter/inclusionai/lingsante-3.1-air-vl`
+- `openrouter/inference-net/schematron-v2-small`
+- `openrouter/inference-net/schematron-v2-turbo`
+- `openrouter/intfloat/e5-base-v2`
+- `openrouter/intfloat/e5-large-v2`
+- `openrouter/intfloat/multilingual-e5-large`
+- `openrouter/kt/midm-k-3.0-pro`
+- `openrouter/liquid/lfm-2.5-24b-a2b`
+- `openrouter/liquid/lfm-3-1.7b`
+- `openrouter/meta-llama/llama-3.1-70b-instruct`
+- `openrouter/meta-llama/llama-3.1-8b-instruct`
+- `openrouter/meta-llama/llama-3.2-3b-instruct`
+- `openrouter/meta-llama/llama-3.3-70b-instruct`
+- `openrouter/meta-llama/llama-4-maverick`
+- `openrouter/meta-llama/llama-4-scout`
+- `openrouter/meta-llama/llama-guard-4-12b`
+- `openrouter/meta/muse-ember`
+- `openrouter/meta/muse-glimmer-30b`
+- `openrouter/meta/muse-spark-1.1`
+- `openrouter/meta/muse-spark-1.2`
+- `openrouter/meta/muse-spark-1.3`
+- `openrouter/meta/muse-spark-open`
+- `openrouter/meta/muse-voice-transcribe-1.0`
+- `openrouter/meta/muse-wonder`
+- `openrouter/microsoft/mai-image-2.6`
+- `openrouter/microsoft/mai-image-2.6-flash`
+- `openrouter/microsoft/mai-image-2.7`
+- `openrouter/microsoft/mai-image-2.7-flash`
+- `openrouter/microsoft/mai-voice-2`
+- `openrouter/microsoft/mai-voice-2-flash`
+- `openrouter/microsoft/mai-voice-2.1`
+- `openrouter/microsoft/mai-voice-2.1-flash`
+- `openrouter/microsoft/phi-4`
+- `openrouter/minimax/hailuo-2.3`
+- `openrouter/minimax/hailuo-3`
+- `openrouter/minimax/hailuo-3-max`
+- `openrouter/minimax/minimax-h3-image`
+- `openrouter/minimax/minimax-h3-image-highspeed`
+- `openrouter/minimax/minimax-m2.5`
+- `openrouter/minimax/minimax-m2.7`
+- `openrouter/minimax/minimax-m3`
+- `openrouter/minimax/minimax-m3.1-flash`
+- `openrouter/minimax/minimax-m4`
+- `openrouter/minimax/speech-2.8-hd`
+- `openrouter/minimax/speech-2.8-turbo`
+- `openrouter/mistralai/codestral-2508`
+- `openrouter/mistralai/codestral-embed-2505`
+- `openrouter/mistralai/ministral-14b-2512`
+- `openrouter/mistralai/ministral-3b-2512`
+- `openrouter/mistralai/ministral-8b-2512`
+- `openrouter/mistralai/mistral-embed-2312`
+- `openrouter/mistralai/mistral-large-2512`
+- `openrouter/mistralai/mistral-large-4-0`
+- `openrouter/mistralai/mistral-medium-3-5`
+- `openrouter/mistralai/mistral-nemo`
+- `openrouter/mistralai/mistral-small-24b-instruct-2501`
+- `openrouter/mistralai/mistral-small-2603`
+- `openrouter/mistralai/mistral-small-3.1-24b-instruct`
+- `openrouter/mistralai/mistral-small-3.2-24b-instruct`
+- `openrouter/mistralai/pixtral-large-2502`
+- `openrouter/mistralai/voxtral-mini-3b-2507`
+- `openrouter/mistralai/voxtral-mini-transcribe`
+- `openrouter/mistralai/voxtral-mini-transcribe-3-0`
+- `openrouter/mistralai/voxtral-mini-tts-2603`
+- `openrouter/mistralai/voxtral-mini-tts-3-0`
+- `openrouter/mistralai/voxtral-small-24b-2507`
+- `openrouter/mistralai/voxtral-small-24b-2507-stt`
+- `openrouter/mistralai/voxtral-small-transcribe-3-0`
+- `openrouter/mongodb/voyage-4`
+- `openrouter/mongodb/voyage-4-large`
+- `openrouter/mongodb/voyage-4-lite`
+- `openrouter/mongodb/voyage-code-4`
+- `openrouter/mongodb/voyage-multimodal-3.5`
+- `openrouter/moondream/parakeet-ultra`
+- `openrouter/moonshotai/kimi-k2.5`
+- `openrouter/moonshotai/kimi-k2.6`
+- `openrouter/moonshotai/kimi-k2.7-code`
+- `openrouter/moonshotai/kimi-k3`
+- `openrouter/moonshotai/kimi-k3.1-pro`
+- `openrouter/morph/morph-v3-fast`
+- `openrouter/morph/morph-v3-large`
+- `openrouter/motif-technologies/motif-3`
+- `openrouter/nousresearch/hermes-4-405b`
+- `openrouter/nvidia/nemotron-3-nano-30b-a3b`
+- `openrouter/nvidia/nemotron-3-super-120b-a12b`
+- `openrouter/nvidia/nemotron-3-ultra-550b-a55b`
+- `openrouter/nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b`
+- `openrouter/nvidia/nemotron-3.5-lightning`
+- `openrouter/nvidia/nemotron-3.5-super-vl`
+- `openrouter/nvidia/nemotron-3.5-transcribe`
+- `openrouter/nvidia/parakeet-tdt-0.6b-v3`
+- `openrouter/openai/gpt-4.1`
+- `openrouter/openai/gpt-4.1-mini`
+- `openrouter/openai/gpt-4.1-nano`
+- `openrouter/openai/gpt-4o`
+- `openrouter/openai/gpt-4o-2024-05-13`
+- `openrouter/openai/gpt-4o-2024-08-06`
+- `openrouter/openai/gpt-4o-2024-11-20`
+- `openrouter/openai/gpt-4o-mini`
+- `openrouter/openai/gpt-4o-mini-2024-07-18`
+- `openrouter/openai/gpt-4o-mini-transcribe`
+- `openrouter/openai/gpt-4o-transcribe`
+- `openrouter/openai/gpt-5`
+- `openrouter/openai/gpt-5-image`
+- `openrouter/openai/gpt-5-mini`
+- `openrouter/openai/gpt-5-nano`
+- `openrouter/openai/gpt-5-pro`
+- `openrouter/openai/gpt-5.1`
+- `openrouter/openai/gpt-5.1-codex`
+- `openrouter/openai/gpt-5.1-codex-max`
+- `openrouter/openai/gpt-5.1-codex-mini`
+- `openrouter/openai/gpt-5.2`
+- `openrouter/openai/gpt-5.2-codex`
+- `openrouter/openai/gpt-5.2-pro`
+- `openrouter/openai/gpt-5.3-codex`
+- `openrouter/openai/gpt-5.4`
+- `openrouter/openai/gpt-5.4-image-2`
+- `openrouter/openai/gpt-5.4-mini`
+- `openrouter/openai/gpt-5.4-nano`
+- `openrouter/openai/gpt-5.4-pro`
+- `openrouter/openai/gpt-5.5`
+- `openrouter/openai/gpt-5.5-pro`
+- `openrouter/openai/gpt-5.6-luna`
+- `openrouter/openai/gpt-5.6-luna-pro`
+- `openrouter/openai/gpt-5.6-sol`
+- `openrouter/openai/gpt-5.6-sol-pro`
+- `openrouter/openai/gpt-5.6-terra`
+- `openrouter/openai/gpt-5.6-terra-pro`
+- `openrouter/openai/gpt-6-astra`
+- `openrouter/openai/gpt-6-astra-pro`
+- `openrouter/openai/gpt-6-luna`
+- `openrouter/openai/gpt-6-luna-pro`
+- `openrouter/openai/gpt-6-sol`
+- `openrouter/openai/gpt-6-sol-pro`
+- `openrouter/openai/gpt-6.1-sol`
+- `openrouter/openai/gpt-6.1-sol-pro`
+- `openrouter/openai/gpt-6.1-terra`
+- `openrouter/openai/gpt-6.1-terra-pro`
+- `openrouter/openai/gpt-6.2-astra`
+- `openrouter/openai/gpt-6.2-astra-pro`
+- `openrouter/openai/gpt-6.2-sol`
+- `openrouter/openai/gpt-6.2-sol-pro`
+- `openrouter/openai/gpt-audio`
+- `openrouter/openai/gpt-audio-mini`
+- `openrouter/openai/gpt-chat-latest`
+- `openrouter/openai/gpt-image-2`
+- `openrouter/openai/gpt-image-2.5-flare`
+- `openrouter/openai/gpt-image-2.5-sunburst`
+- `openrouter/openai/gpt-image-2.6-flare`
+- `openrouter/openai/gpt-image-2.6-sunburst`
+- `openrouter/openai/gpt-oss-120b`
+- `openrouter/openai/gpt-oss-20b`
+- `openrouter/openai/gpt-oss-safeguard-20b`
+- `openrouter/openai/gpt-transcribe`
+- `openrouter/openai/o3`
+- `openrouter/openai/o3-pro`
+- `openrouter/openai/text-embedding-3-large`
+- `openrouter/openai/text-embedding-3-small`
+- `openrouter/openai/text-embedding-ada-002`
+- `openrouter/openai/whisper-1`
+- `openrouter/openai/whisper-large-v3`
+- `openrouter/openai/whisper-large-v3-turbo`
+- `openrouter/particle-ai/particle-1`
+- `openrouter/perceptron/perceptron-mk1`
+- `openrouter/perceptron/perceptron-mk1.5`
+- `openrouter/perplexity/pplx-embed-v1-0.6b`
+- `openrouter/perplexity/pplx-embed-v1-4b`
+- `openrouter/perplexity/pplx-embed-v2-context-0.6b`
+- `openrouter/perplexity/pplx-embed-v2-context-9b`
+- `openrouter/perplexity/sonar`
+- `openrouter/perplexity/sonar-deep-research`
+- `openrouter/perplexity/sonar-pro`
+- `openrouter/perplexity/sonar-pro-search`
+- `openrouter/perplexity/sonar-reasoning-pro`
+- `openrouter/prism-ml/ternary-bonsai-2-27b`
+- `openrouter/prism-ml/ternary-bonsai-2-9b`
+- `openrouter/qwen/qwen-2.5-72b-instruct`
+- `openrouter/qwen/qwen-2.5-coder-32b-instruct`
+- `openrouter/qwen/qwen-audio-3.0-tts-flash`
+- `openrouter/qwen/qwen-audio-3.0-tts-plus`
+- `openrouter/qwen/qwen-audio-3.1-asr-flash`
+- `openrouter/qwen/qwen-audio-3.1-asr-flash-filetrans`
+- `openrouter/qwen/qwen-audio-3.1-tts-flash`
+- `openrouter/qwen/qwen-audio-3.1-tts-next`
+- `openrouter/qwen/qwen-audio-3.1-tts-plus`
+- `openrouter/qwen/qwen-image-2.1-pro`
+- `openrouter/qwen/qwen-image-2.1-turbo`
+- `openrouter/qwen/qwen-image-3`
+- `openrouter/qwen/qwen-image-3-pro`
+- `openrouter/qwen/qwen-plus`
+- `openrouter/qwen/qwen2.5-vl-72b-instruct`
+- `openrouter/qwen/qwen3-14b`
+- `openrouter/qwen/qwen3-235b-a22b-2507`
+- `openrouter/qwen/qwen3-30b-a3b`
+- `openrouter/qwen/qwen3-30b-a3b-instruct-2507`
+- `openrouter/qwen/qwen3-32b`
+- `openrouter/qwen/qwen3-asr-0.6b`
+- `openrouter/qwen/qwen3-asr-1.7b`
+- `openrouter/qwen/qwen3-coder`
+- `openrouter/qwen/qwen3-coder-30b-a3b-instruct`
+- `openrouter/qwen/qwen3-coder-flash`
+- `openrouter/qwen/qwen3-coder-next`
+- `openrouter/qwen/qwen3-embedding-4b`
+- `openrouter/qwen/qwen3-embedding-8b`
+- `openrouter/qwen/qwen3-next-80b-a3b-instruct`
+- `openrouter/qwen/qwen3-tts-1.7b`
+- `openrouter/qwen/qwen3-vl-235b-a22b-instruct`
+- `openrouter/qwen/qwen3-vl-30b-a3b-instruct`
+- `openrouter/qwen/qwen3-vl-8b-instruct`
+- `openrouter/qwen/qwen3.5-122b-a10b`
+- `openrouter/qwen/qwen3.5-27b`
+- `openrouter/qwen/qwen3.5-35b-a3b`
+- `openrouter/qwen/qwen3.5-397b-a17b`
+- `openrouter/qwen/qwen3.5-9b`
+- `openrouter/qwen/qwen3.5-flash-02-23`
+- `openrouter/qwen/qwen3.5-plus-02-15`
+- `openrouter/qwen/qwen3.5-plus-20260420`
+- `openrouter/qwen/qwen3.6-27b`
+- `openrouter/qwen/qwen3.6-35b-a3b`
+- `openrouter/qwen/qwen3.6-flash`
+- `openrouter/qwen/qwen3.6-plus`
+- `openrouter/qwen/qwen3.7-flash`
+- `openrouter/qwen/qwen3.7-max`
+- `openrouter/qwen/qwen3.7-plus`
+- `openrouter/qwen/qwen3.8-2.4t-a95b`
+- `openrouter/qwen/qwen3.8-27b`
+- `openrouter/qwen/qwen3.8-flash`
+- `openrouter/qwen/qwen3.8-max-0902`
+- `openrouter/qwen/qwen3.8-max-prime`
+- `openrouter/qwen/qwen3.8-omni-flash`
+- `openrouter/qwen/qwen4-35b-a3b`
+- `openrouter/qwen/qwen4-35b-a3b:tee`
+- `openrouter/qwen/qwen4-max`
+- `openrouter/radixark/daisyrose-27b`
+- `openrouter/recraft/recraft-v2`
+- `openrouter/recraft/recraft-v3`
+- `openrouter/recraft/recraft-v4`
+- `openrouter/recraft/recraft-v4-pro`
+- `openrouter/recraft/recraft-v4-pro-vector`
+- `openrouter/recraft/recraft-v4-styles`
+- `openrouter/recraft/recraft-v4-styles-pro`
+- `openrouter/recraft/recraft-v4-styles-pro-vector`
+- `openrouter/recraft/recraft-v4-styles-vector`
+- `openrouter/recraft/recraft-v4-vector`
+- `openrouter/recraft/recraft-v4.1`
+- `openrouter/recraft/recraft-v4.1-flash`
+- `openrouter/recraft/recraft-v4.1-flash-v2`
+- `openrouter/recraft/recraft-v4.1-pro`
+- `openrouter/recraft/recraft-v4.1-pro-vector`
+- `openrouter/recraft/recraft-v4.1-utility`
+- `openrouter/recraft/recraft-v4.1-utility-pro`
+- `openrouter/recraft/recraft-v4.1-vector`
+- `openrouter/reflection/beam-1.0-501b-a23b`
+- `openrouter/rekaai/reka-edge`
+- `openrouter/rekaai/reka-flash-3`
+- `openrouter/relace/relace-apply-3`
+- `openrouter/relace/relace-search`
+- `openrouter/ricursiveai/ripple-65b-preview`
+- `openrouter/runway/gen-4.5`
+- `openrouter/sakana/fugu-max`
+- `openrouter/sakana/fugu-ultra`
+- `openrouter/sakana/fugu-ultra-v2`
+- `openrouter/sao10k/l3-lunaris-8b`
+- `openrouter/scaledown/extract`
+- `openrouter/scaledown/summarize`
+- `openrouter/sentence-transformers/all-minilm-l12-v2`
+- `openrouter/sentence-transformers/all-minilm-l6-v2`
+- `openrouter/sentence-transformers/all-mpnet-base-v2`
+- `openrouter/sentence-transformers/multi-qa-mpnet-base-dot-v1`
+- `openrouter/sentence-transformers/paraphrase-minilm-l6-v2`
+- `openrouter/sesame/csm-1b`
+- `openrouter/sourceful/riverflow-v2-fast`
+- `openrouter/sourceful/riverflow-v2-pro`
+- `openrouter/sourceful/riverflow-v2.5-fast`
+- `openrouter/sourceful/riverflow-v2.5-pro`
+- `openrouter/sourceful/riverflow-v2.6-pro`
+- `openrouter/speechify/simba-3.5`
+- `openrouter/stepfun/step-3.7-flash`
+- `openrouter/stepfun/step-5`
+- `openrouter/tbc/mischief-1`
+- `openrouter/tencent/hy-image-v3.5-preview`
+- `openrouter/tencent/hy-mt2-1.8b`
+- `openrouter/tencent/hy-mt2-30b-a3b`
+- `openrouter/tencent/hy-mt2-7b`
+- `openrouter/tencent/hy-world-2.1-panorama`
+- `openrouter/tencent/hy3`
+- `openrouter/tencent/hy4`
+- `openrouter/tencent/hy4-flash`
+- `openrouter/tencent/hy4-preview`
+- `openrouter/thedrummer/cydonia-24b-v4.1`
+- `openrouter/thedrummer/skyfall-36b-v2`
+- `openrouter/thedrummer/unslopnemo-12b`
+- `openrouter/thenlper/gte-base`
+- `openrouter/thenlper/gte-large`
+- `openrouter/thinkingmachines/inkling`
+- `openrouter/thinkingmachines/inkling-2-mini`
+- `openrouter/thinkingmachines/inkling-2-mini:tee`
+- `openrouter/thinkingmachines/inkling-2-small`
+- `openrouter/thinkingmachines/inkling-small`
+- `openrouter/tngtech/deepseek-r1t2-chimera`
+- `openrouter/upstage/solar-mini-4-5`
+- `openrouter/upstage/solar-pro-4-contributor`
+- `openrouter/upstage/solar-pro4`
+- `openrouter/writer/palmyra-x5`
+- `openrouter/x-ai/grok-4.20`
+- `openrouter/x-ai/grok-4.20-multi-agent`
+- `openrouter/x-ai/grok-4.3`
+- `openrouter/x-ai/grok-4.5`
+- `openrouter/x-ai/grok-4.6`
+- `openrouter/x-ai/grok-4.7`
+- `openrouter/x-ai/grok-imagine-image-2.0`
+- `openrouter/x-ai/grok-imagine-video`
+- `openrouter/x-ai/grok-imagine-video-1.5`
+- `openrouter/x-ai/grok-imagine-video-1.5-lite`
+- `openrouter/x-ai/grok-stt-2.0`
+- `openrouter/x-ai/grok-voice-tts-1.0`
+- `openrouter/xiaomi/mimo-v2.6-flash`
+- `openrouter/xiaomi/mimo-v2.6-flash-mopd`
+- `openrouter/xiaomi/mimo-v2.6-pro`
+- `openrouter/xiaomi/mimo-v2.6-pro-ultraspeed`
+- `openrouter/z-ai/glm-4.5`
+- `openrouter/z-ai/glm-4.5-air`
+- `openrouter/z-ai/glm-4.5v`
+- `openrouter/z-ai/glm-4.6`
+- `openrouter/z-ai/glm-4.6v`
+- `openrouter/z-ai/glm-4.7`
+- `openrouter/z-ai/glm-4.7-flash`
+- `openrouter/z-ai/glm-5`
+- `openrouter/z-ai/glm-5-turbo`
+- `openrouter/z-ai/glm-5.1`
+- `openrouter/z-ai/glm-5.1:tee`
+- `openrouter/z-ai/glm-5.2`
+- `openrouter/z-ai/glm-5.2:tee`
+- `openrouter/z-ai/glm-5.3`
+- `openrouter/z-ai/glm-5.3-flash`
+- `openrouter/z-ai/glm-5.3-flash:tee`
+- `openrouter/z-ai/glm-5.3-flashx`
+- `openrouter/z-ai/glm-5.3-flashx-legal`
+- `openrouter/z-ai/glm-5.3-prime`
+- `openrouter/z-ai/glm-5.4`
+- `openrouter/z-ai/glm-5v-turbo`
+- `openrouter/~anthropic/claude-fable-latest`
+- `openrouter/~anthropic/claude-haiku-latest`
+- `openrouter/~anthropic/claude-opus-latest`
+- `openrouter/~anthropic/claude-sonnet-latest`
+- `openrouter/~deepseek/deepseek-flash-latest`
+- `openrouter/~deepseek/deepseek-flash-latest:tee`
+- `openrouter/~deepseek/deepseek-pro-latest`
+- `openrouter/~deepseek/deepseek-v4-flash-latest`
+- `openrouter/~google/gemini-carbon-latest`
+- `openrouter/~google/gemini-flash-latest`
+- `openrouter/~google/gemini-hydrogen-latest`
+- `openrouter/~google/gemini-neon-latest`
+- `openrouter/~google/gemini-pro-latest`
+- `openrouter/~moonshotai/kimi-latest`
+- `openrouter/~moonshotai/kimi-pro-latest`
+- `openrouter/~openai/gpt-astra-latest`
+- `openrouter/~openai/gpt-luna-latest`
+- `openrouter/~openai/gpt-mini-latest`
+- `openrouter/~openai/gpt-sol-latest`
+- `openrouter/~openai/gpt-terra-latest`
+- `openrouter/~x-ai/grok-latest`
+- `openrouter/~z-ai/glm-flash-latest`
+- `openrouter/~z-ai/glm-flash-latest:tee`
+- `openrouter/~z-ai/glm-latest`
+- `qwen-flash`
+- `qwen-flash-character`
+- `qwen-max`
+- `qwen-mt-flash`
+- `qwen-mt-lite`
+- `qwen-mt-plus`
+- `qwen-plus`
+- `qwen-plus-2025-01-25`
+- `qwen-plus-2025-04-28`
+- `qwen-plus-2025-12-01`
+- `qwen-plus-character`
+- `qwen-plus-latest`
+- `qwen3-coder-flash`
+- `qwen3-omni-flash`
+- `qwen3-vl-plus`
+- `qwen3.5-122b-a10b`
+- `qwen3.5-27b`
+- `qwen3.5-35b-a3b`
+- `qwen3.5-397b-a17b`
+- `qwen3.5-flash`
+- `qwen3.5-flash-2026-02-23`
+- `qwen3.5-omni-flash`
+- `qwen3.5-omni-flash-2026-03-15`
+- `qwen3.5-omni-plus`
+- `qwen3.5-omni-plus-2026-03-15`
+- `qwen3.5-plus`
+- `qwen3.5-plus-2026-02-15`
+- `qwen3.5-plus-2026-04-20`
+- `qwen3.6-27b`
+- `qwen3.6-35b-a3b`
+- `qwen3.6-flash`
+- `qwen3.6-flash-2026-04-16`
+- `qwen3.6-plus`
+- `qwen3.6-plus-2026-04-02`
+- `qwen3.7-flash`
+- `qwen3.7-flash-2026-07-15`
+- `qwen3.7-max`
+- `qwen3.7-max-2026-05-17`
+- `qwen3.7-max-2026-05-20`
+- `qwen3.7-max-2026-06-08`
+- `qwen3.7-max-preview`
+- `qwen3.7-plus`
+- `qwen3.7-plus-2026-05-26`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-27b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen3.8-max-0902`
+- `qwen3.8-omni-flash`
+- `qwen4-max`
+- `scribe-v2`
+- `scribe-v2-medical`
+- `scribe-v3`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+- `text-embedding-ada-002`
+- `text-embedding-v4`
+- `tts-1`
+- `tts-1-hd`
+- `whisper-1`
+- `whisper-large-v3`
+- `whisper-large-v3-turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>github-copilot</strong> — 48 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 48
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>gmicloud</strong> — 98 models, 98 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 98
+- Models added: 98
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (98)</summary>
+
+- `MiniMaxAI/MiniMax-M2`
+- `MiniMaxAI/MiniMax-M2.1`
+- `MiniMaxAI/MiniMax-M2.5`
+- `MiniMaxAI/MiniMax-M2.7`
+- `MiniMaxAI/MiniMax-M3`
+- `MiniMaxAI/MiniMax-M3.1-Flash`
+- `MiniMaxAI/MiniMax-M4`
+- `Qwen/Qwen3-235B-A22B-FP8`
+- `Qwen/Qwen3-235B-A22B-Instruct-2507-FP8`
+- `Qwen/Qwen3-235B-A22B-Thinking-2507-FP8`
+- `Qwen/Qwen3-30B-A3B`
+- `Qwen/Qwen3-32B-FP8`
+- `Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8`
+- `Qwen/Qwen3-Next-80B-A3B-Thinking`
+- `Qwen/Qwen3-VL-235B-A22B-Instruct-FP8`
+- `Qwen/Qwen3.5-122B-A10B`
+- `Qwen/Qwen3.5-27B`
+- `Qwen/Qwen3.5-35B-A3B`
+- `Qwen/Qwen3.5-397B-A17B`
+- `Qwen/Qwen3.6-35B-A3B`
+- `Qwen/Qwen3.6-Plus`
+- `Qwen/Qwen3.6-Plus-2026-04-02`
+- `Qwen/Qwen3.7-Max`
+- `Qwen/Qwen3.8-27B`
+- `Qwen/Qwen3.8-Flash`
+- `Qwen/Qwen3.8-Max`
+- `Qwen/Qwen3.8-Max-0902`
+- `XiaomiMiMo/MiMo-V2.6-Flash`
+- `XiaomiMiMo/MiMo-V2.6-Pro`
+- `deepseek-ai/DeepSeek-Prover-V2-671B`
+- `deepseek-ai/DeepSeek-R1`
+- `deepseek-ai/DeepSeek-R1-Distill-Llama-70B`
+- `deepseek-ai/DeepSeek-R1-Distill-Llama-8B`
+- `deepseek-ai/DeepSeek-R1-Distill-Qwen-14B`
+- `deepseek-ai/DeepSeek-R1-Distill-Qwen-32B`
+- `deepseek-ai/DeepSeek-R1-Distill-Qwen-7B`
+- `deepseek-ai/DeepSeek-V3-0324`
+- `deepseek-ai/DeepSeek-V3.1`
+- `deepseek-ai/DeepSeek-V3.1-Terminus`
+- `deepseek-ai/DeepSeek-V3.2`
+- `deepseek-ai/DeepSeek-V3.2-Exp`
+- `deepseek-ai/DeepSeek-V3.2-Speciale`
+- `deepseek-ai/DeepSeek-V4-Flash`
+- `deepseek-ai/DeepSeek-V4-Flash-0731`
+- `deepseek-ai/DeepSeek-V4-Pro`
+- `deepseek-ai/DeepSeek-V4-Pro-0813`
+- `deepseek-ai/DeepSeek-V4.1-Flash`
+- `deepseek-ai/deepseek-v4-flash-vision-exp`
+- `deepseek-ai/deepseek-v4.1-flash-1017`
+- `gmicloud/Ripple-65B-Preview`
+- `google/gemini-3-flash-preview`
+- `google/gemini-3.1-flash-lite-preview`
+- `google/gemini-3.1-pro-preview`
+- `google/gemini-3.5-flash`
+- `google/gemini-3.5-flash-lite`
+- `google/gemini-3.6-flash`
+- `google/gemini-3.7-flash`
+- `google/gemini-3.8-flash`
+- `google/gemini-4-carbon`
+- `google/gemini-4-hydrogen`
+- `google/gemini-4-neon`
+- `google/gemma-4-26b-a4b-it`
+- `meta-llama/Llama-3.3-70B-Instruct`
+- `meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8`
+- `meta-llama/Llama-4-Scout-17B-16E-Instruct`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3.1-pro`
+- `nvidia/nemotron-3-ultra-550b-a55b`
+- `openai/gpt-5.5`
+- `openai/gpt-5.6-luna`
+- `openai/gpt-5.6-sol`
+- `openai/gpt-5.6-terra`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-luna`
+- `openai/gpt-6-sol`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-oss-20b`
+- `stepfun-ai/Step-3.7-Flash`
+- `tencent/HunyuanOCR`
+- `tencent/Hy3`
+- `tencent/hy3-preview`
+- `tencent/hy4`
+- `tencent/hy4-flash`
+- `tencent/hy4-preview`
+- `xai/grok4.6`
+- `xai/grok4.7`
+- `zai-org/GLM-4.5-Air-FP8`
+- `zai-org/GLM-4.5-FP8`
+- `zai-org/GLM-4.6`
+- `zai-org/GLM-4.7-FP8`
+- `zai-org/GLM-4.7-Flash`
+- `zai-org/GLM-5-FP8`
+- `zai-org/GLM-5.1-FP8`
+- `zai-org/GLM-5.2-FP8`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.3-Flash`
+- `zai-org/GLM-5.4`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>google</strong> — 68 models, 9 added, 1 removed, 29 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 68
+- Models added: 9
+- Models removed: 1
+- Total field changes: 29
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `knowledge_cutoff` | 2 | 0 | 0 |
+| `last_updated` | 2 | 0 | 0 |
+| `features.attachment` | 2 | 0 | 0 |
+| `features.structured_output` | 2 | 0 | 0 |
+| `features.tool_call` | 2 | 0 | 0 |
+| `pricing.input` | 2 | 0 | 1 |
+| `pricing.output` | 2 | 0 | 1 |
+| `pricing.cache_read` | 2 | 0 | 1 |
+| `pricing.input_audio` | 2 | 0 | 0 |
+| `limit.context` | 0 | 0 | 2 |
+| `limit.input` | 0 | 0 | 2 |
+| `modalities.input` | 2 | 0 | 0 |
+| `modalities.output` | 2 | 0 | 0 |
+
+</details>
+
+<details>
+<summary>Added models (9)</summary>
+
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-live`
+- `gemini-4-live-translate`
+- `gemini-4-neon`
+- `gemini-decision-1`
+- `gemini-nano-banana-3`
+- `gemini-omni-1.2-flash`
+- `genie-4`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `deep-research-pro-preview-12-2025`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>groq</strong> — 15 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>helicone</strong> — 111 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 111
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>hostinger-router</strong> — 160 models, 160 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 160
+- Models added: 160
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (160)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-eu`
+- `claude-fable-5-us`
+- `claude-fable-5.1`
+- `claude-fable-5.2`
+- `claude-haiku-4.5`
+- `claude-haiku-4.5-eu`
+- `claude-haiku-4.5-us`
+- `claude-haiku-5.5`
+- `claude-opus-4.6-eu`
+- `claude-opus-4.6-us`
+- `claude-opus-4.7-eu`
+- `claude-opus-4.7-us`
+- `claude-opus-4.8`
+- `claude-opus-4.8-eu`
+- `claude-opus-4.8-us`
+- `claude-opus-5`
+- `claude-opus-5-eu`
+- `claude-opus-5-us`
+- `claude-opus-5.5`
+- `claude-sonnet-4.6`
+- `claude-sonnet-4.6-eu`
+- `claude-sonnet-4.6-us`
+- `claude-sonnet-5`
+- `claude-sonnet-5-eu`
+- `claude-sonnet-5-us`
+- `claude-sonnet-5.5`
+- `claude-sonnet-5.5-eu`
+- `codestral-eu`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4.1-flash`
+- `default-hostinger`
+- `ember-1`
+- `ergo`
+- `flux-1.1-pro-eu`
+- `flux-1.1-pro-us`
+- `gemini-3-flash-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-eu`
+- `gemini-3.1-flash-lite-us`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-eu`
+- `gemini-3.5-flash-lite`
+- `gemini-3.5-flash-lite-eu`
+- `gemini-3.5-flash-lite-us`
+- `gemini-3.5-flash-us`
+- `gemini-3.7-flash`
+- `gemini-3.7-flash-eu`
+- `gemini-3.7-flash-us`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemma-4-31b`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-4.1`
+- `gpt-4.1-eu`
+- `gpt-4.1-mini`
+- `gpt-4.1-mini-eu`
+- `gpt-4.1-nano-eu`
+- `gpt-4.1-us`
+- `gpt-4o-eu`
+- `gpt-4o-us`
+- `gpt-5.1`
+- `gpt-5.1-eu`
+- `gpt-5.1-us`
+- `gpt-5.2`
+- `gpt-5.2-pro`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-eu`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.4-us`
+- `gpt-5.5`
+- `gpt-5.5-eu`
+- `gpt-5.5-us`
+- `gpt-5.6-luna`
+- `gpt-5.6-luna-eu`
+- `gpt-5.6-luna-us`
+- `gpt-5.6-sol`
+- `gpt-5.6-sol-eu`
+- `gpt-5.6-sol-us`
+- `gpt-5.6-terra`
+- `gpt-5.6-terra-eu`
+- `gpt-5.6-terra-us`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-1-mini`
+- `gpt-image-1.5`
+- `gpt-image-2`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `gpt-instant-latest`
+- `gpt-oss-120b`
+- `gpt-oss-120b-eu`
+- `gpt-oss-20b`
+- `grok-4.20-reasoning`
+- `grok-4.3`
+- `grok-4.3-eu`
+- `grok-4.3-us`
+- `grok-4.5`
+- `grok-4.5-us`
+- `grok-4.6`
+- `grok-4.6-us`
+- `grok-4.7`
+- `jev-1.13`
+- `jev-1.14`
+- `jev-latest`
+- `kimi-k2.6`
+- `kimi-k3`
+- `kimi-k3-fast`
+- `kimi-k3.1-pro`
+- `microsoft-decision-1`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `minimax-m3`
+- `minimax-m3.1-flash`
+- `mistral-large-3-eu`
+- `mistral-large-4`
+- `mistral-medium-3.5-eu`
+- `mistral-small-4-eu`
+- `muse-ember-1.0`
+- `muse-spark-1.3`
+- `muse-wonder-1.0`
+- `nova-2-lite-eu`
+- `nova-2-lite-us`
+- `nova-lite-eu`
+- `nova-lite-us`
+- `nova-pro-eu`
+- `nova-pro-us`
+- `phi-4`
+- `phi-4-mini-reasoning`
+- `phi-4-reasoning`
+- `qwen-3.7-plus`
+- `qwen-3.8`
+- `qwen-3.8-max`
+- `qwen4-max`
+- `smart-coding`
+- `text-embedding-3-large`
+- `text-embedding-3-large-eu`
+- `text-embedding-3-large-us`
+- `text-embedding-3-small`
+- `text-embedding-3-small-eu`
+- `text-to-speech-1-eu`
+- `text-to-speech-1-us`
+- `whisper-1`
+- `whisper-1-eu`
+- `whisper-1-us`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>hpc-ai</strong> — 26 models, 26 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 26
+- Models added: 26
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (26)</summary>
+
+- `anthropic/claude-fable-5`
+- `anthropic/claude-opus-4.6`
+- `anthropic/claude-opus-4.7`
+- `anthropic/claude-opus-4.8`
+- `anthropic/claude-opus-5`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-pro`
+- `minimax/minimax-m3`
+- `moonshotai/kimi-k2.6`
+- `moonshotai/kimi-k2.7-code`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3.1-pro`
+- `nvidia/nemotron-3-ultra-550b-a55b`
+- `openai/gpt-4o`
+- `openai/gpt-5.5`
+- `openai/gpt-oss-120b`
+- `qwen/qwen-3.5-27b`
+- `qwen/qwen-3.5-35b-a3b`
+- `qwen/qwen-3.5-397b-a17b`
+- `qwen/qwen3.8-2.4t-a95b`
+- `qwen/qwen3.8-max`
+- `xiaomi/mimo-v2.5`
+- `xiaomi/mimo-v2.5-pro`
+- `zai-org/glm-5.2`
+- `zai-org/glm-5.3`
+- `zai-org/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>hubris</strong> — 367 models, 367 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 367
+- Models added: 367
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (367)</summary>
+
+- `aion-labs/aion-2.0`
+- `aion-labs/aion-3.0`
+- `aion-labs/aion-3.0-mini`
+- `aion-labs/aion-3.5`
+- `aion-labs/aion-3.5-mini`
+- `aion-labs/aion-rp-llama-3.1-8b`
+- `amazon/ergo-1.0`
+- `amazon/ergo-1.0:tee`
+- `amazon/nova-2-lite-v1`
+- `amazon/nova-lite-v1`
+- `amazon/nova-micro-v1`
+- `amazon/nova-pro-v1`
+- `anthropic/claude-fable-5`
+- `anthropic/claude-fable-5.1`
+- `anthropic/claude-fable-5.2`
+- `anthropic/claude-haiku-4.5`
+- `anthropic/claude-haiku-5.5`
+- `anthropic/claude-opus-4.1`
+- `anthropic/claude-opus-4.5`
+- `anthropic/claude-opus-4.6`
+- `anthropic/claude-opus-4.7`
+- `anthropic/claude-opus-4.8`
+- `anthropic/claude-opus-5`
+- `anthropic/claude-opus-5.5`
+- `anthropic/claude-sonnet-4.5`
+- `anthropic/claude-sonnet-4.6`
+- `anthropic/claude-sonnet-5`
+- `anthropic/claude-sonnet-5.5`
+- `baidu/ernie-5.5-flash-preview`
+- `baidu/ernie-light-dt-1.0-intl`
+- `bytedance-seed/seed-2-1-turbo`
+- `bytedance-seed/seed-2.0-lite`
+- `bytedance-seed/seed-2.0-mini`
+- `bytedance/ui-tars-1.5-7b`
+- `cognitivecomputations/dolphin-mistral-24b-venice-edition`
+- `cohere/command-a`
+- `cohere/command-a-plus`
+- `cohere/command-r-08-2024`
+- `cohere/command-r-plus-08-2024`
+- `cohere/command-r7b-12-2024`
+- `deepseek/deepseek-chat`
+- `deepseek/deepseek-chat-v3-0324`
+- `deepseek/deepseek-chat-v3.1`
+- `deepseek/deepseek-r1-0528`
+- `deepseek/deepseek-v3.1-terminus`
+- `deepseek/deepseek-v3.2`
+- `deepseek/deepseek-v3.2-exp`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-flash-0731`
+- `deepseek/deepseek-v4-flash-vision-exp`
+- `deepseek/deepseek-v4-pro`
+- `deepseek/deepseek-v4-pro-0813`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `deepseek/deepseek-v4.1-flash-1017:tee`
+- `elorian/glimpse`
+- `fireworks/ember-1`
+- `google/gemini-2.5-flash-image`
+- `google/gemini-2.5-flash-lite`
+- `google/gemini-2.5-pro-preview`
+- `google/gemini-3-flash-preview`
+- `google/gemini-3-pro-image`
+- `google/gemini-3-pro-image-preview`
+- `google/gemini-3.1-flash-image`
+- `google/gemini-3.1-flash-image-preview`
+- `google/gemini-3.1-flash-lite`
+- `google/gemini-3.1-flash-lite-image`
+- `google/gemini-3.1-flash-lite-preview`
+- `google/gemini-3.1-pro-preview`
+- `google/gemini-3.1-pro-preview-customtools`
+- `google/gemini-3.5-flash`
+- `google/gemini-3.5-flash-lite`
+- `google/gemini-3.6-flash`
+- `google/gemini-3.7-flash`
+- `google/gemini-3.8-flash`
+- `google/gemini-4-argon`
+- `google/gemini-4-carbon`
+- `google/gemini-4-hydrogen`
+- `google/gemini-4-neon`
+- `google/gemini-nano-banana-2.1`
+- `google/gemini-nano-banana-3`
+- `google/gemma-2-27b-it`
+- `google/gemma-3-12b-it`
+- `google/gemma-3-27b-it`
+- `google/gemma-3-4b-it`
+- `google/gemma-4-26b-a4b-it`
+- `google/gemma-4-26b-a4b-it:free`
+- `google/gemma-4-26b-a4b-it:tee`
+- `google/gemma-4-31b-it`
+- `google/gemma-4-31b-it:free`
+- `google/gemma-4-31b-it:tee`
+- `google/lyria-3-clip-preview`
+- `google/lyria-3-pro-preview`
+- `gryphe/mythomax-l2-13b`
+- `hubris/free`
+- `ibm-granite/granite-4.2-8b`
+- `inclusionai/ling-3.0-flash`
+- `inclusionai/ling-3.0-flash-vl`
+- `inclusionai/ling-3.1-flash`
+- `inclusionai/ling-3.2-air`
+- `inclusionai/ling-3.2-flash`
+- `inclusionai/lingsante-3.1-air-vl`
+- `inference-net/schematron-v2-small`
+- `inference-net/schematron-v2-turbo`
+- `kt/midm-k-3.0-pro`
+- `liquid/lfm-2.5-24b-a2b`
+- `liquid/lfm-3-1.7b`
+- `liquid/lfm-3-1.7b:free`
+- `meta-llama/llama-3.1-70b-instruct`
+- `meta-llama/llama-3.1-8b-instruct`
+- `meta-llama/llama-3.2-3b-instruct`
+- `meta-llama/llama-3.3-70b-instruct`
+- `meta-llama/llama-4-maverick`
+- `meta-llama/llama-4-scout`
+- `meta-llama/llama-guard-4-12b`
+- `meta/muse-ember`
+- `meta/muse-ember-1.1:free`
+- `meta/muse-glimmer-30b`
+- `meta/muse-spark-1.1`
+- `meta/muse-spark-1.2`
+- `meta/muse-spark-1.2-contributor`
+- `meta/muse-spark-1.3`
+- `meta/muse-spark-1.3-contributor`
+- `meta/muse-spark-open`
+- `meta/muse-wonder`
+- `microsoft/phi-4`
+- `minimax/minimax-m2.5`
+- `minimax/minimax-m2.7`
+- `minimax/minimax-m3`
+- `minimax/minimax-m3.1-flash`
+- `minimax/minimax-m4`
+- `mistralai/codestral-2508`
+- `mistralai/ministral-14b-2512`
+- `mistralai/ministral-3b-2512`
+- `mistralai/ministral-8b-2512`
+- `mistralai/mistral-large-2512`
+- `mistralai/mistral-large-4-0`
+- `mistralai/mistral-medium-3-5`
+- `mistralai/mistral-nemo`
+- `mistralai/mistral-small-24b-instruct-2501`
+- `mistralai/mistral-small-2603`
+- `mistralai/mistral-small-3.1-24b-instruct`
+- `mistralai/mistral-small-3.2-24b-instruct`
+- `mistralai/pixtral-large-2502`
+- `mistralai/voxtral-small-24b-2507`
+- `moonshotai/kimi-k2.5`
+- `moonshotai/kimi-k2.6`
+- `moonshotai/kimi-k2.7-code`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3.1-pro`
+- `morph/morph-v3-fast`
+- `morph/morph-v3-large`
+- `motif-technologies/motif-3`
+- `nousresearch/hermes-4-405b`
+- `nvidia/nemotron-3-nano-30b-a3b`
+- `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`
+- `nvidia/nemotron-3-super-120b-a12b`
+- `nvidia/nemotron-3-ultra-550b-a55b`
+- `nvidia/nemotron-3-ultra-550b-a55b:free`
+- `nvidia/nemotron-3.5-lightning`
+- `nvidia/nemotron-3.5-lightning:free`
+- `nvidia/nemotron-3.5-super-vl`
+- `nvidia/nemotron-3.5-super-vl:free`
+- `openai/gpt-4.1`
+- `openai/gpt-4.1-mini`
+- `openai/gpt-4.1-nano`
+- `openai/gpt-4o`
+- `openai/gpt-4o-2024-05-13`
+- `openai/gpt-4o-2024-08-06`
+- `openai/gpt-4o-2024-11-20`
+- `openai/gpt-4o-mini`
+- `openai/gpt-4o-mini-2024-07-18`
+- `openai/gpt-5`
+- `openai/gpt-5-image`
+- `openai/gpt-5-mini`
+- `openai/gpt-5-nano`
+- `openai/gpt-5-pro`
+- `openai/gpt-5.1`
+- `openai/gpt-5.1-codex`
+- `openai/gpt-5.1-codex-max`
+- `openai/gpt-5.1-codex-mini`
+- `openai/gpt-5.2`
+- `openai/gpt-5.2-codex`
+- `openai/gpt-5.2-pro`
+- `openai/gpt-5.3-codex`
+- `openai/gpt-5.4`
+- `openai/gpt-5.4-image-2`
+- `openai/gpt-5.4-mini`
+- `openai/gpt-5.4-nano`
+- `openai/gpt-5.4-pro`
+- `openai/gpt-5.5`
+- `openai/gpt-5.5-pro`
+- `openai/gpt-5.6-luna`
+- `openai/gpt-5.6-luna-pro`
+- `openai/gpt-5.6-sol`
+- `openai/gpt-5.6-sol-pro`
+- `openai/gpt-5.6-terra`
+- `openai/gpt-5.6-terra-pro`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-astra-pro`
+- `openai/gpt-6-luna`
+- `openai/gpt-6-luna-pro`
+- `openai/gpt-6-sol`
+- `openai/gpt-6-sol-pro`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-sol-pro`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-6.1-terra-pro`
+- `openai/gpt-6.2-astra`
+- `openai/gpt-6.2-astra-pro`
+- `openai/gpt-6.2-sol`
+- `openai/gpt-6.2-sol-pro`
+- `openai/gpt-audio`
+- `openai/gpt-audio-mini`
+- `openai/gpt-chat-latest`
+- `openai/gpt-oss-120b`
+- `openai/gpt-oss-20b`
+- `openai/gpt-oss-safeguard-20b`
+- `openai/o3`
+- `openai/o3-pro`
+- `particle-ai/particle-1`
+- `particle-ai/particle-1:free`
+- `perceptron/perceptron-mk1`
+- `perceptron/perceptron-mk1.5`
+- `perplexity/sonar`
+- `perplexity/sonar-deep-research`
+- `perplexity/sonar-pro`
+- `perplexity/sonar-pro-search`
+- `perplexity/sonar-reasoning-pro`
+- `prism-ml/ternary-bonsai-2-27b`
+- `prism-ml/ternary-bonsai-2-9b`
+- `qwen/qwen-2.5-72b-instruct`
+- `qwen/qwen-2.5-coder-32b-instruct`
+- `qwen/qwen-plus`
+- `qwen/qwen2.5-vl-72b-instruct`
+- `qwen/qwen3-14b`
+- `qwen/qwen3-235b-a22b-2507`
+- `qwen/qwen3-30b-a3b`
+- `qwen/qwen3-30b-a3b-instruct-2507`
+- `qwen/qwen3-32b`
+- `qwen/qwen3-coder`
+- `qwen/qwen3-coder-30b-a3b-instruct`
+- `qwen/qwen3-coder-flash`
+- `qwen/qwen3-coder-next`
+- `qwen/qwen3-next-80b-a3b-instruct`
+- `qwen/qwen3-vl-235b-a22b-instruct`
+- `qwen/qwen3-vl-30b-a3b-instruct`
+- `qwen/qwen3-vl-8b-instruct`
+- `qwen/qwen3.5-122b-a10b`
+- `qwen/qwen3.5-27b`
+- `qwen/qwen3.5-27b:tee`
+- `qwen/qwen3.5-35b-a3b`
+- `qwen/qwen3.5-397b-a17b`
+- `qwen/qwen3.5-9b`
+- `qwen/qwen3.5-flash-02-23`
+- `qwen/qwen3.5-plus-02-15`
+- `qwen/qwen3.5-plus-20260420`
+- `qwen/qwen3.6-27b`
+- `qwen/qwen3.6-27b:tee`
+- `qwen/qwen3.6-35b-a3b`
+- `qwen/qwen3.6-flash`
+- `qwen/qwen3.6-plus`
+- `qwen/qwen3.7-flash`
+- `qwen/qwen3.7-max`
+- `qwen/qwen3.7-plus`
+- `qwen/qwen3.8-2.4t-a95b`
+- `qwen/qwen3.8-27b`
+- `qwen/qwen3.8-27b:tee`
+- `qwen/qwen3.8-flash`
+- `qwen/qwen3.8-max-0902`
+- `qwen/qwen3.8-max-prime`
+- `qwen/qwen3.8-omni-flash`
+- `qwen/qwen4-35b-a3b`
+- `qwen/qwen4-35b-a3b:tee`
+- `qwen/qwen4-max`
+- `radixark/daisyrose-27b`
+- `recursive/flint-v1.1:free`
+- `reflection/beam-1.0-501b-a23b`
+- `rekaai/reka-edge`
+- `rekaai/reka-flash-3`
+- `relace/relace-apply-3`
+- `relace/relace-search`
+- `ricursiveai/ripple-65b-preview`
+- `sakana/fugu-max`
+- `sakana/fugu-ultra`
+- `sao10k/l3-lunaris-8b`
+- `scaledown/extract`
+- `scaledown/summarize`
+- `scaledown/toolcall:free`
+- `stepfun/step-3.7-flash`
+- `stepfun/step-5`
+- `tencent/hy-mt2-1.8b`
+- `tencent/hy-mt2-30b-a3b`
+- `tencent/hy-mt2-7b`
+- `tencent/hy3`
+- `tencent/hy4`
+- `tencent/hy4-flash`
+- `tencent/hy4-preview`
+- `thedrummer/cydonia-24b-v4.1`
+- `thedrummer/skyfall-36b-v2`
+- `thedrummer/unslopnemo-12b`
+- `thinkingmachines/inkling`
+- `thinkingmachines/inkling-2-mini`
+- `thinkingmachines/inkling-2-mini:tee`
+- `thinkingmachines/inkling-2-small`
+- `thinkingmachines/inkling-small`
+- `tngtech/deepseek-r1t2-chimera`
+- `upstage/solar-mini-4-5`
+- `upstage/solar-mini4`
+- `upstage/solar-pro-4-contributor`
+- `upstage/solar-pro4`
+- `writer/palmyra-x5`
+- `x-ai/grok-4.20`
+- `x-ai/grok-4.20-multi-agent`
+- `x-ai/grok-4.3`
+- `x-ai/grok-4.5`
+- `x-ai/grok-4.6`
+- `x-ai/grok-4.7`
+- `xiaomi/mimo-v2.6-flash`
+- `xiaomi/mimo-v2.6-flash-mopd`
+- `xiaomi/mimo-v2.6-pro`
+- `xiaomi/mimo-v2.6-pro-ultraspeed`
+- `z-ai/glm-4.5`
+- `z-ai/glm-4.5-air`
+- `z-ai/glm-4.5v`
+- `z-ai/glm-4.6`
+- `z-ai/glm-4.6v`
+- `z-ai/glm-4.7`
+- `z-ai/glm-4.7-flash`
+- `z-ai/glm-5`
+- `z-ai/glm-5-turbo`
+- `z-ai/glm-5.1`
+- `z-ai/glm-5.1:tee`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+- `z-ai/glm-5.3-flash:tee`
+- `z-ai/glm-5.3-flashx`
+- `z-ai/glm-5.3-flashx-legal`
+- `z-ai/glm-5.3-prime`
+- `z-ai/glm-5.4`
+- `z-ai/glm-5v-turbo`
+- `~anthropic/claude-fable-latest`
+- `~anthropic/claude-haiku-latest`
+- `~anthropic/claude-opus-latest`
+- `~anthropic/claude-sonnet-latest`
+- `~deepseek/deepseek-flash-latest`
+- `~deepseek/deepseek-flash-latest:tee`
+- `~deepseek/deepseek-pro-latest`
+- `~deepseek/deepseek-v4-flash-latest`
+- `~google/gemini-carbon-latest`
+- `~google/gemini-flash-latest`
+- `~google/gemini-hydrogen-latest`
+- `~google/gemini-neon-latest`
+- `~google/gemini-pro-latest`
+- `~moonshotai/kimi-latest`
+- `~moonshotai/kimi-pro-latest`
+- `~openai/gpt-astra-latest`
+- `~openai/gpt-luna-latest`
+- `~openai/gpt-mini-latest`
+- `~openai/gpt-sol-latest`
+- `~openai/gpt-terra-latest`
+- `~recursive/flint-latest:free`
+- `~x-ai/grok-latest`
+- `~z-ai/glm-flash-latest`
+- `~z-ai/glm-flash-latest:tee`
+- `~z-ai/glm-latest`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>huggingface</strong> — 103 models, 1 added, 0 removed, 47 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 103
+- Models added: 1
+- Models removed: 0
+- Total field changes: 47
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 7 |
+| `features.temperature` | 0 | 0 | 2 |
+| `features.tool_call` | 0 | 0 | 2 |
+| `pricing.input` | 0 | 0 | 8 |
+| `pricing.output` | 0 | 0 | 9 |
+| `pricing.cache_read` | 3 | 0 | 6 |
+| `pricing.cache_write` | 0 | 2 | 0 |
+| `limit.context` | 0 | 0 | 3 |
+| `limit.output` | 0 | 0 | 5 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V3-0324`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>humain</strong> — 83 models, 83 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 83
+- Models added: 83
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (83)</summary>
+
+- `allam-34b`
+- `allam-gemma`
+- `allam-qwen`
+- `bytedance/seedance-2.0/fast/text-to-video`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `cohere-transcribe-arabic-07-2026`
+- `deepseek-v4.1-flash`
+- `fal-ai/flux-1/schnell`
+- `fal-ai/flux-2-pro`
+- `fal-ai/flux-2/flash`
+- `fal-ai/minimax/speech-02-hd`
+- `fal-ai/nano-banana-2`
+- `fal-ai/speech-to-text`
+- `flux-schnell`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemma-4-26b-a4b`
+- `gemma-4-31b`
+- `glm-5`
+- `glm-5.3-flash`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5.3-codex`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `gpt-oss-safeguard-120b`
+- `gpt-oss-safeguard-20b`
+- `gpt-realtime-2`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `grok-build-0.1`
+- `grok-imagine-image`
+- `grok-imagine-image-quality`
+- `humain-m3-preview`
+- `humain-m3-research-preview`
+- `jev-1.13`
+- `kimi-k2.5`
+- `kimi-k3`
+- `laya`
+- `magistral-small-2509`
+- `minimax-m2`
+- `minimax-m2.1`
+- `minimax-m2.5`
+- `minimax-m2.7`
+- `minimax-m3`
+- `minimax-m3.1-flash`
+- `minimax-m4`
+- `ministral-3-14b-instruct`
+- `mistral-large-3-675b-instruct`
+- `nemotron-super-3-120b`
+- `palmyra-vision-7b`
+- `qwen-image-2512`
+- `qwen3-235b-a22b-2507`
+- `qwen3-32b`
+- `qwen3-coder-30b-a3b-instruct`
+- `qwen3-coder-480b-a35b-instruct`
+- `qwen3-coder-next`
+- `qwen3-embedding-8b`
+- `qwen3-next-80b-a3b-instruct`
+- `qwen3-reranker-4b`
+- `qwen3-vl-235b-a22b-instruct`
+- `qwen3.8-flash-next`
+- `rune-26b-a4b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>hyper</strong> — 21 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>impossibl</strong> — 175 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 175
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>inception</strong> — 2 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>inceptron</strong> — 6 models, 0 added, 0 removed, 4 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 4
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 2 |
+| `pricing.cache_read` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inco</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>infer</strong> — 178 models, 178 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 178
+- Models added: 178
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (178)</summary>
+
+- `infer/claude-fable-5-1:balanced`
+- `infer/claude-fable-5-1:low-cost`
+- `infer/claude-fable-5-1:official`
+- `infer/claude-fable-5-1:stable`
+- `infer/claude-fable-5-2:balanced`
+- `infer/claude-fable-5-2:low-cost`
+- `infer/claude-fable-5-2:official`
+- `infer/claude-fable-5-2:stable`
+- `infer/claude-fable-5:balanced`
+- `infer/claude-fable-5:low-cost`
+- `infer/claude-fable-5:official`
+- `infer/claude-fable-5:stable`
+- `infer/claude-haiku-4-5:balanced`
+- `infer/claude-haiku-4-5:low-cost`
+- `infer/claude-haiku-4-5:official`
+- `infer/claude-haiku-4-5:stable`
+- `infer/claude-haiku-5-5:balanced`
+- `infer/claude-haiku-5-5:low-cost`
+- `infer/claude-haiku-5-5:official`
+- `infer/claude-haiku-5-5:stable`
+- `infer/claude-opus-4-5:official`
+- `infer/claude-opus-4-6:balanced`
+- `infer/claude-opus-4-6:low-cost`
+- `infer/claude-opus-4-6:official`
+- `infer/claude-opus-4-6:stable`
+- `infer/claude-opus-4-7:balanced`
+- `infer/claude-opus-4-7:low-cost`
+- `infer/claude-opus-4-7:official`
+- `infer/claude-opus-4-7:stable`
+- `infer/claude-opus-4-8:balanced`
+- `infer/claude-opus-4-8:low-cost`
+- `infer/claude-opus-4-8:official`
+- `infer/claude-opus-4-8:stable`
+- `infer/claude-opus-5-5:balanced`
+- `infer/claude-opus-5-5:low-cost`
+- `infer/claude-opus-5-5:official`
+- `infer/claude-opus-5-5:stable`
+- `infer/claude-opus-5:balanced`
+- `infer/claude-opus-5:low-cost`
+- `infer/claude-opus-5:official`
+- `infer/claude-opus-5:stable`
+- `infer/claude-sonnet-4-6:official`
+- `infer/claude-sonnet-5-5:balanced`
+- `infer/claude-sonnet-5-5:low-cost`
+- `infer/claude-sonnet-5-5:official`
+- `infer/claude-sonnet-5-5:stable`
+- `infer/claude-sonnet-5:balanced`
+- `infer/claude-sonnet-5:low-cost`
+- `infer/claude-sonnet-5:official`
+- `infer/claude-sonnet-5:stable`
+- `infer/codex-auto-review:balanced`
+- `infer/codex-auto-review:low-cost`
+- `infer/codex-auto-review:stable`
+- `infer/deepseek-v4-flash:balanced`
+- `infer/deepseek-v4-flash:low-cost`
+- `infer/deepseek-v4-flash:stable`
+- `infer/deepseek-v4-pro-0813:official`
+- `infer/deepseek-v4-pro:balanced`
+- `infer/deepseek-v4-pro:low-cost`
+- `infer/deepseek-v4-pro:stable`
+- `infer/deepseek-v4.1-flash:balanced`
+- `infer/deepseek-v4.1-flash:low-cost`
+- `infer/deepseek-v4.1-flash:stable`
+- `infer/gemini-2.5-flash-image:official`
+- `infer/gemini-3-flash-preview:official`
+- `infer/gemini-3-pro-image:official`
+- `infer/gemini-3.1-flash-image:official`
+- `infer/gemini-3.1-flash-lite-image:official`
+- `infer/gemini-3.1-flash-lite:official`
+- `infer/gemini-3.1-pro-preview:balanced`
+- `infer/gemini-3.1-pro-preview:low-cost`
+- `infer/gemini-3.1-pro-preview:official`
+- `infer/gemini-3.1-pro-preview:stable`
+- `infer/gemini-3.5-flash-lite:balanced`
+- `infer/gemini-3.5-flash-lite:low-cost`
+- `infer/gemini-3.5-flash-lite:official`
+- `infer/gemini-3.5-flash-lite:stable`
+- `infer/gemini-3.5-flash:balanced`
+- `infer/gemini-3.5-flash:low-cost`
+- `infer/gemini-3.5-flash:official`
+- `infer/gemini-3.5-flash:stable`
+- `infer/gemini-3.6-flash:balanced`
+- `infer/gemini-3.6-flash:low-cost`
+- `infer/gemini-3.6-flash:official`
+- `infer/gemini-3.6-flash:stable`
+- `infer/gemini-3.7-flash:balanced`
+- `infer/gemini-3.7-flash:low-cost`
+- `infer/gemini-3.7-flash:official`
+- `infer/gemini-3.7-flash:stable`
+- `infer/gemini-3.8-flash-high:balanced`
+- `infer/gemini-3.8-flash-high:low-cost`
+- `infer/gemini-3.8-flash-high:stable`
+- `infer/gemini-3.8-flash:balanced`
+- `infer/gemini-3.8-flash:low-cost`
+- `infer/gemini-3.8-flash:official`
+- `infer/gemini-3.8-flash:stable`
+- `infer/gemini-4-argon:balanced`
+- `infer/gemini-4-argon:low-cost`
+- `infer/gemini-4-argon:official`
+- `infer/gemini-4-argon:stable`
+- `infer/gemini-4-carbon:balanced`
+- `infer/gemini-4-carbon:low-cost`
+- `infer/gemini-4-carbon:official`
+- `infer/gemini-4-carbon:stable`
+- `infer/gemini-4-hydrogen:balanced`
+- `infer/gemini-4-hydrogen:low-cost`
+- `infer/gemini-4-hydrogen:official`
+- `infer/gemini-4-hydrogen:stable`
+- `infer/gemini-4-neon:balanced`
+- `infer/gemini-4-neon:low-cost`
+- `infer/gemini-4-neon:official`
+- `infer/gemini-4-neon:stable`
+- `infer/gpt-5.4:official`
+- `infer/gpt-5.5:balanced`
+- `infer/gpt-5.5:low-cost`
+- `infer/gpt-5.5:official`
+- `infer/gpt-5.5:stable`
+- `infer/gpt-5.6-luna:official`
+- `infer/gpt-5.6-sol:balanced`
+- `infer/gpt-5.6-sol:low-cost`
+- `infer/gpt-5.6-sol:official`
+- `infer/gpt-5.6-sol:stable`
+- `infer/gpt-5.6-terra:balanced`
+- `infer/gpt-5.6-terra:low-cost`
+- `infer/gpt-5.6-terra:official`
+- `infer/gpt-5.6-terra:stable`
+- `infer/gpt-6-astra:balanced`
+- `infer/gpt-6-astra:low-cost`
+- `infer/gpt-6-astra:official`
+- `infer/gpt-6-astra:stable`
+- `infer/gpt-6-luna:balanced`
+- `infer/gpt-6-luna:low-cost`
+- `infer/gpt-6-luna:official`
+- `infer/gpt-6-luna:stable`
+- `infer/gpt-6-sol:balanced`
+- `infer/gpt-6-sol:low-cost`
+- `infer/gpt-6-sol:official`
+- `infer/gpt-6-sol:stable`
+- `infer/gpt-6.1-sol:balanced`
+- `infer/gpt-6.1-sol:low-cost`
+- `infer/gpt-6.1-sol:official`
+- `infer/gpt-6.1-sol:stable`
+- `infer/gpt-6.1-terra:balanced`
+- `infer/gpt-6.1-terra:low-cost`
+- `infer/gpt-6.1-terra:official`
+- `infer/gpt-6.1-terra:stable`
+- `infer/gpt-6.2-astra:balanced`
+- `infer/gpt-6.2-astra:low-cost`
+- `infer/gpt-6.2-astra:official`
+- `infer/gpt-6.2-astra:stable`
+- `infer/gpt-6.2-sol:balanced`
+- `infer/gpt-6.2-sol:low-cost`
+- `infer/gpt-6.2-sol:official`
+- `infer/gpt-6.2-sol:stable`
+- `infer/grok-4.5:balanced`
+- `infer/grok-4.5:low-cost`
+- `infer/grok-4.5:official`
+- `infer/grok-4.5:stable`
+- `infer/grok-4.6:balanced`
+- `infer/grok-4.6:low-cost`
+- `infer/grok-4.6:official`
+- `infer/grok-4.6:stable`
+- `infer/grok-4.7:balanced`
+- `infer/grok-4.7:low-cost`
+- `infer/grok-4.7:official`
+- `infer/grok-4.7:stable`
+- `infer/kimi-k2.7-code:official`
+- `infer/kimi-k3.1-pro:balanced`
+- `infer/kimi-k3.1-pro:low-cost`
+- `infer/kimi-k3.1-pro:official`
+- `infer/kimi-k3.1-pro:stable`
+- `infer/kimi-k3:balanced`
+- `infer/kimi-k3:low-cost`
+- `infer/kimi-k3:official`
+- `infer/kimi-k3:stable`
+- `infer/qwen3.8-max:balanced`
+- `infer/qwen3.8-max:low-cost`
+- `infer/qwen3.8-max:stable`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inferall</strong> — 80 models, 80 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 80
+- Models added: 80
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (80)</summary>
+
+- `anthropic/claude-fable-5`
+- `anthropic/claude-fable-5-1`
+- `anthropic/claude-fable-5-2`
+- `anthropic/claude-haiku-4-5-20251001`
+- `anthropic/claude-haiku-5-5`
+- `anthropic/claude-opus-4-5-20251101`
+- `anthropic/claude-opus-4-6`
+- `anthropic/claude-opus-4-7`
+- `anthropic/claude-opus-4-8`
+- `anthropic/claude-opus-5`
+- `anthropic/claude-opus-5-5`
+- `anthropic/claude-sonnet-4-6`
+- `anthropic/claude-sonnet-5`
+- `anthropic/claude-sonnet-5-5`
+- `gemini/gemini-2.5-flash`
+- `gemini/gemini-2.5-flash-lite`
+- `gemini/gemini-2.5-pro`
+- `gemini/gemini-3-flash-preview`
+- `gemini/gemini-3-pro-image`
+- `gemini/gemini-3.1-flash-image`
+- `gemini/gemini-3.1-flash-lite`
+- `gemini/gemini-3.1-flash-lite-image`
+- `gemini/gemini-3.1-pro-preview`
+- `gemini/gemini-3.1-pro-preview-customtools`
+- `gemini/gemini-3.5-flash`
+- `gemini/gemini-3.5-flash-lite`
+- `gemini/gemini-3.6-flash`
+- `gemini/gemini-3.7-flash`
+- `gemini/gemini-3.8-flash`
+- `gemini/gemini-4-argon`
+- `gemini/gemini-4-carbon`
+- `gemini/gemini-4-hydrogen`
+- `gemini/gemini-4-neon`
+- `gemini/gemini-nano-banana-2.1`
+- `gemini/gemini-robotics-er-2-preview`
+- `grok-4.20-0309-non-reasoning`
+- `grok-4.20-0309-reasoning`
+- `grok-4.20-multi-agent-0309`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `inferall-uncensored`
+- `inferall-uncensored-large`
+- `minimaxai/minimax-m3.1-flash`
+- `mistralai/mistral-large-4-1t-a52b`
+- `moonshotai/kimi-k3.1-pro`
+- `nvidia/ising-calibration-1.5-31b`
+- `nvidia/llama-3.1-nemotron-safety-guard-8b-v3`
+- `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`
+- `nvidia/nemotron-3-ultra-550b-a55b`
+- `nvidia/nemotron-3.5-bolt-e4b`
+- `nvidia/nemotron-3.5-lightning-30b-a3b`
+- `nvidia/nemotron-3.5-super-vl-120b-a12b`
+- `nvidia/riva-translate-4b-instruct-v2`
+- `openai/gpt-4.1`
+- `openai/gpt-4.1-mini`
+- `openai/gpt-4o`
+- `openai/gpt-4o-mini`
+- `openai/gpt-5`
+- `openai/gpt-5.4`
+- `openai/gpt-5.4-mini`
+- `openai/gpt-5.4-nano`
+- `openai/gpt-5.5`
+- `openai/gpt-5.5-pro`
+- `openai/gpt-5.6-luna`
+- `openai/gpt-5.6-sol`
+- `openai/gpt-5.6-terra`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-luna`
+- `openai/gpt-6-sol`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-6.2-astra`
+- `openai/gpt-6.2-sol`
+- `openai/o3`
+- `poolside/laguna-xs-2.1`
+- `stepfun-ai/step-5-preview`
+- `thinkingmachines/inkling-2-small`
+- `z-ai/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inference</strong> — 73 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 73
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>inferenceapis</strong> — 28 models, 28 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 28
+- Models added: 28
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (28)</summary>
+
+- `BAAI/bge-m3`
+- `MiniMaxAI/MiniMax-M3`
+- `MiniMaxAI/MiniMax-M3.1-Flash`
+- `Qwen/Qwen3-Embedding-8B`
+- `Qwen/Qwen3-Reranker-8B`
+- `Qwen/Qwen3-TTS`
+- `Qwen/Qwen3-VL-235B-A22B-Instruct`
+- `Qwen/Qwen3.8-Flash`
+- `canopylabs/orpheus-3b-0.1-ft`
+- `deepseek-ai/DeepSeek-V4-Flash`
+- `deepseek-ai/DeepSeek-V4-Pro`
+- `deepseek-ai/DeepSeek-V4.1-Flash`
+- `hexgrad/Kokoro-82M`
+- `meta-llama/Llama-3.3-70B-Instruct-Turbo`
+- `mistralai/Voxtral-Mini-3B-2507`
+- `mistralai/Voxtral-Small-24B-2507`
+- `moonshotai/Kimi-K2.6`
+- `moonshotai/Kimi-K2.7-Code`
+- `moonshotai/Kimi-K3.1-Pro`
+- `nvidia/NVIDIA-Nemotron-3.5-Super-VL`
+- `nvidia/parakeet-tdt-0.6b-v3`
+- `openai/gpt-oss-120b`
+- `openai/gpt-oss-20b`
+- `openai/whisper-large-v3`
+- `openai/whisper-large-v3-turbo`
+- `thinkingmachines/Inkling-2-Small`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.3-Flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inferris</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `glm-5.3`
+- `glm-5.3-flash`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>infersia</strong> — 21 models, 21 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 21
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (21)</summary>
+
+- `deepseek/deepseek-v4-flash-0731`
+- `deepseek/deepseek-v4-pro-0813`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `infersia/sports-1`
+- `infersia/sports-2`
+- `meta-models/muse-glimmer-30b`
+- `minimax/minimax-m3`
+- `minimax/minimax-m3.1-flash`
+- `qwen/qwen3.6-35b-a3b`
+- `qwen/qwen3.8-27b`
+- `reflection/beam-1.0-501b-a23b`
+- `tencent/hy3`
+- `tencent/hy4-preview`
+- `thinkingmachines/inkling-small`
+- `x-ai/grok-4.6`
+- `xiaomi/mimo-v2.6-flash`
+- `xiaomi/mimo-v2.6-pro`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>infomaniak</strong> — 15 models, 15 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 15
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (15)</summary>
+
+- `BAAI/bge-reranker-v2-m3`
+- `Qwen/Qwen3-Embedding-8B`
+- `Qwen/Qwen3-Reranker-0.6B`
+- `Qwen/Qwen3.5-397B-A17B-FP8`
+- `Qwen/Qwen3.8-27B-FP8`
+- `bge_multilingual_gemma2`
+- `flux`
+- `google/gemma-4-31B-it`
+- `mini_lm_l12_v2`
+- `mistralai/Ministral-3-14B-Instruct-2512`
+- `mistralai/Mistral-Small-4-119B-2603`
+- `moonshotai/Kimi-K2.6`
+- `photomaker`
+- `swiss-ai/Apertus-v1.5-70B`
+- `whisper`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>io-net</strong> — 46 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 46
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>isoquant</strong> — 2 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek-v4.1-flash-1017-fast`
+- `glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>iteracompute</strong> — 70 models, 70 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 70
+- Models added: 70
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (70)</summary>
+
+- `Auto`
+- `anthropic/claude-fable-5-1`
+- `anthropic/claude-fable-5-2`
+- `anthropic/claude-haiku-5-5`
+- `anthropic/claude-opus-5-5`
+- `anthropic/claude-sonnet-5-5`
+- `bytedance/doubao-seedance-2-0-260128`
+- `bytedance/doubao-seedance-2-0-fast-260128`
+- `bytedance/doubao-seedance-2-0-mini-260615`
+- `bytedance/doubao-seedance-2-5-260628`
+- `bytedance/doubao-seedance-2-5-flash-261115`
+- `deepseek/deepseek-v4-pro-0813`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `gemini/gemini-3.8-flash`
+- `gemini/gemini-4-argon`
+- `gemini/gemini-4-hydrogen`
+- `gemini/gemini-nano-banana-2.1`
+- `happyhorse/happyhorse-1.0-i2v`
+- `happyhorse/happyhorse-1.0-r2v`
+- `happyhorse/happyhorse-1.0-t2v`
+- `happyhorse/happyhorse-1.0-video-edit`
+- `happyhorse/happyhorse-1.1-i2v`
+- `happyhorse/happyhorse-1.1-r2v`
+- `happyhorse/happyhorse-1.1-t2v`
+- `kling/kling-2.5-turbo`
+- `kling/kling-2.6`
+- `kling/kling-3.0`
+- `kling/kling-3.0-omni`
+- `kling/kling-3.0-turbo`
+- `kling/kling-4.0`
+- `kling/kling-4.0-flash`
+- `kling/kling-o1`
+- `minimax/MiniMax-H3`
+- `minimax/MiniMax-H3-Highspeed`
+- `minimax/MiniMax-H3-Image`
+- `minimax/MiniMax-H3-Image-Highspeed`
+- `minimax/MiniMax-H3-Lite`
+- `minimax/MiniMax-H3-Max`
+- `minimax/MiniMax-Hailuo-02`
+- `minimax/MiniMax-Hailuo-2.3`
+- `minimax/MiniMax-Hailuo-2.3-Fast`
+- `minimax/minimax-m3.1-flash`
+- `minimax/minimax-m4`
+- `minimax/speech-02-hd`
+- `minimax/speech-02-turbo`
+- `minimax/speech-2.6-hd`
+- `minimax/speech-2.6-turbo`
+- `minimax/speech-2.8-hd`
+- `minimax/speech-2.8-turbo`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3.1-pro`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-luna`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-6.2-astra`
+- `openai/gpt-6.2-sol`
+- `openai/gpt-image-2.6-flare`
+- `openai/gpt-image-2.6-sunburst`
+- `qwen/qwen-audio-3.0-tts-flash`
+- `qwen/qwen-audio-3.1-realtime-plus`
+- `qwen/qwen-image-3.0-pro`
+- `qwen/qwen3.7-plus`
+- `qwen/qwen3.8-omni-flash-realtime`
+- `qwen/qwen4-max`
+- `wan/wan3.0-video`
+- `wan/wan3.0-video-prime`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>jalapeno</strong> — 36 models, 36 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 36
+- Models added: 36
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (36)</summary>
+
+- `Claude-Fable-5-2`
+- `Claude-Haiku-5-5`
+- `Claude-Opus-5-5`
+- `Claude-Sonnet-5-5`
+- `DeepSeek-V4-Flash`
+- `DeepSeek-V4-Flash-0731`
+- `DeepSeek-V4-Pro`
+- `DeepSeek-V4.1-Flash`
+- `DeepSeek-V4.1-Flash-1017`
+- `Doubao-Seedance-2-0-260128`
+- `Doubao-Seedance-2-5-260628`
+- `GLM-5.1`
+- `GLM-5.2`
+- `GLM-5.3`
+- `GLM-5.3-Flash`
+- `GLM-5.4`
+- `GPT-6-Luna`
+- `GPT-6.1-Terra`
+- `GPT-6.2-Astra`
+- `GPT-6.2-Sol`
+- `GPT-Image-2.6-Flare`
+- `GPT-Image-2.6-Sunburst`
+- `Hy4`
+- `Kimi-K2.5`
+- `Kimi-K2.7-Code`
+- `Kimi-K3`
+- `Kimi-K3.1-Pro`
+- `MiniMax-M3`
+- `MiniMax-M3.1-Flash`
+- `MiniMax-M4`
+- `Qwen3.5-122B-A10B`
+- `Qwen3.5-27B`
+- `Qwen3.5-35B-A3B`
+- `Qwen3.5-397B-A17B`
+- `Step-5-preview`
+- `grok-4.7`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>jiekou</strong> — 189 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 189
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>joingonka</strong> — 3 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `MiniMaxAI/MiniMax-M2.7`
+- `deepseek-ai/DeepSeek-V4-Flash-0731`
+- `zai-org/GLM-5.3-Flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>jzstoken</strong> — 93 models, 93 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 93
+- Models added: 93
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (93)</summary>
+
+- `LongCat-2.0`
+- `LongCat-2.5`
+- `MiniMax-H3-Image`
+- `MiniMax-H3-Image-Highspeed`
+- `MiniMax-M2.7`
+- `MiniMax-M2.7-highspeed`
+- `MiniMax-M3`
+- `MiniMax-M3-highspeed`
+- `MiniMax-M3.1`
+- `MiniMax-M3.1-flash`
+- `MiniMax-M4`
+- `agnes-video-2.5`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5-20251001`
+- `claude-opus-4-5-20251101`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-7-max`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-opus-5.5`
+- `claude-opus-5.5-thinking-high`
+- `claude-opus-5.5-thinking-low`
+- `claude-opus-5.5-thinking-max`
+- `claude-opus-5.5-thinking-medium`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `claude-sonnet-5.5`
+- `deepseek-v4.1-flash-1017`
+- `doubao-seed-2.0-code`
+- `doubao-seed-2.0-lite`
+- `doubao-seed-2.0-pro`
+- `doubao-seed-2.1-turbo`
+- `gemini-3.8-flash`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-2`
+- `gpt-image-2-4k`
+- `gpt-image-2.5`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `hy4`
+- `hy4-flash`
+- `jzs-max-3.0`
+- `kimi-k2.6`
+- `kimi-k2.7`
+- `kimi-k2.8`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `mimo-v2.6-pro-ultraspeed`
+- `minimax-h3`
+- `naive-n0.5-flash`
+- `nano-banana-2`
+- `nano-banana-2-2k-cl`
+- `nano-banana-2-4k-cl`
+- `nano-banana-2-cl`
+- `nano-banana-2.1`
+- `nano-banana-pro`
+- `nano-banana-pro-4k-vip`
+- `nano-banana-pro-cl`
+- `nano-banana-pro-vip`
+- `qwen3.7-max`
+- `qwen3.7-plus`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `wan-3.0`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>keln</strong> — 13 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>kenari</strong> — 103 models, 0 added, 0 removed, 236 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 103
+- Models added: 0
+- Models removed: 0
+- Total field changes: 236
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 69 |
+| `pricing.output` | 0 | 0 | 69 |
+| `pricing.cache_read` | 0 | 0 | 69 |
+| `pricing.cache_write` | 0 | 0 | 26 |
+| `limit.output` | 0 | 0 | 3 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kilo</strong> — 476 models, 0 added, 0 removed, 27 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 476
+- Models added: 0
+- Models removed: 0
+- Total field changes: 27
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 7 |
+| `pricing.output` | 0 | 0 | 4 |
+| `pricing.cache_read` | 0 | 0 | 11 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 4 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kimchi</strong> — 11 models, 11 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 11
+- Models added: 11
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (11)</summary>
+
+- `deepseek-v4-flash-0731`
+- `deepseek-v4.1-flash-1017`
+- `ergo-1.0`
+- `gemma-4-31b`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `minimax-m3`
+- `minimax-m3.1-flash`
+- `muse-spark-open-fp4`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kiosapi</strong> — 136 models, 0 added, 0 removed, 4 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 136
+- Models added: 0
+- Models removed: 0
+- Total field changes: 4
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 3 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kitani</strong> — 57 models, 57 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 57
+- Models added: 57
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (57)</summary>
+
+- `AtelierElula/colk-rp-v03`
+- `EVA-UNIT-01/EVA-Qwen2.5-32B-v0.2`
+- `MarinaraSpaghetti/NemoMix-Unleashed-12B`
+- `TheDrummer/Artemis-31B-v1.2`
+- `TheDrummer/Cydonia-24B-v4.3`
+- `TheDrummer/Orion-26B-A4B-v1.1`
+- `TheDrummer/Skyfall-31B-v4.2`
+- `aion-labs/aion-rp-llama-3.1-8b`
+- `ateron/gemma-4-dark-thoughts-v2-31b`
+- `blazed-forge/gemma-4-gemsicle-31b`
+- `deepcogito/cogito-v1-preview-qwen-32B`
+- `google/gemma-4-12b-it`
+- `google/gemma-4-26b-a4b-it`
+- `google/gemma-4-31b-it`
+- `google/gemma4-31b-splituntied`
+- `huihui-ai/Qwen2.5-32B-Instruct-abliterated`
+- `ibm-granite/granite-4.2-8b`
+- `kitani/clover-2`
+- `kitani/morgana-v1.2`
+- `liquid/lfm-2.5-2.6b`
+- `llmfan46/gemma-4-gembrain-31b-it-uncensored-heretic`
+- `meta-llama/llama-3.1-8b-instruct`
+- `meta-llama/llama-3.2-3b-instruct`
+- `microsoft/phi-4-mini-instruct`
+- `microsoft/phi-4-multimodal-instruct`
+- `mistralai/ministral-14b-2512`
+- `mistralai/ministral-3b-2512`
+- `mistralai/ministral-8b-2512`
+- `mistralai/mistral-nemo-instruct-2407`
+- `mistralai/mistral-small-24b-instruct-2501`
+- `mistralai/mistral-small-3.1-24b-instruct`
+- `mistralai/mistral-small-3.2-24b-instruct`
+- `mlabonne/NeuralDaredevil-8B-abliterated`
+- `nbeerbower/gemma4-gutenberg-31b`
+- `nimbz/gemma-4-gembrain-x-core-31b`
+- `nimbz/gemma-4-giftige-blume-31b-v2`
+- `nimbz/schattenblume-31b`
+- `nvidia/nemotron-3-nano-30b-a3b`
+- `openai/gpt-oss-safeguard-20b`
+- `qwen/qwen3.8-27b-antislop`
+- `qwen/qwen3.8-27b-obliterated`
+- `qwen/qwen3.8-27b-queen`
+- `qwen/qwen3.8-27b-swift`
+- `qwen/qwen3.8-27b-uncensored`
+- `qwen/qwen4-35b-a3b`
+- `qwen/qwen4-35b-a3b-abliterated`
+- `qwen/qwen4-35b-a3b-uncensored`
+- `sicariussicariistuff/assistant_pepe_32b_gptq_ar_4-bit-128`
+- `soob3123/GrayLine-Qwen3-8B`
+- `soob3123/Veiled-Calla-12B`
+- `unsloth/gemma-3-12b-it`
+- `unsloth/gemma-3-27b-it`
+- `unsloth/gemma-3-4b-it`
+- `vortex5/chimera-x-26b-a4b`
+- `xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic`
+- `z-ai/glm-5.3-flash-uncensored`
+- `zerofata/g4-meromero-v2-31b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>klavo</strong> — 13 models, 13 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 13
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (13)</summary>
+
+- `deepseek/deepseek-v4-flash-0731`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `minimax/minimax-m3.1-flash`
+- `openai/gpt-oss-120b`
+- `qwen/qwen3-embedding-8b`
+- `qwen/qwen3.6-35b-a3b`
+- `qwen/qwen3.8-27b`
+- `qwen/qwen4-35b-a3b`
+- `xiaomi/mimo-v2.6-pro`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kosmik</strong> — 15 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>kunavo</strong> — 23 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 23
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>liquid</strong> — 755 models, 755 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 755
+- Models added: 755
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (755)</summary>
+
+- `Kling 4.0`
+- `MiniMax-H3`
+- `MiniMax-H3-Highspeed`
+- `MiniMax-H3-Lite`
+- `MiniMax-H3-Max`
+- `MiniMax-M2.1`
+- `MiniMax-M3.1-Flash`
+- `MiniMax-M3:thinking`
+- `abliterated-model`
+- `abliterated-model-large`
+- `abliterated-model-large-flash`
+- `abliterated-model-large-v2`
+- `abyss1`
+- `ace-step-1-5-xl`
+- `aion-2.0`
+- `aion-3.0`
+- `aion-3.0-mini`
+- `aion-3.5`
+- `aion-3.5-mini`
+- `aion-rp-llama-3.1-8b`
+- `anthropic/voyage-multilingual-2`
+- `artemis-31b-v1.2`
+- `assistant-pepe-32b`
+- `beam-1.0`
+- `beam-1.0-501b-a23b`
+- `bielik-11b-v3.0-instruct`
+- `boltning`
+- `boogu-image`
+- `chroma`
+- `cicero`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-fable-latest`
+- `claude-haiku-4-5`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-4-5:thinking`
+- `claude-haiku-5-5`
+- `claude-haiku-latest`
+- `claude-opus-4-1`
+- `claude-opus-4-5`
+- `claude-opus-4-5:thinking`
+- `claude-opus-4-6`
+- `claude-opus-4-6:thinking`
+- `claude-opus-4-6:thinking:low`
+- `claude-opus-4-6:thinking:max`
+- `claude-opus-4-6:thinking:medium`
+- `claude-opus-4-7`
+- `claude-opus-4-7:thinking`
+- `claude-opus-4-8`
+- `claude-opus-4-8:thinking`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-opus-latest`
+- `claude-sonnet-4-5`
+- `claude-sonnet-4-5:thinking`
+- `claude-sonnet-4-6`
+- `claude-sonnet-4-6:thinking`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `claude-sonnet-5-5:thinking`
+- `claude-sonnet-5:thinking`
+- `claude-sonnet-latest`
+- `claw-high`
+- `claw-low`
+- `claw-medium`
+- `clover-2`
+- `clover-2:thinking`
+- `codestral-2508`
+- `coding-router`
+- `coding-router:high`
+- `coding-router:low`
+- `coding-router:max`
+- `coding-router:medium`
+- `command-a-plus-05-2026-bf16`
+- `command-a-reasoning-08-2025`
+- `command-r-plus-08-2024`
+- `cyberheabsy`
+- `daisyrose-27b`
+- `dall-e-3`
+- `dall-e-3-hd`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017:eu`
+- `deepseek-chat`
+- `deepseek-latest`
+- `deepseek-r1-0528`
+- `deepseek-r1-distill-llama-70b-abliterated`
+- `deepseek-r1-distill-qwen-32b-abliterated`
+- `deepseek-tng-r1t2-chimera`
+- `deepseek-v3`
+- `deepseek-v3-0324`
+- `deepseek-v3.1`
+- `deepseek-v3.1-terminus`
+- `deepseek-v3.1-terminus:thinking`
+- `deepseek-v3.1:thinking`
+- `deepseek-v3.2`
+- `deepseek-v3.2-exp`
+- `deepseek-v3.2-exp-thinking`
+- `deepseek-v3.2:thinking`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-0423`
+- `deepseek-v4-flash-0423:thinking`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-flash-0731:thinking`
+- `deepseek-v4-flash-latest`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-flash:thinking`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4-pro-0813:thinking`
+- `deepseek-v4-pro-20260423`
+- `deepseek-v4-pro-20260423:thinking`
+- `deepseek-v4-pro-qwen3.5-9b-uncensored-heretic`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-0910-uncensored`
+- `deepseek-v4.1-flash-0910-uncensored:thinking`
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-1017-abliterated`
+- `deepseek-v4.1-flash-1017-abliterated:thinking`
+- `deepseek-v4.1-flash-1017-heretic`
+- `deepseek-v4.1-flash-1017-heretic:thinking`
+- `deepseek-v4.1-flash-1017-uncensored`
+- `deepseek-v4.1-flash-1017-uncensored:thinking`
+- `deepseek-v4.1-flash-1017:thinking`
+- `deepseek-v4.1-flash:thinking`
+- `devstral-2-123b-instruct-2512`
+- `devstral-small-2505`
+- `diffusiongemma`
+- `dolly2-security`
+- `doubao-seed-2.0-code-preview-260215`
+- `doubao-seed-2.0-lite-260215`
+- `doubao-seed-2.0-mini-260215`
+- `doubao-seed-2.0-pro-260215`
+- `doubao-seed-character`
+- `dracarys-72b-instruct`
+- `dreamshaper-v1`
+- `dreamshaper-xl`
+- `embed-5-fast`
+- `embed-5-pro`
+- `ember-1`
+- `ergo`
+- `ernie-image`
+- `ernie-image-turbo`
+- `ernie-light-dt-1.0-intl`
+- `eva-llama-3.33-70b-v0.0`
+- `eva-llama-3.33-70b-v0.1`
+- `eva-qwen2.5-32b-v0.2`
+- `eva-qwen2.5-72b-v0.2`
+- `fast-sdxl`
+- `fluently-xl`
+- `flux-2-dev`
+- `flux-2-klein-4b`
+- `flux-2-klein-base-4b`
+- `flux-2-klein-base-9b`
+- `flux-2-pro`
+- `flux-3-klein`
+- `flux-3-klein-base`
+- `flux-lightning`
+- `flux-pro-v1.1`
+- `flux-pro-v1.1-ultra`
+- `flux-realism`
+- `fugu-max`
+- `fugu-ultra-v1.1`
+- `gemini-2.5-flash-lite`
+- `gemini-3-flash-preview-thinking`
+- `gemini-3-pro-image-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-pro-preview`
+- `gemini-3.1-pro-preview-high`
+- `gemini-3.1-pro-preview-low`
+- `gemini-3.5-flash-lite`
+- `gemini-3.5-flash-thinking`
+- `gemini-3.6-flash`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-embedding-001`
+- `gemini-embedding-2-preview`
+- `gemini-flash-latest`
+- `gemini-flash-lite-latest`
+- `gemini-pro-latest`
+- `gemma-2-27b-it`
+- `gemma-3-12b-it`
+- `gemma-3-27b-it`
+- `gemma-3-4b-it`
+- `gemma-4-12b-it`
+- `gemma-4-12b-it-semancer`
+- `gemma-4-12b-it-starry-ocean`
+- `gemma-4-12b-it-station-keeper`
+- `gemma-4-26b-a4b-it`
+- `gemma-4-26b-a4b-it-chimerax`
+- `gemma-4-26b-a4b-it-chimeraxheretic`
+- `gemma-4-26b-a4b-it-cybersecurity`
+- `gemma-4-26b-a4b-it-darksoul`
+- `gemma-4-26b-a4b-it-luminous`
+- `gemma-4-26b-a4b-it-moonlight`
+- `gemma-4-26b-a4b-it-musica`
+- `gemma-4-26b-a4b-it-opusdistill`
+- `gemma-4-26b-a4b-it-shadowsiren`
+- `gemma-4-26b-a4b-it:thinking`
+- `gemma-4-26b-a4b-meromero`
+- `gemma-4-26b-a4b-meromero:thinking`
+- `gemma-4-31b-agares-v1`
+- `gemma-4-31b-animus-v14.1`
+- `gemma-4-31b-assguard`
+- `gemma-4-31b-claude-4.6-opus-reasoning-distilled`
+- `gemma-4-31b-cognitive-unshackled`
+- `gemma-4-31b-dark-gemistry`
+- `gemma-4-31b-darkidol`
+- `gemma-4-31b-fabled`
+- `gemma-4-31b-garnetv2`
+- `gemma-4-31b-gembrain-uncensored-heretic`
+- `gemma-4-31b-gembrain-x-core`
+- `gemma-4-31b-isometry-rp`
+- `gemma-4-31b-it`
+- `gemma-4-31b-it-darkidol`
+- `gemma-4-31b-it-fabled`
+- `gemma-4-31b-it-garnet`
+- `gemma-4-31b-it-gembrain`
+- `gemma-4-31b-it-gemsicle`
+- `gemma-4-31b-it-isometry`
+- `gemma-4-31b-it-novelist`
+- `gemma-4-31b-it-scarlet`
+- `gemma-4-31b-it:thinking`
+- `gemma-4-31b-k1-v5`
+- `gemma-4-31b-meromero`
+- `gemma-4-31b-meromero-v2`
+- `gemma-4-31b-meromero-v2:thinking`
+- `gemma-4-31b-novelist`
+- `gemma-4-31b-queen`
+- `gemma-4-31b-sdft-heretic-rp`
+- `gemma-4-31b-styletune`
+- `gemma-sea-lion-v4-27b-it`
+- `gemma4-31b-splituntied`
+- `glimpse`
+- `glm-4-6v-flashx`
+- `glm-4.5`
+- `glm-4.5-air`
+- `glm-4.5-air:thinking`
+- `glm-4.5:thinking`
+- `glm-4.5v`
+- `glm-4.5v:thinking`
+- `glm-4.6`
+- `glm-4.6-derestricted-v5`
+- `glm-4.6-original`
+- `glm-4.6-turbo`
+- `glm-4.6-turbo:thinking`
+- `glm-4.6:thinking`
+- `glm-4.6v`
+- `glm-4.6v-original`
+- `glm-4.7`
+- `glm-4.7-flash`
+- `glm-4.7-flash:thinking`
+- `glm-4.7-flashx`
+- `glm-4.7-original`
+- `glm-4.7-original:thinking`
+- `glm-4.7:thinking`
+- `glm-5`
+- `glm-5-original`
+- `glm-5-original:thinking`
+- `glm-5-turbo`
+- `glm-5.1`
+- `glm-5.1:thinking`
+- `glm-5.2`
+- `glm-5.2:thinking`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.3-flash-apex`
+- `glm-5.3-flash-apex-abliterated`
+- `glm-5.3-flash-cybersecurity`
+- `glm-5.3-flash-uncensored`
+- `glm-5.3-flashx-legal`
+- `glm-5.3-uncensored`
+- `glm-5.3:thinking`
+- `glm-5.4`
+- `glm-5:thinking`
+- `glm-5v-turbo`
+- `glm-5v-turbo:thinking`
+- `glm-image`
+- `glm-latest`
+- `glm-tts`
+- `gpt-4.1`
+- `gpt-4.1-mini`
+- `gpt-4o-2024-08-06`
+- `gpt-4o-2024-11-20`
+- `gpt-4o-mini`
+- `gpt-4o-mini-2024-07-18`
+- `gpt-5`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5-pro`
+- `gpt-5.1`
+- `gpt-5.1-2025-11-13`
+- `gpt-5.1-codex`
+- `gpt-5.1-codex-max`
+- `gpt-5.1-codex-mini`
+- `gpt-5.2-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.5`
+- `gpt-6-astra`
+- `gpt-6-astra-pro`
+- `gpt-6-luna`
+- `gpt-6-luna-pro`
+- `gpt-6-sol`
+- `gpt-6-sol-pro`
+- `gpt-6.1-sol`
+- `gpt-6.1-sol-pro`
+- `gpt-6.1-terra`
+- `gpt-6.1-terra-pro`
+- `gpt-6.2-astra`
+- `gpt-6.2-astra-pro`
+- `gpt-6.2-sol`
+- `gpt-6.2-sol-pro`
+- `gpt-astra-latest`
+- `gpt-audio-mini`
+- `gpt-chat-latest`
+- `gpt-image-2`
+- `gpt-latest`
+- `gpt-luna-latest`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `gpt-oss-safeguard-20b`
+- `gpt-sol-latest`
+- `gpt-terra-latest`
+- `granite-4.2-8b`
+- `grayline-qwen3-8b`
+- `grok-3-beta`
+- `grok-4-fast-non-reasoning`
+- `grok-4-fast-reasoning`
+- `grok-4.20`
+- `grok-4.20-multi-agent`
+- `grok-4.3`
+- `grok-4.7`
+- `grok-imagine-image-2-0`
+- `grok-imagine-video-1-5`
+- `happyhorse-1-0`
+- `happyhorse-1-1`
+- `happywan`
+- `hemmingway-1`
+- `hemmingway-1.5`
+- `hermes-4-405b`
+- `hermes-high`
+- `hermes-low`
+- `hermes-medium`
+- `hidream-i1-fast`
+- `hidream-i1-full`
+- `hidream-o1-image`
+- `hidream-o1-image-dev`
+- `holo3-35b-a3b`
+- `holo3-35b-a3b:thinking`
+- `hunyuan-image-3`
+- `hunyuan-video-1-5`
+- `hy3`
+- `hy4`
+- `hy4-flash`
+- `ideogram-v2`
+- `ideogram-v2-turbo`
+- `ideogram-v4-instant`
+- `ideogram-v4.5`
+- `inkling`
+- `inkling-2-mini`
+- `inkling-2-small`
+- `inkling-small`
+- `inkling-small:thinking`
+- `inkling:thinking`
+- `juggernaut-lightning-flux`
+- `juggernaut-pro-flux`
+- `kandinsky6-lite`
+- `kandinsky6-pro`
+- `kimi-k2-instruct-0905`
+- `kimi-k2.5:thinking`
+- `kimi-k2.6`
+- `kimi-k2.6:thinking`
+- `kimi-k2.7-code`
+- `kimi-k2.7-code-highspeed`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-abliterated`
+- `kimi-k3.1-pro-highspeed`
+- `kimi-k3.1-pro-uncensored`
+- `kimi-k3.1-pro-uncensored:non-zdr`
+- `kimi-latest`
+- `kling-3-0-turbo`
+- `kling-4-0-flash`
+- `kling-o3`
+- `kling-v3-4k`
+- `kling-v3-turbo-pro`
+- `kling-v3-turbo-standard`
+- `kling-video-v2.6-pro`
+- `kolibri-1`
+- `l3-8b-lunaris-v1`
+- `l3.1-70b-celeste-v0.1-bf16`
+- `l3.3-70b-euryale-v2.3`
+- `lfm-2.5-2.6b`
+- `lfm-2.5-24b-a2b`
+- `lfm2.5-24b-a2b`
+- `lfm3-1.7b`
+- `lightonocr-2-1b`
+- `lightricks-ltx-2-fast`
+- `lightricks-ltx-2-pro`
+- `ling-3.0-flash`
+- `ling-3.0-flash-sante`
+- `ling-3.0-flash-vl`
+- `ling-3.0-flash:thinking`
+- `ling-3.1-flash`
+- `ling-3.1-flash-abliterated`
+- `ling-3.2-air`
+- `ling-3.2-flash`
+- `lingsante-3.1-air-vl`
+- `llama-3.1-70b-instruct`
+- `llama-3.1-8b-instruct`
+- `llama-3.1-nemotron-70b-instruct-hf`
+- `llama-3.2-3b-instruct`
+- `llama-3.3-70b-instruct`
+- `llama-3.3-70b-instruct-abliterated`
+- `llama-4-maverick`
+- `llama-4-maverick-17b-128e-instruct-fp8`
+- `llama-4-scout`
+- `llama-4-scout-17b-16e-instruct`
+- `llama-guard-4-12b`
+- `longcat-2.0`
+- `longcat-2.0:thinking`
+- `longcat-2.5-preview`
+- `longcat-image`
+- `ltxv-2`
+- `ltxv-2-fast`
+- `m2`
+- `magnum-v2-72b`
+- `magnum-v4-72b`
+- `manta-flash-1.0`
+- `manta-mini-1.0`
+- `manta-pro-1.0`
+- `mercury-2`
+- `mercury-2.5-preview`
+- `mercury-3`
+- `mercury-coder-small`
+- `meta-llama-3-70b-instruct-abliterated-v3.5`
+- `meta-llama-3.1-8b-instruct-fp8`
+- `mimo-v2.5-pro:thinking`
+- `mimo-v2.5:thinking`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-flash-abliterated`
+- `mimo-v2.6-flash-mopd`
+- `mimo-v2.6-flash-rl`
+- `mimo-v2.6-flash-uncensored`
+- `mimo-v2.6-flash-uncensored:thinking`
+- `mimo-v2.6-pro`
+- `mimo-v2.6-pro-rl`
+- `mimo-v2.6-pro-ultraspeed`
+- `minimax-01`
+- `minimax-hailuo-02`
+- `minimax-hailuo-02-pro`
+- `minimax-hailuo-23-pro`
+- `minimax-latest`
+- `minimax-m4`
+- `ministral-14b-2512`
+- `ministral-14b-instruct-2512`
+- `ministral-3b-2512`
+- `ministral-8b-2512`
+- `mistral-code-agent-latest`
+- `mistral-code-latest`
+- `mistral-large`
+- `mistral-large-4`
+- `mistral-large-4-1t-a52b`
+- `mistral-medium-3`
+- `mistral-medium-3.5`
+- `mistral-medium-3.5:thinking`
+- `mistral-nemo-instruct-2407`
+- `mistral-saba`
+- `mistral-small-24b-instruct-2501`
+- `mistral-small-3.1-24b-instruct`
+- `mistral-small-3.2-24b-instruct`
+- `mistral-small-4-119b-2603`
+- `mistral-small-4-119b-2603:thinking`
+- `mixtral-8x22b-instruct-v0.1`
+- `mn-12b-mag-mell-r1`
+- `moondream3-preview`
+- `moondream3.1-9b-a2b`
+- `morgana-v1.2`
+- `moss-image-turbo`
+- `moss-video-and-audio`
+- `ms3.2-24b-magnum-diamond`
+- `ms3.2-the-omega-directive-24b-unslop-v2.0`
+- `muse-ember`
+- `muse-glimmer-30b`
+- `muse-spark-1.1`
+- `muse-spark-1.2`
+- `muse-spark-1.2-contributor`
+- `muse-spark-1.3`
+- `muse-spark-1.3-contributor`
+- `muse-spark-open`
+- `muse-spark-open-816b-a42b:baseten`
+- `muse-wonder`
+- `mythomax-l2-13b`
+- `nemotron-3-nano-30b-a3b`
+- `nemotron-3-super-120b-a12b:thinking`
+- `nemotron-3-ultra-550b-a55b`
+- `nemotron-3-ultra-550b-a55b:thinking`
+- `nemotron-3.5-content-safety`
+- `nemotron-3.5-embed-1b-bf16`
+- `nemotron-3.5-embed-8b-bf16`
+- `nemotron-3.5-lightning`
+- `nemotron-3.5-lightning:thinking`
+- `nemotron-3.5-super-vl`
+- `neuraldaredevil-8b-abliterated`
+- `nex-n2.5-mini`
+- `nex-n2.5-pro`
+- `nex-n2.6`
+- `nova-2-lite-v1`
+- `nova-3`
+- `nova-lite-1-0`
+- `nova-lite-v1`
+- `nova-micro-1-0`
+- `nova-pro-1-0`
+- `nova-pro-v1`
+- `nvidia-nemotron-3-nano-30b-a3b-bf16`
+- `nvidia-nemotron-3-super-120b-a12b-fp8`
+- `nvidia-nemotron-3-ultra-550b-a55b-bf16`
+- `nvidia-nemotron-3.5-lightning-30b-a3b-bf16`
+- `nvidia-nemotron-3.5-super-vl-120b-a12b-bf16`
+- `nvidia/nemotron-3.5-super-vl:thinking`
+- `o1`
+- `o3`
+- `orcacyber-ergo-1.0`
+- `orcacyber-flash-1.0`
+- `orcacyber-flash-1.0:thinking`
+- `orcacyber-glm-5.3`
+- `orcacyber-glm-5.3-flash`
+- `orcacyber-hy4`
+- `orcacyber-hy4-flash`
+- `orcacyber-inkling-2-mini`
+- `orcacyber-k3.1-pro`
+- `orcacyber-ling-3.2-flash`
+- `orcacyber-mimo-flash`
+- `orcacyber-minimax-m3.1-flash`
+- `orcacyber-qwen3.8-flash-next`
+- `orcacyber-step-5-preview`
+- `orcacyber-ultra-1.0`
+- `orcacyber-zero-1.0`
+- `orcacyber-zero-1.5`
+- `ornith-1.5-122b`
+- `ornith-1.5-35b-a3b`
+- `ornith-1.5-35b-a3b:thinking`
+- `ousia-1`
+- `perceptron-mk1`
+- `perceptron-mk1.5`
+- `perplexity-sonar`
+- `perplexity-sonar-pro`
+- `perplexity-sonar-reasoning-pro`
+- `phi-4`
+- `phi-4-mini-instruct`
+- `phi-4-multimodal-instruct`
+- `pika-h3-flex`
+- `pixverse-c1`
+- `pixverse-v5`
+- `pixverse-v5-6`
+- `pixverse-v6`
+- `pixverse-v6-max`
+- `playground-v2.5`
+- `pokee-isaac`
+- `qwen-2.5-72b-instruct`
+- `qwen-audio-3-0-asr`
+- `qwen-audio-3-0-tts`
+- `qwen-audio-3-1-tts-plus`
+- `qwen-image-2-1`
+- `qwen-image-2.0`
+- `qwen-image-2512`
+- `qwen-image-3-0`
+- `qwen-image-max`
+- `qwen-max`
+- `qwen-plus`
+- `qwen-sea-lion-v4-32b-it`
+- `qwen-text-embedding-v3`
+- `qwen-text-embedding-v4`
+- `qwen-turbo`
+- `qwen/qwen3.8-27b-swiss`
+- `qwen2-5-vl-72b-instruct`
+- `qwen2.5-32b-instruct-abliterated`
+- `qwen2.5-coder-32b-instruct`
+- `qwen3-14b`
+- `qwen3-235b-a22b-instruct-2507`
+- `qwen3-235b-a22b-thinking-2507`
+- `qwen3-30b-a3b`
+- `qwen3-30b-a3b-instruct-2507`
+- `qwen3-32b`
+- `qwen3-5-4b`
+- `qwen3-5-omni-flash`
+- `qwen3-5-omni-plus`
+- `qwen3-8b`
+- `qwen3-coder-30b-a3b-instruct`
+- `qwen3-coder-480b-a35b-instruct`
+- `qwen3-coder-next`
+- `qwen3-embedding-4b`
+- `qwen3-embedding-8b`
+- `qwen3-next-80b-a3b-instruct`
+- `qwen3-vl-235b-a22b-instruct`
+- `qwen3-vl-30b-a3b-instruct`
+- `qwen3-vl-8b-instruct`
+- `qwen3-vl-plus`
+- `qwen3.5-122b-a10b`
+- `qwen3.5-122b-a10b:thinking`
+- `qwen3.5-27b`
+- `qwen3.5-27b-claude-4.6-opus-reasoning-distilled-derestricted`
+- `qwen3.5-27b-claude-4.6-opus-reasoning-distilled-derestricted-lite`
+- `qwen3.5-27b:thinking`
+- `qwen3.5-35b-a3b`
+- `qwen3.5-35b-a3b:thinking`
+- `qwen3.5-397b-a17b`
+- `qwen3.5-397b-a17b:thinking`
+- `qwen3.5-9b`
+- `qwen3.5-flash`
+- `qwen3.5-flash:thinking`
+- `qwen3.5-plus`
+- `qwen3.5-plus:thinking`
+- `qwen3.6-27b`
+- `qwen3.6-27b:thinking`
+- `qwen3.6-35b-a3b`
+- `qwen3.6-35b-a3b:thinking`
+- `qwen3.6-flash`
+- `qwen3.6-max-preview`
+- `qwen3.6-plus`
+- `qwen3.7-flash`
+- `qwen3.7-flash:thinking`
+- `qwen3.7-max`
+- `qwen3.7-max:thinking`
+- `qwen3.7-plus`
+- `qwen3.7-plus:thinking`
+- `qwen3.7-text-embedding`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-27b`
+- `qwen3.8-27b-antislop`
+- `qwen3.8-27b-cybersecurity`
+- `qwen3.8-27b-darkidol`
+- `qwen3.8-27b-fable`
+- `qwen3.8-27b-fimi`
+- `qwen3.8-27b-kimiko`
+- `qwen3.8-27b-kiwen`
+- `qwen3.8-27b-novelist`
+- `qwen3.8-27b-queen`
+- `qwen3.8-27b-swift`
+- `qwen3.8-27b-synthia`
+- `qwen3.8-27b-uncensored`
+- `qwen3.8-27b-uncensored-fast`
+- `qwen3.8-27b-uncensored:thinking`
+- `qwen3.8-27b:thinking`
+- `qwen3.8-flash`
+- `qwen3.8-flash-next`
+- `qwen3.8-max`
+- `qwen3.8-max-0902`
+- `qwen3.8-max-prime`
+- `qwen3.8-max:thinking`
+- `qwen3.8-omni-flash`
+- `qwen4-35b-a3b`
+- `qwen4-35b-a3b-abliterated`
+- `qwen4-max`
+- `qwen4-max:thinking`
+- `qwerky-72b`
+- `ray-2`
+- `ray-flash-2`
+- `recraft-v3`
+- `recraft-v4`
+- `recraft-v4-pro`
+- `recraft-v4-style`
+- `recraft-v4-style-pro`
+- `recraft-v4.1`
+- `recraft-v4.1-flash`
+- `recraft-v4.1-flash-v2`
+- `recraft-v4.1-pro`
+- `recraft-v4.1-pro-text-to-image-utility`
+- `recraft-v4.1-text-to-image-utility`
+- `reka-edge-2603`
+- `rev-animated`
+- `ripple-65b-preview`
+- `sarvam-105b`
+- `schematron-v2-small`
+- `schematron-v2-turbo`
+- `scribe-v3`
+- `sd3_base_medium.safetensors`
+- `seed-2.0-code`
+- `seed-2.0-lite`
+- `seed-2.0-mini`
+- `seed-2.0-pro`
+- `seed-2.1-turbo`
+- `seed-asr-2-0`
+- `seed-tts-2-0`
+- `seed-tts-3-0`
+- `seedance-2-0-fast`
+- `seedance-2-0-mini`
+- `seedance-2-0-pro`
+- `seedance-2-5`
+- `seedance-2-5-flash`
+- `seedream-3.0`
+- `seedream-4-0`
+- `seedream-4.5`
+- `seedream-5-0-flash`
+- `seedream-5-0-pro`
+- `seedream-5.0-lite-preview`
+- `seedream-v5.0-lite`
+- `seedream-v5.0-lite-sequential`
+- `shisa-v2-llama3.3-70b`
+- `shisa-v2.1-llama3.3-70b`
+- `skylark-embedding-vision`
+- `solar-mini-4-5:thinking`
+- `solar-mini-4.5`
+- `solar-pro-4-contributor`
+- `solar-pro-4-contributor:thinking`
+- `solar-pro4`
+- `solar-pro4:thinking`
+- `soulx-podcast`
+- `speech-to-text`
+- `stable-diffusion-3.5-large`
+- `stable-diffusion-v35-large-turbo`
+- `step-3.7-flash:thinking`
+- `step-5`
+- `step-5-preview`
+- `stoiqo-new-reality`
+- `svi-2-0-pro`
+- `synth-2.5-flash`
+- `synth-2.5-pro`
+- `ternary-bonsai-2-27b`
+- `ternary-bonsai-2-9b`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+- `text-embedding-ada-002`
+- `text-embedding-v3`
+- `text-embedding-v4`
+- `text-multilingual-embedding-002`
+- `tongyi-embedding-vision-flash`
+- `tongyi-embedding-vision-plus`
+- `ui-tars-1.5-7b`
+- `veiled-calla-12b`
+- `venice-uncensored`
+- `voyage-code-2`
+- `voyage-large-2`
+- `voyage-large-2-instruct`
+- `wan-2-1`
+- `wan-2-5`
+- `wan-2-6`
+- `wan-3-0`
+- `wan2-1-image`
+- `wan2-2-image`
+- `wan2-5-image`
+- `wan2.7-image`
+- `wayfarer-large-70b-llama-3.3`
+- `whisper-1`
+- `whisper-large-v3`
+- `whisper-large-v3-turbo`
+- `wizardlm-2-8x22b`
+- `wizper`
+- `z-image-base`
+- `z-image-turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>literouter</strong> — 1880 models, 14 added, 11 removed, 1064 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1880
+- Models added: 14
+- Models removed: 11
+- Total field changes: 1064
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 209 |
+| `pricing.input` | 0 | 0 | 310 |
+| `pricing.output` | 0 | 0 | 282 |
+| `pricing.cache_read` | 8 | 0 | 202 |
+| `pricing.cache_write` | 0 | 0 | 2 |
+| `limit.output` | 0 | 0 | 51 |
+
+</details>
+
+<details>
+<summary>Added models (14)</summary>
+
+- `claude-haiku-4.5-stable:payg`
+- `claude-haiku-4.5-thinking-stable:payg`
+- `deepseek-v4-pro-0813:free`
+- `deepseek-v4-pro-cheap:free`
+- `gemini-3.8-flash-thinking-vertex:metered`
+- `gemini-3.8-flash-thinking-vertex:metered:full-context`
+- `gemini-3.8-flash-thinking-vertex:payg`
+- `gemini-4-carbon-thinking-vertex:metered`
+- `gemini-4-carbon-thinking-vertex:metered:full-context`
+- `gemini-4-carbon-vertex:metered`
+- `gemini-4-carbon-vertex:metered:full-context`
+- `glm-5.1-cheap:free`
+- `kimi-k3-cheap:free`
+- `qwen3.8-flash:free`
+
+</details>
+
+<details>
+<summary>Removed models (11)</summary>
+
+- `glm-5.3-cheap`
+- `glm-5.3-cheap:128k-context`
+- `glm-5.3-cheap:256k-context`
+- `glm-5.3-cheap:32k-context`
+- `glm-5.3-cheap:64k-context`
+- `glm-5.3-cheap:full-context`
+- `glm-5.3-cheap:metered`
+- `glm-5.3-cheap:metered:full-context`
+- `glm-5.3-cheap:payg`
+- `kimi-k2.7-code-cheap:free`
+- `minimax-m4:free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>llmgateway</strong> — 349 models, 0 added, 0 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 349
+- Models added: 0
+- Models removed: 0
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 1 |
+| `features.temperature` | 0 | 0 | 1 |
+| `features.tool_call` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>llmtr</strong> — 443 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 443
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>logits</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `deepseek/deepseek-v4.1-flash`
+- `logits/deepseek-v4.1-flash-abliterated`
+- `logits/kimi-k3.1-pro-abliterated`
+- `moonshotai/kimi-k3.1-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>longcat</strong> — 1 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `LongCat-2.5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>lowrouter</strong> — 1251 models, 0 added, 0 removed, 1939 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1251
+- Models added: 0
+- Models removed: 0
+- Total field changes: 1939
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.tool_call` | 0 | 33 | 0 |
+| `pricing.input` | 0 | 0 | 577 |
+| `pricing.output` | 0 | 0 | 481 |
+| `pricing.cache_read` | 0 | 0 | 477 |
+| `pricing.cache_write` | 0 | 0 | 371 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>lucidquery</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `lucidnova-rf1-100b`
+- `lucidquery-agi-01-frontier`
+- `lucidquery-agi-01-swift`
+- `lucidquery-nexus-coder`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>mallard</strong> — 1 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `thinkingmachines/inkling-2-mini`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>meganova</strong> — 159 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 159
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>melious</strong> — 35 models, 35 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 35
+- Models added: 35
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (35)</summary>
+
+- `apertus-70b`
+- `bge-m3`
+- `bge-multilingual-gemma2`
+- `clef`
+- `clef-flash`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `faster-whisper-large-v3`
+- `flux-2-dev`
+- `flux-2-klein-4b`
+- `flux-2-klein-9b`
+- `gemma-4-31b`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `kimi-k2.6`
+- `kimi-k2.7-code`
+- `llama-3.3-70b-instruct`
+- `mistral-small-3.2-24b-instruct`
+- `mistral-small-4-119b-instruct`
+- `multilingual-e5-large`
+- `multilingual-e5-large-instruct`
+- `qwen3-coder-next`
+- `qwen3-embedding-8b`
+- `qwen3-reranker-4b`
+- `qwen3.5-122b-a10b`
+- `qwen3.5-397b-a17b`
+- `qwen3.5-9b`
+- `qwen3.6-27b`
+- `qwen3.8-27b`
+- `qwen3.8-max`
+- `unlimited-ocr-2`
+- `whisper-large-v3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>meragpt</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `decider-1`
+- `extractor-1`
+- `fanout-1`
+- `restyler-1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>meta</strong> — 11 models, 1 added, 0 removed, 46 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 11
+- Models added: 1
+- Models removed: 0
+- Total field changes: 46
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 2 | 0 |
+| `features.attachment` | 0 | 5 | 0 |
+| `features.reasoning` | 0 | 4 | 0 |
+| `features.structured_output` | 0 | 7 | 0 |
+| `features.tool_call` | 0 | 7 | 0 |
+| `pricing.input` | 0 | 1 | 0 |
+| `pricing.output` | 0 | 1 | 0 |
+| `pricing.cache_read` | 0 | 1 | 0 |
+| `limit.context` | 0 | 7 | 0 |
+| `limit.output` | 0 | 1 | 0 |
+| `modalities.input` | 0 | 5 | 0 |
+| `modalities.output` | 0 | 5 | 0 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `muse-ember-1.1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>mistral</strong> — 50 models, 0 added, 0 removed, 195 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 50
+- Models added: 0
+- Models removed: 0
+- Total field changes: 195
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 47 |
+| `release_date` | 0 | 50 | 0 |
+| `open_weights` | 0 | 23 | 0 |
+| `features.structured_output` | 0 | 22 | 0 |
+| `pricing.input` | 0 | 29 | 0 |
+| `pricing.output` | 0 | 24 | 0 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>mixlayer</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>mnn</strong> — 82 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 82
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>moark</strong> — 185 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 185
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>modal</strong> — 16 models, 16 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 16
+- Models added: 16
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (16)</summary>
+
+- `Qwen/Qwen3.8-2.4T-A95B`
+- `Qwen/Qwen3.8-Max-VL-Thinking`
+- `Qwen/Qwen4-35B-A3B`
+- `deepseek-ai/DeepSeek-V4.1-Flash`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017-EU`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast`
+- `meta-models/Muse-Spark-Open-816B-A42B`
+- `moonshotai/Kimi-K3`
+- `moonshotai/Kimi-K3.1-Pro`
+- `nvidia/GLM-5.3-Flash-NVFP4`
+- `thinkingmachines/Inkling-NVFP4`
+- `thinkingmachines/inkling-2-small`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.3-Flash`
+- `zai-org/GLM-5.4`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>modelis</strong> — 109 models, 0 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 109
+- Models added: 0
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.output` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>modelscope</strong> — 40 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 40
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>moneo</strong> — 14 models, 14 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 14
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (14)</summary>
+
+- `MiniMax-M2.7:web`
+- `deepseek-v4-flash:web`
+- `gemma-4-31b:web`
+- `glm-5.2:web`
+- `gpt-5-4-mini`
+- `gpt-5-6-luna`
+- `gpt-oss-120b`
+- `kimi-k2.7-code:web`
+- `nvidia-nemotron-3-nano-30b`
+- `qwen3-235b:web`
+- `qwen3-coder-480b-a35b-instruct`
+- `seed-2-0-code`
+- `venice-uncensored`
+- `z-ai-glm-5-3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>morse</strong> — 87 models, 0 added, 2 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 87
+- Models added: 0
+- Models removed: 2
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `moonshotai/kimi-k2`
+- `moonshotai/kimi-k2-0905`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>munito</strong> — 15 models, 15 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 15
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (15)</summary>
+
+- `aleph-alpha/kolibri-1`
+- `allenai/molmo3-4b`
+- `deepseek-ai/deepseek-v4-flash`
+- `deepseek-ai/deepseek-v4.1-flash-1017`
+- `google/embeddinggemma-2`
+- `google/gemma-4-12b`
+- `lightonai/lightonocr-3-4b`
+- `microsoft/harrier-oss-v1-0.6b`
+- `munito/ocr-auto`
+- `munito/ocr-fast`
+- `perplexity-ai/pplx-decider-v1.3`
+- `qwen/qwen3.8-27b`
+- `thinkingmachines/inkling-2-mini`
+- `xiaofengalg/mechvl-4b-rl`
+- `zai-org/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>munito-eu</strong> — 15 models, 15 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 15
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (15)</summary>
+
+- `aleph-alpha/kolibri-1`
+- `allenai/molmo3-4b`
+- `deepseek-ai/deepseek-v4-flash`
+- `deepseek-ai/deepseek-v4.1-flash-1017`
+- `google/embeddinggemma-2`
+- `google/gemma-4-12b`
+- `lightonai/lightonocr-3-4b`
+- `microsoft/harrier-oss-v1-0.6b`
+- `munito/ocr-auto`
+- `munito/ocr-fast`
+- `perplexity-ai/pplx-decider-v1.3`
+- `qwen/qwen3.8-27b`
+- `thinkingmachines/inkling-2-mini`
+- `xiaofengalg/mechvl-4b-rl`
+- `zai-org/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>naga</strong> — 778 models, 0 added, 0 removed, 30 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 778
+- Models added: 0
+- Models removed: 0
+- Total field changes: 30
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 10 |
+| `pricing.output` | 0 | 0 | 10 |
+| `pricing.cache_read` | 0 | 0 | 10 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nano-gpt</strong> — 625 models, 0 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 625
+- Models added: 0
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `modalities.input` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nararouter</strong> — 50 models, 1 added, 0 removed, 134 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 50
+- Models added: 1
+- Models removed: 0
+- Total field changes: 134
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 46 |
+| `pricing.output` | 0 | 0 | 44 |
+| `pricing.cache_read` | 0 | 0 | 44 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `muse-ember-1.1-free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nearai</strong> — 64 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 64
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>nebius</strong> — 25 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 25
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>neon</strong> — 70 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 70
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>neuralwatt</strong> — 26 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 26
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>nodecode</strong> — 3 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `nodecode-cyber-v1`
+- `nodecode-decide-v1`
+- `nodecode-image-v1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nokeep</strong> — 9 models, 9 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 9
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (9)</summary>
+
+- `chroma`
+- `deepseek-v4.1-flash-1017-uncensored`
+- `deepseek-v4.1-flash-uncensored`
+- `glm-5.3-flash-uncensored`
+- `krea-2-turbo`
+- `minimax-h3-max`
+- `minimax-h3-max-turbo`
+- `wai-illustrious`
+- `z-image-turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nous-portal</strong> — 414 models, 0 added, 0 removed, 29 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 414
+- Models added: 0
+- Models removed: 0
+- Total field changes: 29
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 9 |
+| `pricing.output` | 0 | 0 | 6 |
+| `pricing.cache_read` | 0 | 0 | 12 |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>novita</strong> — 46 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 46
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>nvidia</strong> — 32 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 32
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>oathbreaker</strong> — 6 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>obscurify-ai</strong> — 461 models, 0 added, 1 removed, 21 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 461
+- Models added: 0
+- Models removed: 1
+- Total field changes: 21
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 6 |
+| `pricing.output` | 0 | 0 | 5 |
+| `pricing.cache_read` | 1 | 0 | 7 |
+| `pricing.cache_write` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `z-ai/glm-5.1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ollama-cloud</strong> — 27 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 27
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>openai</strong> — 100 models, 0 added, 0 removed, 310 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 100
+- Models added: 0
+- Models removed: 0
+- Total field changes: 310
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `knowledge_cutoff` | 0 | 25 | 0 |
+| `features.attachment` | 0 | 30 | 0 |
+| `features.reasoning` | 0 | 14 | 0 |
+| `features.structured_output` | 0 | 26 | 0 |
+| `features.tool_call` | 0 | 26 | 0 |
+| `pricing.input` | 0 | 27 | 0 |
+| `pricing.output` | 0 | 23 | 0 |
+| `pricing.cache_read` | 0 | 19 | 0 |
+| `pricing.input_audio` | 0 | 4 | 0 |
+| `pricing.output_audio` | 0 | 6 | 0 |
+| `limit.context` | 0 | 25 | 0 |
+| `limit.output` | 0 | 25 | 0 |
+| `modalities.input` | 0 | 30 | 0 |
+| `modalities.output` | 0 | 30 | 0 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>opencode-zen</strong> — 115 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 115
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `seedance-2.5`
+- `seedance-2.5-flash`
+- `veo-3.1`
+- `veo-3.1-fast`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>openrouter</strong> — 476 models, 0 added, 0 removed, 41 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 476
+- Models added: 0
+- Models removed: 0
+- Total field changes: 41
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 12 |
+| `pricing.output` | 0 | 0 | 9 |
+| `pricing.cache_read` | 0 | 0 | 15 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 4 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>opper</strong> — 1658 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1658
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>orcarouter</strong> — 217 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 217
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>ovhcloud</strong> — 33 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 33
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>perplexity</strong> — 30 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 30
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>phala</strong> — 36 models, 36 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 36
+- Models added: 36
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (36)</summary>
+
+- `ath-maas/ovisocr3`
+- `black-forest-labs/flux.2-klein-4b`
+- `deepseek/deepseek-v3.2`
+- `deepseek/deepseek-v4-flash-0731`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `google/gemma-4-31b-it`
+- `jaredpalmer/kev-4b`
+- `meta-llama/llama-3.3-70b-instruct`
+- `mistralai/voxtral-small-24b-2507`
+- `moonshotai/kimi-k2.6`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3.1-pro`
+- `openai/gpt-oss-120b`
+- `openai/whisper-large-v3`
+- `paddlepaddle/paddleocr-vl-1.6`
+- `phala/deepseek-v4.1-flash-1017-uncensored`
+- `phala/gemma-4-26b-a4b-uncensored`
+- `phala/glm-5.3-uncensored`
+- `phala/qwen3.8-27b-uncensored`
+- `phala/qwen4-35b-a3b-uncensored`
+- `qwen/qwen-2.5-7b-instruct`
+- `qwen/qwen3-asr-0.6b`
+- `qwen/qwen3-asr-1.7b`
+- `qwen/qwen3-vl-30b-a3b-instruct`
+- `qwen/qwen3.5-27b`
+- `qwen/qwen3.5-397b-a17b`
+- `qwen/qwen3.6-27b`
+- `qwen/qwen3.6-35b-a3b`
+- `qwen/qwen3.8-27b`
+- `qwen/qwen4-35b-a3b`
+- `xiaomi/xiaomi-ocr-0`
+- `z-ai/glm-5.1`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+- `z-ai/glm-ocr`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>phase</strong> — 369 models, 369 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 369
+- Models added: 369
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (369)</summary>
+
+- `acestep-v15-xl-sft`
+- `all-minilm-l12-v2`
+- `all-minilm-l6-v2`
+- `all-mpnet-base-v2`
+- `arize-ai-qwen-2-1.5b-instruct`
+- `beam`
+- `beam-1.0-501b-a23b`
+- `bge-base-en-v1.5`
+- `bge-en-icl`
+- `bge-large-en-v1.5`
+- `bge-m3`
+- `bge-m3-multi`
+- `bge-m3-multi-8k`
+- `blur-background`
+- `bria-3.2`
+- `bria-3.2-vector`
+- `chatterbox-multilingual`
+- `chatterbox-turbo`
+- `claude-fable-5`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `codestral-2508`
+- `codestral-embed-2505`
+- `command-a-plus`
+- `command-a-plus-05-2026-bf16`
+- `creative`
+- `crystal`
+- `cydonia-24b-v4.1`
+- `daisyrose-27b`
+- `deepseek-chat`
+- `deepseek-chat-v3.1`
+- `deepseek-r1`
+- `deepseek-tng-r1t2-chimera`
+- `deepseek-v3`
+- `deepseek-v3-0324`
+- `deepseek-v3.1`
+- `deepseek-v3.2`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-1017-fast`
+- `devstral-2-123b-instruct-2512`
+- `dolphin-mistral-24b-venice-edition`
+- `e5-base-v2`
+- `e5-large-v2`
+- `embed-english-v3.0`
+- `embed-multilingual-v3.0`
+- `ember-1`
+- `enhance`
+- `erase`
+- `erase-foreground`
+- `ergo-1.0`
+- `expand`
+- `fastwan2.2-ti2v-5b-fullattn-diffusers`
+- `fibo-2.0`
+- `fibo-edit`
+- `fibo-edit-1.5`
+- `flash-image-2.5`
+- `flash-image-3.1-lite`
+- `flux`
+- `flux-1-dev`
+- `flux-1-schnell`
+- `flux-1.1-pro`
+- `flux-2-dev`
+- `flux-2-klein-4b`
+- `flux-2-klein-9b`
+- `flux-3`
+- `flux.1-kontext-max`
+- `flux.1-kontext-pro`
+- `flux.2-flex`
+- `flux.2-max`
+- `flux.2-pro`
+- `gemini-2.5-flash`
+- `gemini-2.5-pro`
+- `gemini-3-pro-image`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-pro`
+- `gemini-3.5-flash`
+- `gemini-3.7-flash`
+- `gemma-2-27b-it`
+- `gemma-3-12b-it`
+- `gemma-3-27b-it`
+- `gemma-3-4b-it`
+- `gemma-4-26b-a4b-it`
+- `gemma-4-31b-it`
+- `gemma-4-31b-it-turbo`
+- `gemma-4-31b-it-ultra`
+- `gen-fill`
+- `glimpse`
+- `glimpse-1.0`
+- `glm-4.6`
+- `glm-4.7`
+- `glm-4.7-flash`
+- `glm-5`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-5.4`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-1.5`
+- `gpt-image-2`
+- `gpt-oss-120b`
+- `gpt-oss-120b-ultra`
+- `gpt-oss-20b`
+- `granite-4.2-8b`
+- `grok-4.20`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `gte-base`
+- `gte-large`
+- `hailuo-02`
+- `happyhorse-1.0-i2v`
+- `happyhorse-1.0-r2v`
+- `happyhorse-1.0-t2v`
+- `happyhorse-1.1-i2v`
+- `happyhorse-1.1-r2v`
+- `happyhorse-1.1-t2v`
+- `hermes-4-405b`
+- `hy-image-v3.5-preview`
+- `hy4`
+- `hy4-flash`
+- `hy4-preview`
+- `ideogram-3.0`
+- `ideogram-4.0`
+- `inkling`
+- `inkling-2-mini`
+- `inkling-2-small`
+- `inkling-small`
+- `juggernaut-lightning-flux`
+- `juggernaut-pro-flux`
+- `kimi-k2.5`
+- `kimi-k2.6`
+- `kimi-k2.7-code`
+- `kimi-k3.1-pro`
+- `kokoro-82m`
+- `krea-2-large`
+- `krea-2-medium`
+- `krea-2-medium-turbo`
+- `l3-8b-lunaris-v1`
+- `l3-lunaris-8b`
+- `lfm-2.5-24b-a2b`
+- `lfm-3-1.7b`
+- `ling-3.0-flash`
+- `ling-3.0-flash-vl`
+- `ling-3.1-flash`
+- `ling-3.2-air`
+- `ling-3.2-flash`
+- `llama-3.1-70b-instruct`
+- `llama-3.2-3b-instruct`
+- `llama-3.3-70b`
+- `llama-3.3-70b-instruct`
+- `llama-4-maverick`
+- `llama-4-maverick-17b-128e-instruct`
+- `llama-4-scout-17b-16e-instruct`
+- `llama-nemotron-rerank-vl-1b-v2`
+- `ltx-2.3-fast`
+- `ltx-2.3-pro`
+- `ltx-2.5-fast`
+- `ltx-2.5-pro`
+- `magistral-small-2509`
+- `mai-image-2.6`
+- `mai-image-2.6-flash`
+- `meta-llama-3.1-8b-instruct-turbo`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-flash-mopd`
+- `mimo-v2.6-flash-rl`
+- `mimo-v2.6-pro`
+- `mimo-v2.6-pro-rl`
+- `minimax-h3`
+- `minimax-m2`
+- `minimax-m2.1`
+- `minimax-m2.5`
+- `minimax-m2.7`
+- `minimax-m3`
+- `minimax-m3.1-flash`
+- `minimax-m4`
+- `ministral-14b-2512`
+- `ministral-3b-2512`
+- `ministral-8b-2512`
+- `mistral-embed-2312`
+- `mistral-large-2512`
+- `mistral-large-4-0`
+- `mistral-large-4-1t-a52b`
+- `mistral-medium-3-5`
+- `mistral-nemo`
+- `mistral-nemo-instruct-2407`
+- `mistral-small-24b-instruct-2501`
+- `mistral-small-2603`
+- `mistral-small-3.1-24b-instruct`
+- `mistral-small-3.2-24b-instruct-2506`
+- `morph-v3-fast`
+- `morph-v3-large`
+- `multi-qa-mpnet-base-dot-v1`
+- `multilingual-e5-large`
+- `multilingual-e5-large-instruct`
+- `muse-ember`
+- `muse-glimmer-30b`
+- `muse-spark-1.3`
+- `muse-spark-open`
+- `muse-spark-open-816b-a42b`
+- `muse-wonder`
+- `mythomax-l2-13b`
+- `nano-banana-2`
+- `nano-banana-2-lite`
+- `nano-banana-pro`
+- `nemotron-3-embed-1b-nvfp4`
+- `nemotron-3-embed-8b`
+- `nemotron-3-nano-30b-a3b`
+- `nemotron-3-super-120b-a12b`
+- `nemotron-3-ultra-550b-a55b`
+- `nemotron-3.5-asr-streaming-multilingual-0.6b`
+- `nemotron-3.5-lightning`
+- `nemotron-3.5-rerank-8b-bf16`
+- `nemotron-3.5-super-vl`
+- `nova-2-lite-v1`
+- `nova-lite-v1`
+- `nova-micro-v1`
+- `nova-pro-v1`
+- `nvidia-nemotron-3-nano-30b-a3b`
+- `nvidia-nemotron-3.5-lightning-30b-a3b-bf16`
+- `nvidia-nemotron-3.5-super-vl-120b-a12b-bf16`
+- `nvidia-nemotron-3.5-transcribe-30b-a4b`
+- `nvidia-nemotron-nano-12b-v2-vl-bf16`
+- `nvidia-nemotron-nano-9b-v2`
+- `p-image`
+- `p-image-edit`
+- `p-video`
+- `palmyra-x5`
+- `parakeet-tdt-0.6b-v3`
+- `paraphrase-minilm-l6-v2`
+- `particle-1`
+- `perceptron-mk1`
+- `perceptron-mk1.5`
+- `phi-4`
+- `pixtral-large-2502`
+- `pixverse-6-t2v`
+- `pixverse-t2v`
+- `pixverse-t2v-hd`
+- `pixverse-v5`
+- `pixverse-v5.6`
+- `pixverse-v6`
+- `pplx-embed-v1-0.6b`
+- `pplx-embed-v1-4b`
+- `qwen-2.5-72b-instruct`
+- `qwen-2.5-coder-32b-instruct`
+- `qwen-image`
+- `qwen-image-2.0`
+- `qwen-image-2.0-pro`
+- `qwen2.5-vl-72b-instruct`
+- `qwen3-14b`
+- `qwen3-235b`
+- `qwen3-235b-a22b-2507`
+- `qwen3-30b-a3b`
+- `qwen3-30b-a3b-instruct-2507`
+- `qwen3-32b`
+- `qwen3-asr-0.6b`
+- `qwen3-asr-1.7b`
+- `qwen3-coder`
+- `qwen3-coder-30b-a3b-instruct`
+- `qwen3-coder-480b`
+- `qwen3-coder-480b-a35b-instruct`
+- `qwen3-coder-next`
+- `qwen3-embedding-0.6b`
+- `qwen3-embedding-4b`
+- `qwen3-embedding-8b`
+- `qwen3-next-80b-a3b-instruct`
+- `qwen3-reranker-0.6b`
+- `qwen3-reranker-4b`
+- `qwen3-reranker-8b`
+- `qwen3-tts`
+- `qwen3-vl-235b-a22b-instruct`
+- `qwen3-vl-30b-a3b-instruct`
+- `qwen3-vl-8b-instruct`
+- `qwen3.5-27b`
+- `qwen3.5-35b-a3b`
+- `qwen3.5-397b-a17b`
+- `qwen3.5-9b`
+- `qwen3.6-35b-a3b`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-27b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen4-35b-a3b`
+- `realtime-tts-2`
+- `reka-edge`
+- `reka-edge-2603`
+- `reka-flash-3`
+- `relace-search`
+- `remove-background`
+- `remove-background-guided`
+- `ripple-65b-preview`
+- `seed-2.0-code`
+- `seed-2.0-mini`
+- `seed-2.0-pro`
+- `seedance-1.0-lite`
+- `seedance-1.0-pro`
+- `seedance-2.0`
+- `seedance-2.5`
+- `seedream-3.0`
+- `seedream-4`
+- `seedream-4.0`
+- `seedream-4.5`
+- `seedream-5.0-lite`
+- `seedream-5.0-pro`
+- `skyfall-36b-v2`
+- `solar-pro4`
+- `sonic-2`
+- `sonic-3`
+- `stable-diffusion-xl-base-1.0`
+- `stable-image-control-sketch`
+- `stable-image-control-structure`
+- `stable-image-erase-object`
+- `stable-image-inpaint`
+- `stable-image-remove-background`
+- `stable-image-search-recolor`
+- `stable-image-search-replace`
+- `stable-image-style-guide`
+- `stable-outpaint`
+- `step-5`
+- `text2vec-base-chinese`
+- `titan-embed-text-v1`
+- `titan-embed-text-v2`
+- `unslopnemo-12b`
+- `veo-3.1`
+- `veo-3.1-fast`
+- `veo-3.1-lite`
+- `video-foreground-mask`
+- `video-increase-resolution`
+- `video-remove-background`
+- `vidu-q1`
+- `vidu-q3`
+- `vidu-q3-turbo`
+- `voxtral-mini-3b-2507`
+- `voxtral-small-24b-2507`
+- `wan2.2-t2v-a14b`
+- `wan2.6-image`
+- `wan2.7-i2v`
+- `wan2.7-image-edit`
+- `wan2.7-r2v`
+- `wan2.7-t2v`
+- `wan3.0-video`
+- `whisper-large-v3`
+- `whisper-large-v3-turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>poe</strong> — 290 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 290
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `nano-banana-3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>powerspring</strong> — 7 models, 7 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 7
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (7)</summary>
+
+- `deepseek-v4.1-flash`
+- `gemma-4-26b-a4b`
+- `gemma-4-31b`
+- `glm-5.3-flash`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `qwen3.8-27b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>prime</strong> — 126 models, 0 added, 14 removed, 2 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 126
+- Models added: 0
+- Models removed: 14
+- Total field changes: 2
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Removed models (14)</summary>
+
+- `Qwen/Qwen3-235B-A22B-Instruct-2507`
+- `anthropic/claude-opus-4.1`
+- `deepseek/deepseek-v3.2`
+- `google/gemini-2.5-flash`
+- `google/gemini-2.5-pro`
+- `meta-llama/Llama-3.2-1B-Instruct`
+- `meta-llama/Llama-3.2-3B-Instruct`
+- `meta-llama/llama-4-maverick`
+- `mistralai/mistral-nemo`
+- `mistralai/mixtral-8x22b-instruct`
+- `qwen/qwen3-235b-a22b-2507`
+- `qwen/qwen3-coder`
+- `xiaomi/mimo-v2.5-pro`
+- `z-ai/glm-5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>proxystacks</strong> — 22 models, 22 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 22
+- Models added: 22
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (22)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-haiku-5-5`
+- `claude-opus-5-5`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-v4.1-flash`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `gpt-5.4`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `minimax-m4`
+- `qwen4-max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>qiniu</strong> — 92 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 92
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>quiver</strong> — 2 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>rayline</strong> — 2 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `arc-sage-1.0`
+- `arc-swift-1.0`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>regolo-ai</strong> — 18 models, 18 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 18
+- Models added: 18
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (18)</summary>
+
+- `Qwen-Image`
+- `Qwen3-Embedding-8B`
+- `Qwen3-Reranker-4B`
+- `apertus-70b`
+- `brick-v1-beta`
+- `clef-flash`
+- `deepseek-ocr-2`
+- `deepseek-v4.1-flash`
+- `faster-whisper-large-v3`
+- `gemma4-31b`
+- `glm5.2`
+- `glm5.3`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `mistral-small-4-119b`
+- `qwen3.5-122b`
+- `qwen3.5-9b`
+- `qwen3.8-27b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>requesty</strong> — 800 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 800
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>routing-run</strong> — 29 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 29
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>ruapi</strong> — 77 models, 77 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 77
+- Models added: 77
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (77)</summary>
+
+- `GLM-5.2`
+- `MiniMax-M3.1-Flash`
+- `MiniMax/MiniMax-M3`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-opus-4-5-20251101`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-flash`
+- `deepseek-v4-flash`
+- `deepseek-v4-pro`
+- `deepseek-v4.1-flash`
+- `doubao-seedance-2.0`
+- `doubao-seedance-2.0-fast`
+- `doubao-seedance-2.0-mini`
+- `doubao-seedance-2.5`
+- `doubao-seedream-5.5`
+- `gemini-2.5-flash-image`
+- `gemini-2.5-flash-lite`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-image`
+- `gemini-3-pro-image-preview`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-image-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-image`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-hydrogen`
+- `gemini-nano-banana-2.1`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-2`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `grok-4.7`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-highspeed`
+- `kimi/kimi-k3`
+- `nano-banana-pro`
+- `qwen3.7-max`
+- `qwen3.7-plus`
+- `qwen3.8-27b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen4-max`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>runcrate</strong> — 113 models, 113 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 113
+- Models added: 113
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (113)</summary>
+
+- `BAAI/bge-large-en-v1.5`
+- `BAAI/bge-m3`
+- `ByteDance/Seedream-4.5`
+- `LiquidAI/lfm-2.5-24b-a2b`
+- `MiniMaxAI/MiniMax-M3`
+- `MiniMaxAI/minimax-m3-1-flash`
+- `Qwen/Qwen-Image`
+- `Qwen/Qwen3-235B-A22B-Instruct-2507`
+- `Qwen/Qwen3-Coder-480B-A35B-Instruct-Turbo`
+- `Qwen/Qwen3-Embedding-0.6B`
+- `Qwen/Qwen3-Embedding-4B`
+- `Qwen/Qwen3-Embedding-8B`
+- `Qwen/Qwen3-Next-80B-A3B-Instruct`
+- `Qwen/Qwen3-TTS`
+- `Qwen/Qwen3-VL-235B-A22B-Instruct`
+- `Qwen/Qwen3-VL-30B-A3B-Instruct`
+- `Qwen/Qwen3.5-27B`
+- `Qwen/Qwen3.5-35B-A3B`
+- `Qwen/Qwen3.5-397B-A17B`
+- `Qwen/Qwen3.5-9B`
+- `Qwen/Qwen3.6-27B`
+- `Qwen/Qwen3.6-35B-A3B`
+- `Qwen/Qwen3.8-27B`
+- `Qwen/Qwen3.8-Flash`
+- `ResembleAI/chatterbox-multilingual`
+- `XiaomiMiMo/MiMo-V2.6-Flash`
+- `XiaomiMiMo/MiMo-V2.6-Pro`
+- `alibaba/happyhorse-1.0`
+- `black-forest-labs/FLUX-2-klein-4b`
+- `black-forest-labs/FLUX.1-dev`
+- `black-forest-labs/FLUX.1-kontext-dev`
+- `black-forest-labs/FLUX.1-kontext-max`
+- `black-forest-labs/FLUX.1-kontext-pro`
+- `black-forest-labs/FLUX.1-krea-dev`
+- `black-forest-labs/FLUX.1-schnell`
+- `black-forest-labs/FLUX.1.1-pro`
+- `black-forest-labs/FLUX.2-dev`
+- `black-forest-labs/FLUX.2-flex`
+- `black-forest-labs/FLUX.2-max`
+- `black-forest-labs/FLUX.2-pro`
+- `bytedance/seedance-2.0-fast`
+- `cohere/command-a-plus`
+- `deepseek-ai/DeepSeek-R1-0528`
+- `deepseek-ai/DeepSeek-V3.2`
+- `deepseek-ai/DeepSeek-V4-Flash`
+- `deepseek-ai/DeepSeek-V4-Flash-0731`
+- `deepseek-ai/DeepSeek-V4-Flash-Vision-Exp`
+- `deepseek-ai/DeepSeek-V4-Pro`
+- `deepseek-ai/DeepSeek-V4-Pro-0813`
+- `deepseek-ai/DeepSeek-V4.1-Flash`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017`
+- `google/flash-image-2.5`
+- `google/gemma-3-12b-it`
+- `google/gemma-3-27b-it`
+- `google/gemma-3-4b-it`
+- `google/gemma-4-26B-A4B-it`
+- `google/gemma-4-31B-it`
+- `google/gemma-4-31B-it-Ultra`
+- `google/gemma-4-e2b`
+- `google/veo-3.0-audio`
+- `google/veo-3.0-fast-audio`
+- `hexgrad/Kokoro-82M`
+- `ideogram/ideogram-3.0`
+- `intfloat/multilingual-e5-large-instruct`
+- `kuaishou/kling-avatar-v2`
+- `kuaishou/kling-lip-sync`
+- `kuaishou/kling-o1`
+- `kuaishou/kling-v2.5-turbo-pro`
+- `kuaishou/kling-v2.6`
+- `kuaishou/kling-v3-motion-control`
+- `kuaishou/kling-v3-omni-video`
+- `kuaishou/kling-v3-video`
+- `meta-llama/Llama-3.3-70B-Instruct-Turbo`
+- `meta-llama/Llama-4-Scout-17B-16E-Instruct`
+- `meta-llama/Llama-Guard-4-12B`
+- `meta-llama/muse-spark-open`
+- `meta-models/Muse-Glimmer-30B`
+- `minimax/hailuo-02`
+- `mistralai/Mistral-Nemo-Instruct-2407`
+- `mistralai/Mistral-Small-3.2-24B-Instruct-2506`
+- `mistralai/Voxtral-Small-24B-2507`
+- `mistralai/devstral-2-123b`
+- `mistralai/magistral-small-2509`
+- `mistralai/ministral-3-14b-instruct`
+- `mistralai/ministral-3-3b-instruct`
+- `mistralai/ministral-3-8b-instruct`
+- `mistralai/mistral-large-3`
+- `mistralai/mistral-large-4-0`
+- `mistralai/mistral-small-4`
+- `moonshotai/Kimi-K2.6`
+- `moonshotai/Kimi-K3`
+- `nvidia/NVIDIA-Nemotron-3-Super-120B-A12B`
+- `nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B`
+- `nvidia/NVIDIA-Nemotron-3.5-Lightning`
+- `nvidia/NVIDIA-Nemotron-3.5-Super-VL`
+- `nvidia/Nemotron-3.5-Embed-8B-BF16`
+- `nvidia/llama-nemotron-embed-vl-1b-v2`
+- `nvidia/nvidia-nemotron-nano-12b-v2`
+- `openai/gpt-image-2`
+- `openai/gpt-oss-120b`
+- `openai/gpt-oss-120b-Ultra`
+- `openai/gpt-oss-20b`
+- `openai/gpt-oss-safeguard-120b`
+- `openai/gpt-oss-safeguard-20b`
+- `openai/whisper-large-v3`
+- `openai/whisper-large-v3-turbo`
+- `reflection/beam-1.0-501b-a23b`
+- `stabilityai/stable-diffusion-3-5-large`
+- `thinkingmachines/Inkling-Small`
+- `zai-org/GLM-4.7`
+- `zai-org/GLM-5.2`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.3-Flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sagg</strong> — 2 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek-ai/DeepSeek-V4-Flash-0731`
+- `deepseek-v4-flash-fast`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sakana</strong> — 6 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>salad-cloud</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `qwen3.5-35b-a3b`
+- `qwen3.5-9b`
+- `qwen3.6-27b`
+- `qwen3.6-35b-a3b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sambanova</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `GLM-5.3`
+- `MiniMax-M3.1-Flash`
+- `gemma-4-31B-it`
+- `gpt-oss-120b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sandbase</strong> — 746 models, 746 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 746
+- Models added: 746
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (746)</summary>
+
+- `ace/ace-step`
+- `ace/ace-step/audio-inpaint`
+- `ace/ace-step/audio-outpaint`
+- `ace/ace-step/audio-to-audio`
+- `ace/ace-step/prompt-to-audio`
+- `alibaba/flashvsr`
+- `alibaba/happy-horse/1.1/image-to-video`
+- `alibaba/happy-horse/1.1/reference-to-video`
+- `alibaba/happy-horse/1.1/text-to-video`
+- `alibaba/happy-horse/image-to-video`
+- `alibaba/happy-horse/reference-to-video`
+- `alibaba/happy-horse/text-to-video`
+- `alibaba/happy-horse/video-edit`
+- `alibaba/happywan/image-to-video`
+- `alibaba/happywan/prime/image-to-video`
+- `alibaba/happywan/prime/reference-to-video`
+- `alibaba/happywan/prime/text-to-video`
+- `alibaba/happywan/prime/video`
+- `alibaba/happywan/prime/video-edit`
+- `alibaba/happywan/prime/video-extend`
+- `alibaba/happywan/reference-to-video`
+- `alibaba/happywan/text-to-video`
+- `alibaba/happywan/video`
+- `alibaba/happywan/video-edit`
+- `alibaba/happywan/video-extend`
+- `alibaba/qwen-3-tts/0.6b`
+- `alibaba/qwen-3-tts/1.7b`
+- `alibaba/qwen-3-tts/clone-voice/0.6b`
+- `alibaba/qwen-3-tts/clone-voice/1.7b`
+- `alibaba/qwen-3-tts/voice-design/1.7b`
+- `alibaba/qwen-audio-3-tts`
+- `alibaba/qwen-image-2`
+- `alibaba/qwen-image-3/edit`
+- `alibaba/qwen-image-3/text-to-image`
+- `alibaba/qwen-image-edit`
+- `alibaba/qwen-image-edit/2511`
+- `alibaba/qwen-image-edit/2511/multiple-angles`
+- `alibaba/qwen2.5-vl-72b-instruct`
+- `alibaba/qwen3-32b`
+- `alibaba/qwen3-vl-235b-a22b-instruct`
+- `alibaba/qwen3-vl-30b-a3b-instruct`
+- `alibaba/qwen3-vl-8b-instruct`
+- `alibaba/qwen3.5-35b-a3b`
+- `alibaba/qwen3.6-27b`
+- `alibaba/qwen3.6-plus`
+- `alibaba/qwen3.7-flash`
+- `alibaba/qwen3.7-max`
+- `alibaba/qwen3.7-plus`
+- `alibaba/qwen3.8-2.4t-a95b`
+- `alibaba/qwen3.8-27b`
+- `alibaba/qwen3.8-max`
+- `alibaba/qwen3.8-max-0902`
+- `alibaba/qwen3.8-max-prime`
+- `alibaba/qwen3.8-omni-flash`
+- `alibaba/qwen4-max`
+- `alibaba/wan/2.2/animate/move`
+- `alibaba/wan/2.2/animate/replace`
+- `alibaba/wan/2.2/speech-to-video`
+- `alibaba/wan/2.5/image-to-image`
+- `alibaba/wan/2.5/image-to-video`
+- `alibaba/wan/2.5/text-to-image`
+- `alibaba/wan/2.5/text-to-video`
+- `alibaba/wan/2.6/flash/image-to-video`
+- `alibaba/wan/2.6/flash/reference-to-video`
+- `alibaba/wan/2.6/image-to-image`
+- `alibaba/wan/2.6/image-to-video`
+- `alibaba/wan/2.6/reference-to-video`
+- `alibaba/wan/2.6/text-to-image`
+- `alibaba/wan/2.6/text-to-video`
+- `alibaba/wan/2.7/image-to-image`
+- `alibaba/wan/2.7/image-to-video`
+- `alibaba/wan/2.7/pro/image-to-image`
+- `alibaba/wan/2.7/pro/text-to-image`
+- `alibaba/wan/2.7/reference-to-video`
+- `alibaba/wan/2.7/text-to-image`
+- `alibaba/wan/2.7/text-to-video`
+- `alibaba/wan/2.7/video-edit`
+- `alibaba/wan/2.7/video-extend`
+- `alibaba/wan/3.0/image-to-video`
+- `alibaba/wan/3.0/prime/image-to-video`
+- `alibaba/wan/3.0/prime/reference-to-video`
+- `alibaba/wan/3.0/prime/text-to-video`
+- `alibaba/wan/3.0/prime/video`
+- `alibaba/wan/3.0/prime/video-edit`
+- `alibaba/wan/3.0/prime/video-extend`
+- `alibaba/wan/3.0/pro/image-to-video`
+- `alibaba/wan/3.0/pro/prime/image-to-video`
+- `alibaba/wan/3.0/pro/prime/reference-to-video`
+- `alibaba/wan/3.0/pro/prime/text-to-video`
+- `alibaba/wan/3.0/pro/prime/video`
+- `alibaba/wan/3.0/pro/prime/video-edit`
+- `alibaba/wan/3.0/pro/prime/video-extend`
+- `alibaba/wan/3.0/pro/reference-to-video`
+- `alibaba/wan/3.0/pro/text-to-video`
+- `alibaba/wan/3.0/pro/video`
+- `alibaba/wan/3.0/pro/video-edit`
+- `alibaba/wan/3.0/pro/video-extend`
+- `alibaba/wan/3.0/reference-to-video`
+- `alibaba/wan/3.0/text-to-video`
+- `alibaba/wan/3.0/video`
+- `alibaba/wan/3.0/video-edit`
+- `alibaba/wan/3.0/video-extend`
+- `alibaba/z-image/base`
+- `alibaba/z-image/turbo/edit`
+- `anthropic/claude-fable-5`
+- `anthropic/claude-fable-5.1`
+- `anthropic/claude-fable-5.2`
+- `anthropic/claude-fable-5.5`
+- `anthropic/claude-haiku-4.5`
+- `anthropic/claude-haiku-5.5`
+- `anthropic/claude-opus-4.5`
+- `anthropic/claude-opus-4.6`
+- `anthropic/claude-opus-4.7`
+- `anthropic/claude-opus-4.8`
+- `anthropic/claude-opus-5`
+- `anthropic/claude-opus-5.5`
+- `anthropic/claude-sonnet-4.5`
+- `anthropic/claude-sonnet-4.6`
+- `anthropic/claude-sonnet-5`
+- `anthropic/claude-sonnet-5.5`
+- `async/tts-pro/1.0`
+- `bfl/flux-1/schnell`
+- `bfl/flux-2/dev`
+- `bfl/flux-2/dev/edit`
+- `bfl/flux-2/flash`
+- `bfl/flux-2/flash/edit`
+- `bfl/flux-2/flex`
+- `bfl/flux-2/flex/edit`
+- `bfl/flux-2/klein/4b`
+- `bfl/flux-2/klein/4b/edit`
+- `bfl/flux-2/klein/9b`
+- `bfl/flux-2/klein/9b/edit`
+- `bfl/flux-2/kontext/dev`
+- `bfl/flux-2/max`
+- `bfl/flux-2/max/edit`
+- `bfl/flux-2/pro`
+- `bfl/flux-2/pro/edit`
+- `bfl/flux-2/turbo`
+- `bfl/flux-2/turbo/edit`
+- `bfl/flux-3.1/edit`
+- `bfl/flux-3.1/fast/edit`
+- `bfl/flux-3.1/fast/text-to-image`
+- `bfl/flux-3.1/text-to-image`
+- `bfl/flux-3/edit`
+- `bfl/flux-3/image-to-video`
+- `bfl/flux-3/text-to-image`
+- `bfl/flux-3/text-to-video`
+- `bria/video/increase-resolution`
+- `bytedance/dreamactor/2.0`
+- `bytedance/omnihuman/1.5`
+- `bytedance/omnihuman/2.0`
+- `bytedance/seed-2.1-pro`
+- `bytedance/seed-audio/1.0`
+- `bytedance/seed-audio/1.5/stem-separation`
+- `bytedance/seed-audio/1.5/text-to-audio`
+- `bytedance/seed-audio/1.5/video-dubbing`
+- `bytedance/seed-audio/1.5/video-translation`
+- `bytedance/seed-speech/tts/2.0`
+- `bytedance/seed-tts/3.0`
+- `bytedance/seedance/2.0/fast/image-to-video`
+- `bytedance/seedance/2.0/fast/reference-to-video`
+- `bytedance/seedance/2.0/fast/text-to-video`
+- `bytedance/seedance/2.0/image-to-video`
+- `bytedance/seedance/2.0/mini/image-to-video`
+- `bytedance/seedance/2.0/mini/reference-to-video`
+- `bytedance/seedance/2.0/mini/text-to-video`
+- `bytedance/seedance/2.0/reference-to-video`
+- `bytedance/seedance/2.0/text-to-video`
+- `bytedance/seedance/2.5/flash/image-to-video`
+- `bytedance/seedance/2.5/flash/reference-to-video`
+- `bytedance/seedance/2.5/flash/text-to-video`
+- `bytedance/seedance/2.5/image-to-video`
+- `bytedance/seedance/2.5/reference-to-video`
+- `bytedance/seedance/2.5/text-to-video`
+- `bytedance/seedream/4.5`
+- `bytedance/seedream/4.5/edit`
+- `bytedance/seedream/5.0/flash`
+- `bytedance/seedream/5.0/flash/edit`
+- `bytedance/seedream/5.0/lite`
+- `bytedance/seedream/5.0/lite/edit`
+- `bytedance/seedream/5.0/pro`
+- `bytedance/seedream/5.0/pro/edit`
+- `bytedance/seedream/5.5`
+- `bytedance/seedream/5.5/edit`
+- `bytedance/seedvr/upscale/image`
+- `bytedance/seedvr/upscale/video`
+- `bytedance/upscaler/video`
+- `cassetteai/music-generator`
+- `cassetteai/sound-effects-generator`
+- `clarity-ai/clarity-upscaler`
+- `clarityai/crystal-video-upscaler`
+- `cohere/transcribe`
+- `deepseek/deepseek-chat`
+- `deepseek/deepseek-v3.2`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-flash-0731`
+- `deepseek/deepseek-v4-flash-vision-exp`
+- `deepseek/deepseek-v4-pro`
+- `deepseek/deepseek-v4-pro-0813`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-economy`
+- `deepseek/deepseek-v4.1-flash:free`
+- `google/gemini-2.5-flash-lite`
+- `google/gemini-3-flash-preview`
+- `google/gemini-3-pro-image`
+- `google/gemini-3.1-flash-image`
+- `google/gemini-3.1-flash-lite`
+- `google/gemini-3.1-flash-lite-preview`
+- `google/gemini-3.1-flash-tts`
+- `google/gemini-3.1-pro-preview`
+- `google/gemini-3.1-pro-preview-customtools`
+- `google/gemini-3.5-flash`
+- `google/gemini-3.5-flash-lite`
+- `google/gemini-3.6-flash`
+- `google/gemini-3.7-flash`
+- `google/gemini-3.8-flash`
+- `google/gemini-3.8-flash-lite-tts`
+- `google/gemini-3.8-flash-tts`
+- `google/gemini-4-argon`
+- `google/gemini-4-carbon`
+- `google/gemini-4-hydrogen`
+- `google/gemini-4-neon`
+- `google/gemini-nano-banana-2.1`
+- `google/gemini-nano-banana-3`
+- `google/gemini-omni-1.1-flash-preview`
+- `google/gemini-omni-1.2-flash`
+- `google/gemini-omni-flash-preview`
+- `google/gemini-omni-flash/1.1/edit`
+- `google/gemini-omni-flash/1.1/image-to-video`
+- `google/gemini-omni-flash/1.1/reference-to-video`
+- `google/gemini-omni-flash/1.1/text-to-video`
+- `google/gemini-omni-flash/1.2/edit`
+- `google/gemini-omni-flash/1.2/image-to-video`
+- `google/gemini-omni-flash/1.2/reference-to-video`
+- `google/gemini-omni-flash/1.2/text-to-video`
+- `google/gemini-omni-flash/1.2/upscale`
+- `google/gemini-omni-flash/edit`
+- `google/gemini-omni-flash/image-to-video`
+- `google/gemini-omni-flash/reference-to-video`
+- `google/gemini-omni-flash/text-to-video`
+- `google/gemini-tts`
+- `google/lyria-2`
+- `google/lyria-3-clip-preview`
+- `google/lyria-3-pro-preview`
+- `google/lyria-3.5`
+- `google/nano-banana-2`
+- `google/nano-banana-2-lite`
+- `google/nano-banana-2-lite/edit`
+- `google/nano-banana-2.1`
+- `google/nano-banana-2.1/edit`
+- `google/nano-banana-2/edit`
+- `google/nano-banana-3`
+- `google/nano-banana-3/edit`
+- `google/nano-banana-pro`
+- `google/nano-banana-pro/edit`
+- `google/veo3.1/fast/first-last-frame-to-video`
+- `google/veo3.1/fast/image-to-video`
+- `google/veo3.1/fast/reference-to-video`
+- `google/veo3.1/fast/text-to-video`
+- `google/veo3.1/fast/video-extend`
+- `google/veo3.1/first-last-frame-to-video`
+- `google/veo3.1/image-to-video`
+- `google/veo3.1/lite/first-last-frame-to-video`
+- `google/veo3.1/lite/image-to-video`
+- `google/veo3.1/lite/text-to-video`
+- `google/veo3.1/reference-to-video`
+- `google/veo3.1/text-to-video`
+- `google/veo3.1/video-extend`
+- `heygen/avatar5/digital-twin`
+- `heygen/avatar6-turbo/identity-to-video`
+- `heygen/avatar6-turbo/image-to-video`
+- `heygen/avatar6-turbo/ref-video-to-video`
+- `heygen/avatar6/identity-to-video`
+- `heygen/avatar6/image-to-video`
+- `heygen/avatar6/ref-video-to-video`
+- `heygen/heygen-avatar4/image-to-video`
+- `heygen/heygen-video/image-to-video`
+- `heygen/heygen-video/reference-to-video`
+- `heygen/heygen-video/text-to-video`
+- `heygen/heygen-voice`
+- `heygen/heygen-voice/turbo`
+- `heygen/lipsync/precision`
+- `heygen/lipsync/speed`
+- `heygen/video-agent/v3`
+- `heygen/voice`
+- `heygen/voice/turbo`
+- `hidream-ai/hidream-o1/dev`
+- `hitem3d/hi3d/image-to-3d`
+- `hitem3d/hi3d/multi-view-to-3d`
+- `hitem3d/hi3d/multicolor`
+- `hitem3d/hi3d/split`
+- `hitem3d/hi3d/texture`
+- `hitem3d/hi3d/v3.0/image-to-3d`
+- `hitem3d/hi3d/v3.0/multi-view-to-3d`
+- `hyper3d/rodin/2.5/fast/image-to-3d`
+- `hyper3d/rodin/2.5/fast/text-to-3d`
+- `hyper3d/rodin/2.5/image-to-3d`
+- `hyper3d/rodin/2.5/text-to-3d`
+- `hyper3d/rodin/v2`
+- `ideogram-ai/ideogram-v3`
+- `ideogram-ai/ideogram-v3/edit`
+- `ideogram/4.5`
+- `ideogram/4.5/edit`
+- `ideogram/4.6`
+- `ideogram/4.6/edit`
+- `inworld/tts-1.5-max`
+- `kwaivgi/kling-image/o3`
+- `kwaivgi/kling-image/o3/edit`
+- `kwaivgi/kling-image/v4`
+- `kwaivgi/kling-image/v4/edit`
+- `kwaivgi/kling-image/v4/long-image`
+- `kwaivgi/kling-tts`
+- `kwaivgi/kling-video/3.0/omni/pro/image-to-video`
+- `kwaivgi/kling-video/3.0/omni/pro/reference-to-video`
+- `kwaivgi/kling-video/3.0/omni/pro/video-to-video/edit`
+- `kwaivgi/kling-video/ai-avatar/2.0/pro`
+- `kwaivgi/kling-video/ai-avatar/2.0/standard`
+- `kwaivgi/kling-video/create-voice`
+- `kwaivgi/kling-video/o3`
+- `kwaivgi/kling-video/o3/4k/edit`
+- `kwaivgi/kling-video/o3/4k/image-to-video`
+- `kwaivgi/kling-video/o3/4k/reference-to-video`
+- `kwaivgi/kling-video/o3/4k/text-to-video`
+- `kwaivgi/kling-video/o3/4k/video-to-video`
+- `kwaivgi/kling-video/o3/pro/edit`
+- `kwaivgi/kling-video/o3/pro/image-to-video`
+- `kwaivgi/kling-video/o3/pro/reference-to-video`
+- `kwaivgi/kling-video/o3/pro/text-to-video`
+- `kwaivgi/kling-video/o3/pro/video-to-video`
+- `kwaivgi/kling-video/o3/standard/edit`
+- `kwaivgi/kling-video/o3/standard/image-to-video`
+- `kwaivgi/kling-video/o3/standard/reference-to-video`
+- `kwaivgi/kling-video/o3/standard/text-to-video`
+- `kwaivgi/kling-video/o3/standard/video-to-video`
+- `kwaivgi/kling-video/v2.5-turbo/pro/image-to-video`
+- `kwaivgi/kling-video/v2.5-turbo/pro/text-to-video`
+- `kwaivgi/kling-video/v2.5-turbo/standard/image-to-video`
+- `kwaivgi/kling-video/v2.6/pro/image-to-video`
+- `kwaivgi/kling-video/v2.6/pro/motion-control`
+- `kwaivgi/kling-video/v2.6/pro/text-to-video`
+- `kwaivgi/kling-video/v2.6/standard/motion-control`
+- `kwaivgi/kling-video/v3`
+- `kwaivgi/kling-video/v3/4k/image-to-video`
+- `kwaivgi/kling-video/v3/4k/text-to-video`
+- `kwaivgi/kling-video/v3/pro/image-to-video`
+- `kwaivgi/kling-video/v3/pro/motion-control`
+- `kwaivgi/kling-video/v3/pro/text-to-video`
+- `kwaivgi/kling-video/v3/standard/image-to-video`
+- `kwaivgi/kling-video/v3/standard/motion-control`
+- `kwaivgi/kling-video/v3/standard/text-to-video`
+- `kwaivgi/kling-video/v4`
+- `kwaivgi/kling-video/v4/flash/image-to-video`
+- `kwaivgi/kling-video/v4/flash/reference-to-video`
+- `kwaivgi/kling-video/v4/flash/text-to-video`
+- `kwaivgi/kling-video/v4/flash/video-edit`
+- `kwaivgi/kling-video/v4/image-to-video`
+- `kwaivgi/kling-video/v4/reference-to-video`
+- `kwaivgi/kling-video/v4/text-to-video`
+- `kwaivgi/kling-video/v4/video-edit`
+- `kwaivgi/kling-video/video-to-audio`
+- `lightricks/ltx-2.3-fast/image-to-video`
+- `lightricks/ltx-2.3-fast/text-to-video`
+- `lightricks/ltx-2.3-pro/audio-to-video`
+- `lightricks/ltx-2.3-pro/image-to-video`
+- `lightricks/ltx-2.3-pro/retake`
+- `lightricks/ltx-2.3-pro/text-to-video`
+- `lightricks/ltx-2.3-pro/video-extend`
+- `lightricks/ltx-2.5/upscale`
+- `luma/ray/3.2/image-to-video`
+- `luma/ray/3.2/text-to-video`
+- `meigen/infinitetalk/image-to-video`
+- `meigen/infinitetalk/text-to-video`
+- `meigen/infinitetalk/video-to-video`
+- `meshy/6.0-lite/image-to-3d`
+- `meshy/6.0-lite/multi-image-to-3d`
+- `meshy/6.0-lite/retexture`
+- `meshy/6.0-lite/text-to-3d`
+- `meshy/6.0/retexture`
+- `meshy/7.0/image-to-3d`
+- `meshy/7.0/multi-image-to-3d`
+- `meshy/7.0/retexture`
+- `meshy/7.0/text-to-3d`
+- `meshy/7.1/image-to-3d`
+- `meshy/7.1/multi-image-to-3d`
+- `meshy/7.1/text-to-3d`
+- `meshy/7.5/image-to-3d`
+- `meshy/7.5/multi-image-to-3d`
+- `meshy/7.5/text-to-3d`
+- `meshy/convert`
+- `meshy/creative-lab/brick-figure`
+- `meshy/creative-lab/fidget-collapsible`
+- `meshy/creative-lab/fidget-pixel`
+- `meshy/creative-lab/figure`
+- `meshy/creative-lab/fridge-magnet`
+- `meshy/creative-lab/keycap`
+- `meshy/creative-lab/keychain`
+- `meshy/creative-lab/lamp`
+- `meshy/creative-lab/vinyl-figure`
+- `meshy/meshy-v6`
+- `meshy/meshy-v6/multi-image-to-3d`
+- `meshy/meshy-v6/text-to-3d`
+- `meshy/n1/retexture`
+- `meshy/print/analyze`
+- `meshy/print/multi-color`
+- `meshy/print/repair`
+- `meshy/relief`
+- `meshy/remesh`
+- `meshy/resize`
+- `meshy/rigging`
+- `meshy/rigging/multi-animation`
+- `meshy/t2.5/image-to-3d`
+- `meshy/t2.5/text-to-3d`
+- `meshy/t2/image-to-3d`
+- `meshy/t2/text-to-3d`
+- `meshy/text-to-motion`
+- `meshy/uv-unwrap`
+- `meta/demucs`
+- `meta/llama-3.3-70b-instruct`
+- `meta/llama-guard-4-12b`
+- `meta/sam-3/3d-align`
+- `meta/sam-3/3d-body`
+- `meta/sam-3/3d-objects`
+- `meta/sam-3/image`
+- `meta/sam-audio/separate`
+- `meta/sam-audio/span-separate`
+- `meta/sam-audio/visual-separate`
+- `microsoft/mai-image-2.5-pro/edit`
+- `microsoft/mai-image-2.5/edit`
+- `microsoft/mai-image-2.7`
+- `microsoft/mai-image-2.7-flash`
+- `microsoft/mai-image-2.7-flash/edit`
+- `microsoft/mai-image-2.7/edit`
+- `microsoft/moge-2`
+- `microsoft/moge-3`
+- `microsoft/vibevoice`
+- `microsoft/vibevoice/0.5b`
+- `microsoft/vibevoice/7b`
+- `midjourney/midjourney-v8.1`
+- `minimax/h3-image`
+- `minimax/h3-image-highspeed`
+- `minimax/h3-image-highspeed/edit`
+- `minimax/h3-image/edit`
+- `minimax/h3-max-turbo/image-to-video`
+- `minimax/h3-max-turbo/text-to-video`
+- `minimax/h3-max-turbo/video-extend`
+- `minimax/h3-max/image-to-video`
+- `minimax/h3-max/reference-to-video`
+- `minimax/h3-max/text-to-video`
+- `minimax/h3/image-to-video`
+- `minimax/h3/reference-to-video`
+- `minimax/h3/text-to-video`
+- `minimax/hailuo/2.3-fast/pro/image-to-video`
+- `minimax/hailuo/2.3-fast/standard/image-to-video`
+- `minimax/hailuo/2.3/pro/image-to-video`
+- `minimax/hailuo/2.3/pro/text-to-video`
+- `minimax/hailuo/2.3/standard/image-to-video`
+- `minimax/hailuo/2.3/standard/text-to-video`
+- `minimax/minimax-m2.5`
+- `minimax/minimax-m2.7`
+- `minimax/minimax-m3`
+- `minimax/minimax-m3.1-flash`
+- `minimax/minimax-m4`
+- `minimax/minimax-music`
+- `minimax/music/2.5`
+- `minimax/music/2.6`
+- `minimax/music/3`
+- `minimax/music/v1.5`
+- `minimax/music/v2`
+- `minimax/preview/speech-2.5-hd`
+- `minimax/preview/speech-2.5-turbo`
+- `minimax/speech/02-hd`
+- `minimax/speech/02-turbo`
+- `minimax/speech/2.6/hd`
+- `minimax/speech/2.6/turbo`
+- `minimax/speech/2.8/hd`
+- `minimax/speech/2.8/turbo`
+- `minimax/voice-clone`
+- `minimax/voice-design`
+- `mirelo/sfx2.0/text-to-audio`
+- `mirelo/sfx2.0/video-to-audio`
+- `moonshotai/kimi-k2.5`
+- `moonshotai/kimi-k2.6`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3.1-pro`
+- `mureka/8/instrumental`
+- `mureka/8/song`
+- `mureka/8/song/extend`
+- `mureka/8/song/remix`
+- `mureka/8/soundtrack`
+- `mureka/8/track`
+- `mureka/9.5/instrumental`
+- `mureka/9.5/song`
+- `mureka/9.5/song/remix`
+- `mureka/9.5/soundtrack`
+- `mureka/9/instrumental`
+- `mureka/9/song`
+- `mureka/9/soundtrack`
+- `mureka/files/upload`
+- `mureka/lyrics`
+- `mureka/lyrics-video`
+- `mureka/lyrics/extend`
+- `mureka/podcast`
+- `mureka/song/describe`
+- `mureka/song/edit`
+- `mureka/song/recognize`
+- `mureka/song/stem`
+- `mureka/song/transcribe`
+- `mureka/speech`
+- `mureka/voice/clone`
+- `nvidia/nemotron-3-nano-omni/audio`
+- `openai/gpt-4.1`
+- `openai/gpt-4.1-mini`
+- `openai/gpt-4.1-nano`
+- `openai/gpt-4o`
+- `openai/gpt-4o-2024-05-13`
+- `openai/gpt-4o-2024-08-06`
+- `openai/gpt-4o-2024-11-20`
+- `openai/gpt-4o-mini`
+- `openai/gpt-5`
+- `openai/gpt-5-mini`
+- `openai/gpt-5.1`
+- `openai/gpt-5.1-codex`
+- `openai/gpt-5.2`
+- `openai/gpt-5.3-codex`
+- `openai/gpt-5.4`
+- `openai/gpt-5.4-mini`
+- `openai/gpt-5.4-nano`
+- `openai/gpt-5.5`
+- `openai/gpt-5.5-pro`
+- `openai/gpt-5.6-luna`
+- `openai/gpt-5.6-luna-pro`
+- `openai/gpt-5.6-sol`
+- `openai/gpt-5.6-sol-pro`
+- `openai/gpt-5.6-terra`
+- `openai/gpt-5.6-terra-pro`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-astra-pro`
+- `openai/gpt-6-luna`
+- `openai/gpt-6-luna-pro`
+- `openai/gpt-6-sol`
+- `openai/gpt-6-sol-pro`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-sol-pro`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-6.1-terra-pro`
+- `openai/gpt-6.2-astra`
+- `openai/gpt-6.2-astra-pro`
+- `openai/gpt-6.2-sol`
+- `openai/gpt-6.2-sol-pro`
+- `openai/gpt-image-1-mini/edit`
+- `openai/gpt-image-1.5`
+- `openai/gpt-image-1.5/edit`
+- `openai/gpt-image-2`
+- `openai/gpt-image-2.5-flare`
+- `openai/gpt-image-2.5-flare/edit`
+- `openai/gpt-image-2.5-sunburst`
+- `openai/gpt-image-2.5-sunburst/edit`
+- `openai/gpt-image-2.6-flare`
+- `openai/gpt-image-2.6-flare/edit`
+- `openai/gpt-image-2.6-sunburst`
+- `openai/gpt-image-2.6-sunburst/edit`
+- `openai/gpt-image-2/edit`
+- `openai/gpt-oss-120b`
+- `openai/wizper`
+- `openimaginglab/flashvsr-plus`
+- `pixal3d/pixal3d`
+- `pixverse/c1/image-to-video`
+- `pixverse/v6/image-to-video`
+- `reconviagen/reconviagen-0.5`
+- `recraft/recraft/v4.1`
+- `recraft/recraft/v4.1/utility`
+- `resemble-ai/chatterbox-hd/speech-to-speech`
+- `resemble-ai/chatterbox-hd/text-to-speech`
+- `resemble-ai/chatterbox/speech-to-speech`
+- `resemble-ai/chatterbox/text-to-speech`
+- `resemble-ai/chatterbox/text-to-speech/multilingual`
+- `sandai/magi-2`
+- `sandai/magi-2/image-to-video`
+- `sandai/magi-2/reference-to-video`
+- `sandai/magi-2/text-to-video`
+- `sandbase-ai/audio-understanding`
+- `sandbase-ai/cat-vton`
+- `sandbase-ai/deepfilternet-3`
+- `sandbase-ai/f5-tts`
+- `sandbase-ai/index-tts-2`
+- `sandbase-ai/kokoro-tts`
+- `sandbase-ai/kokoro-tts/brazilian-portuguese`
+- `sandbase-ai/kokoro-tts/british-english`
+- `sandbase-ai/kokoro-tts/french`
+- `sandbase-ai/kokoro-tts/hindi`
+- `sandbase-ai/kokoro-tts/italian`
+- `sandbase-ai/kokoro-tts/japanese`
+- `sandbase-ai/kokoro-tts/mandarin-chinese`
+- `sandbase-ai/kokoro-tts/spanish`
+- `sandbase-ai/mmaudio-v2/text-to-audio`
+- `sandbase-ai/orpheus-tts`
+- `sandbase-ai/speech-to-text`
+- `sandbase-ai/speech-to-text/turbo`
+- `sandbase-ai/video-upscaler`
+- `sandbase-ai/zonos-2`
+- `sonilo/1.1/text-to-music`
+- `sonilo/1.1/text-to-sound-effects`
+- `sonilo/1.1/video-to-music`
+- `sonilo/1.1/video-to-sound-effects`
+- `speridlabs/idol`
+- `stability-ai/stable-audio/2.5/audio-to-audio`
+- `stability-ai/stable-audio/2.5/inpaint`
+- `stability-ai/stable-audio/2.5/text-to-audio`
+- `stability-ai/stable-audio/3/medium/audio-inpainting`
+- `stability-ai/stable-audio/3/medium/audio-outpainting`
+- `stability-ai/stable-audio/3/medium/audio-to-audio`
+- `stability-ai/stable-audio/3/medium/base/audio-inpainting`
+- `stability-ai/stable-audio/3/medium/base/audio-outpainting`
+- `stability-ai/stable-audio/3/medium/base/audio-to-audio`
+- `stability-ai/stable-audio/3/medium/base/text-to-audio`
+- `stability-ai/stable-audio/3/medium/text-to-audio`
+- `stability-ai/stable-audio/3/small/music/audio-inpainting`
+- `stability-ai/stable-audio/3/small/music/audio-outpainting`
+- `stability-ai/stable-audio/3/small/music/audio-to-audio`
+- `stability-ai/stable-audio/3/small/music/base/audio-inpainting`
+- `stability-ai/stable-audio/3/small/music/base/audio-outpainting`
+- `stability-ai/stable-audio/3/small/music/base/audio-to-audio`
+- `stability-ai/stable-audio/3/small/music/base/text-to-audio`
+- `stability-ai/stable-audio/3/small/music/text-to-audio`
+- `stability-ai/stable-audio/3/small/sfx/audio-inpainting`
+- `stability-ai/stable-audio/3/small/sfx/audio-outpainting`
+- `stability-ai/stable-audio/3/small/sfx/audio-to-audio`
+- `stability-ai/stable-audio/3/small/sfx/base/audio-inpainting`
+- `stability-ai/stable-audio/3/small/sfx/base/audio-outpainting`
+- `stability-ai/stable-audio/3/small/sfx/base/audio-to-audio`
+- `stability-ai/stable-audio/3/small/sfx/base/text-to-audio`
+- `stability-ai/stable-audio/3/small/sfx/text-to-audio`
+- `stability-ai/stable-audio/open`
+- `stepfun/step-5`
+- `stepfun/step-5-preview`
+- `sync/lipsync/3.0/image-to-video`
+- `sync/lipsync/3.0/video-to-video`
+- `tencent/hunyuan-3d/3.0/image-to-3d`
+- `tencent/hunyuan-3d/3.1/part`
+- `tencent/hunyuan-3d/3.1/pro/image-to-3d`
+- `tencent/hunyuan-3d/3.1/pro/text-to-3d`
+- `tencent/hunyuan-3d/3.1/rapid/image-to-3d`
+- `tencent/hunyuan-3d/3.1/rapid/text-to-3d`
+- `tencent/hunyuan-3d/3.1/smart-topology`
+- `tencent/hunyuan-3d/3.6/image-to-3d`
+- `tencent/hunyuan-3d/3.6/text-to-3d`
+- `tencent/hunyuan-3d/format`
+- `tencent/hunyuan-3d/motion`
+- `tencent/hunyuan-3d/rigging`
+- `tencent/hunyuan-3d/texture`
+- `tencent/hunyuan-3d/uv`
+- `tencent/hunyuan-3d/v3/text-to-3d`
+- `tencent/hunyuan-image/3.0`
+- `tencent/hunyuan-image/3.0/edit`
+- `tencent/hunyuan-video/1.5/text-to-video`
+- `tencent/hy3`
+- `tencent/hy4`
+- `tencent/hy4-flash`
+- `tencent/hy4-preview`
+- `tencent/miora-3d/1.2/image-to-3d`
+- `tencent/miora-3d/1.2/text-to-3d`
+- `tencent/miora-3d/multi-view-to-3d`
+- `tencent/miora-3d/t1/image-to-3d`
+- `tencent/miora-3d/t1/text-to-3d`
+- `topaz/upscale/image`
+- `topaz/upscale/video`
+- `trellis/trellis`
+- `trellis/trellis-2`
+- `trellis/trellis-2/retexture`
+- `trellis/trellis/multi`
+- `tripo3d/tripo-h3.0/image-to-3d`
+- `tripo3d/tripo-h3.0/multiview-to-3d`
+- `tripo3d/tripo-h3.0/text-to-3d`
+- `tripo3d/tripo-h3.1/image-to-3d`
+- `tripo3d/tripo-h3.1/multiview-to-3d`
+- `tripo3d/tripo-h3.1/text-to-3d`
+- `tripo3d/tripo-h3.5-preview/image-to-3d`
+- `tripo3d/tripo-h3.5-preview/multiview-to-3d`
+- `tripo3d/tripo-h3.5-preview/text-to-3d`
+- `tripo3d/tripo-p1/image-to-3d`
+- `tripo3d/tripo-p1/multiview-to-3d`
+- `tripo3d/tripo-p1/text-to-3d`
+- `tripo3d/tripo-p2/image-to-3d`
+- `tripo3d/tripo-p2/multiview-to-3d`
+- `tripo3d/tripo-p2/text-to-3d`
+- `tripo3d/tripo/animate`
+- `tripo3d/tripo/convert`
+- `tripo3d/tripo/edit-multiview`
+- `tripo3d/tripo/image-to-multiview`
+- `tripo3d/tripo/image-to-splat`
+- `tripo3d/tripo/part-completion`
+- `tripo3d/tripo/remesh`
+- `tripo3d/tripo/retarget`
+- `tripo3d/tripo/rig`
+- `tripo3d/tripo/rig-check`
+- `tripo3d/tripo/segment`
+- `tripo3d/tripo/smart-segment`
+- `tripo3d/tripo/smart-uv`
+- `tripo3d/tripo/texture`
+- `typesafe/jev-1.13`
+- `typesafe/jev-1.14`
+- `veed/clean-audio`
+- `veed/lipsync/2.0`
+- `vidu/q3/image-to-video`
+- `vidu/q3/image-to-video/turbo`
+- `vidu/q3/reference-to-video/mix`
+- `vidu/q3/text-to-video`
+- `vidu/q3/text-to-video/turbo`
+- `vidu/q4/image-to-video`
+- `vidu/q4/reference-to-video`
+- `x-ai/grok-4.3`
+- `x-ai/grok-4.5`
+- `x-ai/grok-4.6`
+- `x-ai/grok-4.7`
+- `x-ai/grok-imagine-image`
+- `x-ai/grok-imagine-image-2.0`
+- `x-ai/grok-imagine-image/2.0/edit`
+- `x-ai/grok-imagine-image/2.0/text-to-image`
+- `x-ai/grok-imagine-image/edit`
+- `x-ai/grok-imagine-image/quality`
+- `x-ai/grok-imagine-image/quality/edit`
+- `x-ai/grok-imagine-video`
+- `x-ai/grok-imagine-video-1.5`
+- `x-ai/grok-imagine-video-1.5-lite`
+- `x-ai/grok-imagine-video/1.5/image-to-video`
+- `x-ai/grok-imagine-video/1.5/lite/image-to-video`
+- `x-ai/grok-imagine-video/1.5/lite/text-to-video`
+- `x-ai/grok-imagine-video/1.5/reference-to-video`
+- `x-ai/grok-imagine-video/1.5/text-to-video`
+- `x-ai/grok-imagine-video/image-to-video`
+- `x-ai/grok-imagine-video/reference-to-video`
+- `x-ai/grok-imagine-video/text-to-video`
+- `x-ai/grok-imagine-video/video-edit`
+- `x-ai/grok-imagine-video/video-extend`
+- `x-ai/grok-tts`
+- `x-ai/grok-voice`
+- `xiaomi/mimo-v2.6-flash`
+- `xiaomi/mimo-v2.6-pro`
+- `z-ai/glm-4.5-air`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+- `z-ai/glm-5.3-flashx`
+- `z-ai/glm-5.4`
+- `z-ai/glm-5.5`
+- `z-image/turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sap-ai-core</strong> — 67 models, 67 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 67
+- Models added: 67
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (67)</summary>
+
+- `amazon--nova-lite`
+- `amazon--nova-micro`
+- `amazon--nova-pro`
+- `amazon--titan-embed-image`
+- `amazon--titan-embed-text`
+- `anthropic--claude-4.5-haiku`
+- `anthropic--claude-4.5-opus`
+- `anthropic--claude-4.5-sonnet`
+- `anthropic--claude-4.6-opus`
+- `anthropic--claude-4.6-sonnet`
+- `anthropic--claude-4.7-opus`
+- `anthropic--claude-4.8-opus`
+- `cohere-rerank-pro`
+- `cohere-reranker`
+- `gemini-2.5-flash-image`
+- `gemini-3-pro-image`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-lite`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.8-flash`
+- `gemini-embedding`
+- `gemini-embedding-2`
+- `gpt-4.1`
+- `gpt-4.1-mini`
+- `gpt-4.1-nano`
+- `gpt-4o`
+- `gpt-4o-mini`
+- `gpt-5`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5.1`
+- `gpt-5.2`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-nano`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6.1-sol`
+- `gpt-realtime`
+- `mistralai--mistral-medium`
+- `mistralai--mistral-small`
+- `mistralai--mistral-small-instruct`
+- `nvidia--llama-3.2-nv-embedqa-1b`
+- `qwen3.6-flash`
+- `qwen3.6-plus`
+- `qwen3.7-max`
+- `qwen3.7-plus`
+- `qwen3.8-max`
+- `sap-rpt-1-large`
+- `sap-rpt-1-small`
+- `sap-rpt-1.5`
+- `sap-rpt-1.5-large`
+- `sap-rpt-1.6`
+- `sap-rpt-1.6-large`
+- `sap-rpt-ts`
+- `sonar`
+- `sonar-pro`
+- `tabpfn-3.5-plus`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+- `text-embedding-ada-002`
+- `text-embedding-v4`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sarvam</strong> — 16 models, 16 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 16
+- Models added: 16
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (16)</summary>
+
+- `clef`
+- `deepseekv4-pro`
+- `deepseekv4.1-flash-1017`
+- `deepseekv4.1-flash-1017-interactive`
+- `embeddinggemma-2`
+- `gemma4`
+- `glm5.3`
+- `glm5.3-flash`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `qwen38-27b`
+- `sarvam-105b`
+- `sarvam-105b-conversations`
+- `sarvam-prism`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>saygm</strong> — 67 models, 67 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 67
+- Models added: 67
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (67)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-v3.2-tee`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-flash-0731-tee`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `ergo-1.0`
+- `flux.2-klein-4b`
+- `gemini-3-pro-image`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-image`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-nano-banana-2.1`
+- `gemma-4-31b-turbo-tee`
+- `glm-5.1-tee`
+- `glm-5.2`
+- `glm-5.2-tee`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.3-flash-tee`
+- `google/veo-3.1-fast`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.5`
+- `gpt-5.5-pro`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-oss-20b`
+- `kimi-k2.6-tee`
+- `kimi-k3`
+- `kimi-k3-tee`
+- `kimi-k3.1-pro`
+- `minimax/h3`
+- `o3`
+- `qwen3.5-397b-a17b-tee`
+- `qwen3.6-27b-tee`
+- `qwen3.6-35b-a3b`
+- `qwen3.8-27b`
+- `qwen3.8-27b-tee`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>scaleway</strong> — 16 models, 16 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 16
+- Models added: 16
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (16)</summary>
+
+- `bge-multilingual-gemma2`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4.1-flash-1017`
+- `gemma-4-26b-a4b-it`
+- `glm-5.3`
+- `gpt-oss-120b`
+- `lightonocr-3-0.8b`
+- `llama-3.3-70b-instruct`
+- `mistral-medium-3.5-128b`
+- `mistral-small-3.2-24b-instruct-2506`
+- `qwen3-235b-a22b-instruct-2507`
+- `qwen3-embedding-8b`
+- `qwen3.5-397b-a17b`
+- `qwen3.6-35b-a3b`
+- `qwen3.8-27b`
+- `whisper-large-v3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>scx-ai</strong> — 21 models, 21 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 21
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (21)</summary>
+
+- `DeepSeek-V3.1`
+- `DeepSeek-V4-flash`
+- `DeepSeek-V4-pro`
+- `DeepSeek-V4.1-flash`
+- `DeepSeek-V4.1-flash-1017`
+- `GLM-5.3`
+- `GLM-5.3-Flash`
+- `GLM-5.4`
+- `Kimi-K2.7-Code`
+- `Kimi-K3`
+- `Kimi-K3.1-Pro`
+- `Kimi-K3.1-Pro-Highspeed`
+- `Llama-4-Maverick-17B-128E-Instruct`
+- `MAGPiE`
+- `MiniMax-M2.7`
+- `MiniMax-M3`
+- `Qwen3-32B`
+- `Qwen3.8-Max`
+- `coder`
+- `gemma-4-31B-it`
+- `gpt-oss-120b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sea-lion</strong> — 13 models, 0 added, 0 removed, 15 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 15
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 13 | 0 |
+| `limit.context` | 0 | 2 | 0 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sensenova-token-plan</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sokkan</strong> — 4 models, 4 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 4
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (4)</summary>
+
+- `openai/gpt-oss-120b`
+- `qwen/qwen3.5-397b-a17b`
+- `qwen/qwen3.8-27b`
+- `qwen/qwen3.8-27b-swiss`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sparrowcodes</strong> — 72 models, 72 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 72
+- Models added: 72
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (72)</summary>
+
+- `anthropic/claude-fable-5.1`
+- `anthropic/claude-fable-5.2`
+- `anthropic/claude-haiku-5.5`
+- `anthropic/claude-opus-5.5`
+- `anthropic/claude-sonnet-5.5`
+- `bytedance-seed/seed-2.0-mini`
+- `bytedance-seed/seed-2.1-turbo`
+- `cohere/command-a-plus`
+- `deepseek/deepseek-r1`
+- `deepseek/deepseek-v3.2`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-flash-vision`
+- `deepseek/deepseek-v4-pro`
+- `deepseek/deepseek-v4.1-flash`
+- `google/gemini-3.1-flash-lite`
+- `google/gemini-3.1-pro`
+- `google/gemini-3.5-flash-lite`
+- `google/gemini-3.8-flash`
+- `google/gemini-4-argon`
+- `google/gemini-4-carbon`
+- `google/gemma-4-26b-a4b`
+- `google/gemma-4-31b`
+- `inclusionai/ling-3.0-flash`
+- `meta-llama/llama-3.3-70b`
+- `meta-llama/llama-4-maverick`
+- `meta/muse-ember`
+- `meta/muse-spark-1.3`
+- `meta/muse-wonder`
+- `minimax/minimax-m3`
+- `minimax/minimax-m3.1-flash`
+- `minimax/minimax-m4`
+- `mistral/codestral`
+- `mistral/ministral-14b`
+- `mistral/mistral-large-4`
+- `mistral/mistral-medium-3.5`
+- `mistral/mistral-small-4`
+- `moonshotai/kimi-k2.7-code`
+- `moonshotai/kimi-k3`
+- `moonshotai/kimi-k3.1-pro`
+- `nvidia/nemotron-3-ultra`
+- `nvidia/nemotron-3.5-lightning`
+- `nvidia/nemotron-3.5-super-vl`
+- `openai/gpt-6-astra`
+- `openai/gpt-6-luna`
+- `openai/gpt-6.1-sol`
+- `openai/gpt-6.1-terra`
+- `openai/gpt-oss-120b`
+- `openai/gpt-oss-20b`
+- `qwen/qwen3-coder-30b`
+- `qwen/qwen3-coder-next`
+- `qwen/qwen3-vl-235b`
+- `qwen/qwen3.5-397b-a17b`
+- `qwen/qwen3.7-flash`
+- `qwen/qwen3.7-max`
+- `qwen/qwen3.7-plus`
+- `qwen/qwen3.8-2.4t-a95b`
+- `qwen/qwen3.8-27b`
+- `qwen/qwen3.8-flash`
+- `qwen/qwen3.8-max`
+- `qwen/qwen3.8-max-prime`
+- `qwen/qwen3.8-omni-flash`
+- `qwen/qwen4-35b-a3b`
+- `qwen/qwen4-max`
+- `sparrow/auto`
+- `sparrow/free`
+- `stepfun/step-5`
+- `tencent/hy4`
+- `tencent/hy4-flash`
+- `x-ai/grok-4.3`
+- `x-ai/grok-4.7`
+- `xiaomi/mimo-v2.6-flash`
+- `xiaomi/mimo-v2.6-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>speka</strong> — 11 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 11
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `stepfun-ai/step-5-preview`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>standardcompute</strong> — 75 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 75
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>steadyrouter</strong> — 238 models, 238 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 238
+- Models added: 238
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (238)</summary>
+
+- `MiniMax-H3`
+- `MiniMax-H3-Lite`
+- `MiniMax-H3-Lite-FL2V`
+- `MiniMax-H3-Lite-Fast`
+- `MiniMax-M2.5`
+- `MiniMax-M2.7`
+- `MiniMax-M3`
+- `MiniMax-M3.1-Flash`
+- `MiniMax-M4`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-opus-4-5-20251101`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-chat`
+- `deepseek-r1`
+- `deepseek-r1-250528`
+- `deepseek-v3`
+- `deepseek-v3-1`
+- `deepseek-v3-1-terminus`
+- `deepseek-v3.2`
+- `deepseek-v4-1-flash`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `doubao-seed-1-6-250615`
+- `doubao-seed-1-8-251228`
+- `doubao-seed-2-0-code-preview-260215`
+- `doubao-seed-2-0-lite-260215`
+- `doubao-seed-2-0-lite-260428`
+- `doubao-seed-2-0-pro-260215`
+- `doubao-seed-2-1-pro-260628`
+- `doubao-seed-2-1-pro-260915`
+- `doubao-seed-2-1-turbo-260628`
+- `doubao-seed-evolving`
+- `doubao-seedance-2-0-260128`
+- `doubao-seedance-2-0-fast-260128`
+- `doubao-seedance-2-0-mini-260615`
+- `doubao-seedream-3-0-t2i-250415`
+- `doubao-seedream-4-0-250828`
+- `doubao-seedream-4-5-251128`
+- `doubao-seedream-5-5-261028`
+- `eleven_flash_v2`
+- `eleven_flash_v2_5`
+- `eleven_multilingual_v2`
+- `eleven_v3`
+- `eleven_v3_conversational`
+- `eleven_v4`
+- `eleven_v4_turbo`
+- `flux-2-max`
+- `flux-2-pro`
+- `flux-kontext-max`
+- `flux-kontext-pro`
+- `flux-pro-1.1`
+- `gemini-2.5-flash-image`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-image`
+- `gemini-3-pro-image-preview`
+- `gemini-3-pro-preview`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-image-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-image`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-embedding-2-preview`
+- `gemini-nano-banana-2.1`
+- `gemini-nano-banana-2.1-preview`
+- `glm-5`
+- `glm-5.1`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-3.5-turbo`
+- `gpt-3.5-turbo-0125`
+- `gpt-4-turbo-2024-04-09`
+- `gpt-4.1`
+- `gpt-4.1-2025-04-14`
+- `gpt-4.1-mini`
+- `gpt-4.1-mini-2025-04-14`
+- `gpt-4o`
+- `gpt-4o-2024-05-13`
+- `gpt-4o-2024-08-06`
+- `gpt-4o-2024-11-20`
+- `gpt-4o-mini`
+- `gpt-4o-mini-2024-07-18`
+- `gpt-5`
+- `gpt-5-2025-08-07`
+- `gpt-5-codex`
+- `gpt-5-mini`
+- `gpt-5-mini-2025-08-07`
+- `gpt-5-nano`
+- `gpt-5-nano-2025-08-07`
+- `gpt-5.1`
+- `gpt-5.1-2025-11-13`
+- `gpt-5.2`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.4-nano-2026-03-17`
+- `gpt-5.4-pro`
+- `gpt-5.5`
+- `gpt-5.5-pro`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-chat-latest`
+- `gpt-image-1`
+- `gpt-image-2`
+- `gpt-image-2-c`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-flare-c`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.5-sunburst-c`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-flare-c`
+- `gpt-image-2.6-sunburst`
+- `gpt-image-2.6-sunburst-c`
+- `grok-4`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `hy4`
+- `hy4-flash`
+- `hy4-preview`
+- `kimi-k2.5`
+- `kimi-k2.6`
+- `kimi-k2.7-code`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-highspeed`
+- `llama-2-70b`
+- `llama-2-7b`
+- `llama-3-70b`
+- `llama-3-8b`
+- `llama-3.1-405b`
+- `llama-3.1-70b`
+- `llama-3.1-8b`
+- `llama-3.2-11b-vision-instruct`
+- `llama-3.2-1b-instruct`
+- `llama-3.2-3b-instruct`
+- `llama-3.2-90b-vision-instruct`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `mj_imagine`
+- `mj_reroll`
+- `mj_upscale`
+- `mj_variation`
+- `muse-image`
+- `muse-video`
+- `o1`
+- `o1-2024-12-17`
+- `o3`
+- `o3-2025-04-16`
+- `o3-mini`
+- `o3-mini-2025-01-31`
+- `o4-mini`
+- `o4-mini-2025-04-16`
+- `qwen-flash`
+- `qwen-image-2.0-2026-03-03`
+- `qwen-image-3.0-pro`
+- `qwen-image-max`
+- `qwen-image-max-2025-12-30`
+- `qwen-max`
+- `qwen-plus`
+- `qwen-plus-2025-12-01`
+- `qwen-plus-character`
+- `qwen-plus-latest`
+- `qwen3-rerank`
+- `qwen3-vl-plus`
+- `qwen3.5-122b-a10b`
+- `qwen3.5-27b`
+- `qwen3.5-35b-a3b`
+- `qwen3.5-397b-a17b`
+- `qwen3.5-flash`
+- `qwen3.5-plus`
+- `qwen3.5-plus-2026-02-15`
+- `qwen3.6-27b`
+- `qwen3.6-35b-a3b`
+- `qwen3.6-plus`
+- `qwen3.6-plus-2026-04-02`
+- `qwen3.7-max`
+- `qwen3.7-plus`
+- `qwen3.8-27b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen3.8-max-0902`
+- `qwen3.8-omni-flash`
+- `qwen4-max`
+- `qwq-32b`
+- `speech-02-hd`
+- `suno_music`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+- `text-embedding-ada-002`
+- `veo_3_1`
+- `veo_3_1-fast`
+- `viduq2`
+- `viduq2-pro`
+- `viduq2-turbo`
+- `viduq3-pro`
+- `viduq3-turbo`
+- `viduq4-preview`
+- `wan2.5-i2v-preview`
+- `wan2.6-i2v`
+- `wan3.0-video`
+- `z-image-turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>submodel</strong> — 12 models, 12 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 12
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (12)</summary>
+
+- `Qwen/Qwen3-235B-A22B-Instruct-2507`
+- `Qwen/Qwen3-235B-A22B-Thinking-2507`
+- `Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8`
+- `deepseek-ai/DeepSeek-R1`
+- `deepseek-ai/DeepSeek-R1-0528`
+- `deepseek-ai/DeepSeek-V3-0324`
+- `deepseek-ai/DeepSeek-V3.1`
+- `minimax/minimax-h3`
+- `minimax/minimax-h3-flash`
+- `minimax/minimax-h3-turbo`
+- `openai/gpt-oss-120b`
+- `zai-org/GLM-4.5-FP8`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>subq</strong> — 7 models, 7 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 7
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (7)</summary>
+
+- `subq-savant-1.4`
+- `subq-savant-latest`
+- `subq-snap-1.1`
+- `subq-snap-1.2`
+- `subq-snap-1.3`
+- `subq-snap-latest`
+- `subq-snap-preview`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>synthetic</strong> — 13 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>synthorai</strong> — 134 models, 134 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 134
+- Models added: 134
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (134)</summary>
+
+- `Dola-Seed-2.0-pro`
+- `chirp-2`
+- `chirp-3`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-v4-flash`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `dreamina-seedance-2-0-260128`
+- `dreamina-seedance-2-0-fast-260128`
+- `dreamina-seedance-2-0-mini-260615`
+- `dreamina-seedance-2-5-260628`
+- `fun-asr`
+- `fun-asr-flash`
+- `fun-asr-mtl`
+- `fun-asr-realtime`
+- `gemini-2.5-flash`
+- `gemini-2.5-flash-image`
+- `gemini-2.5-flash-lite`
+- `gemini-2.5-flash-native-audio`
+- `gemini-2.5-pro`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-image`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-lite-image`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.1-flash-live`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.5-live-translate`
+- `gemini-3.6-flash`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-nano-banana-2.1`
+- `gemini-nano-banana-3`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `google-tts-chirp3-hd`
+- `google-tts-neural2`
+- `google-tts-standard`
+- `gpt-4o-mini-transcribe`
+- `gpt-4o-transcribe`
+- `gpt-4o-transcribe-diarize`
+- `gpt-5.2`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.4-pro`
+- `gpt-5.5`
+- `gpt-5.5-pro`
+- `gpt-5.6`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-1`
+- `gpt-image-1-mini`
+- `gpt-image-1.5`
+- `gpt-image-2`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `gpt-realtime`
+- `gpt-realtime-2.1`
+- `gpt-realtime-2.1-mini`
+- `gpt-realtime-whisper`
+- `hunyuan-3`
+- `hy4`
+- `hy4-flash`
+- `jev-1.13`
+- `jev-latest`
+- `kimi-k2.5`
+- `kimi-k2.7-code`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `minimax-m4`
+- `nova-2-sonic`
+- `qwen-image-2.0`
+- `qwen-image-2.0-pro`
+- `qwen-image-3.0`
+- `qwen3-asr-flash`
+- `qwen3-asr-flash-realtime`
+- `qwen3-tts-instruct-flash`
+- `qwen3-vl-plus`
+- `qwen3.5-flash`
+- `qwen3.5-plus`
+- `qwen3.6-flash`
+- `qwen3.7-max`
+- `qwen3.7-plus`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen4-35b-a3b`
+- `qwen4-max`
+- `seed-asr-bigmodel`
+- `seed-tts-2.0`
+- `seedance-1-0-pro-fast-251015`
+- `seedance-1-5-pro-251215`
+- `seedream-4-0-250828`
+- `seedream-4-5-251128`
+- `seedream-5-0-260128`
+- `sora-2`
+- `sora-2-pro`
+- `tts-1`
+- `tts-1-hd`
+- `veo-2.0-generate-001`
+- `veo-3.1-fast-generate-001`
+- `veo-3.1-generate-001`
+- `wan2.7-image`
+- `wan2.7-image-pro`
+- `whisper-1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tapix</strong> — 58 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 58
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>teamorouter</strong> — 87 models, 87 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 87
+- Models added: 87
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (87)</summary>
+
+- `MiniMax-M3`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-flash`
+- `deepseek-flash-1017`
+- `deepseek-flash-free`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-free`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-260425`
+- `doubao-seed-2.0-lite`
+- `doubao-seed-2.1-lite`
+- `doubao-seed-2.1-pro`
+- `gemini-3-pro-image`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-hydrogen-free`
+- `gemini-4-neon`
+- `gemini-nano-banana-2.1`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.3-flash-free`
+- `glm-5.4`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.5`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-2`
+- `gpt-image-2-4k-upscale`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-flare-4k-upscale`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.5-sunburst-4k-upscale`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-flare-4k-upscale`
+- `gpt-image-2.6-sunburst`
+- `gpt-image-2.6-sunburst-4k-upscale`
+- `grok-4.6`
+- `grok-4.7`
+- `hy4`
+- `hy4-flash`
+- `jev-1.13.0`
+- `jev-1.14.0`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `minimax-m3.1-flash`
+- `minimax-m4`
+- `mj_imagine`
+- `qwen3.7-flash`
+- `qwen3.7-max`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen4-max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>teapot-router</strong> — 11 models, 11 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 11
+- Models added: 11
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (11)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `gpt-6-astra`
+- `gpt-6.1-sol`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tetrate</strong> — 214 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 214
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>the-grid-ai</strong> — 18 models, 0 added, 0 removed, 8 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 18
+- Models added: 0
+- Models removed: 0
+- Total field changes: 8
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 4 |
+| `pricing.output` | 0 | 0 | 4 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tinfoil</strong> — 21 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>toapis</strong> — 209 models, 209 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 209
+- Models added: 209
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (209)</summary>
+
+- `MiniMax-H3`
+- `MiniMax-H3-Highspeed`
+- `MiniMax-H3-Lite`
+- `MiniMax-H3-Max`
+- `MiniMax-Hailuo-02`
+- `MiniMax-Hailuo-2.3`
+- `MiniMax-Hailuo-2.3-Fast`
+- `MiniMax-M2.5`
+- `MiniMax-M4`
+- `Veo3.1-fast-official`
+- `Veo3.1-lite-official`
+- `Veo3.1-quality-official`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-1-official`
+- `claude-fable-5-2`
+- `claude-fable-5-official`
+- `claude-haiku-4-5`
+- `claude-haiku-4-5-official`
+- `claude-haiku-5-5`
+- `claude-opus-4-5-official`
+- `claude-opus-4-6`
+- `claude-opus-4-6-official`
+- `claude-opus-4-7`
+- `claude-opus-4-7-official`
+- `claude-opus-4-8`
+- `claude-opus-4-8-official`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-opus-5-5-official`
+- `claude-opus-5-official`
+- `claude-sonnet-4-5-official`
+- `claude-sonnet-4-6`
+- `claude-sonnet-4-6-official`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `claude-sonnet-5-5-official`
+- `claude-sonnet-5-official`
+- `deepseek-flash`
+- `deepseek-v4-flash`
+- `deepseek-v4-pro`
+- `deepseek-v4.1-flash`
+- `doubao-seed-audio-1-5`
+- `doubao-seed-tts-3-0`
+- `doubao-seedance-1-0-pro-fast`
+- `doubao-seedance-1-0-pro-quality`
+- `doubao-seedance-1-5-pro`
+- `doubao-seedream-4-0`
+- `doubao-seedream-4-5`
+- `doubao-seedream-5-0`
+- `doubao-seedream-5-0-lite`
+- `doubao-seedream-5-0-pro`
+- `doubao-seedream-5-5`
+- `flux-2-flex`
+- `flux-2-pro`
+- `flux-kontext-max`
+- `flux-kontext-pro`
+- `gemini-2.5-flash-image-official`
+- `gemini-2.5-flash-image-preview`
+- `gemini-2.5-flash-official`
+- `gemini-2.5-pro-official`
+- `gemini-3-flash-official`
+- `gemini-3-flash-preview-official`
+- `gemini-3-pro-image-official`
+- `gemini-3-pro-image-preview`
+- `gemini-3-pro-official`
+- `gemini-3-pro-preview-official`
+- `gemini-3.1-flash-image-official`
+- `gemini-3.1-flash-image-preview`
+- `gemini-3.1-flash-lite-image-official`
+- `gemini-3.1-flash-lite-official`
+- `gemini-3.1-flash-lite-preview-official`
+- `gemini-3.1-pro`
+- `gemini-3.1-pro-preview-official`
+- `gemini-3.5-flash-lite-official`
+- `gemini-3.5-flash-official`
+- `gemini-3.5-thinking`
+- `gemini-3.6-flash`
+- `gemini-3.6-flash-official`
+- `gemini-3.7-flash`
+- `gemini-3.7-flash-official`
+- `gemini-3.8-flash`
+- `gemini-3.8-flash-official`
+- `gemini-4-argon`
+- `gemini-4-argon-official`
+- `gemini-4-carbon`
+- `gemini-4-carbon-official`
+- `gemini-4-hydrogen`
+- `gemini-4-hydrogen-official`
+- `gemini-4-neon`
+- `gemini-nano-banana-2.1`
+- `gemini-nano-banana-2.1-official`
+- `gemini-omni-1.1-flash-preview`
+- `gemini-omni-1.1-flash-preview-official`
+- `gemini-omni-1.1-flash-preview-vip`
+- `gemini-omni-1.2-flash-preview`
+- `gemini-omni-flash-preview-official`
+- `glm-5`
+- `glm-5.1`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-4.1-mini-official`
+- `gpt-4.1-nano-official`
+- `gpt-4.1-official`
+- `gpt-4o-mini-official`
+- `gpt-4o-official`
+- `gpt-5-mini-official`
+- `gpt-5-nano-official`
+- `gpt-5-pro-official`
+- `gpt-5.2-official`
+- `gpt-5.3-codex-official`
+- `gpt-5.4-mini-official`
+- `gpt-5.4-nano-official`
+- `gpt-5.4-official`
+- `gpt-5.4-pro-official`
+- `gpt-5.5-official`
+- `gpt-5.6-luna-official`
+- `gpt-5.6-sol`
+- `gpt-5.6-sol-official`
+- `gpt-5.6-terra`
+- `gpt-5.6-terra-official`
+- `gpt-6-astra`
+- `gpt-6-astra-official`
+- `gpt-6-luna-official`
+- `gpt-6-sol`
+- `gpt-6-sol-official`
+- `gpt-6.1-sol`
+- `gpt-6.1-sol-official`
+- `gpt-6.1-terra`
+- `gpt-6.1-terra-official`
+- `gpt-6.2-astra`
+- `gpt-6.2-astra-official`
+- `gpt-6.2-sol`
+- `gpt-6.2-sol-official`
+- `gpt-image-2`
+- `gpt-image-2-official`
+- `gpt-image-2-vip`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-flare-official`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.5-sunburst-official`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-flare-official`
+- `gpt-image-2.6-sunburst`
+- `gpt-image-2.6-sunburst-official`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `grok-image`
+- `grok-image-2.0`
+- `grok-imagine-video-1.5-official`
+- `grok-imagine-video-official`
+- `grok-video-1.0`
+- `grok-video-1.5`
+- `happyhorse-1.1`
+- `happywan`
+- `happywan-prime`
+- `kimi-k2.5`
+- `kimi-k2.6`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-highspeed`
+- `kling-3.0-turbo`
+- `kling-4.0`
+- `kling-4.0-flash`
+- `kling-image-4.0`
+- `kling-image-4.0-long`
+- `kling-v2-6`
+- `kling-v3`
+- `kling-v3-omni`
+- `kling-video-o1`
+- `magi-2`
+- `midjourney`
+- `minimax-h3-image`
+- `muse-image`
+- `muse-video`
+- `qwen-image-3.0`
+- `qwen-image-3.0-pro`
+- `qwen3-max`
+- `qwen3.5-flash`
+- `qwen3.5-plus`
+- `seedance-2`
+- `seedance-2-5`
+- `seedance-2-5-flash`
+- `seedance-2-fast`
+- `seedance-2-fast-ext`
+- `seedance-2-mini`
+- `seedance-2.5-ext`
+- `suno`
+- `veo3.1-fast`
+- `veo3.1-lite`
+- `vidu-image`
+- `viduq2-fast`
+- `viduq2-pro`
+- `viduq3`
+- `viduq3-ad`
+- `viduq3-drama`
+- `viduq3-fast`
+- `viduq3-mix`
+- `viduq3-pro`
+- `viduq3-pro-fast`
+- `viduq3-turbo`
+- `viduq4-preview`
+- `wan2.6`
+- `wan2.6-flash`
+- `wan3.0-video`
+- `wan3.0-video-prime`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>togetherai</strong> — 274 models, 0 added, 0 removed, 25 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 274
+- Models added: 0
+- Models removed: 0
+- Total field changes: 25
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `modalities.output` | 0 | 25 | 0 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokengo</strong> — 13 models, 13 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 13
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (13)</summary>
+
+- `deepseek/deepseek-v3.1`
+- `deepseek/deepseek-v3.2`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-pro`
+- `minimax/minimax-m2.5`
+- `moonshotai/kimi-k2.6`
+- `moonshotai/kimi-k3`
+- `qwen/qwen3.5-397b-a17b`
+- `z-ai/glm-5`
+- `z-ai/glm-5.1`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.3`
+- `z-ai/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenharbor</strong> — 58 models, 58 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 58
+- Models added: 58
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (58)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5.1`
+- `claude-fable-5.2`
+- `claude-haiku-5.5`
+- `claude-opus-5`
+- `claude-opus-5.5`
+- `claude-sonnet-5`
+- `claude-sonnet-5.5`
+- `deepseek-v4-pro`
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash:free`
+- `gemini-3.7-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.4`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `grok-4.7`
+- `inkling-2-small`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `ling-3.1-flash`
+- `ling-3.1-flash-1019`
+- `mimo-v2.5-pro`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `minimax-m3.1-flash`
+- `minimax-m4`
+- `mistral-large-2512`
+- `mistral-large-4`
+- `muse-ember`
+- `muse-spark-1-3`
+- `muse-spark-1.1`
+- `muse-spark-1.2`
+- `muse-wonder-1.0`
+- `qwen3.5-27b`
+- `qwen3.6-27b`
+- `qwen3.6-flash`
+- `qwen3.7-flash`
+- `qwen3.8-27b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen4-35b-a3b`
+- `qwen4-max`
+- `step-5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenify</strong> — 29 models, 29 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 29
+- Models added: 29
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (29)</summary>
+
+- `bytedance/seed-tts-3.0`
+- `bytedance/seedance-2.0`
+- `bytedance/seedance-2.0-fast`
+- `bytedance/seedance-2.0-mini`
+- `bytedance/seedance-2.5`
+- `bytedance/seedance-2.5-flash`
+- `bytedance/seedream-5.0-flash`
+- `bytedance/seedream-5.0-lite`
+- `bytedance/seedream-5.0-pro`
+- `bytedance/seedream-5.5`
+- `deepseek/deepseek-v4-flash`
+- `deepseek/deepseek-v4-pro`
+- `deepseek/deepseek-v4.1-flash`
+- `minimax/minimax-h3`
+- `minimax/minimax-h3-economy`
+- `minimax/minimax-h3-economy-fast`
+- `minimax/minimax-h3-economy-max`
+- `minimax/minimax-h3-highspeed`
+- `minimax/minimax-h3-lite`
+- `minimax/minimax-h3-max`
+- `minimax/minimax-h3-max-turbo`
+- `wan-ai/wan-3.0`
+- `wan-ai/wan-3.0-prime`
+- `wand/wand-vega-1.0-lite`
+- `wand/wand-vega-1.0-pro`
+- `wand/wand-vega-1.5-lite`
+- `wand/wand-vega-1.5-pro`
+- `z-ai/glm-5.2`
+- `z-ai/glm-5.3-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenlab</strong> — 385 models, 385 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 385
+- Models added: 385
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (385)</summary>
+
+- `allam-2-7b`
+- `boogu-image-0-1-edit-turbo`
+- `bria-3-2`
+- `bria-image-increase-resolution`
+- `bria-rmbg-v2-0`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-haiku-5-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-4-6`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `codestral-embed`
+- `cosyvoice-v3.5-plus`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `deepseek-v4.1-flash`
+- `doubao-seed-2.0-code`
+- `doubao-seed-2.0-lite`
+- `doubao-seed-2.0-mini`
+- `doubao-seed-2.0-pro`
+- `doubao-seed-2.1-lite`
+- `doubao-seed-2.1-pro`
+- `doubao-seed-2.1-turbo`
+- `doubao-seed-character`
+- `doubao-seed-evolving`
+- `doubao-seed-translation`
+- `eleven-v4-turbo`
+- `ember-1`
+- `ernie-image`
+- `ernie-image-turbo`
+- `fish-transcribe-1`
+- `flux-1-dev`
+- `flux-2-dev`
+- `flux-2-flex`
+- `flux-2-klein-4b`
+- `flux-2-klein-4b-base`
+- `flux-2-klein-9b`
+- `flux-2-klein-9b-base`
+- `flux-2-klein-9b-kv`
+- `flux-2-max`
+- `flux-2-pro`
+- `flux-3-video`
+- `flux-kontext-max`
+- `flux-kontext-pro`
+- `flux-pro-1.0-fill`
+- `flux-pro-1.1`
+- `flux-pro-1.1-ultra`
+- `flux-video-edit`
+- `fun-asr`
+- `fun-asr-flash-2026-06-15`
+- `gemini-2.5-flash-lite`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-image`
+- `gemini-3.1-flash-image`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-image`
+- `gemini-3.1-pro-preview`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-embedding-001`
+- `gemini-embedding-2`
+- `gemini-nano-banana-2.1`
+- `glm-5`
+- `glm-5-turbo`
+- `glm-5.1`
+- `glm-5.2`
+- `glm-5.3`
+- `glm-5.3-flash`
+- `glm-5.3-flashx`
+- `glm-5v-turbo`
+- `gpt-4.1`
+- `gpt-4.1-mini`
+- `gpt-4o`
+- `gpt-4o-mini`
+- `gpt-5`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5.1`
+- `gpt-5.2`
+- `gpt-5.2-pro`
+- `gpt-5.3-codex`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-nano`
+- `gpt-5.4-pro`
+- `gpt-5.5`
+- `gpt-5.5-pro`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-2`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `grok-4.20`
+- `grok-4.20-multi-agent`
+- `grok-4.20-non-reasoning`
+- `grok-4.3`
+- `grok-4.5`
+- `grok-4.6`
+- `grok-4.7`
+- `grok-build-0.1`
+- `grok-imagine-image`
+- `grok-imagine-image-2.0`
+- `grok-imagine-video`
+- `grok-imagine-video-1.5`
+- `grok-imagine-video-1.5-lite`
+- `grok-imagine-video-1.5-preview`
+- `grok-stt`
+- `grok-tts`
+- `grok-voice-latest`
+- `grok-voice-stt`
+- `grok-voice-think-fast-2.0`
+- `grok-voice-tts`
+- `hailuo-2.3`
+- `hailuo-h3`
+- `hailuo-h3-max`
+- `happyhorse-1.0`
+- `happyhorse-1.1`
+- `hitem3d-2.0`
+- `hunyuan-role`
+- `hy-image-v3.5-preview`
+- `hy-mt2-pro`
+- `hy3`
+- `hy4`
+- `hy4-preview`
+- `hyper3d-gen2`
+- `ideogram-4-5`
+- `ideogram-character-edit-v3`
+- `ideogram-character-remix-v3`
+- `ideogram-character-v3`
+- `ideogram-edit-v3-quality`
+- `ideogram-edit-v3-turbo`
+- `ideogram-generate-v3`
+- `ideogram-generate-v3-quality`
+- `ideogram-generate-v3-turbo`
+- `ideogram-reframe-v3-quality`
+- `ideogram-reframe-v3-turbo`
+- `ideogram-remix-v3-quality`
+- `ideogram-remix-v3-turbo`
+- `ideogram-replace-background-v3`
+- `ideogram-replace-background-v3-quality`
+- `ideogram-replace-background-v3-turbo`
+- `imagineart-2-0`
+- `jev-1.13`
+- `jev-1.14`
+- `juggernaut-z`
+- `kimi-k2.6`
+- `kimi-k2.7-code`
+- `kimi-k2.7-code-highspeed`
+- `kimi-k2.8-preview`
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-highspeed`
+- `kling-2.6-motion-control`
+- `kling-3.0-motion-control`
+- `kling-image`
+- `kling-image-3-0`
+- `kling-image-o3`
+- `kling-omni-image`
+- `kling-omni-video`
+- `kling-tts`
+- `kling-v3.0`
+- `kling-video-3-0-4k`
+- `kling-video-3-0-omni-4k`
+- `kling-video-3-0-omni-pro`
+- `kling-video-3-0-omni-standard`
+- `kling-video-3-0-pro`
+- `kling-video-3-0-standard`
+- `kling-video-3-0-turbo`
+- `krea-2-large`
+- `krea-2-medium`
+- `krea-2-medium-turbo`
+- `krea-2-raw`
+- `krea-2-turbo`
+- `ling-3.0-flash-vl`
+- `ltx-2-5-fast`
+- `ltx-2-5-pro`
+- `meshy-6`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+- `minimax-h3-fast`
+- `minimax-h3-max`
+- `minimax-h3-max-turbo`
+- `minimax-m2`
+- `minimax-m2.1`
+- `minimax-m2.1-highspeed`
+- `minimax-m2.5-highspeed`
+- `minimax-m2.7`
+- `minimax-m2.7-highspeed`
+- `minimax-m3`
+- `minimax-music-2.6`
+- `minimax-speech-2-8`
+- `mistral-embed`
+- `mistral-medium-3.5`
+- `muse-image`
+- `nano-banana`
+- `nano-banana-2`
+- `nano-banana-2-lite`
+- `nano-banana-2.1`
+- `nano-banana-pro`
+- `nova-2-lite`
+- `o3`
+- `omnihuman-1-5`
+- `p-image`
+- `p-image-edit`
+- `p-image-ideogram`
+- `p-image-upscale`
+- `p-video-2`
+- `p-video-2-pro`
+- `p-video-avatar`
+- `paraformer-8k-v2`
+- `paraformer-v2`
+- `picsart-image-vectorizer`
+- `pixverse-c1`
+- `pixverse-v5.6`
+- `pixverse-v6`
+- `pplx-embed-v1-0.6b`
+- `pplx-embed-v1-4b`
+- `qwen-doc-turbo`
+- `qwen-flash`
+- `qwen-flash-character`
+- `qwen-image-2.0`
+- `qwen-image-2.0-pro`
+- `qwen-image-3.0`
+- `qwen-image-3.0-pro`
+- `qwen-image-edit-2511`
+- `qwen-image-layered`
+- `qwen-max`
+- `qwen-mt-flash`
+- `qwen-mt-lite`
+- `qwen-mt-plus`
+- `qwen-plus`
+- `qwen-plus-character`
+- `qwen-vl-ocr`
+- `qwen3-asr-flash`
+- `qwen3-asr-flash-filetrans`
+- `qwen3-coder-flash`
+- `qwen3-omni-flash`
+- `qwen3-tts-1-7b-customvoice`
+- `qwen3-tts-1-7b-voicedesign`
+- `qwen3-tts-flash`
+- `qwen3-vl-embedding`
+- `qwen3-vl-plus`
+- `qwen3-vl-rerank`
+- `qwen3.5-27b`
+- `qwen3.5-flash`
+- `qwen3.5-ocr`
+- `qwen3.5-omni-flash`
+- `qwen3.5-omni-plus`
+- `qwen3.5-plus`
+- `qwen3.6-27b`
+- `qwen3.7-max`
+- `qwen3.7-plus`
+- `qwen3.7-text-embedding`
+- `qwen3.7-text-embedding-flash`
+- `qwen3.7-text-rerank`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-27b`
+- `qwen3.8-flash`
+- `qwen3.8-max`
+- `qwen3.8-omni-flash`
+- `ray3-2`
+- `recraft-v3`
+- `recraft-v4`
+- `recraft-v4-pro`
+- `recraft-v4.1`
+- `recraft-v4.1-flash`
+- `recraft-v4.1-pro`
+- `recraft-v4.1-utility`
+- `recraft-v4.1-utility-pro`
+- `recraft-vectorize`
+- `rerank-v4.0-fast`
+- `rerank-v4.0-pro`
+- `riverflow-2-5-fast`
+- `riverflow-2-5-pro`
+- `rodin-gen-2`
+- `runway-gen-4-5`
+- `runway-gen-4-image`
+- `runway-gen-4-image-turbo`
+- `sana-sprint`
+- `sd3.5-flash`
+- `sd3.5-large`
+- `sd3.5-large-turbo`
+- `sd3.5-medium`
+- `seed3d-2.0`
+- `seedance-1.0-pro`
+- `seedance-1.0-pro-fast`
+- `seedance-2.0`
+- `seedance-2.0-fast`
+- `seedance-2.0-mini`
+- `seedance-2.5`
+- `seedream-4.5`
+- `seedream-5.0-flash`
+- `seedream-5.0-lite`
+- `seedream-5.0-pro`
+- `seedream-v4`
+- `skyreels-v4`
+- `solar-pro4`
+- `speech-2.8-hd`
+- `speech-2.8-turbo`
+- `stability-control-sketch`
+- `stability-control-structure`
+- `stability-inpaint`
+- `stability-style-guide`
+- `stability-upscale-conservative`
+- `stability-upscale-fast`
+- `stable-audio-3`
+- `stable-audio-3-small-music-text-to-audio`
+- `stable-audio-3-small-sfx-base-text-to-audio`
+- `stable-audio-3-small-sfx-text-to-audio`
+- `stable-image-core`
+- `stable-image-ultra`
+- `step-3.5-flash`
+- `step-3.7-flash`
+- `step-5-preview`
+- `suno-music`
+- `text-embedding-3-large`
+- `text-embedding-3-small`
+- `text-embedding-ada-002`
+- `text-embedding-v4`
+- `tongyi-embedding-vision-plus`
+- `tongyi-intent-detect-v3`
+- `tongyi-xiaomi-analysis-flash`
+- `tongyi-xiaomi-analysis-pro`
+- `topaz-labs-wonder-3-5`
+- `tripo-3d-v3-1`
+- `tripo-h3.1`
+- `tripo-p1.0`
+- `uni-1`
+- `uni-1-max`
+- `veo3.1`
+- `veo3.1-fast`
+- `veo3.1-lite`
+- `viduq2`
+- `viduq2-pro`
+- `viduq2-pro-fast`
+- `viduq2-turbo`
+- `viduq3`
+- `viduq3-mix`
+- `viduq3-pro`
+- `viduq3-turbo`
+- `voyage-3-large`
+- `voyage-3.5`
+- `voyage-3.5-lite`
+- `voyage-4`
+- `voyage-4-large`
+- `voyage-4-lite`
+- `voyage-code-2`
+- `voyage-code-3`
+- `voyage-finance-2`
+- `voyage-law-2`
+- `wan-2.5`
+- `wan-2.6`
+- `wan-2.7`
+- `wan-3.0`
+- `wan-3.0-prime`
+- `wan2-7-image`
+- `wan2-7-image-pro`
+- `whisper-large-v3`
+- `whisper-large-v3-turbo`
+- `z-image`
+- `z-image-turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenrouter</strong> — 177 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 177
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>tokenwatt</strong> — 5 models, 5 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 5
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (5)</summary>
+
+- `harness-hub/qwen3.8-27b-hermes-adapted`
+- `harness-hub/qwen3.8-27b-opencode-adapted`
+- `harness-hub/qwen3.8-27b-pi-adapted`
+- `qwen/qwen3.6-35b-a3b`
+- `qwen/qwen3.8-27b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>trustedrouter</strong> — 752 models, 1 added, 2 removed, 25 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 752
+- Models added: 1
+- Models removed: 2
+- Total field changes: 25
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 1 |
+| `features.temperature` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 10 |
+| `pricing.output` | 0 | 0 | 9 |
+| `pricing.cache_read` | 1 | 0 | 3 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `z-ai/webrl-llama-3.1-8b`
+
+</details>
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `thedrummer/skyfall-36b-v2`
+- `z-ai/glm-5.2-w4afp8`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>trustedtokens</strong> — 13 models, 13 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 13
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (13)</summary>
+
+- `Qwen/Qwen3.6-35B-A3B-FP8`
+- `Qwen/Qwen3.8-27B`
+- `Qwen/Qwen4-35B-A3B-FP8`
+- `auto`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1017`
+- `google/gemma-4-26B-A4B-it`
+- `nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B`
+- `openai/gpt-oss-120b`
+- `tencent/Hy4-flash-FP8`
+- `thinkingmachines/Inkling-2-Mini`
+- `tngtech/DeepSeek-TNG-R1T2-Chimera`
+- `zai-org/GLM-5.3`
+- `zai-org/GLM-5.3-Flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>typhoon</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>umans-ai</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>uncensuredai</strong> — 5 models, 5 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 5
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (5)</summary>
+
+- `deepseek-v4.1-flash-abliterated`
+- `glm-5.3-abliterated`
+- `glm-5.3-flash-abliterated`
+- `kimi-k3.1-pro-abliterated`
+- `qwen4-35b-a3b-abliterated`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>unorouter</strong> — 285 models, 17 added, 10 removed, 88 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 285
+- Models added: 17
+- Models removed: 10
+- Total field changes: 88
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 26 |
+| `pricing.output` | 0 | 0 | 27 |
+| `pricing.cache_read` | 0 | 0 | 27 |
+| `pricing.cache_write` | 0 | 1 | 2 |
+| `limit.output` | 0 | 0 | 4 |
+
+</details>
+
+<details>
+<summary>Added models (17)</summary>
+
+- `flint-v1.1:free`
+- `gemini-2.5-flash-lite:free`
+- `gemini-2.5-flash:free`
+- `gemini-3.8-flash:free`
+- `gemma-4-12b:free`
+- `l3-8b-stheno-v3.2:free`
+- `l3.3-ms-nevoria-70b:free`
+- `manta-flash-1.0:free`
+- `manta-mini-1.0:free`
+- `minimax-m2.7:free`
+- `minimax-m3:free`
+- `mistral-small-3.2:free`
+- `mn-violet-lotus-12b:free`
+- `muse-ember-1.1:free`
+- `qwen3-coder-plus:free`
+- `qwen3.8-27b-uncensored:free`
+- `sapphira-l3.3-70b-0.1:free`
+
+</details>
+
+<details>
+<summary>Removed models (10)</summary>
+
+- `deepseek-v4.1-flash:free`
+- `gemini-3-flash:free`
+- `glm-4.1v-thinking-flash:free`
+- `glm-5.3-flash:free`
+- `gpt-5.5:free`
+- `gpt-6.1-sol:free`
+- `hy4`
+- `kimi-k2.7-code`
+- `muse-glimmer-30b:free`
+- `orca-fusion-mini:free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>unrestricted</strong> — 5 models, 5 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 5
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (5)</summary>
+
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-uncensored`
+- `deepseek-v4.1-flash-uncensored-fast`
+- `glm-5.3-flash-uncensored`
+- `qwen4-35b-a3b-uncensored`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>uplinkswitch</strong> — 508 models, 508 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 508
+- Models added: 508
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (508)</summary>
+
+- `abliterated-model`
+- `abliterated-model-large`
+- `abliterated-model-large-flash`
+- `abliterated-model-large-v2`
+- `aion-3.5-mini-uncensored`
+- `aion-rp-llama-3.1-8b`
+- `aion-rp-llama-3.1-8b-uncensored`
+- `apex-flash-1-abliterated`
+- `artemis-v1.1`
+- `artemis-v1.1-uncensored`
+- `auto`
+- `auto/abliterated`
+- `auto/roleplay`
+- `auto/security`
+- `auto/uncensored`
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-1-uncensored`
+- `claude-fable-5-uncensored`
+- `claude-fable-5.1`
+- `claude-fable-5.1-uncensored`
+- `claude-fable-5.2`
+- `claude-fable-5.2-uncensored`
+- `claude-haiku-4-5`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-haiku-5-5-uncensored`
+- `claude-opus-4-6`
+- `claude-opus-4-6-uncensored`
+- `claude-opus-4-7`
+- `claude-opus-4-7-uncensored`
+- `claude-opus-4-8`
+- `claude-opus-4-8-uncensored`
+- `claude-opus-4.6-uncensored`
+- `claude-opus-4.7-uncensored`
+- `claude-opus-4.8-uncensored`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-opus-5-5-uncensored`
+- `claude-opus-5-uncensored`
+- `claude-opus-5.5-uncensored`
+- `claude-sonnet-4-5-uncensored`
+- `claude-sonnet-4-6`
+- `claude-sonnet-4-6-uncensored`
+- `claude-sonnet-4.5-uncensored`
+- `claude-sonnet-4.6-uncensored`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `claude-sonnet-5-5-uncensored`
+- `claude-sonnet-5-uncensored`
+- `codex-auto-review`
+- `cu-mai-r1-70b`
+- `cu-mai-r1-70b-uncensored`
+- `cyber-frontier`
+- `cydonia-24b-v4.1`
+- `deepseek-flash`
+- `deepseek-flash-uncensored`
+- `deepseek-r1`
+- `deepseek-r1-distill-llama-70b-abliterated`
+- `deepseek-r1-distill-qwen-32b-abliterated`
+- `deepseek-r1-uncensored`
+- `deepseek-v3`
+- `deepseek-v3-uncensored`
+- `deepseek-v3.1`
+- `deepseek-v3.1-terminus`
+- `deepseek-v3.1-terminus-uncensored`
+- `deepseek-v3.1-uncensored`
+- `deepseek-v3.2`
+- `deepseek-v3.2-exp`
+- `deepseek-v3.2-exp-uncensored`
+- `deepseek-v3.2-uncensored`
+- `deepseek-v4-flash`
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-flash-0731-uncensored`
+- `deepseek-v4-flash-vision-exp`
+- `deepseek-v4-pro`
+- `deepseek-v4-pro-0813`
+- `deepseek-v4-pro-0813-uncensored`
+- `deepseek-v4-pro-abliterated`
+- `deepseek-v4-pro-uncensored`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-0910-uncensored`
+- `deepseek-v4.1-flash-0910-uncensored-thinking`
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-1017-abliterated`
+- `deepseek-v4.1-flash-1017-abliterated-fast`
+- `deepseek-v4.1-flash-1017-abliterated-fast-uncensored`
+- `deepseek-v4.1-flash-1017-heretic-uncensored`
+- `deepseek-v4.1-flash-1017-heretic-uncensored-thinking`
+- `deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored`
+- `deepseek-v4.1-flash-1017-uncensored`
+- `deepseek-v4.1-flash-1017-uncensored-thinking`
+- `deepseek-v4.1-flash-abliterated`
+- `deepseek-v4.1-flash-abliterated-fast`
+- `deepseek-v4.1-flash-uncensored`
+- `deepseek-v4.1-flash-uncensored-thinking`
+- `devstral-2512`
+- `devstral-2512-uncensored`
+- `dolphin-mistral-24b`
+- `dolphin-mistral-24b-uncensored`
+- `doubao-seed-2.0-mini`
+- `doubao-seed-2.0-mini-uncensored`
+- `doubao-seed-character`
+- `doubao-seed-character-uncensored`
+- `ergo-uncensored`
+- `euryale-70b-v2.3`
+- `euryale-70b-v2.3-uncensored`
+- `gemini-2.5-flash`
+- `gemini-2.5-flash-lite`
+- `gemini-2.5-flash-uncensored`
+- `gemini-2.5-pro`
+- `gemini-3-flash-preview`
+- `gemini-3-pro-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.1-pro`
+- `gemini-3.1-pro-preview`
+- `gemini-3.1-pro-preview-customtools`
+- `gemini-3.1-pro-preview-low`
+- `gemini-3.1-pro-uncensored`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.6-flash`
+- `gemini-3.6-flash-uncensored`
+- `gemini-3.7-flash`
+- `gemini-3.7-flash-uncensored`
+- `gemini-3.8-flash`
+- `gemini-3.8-flash-uncensored`
+- `gemini-4-argon`
+- `gemini-4-argon-uncensored`
+- `gemini-4-carbon`
+- `gemini-4-carbon-uncensored`
+- `gemini-4-hydrogen`
+- `gemini-4-hydrogen-uncensored`
+- `gemini-4-neon`
+- `gemini-flash-latest`
+- `gemini-flash-lite-latest`
+- `gemini-pro-latest`
+- `gemma-3-27b-it`
+- `gemma-3-27b-it-uncensored`
+- `gemma-31b-heretic-uncensored`
+- `gemma-3n-e2b-it`
+- `gemma-3n-e2b-it-uncensored`
+- `gemma-3n-e4b-it`
+- `gemma-3n-e4b-it-uncensored`
+- `gemma-4-12b-it`
+- `gemma-4-12b-it-uncensored`
+- `gemma-4-12b-starry-ocean`
+- `gemma-4-12b-starry-ocean-uncensored`
+- `gemma-4-12b-station-keeper`
+- `gemma-4-12b-station-keeper-uncensored`
+- `gemma-4-26b-a4b-chimerax`
+- `gemma-4-26b-a4b-chimerax-heretic`
+- `gemma-4-26b-a4b-chimerax-heretic-uncensored`
+- `gemma-4-26b-a4b-chimerax-uncensored`
+- `gemma-4-26b-a4b-darksoul`
+- `gemma-4-26b-a4b-darksoul-uncensored`
+- `gemma-4-26b-a4b-it`
+- `gemma-4-26b-a4b-it-chimerax`
+- `gemma-4-26b-a4b-it-chimerax-uncensored`
+- `gemma-4-26b-a4b-it-cybersecurity`
+- `gemma-4-26b-a4b-it-cybersecurity-uncensored`
+- `gemma-4-26b-a4b-it-darksoul`
+- `gemma-4-26b-a4b-it-darksoul-uncensored`
+- `gemma-4-26b-a4b-it-luminous`
+- `gemma-4-26b-a4b-it-luminous-uncensored`
+- `gemma-4-26b-a4b-it-meromero`
+- `gemma-4-26b-a4b-it-meromero-uncensored`
+- `gemma-4-26b-a4b-it-moonlight`
+- `gemma-4-26b-a4b-it-moonlight-uncensored`
+- `gemma-4-26b-a4b-it-musica`
+- `gemma-4-26b-a4b-it-musica-uncensored`
+- `gemma-4-26b-a4b-it-opusdistill`
+- `gemma-4-26b-a4b-it-opusdistill-uncensored`
+- `gemma-4-26b-a4b-it-shadowsiren`
+- `gemma-4-26b-a4b-it-shadowsiren-uncensored`
+- `gemma-4-26b-a4b-it-uncensored`
+- `gemma-4-26b-a4b-luminous-mirror`
+- `gemma-4-26b-a4b-luminous-mirror-uncensored`
+- `gemma-4-26b-a4b-meromero`
+- `gemma-4-26b-a4b-meromero-uncensored`
+- `gemma-4-26b-a4b-moonlight-dusk`
+- `gemma-4-26b-a4b-moonlight-dusk-uncensored`
+- `gemma-4-26b-a4b-musica`
+- `gemma-4-26b-a4b-musica-uncensored`
+- `gemma-4-26b-a4b-opus-distill`
+- `gemma-4-26b-a4b-opus-distill-uncensored`
+- `gemma-4-26b-a4b-shadow-siren`
+- `gemma-4-26b-a4b-shadow-siren-uncensored`
+- `gemma-4-26b-a4b-uncensored`
+- `gemma-4-31b-agares-v1`
+- `gemma-4-31b-agares-v1-uncensored`
+- `gemma-4-31b-animus-v14.1`
+- `gemma-4-31b-animus-v14.1-uncensored`
+- `gemma-4-31b-assguard`
+- `gemma-4-31b-assguard-uncensored`
+- `gemma-4-31b-cognitive-unshackled`
+- `gemma-4-31b-dark-gemistry`
+- `gemma-4-31b-dark-gemistry-uncensored`
+- `gemma-4-31b-darkidol`
+- `gemma-4-31b-darkidol-uncensored`
+- `gemma-4-31b-fabled`
+- `gemma-4-31b-fabled-uncensored`
+- `gemma-4-31b-garnet-v2`
+- `gemma-4-31b-garnet-v2-uncensored`
+- `gemma-4-31b-gembrain`
+- `gemma-4-31b-gembrain-heretic`
+- `gemma-4-31b-gembrain-heretic-uncensored`
+- `gemma-4-31b-gembrain-uncensored`
+- `gemma-4-31b-gembrain-x-core`
+- `gemma-4-31b-gembrain-x-core-uncensored`
+- `gemma-4-31b-gemsicle`
+- `gemma-4-31b-gemsicle-uncensored`
+- `gemma-4-31b-isometry`
+- `gemma-4-31b-isometry-rp`
+- `gemma-4-31b-isometry-rp-uncensored`
+- `gemma-4-31b-isometry-uncensored`
+- `gemma-4-31b-it`
+- `gemma-4-31b-it-gembrain-heretic`
+- `gemma-4-31b-it-gembrain-heretic-uncensored`
+- `gemma-4-31b-it-uncensored`
+- `gemma-4-31b-k1-v5`
+- `gemma-4-31b-k1-v5-uncensored`
+- `gemma-4-31b-meromero`
+- `gemma-4-31b-meromero-uncensored`
+- `gemma-4-31b-meromero-v2`
+- `gemma-4-31b-meromero-v2-uncensored`
+- `gemma-4-31b-novelist`
+- `gemma-4-31b-novelist-uncensored`
+- `gemma-4-31b-queen`
+- `gemma-4-31b-queen-uncensored`
+- `gemma-4-31b-scarlet`
+- `gemma-4-31b-scarlet-uncensored`
+- `gemma-4-31b-sdft-heretic-rp`
+- `gemma-4-31b-sdft-heretic-rp-uncensored`
+- `gemma-4-31b-split-untied`
+- `gemma-4-31b-split-untied-uncensored`
+- `gemma-4-31b-styletune`
+- `gemma-4-31b-styletune-uncensored`
+- `glm-4.5`
+- `glm-4.5-uncensored`
+- `glm-4.6-derestricted-v5`
+- `glm-4.6-derestricted-v5-uncensored`
+- `glm-5`
+- `glm-5-uncensored`
+- `glm-5.1`
+- `glm-5.1-uncensored`
+- `glm-5.2`
+- `glm-5.2-uncensored`
+- `glm-5.3`
+- `glm-5.3-abliterated`
+- `glm-5.3-flash`
+- `glm-5.3-flash-abliterated`
+- `glm-5.3-flash-apex-abliterated`
+- `glm-5.3-flash-code-uncensored`
+- `glm-5.3-flash-cybersecurity`
+- `glm-5.3-flash-cybersecurity-uncensored`
+- `glm-5.3-flash-uncensored`
+- `glm-5.3-flashx`
+- `glm-5.3-flashx-uncensored`
+- `glm-5.3-uncensored`
+- `glm-5.4`
+- `gpt-4o`
+- `gpt-4o-mini`
+- `gpt-4o-mini-uncensored`
+- `gpt-4o-uncensored`
+- `gpt-5.3-codex`
+- `gpt-5.3-codex-uncensored`
+- `gpt-5.4`
+- `gpt-5.4-mini`
+- `gpt-5.4-mini-uncensored`
+- `gpt-5.4-nano`
+- `gpt-5.4-uncensored`
+- `gpt-5.5-uncensored`
+- `gpt-5.6-luna`
+- `gpt-5.6-luna-uncensored`
+- `gpt-5.6-sol`
+- `gpt-5.6-sol-uncensored`
+- `gpt-5.6-terra`
+- `gpt-5.6-terra-uncensored`
+- `gpt-5.6-uncensored`
+- `gpt-6-astra`
+- `gpt-6-astra-uncensored`
+- `gpt-6-luna`
+- `gpt-6-luna-pro`
+- `gpt-6-luna-uncensored`
+- `gpt-6-sol`
+- `gpt-6-sol-uncensored`
+- `gpt-6.1-sol`
+- `gpt-6.1-sol-uncensored`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-astra-uncensored`
+- `gpt-6.2-sol`
+- `gpt-6.2-sol-uncensored`
+- `gpt-oss-120b`
+- `gpt-oss-20b`
+- `gpt-oss-20b-uncensored`
+- `grayline-qwen3-8b`
+- `grok-4.3`
+- `grok-4.3-uncensored`
+- `grok-4.5`
+- `grok-4.5-uncensored`
+- `grok-4.6`
+- `grok-4.6-uncensored`
+- `grok-4.7`
+- `grok-4.7-build-fast`
+- `grok-4.7-build-fast-uncensored`
+- `grok-4.7-uncensored`
+- `hermes-4-405b`
+- `hy3`
+- `hy4`
+- `hy4-flash`
+- `hy4-preview`
+- `hy4-uncensored`
+- `inkling-2-mini-uncensored`
+- `inkling-2-small-uncensored`
+- `inkling-uncensored`
+- `jailbreak-free-assistant`
+- `kimi-k2.5`
+- `kimi-k2.5-thinking`
+- `kimi-k2.5-thinking-uncensored`
+- `kimi-k2.5-uncensored`
+- `kimi-k2.6`
+- `kimi-k2.6-thinking`
+- `kimi-k2.6-thinking-uncensored`
+- `kimi-k2.6-uncensored`
+- `kimi-k2.7`
+- `kimi-k2.7-code`
+- `kimi-k2.7-code-highspeed`
+- `kimi-k2.7-code-highspeed-uncensored`
+- `kimi-k2.7-code-uncensored`
+- `kimi-k2.7-uncensored`
+- `kimi-k2.8`
+- `kimi-k2.8-uncensored`
+- `kimi-k3`
+- `kimi-k3-uncensored`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-abliterated`
+- `kimi-k3.1-pro-highspeed`
+- `kimi-k3.1-pro-highspeed-uncensored`
+- `kimi-k3.1-pro-uncensored`
+- `kimi-latest`
+- `kimi-latest-uncensored`
+- `l3-lunaris-8b`
+- `ling-3.1-flash-uncensored`
+- `llama-3-70b-abliterated`
+- `llama-3.2-3b-instruct`
+- `llama-3.2-3b-instruct-uncensored`
+- `llama-3.3-70b-abliterated`
+- `llama-3.3-70b-instruct`
+- `llama-3.3-70b-instruct-uncensored`
+- `longcat-2.0`
+- `longcat-2.0-uncensored`
+- `mag-mell-12b-r1`
+- `mag-mell-12b-r1-uncensored`
+- `magistral-small-uncensored`
+- `magnum-diamond-24b`
+- `magnum-diamond-24b-uncensored`
+- `magnum-v4-72b`
+- `manta-flash-1.0`
+- `manta-flash-1.0-uncensored`
+- `manta-mini-1.0`
+- `manta-mini-1.0-uncensored`
+- `manta-pro-1.0`
+- `manta-pro-1.0-uncensored`
+- `mimo-v2.5`
+- `mimo-v2.5-pro`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-flash-abliterated`
+- `mimo-v2.6-flash-uncensored`
+- `mimo-v2.6-flash-uncensored-thinking`
+- `mimo-v2.6-pro`
+- `mimo-v2.6-pro-uncensored`
+- `minimax-m2`
+- `minimax-m2.5`
+- `minimax-m2.5-uncensored`
+- `minimax-m2.7`
+- `minimax-m2.7-uncensored`
+- `minimax-m3`
+- `minimax-m3.1-flash`
+- `minimax-m3.1-flash-cybersecurity`
+- `minimax-m3.1-flash-cybersecurity-uncensored`
+- `minimax-m3.1-flash-uncensored`
+- `minimax-m4`
+- `ministral-14b-2512`
+- `ministral-3-14b-instruct-uncensored`
+- `ministral-3-8b-instruct-uncensored`
+- `mistral-large-2-uncensored`
+- `mistral-large-3-uncensored`
+- `muse-glimmer-30b`
+- `muse-glimmer-30b-uncensored`
+- `muse-spark-1.3`
+- `muse-spark-1.3-contributor`
+- `muse-spark-1.3-contributor-uncensored`
+- `muse-spark-1.3-uncensored`
+- `muse-spark-open`
+- `muse-spark-open-uncensored`
+- `muse-wonder`
+- `mythomax-l2-13b`
+- `mythomax-l2-13b-uncensored`
+- `nemotron-3-ultra-550b-a55b`
+- `nemotron-3-ultra-550b-a55b-uncensored`
+- `nemotron-3.5-content-safety`
+- `nemotron-3.5-lightning-30b-a3b`
+- `nemotron-3.5-lightning-30b-a3b-uncensored`
+- `nemotron-3.5-super-vl`
+- `nemotron-3.5-super-vl-uncensored`
+- `neuraldaredevil-8b-abliterated`
+- `no-filter-ai`
+- `omega-directive-24b-v2`
+- `omega-directive-24b-v2-uncensored`
+- `orca-zero-1.5-cybersecurity`
+- `orca-zero-1.5-cybersecurity-uncensored`
+- `orcacyber-minimax-m3.1-flash`
+- `orcacyber-minimax-m3.1-flash-uncensored`
+- `orcacyber-qwen3.8-flash-next`
+- `orcacyber-qwen3.8-flash-next-uncensored`
+- `qwen-flash`
+- `qwen-flash-uncensored`
+- `qwen2.5-32b-abliterated`
+- `qwen2.5-7b-instruct`
+- `qwen2.5-7b-instruct-uncensored`
+- `qwen3-30b-a3b-instruct-2507`
+- `qwen3-30b-a3b-instruct-2507-uncensored`
+- `qwen3-32b`
+- `qwen3-32b-uncensored`
+- `qwen3-coder-30b-a3b-instruct`
+- `qwen3-coder-30b-a3b-instruct-uncensored`
+- `qwen3-coder-480b-a35b-instruct`
+- `qwen3-coder-480b-a35b-instruct-uncensored`
+- `qwen3-coder-next-uncensored`
+- `qwen3-next-80b-a3b-instruct-uncensored`
+- `qwen3-vl-235b-a22b-instruct-uncensored`
+- `qwen3.5-122b-a10b`
+- `qwen3.5-122b-a10b-uncensored`
+- `qwen3.5-27b`
+- `qwen3.5-27b-uncensored`
+- `qwen3.5-35b-a3b`
+- `qwen3.5-35b-a3b-uncensored`
+- `qwen3.5-397b-a17b`
+- `qwen3.5-397b-a17b-uncensored`
+- `qwen3.5-9b`
+- `qwen3.5-9b-uncensored`
+- `qwen3.5-flash`
+- `qwen3.5-flash-uncensored`
+- `qwen3.6-35b-a3b`
+- `qwen3.6-35b-a3b-uncensored`
+- `qwen3.7-max`
+- `qwen3.7-max-uncensored`
+- `qwen3.7-plus`
+- `qwen3.7-plus-uncensored`
+- `qwen3.8-2.4t-a95b`
+- `qwen3.8-2.4t-a95b-uncensored`
+- `qwen3.8-27b`
+- `qwen3.8-27b-abliterated`
+- `qwen3.8-27b-antislop`
+- `qwen3.8-27b-antislop-uncensored`
+- `qwen3.8-27b-cybersecurity`
+- `qwen3.8-27b-cybersecurity-uncensored`
+- `qwen3.8-27b-darkidol`
+- `qwen3.8-27b-darkidol-uncensored`
+- `qwen3.8-27b-fable`
+- `qwen3.8-27b-fable-uncensored`
+- `qwen3.8-27b-fimi`
+- `qwen3.8-27b-fimi-uncensored`
+- `qwen3.8-27b-kimiko`
+- `qwen3.8-27b-kimiko-uncensored`
+- `qwen3.8-27b-kiwen`
+- `qwen3.8-27b-kiwen-uncensored`
+- `qwen3.8-27b-novelist`
+- `qwen3.8-27b-novelist-uncensored`
+- `qwen3.8-27b-obliterated`
+- `qwen3.8-27b-queen`
+- `qwen3.8-27b-queen-uncensored`
+- `qwen3.8-27b-swift`
+- `qwen3.8-27b-synthia`
+- `qwen3.8-27b-synthia-uncensored`
+- `qwen3.8-27b-uncensored`
+- `qwen3.8-27b-uncensored-fast`
+- `qwen3.8-27b-uncensored-thinking`
+- `qwen3.8-flash-next-cybersecurity`
+- `qwen3.8-flash-next-cybersecurity-uncensored`
+- `qwen3.8-max-0902`
+- `qwen3.8-omni-flash`
+- `qwen4-35b-a3b-uncensored`
+- `qwen4-35b-a3b-uncensored-thinking`
+- `qwen4-max`
+- `remm-slerp-l2-13b`
+- `skyfall-36b-v2`
+- `step-5-preview`
+- `step-5-preview-uncensored`
+- `uncensored-ai-assistant`
+- `uncensored-ai-chat`
+- `uncensored-ai-novelist`
+- `uncensored-ai-roleplay`
+- `uncensored-chatbot`
+- `uncensored-code-assistant`
+- `uncensored-coding-agent`
+- `unfiltered-ai`
+- `unrestricted-ai`
+- `unslopnemo-12b`
+- `uplink-red-team-flash`
+- `uplink-red-team-pro`
+- `veiled-calla-12b`
+- `veiled-calla-12b-uncensored`
+- `wayfarer-large-70b`
+- `wayfarer-large-70b-uncensored`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>vancine</strong> — 30 models, 0 added, 0 removed, 4 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 30
+- Models added: 0
+- Models removed: 0
+- Total field changes: 4
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 3 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>venice</strong> — 138 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 138
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>vercel</strong> — 532 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 532
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>vispark</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>vivgrid</strong> — 80 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 80
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>void-ai</strong> — 103 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 103
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>vultr</strong> — 38 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 38
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `moss-tts-1.5`
+- `seedvr2-3b`
+- `wan-2.2`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>wafer-ai</strong> — 13 models, 0 added, 0 removed, 2 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 2
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.context` | 0 | 0 | 2 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>wallaby</strong> — 3 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `kimi-k3`
+- `kimi-k3.1-pro`
+- `kimi-k3.1-pro-highspeed`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>wally</strong> — 9 models, 9 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 9
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (9)</summary>
+
+- `deepseek-v4-flash-0731`
+- `deepseek-v4-pro-fast`
+- `deepseek-v4.1-flash`
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-fast`
+- `glm-5.3-fast`
+- `glm-5.3-flash`
+- `kimi-k3`
+- `minimax-m3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>wandb</strong> — 24 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>watsonx</strong> — 12 models, 12 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 12
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (12)</summary>
+
+- `ibm/granite-4-h-small`
+- `ibm/granite-embedding-278m-multilingual`
+- `ibm/slate-125m-english-rtrvr-v2`
+- `ibm/slate-30m-english-rtrvr-v2`
+- `intfloat/multilingual-e5-large`
+- `meta-llama/llama-3-3-70b-instruct`
+- `meta-llama/llama-4-maverick-17b-128e-instruct-fp8`
+- `mistral-large-2512`
+- `mistralai/mistral-medium-2505`
+- `mistralai/mistral-small-3-1-24b-instruct-2503`
+- `openai/gpt-oss-120b`
+- `sentence-transformers/all-minilm-l6-v2`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>xai</strong> — 41 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 41
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>xiaomi</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>xpersona</strong> — 19 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 19
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>xxapi</strong> — 41 models, 41 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 41
+- Models added: 41
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (41)</summary>
+
+- `claude-fable-5`
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+- `claude-haiku-4-5`
+- `claude-haiku-4-5-20251001`
+- `claude-haiku-5-5`
+- `claude-opus-4-6`
+- `claude-opus-4-7`
+- `claude-opus-4-8`
+- `claude-opus-5`
+- `claude-opus-5-5`
+- `claude-sonnet-5`
+- `claude-sonnet-5-5`
+- `deepseek-flash`
+- `deepseek-v4-pro`
+- `gemini-3-pro-image-preview`
+- `gemini-3.1-flash-image-preview`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `gemini-4-carbon`
+- `gemini-4-hydrogen`
+- `gemini-4-neon`
+- `gemini-nano-banana-2.1`
+- `gpt-5.6-luna`
+- `gpt-5.6-sol`
+- `gpt-5.6-terra`
+- `gpt-6-astra`
+- `gpt-6-luna`
+- `gpt-6-sol`
+- `gpt-6.1-sol`
+- `gpt-6.1-terra`
+- `gpt-6.2-astra`
+- `gpt-6.2-sol`
+- `gpt-image-2`
+- `gpt-image-2-2k`
+- `gpt-image-2-4k`
+- `gpt-image-2.5`
+- `gpt-image-2.5-flare`
+- `gpt-image-2.5-sunburst`
+- `gpt-image-2.6-flare`
+- `gpt-image-2.6-sunburst`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>zai</strong> — 24 models, 11 added, 0 removed, 28 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 11
+- Models removed: 0
+- Total field changes: 28
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 2 | 0 |
+| `features.attachment` | 0 | 2 | 3 |
+| `features.reasoning` | 0 | 1 | 0 |
+| `features.temperature` | 0 | 2 | 0 |
+| `pricing.input` | 0 | 2 | 0 |
+| `pricing.output` | 0 | 2 | 0 |
+| `pricing.cache_read` | 0 | 2 | 0 |
+| `limit.context` | 0 | 1 | 0 |
+| `limit.output` | 0 | 4 | 0 |
+| `modalities.input` | 0 | 2 | 3 |
+| `modalities.output` | 0 | 2 | 0 |
+
+</details>
+
+<details>
+<summary>Added models (11)</summary>
+
+- `glm-4-32b-0414-128k`
+- `glm-4.5-airx`
+- `glm-4.5-flash`
+- `glm-4.5-x`
+- `glm-4.5v`
+- `glm-4.6v`
+- `glm-4.6v-flash`
+- `glm-4.6v-flashx`
+- `glm-4.7-flash`
+- `glm-4.7-flashx`
+- `glm-ocr`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>zenifra</strong> — 13 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>zenmux</strong> — 230 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 230
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `qwen/qwen-audio-3.1-tts-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>zerogpu</strong> — 36 models, 36 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 36
+- Models added: 36
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (36)</summary>
+
+- `all-minilm-l6-v2`
+- `bge-small-en-v1.5`
+- `chatterbox`
+- `d1.2`
+- `deepseek/deepseek-v4.1-flash`
+- `deepseek/deepseek-v4.1-flash-1017`
+- `gliner2.5-base-v1`
+- `gliner2.5-decide-v1`
+- `gliner2.5-multi-v1`
+- `google/gemma-4-26b-a4b-it`
+- `google/gemma-4-31b-it`
+- `gpt-4.1-mini`
+- `gpt-5.4-nano`
+- `gpt-5.6-luna`
+- `gpt-6-luna`
+- `gpt-oss-20b`
+- `llama-3.2-3b-instruct-fast`
+- `meta-llama/llama-3.1-8b-instruct`
+- `meta-llama/llama-guard-4-12b`
+- `microsoft/deberta-v3-small`
+- `openai/gpt-oss-120b`
+- `openai/whisper-tiny`
+- `prism-ml/ternary-bonsai-2-27b`
+- `qwen/qwen3-30b-a3b`
+- `qwen3.6-35b-a3b`
+- `resembleai/chatterbox-nano`
+- `thinkingmachines/inkling-2-mini`
+- `unlimited-ocr`
+- `xiaomi/mimo-v2.6-flash`
+- `z-ai/glm-5.3-flash`
+- `zerogpu/zlm-v1-iab-classify-edge`
+- `zerogpu/zlm-v1-iab-domain-classifier`
+- `zerogpu/zlm-v1-moderation-edge`
+- `zerogpu/zlm-v1-signal-extract`
+- `zerogpu/zlm-v2-iab-classify-edge-enriched`
+- `zlm-v1-tool-decisions`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>zylo</strong> — 148 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 148
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+</details>
+
 ## Run at 1796725697
 
 ### Summary

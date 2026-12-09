@@ -1,0 +1,21 @@
+id = "gemini/gemini-nano-banana-2.1"
+name = "gemini/gemini-nano-banana-2.1"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 1.5
+output = 7.5

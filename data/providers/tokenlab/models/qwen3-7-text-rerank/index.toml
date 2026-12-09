@@ -1,0 +1,10 @@
+id = "qwen3.7-text-rerank"
+name = "qwen3.7-text-rerank"
+release_date = "1788220800"
+
+[limit]
+context = 120000
+
+[pricing]
+input = 0.073529411765
+output = 0

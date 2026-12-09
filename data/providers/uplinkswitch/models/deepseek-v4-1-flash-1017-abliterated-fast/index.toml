@@ -1,0 +1,7 @@
+id = "deepseek-v4.1-flash-1017-abliterated-fast"
+name = "deepseek-v4.1-flash-1017-abliterated-fast"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

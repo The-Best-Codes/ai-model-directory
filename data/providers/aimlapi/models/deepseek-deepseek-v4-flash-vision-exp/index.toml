@@ -1,0 +1,11 @@
+id = "deepseek/deepseek-v4-flash-vision-exp"
+name = "DeepSeek V4 Flash Vision Exp"
+release_date = "1787270400"
+
+[limit]
+context = 1048576
+output = 384000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

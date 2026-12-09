@@ -1,0 +1,13 @@
+id = "BAAI/bge-m3"
+name = "BGE M3"
+release_date = "1772550919"
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0105

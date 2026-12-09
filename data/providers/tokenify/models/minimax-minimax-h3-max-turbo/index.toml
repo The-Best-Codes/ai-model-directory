@@ -1,0 +1,10 @@
+id = "minimax/minimax-h3-max-turbo"
+name = "MiniMax H3 Max Turbo"
+
+[limit]
+context = 131072
+output = 8192
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,11 @@
+id = "sambert-zhishuo-v1"
+last_updated = "1742264298"
+name = "Sambert语音合成-知硕"
+release_date = "1742264298"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,21 @@
+id = "gpt-oss-20b"
+name = "GPT-OSS 20B (Groq)"
+release_date = "1788039472"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.105
+output = 0.42

@@ -1,0 +1,6 @@
+id = "kwaivgi/kling-video/v3"
+name = "Kling V3"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

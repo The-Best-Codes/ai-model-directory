@@ -1,0 +1,11 @@
+id = "zai-org/GLM-4.7-FP8"
+name = "Proxy: zai-org/GLM-4.7"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.11
+input = 0.6
+output = 2.2

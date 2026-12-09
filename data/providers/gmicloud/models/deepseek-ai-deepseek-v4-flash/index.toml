@@ -1,0 +1,11 @@
+id = "deepseek-ai/DeepSeek-V4-Flash"
+name = "DeepSeek-V4-Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0182
+input = 0.091
+output = 0.182

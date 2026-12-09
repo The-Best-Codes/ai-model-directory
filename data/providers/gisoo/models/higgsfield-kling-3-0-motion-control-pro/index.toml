@@ -1,0 +1,7 @@
+id = "higgsfield/kling-3.0-motion-control-pro"
+name = "Kuaishou: Kling 3.0 Motion Control Pro"
+release_date = "1794316130"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

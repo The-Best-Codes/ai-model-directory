@@ -1,0 +1,21 @@
+id = "anthropic-claude-5-sonnet"
+name = "Anthropic Claude Sonnet 5"
+release_date = "1782856178"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 2
+output = 10

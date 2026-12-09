@@ -1,0 +1,6 @@
+id = "meshy/creative-lab/keychain"
+name = "Meshy Creative Lab Keychain"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

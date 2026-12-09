@@ -1,0 +1,7 @@
+id = "minimax/voice-clone"
+name = "MiniMax Voice Clone"
+release_date = "1746548557"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

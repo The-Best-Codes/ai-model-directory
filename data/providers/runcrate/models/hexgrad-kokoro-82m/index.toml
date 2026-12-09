@@ -1,0 +1,7 @@
+id = "hexgrad/Kokoro-82M"
+name = "Kokoro 82M"
+release_date = "1776015681"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

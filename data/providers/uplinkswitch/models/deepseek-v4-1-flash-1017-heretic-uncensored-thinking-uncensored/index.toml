@@ -1,0 +1,6 @@
+id = "deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored"
+name = "deepseek-v4.1-flash-1017-heretic-uncensored-thinking-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

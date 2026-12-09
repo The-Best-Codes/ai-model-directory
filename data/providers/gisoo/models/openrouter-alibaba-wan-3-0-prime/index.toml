@@ -1,0 +1,7 @@
+id = "openrouter/alibaba/wan-3.0-prime"
+name = "Alibaba: Wan 3.0 Prime"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

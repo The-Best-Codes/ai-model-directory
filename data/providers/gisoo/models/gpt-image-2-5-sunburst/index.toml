@@ -1,0 +1,11 @@
+id = "gpt-image-2.5-sunburst"
+name = "GPT Image 2.5 Sunburst"
+release_date = "1789939714"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 11.2
+output = 42

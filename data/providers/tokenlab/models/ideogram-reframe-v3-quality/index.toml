@@ -1,0 +1,7 @@
+id = "ideogram-reframe-v3-quality"
+name = "ideogram-reframe-v3-quality"
+release_date = "1746057600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

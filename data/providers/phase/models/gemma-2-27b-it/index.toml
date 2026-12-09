@@ -1,0 +1,20 @@
+id = "gemma-2-27b-it"
+name = "Google: Gemma 2 27B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.7132
+output = 0.7132

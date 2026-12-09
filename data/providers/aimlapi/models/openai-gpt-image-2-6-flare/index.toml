@@ -1,0 +1,7 @@
+id = "openai/gpt-image-2.6-flare"
+name = "GPT Image 2.6 Flare"
+release_date = "1793836800"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

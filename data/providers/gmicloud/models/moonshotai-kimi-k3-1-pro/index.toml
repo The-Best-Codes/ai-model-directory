@@ -1,0 +1,11 @@
+id = "moonshotai/kimi-k3.1-pro"
+name = "moonshotai/kimi-k3.1-pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 2
+output = 10

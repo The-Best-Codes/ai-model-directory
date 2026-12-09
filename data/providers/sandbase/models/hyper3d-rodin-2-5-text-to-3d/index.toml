@@ -1,0 +1,7 @@
+id = "hyper3d/rodin/2.5/text-to-3d"
+name = "Rodin 2.5 Text to 3D"
+release_date = "1780214471"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,6 @@
+id = "cyber-frontier"
+name = "cyber-frontier"
+
+[features]
+reasoning = true
+tool_call = true

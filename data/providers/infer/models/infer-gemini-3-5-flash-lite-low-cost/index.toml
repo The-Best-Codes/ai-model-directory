@@ -1,0 +1,17 @@
+id = "infer/gemini-3.5-flash-lite:low-cost"
+name = "gemini-3.5-flash-lite (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+cache_write = 0.3
+input = 0.09
+output = 0.74

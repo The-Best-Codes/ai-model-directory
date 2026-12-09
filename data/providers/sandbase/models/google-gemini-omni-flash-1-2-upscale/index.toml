@@ -1,0 +1,6 @@
+id = "google/gemini-omni-flash/1.2/upscale"
+name = "Gemini Omni Flash 1.2 Upscale"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "meshy/6.0-lite/retexture"
+name = "Meshy 6 Lite Retexture"
+release_date = "1791304281"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

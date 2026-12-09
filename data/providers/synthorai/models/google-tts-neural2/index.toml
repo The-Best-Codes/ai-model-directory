@@ -1,0 +1,5 @@
+id = "google-tts-neural2"
+name = "Google TTS Neural2"
+
+[limit]
+input = 4096

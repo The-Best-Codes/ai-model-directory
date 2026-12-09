@@ -1,0 +1,7 @@
+id = "trellis/trellis-2/retexture"
+name = "TRELLIS.2 Retexture"
+release_date = "1772430702"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

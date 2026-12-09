@@ -1,0 +1,10 @@
+id = "bge-m3"
+name = "Bge M3"
+open_weights = true
+release_date = "1774281224"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

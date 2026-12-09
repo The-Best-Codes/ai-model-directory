@@ -1,0 +1,23 @@
+id = "nemotron-3.5-lightning:thinking"
+name = "nemotron-3.5-lightning:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0099973
+input = 0.0499865
+output = 0.199946

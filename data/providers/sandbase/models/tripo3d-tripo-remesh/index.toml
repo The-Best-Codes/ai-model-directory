@@ -1,0 +1,7 @@
+id = "tripo3d/tripo/remesh"
+name = "Tripo Remesh"
+release_date = "1786047834"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

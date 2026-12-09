@@ -1,5 +1,5 @@
 id = "claude-opus-4.6-max-standard-inject-cc"
-name = "Claude Opus 4.6 Max Standard Inject Cc"
+name = "Claude Opus 4.6 Max Reverse CC (Prompt Injected)"
 
 [features]
 attachment = true

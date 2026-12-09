@@ -1,0 +1,11 @@
+id = "tencent/hy-mt2-7b"
+name = "Hy-MT2-7B"
+release_date = "1787097600"
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

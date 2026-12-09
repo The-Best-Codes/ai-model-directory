@@ -1,0 +1,22 @@
+id = "siliconflow/deepseek-r1-0528"
+last_updated = "1769529600"
+name = "SiliconFlow DeepSeek-R1-0528"
+release_date = "1769529600"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 163840
+input = 163840
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.59949496
+output = 2.39797984

@@ -1,0 +1,22 @@
+id = "assistant-pepe-32b"
+name = "assistant-pepe-32b"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 40960
+input = 40960
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0500447
+input = 0.1000894
+output = 0.4504023

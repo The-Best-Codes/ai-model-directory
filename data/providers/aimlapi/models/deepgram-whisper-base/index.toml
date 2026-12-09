@@ -1,0 +1,7 @@
+id = "deepgram/whisper-base"
+name = "Whisper Base"
+release_date = "1767052800"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

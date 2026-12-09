@@ -1,0 +1,12 @@
+id = "kling-v3-turbo-standard"
+name = "kling-v3-turbo-standard"
+release_date = "1796783629"
+
+[limit]
+context = 32000
+input = 32000
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

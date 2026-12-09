@@ -1,0 +1,7 @@
+id = "canopylabs/orpheus-tts"
+name = "Orpheus TTS"
+release_date = "1776384000"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

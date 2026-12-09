@@ -1,0 +1,14 @@
+id = "logits/kimi-k3.1-pro-abliterated"
+name = "logits/kimi-k3.1-pro-abliterated"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 1048576
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]

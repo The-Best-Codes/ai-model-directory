@@ -1,0 +1,25 @@
+id = "qwen3.7-plus"
+name = "Qwen: Qwen3.7 Plus"
+open_weights = false
+release_date = "1780491783"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.07164
+cache_write = 0.44772
+input = 0.3582
+output = 1.4328

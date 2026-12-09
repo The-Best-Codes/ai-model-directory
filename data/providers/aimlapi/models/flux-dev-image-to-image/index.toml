@@ -1,0 +1,7 @@
+id = "flux/dev/image-to-image"
+name = "Flux Dev Image to Image"
+release_date = "1760313600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

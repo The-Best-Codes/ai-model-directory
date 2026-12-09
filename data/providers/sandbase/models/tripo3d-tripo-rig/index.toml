@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/rig"
+name = "Tripo Rig"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

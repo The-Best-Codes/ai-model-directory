@@ -1,0 +1,11 @@
+id = "gpt-5.6-sol"
+name = "GPT-5.6 Sol"
+
+[features]
+reasoning = true
+
+[pricing]
+cache_read = 0.5
+cache_write = 6.25
+input = 5
+output = 30

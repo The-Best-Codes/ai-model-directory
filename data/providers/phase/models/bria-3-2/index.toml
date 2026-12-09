@@ -1,0 +1,6 @@
+id = "bria-3.2"
+name = "Bria 3.2"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

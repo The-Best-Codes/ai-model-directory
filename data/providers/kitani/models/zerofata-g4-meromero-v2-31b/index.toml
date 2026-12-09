@@ -1,0 +1,20 @@
+id = "zerofata/g4-meromero-v2-31b"
+name = "Gemma 4 MeroMero V2 31B"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0.44

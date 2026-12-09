@@ -1,0 +1,7 @@
+id = "alibaba/wan/2.2/animate/replace"
+name = "Wan 2.2 Animate Replace"
+release_date = "1758494052"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

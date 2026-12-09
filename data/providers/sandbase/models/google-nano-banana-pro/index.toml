@@ -1,0 +1,7 @@
+id = "google/nano-banana-pro"
+name = "Nano Banana Pro Text to Image"
+release_date = "1763648685"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

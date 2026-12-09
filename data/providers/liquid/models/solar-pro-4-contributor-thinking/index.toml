@@ -1,0 +1,23 @@
+id = "solar-pro-4-contributor:thinking"
+name = "solar-pro-4-contributor:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 524288
+input = 524288
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.018007974
+input = 0.09003987
+output = 0.36015948

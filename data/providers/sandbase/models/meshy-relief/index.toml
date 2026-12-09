@@ -1,0 +1,7 @@
+id = "meshy/relief"
+name = "Meshy Relief"
+release_date = "1793917860"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

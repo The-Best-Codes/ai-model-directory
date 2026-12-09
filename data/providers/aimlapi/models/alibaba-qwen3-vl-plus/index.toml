@@ -1,0 +1,11 @@
+id = "alibaba/qwen3-vl-plus"
+name = "Qwen3 VL Plus"
+release_date = "1760832000"
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

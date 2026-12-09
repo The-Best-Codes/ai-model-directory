@@ -1,0 +1,6 @@
+id = "gemini/gemini-4-hydrogen"
+name = "gemini/gemini-4-hydrogen"
+
+[pricing]
+input = 1.95
+output = 9.75

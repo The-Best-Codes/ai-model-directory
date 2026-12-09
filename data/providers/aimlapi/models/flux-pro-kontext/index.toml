@@ -1,0 +1,7 @@
+id = "flux-pro/kontext"
+name = "Flux Kontext Pro Image to Image"
+release_date = "1760313600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

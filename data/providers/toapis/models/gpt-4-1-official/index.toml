@@ -1,0 +1,7 @@
+id = "gpt-4.1-official"
+name = "gpt-4.1-official"
+
+[pricing]
+cache_read = 0.419646472
+input = 1.678585888
+output = 6.714343552

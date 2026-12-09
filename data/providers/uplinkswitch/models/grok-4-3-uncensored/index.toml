@@ -1,0 +1,7 @@
+id = "grok-4.3-uncensored"
+name = "grok-4.3-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

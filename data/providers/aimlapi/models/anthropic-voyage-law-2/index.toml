@@ -1,0 +1,9 @@
+id = "anthropic/voyage-law-2"
+name = "Voyage law 2"
+release_date = "1765584000"
+
+[limit]
+context = 16000
+
+[modalities]
+input = [ "text" ]

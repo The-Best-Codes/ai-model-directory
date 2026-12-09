@@ -1,0 +1,11 @@
+id = "qwen/qwen3-embedding-8b"
+name = "Qwen3 Embedding 8B"
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.023960716

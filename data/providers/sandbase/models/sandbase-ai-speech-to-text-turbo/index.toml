@@ -1,0 +1,7 @@
+id = "sandbase-ai/speech-to-text/turbo"
+name = "Canary Speech to Text Turbo"
+release_date = "1743795354"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

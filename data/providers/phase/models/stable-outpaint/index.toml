@@ -1,0 +1,6 @@
+id = "stable-outpaint"
+name = "Stable Image Outpaint"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

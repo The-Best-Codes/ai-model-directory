@@ -1,0 +1,17 @@
+id = "infer/claude-opus-5-5:stable"
+name = "claude-opus-5-5 (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.18
+cache_write = 4.37
+input = 3.5
+output = 17.48

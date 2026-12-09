@@ -1,0 +1,7 @@
+id = "meshy/meshy-v6/multi-image-to-3d"
+name = "Meshy 6 Multi-Image to 3D"
+release_date = "1776960482"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

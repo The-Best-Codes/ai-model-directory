@@ -1,0 +1,22 @@
+id = "grayline-qwen3-8b"
+name = "grayline-qwen3-8b"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+input = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1499373
+input = 0.2998746
+output = 0.2998746

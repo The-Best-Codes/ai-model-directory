@@ -1,0 +1,11 @@
+id = "mimo-v2.6-flash"
+name = "MiMo V2.6 Flash"
+
+[limit]
+context = 1048576
+output = 131072
+
+[pricing]
+cache_read = 0.00145
+input = 0.07145
+output = 0.14285

@@ -1,0 +1,5 @@
+id = "thinkingmachines/inkling-small"
+name = "Inkling Small"
+
+[limit]
+context = 1000000

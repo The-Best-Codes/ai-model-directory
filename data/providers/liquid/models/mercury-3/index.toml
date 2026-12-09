@@ -1,0 +1,22 @@
+id = "mercury-3"
+name = "mercury-3"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0099962
+input = 0.099962
+output = 0.349867

@@ -1,0 +1,17 @@
+id = "infer/gemini-3.1-pro-preview:low-cost"
+name = "gemini-3.1-pro-preview (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12
+cache_write = 1.33
+input = 1.18
+output = 5.3

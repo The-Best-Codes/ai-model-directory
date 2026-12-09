@@ -1,0 +1,7 @@
+id = "mureka/v9.5"
+name = "Mureka V9.5"
+release_date = "1787875200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

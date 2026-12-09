@@ -1,0 +1,7 @@
+id = "ResembleAI/chatterbox-multilingual"
+name = "Chatterbox Multilingual"
+release_date = "1776015681"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

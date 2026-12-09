@@ -1,0 +1,7 @@
+id = "openrouter/x-ai/grok-imagine-video"
+name = "SpaceXSI: Grok Imagine Video"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

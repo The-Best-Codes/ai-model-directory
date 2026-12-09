@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/2.5/inpaint"
+name = "Stable Audio 2.5 Inpaint"
+release_date = "1757504769"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

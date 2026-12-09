@@ -1,0 +1,6 @@
+id = "scaledown/classify"
+name = "Classify"
+release_date = "1791849600"
+
+[limit]
+context = 1000000

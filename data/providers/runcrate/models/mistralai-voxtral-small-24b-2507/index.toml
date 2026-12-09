@@ -1,0 +1,14 @@
+id = "mistralai/Voxtral-Small-24B-2507"
+name = "Voxtral Small 24B 2507"
+release_date = "1778591192"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,11 @@
+id = "openrouter/google/gemini-3.1-flash-tts-preview"
+name = "Google: Gemini 3.1 Flash TTS Preview"
+release_date = "1791480342"
+
+[limit]
+context = 32768
+output = 16384
+
+[pricing]
+input = 1.52975
+output = 30.595

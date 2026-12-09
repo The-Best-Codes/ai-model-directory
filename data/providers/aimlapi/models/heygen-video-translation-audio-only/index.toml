@@ -1,0 +1,7 @@
+id = "heygen/video-translation-audio-only"
+name = "HeyGen Video Translation Audio Only"
+release_date = "1793750400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

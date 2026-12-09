@@ -1,0 +1,15 @@
+id = "openrouter/openai/gpt-image-2.6-sunburst"
+name = "OpenAI: GPT Image 2.6 Sunburst"
+release_date = "1793851812"
+
+[limit]
+context = 400000
+output = 360000
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 7.64875
+output = 45.8925

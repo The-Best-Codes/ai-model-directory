@@ -1,0 +1,6 @@
+id = "bria/video/increase-resolution"
+name = "Video Increase Resolution"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

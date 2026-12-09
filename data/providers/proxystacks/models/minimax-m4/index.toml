@@ -1,0 +1,10 @@
+id = "minimax-m4"
+name = "minimax-m4"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.06
+input = 0.96
+output = 3.72

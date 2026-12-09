@@ -1,0 +1,11 @@
+id = "openai/o3-2025-04-16"
+name = "o3"
+release_date = "1744761600"
+
+[limit]
+context = 200000
+output = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

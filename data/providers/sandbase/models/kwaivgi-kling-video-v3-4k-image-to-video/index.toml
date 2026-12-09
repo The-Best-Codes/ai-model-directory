@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/v3/4k/image-to-video"
+name = "Kling V3 4K Image to Video"
+release_date = "1776956349"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,0 +1,23 @@
+id = "unisound/unisound-u2"
+last_updated = "1786944420"
+name = "unisound/unisound-u2"
+release_date = "1786944420"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 163840
+input = 159744
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.029974748
+input = 0.14987374
+output = 0.29974748

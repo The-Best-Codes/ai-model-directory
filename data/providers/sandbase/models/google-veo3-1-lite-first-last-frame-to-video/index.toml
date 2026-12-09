@@ -1,0 +1,7 @@
+id = "google/veo3.1/lite/first-last-frame-to-video"
+name = "Veo 3.1 Lite First-Last Frame to Video"
+release_date = "1774982181"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

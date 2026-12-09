@@ -1,0 +1,22 @@
+id = "tongyi-xiaomi-analysis-pro"
+last_updated = "1767929509"
+name = "lingque-analysis-pro"
+release_date = "1767929509"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 32768
+input = 28672
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.029974748
+input = 0.14987374
+output = 0.404659098

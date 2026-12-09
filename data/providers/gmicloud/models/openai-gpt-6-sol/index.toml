@@ -1,0 +1,11 @@
+id = "openai/gpt-6-sol"
+name = "GPT-6 Sol"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 2
+output = 10

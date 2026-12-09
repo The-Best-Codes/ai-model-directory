@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-tts"
+name = "Kling TTS"
+release_date = "1757749511"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

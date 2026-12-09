@@ -1,0 +1,22 @@
+id = "tongyi-xiaomi-analysis-flash"
+last_updated = "1767928983"
+name = "lingque-analysis-flash"
+release_date = "1767928983"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 32768
+input = 28672
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0059949496
+input = 0.029974748
+output = 0.059949496

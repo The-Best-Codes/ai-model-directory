@@ -1,0 +1,11 @@
+id = "moonshot/kimi-k2-7-code"
+name = "Kimi K2.7 Code"
+release_date = "1781222400"
+
+[limit]
+context = 262144
+output = 260000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

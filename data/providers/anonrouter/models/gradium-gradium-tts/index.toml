@@ -1,0 +1,7 @@
+id = "gradium/gradium-tts"
+name = "Gradium TTS"
+release_date = "1780617600"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,20 @@
+id = "l3-lunaris-8b"
+name = "Sao10K: Llama 3 8B Lunaris"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0439
+output = 0.0549

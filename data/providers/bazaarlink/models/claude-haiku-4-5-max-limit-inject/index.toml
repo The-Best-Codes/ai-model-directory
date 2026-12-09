@@ -1,0 +1,18 @@
+id = "claude-haiku-4.5-max-limit-inject"
+name = "Claude Haiku 4.5 Max Reverse Limit (Prompt Injected)"
+
+[features]
+attachment = true
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.032
+cache_write = 0.4
+input = 0.32
+output = 1.6

@@ -1,0 +1,5 @@
+id = "gemma-4-26b-a4b-darksoul-uncensored"
+name = "gemma-4-26b-a4b-darksoul-uncensored"
+
+[features]
+tool_call = true

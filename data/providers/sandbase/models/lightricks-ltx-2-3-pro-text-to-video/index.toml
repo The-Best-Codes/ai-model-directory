@@ -1,0 +1,7 @@
+id = "lightricks/ltx-2.3-pro/text-to-video"
+name = "LTX 2.3 Pro Text to Video"
+release_date = "1772724604"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

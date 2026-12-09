@@ -1,0 +1,6 @@
+id = "stable-image-remove-background"
+name = "Stable Image Remove Background"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

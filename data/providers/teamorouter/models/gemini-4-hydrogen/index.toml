@@ -1,0 +1,11 @@
+id = "gemini-4-hydrogen"
+name = "Gemini 4 Hydrogen"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.011925
+input = 0.2385
+output = 1.1925

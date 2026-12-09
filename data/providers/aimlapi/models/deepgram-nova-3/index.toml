@@ -1,0 +1,7 @@
+id = "deepgram/nova-3"
+name = "Nova-3"
+release_date = "1780531200"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

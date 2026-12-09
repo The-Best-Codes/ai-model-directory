@@ -1,0 +1,7 @@
+id = "vidu/q3/reference-to-video/mix"
+name = "Vidu Q3 Reference to Video Mix"
+release_date = "1775665393"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

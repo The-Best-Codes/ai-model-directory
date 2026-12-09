@@ -1,0 +1,5 @@
+id = "jailbreak-free-assistant"
+name = "jailbreak-free-assistant"
+
+[features]
+tool_call = true

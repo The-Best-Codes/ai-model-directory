@@ -1,0 +1,7 @@
+id = "klingai/video-v4-image-to-video"
+name = "Kling 4.0 Image to Video"
+release_date = "1792022400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,5 @@
+id = "reflection/beam-contributor:free"
+name = "Beam 1.0 Contributor"
+
+[limit]
+context = 1048576

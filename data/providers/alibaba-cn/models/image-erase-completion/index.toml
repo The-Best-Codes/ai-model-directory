@@ -1,0 +1,11 @@
+id = "image-erase-completion"
+last_updated = "1724030222"
+name = "Image Erase Completion"
+release_date = "1724030222"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

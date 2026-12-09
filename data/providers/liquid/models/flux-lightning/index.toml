@@ -1,0 +1,12 @@
+id = "flux-lightning"
+name = "flux-lightning"
+release_date = "1796783629"
+
+[limit]
+context = 32001
+input = 32001
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

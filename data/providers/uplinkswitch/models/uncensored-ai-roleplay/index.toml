@@ -1,0 +1,5 @@
+id = "uncensored-ai-roleplay"
+name = "uncensored-ai-roleplay"
+
+[features]
+tool_call = true

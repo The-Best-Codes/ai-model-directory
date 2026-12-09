@@ -1,0 +1,9 @@
+id = "openai/text-embedding-3-large"
+name = "Text Embedding 3 Large"
+release_date = "1765497600"
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]

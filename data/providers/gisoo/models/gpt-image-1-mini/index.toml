@@ -1,0 +1,11 @@
+id = "gpt-image-1-mini"
+name = "GPT Image 1 mini"
+release_date = "1788273412"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 3.5
+output = 11.2

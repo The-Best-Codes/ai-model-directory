@@ -1,0 +1,11 @@
+id = "zai-org/GLM-5.4"
+name = "ZAI: GLM-5.4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.26
+input = 1.4
+output = 4.4

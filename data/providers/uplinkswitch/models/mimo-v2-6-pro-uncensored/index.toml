@@ -1,0 +1,6 @@
+id = "mimo-v2.6-pro-uncensored"
+name = "mimo-v2.6-pro-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

@@ -1,0 +1,25 @@
+id = "gpt-chat-latest"
+name = "OpenAI: GPT Chat Latest"
+open_weights = false
+release_date = "1778000212"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 400000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 4.8139445288
+cache_write = 6.017430661
+input = 4.8139445288
+output = 28.8836671728

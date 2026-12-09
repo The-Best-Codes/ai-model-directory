@@ -1,0 +1,11 @@
+id = "qwen-audio-3.1-tts-flash"
+last_updated = "1789729929"
+name = "Qwen-Audio-3.1-TTS-Flash"
+release_date = "1789729929"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

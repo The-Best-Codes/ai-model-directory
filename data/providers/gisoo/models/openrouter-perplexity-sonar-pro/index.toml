@@ -1,0 +1,21 @@
+id = "openrouter/perplexity/sonar-pro"
+name = "Perplexity: Sonar Pro"
+release_date = "1788039866"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 200000
+output = 8000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 4.58925
+output = 22.94625

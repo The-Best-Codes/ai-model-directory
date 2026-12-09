@@ -1,0 +1,6 @@
+id = "anthropic/claude-haiku-4-5-20251001"
+name = "anthropic/claude-haiku-4-5-20251001"
+
+[pricing]
+input = 0.85
+output = 4.25

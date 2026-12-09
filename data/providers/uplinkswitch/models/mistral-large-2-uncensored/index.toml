@@ -1,0 +1,5 @@
+id = "mistral-large-2-uncensored"
+name = "mistral-large-2-uncensored"
+
+[features]
+tool_call = true

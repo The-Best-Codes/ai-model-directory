@@ -1,0 +1,12 @@
+id = "Kling 4.0"
+name = "Kling 4.0"
+release_date = "1796783629"
+
+[limit]
+context = 20000
+input = 20000
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

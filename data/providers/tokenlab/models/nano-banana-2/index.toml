@@ -1,0 +1,7 @@
+id = "nano-banana-2"
+name = "nano-banana-2"
+release_date = "1772064000"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

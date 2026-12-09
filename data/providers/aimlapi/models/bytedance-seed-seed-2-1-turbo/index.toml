@@ -1,0 +1,11 @@
+id = "bytedance-seed/seed-2-1-turbo"
+name = "Seed 2.1 Turbo"
+release_date = "1786320000"
+
+[limit]
+context = 262144
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

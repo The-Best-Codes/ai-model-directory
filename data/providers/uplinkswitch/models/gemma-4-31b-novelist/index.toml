@@ -1,0 +1,5 @@
+id = "gemma-4-31b-novelist"
+name = "gemma-4-31b-novelist"
+
+[features]
+tool_call = true

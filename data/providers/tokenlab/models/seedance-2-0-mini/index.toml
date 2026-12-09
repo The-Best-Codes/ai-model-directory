@@ -1,0 +1,11 @@
+id = "seedance-2.0-mini"
+name = "seedance-2.0-mini"
+release_date = "1781481600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 3.5

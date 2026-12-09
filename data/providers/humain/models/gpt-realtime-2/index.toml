@@ -1,0 +1,6 @@
+id = "gpt-realtime-2"
+name = "gpt-realtime-2"
+
+[limit]
+context = 128000
+output = 32000

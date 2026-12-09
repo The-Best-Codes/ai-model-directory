@@ -1,0 +1,11 @@
+id = "xiaomi/mimo-v2.5"
+name = "MiMo V2.5"
+release_date = "1776902400"
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

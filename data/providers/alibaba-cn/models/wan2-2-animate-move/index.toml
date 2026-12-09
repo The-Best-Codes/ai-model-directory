@@ -1,0 +1,11 @@
+id = "wan2.2-animate-move"
+last_updated = "1758254550"
+name = "Wan2.2-Animate-Move"
+release_date = "1758254550"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

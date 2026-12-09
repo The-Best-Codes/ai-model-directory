@@ -1,0 +1,7 @@
+id = "klingai/video-o1-image-to-video"
+name = "Kling Video O1 Image to Video"
+release_date = "1764720000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

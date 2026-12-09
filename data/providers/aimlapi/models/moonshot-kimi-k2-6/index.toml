@@ -1,0 +1,11 @@
+id = "moonshot/kimi-k2-6"
+name = "Kimi K2.6"
+release_date = "1776643200"
+
+[limit]
+context = 262000
+output = 260000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

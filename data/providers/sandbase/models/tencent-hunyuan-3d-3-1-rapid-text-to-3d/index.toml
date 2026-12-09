@@ -1,0 +1,7 @@
+id = "tencent/hunyuan-3d/3.1/rapid/text-to-3d"
+name = "Hunyuan 3D 3.1 Rapid Text to 3D"
+release_date = "1769687724"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,17 @@
+id = "infer/gpt-6-astra:stable"
+name = "gpt-6-astra (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.45
+cache_write = 5.55
+input = 4.44
+output = 16.65

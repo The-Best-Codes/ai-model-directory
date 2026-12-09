@@ -1,0 +1,22 @@
+id = "openrouter/tngtech/deepseek-r1t2-chimera"
+name = "TNG: DeepSeek R1T2 Chimera"
+release_date = "1795637705"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.030595
+input = 1.52975
+output = 4.015594

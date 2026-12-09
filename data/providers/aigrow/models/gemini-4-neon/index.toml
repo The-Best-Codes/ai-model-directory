@@ -1,0 +1,9 @@
+id = "gemini-4-neon"
+name = "Gemini 4 Neon"
+
+[limit]
+context = 1048576
+
+[pricing]
+input = 1.5
+output = 7.5

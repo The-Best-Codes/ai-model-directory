@@ -1,0 +1,11 @@
+id = "gemini-3.1-pro-preview"
+name = "Gemini 3.1 Pro Preview"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.143
+input = 1.43
+output = 8.58

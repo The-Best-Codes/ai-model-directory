@@ -1,0 +1,11 @@
+id = "paraphrase-minilm-l6-v2"
+name = "Paraphrase MiniLM L6 V2"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052

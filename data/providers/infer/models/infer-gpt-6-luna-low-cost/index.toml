@@ -1,0 +1,17 @@
+id = "infer/gpt-6-luna:low-cost"
+name = "gpt-6-luna (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+cache_write = 0.04
+input = 0.03
+output = 0.12

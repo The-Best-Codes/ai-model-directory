@@ -1,0 +1,17 @@
+id = "qwen-audio-3.0-realtime-plus"
+last_updated = "1784012383"
+name = "Qwen-Audio-3.0-Realtime-Plus"
+release_date = "1784012383"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 65535
+input = 57344
+output = 8192
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]

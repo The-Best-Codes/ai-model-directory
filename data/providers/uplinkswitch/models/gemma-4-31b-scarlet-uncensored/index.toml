@@ -1,0 +1,6 @@
+id = "gemma-4-31b-scarlet-uncensored"
+name = "gemma-4-31b-scarlet-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

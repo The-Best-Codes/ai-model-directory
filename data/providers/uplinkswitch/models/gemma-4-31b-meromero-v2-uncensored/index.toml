@@ -1,0 +1,6 @@
+id = "gemma-4-31b-meromero-v2-uncensored"
+name = "gemma-4-31b-meromero-v2-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

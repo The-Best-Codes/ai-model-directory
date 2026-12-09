@@ -1,0 +1,7 @@
+id = "alibaba/wan/2.2/speech-to-video"
+name = "Wan 2.2 Speech to Video"
+release_date = "1756265659"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "video" ]

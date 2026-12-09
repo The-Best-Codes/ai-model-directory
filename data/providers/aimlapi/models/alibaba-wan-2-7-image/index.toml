@@ -1,0 +1,7 @@
+id = "alibaba/wan-2-7-image"
+name = "Wan 2.7 Image"
+release_date = "1775433600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

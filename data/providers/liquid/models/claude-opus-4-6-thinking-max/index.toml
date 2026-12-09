@@ -1,0 +1,22 @@
+id = "claude-opus-4-6:thinking:max"
+name = "claude-opus-4-6:thinking:max"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5004265
+input = 5.004265
+output = 25.021325

@@ -1,0 +1,8 @@
+id = "qwen3-reranker-0.6b"
+name = "Qwen3 Reranker 0.6B"
+
+[limit]
+context = 32768
+
+[pricing]
+input = 0.0104

@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/animate"
+name = "Tripo Animate"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,9 @@
+id = "fal-ai/flux-1/schnell"
+name = "fal-ai/flux-1/schnell"
+
+[limit]
+context = 2048
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

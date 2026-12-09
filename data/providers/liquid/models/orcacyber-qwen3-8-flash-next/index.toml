@@ -1,0 +1,22 @@
+id = "orcacyber-qwen3.8-flash-next"
+name = "orcacyber-qwen3.8-flash-next"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 261632
+input = 261632
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.14986605
+input = 0.7992856
+output = 1.5985712

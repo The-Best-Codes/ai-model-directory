@@ -1,0 +1,11 @@
+id = "moonshot/kimi-k3-1-pro"
+name = "Kimi K3.1 Pro"
+release_date = "1792713600"
+
+[limit]
+context = 1048576
+output = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,24 @@
+id = "ZHIPU/GLM-5"
+last_updated = "1774522070"
+name = "ZHIPU/GLM-5"
+release_date = "1774522070"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 204800
+input = 204800
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.22481061
+input = 0.89924244
+output = 3.29722228

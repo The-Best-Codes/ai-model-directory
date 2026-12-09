@@ -1,0 +1,11 @@
+id = "openai/gpt-oss-safeguard-20b"
+name = "gpt-oss-safeguard-20b"
+release_date = "1761696000"
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

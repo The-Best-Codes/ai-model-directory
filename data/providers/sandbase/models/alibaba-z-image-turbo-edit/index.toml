@@ -1,0 +1,7 @@
+id = "alibaba/z-image/turbo/edit"
+name = "Z-Image Turbo Edit"
+release_date = "1765139723"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

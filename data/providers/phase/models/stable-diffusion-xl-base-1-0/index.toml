@@ -1,0 +1,6 @@
+id = "stable-diffusion-xl-base-1.0"
+name = "SD XL"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

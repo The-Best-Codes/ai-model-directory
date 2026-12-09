@@ -1,0 +1,21 @@
+id = "infer/claude-fable-5:official"
+name = "claude-fable-5 (official)"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.25
+cache_write = 15.625
+input = 12.5
+output = 62.5

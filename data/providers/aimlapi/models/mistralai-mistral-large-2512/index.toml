@@ -1,0 +1,11 @@
+id = "mistralai/mistral-large-2512"
+name = "Large 3 2512"
+release_date = "1764547200"
+
+[limit]
+context = 262144
+output = 209715
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

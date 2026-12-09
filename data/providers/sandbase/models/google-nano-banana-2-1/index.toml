@@ -1,0 +1,7 @@
+id = "google/nano-banana-2.1"
+name = "Nano Banana 2.1 Text to Image"
+release_date = "1791302551"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,13 @@
+id = "pplx-embed-v1-0.6b"
+name = "pplx-embed-v1-0.6b"
+release_date = "1772064000"
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.004
+output = 0

@@ -1,3 +1,6 @@
 id = "minimax/hailuo-02"
 name = "MiniMax Hailuo 02"
 release_date = "1759884967"
+
+[modalities]
+output = [ "video" ]

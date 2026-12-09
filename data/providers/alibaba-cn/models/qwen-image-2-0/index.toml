@@ -1,0 +1,11 @@
+id = "qwen-image-2.0"
+last_updated = "1772537496"
+name = "Qwen-Image-2.0"
+release_date = "1772537496"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

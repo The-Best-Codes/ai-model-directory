@@ -1,0 +1,23 @@
+id = "qwen3.5-9b"
+name = "qwen3.5-9b"
+release_date = "1796783629"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 235929
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.023
+input = 0.046
+output = 0.07475

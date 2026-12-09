@@ -1,0 +1,16 @@
+id = "qwen-audio-3.1-understanding"
+last_updated = "1796723412"
+name = "Qwen-Audio-3.1-Understanding"
+release_date = "1796723412"
+
+[features]
+attachment = true
+
+[limit]
+context = 64000
+input = 64000
+output = 64000
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "text" ]

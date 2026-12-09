@@ -1,0 +1,11 @@
+id = "google/gemini-3.8-flash"
+name = "Gemini 3.8 Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 0.75
+output = 3.75

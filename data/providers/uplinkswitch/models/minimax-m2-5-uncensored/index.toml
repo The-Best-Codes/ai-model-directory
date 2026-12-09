@@ -1,0 +1,7 @@
+id = "minimax-m2.5-uncensored"
+name = "minimax-m2.5-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

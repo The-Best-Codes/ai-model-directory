@@ -1,0 +1,6 @@
+id = "qwen3.8-27b-kimiko-uncensored"
+name = "qwen3.8-27b-kimiko-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

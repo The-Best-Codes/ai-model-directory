@@ -1,0 +1,7 @@
+id = "heygen/avatar-6-turbo"
+name = "HeyGen Avatar 6 Turbo"
+release_date = "1794787200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

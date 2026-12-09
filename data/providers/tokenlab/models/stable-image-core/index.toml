@@ -1,0 +1,7 @@
+id = "stable-image-core"
+name = "stable-image-core"
+release_date = "1710979200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

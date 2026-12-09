@@ -1,0 +1,6 @@
+id = "remove-background"
+name = "Remove Background"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

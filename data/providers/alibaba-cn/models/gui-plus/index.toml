@@ -1,0 +1,20 @@
+id = "gui-plus"
+last_updated = "1762931839"
+name = "GUI-Plus"
+release_date = "1762931839"
+
+[features]
+attachment = true
+
+[limit]
+context = 256000
+input = 254976
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.22481061
+output = 0.67443183

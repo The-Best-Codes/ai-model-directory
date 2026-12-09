@@ -1,0 +1,7 @@
+id = "google/veo-3.1-first-last-image-to-video-fast"
+name = "Veo 3.1 Fast"
+release_date = "1779840000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

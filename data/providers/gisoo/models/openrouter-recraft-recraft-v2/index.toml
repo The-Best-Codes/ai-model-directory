@@ -1,0 +1,11 @@
+id = "openrouter/recraft/recraft-v2"
+name = "Recraft: Recraft V2"
+release_date = "1796357416"
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

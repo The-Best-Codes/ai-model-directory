@@ -1,0 +1,21 @@
+id = "qwen-mt-plus"
+name = "qwen-mt-plus"
+release_date = "1753142400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.46
+output = 7.37

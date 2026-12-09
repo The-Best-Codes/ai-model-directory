@@ -1,0 +1,11 @@
+id = "vidu/viduq3-drama_reference2video"
+last_updated = "1783582216"
+name = "ViduQ3-Drama_reference2video"
+release_date = "1783582216"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

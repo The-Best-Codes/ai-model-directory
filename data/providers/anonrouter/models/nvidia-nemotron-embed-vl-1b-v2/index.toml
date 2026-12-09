@@ -1,0 +1,6 @@
+id = "nvidia/nemotron-embed-vl-1b-v2"
+name = "Llama Nemotron Embed VL 1B v2"
+release_date = "1776384000"
+
+[limit]
+context = 32768

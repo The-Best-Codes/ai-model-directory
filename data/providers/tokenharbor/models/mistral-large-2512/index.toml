@@ -1,0 +1,17 @@
+id = "mistral-large-2512"
+name = "Mistral Large 2512"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.5
+output = 1.5

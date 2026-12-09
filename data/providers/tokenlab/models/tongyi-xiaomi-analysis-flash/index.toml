@@ -1,0 +1,21 @@
+id = "tongyi-xiaomi-analysis-flash"
+name = "tongyi-xiaomi-analysis-flash"
+release_date = "1767916800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 28672
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.029411764705
+output = 0.058823529412

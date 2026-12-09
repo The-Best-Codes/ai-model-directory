@@ -1,0 +1,7 @@
+id = "fal-ai/fast-sdxl"
+name = "Fal Fast SDXL"
+release_date = "1760726545"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

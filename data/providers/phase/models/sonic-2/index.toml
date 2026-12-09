@@ -1,0 +1,6 @@
+id = "sonic-2"
+name = "Cartesia Sonic 2"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

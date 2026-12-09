@@ -1,0 +1,22 @@
+id = "aion-rp-llama-3.1-8b"
+name = "aion-rp-llama-3.1-8b"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+input = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4009408
+input = 0.8018816
+output = 1.6037632

@@ -1,0 +1,9 @@
+id = "nano_banana3_upscale"
+name = "Nano Banana 3 Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

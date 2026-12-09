@@ -1,0 +1,22 @@
+id = "gpt-luna-latest"
+name = "gpt-luna-latest"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 272000
+input = 272000
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01000209
+input = 0.1000209
+output = 0.5001045

@@ -1,0 +1,11 @@
+id = "wanx-style-repaint-v1"
+last_updated = "1711078379"
+name = "人像风格重绘"
+release_date = "1711078379"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

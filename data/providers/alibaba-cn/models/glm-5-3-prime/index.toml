@@ -1,0 +1,24 @@
+id = "glm-5.3-prime"
+last_updated = "1789968915"
+name = "GLM-5.3-Prime"
+release_date = "1789968915"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.59949496
+input = 2.39797984
+output = 8.39292944

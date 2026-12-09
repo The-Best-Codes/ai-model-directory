@@ -1,0 +1,6 @@
+id = "gen-fill"
+name = "Gen Fill"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,5 @@
+id = "gpt-6-luna"
+name = "GPT-6 Luna"
+
+[limit]
+context = 1050000

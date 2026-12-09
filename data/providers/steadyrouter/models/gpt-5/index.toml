@@ -1,0 +1,26 @@
+id = "gpt-5"
+knowledge_cutoff = "1727654400"
+name = "OpenAI: GPT-5"
+open_weights = false
+release_date = "1754587413"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 400000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0120348614202
+cache_write = 0.150435766669
+input = 0.120348613239
+output = 0.962788905914

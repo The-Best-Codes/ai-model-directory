@@ -1,0 +1,22 @@
+id = "gpt-4o-2024-08-06"
+name = "gpt-4o-2024-08-06"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+input = 128000
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.25222
+input = 2.50444
+output = 10.01776

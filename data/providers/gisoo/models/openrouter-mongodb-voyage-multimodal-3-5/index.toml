@@ -1,0 +1,13 @@
+id = "openrouter/mongodb/voyage-multimodal-3.5"
+name = "VoyageAI by MongoDB: voyage-multimodal-3.5"
+release_date = "1793765411"
+
+[limit]
+context = 32000
+output = 28800
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.18357

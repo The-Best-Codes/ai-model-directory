@@ -1,0 +1,6 @@
+id = "google/gemini-omni-flash-preview"
+name = "Gemini Omni Flash Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

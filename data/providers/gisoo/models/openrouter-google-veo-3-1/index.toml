@@ -1,0 +1,7 @@
+id = "openrouter/google/veo-3.1"
+name = "Google: Veo 3.1"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

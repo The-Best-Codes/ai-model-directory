@@ -1,0 +1,25 @@
+id = "fugu-ultra-v2"
+knowledge_cutoff = "1787875200"
+name = "Sakana: Fugu Ultra v2"
+open_weights = false
+release_date = "1789105383"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.782350064145
+input = 7.82350064145
+output = 46.9410038487

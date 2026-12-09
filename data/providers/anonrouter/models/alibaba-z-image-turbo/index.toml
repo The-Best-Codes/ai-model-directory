@@ -1,0 +1,7 @@
+id = "alibaba/z-image-turbo"
+name = "Z-Image Turbo"
+release_date = "1764720000"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

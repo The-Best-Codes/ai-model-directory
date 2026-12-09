@@ -1,0 +1,11 @@
+id = "seedance-2.0-fast"
+name = "seedance-2.0-fast"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 5.6

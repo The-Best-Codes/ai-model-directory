@@ -1,0 +1,11 @@
+id = "openrouter/sourceful/riverflow-v2-fast"
+name = "Sourceful: Riverflow V2 Fast"
+release_date = "1791480342"
+
+[limit]
+context = 8192
+output = 7372
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

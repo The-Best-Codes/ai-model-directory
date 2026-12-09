@@ -1,0 +1,14 @@
+id = "codestral-embed"
+name = "codestral-embed"
+release_date = "1748390400"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.015
+input = 0.15
+output = 0

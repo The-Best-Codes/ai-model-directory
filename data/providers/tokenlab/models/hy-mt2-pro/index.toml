@@ -1,0 +1,21 @@
+id = "hy-mt2-pro"
+name = "hy-mt2-pro"
+release_date = "1796083917"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.074
+output = 0.295

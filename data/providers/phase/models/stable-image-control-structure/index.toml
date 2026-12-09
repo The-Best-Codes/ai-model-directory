@@ -1,0 +1,6 @@
+id = "stable-image-control-structure"
+name = "Stable Image Control Structure"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

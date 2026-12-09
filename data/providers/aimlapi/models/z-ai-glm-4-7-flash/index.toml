@@ -1,0 +1,11 @@
+id = "z-ai/glm-4.7-flash"
+name = "GLM 4.7 Flash"
+release_date = "1768780800"
+
+[limit]
+context = 202752
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

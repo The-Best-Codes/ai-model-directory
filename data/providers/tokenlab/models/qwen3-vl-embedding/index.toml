@@ -1,0 +1,12 @@
+id = "qwen3-vl-embedding"
+name = "qwen3-vl-embedding"
+release_date = "1768953600"
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1

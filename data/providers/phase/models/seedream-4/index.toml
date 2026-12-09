@@ -1,0 +1,6 @@
+id = "seedream-4"
+name = "Seedream 4"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

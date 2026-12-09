@@ -1,0 +1,8 @@
+id = "doubao-seed-1-8-251228"
+name = "doubao-seed-1-8-251228"
+
+[pricing]
+cache_read = 0.196934094373
+cache_write = 0.246167617991
+input = 0.196934094393
+output = 1.96934094373

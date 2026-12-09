@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/o3/pro/image-to-video"
+name = "Kling O3 Pro Image to Video"
+release_date = "1770220124"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

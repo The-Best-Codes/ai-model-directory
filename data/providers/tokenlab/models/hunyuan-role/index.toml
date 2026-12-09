@@ -1,0 +1,21 @@
+id = "hunyuan-role"
+name = "hunyuan-role"
+release_date = "1796083917"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 28672
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.35294118
+output = 1.41176471

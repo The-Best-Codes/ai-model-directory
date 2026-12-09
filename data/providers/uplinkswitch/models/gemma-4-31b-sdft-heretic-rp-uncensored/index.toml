@@ -1,0 +1,5 @@
+id = "gemma-4-31b-sdft-heretic-rp-uncensored"
+name = "gemma-4-31b-sdft-heretic-rp-uncensored"
+
+[features]
+tool_call = true

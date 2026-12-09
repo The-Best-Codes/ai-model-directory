@@ -1,0 +1,6 @@
+id = "meshy/uv-unwrap"
+name = "Meshy UV Unwrap"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

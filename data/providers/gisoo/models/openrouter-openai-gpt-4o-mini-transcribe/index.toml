@@ -1,0 +1,11 @@
+id = "openrouter/openai/gpt-4o-mini-transcribe"
+name = "OpenAI: GPT-4o Mini Transcribe"
+release_date = "1791480342"
+
+[limit]
+context = 128000
+output = 115200
+
+[pricing]
+input = 1.912188
+output = 7.64875

@@ -1,0 +1,21 @@
+id = "openrouter/qwen/qwen-2.5-72b-instruct"
+name = "Qwen2.5 72B Instruct"
+release_date = "1788039866"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.55071
+output = 0.6119

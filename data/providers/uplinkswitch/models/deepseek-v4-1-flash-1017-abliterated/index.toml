@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-1017-abliterated"
+name = "deepseek-v4.1-flash-1017-abliterated"
+
+[features]
+tool_call = true

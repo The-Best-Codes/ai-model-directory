@@ -1,0 +1,7 @@
+id = "resemble-ai/chatterbox/text-to-speech"
+name = "Chatterbox Text to Speech"
+release_date = "1748807588"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

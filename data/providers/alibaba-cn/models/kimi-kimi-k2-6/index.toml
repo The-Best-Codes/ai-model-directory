@@ -1,0 +1,24 @@
+id = "kimi/kimi-k2.6"
+last_updated = "1777193685"
+name = "Kimi/Kimi K2.6"
+release_date = "1777193685"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.164861114
+input = 0.97417931
+output = 4.04659098

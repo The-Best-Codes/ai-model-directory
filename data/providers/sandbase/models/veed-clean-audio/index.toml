@@ -1,0 +1,7 @@
+id = "veed/clean-audio"
+name = "VEED Clean Audio"
+release_date = "1790780488"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

@@ -1,0 +1,8 @@
+id = "qwen4-35b-a3b-abliterated"
+name = "qwen4-35b-a3b-abliterated"
+
+[pricing]
+cache_read = 0.0075
+cache_write = 0.0357
+input = 0.05
+output = 0.16

@@ -1,0 +1,11 @@
+id = "text-embedding-v4"
+last_updated = "1749092840"
+name = "Text-Embedding-v4"
+release_date = "1749092840"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

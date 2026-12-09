@@ -1,0 +1,7 @@
+id = "google/gemini-omni-flash/reference-to-video"
+name = "Gemini Omni Flash Reference to Video"
+release_date = "1782840381"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

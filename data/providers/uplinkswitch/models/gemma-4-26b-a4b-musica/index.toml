@@ -1,0 +1,5 @@
+id = "gemma-4-26b-a4b-musica"
+name = "gemma-4-26b-a4b-musica"
+
+[features]
+tool_call = true

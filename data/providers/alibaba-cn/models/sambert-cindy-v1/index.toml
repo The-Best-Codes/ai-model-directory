@@ -1,0 +1,11 @@
+id = "sambert-cindy-v1"
+last_updated = "1742264426"
+name = "Sambert语音合成-Cindy"
+release_date = "1742264426"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,20 @@
+id = "inkling"
+name = "Inkling FP4"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 524288
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.04
+output = 4.212

@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/v4/flash/video-edit"
+name = "Kling V4 Flash Video Edit"
+release_date = "1794787200"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

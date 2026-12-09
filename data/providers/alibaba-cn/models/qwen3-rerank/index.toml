@@ -1,0 +1,15 @@
+id = "qwen3-rerank"
+last_updated = "1761034886"
+name = "千问3-Rerank"
+release_date = "1761034886"
+
+[features]
+attachment = false
+
+[limit]
+context = 30000
+input = 30000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

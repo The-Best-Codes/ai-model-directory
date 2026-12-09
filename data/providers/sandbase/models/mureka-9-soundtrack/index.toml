@@ -1,0 +1,7 @@
+id = "mureka/9/soundtrack"
+name = "Mureka 9 Soundtrack"
+release_date = "1793394948"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

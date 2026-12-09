@@ -1,0 +1,7 @@
+id = "hy4-preview"
+name = "hy4-preview"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

@@ -1,5 +1,6 @@
 id = "mistral-embed"
-name = "mistral-embed-2312"
+name = "Mistral Embed"
+release_date = "1702252800"
 
 [features]
 attachment = false
@@ -12,3 +13,6 @@ context = 8192
 
 [modalities]
 input = [ "text" ]
+
+[pricing]
+input = 0.1

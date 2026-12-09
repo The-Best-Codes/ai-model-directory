@@ -1,0 +1,11 @@
+id = "unbiased/pareto"
+name = "Pareto"
+release_date = "1789603200"
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

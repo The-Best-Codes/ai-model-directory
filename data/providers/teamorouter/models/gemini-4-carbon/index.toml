@@ -1,0 +1,12 @@
+id = "gemini-4-carbon"
+name = "Gemini 4 Carbon"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.0576
+cache_write = 1.152
+input = 1.152
+output = 5.76

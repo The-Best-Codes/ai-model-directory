@@ -1,0 +1,11 @@
+id = "vidu/viduq3-pro_img2video"
+last_updated = "1774532820"
+name = "ViduQ3-Pro_img2video"
+release_date = "1774532820"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

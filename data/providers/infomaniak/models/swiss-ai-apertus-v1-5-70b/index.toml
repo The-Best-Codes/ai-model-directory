@@ -1,0 +1,13 @@
+id = "swiss-ai/Apertus-v1.5-70B"
+name = "swiss-ai/Apertus-v1.5-70B"
+
+[limit]
+context = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.819470435
+output = 2.926680125

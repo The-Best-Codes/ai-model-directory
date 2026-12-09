@@ -1,0 +1,7 @@
+id = "qwen-image-layered"
+name = "qwen-image-layered"
+release_date = "1766102400"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

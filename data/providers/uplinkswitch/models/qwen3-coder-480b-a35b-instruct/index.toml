@@ -1,0 +1,5 @@
+id = "qwen3-coder-480b-a35b-instruct"
+name = "qwen3-coder-480b-a35b-instruct"
+
+[features]
+tool_call = true

@@ -1,0 +1,7 @@
+id = "stability-upscale-conservative"
+name = "stability-upscale-conservative"
+release_date = "1716163200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

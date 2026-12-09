@@ -1,0 +1,20 @@
+id = "qwen/qwen3.8-27b-obliterated"
+name = "Qwen 3.8 27B Obliterated"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.23
+output = 1.48

@@ -1,0 +1,6 @@
+id = "pixverse-t2v"
+name = "Pixverse T2V"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

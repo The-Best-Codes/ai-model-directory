@@ -1,0 +1,20 @@
+id = "gemini-decision-1"
+last_updated = "1793491200"
+name = "Gemini Decision 1"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 262144
+input = 262144
+output = 1
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+
+[pricing]
+input = 0.1

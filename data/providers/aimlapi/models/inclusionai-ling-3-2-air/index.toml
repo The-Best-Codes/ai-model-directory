@@ -1,0 +1,11 @@
+id = "inclusionai/ling-3.2-air"
+name = "Ling 3.2 Air"
+release_date = "1795564800"
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

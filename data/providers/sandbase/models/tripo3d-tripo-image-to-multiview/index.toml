@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/image-to-multiview"
+name = "Tripo Image to Multiview"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

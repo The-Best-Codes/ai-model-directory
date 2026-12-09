@@ -1,0 +1,7 @@
+id = "google/gemini-nano-banana-2.1"
+name = "Nano Banana 2.1"
+release_date = "1791244800"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

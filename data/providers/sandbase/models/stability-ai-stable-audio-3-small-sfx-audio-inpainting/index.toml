@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/3/small/sfx/audio-inpainting"
+name = "Stable Audio 3 Small SFX Audio Inpainting"
+release_date = "1780529938"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

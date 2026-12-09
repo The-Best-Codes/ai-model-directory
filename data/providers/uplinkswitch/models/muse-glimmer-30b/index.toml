@@ -1,0 +1,5 @@
+id = "muse-glimmer-30b"
+name = "muse-glimmer-30b"
+
+[features]
+tool_call = true

@@ -1,0 +1,22 @@
+id = "hy3"
+name = "Hy3"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 262000
+output = 262000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.033
+input = 0.132
+output = 0.528

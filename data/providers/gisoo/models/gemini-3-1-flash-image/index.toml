@@ -1,0 +1,15 @@
+id = "gemini-3.1-flash-image"
+name = "Nano Banana 2 (Gemini 3.1 Flash Image)"
+release_date = "1788273412"
+
+[limit]
+context = 65536
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0.7
+output = 84

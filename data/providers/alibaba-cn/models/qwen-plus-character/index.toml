@@ -1,7 +1,7 @@
 id = "qwen-plus-character"
-last_updated = "1782962069"
+last_updated = "1742462200"
 name = "Qwen-Plus-Character"
-release_date = "1782962069"
+release_date = "1742462200"
 
 [features]
 attachment = false
@@ -17,6 +17,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.023
-input = 0.115
-output = 0.287
+cache_read = 0.0119898992
+cache_write = 0.14987374
+input = 0.119898992
+output = 0.29974748

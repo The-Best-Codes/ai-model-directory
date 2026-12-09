@@ -1,0 +1,10 @@
+id = "Tripo/Tripo-H3.1"
+last_updated = "1777262887"
+name = "Tripo-H3.1"
+release_date = "1777262887"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]

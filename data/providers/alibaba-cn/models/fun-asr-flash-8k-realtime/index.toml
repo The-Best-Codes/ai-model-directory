@@ -1,0 +1,11 @@
+id = "fun-asr-flash-8k-realtime"
+last_updated = "1770896054"
+name = "Fun-ASR-Flash-8k-Realtime"
+release_date = "1770896054"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

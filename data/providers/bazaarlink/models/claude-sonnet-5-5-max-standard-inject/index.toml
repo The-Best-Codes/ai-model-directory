@@ -1,5 +1,5 @@
 id = "claude-sonnet-5.5-max-standard-inject"
-name = "Claude Sonnet 5.5 Max Standard Inject"
+name = "Claude Sonnet 5.5 Max Reverse (Prompt Injected)"
 
 [features]
 attachment = true

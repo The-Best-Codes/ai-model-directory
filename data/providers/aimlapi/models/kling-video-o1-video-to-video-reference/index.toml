@@ -1,0 +1,7 @@
+id = "kling-video/o1/video-to-video/reference"
+name = "Kling O1 Video to Video Reference"
+release_date = "1764720000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

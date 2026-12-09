@@ -1,0 +1,16 @@
+id = "infer/gemini-4-neon:stable"
+name = "gemini-4-neon (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.07
+input = 1.25
+output = 6.25

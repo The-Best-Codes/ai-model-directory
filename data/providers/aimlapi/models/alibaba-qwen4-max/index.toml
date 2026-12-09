@@ -1,0 +1,11 @@
+id = "alibaba/qwen4-max"
+name = "Qwen4 Max"
+release_date = "1794700800"
+
+[limit]
+context = 1000000
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

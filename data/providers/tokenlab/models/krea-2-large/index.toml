@@ -1,0 +1,7 @@
+id = "krea-2-large"
+name = "krea-2-large"
+release_date = "1778544000"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

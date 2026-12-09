@@ -1,0 +1,16 @@
+id = "infer/gpt-5.5:stable"
+name = "gpt-5.5 (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12
+input = 1.11
+output = 6.66

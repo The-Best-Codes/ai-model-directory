@@ -1,0 +1,6 @@
+id = "enhance"
+name = "Enhance"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

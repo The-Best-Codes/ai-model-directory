@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/open"
+name = "Stable Audio Open"
+release_date = "1704326400"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,7 @@
+id = "qwen3.5-plus"
+name = "Qwen3.5 Plus"
+
+[pricing]
+cache_read = 0.0839292944
+input = 0.419646472
+output = 2.517878832

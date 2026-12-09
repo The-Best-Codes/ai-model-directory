@@ -1,0 +1,7 @@
+id = "gpt-6-astra-uncensored"
+name = "gpt-6-astra-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

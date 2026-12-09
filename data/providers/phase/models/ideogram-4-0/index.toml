@@ -1,0 +1,6 @@
+id = "ideogram-4.0"
+name = "Ideogram 4.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,23 @@
+id = "moonshotai/kimi-k3"
+name = "MoonshotAI: Kimi K3"
+release_date = "1796781061"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.279313312233
+input = 0.294628141363
+output = 24.396279712

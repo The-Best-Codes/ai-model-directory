@@ -1,0 +1,10 @@
+id = "wan2.2-s2v-detect"
+last_updated = "1756122849"
+name = "Wan2.2-S2V-Detect"
+release_date = "1756122849"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]

@@ -1,0 +1,21 @@
+id = "allam-2-7b"
+name = "allam-2-7b"
+release_date = "1725926400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.05
+output = 0.08

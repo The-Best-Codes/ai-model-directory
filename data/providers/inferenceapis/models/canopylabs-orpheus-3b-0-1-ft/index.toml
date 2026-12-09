@@ -1,0 +1,6 @@
+id = "canopylabs/orpheus-3b-0.1-ft"
+name = "canopylabs/orpheus-3b-0.1-ft"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

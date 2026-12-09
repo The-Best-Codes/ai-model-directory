@@ -1,0 +1,7 @@
+id = "video-01"
+name = "Video 01"
+release_date = "1764288000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

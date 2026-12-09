@@ -1,0 +1,22 @@
+id = "openrouter/thedrummer/cydonia-24b-v4.1"
+name = "TheDrummer: Cydonia 24B V4.1"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.229463
+input = 0.458925
+output = 0.764875

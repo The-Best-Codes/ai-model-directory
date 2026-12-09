@@ -1,0 +1,7 @@
+id = "microsoft/mai-image-2.5/edit"
+name = "MAI Image 2.5 Edit"
+release_date = "1780530390"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

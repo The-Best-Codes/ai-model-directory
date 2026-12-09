@@ -1,0 +1,7 @@
+id = "heygen/video-agent/v3"
+name = "HeyGen Video Agent V3"
+release_date = "1776358154"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

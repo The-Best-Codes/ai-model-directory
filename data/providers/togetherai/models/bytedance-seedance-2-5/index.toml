@@ -1,3 +1,6 @@
 id = "ByteDance/Seedance-2.5"
 name = "ByteDance Seedance 2.5"
 release_date = "1786388202"
+
+[modalities]
+output = [ "video" ]

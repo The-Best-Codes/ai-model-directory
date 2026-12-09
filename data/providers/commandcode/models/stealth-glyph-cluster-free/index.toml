@@ -1,0 +1,5 @@
+id = "stealth/glyph-cluster:free"
+name = "Glyph Cluster"
+
+[limit]
+context = 256000

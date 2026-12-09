@@ -1,0 +1,7 @@
+id = "mureka/speech"
+name = "Mureka Speech"
+release_date = "1793394844"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,7 @@
+id = "minimax-music"
+name = "MiniMax Music"
+release_date = "1764892800"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

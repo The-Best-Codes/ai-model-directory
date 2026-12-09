@@ -1,0 +1,22 @@
+id = "openrouter/baidu/ernie-5.5-flash-preview"
+name = "Baidu: ERNIE-5.5-Flash-Preview"
+release_date = "1794370213"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1024000
+output = 921600
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.042833
+input = 0.42833
+output = 1.728618

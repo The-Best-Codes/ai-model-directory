@@ -1,0 +1,7 @@
+id = "google/gemini-3.8-flash-lite-tts"
+name = "Gemini 3.8 Flash Lite TTS"
+release_date = "1790363426"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

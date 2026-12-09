@@ -1,0 +1,6 @@
+id = "grok-4.20-0309-non-reasoning"
+name = "grok-4.20-0309-non-reasoning"
+
+[pricing]
+input = 1.625
+output = 3.25

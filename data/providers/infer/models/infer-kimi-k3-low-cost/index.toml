@@ -1,0 +1,17 @@
+id = "infer/kimi-k3:low-cost"
+name = "kimi-k3 (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.39
+cache_write = 3.85
+input = 3.85
+output = 19.21

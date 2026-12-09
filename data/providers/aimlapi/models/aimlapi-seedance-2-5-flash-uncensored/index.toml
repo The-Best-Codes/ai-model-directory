@@ -1,0 +1,7 @@
+id = "aimlapi/seedance-2.5-flash-uncensored"
+name = "Seedance 2.5 Flash Uncensored"
+release_date = "1796083200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

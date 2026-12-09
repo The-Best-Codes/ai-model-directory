@@ -1,0 +1,7 @@
+id = "sandbase-ai/orpheus-tts"
+name = "Orpheus TTS"
+release_date = "1743379200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

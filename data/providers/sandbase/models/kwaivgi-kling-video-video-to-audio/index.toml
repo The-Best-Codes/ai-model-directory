@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/video-to-audio"
+name = "Kling Video to Audio"
+release_date = "1760030752"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

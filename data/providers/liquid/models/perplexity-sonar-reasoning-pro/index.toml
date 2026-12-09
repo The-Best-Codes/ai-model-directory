@@ -1,0 +1,22 @@
+id = "perplexity-sonar-reasoning-pro"
+name = "perplexity-sonar-reasoning-pro"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 919330
+input = 919330
+output = 131072
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 4.8
+input = 4.8
+output = 19

@@ -1,0 +1,11 @@
+id = "stepfun/step-5"
+name = "Step 5"
+release_date = "1795996800"
+
+[limit]
+context = 1000000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

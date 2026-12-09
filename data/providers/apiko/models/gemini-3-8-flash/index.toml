@@ -1,0 +1,12 @@
+id = "gemini-3.8-flash"
+name = "Gemini 3.8 Flash"
+release_date = "1788307200"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0337468
+input = 0.337468
+output = 1.68734

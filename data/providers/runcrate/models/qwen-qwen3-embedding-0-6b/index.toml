@@ -1,0 +1,13 @@
+id = "Qwen/Qwen3-Embedding-0.6B"
+name = "Qwen3 Embedding 0.6B"
+release_date = "1772550919"
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0105

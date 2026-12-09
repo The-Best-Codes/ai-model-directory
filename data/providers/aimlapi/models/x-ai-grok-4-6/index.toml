@@ -1,0 +1,11 @@
+id = "x-ai/grok-4-6"
+name = "Grok 4.6"
+release_date = "1786060800"
+
+[limit]
+context = 500000
+output = 500000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

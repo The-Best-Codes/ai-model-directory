@@ -1,0 +1,17 @@
+id = "infer/kimi-k3:stable"
+name = "kimi-k3 (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.55
+cache_write = 5.44
+input = 5.44
+output = 27.17

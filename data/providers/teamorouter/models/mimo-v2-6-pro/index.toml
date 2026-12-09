@@ -1,0 +1,11 @@
+id = "mimo-v2.6-pro"
+name = "MiMo V2.6 Pro"
+
+[limit]
+context = 1048576
+output = 131072
+
+[pricing]
+cache_read = 0.0018
+input = 0.2143
+output = 0.42855

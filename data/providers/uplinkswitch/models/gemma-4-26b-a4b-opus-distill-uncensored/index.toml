@@ -1,0 +1,5 @@
+id = "gemma-4-26b-a4b-opus-distill-uncensored"
+name = "gemma-4-26b-a4b-opus-distill-uncensored"
+
+[features]
+tool_call = true

@@ -1,0 +1,5 @@
+id = "gpt-6-luna-uncensored"
+name = "gpt-6-luna-uncensored"
+
+[features]
+tool_call = true

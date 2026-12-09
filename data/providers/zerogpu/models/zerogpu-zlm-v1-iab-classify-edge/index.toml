@@ -1,0 +1,22 @@
+id = "zerogpu/zlm-v1-iab-classify-edge"
+name = "zlm-v1-iab-classify-edge"
+open_weights = true
+release_date = "1772640605"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 400
+output = 840
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.04

@@ -1,0 +1,10 @@
+id = "wan-ai/wan-3.0"
+name = "Wan 3.0"
+
+[limit]
+context = 131072
+output = 8192
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

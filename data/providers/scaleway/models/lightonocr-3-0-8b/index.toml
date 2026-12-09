@@ -1,0 +1,9 @@
+id = "lightonocr-3-0.8b"
+name = "lightonocr-3-0.8b"
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.388355772

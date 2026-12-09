@@ -1,0 +1,7 @@
+id = "whisper-large-v3-turbo"
+name = "whisper-large-v3-turbo"
+release_date = "1727740800"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

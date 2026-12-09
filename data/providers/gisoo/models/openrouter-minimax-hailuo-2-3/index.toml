@@ -1,0 +1,7 @@
+id = "openrouter/minimax/hailuo-2.3"
+name = "MiniMax: Hailuo 2.3"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

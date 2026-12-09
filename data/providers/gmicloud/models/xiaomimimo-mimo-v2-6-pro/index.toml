@@ -1,0 +1,11 @@
+id = "XiaomiMiMo/MiMo-V2.6-Pro"
+name = "MiMo-V2.6-Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0027
+input = 0.32625
+output = 0.6525

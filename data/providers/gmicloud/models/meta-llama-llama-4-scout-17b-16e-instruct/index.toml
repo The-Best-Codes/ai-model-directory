@@ -1,0 +1,6 @@
+id = "meta-llama/Llama-4-Scout-17B-16E-Instruct"
+name = "Llama-4 Scout 17B 16E Instruct"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

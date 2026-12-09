@@ -1,0 +1,7 @@
+id = "qwen3-tts-1-7b-customvoice"
+name = "qwen3-tts-1-7b-customvoice"
+release_date = "1769040000"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

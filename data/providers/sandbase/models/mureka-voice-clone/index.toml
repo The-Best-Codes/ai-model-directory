@@ -1,0 +1,7 @@
+id = "mureka/voice/clone"
+name = "Mureka Voice Clone"
+release_date = "1793394203"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

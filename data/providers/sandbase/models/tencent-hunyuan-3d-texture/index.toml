@@ -1,0 +1,6 @@
+id = "tencent/hunyuan-3d/texture"
+name = "Hunyuan 3D Texture"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

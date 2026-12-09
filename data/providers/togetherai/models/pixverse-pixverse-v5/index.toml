@@ -1,3 +1,6 @@
 id = "pixverse/pixverse-v5"
 name = "PixVerse v5"
 release_date = "1759884975"
+
+[modalities]
+output = [ "video" ]

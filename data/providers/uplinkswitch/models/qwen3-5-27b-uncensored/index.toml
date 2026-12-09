@@ -1,0 +1,6 @@
+id = "qwen3.5-27b-uncensored"
+name = "qwen3.5-27b-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

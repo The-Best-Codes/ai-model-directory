@@ -1,0 +1,9 @@
+id = "qwen3.8-max"
+name = "Qwen3.8 Max"
+
+[limit]
+context = 1000000
+
+[pricing]
+input = 1
+output = 3

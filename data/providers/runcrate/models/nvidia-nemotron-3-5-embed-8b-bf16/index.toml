@@ -1,0 +1,13 @@
+id = "nvidia/Nemotron-3.5-Embed-8B-BF16"
+name = "Nemotron 3.5 Embed 8B"
+release_date = "1792765996"
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.03675

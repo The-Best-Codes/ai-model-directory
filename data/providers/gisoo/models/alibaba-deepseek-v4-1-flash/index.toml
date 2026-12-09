@@ -1,0 +1,17 @@
+id = "alibaba/deepseek-v4.1-flash"
+name = "DeepSeek V4.1 Flash"
+release_date = "1792140117"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.42
+output = 1.68

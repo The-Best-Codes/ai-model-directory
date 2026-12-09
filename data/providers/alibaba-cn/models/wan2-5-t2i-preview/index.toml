@@ -1,0 +1,11 @@
+id = "wan2.5-t2i-preview"
+last_updated = "1758271477"
+name = "Wan2.5-T2I-Preview"
+release_date = "1758271477"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

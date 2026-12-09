@@ -1,0 +1,6 @@
+id = "gemini/gemini-3-flash-preview"
+name = "gemini/gemini-3-flash-preview"
+
+[pricing]
+input = 0.65
+output = 3.9

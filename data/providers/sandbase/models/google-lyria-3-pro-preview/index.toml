@@ -1,0 +1,7 @@
+id = "google/lyria-3-pro-preview"
+name = "Lyria 3 Pro Preview"
+release_date = "1774907286"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

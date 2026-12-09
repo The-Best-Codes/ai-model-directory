@@ -1,0 +1,6 @@
+id = "erase"
+name = "Erase"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

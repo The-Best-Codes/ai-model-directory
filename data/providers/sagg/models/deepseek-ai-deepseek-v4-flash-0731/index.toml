@@ -1,0 +1,10 @@
+id = "deepseek-ai/DeepSeek-V4-Flash-0731"
+name = "deepseek-ai/DeepSeek-V4-Flash-0731"
+
+[limit]
+context = 400000
+output = 65536
+
+[pricing]
+input = 0.03971
+output = 0.07941

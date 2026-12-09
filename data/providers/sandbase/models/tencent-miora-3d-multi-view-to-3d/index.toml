@@ -1,0 +1,6 @@
+id = "tencent/miora-3d/multi-view-to-3d"
+name = "Miora 3D Multi-View to 3D"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-image/o3/edit"
+name = "Kling Image O3 Edit"
+release_date = "1770143200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

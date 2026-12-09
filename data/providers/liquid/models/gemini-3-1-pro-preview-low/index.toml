@@ -1,0 +1,22 @@
+id = "gemini-3.1-pro-preview-low"
+name = "gemini-3.1-pro-preview-low"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1999006
+input = 1.999006
+output = 11.994036

@@ -1,0 +1,7 @@
+id = "hitem3d/hi3d/multicolor"
+name = "Hitem3D Hi3D Multicolor"
+release_date = "1786050704"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

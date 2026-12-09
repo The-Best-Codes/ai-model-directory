@@ -1,0 +1,26 @@
+id = "gpt-4o"
+knowledge_cutoff = "1698710400"
+name = "OpenAI: GPT-4o"
+open_weights = false
+release_date = "1715558400"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 16384
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.120348734459
+cache_write = 0.30087153329
+input = 0.240697469063
+output = 0.96278987577

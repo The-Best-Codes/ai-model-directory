@@ -1,0 +1,7 @@
+id = "sonilo/1.1/video-to-sound-effects"
+name = "Sonilo 1.1 Video to Sound Effects"
+release_date = "1784627070"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

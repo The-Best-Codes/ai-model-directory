@@ -1,0 +1,17 @@
+id = "infer/gemini-3.1-pro-preview:balanced"
+name = "gemini-3.1-pro-preview (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.16
+cache_write = 1.72
+input = 1.53
+output = 6.87

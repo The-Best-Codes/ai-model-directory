@@ -1,0 +1,7 @@
+id = "bytedance/upscaler/video"
+name = "ByteDance Video Upscaler"
+release_date = "1761927301"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

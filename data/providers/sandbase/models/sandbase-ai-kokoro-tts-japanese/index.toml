@@ -1,0 +1,7 @@
+id = "sandbase-ai/kokoro-tts/japanese"
+name = "Kokoro TTS Japanese"
+release_date = "1739491200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

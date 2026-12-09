@@ -1,0 +1,7 @@
+id = "minimax/h3-image-highspeed/edit"
+name = "MiniMax H3 Image Highspeed Edit"
+release_date = "1794325571"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

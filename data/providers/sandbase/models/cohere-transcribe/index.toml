@@ -1,0 +1,7 @@
+id = "cohere/transcribe"
+name = "Cohere Transcribe"
+release_date = "1776879106"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

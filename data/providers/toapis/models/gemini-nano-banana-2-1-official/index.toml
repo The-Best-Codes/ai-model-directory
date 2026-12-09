@@ -1,0 +1,6 @@
+id = "gemini-nano-banana-2.1-official"
+name = "Gemini Nano Banana 2.1 Official"
+
+[pricing]
+input = 1.258939416
+output = 6.29469708

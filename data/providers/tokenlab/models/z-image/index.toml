@@ -1,0 +1,7 @@
+id = "z-image"
+name = "z-image"
+release_date = "1769472000"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

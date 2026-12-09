@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/3/small/music/audio-outpainting"
+name = "Stable Audio 3 Small Music Audio Outpainting"
+release_date = "1780529961"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

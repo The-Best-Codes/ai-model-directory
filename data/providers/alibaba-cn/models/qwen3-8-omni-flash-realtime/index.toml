@@ -1,0 +1,12 @@
+id = "qwen3.8-omni-flash-realtime"
+last_updated = "1789992916"
+name = "Qwen3.8-Omni-Flash-Realtime"
+release_date = "1789992916"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "text" ]

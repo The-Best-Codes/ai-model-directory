@@ -1,0 +1,6 @@
+id = "tencent/hunyuan-3d/motion"
+name = "Hunyuan 3D Motion"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

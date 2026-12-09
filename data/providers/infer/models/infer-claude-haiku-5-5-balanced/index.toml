@@ -1,0 +1,17 @@
+id = "infer/claude-haiku-5-5:balanced"
+name = "claude-haiku-5-5 (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+cache_write = 0.4
+input = 0.32
+output = 1.59

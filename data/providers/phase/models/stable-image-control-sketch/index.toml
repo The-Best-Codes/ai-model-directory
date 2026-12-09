@@ -1,0 +1,6 @@
+id = "stable-image-control-sketch"
+name = "Stable Image Control Sketch"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

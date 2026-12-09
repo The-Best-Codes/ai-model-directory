@@ -1,0 +1,13 @@
+id = "extractor-1"
+name = "Extractor 1"
+
+[limit]
+context = 32768
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.04

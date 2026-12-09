@@ -1,0 +1,5 @@
+id = "gpt-5.4-nano"
+name = "gpt-5.4-nano"
+
+[features]
+tool_call = true

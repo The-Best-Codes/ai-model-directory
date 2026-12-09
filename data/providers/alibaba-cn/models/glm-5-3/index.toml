@@ -1,7 +1,7 @@
 id = "glm-5.3"
-last_updated = "1789469226"
+last_updated = "1789465503"
 name = "GLM-5.3"
-release_date = "1789469226"
+release_date = "1789465503"
 
 [features]
 attachment = false
@@ -19,6 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.283
-input = 1.131
-output = 3.957
+cache_read = 0.29974748
+input = 1.19898992
+output = 4.19646472

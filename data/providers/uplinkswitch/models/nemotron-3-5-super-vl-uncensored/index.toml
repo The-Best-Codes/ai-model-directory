@@ -1,0 +1,7 @@
+id = "nemotron-3.5-super-vl-uncensored"
+name = "nemotron-3.5-super-vl-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

@@ -1,0 +1,24 @@
+id = "ZHIPU/GLM-5.3-Flash"
+last_updated = "1787992098"
+name = "ZHIPU/GLM-5.3-Flash"
+release_date = "1787992098"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1048576
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0344709602
+input = 0.119898992
+output = 0.419646472

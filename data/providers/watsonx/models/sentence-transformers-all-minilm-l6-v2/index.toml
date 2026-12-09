@@ -1,0 +1,5 @@
+id = "sentence-transformers/all-minilm-l6-v2"
+name = "all-minilm-l6-v2"
+
+[limit]
+context = 512

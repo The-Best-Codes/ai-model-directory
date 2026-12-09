@@ -1,0 +1,11 @@
+id = "wanx-x-painting"
+last_updated = "1716893139"
+name = "万相-图像局部重绘"
+release_date = "1716893139"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "prism-ml/ternary-bonsai-2-27b"
+name = "Ternary Bonsai 2 27B"
+release_date = "1789689600"
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

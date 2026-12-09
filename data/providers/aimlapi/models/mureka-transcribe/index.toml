@@ -1,0 +1,6 @@
+id = "mureka/transcribe"
+name = "Mureka Transcribe"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,11 @@
+id = "minimax/m2-her"
+name = "MiniMax M2-her"
+release_date = "1776124800"
+
+[limit]
+context = 64000
+output = 2048
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

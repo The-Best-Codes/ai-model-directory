@@ -1,0 +1,11 @@
+id = "wan2.7-videoedit"
+last_updated = "1775186393"
+name = "Wan2.7-VideoEdit"
+release_date = "1775186393"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,12 @@
+id = "gemini-3.1-pro-preview"
+name = "Gemini 3.1 Pro Preview"
+release_date = "1771459200"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3969
+input = 1.323
+output = 7.941

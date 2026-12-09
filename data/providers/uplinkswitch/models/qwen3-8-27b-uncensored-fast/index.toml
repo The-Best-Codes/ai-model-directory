@@ -1,0 +1,5 @@
+id = "qwen3.8-27b-uncensored-fast"
+name = "qwen3.8-27b-uncensored-fast"
+
+[features]
+tool_call = true

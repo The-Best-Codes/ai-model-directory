@@ -1,0 +1,7 @@
+id = "kling-video-3-0-omni-4k"
+name = "kling-video-3-0-omni-4k"
+release_date = "1776902400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "alibaba/wan2.2-vace-fun-a14b-inpainting"
+name = "Wan 2.2 Vace Inpainting"
+release_date = "1763942400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

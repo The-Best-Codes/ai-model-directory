@@ -1,0 +1,25 @@
+id = "gemini-4-argon"
+name = "Google: Gemini 4 Argon"
+open_weights = false
+release_date = "1791907477"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0350105056675
+cache_write = 0.875262642038
+input = 0.70021011363
+output = 3.50105056675

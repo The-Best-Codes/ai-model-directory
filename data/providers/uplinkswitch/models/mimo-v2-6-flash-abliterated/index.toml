@@ -1,0 +1,5 @@
+id = "mimo-v2.6-flash-abliterated"
+name = "mimo-v2.6-flash-abliterated"
+
+[features]
+tool_call = true

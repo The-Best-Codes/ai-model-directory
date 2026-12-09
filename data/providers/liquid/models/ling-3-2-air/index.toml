@@ -1,0 +1,22 @@
+id = "ling-3.2-air"
+name = "ling-3.2-air"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.052867105
+input = 0.52867105
+output = 1.0573421

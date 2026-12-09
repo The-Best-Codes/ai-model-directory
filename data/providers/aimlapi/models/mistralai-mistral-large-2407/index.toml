@@ -1,0 +1,10 @@
+id = "mistralai/mistral-large-2407"
+name = "Large 2407"
+release_date = "1731974400"
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

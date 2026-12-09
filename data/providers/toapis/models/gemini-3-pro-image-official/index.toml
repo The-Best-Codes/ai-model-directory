@@ -1,0 +1,6 @@
+id = "gemini-3-pro-image-official"
+name = "Gemini 3 Pro Image Official"
+
+[pricing]
+input = 1.678585888
+output = 10.071515328

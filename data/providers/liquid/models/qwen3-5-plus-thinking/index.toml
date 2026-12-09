@@ -1,0 +1,23 @@
+id = "qwen3.5-plus:thinking"
+name = "qwen3.5-plus:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 983616
+input = 983616
+output = 32768
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03999056
+input = 0.3999056
+output = 2.3994336

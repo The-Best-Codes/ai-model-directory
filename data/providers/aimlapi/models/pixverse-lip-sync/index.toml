@@ -1,0 +1,7 @@
+id = "pixverse/lip-sync"
+name = "Pixverse Lip Sync"
+release_date = "1762300800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

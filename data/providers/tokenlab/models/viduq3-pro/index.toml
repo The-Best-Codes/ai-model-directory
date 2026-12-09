@@ -1,0 +1,7 @@
+id = "viduq3-pro"
+name = "viduq3-pro"
+release_date = "1769472000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,11 @@
+id = "doubao-seed-2.1-lite"
+name = "Doubao Seed 2.1 Lite"
+
+[limit]
+context = 1048576
+output = 262144
+
+[pricing]
+cache_read = 0.02285714
+input = 0.11428571
+output = 0.38571429

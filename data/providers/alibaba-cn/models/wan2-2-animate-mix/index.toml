@@ -1,0 +1,11 @@
+id = "wan2.2-animate-mix"
+last_updated = "1758254548"
+name = "Wan2.2-Animate-Mix"
+release_date = "1758254548"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "stable-audio"
+name = "Stable Audio"
+release_date = "1764892800"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

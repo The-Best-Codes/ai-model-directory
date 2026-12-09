@@ -1,0 +1,7 @@
+id = "mirelo/sfx2.0/text-to-audio"
+name = "Mirelo SFX 2.0 Text to Audio"
+release_date = "1791982823"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

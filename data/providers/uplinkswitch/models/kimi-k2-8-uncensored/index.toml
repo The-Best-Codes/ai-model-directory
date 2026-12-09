@@ -1,0 +1,5 @@
+id = "kimi-k2.8-uncensored"
+name = "kimi-k2.8-uncensored"
+
+[features]
+tool_call = true

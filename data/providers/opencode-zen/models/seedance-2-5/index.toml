@@ -1,0 +1,15 @@
+id = "seedance-2.5"
+last_updated = "1791072000"
+name = "Seedance 2.5"
+open_weights = false
+release_date = "1785456000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "video" ]

@@ -1,0 +1,12 @@
+id = "kling-4-0-flash"
+name = "kling-4-0-flash"
+release_date = "1796783629"
+
+[limit]
+context = 20000
+input = 20000
+output = 1024
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

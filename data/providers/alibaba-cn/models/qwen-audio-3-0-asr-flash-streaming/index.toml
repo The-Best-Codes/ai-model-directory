@@ -1,0 +1,11 @@
+id = "qwen-audio-3.0-asr-flash-streaming"
+last_updated = "1785424301"
+name = "Qwen-Audio-3.0-ASR-Flash-Streaming"
+release_date = "1785424301"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

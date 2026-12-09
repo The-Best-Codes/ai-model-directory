@@ -1,0 +1,22 @@
+id = "gemma-3-12b"
+name = "Gemma 3 12B"
+release_date = "1741737600"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0.29

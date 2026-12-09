@@ -1,0 +1,10 @@
+id = "text-embedding-v2"
+last_updated = "1712653399"
+name = "通用文本向量-v2"
+release_date = "1712653399"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

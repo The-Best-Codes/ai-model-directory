@@ -1,0 +1,22 @@
+id = "wayfarer-large-70b-llama-3.3"
+name = "wayfarer-large-70b-llama-3.3"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+input = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.350011554
+input = 0.700023107
+output = 0.700023107

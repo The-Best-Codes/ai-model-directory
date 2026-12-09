@@ -3,6 +3,7 @@ name = "vertex/openai/gpt-oss-120b"
 
 [features]
 attachment = false
+tool_call = false
 
 [modalities]
 input = [ "text" ]

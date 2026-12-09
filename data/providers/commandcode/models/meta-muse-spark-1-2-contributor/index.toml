@@ -1,0 +1,5 @@
+id = "meta/muse-spark-1.2-contributor"
+name = "Muse Spark 1.2 Contributor"
+
+[limit]
+context = 1048576

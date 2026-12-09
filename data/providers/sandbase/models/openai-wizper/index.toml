@@ -1,0 +1,7 @@
+id = "openai/wizper"
+name = "Wizper (Whisper v3)"
+release_date = "1712534400"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

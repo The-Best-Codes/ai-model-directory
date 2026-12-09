@@ -1,0 +1,22 @@
+id = "glm-5-turbo"
+name = "glm-5-turbo"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 202800
+input = 202800
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.23967264
+input = 1.1983632
+output = 3.994544

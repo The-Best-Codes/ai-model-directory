@@ -1,0 +1,11 @@
+id = "anthropic/claude-fable-latest"
+name = "Claude Fable Latest"
+release_date = "1780963200"
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,17 @@
+id = "infer/claude-haiku-5-5:low-cost"
+name = "claude-haiku-5-5 (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+cache_write = 0.31
+input = 0.25
+output = 1.23

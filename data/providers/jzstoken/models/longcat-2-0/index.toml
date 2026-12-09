@@ -1,0 +1,18 @@
+id = "LongCat-2.0"
+name = "LongCat-2.0"
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0078
+cache_write = 0.0778
+input = 0.0778
+output = 0.3114

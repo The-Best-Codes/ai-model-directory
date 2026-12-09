@@ -1,0 +1,5 @@
+id = "qwen-flash"
+name = "qwen-flash"
+
+[features]
+tool_call = true

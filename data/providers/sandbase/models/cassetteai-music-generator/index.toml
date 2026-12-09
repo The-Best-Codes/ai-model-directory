@@ -1,0 +1,7 @@
+id = "cassetteai/music-generator"
+name = "CassetteAI Music Generator"
+release_date = "1743088130"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

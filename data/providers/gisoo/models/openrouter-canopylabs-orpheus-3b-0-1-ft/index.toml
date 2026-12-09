@@ -1,0 +1,7 @@
+id = "openrouter/canopylabs/orpheus-3b-0.1-ft"
+name = "Canopy Labs: Orpheus 3B"
+release_date = "1791480342"
+
+[limit]
+context = 4096
+output = 3686

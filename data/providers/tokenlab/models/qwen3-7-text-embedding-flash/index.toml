@@ -1,0 +1,13 @@
+id = "qwen3.7-text-embedding-flash"
+name = "qwen3.7-text-embedding-flash"
+release_date = "1788220800"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.018382352941
+output = 0

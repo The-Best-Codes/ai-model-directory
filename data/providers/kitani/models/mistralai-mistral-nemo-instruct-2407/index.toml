@@ -1,0 +1,19 @@
+id = "mistralai/mistral-nemo-instruct-2407"
+name = "Mistral Nemo"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.09027
+output = 0.10863

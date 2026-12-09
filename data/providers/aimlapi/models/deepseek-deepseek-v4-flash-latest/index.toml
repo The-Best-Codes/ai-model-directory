@@ -1,0 +1,11 @@
+id = "deepseek/deepseek-v4-flash-latest"
+name = "V4 Flash Latest"
+release_date = "1785542400"
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

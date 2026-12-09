@@ -1,0 +1,15 @@
+id = "gpt-6.1-terra"
+name = "GPT-6.1 Terra"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.049955
+input = 0.9991
+output = 4.9955

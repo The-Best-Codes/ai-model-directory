@@ -3,6 +3,7 @@ name = "auto/x-ai/grok-4.3"
 
 [features]
 attachment = true
+tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

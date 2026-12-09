@@ -1,0 +1,25 @@
+id = "glm-5.4"
+name = "GLM"
+open_weights = true
+release_date = "1796186836"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.156584524051
+cache_write = 0.782922620253
+input = 0.626338096203
+output = 2.19218333671

@@ -1,0 +1,5 @@
+id = "Qwen/Qwen3.8-27B"
+name = "Qwen 3.8 27B"
+
+[limit]
+context = 262144

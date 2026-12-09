@@ -1,0 +1,7 @@
+id = "mureka/lyrics"
+name = "Mureka Lyrics Generation"
+release_date = "1791365988"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

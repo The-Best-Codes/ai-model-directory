@@ -3,6 +3,7 @@ name = "auto/qwen/qwen3.8-flash-next/eu"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 1048576
@@ -12,7 +13,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.152135005828
-cache_write = 0.152135005828
-input = 0.152135005828
-output = 0.476687586068
+cache_read = 0.152175173629
+cache_write = 0.152175173629
+input = 0.152175173629
+output = 0.476814603171

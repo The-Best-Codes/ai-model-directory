@@ -1,0 +1,11 @@
+id = "deepseek/deepseek-r1"
+name = "DeepSeek Reasoner V3.1"
+release_date = "1756339200"
+
+[limit]
+context = 128000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,8 @@
+id = "gpt-image-2.5-flare"
+name = "gpt-image-2.5-flare"
+
+[pricing]
+cache_read = 0.257458765442
+cache_write = 0.804557833585
+input = 0.643646913605
+output = 3.86189055898

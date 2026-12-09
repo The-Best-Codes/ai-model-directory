@@ -1,0 +1,6 @@
+id = "gemma-4-26b-a4b-it-cybersecurity"
+name = "gemma-4-26b-a4b-it-cybersecurity"
+
+[features]
+reasoning = true
+tool_call = true

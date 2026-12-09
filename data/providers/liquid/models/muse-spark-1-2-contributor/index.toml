@@ -1,0 +1,22 @@
+id = "muse-spark-1.2-contributor"
+name = "muse-spark-1.2-contributor"
+release_date = "1796783629"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.002004276
+input = 0.1002138
+output = 0.2004276

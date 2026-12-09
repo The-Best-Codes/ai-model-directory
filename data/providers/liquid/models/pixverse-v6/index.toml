@@ -1,0 +1,12 @@
+id = "pixverse-v6"
+name = "pixverse-v6"
+release_date = "1796783629"
+
+[limit]
+context = 5120
+input = 5120
+output = 5120
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

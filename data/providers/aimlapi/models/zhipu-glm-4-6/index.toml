@@ -1,0 +1,11 @@
+id = "zhipu/glm-4.6"
+name = "GLM 4.6"
+release_date = "1759363200"
+
+[limit]
+context = 200000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

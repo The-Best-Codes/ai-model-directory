@@ -1,0 +1,7 @@
+id = "bytedance/omnihuman"
+name = "OmniHuman Image to Video"
+release_date = "1763942400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

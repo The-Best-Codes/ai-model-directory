@@ -1,0 +1,17 @@
+id = "infer/claude-sonnet-5:low-cost"
+name = "claude-sonnet-5 (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 1.23
+input = 0.99
+output = 4.91

@@ -1,0 +1,7 @@
+id = "qwen-image-edit-2511"
+name = "qwen-image-edit-2511"
+release_date = "1766448000"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

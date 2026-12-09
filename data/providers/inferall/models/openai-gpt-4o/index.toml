@@ -1,0 +1,6 @@
+id = "openai/gpt-4o"
+name = "openai/gpt-4o"
+
+[pricing]
+input = 3.25
+output = 13

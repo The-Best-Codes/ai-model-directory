@@ -1,0 +1,5 @@
+id = "ling-3.1-flash-uncensored"
+name = "ling-3.1-flash-uncensored"
+
+[features]
+tool_call = true

@@ -1,0 +1,20 @@
+id = "TheDrummer/Artemis-31B-v1.2"
+name = "The Drummer Artemis 31B v1.2"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0.45

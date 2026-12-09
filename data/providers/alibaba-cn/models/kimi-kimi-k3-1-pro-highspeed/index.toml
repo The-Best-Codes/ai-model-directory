@@ -1,0 +1,24 @@
+id = "kimi/kimi-k3.1-pro-highspeed"
+last_updated = "1792809251"
+name = "kimi/kimi-k3.1-pro-highspeed"
+release_date = "1792809251"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 1048576
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.194835862
+input = 3.89671724
+output = 20.38282864

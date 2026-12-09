@@ -1,0 +1,5 @@
+id = "deepseek-v3.2"
+name = "deepseek-v3.2"
+
+[features]
+tool_call = true

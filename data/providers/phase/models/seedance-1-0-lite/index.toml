@@ -1,0 +1,6 @@
+id = "seedance-1.0-lite"
+name = "ByteDance Seedance 1.0 Lite"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

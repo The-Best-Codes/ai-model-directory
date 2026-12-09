@@ -1,0 +1,11 @@
+id = "aimlapi/inkling-2-mini-uncensored"
+name = "Inkling 2 Mini Uncensored"
+release_date = "1796169600"
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

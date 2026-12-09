@@ -1,0 +1,22 @@
+id = "openrouter/openai/gpt-oss-20b"
+name = "OpenAI: gpt-oss-20b"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.045893
+input = 0.045893
+output = 0.198868

@@ -1,0 +1,5 @@
+id = "gpt-6-luna"
+name = "gpt-6-luna"
+
+[features]
+tool_call = true

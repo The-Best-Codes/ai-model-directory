@@ -1,0 +1,7 @@
+id = "kling-video/v3/turbo/pro/text-to-video"
+name = "Kling 3.0 Turbo Pro Text to Video"
+release_date = "1781654400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

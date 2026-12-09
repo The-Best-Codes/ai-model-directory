@@ -1,0 +1,5 @@
+id = "minimax-m4"
+name = "minimax-m4"
+
+[features]
+tool_call = true

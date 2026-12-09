@@ -1,0 +1,7 @@
+id = "minimax/h3-image-highspeed"
+name = "MiniMax H3 Image Highspeed Text to Image"
+release_date = "1794325571"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

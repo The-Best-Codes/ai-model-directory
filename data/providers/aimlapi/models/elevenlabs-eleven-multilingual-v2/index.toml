@@ -1,0 +1,7 @@
+id = "elevenlabs/eleven_multilingual_v2"
+name = "Eleven Multilingual v2"
+release_date = "1767571200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

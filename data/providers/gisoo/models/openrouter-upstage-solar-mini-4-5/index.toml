@@ -1,0 +1,22 @@
+id = "openrouter/upstage/solar-mini-4-5"
+name = "Upstage: Solar Mini 4.5"
+release_date = "1795579817"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 524288
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00153
+input = 0.015298
+output = 0.06119

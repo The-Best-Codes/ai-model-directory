@@ -1,0 +1,14 @@
+id = "MiniMax/speech-2.8-hd"
+last_updated = "1773909971"
+name = "speech-2.8-hd"
+release_date = "1773909971"
+
+[features]
+attachment = false
+
+[limit]
+input = 10000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

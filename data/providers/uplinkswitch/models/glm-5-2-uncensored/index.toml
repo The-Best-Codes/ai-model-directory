@@ -1,0 +1,5 @@
+id = "glm-5.2-uncensored"
+name = "glm-5.2-uncensored"
+
+[features]
+tool_call = true

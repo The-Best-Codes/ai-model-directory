@@ -1,0 +1,7 @@
+id = "gemini-3-flash-official"
+name = "Gemini 3 Flash Official"
+
+[pricing]
+cache_read = 0.0419646472
+input = 0.419646472
+output = 2.517878832

@@ -1,0 +1,6 @@
+id = "gemma-4-12b-station-keeper"
+name = "gemma-4-12b-station-keeper"
+
+[features]
+reasoning = true
+tool_call = true

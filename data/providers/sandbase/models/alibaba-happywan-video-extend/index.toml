@@ -1,0 +1,7 @@
+id = "alibaba/happywan/video-extend"
+name = "HappyWan Video Extend"
+release_date = "1796601600"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "inworld/tts-1-max"
+name = "Inworld TTS 1 Max"
+release_date = "1767571200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

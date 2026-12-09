@@ -1,0 +1,22 @@
+id = "nemotron-3-nano-30b-a3b"
+name = "nemotron-3-nano-30b-a3b"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 128000
+input = 128000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.05
+output = 0.2

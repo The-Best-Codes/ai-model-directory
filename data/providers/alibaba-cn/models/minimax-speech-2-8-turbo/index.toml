@@ -1,0 +1,14 @@
+id = "MiniMax/speech-2.8-turbo"
+last_updated = "1773909893"
+name = "speech-2.8-turbo"
+release_date = "1773909893"
+
+[features]
+attachment = false
+
+[limit]
+input = 10000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

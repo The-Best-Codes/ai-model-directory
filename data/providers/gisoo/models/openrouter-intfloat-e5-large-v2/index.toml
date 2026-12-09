@@ -1,0 +1,13 @@
+id = "openrouter/intfloat/e5-large-v2"
+name = "Intfloat: E5-Large-v2"
+release_date = "1791480343"
+
+[limit]
+context = 512
+output = 460
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.015298

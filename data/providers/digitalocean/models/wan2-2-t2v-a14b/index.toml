@@ -1,0 +1,12 @@
+id = "wan2-2-t2v-a14b"
+name = "Wan 2.2 T2V"
+open_weights = true
+release_date = "1776464527"
+
+[limit]
+context = 100
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

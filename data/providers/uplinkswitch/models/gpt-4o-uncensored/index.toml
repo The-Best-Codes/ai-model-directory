@@ -1,0 +1,5 @@
+id = "gpt-4o-uncensored"
+name = "gpt-4o-uncensored"
+
+[features]
+tool_call = true

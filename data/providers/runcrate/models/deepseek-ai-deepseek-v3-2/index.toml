@@ -1,0 +1,24 @@
+id = "deepseek-ai/DeepSeek-V3.2"
+name = "DeepSeek V3.2"
+release_date = "1776015681"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 163840
+output = 147456
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1365
+cache_write = 0.273
+input = 0.273
+output = 0.399

@@ -1,0 +1,7 @@
+id = "minimax/hailuo/2.3/pro/text-to-video"
+name = "MiniMax Hailuo 2.3 Pro Text to Video"
+release_date = "1761570346"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,11 @@
+id = "gpt-image-1.5"
+name = "GPT Image 1.5"
+release_date = "1788273412"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 11.2
+output = 44.8

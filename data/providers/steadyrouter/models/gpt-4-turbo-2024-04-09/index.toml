@@ -1,0 +1,8 @@
+id = "gpt-4-turbo-2024-04-09"
+name = "gpt-4-turbo-2024-04-09"
+
+[pricing]
+cache_read = 9.6278890576
+cache_write = 12.034861322
+input = 9.6278890576
+output = 28.8836671728

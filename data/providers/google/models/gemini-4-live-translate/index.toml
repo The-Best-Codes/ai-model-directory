@@ -1,0 +1,23 @@
+id = "gemini-4-live-translate"
+last_updated = "1796083200"
+name = "Gemini 4 Live Translate"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 16384
+input = 16384
+output = 32768
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input_audio = 3.5
+output_audio = 21

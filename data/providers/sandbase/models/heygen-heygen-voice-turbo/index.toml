@@ -1,0 +1,7 @@
+id = "heygen/heygen-voice/turbo"
+name = "HeyGen Voice Turbo"
+release_date = "1792616459"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

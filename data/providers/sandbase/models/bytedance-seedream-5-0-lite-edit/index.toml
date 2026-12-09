@@ -1,0 +1,6 @@
+id = "bytedance/seedream/5.0/lite/edit"
+name = "Seedream 5.0 Lite Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,6 @@
+id = "flash-image-2.5"
+name = "Gemini Flash Image 2.5 (Nano Banana)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

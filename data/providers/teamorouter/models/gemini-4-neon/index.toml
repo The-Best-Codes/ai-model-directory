@@ -1,0 +1,12 @@
+id = "gemini-4-neon"
+name = "Gemini 4 Neon"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.02205
+cache_write = 0.441
+input = 0.441
+output = 2.205

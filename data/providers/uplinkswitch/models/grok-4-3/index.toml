@@ -1,0 +1,6 @@
+id = "grok-4.3"
+name = "grok-4.3"
+
+[features]
+reasoning = true
+tool_call = true

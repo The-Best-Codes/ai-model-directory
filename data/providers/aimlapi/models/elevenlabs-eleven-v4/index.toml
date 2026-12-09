@@ -1,0 +1,7 @@
+id = "elevenlabs/eleven_v4"
+name = "Eleven v4"
+release_date = "1790553600"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

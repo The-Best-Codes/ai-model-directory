@@ -1,0 +1,24 @@
+id = "qwen/qwen3.7-flash"
+name = "Qwen: Qwen3.7 Flash"
+release_date = "1796781061"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00923751598333
+cache_write = 0.0583422062105
+input = 0.0460660336537
+output = 0.199578963745

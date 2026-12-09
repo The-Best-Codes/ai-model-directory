@@ -1,0 +1,7 @@
+id = "alibaba/happywan/text-to-video"
+name = "HappyWan Text to Video"
+release_date = "1796601600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

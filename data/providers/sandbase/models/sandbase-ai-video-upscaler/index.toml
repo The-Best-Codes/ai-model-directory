@@ -1,0 +1,6 @@
+id = "sandbase-ai/video-upscaler"
+name = "Video Upscaler"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "google/veo3.1/video-extend"
+name = "Veo 3.1 Video Extend"
+release_date = "1765839052"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

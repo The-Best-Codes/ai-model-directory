@@ -1,0 +1,7 @@
+id = "heygen/heygen-video/reference-to-video"
+name = "HeyGen Video Reference to Video"
+release_date = "1792616476"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

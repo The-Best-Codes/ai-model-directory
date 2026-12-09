@@ -1,0 +1,7 @@
+id = "heygen/avatar5/digital-twin"
+name = "HeyGen Avatar 5 Digital Twin"
+release_date = "1779283073"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

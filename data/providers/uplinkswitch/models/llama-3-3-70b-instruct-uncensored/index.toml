@@ -1,0 +1,6 @@
+id = "llama-3.3-70b-instruct-uncensored"
+name = "llama-3.3-70b-instruct-uncensored"
+
+[features]
+structured_output = true
+tool_call = true

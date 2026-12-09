@@ -1,0 +1,22 @@
+id = "openrouter/inference-net/schematron-v2-turbo"
+name = "Inference.net: Schematron V2 Turbo"
+release_date = "1789186203"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.045893
+input = 0.045893
+output = 0.229463

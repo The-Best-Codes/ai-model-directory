@@ -1,0 +1,11 @@
+id = "gpt-5.5"
+name = "GPT-5.5"
+
+[features]
+reasoning = true
+
+[pricing]
+cache_read = 0.5
+cache_write = 5
+input = 5
+output = 30

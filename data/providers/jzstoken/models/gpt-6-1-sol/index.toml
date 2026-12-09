@@ -1,0 +1,15 @@
+id = "gpt-6.1-sol"
+name = "gpt-6.1-sol"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0311
+cache_write = 0.3892
+input = 0.3114
+output = 1.5569

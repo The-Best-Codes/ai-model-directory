@@ -1,0 +1,11 @@
+id = "claude-fable-5"
+name = "Claude Fable 5"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.303
+cache_write = 3.7875
+input = 3.03
+output = 15.15

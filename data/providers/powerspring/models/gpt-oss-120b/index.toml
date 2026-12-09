@@ -1,0 +1,21 @@
+id = "gpt-oss-120b"
+name = "gpt-oss-120b"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131000
+output = 131000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0868493008
+input = 0.0868493008
+output = 0.434246504

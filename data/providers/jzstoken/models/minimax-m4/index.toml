@@ -1,0 +1,15 @@
+id = "MiniMax-M4"
+name = "MiniMax-M4"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0778
+cache_write = 0.7784
+input = 0.7784
+output = 3.8922

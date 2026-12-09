@@ -1,0 +1,7 @@
+id = "openrouter/x-ai/grok-voice-tts-1.0"
+name = "SpaceXSI: Grok Voice TTS 1.0"
+release_date = "1791480342"
+
+[limit]
+context = 15000
+output = 13500

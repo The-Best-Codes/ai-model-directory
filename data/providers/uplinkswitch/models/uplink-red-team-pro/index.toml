@@ -1,0 +1,5 @@
+id = "uplink-red-team-pro"
+name = "uplink-red-team-pro"
+
+[features]
+tool_call = true

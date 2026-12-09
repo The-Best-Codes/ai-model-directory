@@ -1,0 +1,7 @@
+id = "meta/sam-3/3d-body"
+name = "SAM 3 3D Body"
+release_date = "1764708731"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

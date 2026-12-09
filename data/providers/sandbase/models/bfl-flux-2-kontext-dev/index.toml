@@ -1,0 +1,7 @@
+id = "bfl/flux-2/kontext/dev"
+name = "FLUX.1 Kontext [dev]"
+release_date = "1748457532"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

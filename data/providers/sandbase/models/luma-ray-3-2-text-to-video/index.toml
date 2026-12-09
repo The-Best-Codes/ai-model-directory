@@ -1,0 +1,7 @@
+id = "luma/ray/3.2/text-to-video"
+name = "Luma Ray 3.2 Text to Video"
+release_date = "1781018083"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

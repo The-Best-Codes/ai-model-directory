@@ -1,0 +1,21 @@
+id = "openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition"
+name = "Venice: Uncensored"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.30595
+output = 1.376775

@@ -1,0 +1,21 @@
+id = "google/gemma-4-31b-it-nvfp4"
+name = "Gemma 4 31B Instruct NVFP4"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 260834
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.081
+input = 0.161
+output = 0.46

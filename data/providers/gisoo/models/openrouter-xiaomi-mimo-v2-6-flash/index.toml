@@ -1,0 +1,22 @@
+id = "openrouter/xiaomi/mimo-v2.6-flash"
+name = "Xiaomi: MiMo-V2.6-Flash"
+release_date = "1790050203"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.004284
+input = 0.214165
+output = 0.42833

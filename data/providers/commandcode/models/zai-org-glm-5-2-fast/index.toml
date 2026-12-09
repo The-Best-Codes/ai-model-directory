@@ -1,0 +1,5 @@
+id = "zai-org/GLM-5.2-Fast"
+name = "GLM-5.2 Fast"
+
+[limit]
+context = 1000000

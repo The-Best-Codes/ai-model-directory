@@ -1,0 +1,5 @@
+id = "llama-3.2-3b-instruct-uncensored"
+name = "llama-3.2-3b-instruct-uncensored"
+
+[features]
+tool_call = true

@@ -1,0 +1,11 @@
+id = "inclusionai/lingsante-3.1-air-vl"
+name = "LingSante 3.1 Air VL"
+release_date = "1795651200"
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

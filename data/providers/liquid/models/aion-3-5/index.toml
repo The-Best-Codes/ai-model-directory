@@ -1,0 +1,22 @@
+id = "aion-3.5"
+name = "aion-3.5"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.74963775
+input = 2.998551
+output = 5.997102

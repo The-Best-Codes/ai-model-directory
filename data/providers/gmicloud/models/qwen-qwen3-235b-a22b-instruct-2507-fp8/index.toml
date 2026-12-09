@@ -1,0 +1,11 @@
+id = "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8"
+name = "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0175
+input = 0.0875
+output = 0.35

@@ -1,0 +1,5 @@
+id = "grok-4.7-build-fast"
+name = "grok-4.7-build-fast"
+
+[features]
+tool_call = true

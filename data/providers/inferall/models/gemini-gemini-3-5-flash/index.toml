@@ -1,0 +1,6 @@
+id = "gemini/gemini-3.5-flash"
+name = "gemini/gemini-3.5-flash"
+
+[pricing]
+input = 1.95
+output = 11.7

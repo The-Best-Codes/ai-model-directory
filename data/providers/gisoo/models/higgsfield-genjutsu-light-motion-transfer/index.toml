@@ -1,0 +1,7 @@
+id = "higgsfield/genjutsu-light-motion-transfer"
+name = "Higgsfield: Genjutsu Light Motion Transfer"
+release_date = "1794316130"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

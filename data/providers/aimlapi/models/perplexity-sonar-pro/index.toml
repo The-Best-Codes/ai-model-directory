@@ -1,0 +1,11 @@
+id = "perplexity/sonar-pro"
+name = "Sonar Pro"
+release_date = "1757376000"
+
+[limit]
+context = 200000
+output = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

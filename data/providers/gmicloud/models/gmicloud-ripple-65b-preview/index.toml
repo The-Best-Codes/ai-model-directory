@@ -1,0 +1,11 @@
+id = "gmicloud/Ripple-65B-Preview"
+name = "ricursiveAI/Ripple-65B-Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.2
+output = 0.6

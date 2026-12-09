@@ -1,0 +1,11 @@
+id = "sambert-indah-v1"
+last_updated = "1742264339"
+name = "Sambert语音合成-Indah"
+release_date = "1742264339"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

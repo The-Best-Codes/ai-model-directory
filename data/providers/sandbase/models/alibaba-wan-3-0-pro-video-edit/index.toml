@@ -1,0 +1,7 @@
+id = "alibaba/wan/3.0/pro/video-edit"
+name = "Wan 3.0 Pro Video Edit"
+release_date = "1794624130"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "fun-asr-flash-2026-06-15"
+name = "fun-asr-flash-2026-06-15"
+release_date = "1781654400"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

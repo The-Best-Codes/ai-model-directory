@@ -1,0 +1,23 @@
+id = "qwen3.7-max"
+name = "qwen3.7-max"
+release_date = "1796783629"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 983616
+input = 983616
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.55
+input = 2.5
+output = 7.5

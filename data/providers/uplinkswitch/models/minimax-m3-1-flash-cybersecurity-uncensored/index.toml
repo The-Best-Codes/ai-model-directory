@@ -1,0 +1,7 @@
+id = "minimax-m3.1-flash-cybersecurity-uncensored"
+name = "minimax-m3.1-flash-cybersecurity-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

@@ -1,0 +1,11 @@
+id = "vidu/viduq4-preview_reference2video"
+last_updated = "1796278235"
+name = "ViduQ4-Preview_reference2video"
+release_date = "1796278235"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

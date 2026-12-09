@@ -1,0 +1,7 @@
+id = "meshy/7.0/image-to-3d"
+name = "Meshy 7 Image to 3D"
+release_date = "1786485734"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

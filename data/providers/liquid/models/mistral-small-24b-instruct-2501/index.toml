@@ -1,0 +1,22 @@
+id = "mistral-small-24b-instruct-2501"
+name = "mistral-small-24b-instruct-2501"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+input = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.057660834
+input = 0.115321668
+output = 0.345965004

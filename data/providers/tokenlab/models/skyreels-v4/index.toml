@@ -1,0 +1,7 @@
+id = "skyreels-v4"
+name = "skyreels-v4"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

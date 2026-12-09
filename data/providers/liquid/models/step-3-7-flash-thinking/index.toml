@@ -1,0 +1,23 @@
+id = "step-3.7-flash:thinking"
+name = "step-3.7-flash:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03996856
+input = 0.1998428
+output = 1.1490961

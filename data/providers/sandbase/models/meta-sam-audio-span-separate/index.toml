@@ -1,0 +1,7 @@
+id = "meta/sam-audio/span-separate"
+name = "SAM Audio Span Separate"
+release_date = "1767111896"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

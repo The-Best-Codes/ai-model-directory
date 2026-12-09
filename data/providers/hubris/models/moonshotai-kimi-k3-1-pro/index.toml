@@ -1,0 +1,23 @@
+id = "moonshotai/kimi-k3.1-pro"
+name = "MoonshotAI: Kimi K3.1 Pro"
+release_date = "1796781061"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 693000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.276153109396
+input = 0.388218763826
+output = 12.428348478

@@ -1,0 +1,7 @@
+id = "bytedance/seedance/2.0/fast/reference-to-video"
+name = "Seedance 2.0 Fast Reference to Video"
+release_date = "1775069176"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

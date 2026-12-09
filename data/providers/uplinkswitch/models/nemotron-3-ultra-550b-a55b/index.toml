@@ -1,0 +1,6 @@
+id = "nemotron-3-ultra-550b-a55b"
+name = "nemotron-3-ultra-550b-a55b"
+
+[features]
+reasoning = true
+tool_call = true

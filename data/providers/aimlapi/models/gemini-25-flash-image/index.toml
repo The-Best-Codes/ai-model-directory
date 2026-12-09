@@ -1,0 +1,7 @@
+id = "gemini-25-flash-image"
+name = "Gemini 2.5 Flash Image"
+release_date = "1771804800"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

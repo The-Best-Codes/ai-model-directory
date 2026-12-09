@@ -1,0 +1,13 @@
+id = "Qwen/Qwen3.8-27B-FP8"
+name = "Qwen/Qwen3.8-27B-FP8"
+
+[limit]
+context = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.46826882
+output = 3.51201615

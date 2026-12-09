@@ -1,0 +1,19 @@
+id = "deepseek-ai/DeepSeek-R1"
+name = "Deepseek R1"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 163840
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.8

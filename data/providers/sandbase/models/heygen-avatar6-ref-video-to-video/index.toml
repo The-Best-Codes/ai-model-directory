@@ -1,0 +1,6 @@
+id = "heygen/avatar6/ref-video-to-video"
+name = "HeyGen Avatar 6 Reference Video to Video"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

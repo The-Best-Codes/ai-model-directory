@@ -1,0 +1,12 @@
+id = "zai-org/GLM-5.2-FP8"
+name = "GLM 5.2"
+
+[features]
+attachment = false
+reasoning = true
+
+[pricing]
+cache_read = 0.186
+cache_write = 1.1625
+input = 0.93
+output = 3

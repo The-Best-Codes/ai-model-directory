@@ -1,0 +1,9 @@
+id = "fal-ai/nano-banana-2"
+name = "fal-ai/nano-banana-2"
+
+[limit]
+context = 2048
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

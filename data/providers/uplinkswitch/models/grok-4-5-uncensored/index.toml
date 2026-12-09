@@ -1,0 +1,5 @@
+id = "grok-4.5-uncensored"
+name = "grok-4.5-uncensored"
+
+[features]
+tool_call = true

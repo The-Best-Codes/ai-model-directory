@@ -1,0 +1,11 @@
+id = "sambert-hanna-v1"
+last_updated = "1742264469"
+name = "Sambert语音合成-Hanna"
+release_date = "1742264469"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,11 @@
+id = "wan2.2-s2v"
+last_updated = "1756122877"
+name = "Wan2.2-S2V"
+release_date = "1756122877"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

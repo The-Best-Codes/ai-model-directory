@@ -1,0 +1,20 @@
+id = "command-a-plus-05-2026-bf16"
+name = "Command A Plus 05 2026 Bf16"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 192000
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.312
+output = 1.56

@@ -1,0 +1,11 @@
+id = "tongyi-embedding-vision-flash-2026-03-06"
+last_updated = "1773999509"
+name = "Tongyi-Embedding-Vision-Flash-2026-03-06"
+release_date = "1773999509"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]

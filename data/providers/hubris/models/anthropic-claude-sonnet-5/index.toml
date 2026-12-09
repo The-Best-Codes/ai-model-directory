@@ -1,0 +1,24 @@
+id = "anthropic/claude-sonnet-5"
+name = "Anthropic: Claude Sonnet 5"
+release_date = "1796781061"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.30690431392
+cache_write = 3.83587851208
+input = 3.06880004667
+output = 15.3436355946

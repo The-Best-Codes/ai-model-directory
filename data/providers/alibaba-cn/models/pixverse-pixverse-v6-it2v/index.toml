@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-v6-it2v"
+last_updated = "1775029730"
+name = "PixVerse-V6-it2v"
+release_date = "1775029730"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

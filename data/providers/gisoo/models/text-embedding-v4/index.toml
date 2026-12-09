@@ -1,0 +1,9 @@
+id = "text-embedding-v4"
+name = "Text Embedding V4"
+release_date = "1792140118"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.098

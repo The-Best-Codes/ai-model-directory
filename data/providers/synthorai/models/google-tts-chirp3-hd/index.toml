@@ -1,0 +1,5 @@
+id = "google-tts-chirp3-hd"
+name = "Google TTS Chirp 3 HD"
+
+[limit]
+input = 4096

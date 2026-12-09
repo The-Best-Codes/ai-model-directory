@@ -1,0 +1,15 @@
+id = "deepseek-v3.2-tee"
+name = "DeepSeek-V3.2"
+
+[features]
+attachment = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.09785
+input = 0.9785
+output = 0.9785

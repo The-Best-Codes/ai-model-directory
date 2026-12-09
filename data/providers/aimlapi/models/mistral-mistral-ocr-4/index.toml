@@ -1,0 +1,7 @@
+id = "mistral/mistral-ocr-4"
+name = "Mistral OCR 4"
+release_date = "1782172800"
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]

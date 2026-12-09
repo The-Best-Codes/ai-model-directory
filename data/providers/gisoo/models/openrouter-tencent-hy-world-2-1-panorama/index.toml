@@ -1,0 +1,15 @@
+id = "openrouter/tencent/hy-world-2.1-panorama"
+name = "Tencent: HY-World 2.1 Panorama"
+release_date = "1794629409"
+
+[limit]
+context = 4096
+output = 3686
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 2.4476

@@ -1,0 +1,17 @@
+id = "infer/gemini-3.5-flash-lite:stable"
+name = "gemini-3.5-flash-lite (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+cache_write = 0.42
+input = 0.13
+output = 1.05

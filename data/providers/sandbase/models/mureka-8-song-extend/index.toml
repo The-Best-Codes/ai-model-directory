@@ -1,0 +1,7 @@
+id = "mureka/8/song/extend"
+name = "Mureka 8 Song Extend"
+release_date = "1793394907"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

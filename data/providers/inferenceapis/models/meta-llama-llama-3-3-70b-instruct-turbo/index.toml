@@ -1,0 +1,19 @@
+id = "meta-llama/Llama-3.3-70B-Instruct-Turbo"
+name = "meta-llama/Llama-3.3-70B-Instruct-Turbo"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.5

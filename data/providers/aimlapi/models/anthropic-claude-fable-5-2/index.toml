@@ -1,0 +1,11 @@
+id = "anthropic/claude-fable-5-2"
+name = "Claude Fable 5.2"
+release_date = "1794182400"
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

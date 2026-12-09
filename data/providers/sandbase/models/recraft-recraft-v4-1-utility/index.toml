@@ -1,0 +1,7 @@
+id = "recraft/recraft/v4.1/utility"
+name = "Recraft V4.1 Utility"
+release_date = "1778774099"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

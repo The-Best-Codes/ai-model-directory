@@ -1,0 +1,13 @@
+id = "openrouter/sentence-transformers/all-mpnet-base-v2"
+name = "Sentence Transformers: all-mpnet-base-v2"
+release_date = "1791480343"
+
+[limit]
+context = 512
+output = 460
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.007649

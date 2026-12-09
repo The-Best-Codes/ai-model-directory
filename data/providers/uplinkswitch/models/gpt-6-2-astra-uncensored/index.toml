@@ -1,0 +1,5 @@
+id = "gpt-6.2-astra-uncensored"
+name = "gpt-6.2-astra-uncensored"
+
+[features]
+tool_call = true

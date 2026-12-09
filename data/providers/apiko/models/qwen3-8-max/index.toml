@@ -1,0 +1,12 @@
+id = "qwen3.8-max"
+name = "Qwen 3.8 Max"
+release_date = "1785628800"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.21935566125
+input = 1.75484529
+output = 5.26453587

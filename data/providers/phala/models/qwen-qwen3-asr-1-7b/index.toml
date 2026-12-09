@@ -1,0 +1,22 @@
+id = "qwen/qwen3-asr-1.7b"
+name = "Qwen: Qwen3 ASR 1.7B"
+open_weights = true
+release_date = "1794929866"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

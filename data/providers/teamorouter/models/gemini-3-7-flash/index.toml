@@ -1,0 +1,11 @@
+id = "gemini-3.7-flash"
+name = "Gemini 3.7 Flash"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.04755
+input = 0.4755
+output = 2.3775

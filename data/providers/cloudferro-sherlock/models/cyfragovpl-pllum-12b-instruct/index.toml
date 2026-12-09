@@ -1,0 +1,21 @@
+id = "CYFRAGOVPL/PLLuM-12B-instruct"
+name = "PLLuM 12B instruct"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 49152
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.2
+output = 0.3

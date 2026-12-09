@@ -1,0 +1,7 @@
+id = "openai/gpt-image-2.6-flare"
+name = "openai/gpt-image-2.6-flare"
+
+[pricing]
+cache_read = 1.25
+input = 5
+output = 0

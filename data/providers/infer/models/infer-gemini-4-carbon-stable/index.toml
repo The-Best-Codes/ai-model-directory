@@ -1,0 +1,16 @@
+id = "infer/gemini-4-carbon:stable"
+name = "gemini-4-carbon (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.09
+input = 1.67
+output = 8.33

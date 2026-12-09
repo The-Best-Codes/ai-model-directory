@@ -1,0 +1,22 @@
+id = "orcacyber-zero-1.0"
+name = "orcacyber-zero-1.0"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 999488
+input = 999488
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.74912925
+input = 2.996517
+output = 7.4912925

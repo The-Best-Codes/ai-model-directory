@@ -1,0 +1,14 @@
+id = "text-embedding-v3"
+name = "text-embedding-v3"
+release_date = "1796783629"
+
+[limit]
+context = 8192
+input = 8192
+output = 1
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.06987687

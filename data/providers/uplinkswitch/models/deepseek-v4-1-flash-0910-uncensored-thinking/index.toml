@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-0910-uncensored-thinking"
+name = "deepseek-v4.1-flash-0910-uncensored-thinking"
+
+[features]
+tool_call = true

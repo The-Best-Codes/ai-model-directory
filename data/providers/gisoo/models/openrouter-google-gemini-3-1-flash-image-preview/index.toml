@@ -1,0 +1,21 @@
+id = "openrouter/google/gemini-3.1-flash-image-preview"
+name = "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)"
+release_date = "1788039865"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 0.764875
+output = 4.58925

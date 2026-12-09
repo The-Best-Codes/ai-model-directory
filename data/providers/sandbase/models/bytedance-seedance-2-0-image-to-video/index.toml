@@ -1,0 +1,7 @@
+id = "bytedance/seedance/2.0/image-to-video"
+name = "Seedance 2.0 Image to Video"
+release_date = "1775069240"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

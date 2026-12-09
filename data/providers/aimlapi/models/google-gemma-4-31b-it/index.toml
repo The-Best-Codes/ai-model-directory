@@ -1,0 +1,11 @@
+id = "google/gemma-4-31b-it"
+name = "Gemma 4 31B Instruct"
+release_date = "1775174400"
+
+[limit]
+context = 256000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

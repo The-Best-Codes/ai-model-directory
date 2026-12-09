@@ -1,0 +1,7 @@
+id = "openai/gpt-image-1-mini/edit"
+name = "GPT Image 1 Mini Edit"
+release_date = "1761084589"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

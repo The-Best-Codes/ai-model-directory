@@ -1,0 +1,7 @@
+id = "trellis/trellis/multi"
+name = "TRELLIS Multi-Image"
+release_date = "1746150342"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

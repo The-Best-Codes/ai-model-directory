@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/edit-multiview"
+name = "Tripo Edit Multiview"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

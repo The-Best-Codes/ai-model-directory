@@ -1,0 +1,10 @@
+id = "animate-anyone-detect"
+last_updated = "1715347906"
+name = "舞动人像AnimateAnyone-detect-deployment"
+release_date = "1715347906"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]

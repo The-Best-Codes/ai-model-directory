@@ -1,0 +1,22 @@
+id = "artemis-31b-v1.2"
+name = "artemis-31b-v1.2"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 65536
+input = 65536
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0500377
+input = 0.1000754
+output = 0.4503393

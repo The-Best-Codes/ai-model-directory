@@ -1,0 +1,11 @@
+id = "openrouter/recraft/recraft-v4.1-vector"
+name = "Recraft: Recraft V4.1 Vector"
+release_date = "1791480342"
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

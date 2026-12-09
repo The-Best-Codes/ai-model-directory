@@ -1,0 +1,7 @@
+id = "alibaba/happy-horse/video-edit"
+name = "Happy Horse Video Edit"
+release_date = "1777290412"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

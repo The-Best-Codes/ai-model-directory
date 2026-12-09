@@ -1,0 +1,18 @@
+id = "gemini-4-carbon"
+name = "Gemini 4 Carbon"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 4
+output = 20

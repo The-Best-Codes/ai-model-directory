@@ -1,0 +1,14 @@
+id = "Qwen/Qwen3.8-2.4T-A95B"
+name = "Qwen3.8-Max"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.25
+input = 2
+output = 6

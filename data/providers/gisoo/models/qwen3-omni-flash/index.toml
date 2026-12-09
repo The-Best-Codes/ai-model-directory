@@ -1,0 +1,17 @@
+id = "qwen3-omni-flash"
+name = "Qwen3 Omni Flash"
+release_date = "1792140117"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 5.334
+output = 21.154

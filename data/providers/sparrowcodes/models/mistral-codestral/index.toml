@@ -1,0 +1,19 @@
+id = "mistral/codestral"
+name = "Codestral"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 256000
+output = 204800
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0315
+input = 0.315
+output = 0.945

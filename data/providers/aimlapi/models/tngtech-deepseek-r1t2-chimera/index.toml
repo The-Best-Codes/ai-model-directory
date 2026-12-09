@@ -1,0 +1,11 @@
+id = "tngtech/deepseek-r1t2-chimera"
+name = "DeepSeek R1T2 Chimera"
+release_date = "1751932800"
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

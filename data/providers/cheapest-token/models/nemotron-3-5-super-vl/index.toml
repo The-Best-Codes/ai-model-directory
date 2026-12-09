@@ -1,0 +1,14 @@
+id = "nemotron-3.5-super-vl"
+name = "NVIDIA Nemotron 3.5 Super VL"
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06
+input = 0.3
+output = 0.65

@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/ai-avatar/2.0/pro"
+name = "Kling AI Avatar 2.0 Pro"
+release_date = "1764853128"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

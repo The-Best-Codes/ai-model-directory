@@ -1,0 +1,22 @@
+id = "l3.3-70b-euryale-v2.3"
+name = "l3.3-70b-euryale-v2.3"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 20480
+input = 20480
+output = 20480
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.246617581
+input = 0.493235161
+output = 0.493235161

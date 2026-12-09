@@ -1,0 +1,11 @@
+id = "qwen3-asr-flash-filetrans"
+last_updated = "1763385122"
+name = "Qwen3-ASR-Flash-Filetrans"
+release_date = "1763385122"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

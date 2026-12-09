@@ -1,0 +1,7 @@
+id = "minimax-m2"
+name = "minimax-m2"
+
+[pricing]
+cache_read = 0.0704115057731
+input = 0.469410038487
+output = 1.87764015395

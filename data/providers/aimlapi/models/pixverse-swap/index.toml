@@ -1,0 +1,7 @@
+id = "pixverse/swap"
+name = "Pixverse Swap"
+release_date = "1794441600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

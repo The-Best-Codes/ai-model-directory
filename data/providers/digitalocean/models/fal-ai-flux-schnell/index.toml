@@ -1,0 +1,7 @@
+id = "fal-ai/flux/schnell"
+name = "Fal Flux Schnell"
+release_date = "1760726545"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

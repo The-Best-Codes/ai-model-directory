@@ -1,0 +1,23 @@
+id = "glm-5v-turbo:thinking"
+name = "glm-5v-turbo:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 202800
+input = 202800
+output = 32768
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.23968392
+input = 1.1984196
+output = 3.994732

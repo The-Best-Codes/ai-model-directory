@@ -1,0 +1,11 @@
+id = "gte-large"
+name = "Gte Large"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0104

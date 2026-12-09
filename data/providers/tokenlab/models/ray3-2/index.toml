@@ -1,0 +1,7 @@
+id = "ray3-2"
+name = "ray3-2"
+release_date = "1780963200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

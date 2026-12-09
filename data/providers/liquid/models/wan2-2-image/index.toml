@@ -1,0 +1,12 @@
+id = "wan2-2-image"
+name = "wan2-2-image"
+release_date = "1796783629"
+
+[limit]
+context = 1024
+input = 1024
+output = 1024
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

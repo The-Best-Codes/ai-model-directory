@@ -1,0 +1,7 @@
+id = "bria-3-2"
+name = "bria-3-2"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

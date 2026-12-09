@@ -1,0 +1,6 @@
+id = "tripo3d/tripo-h3.0/image-to-3d"
+name = "Tripo H3.0 Image to 3D"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

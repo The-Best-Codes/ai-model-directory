@@ -1,0 +1,11 @@
+id = "z-ai/glm-5-turbo"
+name = "GLM 5 Turbo"
+release_date = "1773532800"
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

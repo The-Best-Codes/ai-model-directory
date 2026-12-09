@@ -1,0 +1,18 @@
+id = "gemini-4-hydrogen"
+name = "Gemini 4 Hydrogen"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 1.5
+output = 7.5

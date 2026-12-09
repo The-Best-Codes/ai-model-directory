@@ -1,0 +1,7 @@
+id = "google/gemini-omni-flash/1.2/edit"
+name = "Gemini Omni Flash 1.2 Edit"
+release_date = "1793907868"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

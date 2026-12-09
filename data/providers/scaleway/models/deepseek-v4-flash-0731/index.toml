@@ -1,0 +1,15 @@
+id = "deepseek-v4-flash-0731"
+name = "deepseek-v4-flash-0731"
+
+[features]
+attachment = false
+reasoning = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0868493008
+input = 0.434246504
+output = 0.868493008

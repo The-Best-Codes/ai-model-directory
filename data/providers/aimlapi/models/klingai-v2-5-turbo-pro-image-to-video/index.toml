@@ -1,0 +1,7 @@
+id = "klingai/v2.5-turbo/pro/image-to-video"
+name = "Kling 2.5 Turbo Pro Image to Video"
+release_date = "1763942400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

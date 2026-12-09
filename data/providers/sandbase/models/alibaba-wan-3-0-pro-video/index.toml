@@ -1,0 +1,7 @@
+id = "alibaba/wan/3.0/pro/video"
+name = "Wan 3.0 Pro Video"
+release_date = "1794624130"
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

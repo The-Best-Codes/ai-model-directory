@@ -1,0 +1,6 @@
+id = "tripo3d/tripo-p2/multiview-to-3d"
+name = "Tripo P2 Multiview to 3D"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

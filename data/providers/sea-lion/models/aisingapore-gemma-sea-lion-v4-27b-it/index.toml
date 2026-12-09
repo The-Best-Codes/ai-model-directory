@@ -1,4 +1,5 @@
 id = "aisingapore/Gemma-SEA-LION-v4-27B-IT"
+name = "Gemma-SEA-LION-v4-27B-IT"
 
 [limit]
 context = 128000

@@ -1,0 +1,11 @@
+id = "gpt-6.2-astra"
+name = "GPT 6.2 Astra"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.064
+cache_write = 1.6
+input = 1.28
+output = 6.4

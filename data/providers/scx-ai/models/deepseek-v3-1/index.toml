@@ -1,0 +1,23 @@
+id = "DeepSeek-V3.1"
+name = "DeepSeek-V3.1"
+open_weights = true
+release_date = "1716854400"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 7168
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 5.5687
+output = 8.9637

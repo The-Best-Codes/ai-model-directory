@@ -1,0 +1,18 @@
+id = "grok-4.5"
+name = "grok-4.5"
+
+[features]
+attachment = true
+
+[limit]
+context = 500000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4865
+cache_write = 0.3892
+input = 0.3892
+output = 1.9461

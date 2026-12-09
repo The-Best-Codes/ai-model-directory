@@ -1,0 +1,7 @@
+id = "google/veo3.1/fast/text-to-video"
+name = "Veo 3.1 Fast Text to Video"
+release_date = "1759943111"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

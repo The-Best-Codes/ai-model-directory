@@ -1,0 +1,5 @@
+id = "uncensored-ai-novelist"
+name = "uncensored-ai-novelist"
+
+[features]
+tool_call = true

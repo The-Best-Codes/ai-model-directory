@@ -1,0 +1,5 @@
+id = "jev-latest"
+name = "Jev (latest)"
+
+[limit]
+input = 32768

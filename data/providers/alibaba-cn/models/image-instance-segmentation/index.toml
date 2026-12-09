@@ -1,0 +1,11 @@
+id = "image-instance-segmentation"
+last_updated = "1724030220"
+name = "Image Instance Segmentation"
+release_date = "1724030220"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

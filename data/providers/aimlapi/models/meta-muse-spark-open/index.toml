@@ -1,0 +1,11 @@
+id = "meta/muse-spark-open"
+name = "Muse Spark Open"
+release_date = "1792022400"
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

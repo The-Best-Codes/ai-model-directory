@@ -1,0 +1,6 @@
+id = "kimi-k2.6-thinking-uncensored"
+name = "kimi-k2.6-thinking-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

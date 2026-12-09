@@ -1,0 +1,10 @@
+id = "openai/gpt-audio-mini"
+name = "Chat GPT mini audio"
+release_date = "1759708800"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

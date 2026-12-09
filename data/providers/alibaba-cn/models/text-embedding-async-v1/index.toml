@@ -1,0 +1,10 @@
+id = "text-embedding-async-v1"
+last_updated = "1712653481"
+name = "通用文本向量-async-v1"
+release_date = "1712653481"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

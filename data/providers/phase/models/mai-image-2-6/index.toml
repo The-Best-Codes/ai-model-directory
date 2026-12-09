@@ -1,0 +1,6 @@
+id = "mai-image-2.6"
+name = "MAI Image 2.6"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

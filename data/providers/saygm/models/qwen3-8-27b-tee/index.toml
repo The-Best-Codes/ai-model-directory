@@ -1,0 +1,15 @@
+id = "qwen3.8-27b-tee"
+name = "Qwen3.8-27B"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.019469472
+input = 0.19469472
+output = 1.4602104

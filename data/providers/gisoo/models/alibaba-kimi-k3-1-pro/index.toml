@@ -1,0 +1,17 @@
+id = "alibaba/kimi-k3.1-pro"
+name = "Kimi K3.1 Pro"
+release_date = "1795254170"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.8
+output = 14

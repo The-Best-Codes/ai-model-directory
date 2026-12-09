@@ -1,0 +1,11 @@
+id = "kling/kling-v3-omni-video-generation"
+last_updated = "1774532746"
+name = "Kling Video 3.0 Omni"
+release_date = "1774532746"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

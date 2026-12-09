@@ -1,0 +1,5 @@
+id = "gpt-4o-transcribe"
+name = "GPT-4o Transcribe"
+
+[limit]
+input = 16000

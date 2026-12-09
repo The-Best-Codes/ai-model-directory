@@ -1,0 +1,11 @@
+id = "paraformer-realtime-8k-v2"
+last_updated = "1735632103"
+name = "Paraformer-Realtime-8K-V2"
+release_date = "1735632103"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

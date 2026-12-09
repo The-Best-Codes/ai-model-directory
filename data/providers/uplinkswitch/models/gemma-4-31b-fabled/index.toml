@@ -1,0 +1,5 @@
+id = "gemma-4-31b-fabled"
+name = "gemma-4-31b-fabled"
+
+[features]
+tool_call = true

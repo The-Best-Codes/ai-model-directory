@@ -1,0 +1,6 @@
+id = "meshy/print/repair"
+name = "Meshy Print Repair"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

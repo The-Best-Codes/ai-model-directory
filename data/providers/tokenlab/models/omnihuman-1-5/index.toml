@@ -1,0 +1,7 @@
+id = "omnihuman-1-5"
+name = "omnihuman-1-5"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

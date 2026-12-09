@@ -1,0 +1,17 @@
+id = "lucidnova-rf1-100b"
+name = "lucidnova-rf1-100b"
+release_date = "1745020800"
+
+[limit]
+context = 128000
+output = 8000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.54280813
+input = 0.54280813
+output = 2.17123252
+reasoning = 2.17123252

@@ -1,0 +1,7 @@
+id = "alibaba/qwen-3-tts/clone-voice/0.6b"
+name = "Qwen 3 TTS - Clone Voice [0.6B]"
+release_date = "1769444367"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

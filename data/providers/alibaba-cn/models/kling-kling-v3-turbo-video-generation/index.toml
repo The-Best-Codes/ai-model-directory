@@ -1,0 +1,11 @@
+id = "kling/kling-v3-turbo-video-generation"
+last_updated = "1786935719"
+name = "Kling Video 3.0 Turbo"
+release_date = "1786935719"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

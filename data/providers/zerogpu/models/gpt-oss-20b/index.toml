@@ -1,0 +1,24 @@
+id = "gpt-oss-20b"
+name = "gpt-oss-20b"
+open_weights = true
+release_date = "1794565994"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.02
+output = 0.1

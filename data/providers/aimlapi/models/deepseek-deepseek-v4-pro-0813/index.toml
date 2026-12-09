@@ -1,0 +1,11 @@
+id = "deepseek/deepseek-v4-pro-0813"
+name = "DeepSeek V4 Pro 0813"
+release_date = "1786492800"
+
+[limit]
+context = 1048576
+output = 384000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

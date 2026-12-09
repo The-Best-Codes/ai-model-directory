@@ -1,0 +1,7 @@
+id = "alibaba/qwen-3-tts/0.6b"
+name = "Qwen 3 TTS - Text to Speech [0.6B]"
+release_date = "1769444688"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

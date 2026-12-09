@@ -1,0 +1,6 @@
+id = "heygen/avatar6-turbo/image-to-video"
+name = "HeyGen Avatar 6 Turbo Image to Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

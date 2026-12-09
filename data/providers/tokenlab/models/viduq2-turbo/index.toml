@@ -1,0 +1,7 @@
+id = "viduq2-turbo"
+name = "viduq2-turbo"
+release_date = "1758672000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

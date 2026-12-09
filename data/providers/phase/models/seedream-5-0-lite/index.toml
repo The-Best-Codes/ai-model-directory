@@ -1,0 +1,6 @@
+id = "seedream-5.0-lite"
+name = "ByteDance Seedream 5.0 Lite"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

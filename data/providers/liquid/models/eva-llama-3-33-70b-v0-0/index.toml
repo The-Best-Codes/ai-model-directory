@@ -1,0 +1,22 @@
+id = "eva-llama-3.33-70b-v0.0"
+name = "eva-llama-3.33-70b-v0.0"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+input = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.001881655
+input = 2.00376331
+output = 2.00376331

@@ -1,0 +1,5 @@
+id = "meta/muse-wonder-1.0"
+name = "Muse Wonder"
+
+[limit]
+context = 1048576

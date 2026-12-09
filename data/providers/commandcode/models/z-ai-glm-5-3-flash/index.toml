@@ -1,0 +1,5 @@
+id = "z-ai/glm-5.3-flash"
+name = "GLM-5.3 Flash"
+
+[limit]
+context = 1048576

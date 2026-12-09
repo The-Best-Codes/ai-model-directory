@@ -1,0 +1,12 @@
+id = "ibm/granite-4-h-small"
+name = "granite-4-h-small"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

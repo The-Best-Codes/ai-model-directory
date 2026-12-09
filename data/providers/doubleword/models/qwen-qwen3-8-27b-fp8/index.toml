@@ -1,0 +1,12 @@
+id = "Qwen/Qwen3.8-27B-FP8"
+name = "Qwen3.8 27B"
+
+[features]
+attachment = true
+reasoning = true
+
+[pricing]
+cache_read = 0.045
+cache_write = 0.5625
+input = 0.45
+output = 3

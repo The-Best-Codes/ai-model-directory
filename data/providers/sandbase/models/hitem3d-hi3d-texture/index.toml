@@ -1,0 +1,7 @@
+id = "hitem3d/hi3d/texture"
+name = "Hitem3D Hi3D Texture"
+release_date = "1786050710"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

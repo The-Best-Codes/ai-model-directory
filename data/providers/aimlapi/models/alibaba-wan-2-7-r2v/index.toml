@@ -1,0 +1,7 @@
+id = "alibaba/wan-2-7-r2v"
+name = "Wan 2.7 Reference to Video"
+release_date = "1777334400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

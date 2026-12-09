@@ -1,0 +1,7 @@
+id = "tencent/hunyuan-3d/3.0/image-to-3d"
+name = "Hunyuan 3D 3.0 Image to 3D"
+release_date = "1765922499"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

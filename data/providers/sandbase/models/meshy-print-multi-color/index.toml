@@ -1,0 +1,6 @@
+id = "meshy/print/multi-color"
+name = "Meshy Multi-Color Print"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

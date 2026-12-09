@@ -1,0 +1,11 @@
+id = "openrouter/google/gemini-2.5-flash-tts"
+name = "Google: Gemini 2.5 Flash TTS"
+release_date = "1795147809"
+
+[limit]
+context = 8192
+output = 7372
+
+[pricing]
+input = 0.764875
+output = 15.2975

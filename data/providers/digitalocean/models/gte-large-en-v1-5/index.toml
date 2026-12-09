@@ -1,0 +1,10 @@
+id = "gte-large-en-v1.5"
+name = "GTE Large EN v1.5"
+open_weights = true
+release_date = "1727124486"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.09

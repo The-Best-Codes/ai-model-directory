@@ -1,0 +1,22 @@
+id = "MiniMax/MiniMax-M3"
+last_updated = "1780280281"
+name = "MiniMax/MiniMax-M3"
+release_date = "1780280281"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1048576
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1258939416
+input = 0.629469708
+output = 2.517878832

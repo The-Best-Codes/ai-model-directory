@@ -1,0 +1,12 @@
+id = "claude-sonnet-5-5"
+name = "Claude Sonnet 5.5"
+release_date = "1790553600"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.085425646566
+input = 0.85425646566
+output = 4.2712823283

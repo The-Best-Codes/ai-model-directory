@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/3/medium/base/audio-outpainting"
+name = "Stable Audio 3 Medium Base Audio Outpainting"
+release_date = "1780530100"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

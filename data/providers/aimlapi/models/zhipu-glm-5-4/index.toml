@@ -1,0 +1,9 @@
+id = "zhipu/glm-5.4"
+name = "GLM 5.4"
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,7 @@
+id = "openai/gpt-4o-mini-transcribe"
+name = "GPT-4o Mini Transcribe"
+release_date = "1767052800"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

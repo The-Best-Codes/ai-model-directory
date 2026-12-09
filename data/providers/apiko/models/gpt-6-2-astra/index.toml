@@ -1,0 +1,12 @@
+id = "gpt-6.2-astra"
+name = "GPT-6.2 Astra"
+release_date = "1794873600"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0225
+input = 0.45
+output = 2.25

@@ -1,0 +1,7 @@
+id = "bfl/flux-3/edit"
+name = "Flux 3 Edit"
+release_date = "1790881840"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

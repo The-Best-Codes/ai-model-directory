@@ -1,0 +1,17 @@
+id = "infer/gpt-6.1-terra:stable"
+name = "gpt-6.1-terra (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+cache_write = 0.56
+input = 0.45
+output = 1.67

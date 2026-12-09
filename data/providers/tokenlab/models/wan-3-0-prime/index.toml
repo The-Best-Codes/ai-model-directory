@@ -1,0 +1,7 @@
+id = "wan-3.0-prime"
+name = "wan-3.0-prime"
+release_date = "1787184000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

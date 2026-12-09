@@ -1,0 +1,7 @@
+id = "sd3.5-large-turbo"
+name = "sd3.5-large-turbo"
+release_date = "1729555200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

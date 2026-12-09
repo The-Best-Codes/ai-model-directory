@@ -1,0 +1,7 @@
+id = "alibaba/wan/2.2/animate/move"
+name = "Wan 2.2 Animate Move"
+release_date = "1758493905"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

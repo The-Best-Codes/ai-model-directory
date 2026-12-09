@@ -1,0 +1,16 @@
+id = "infer/deepseek-v4-pro:low-cost"
+name = "deepseek-v4-pro (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+input = 0.94
+output = 2.8

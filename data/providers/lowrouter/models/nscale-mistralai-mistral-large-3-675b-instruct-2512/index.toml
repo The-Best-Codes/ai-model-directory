@@ -3,6 +3,7 @@ name = "nscale/mistralai/mistral-large-3-675b-instruct-2512"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 262144
@@ -12,5 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.01428258679
-output = 2.53570538135
+input = 1.01449971004
+output = 2.53624818948

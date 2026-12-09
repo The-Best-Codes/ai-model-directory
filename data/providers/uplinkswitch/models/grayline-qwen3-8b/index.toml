@@ -1,0 +1,5 @@
+id = "grayline-qwen3-8b"
+name = "grayline-qwen3-8b"
+
+[features]
+tool_call = true

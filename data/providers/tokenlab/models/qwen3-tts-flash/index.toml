@@ -1,0 +1,7 @@
+id = "qwen3-tts-flash"
+name = "qwen3-tts-flash"
+release_date = "1757980800"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

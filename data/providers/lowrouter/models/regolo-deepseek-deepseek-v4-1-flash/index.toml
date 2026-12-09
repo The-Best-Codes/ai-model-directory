@@ -3,6 +3,7 @@ name = "regolo/deepseek/deepseek-v4.1-flash"
 
 [features]
 attachment = false
+tool_call = false
 
 [modalities]
 input = [ "text" ]

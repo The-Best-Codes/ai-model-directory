@@ -1,0 +1,23 @@
+id = "glm-5"
+last_updated = "1771389856"
+name = "GLM-5"
+release_date = "1771389856"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 202752
+input = 169984
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.119898992
+input = 0.59949496
+output = 2.69772732

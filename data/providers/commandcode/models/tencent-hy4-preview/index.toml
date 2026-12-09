@@ -1,0 +1,5 @@
+id = "tencent/hy4-preview"
+name = "Tencent Hy4 Preview"
+
+[limit]
+context = 1048576

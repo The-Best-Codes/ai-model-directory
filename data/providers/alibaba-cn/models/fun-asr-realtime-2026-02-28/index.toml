@@ -1,0 +1,11 @@
+id = "fun-asr-realtime-2026-02-28"
+last_updated = "1772719260"
+name = "Fun-ASR-Realtime-2026-02-28"
+release_date = "1772719260"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

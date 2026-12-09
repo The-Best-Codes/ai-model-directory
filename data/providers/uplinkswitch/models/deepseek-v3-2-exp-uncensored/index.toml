@@ -1,0 +1,5 @@
+id = "deepseek-v3.2-exp-uncensored"
+name = "deepseek-v3.2-exp-uncensored"
+
+[features]
+tool_call = true

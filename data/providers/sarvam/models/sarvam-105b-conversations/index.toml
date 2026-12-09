@@ -1,0 +1,14 @@
+id = "sarvam-105b-conversations"
+name = "Sarvam 105B Conversations"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = true
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

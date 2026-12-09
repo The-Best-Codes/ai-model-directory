@@ -1,0 +1,6 @@
+id = "anthropic/claude-fable-5"
+name = "anthropic/claude-fable-5"
+
+[pricing]
+input = 8.5
+output = 42.5

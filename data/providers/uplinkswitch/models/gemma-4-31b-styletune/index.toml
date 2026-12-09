@@ -1,0 +1,6 @@
+id = "gemma-4-31b-styletune"
+name = "gemma-4-31b-styletune"
+
+[features]
+reasoning = true
+tool_call = true

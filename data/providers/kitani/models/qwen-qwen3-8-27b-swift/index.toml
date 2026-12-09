@@ -1,0 +1,20 @@
+id = "qwen/qwen3.8-27b-swift"
+name = "Qwen 3.8 27B Swift"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0.55

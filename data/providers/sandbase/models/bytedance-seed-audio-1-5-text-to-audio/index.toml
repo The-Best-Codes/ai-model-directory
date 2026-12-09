@@ -1,0 +1,7 @@
+id = "bytedance/seed-audio/1.5/text-to-audio"
+name = "Seed Audio 1.5 Text to Audio"
+release_date = "1795996800"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

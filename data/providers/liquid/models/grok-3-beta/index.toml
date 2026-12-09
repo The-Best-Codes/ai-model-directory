@@ -1,0 +1,22 @@
+id = "grok-3-beta"
+name = "grok-3-beta"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131000
+input = 131000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2001284
+input = 1.2508025
+output = 2.501605

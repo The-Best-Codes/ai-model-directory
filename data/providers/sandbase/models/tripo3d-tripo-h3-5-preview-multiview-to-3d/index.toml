@@ -1,0 +1,6 @@
+id = "tripo3d/tripo-h3.5-preview/multiview-to-3d"
+name = "Tripo H3.5 Preview Multiview to 3D"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

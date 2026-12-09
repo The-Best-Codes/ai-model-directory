@@ -1,0 +1,10 @@
+id = "qwen3-embedding-0.6b"
+name = "Qwen3 Embedding 0.6B"
+open_weights = true
+release_date = "1765803500"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.04

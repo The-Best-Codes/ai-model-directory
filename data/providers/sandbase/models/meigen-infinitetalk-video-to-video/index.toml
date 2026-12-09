@@ -1,0 +1,7 @@
+id = "meigen/infinitetalk/video-to-video"
+name = "InfiniteTalk Video to Video"
+release_date = "1758572255"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

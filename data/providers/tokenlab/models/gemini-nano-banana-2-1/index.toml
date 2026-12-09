@@ -1,0 +1,15 @@
+id = "gemini-nano-banana-2.1"
+name = "gemini-nano-banana-2.1"
+release_date = "1791244800"
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0.75
+output = 3.75

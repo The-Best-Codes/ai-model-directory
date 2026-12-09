@@ -1,0 +1,7 @@
+id = "openrouter/hexgrad/kokoro-82m"
+name = "hexgrad: Kokoro 82M"
+release_date = "1791480342"
+
+[limit]
+context = 4096
+output = 3686

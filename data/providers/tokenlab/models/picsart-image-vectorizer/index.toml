@@ -1,0 +1,7 @@
+id = "picsart-image-vectorizer"
+name = "picsart-image-vectorizer"
+release_date = "1796083917"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

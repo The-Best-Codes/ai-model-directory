@@ -1,0 +1,7 @@
+id = "x-ai/grok-imagine-image"
+name = "Grok Imagine Image"
+release_date = "1796601600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

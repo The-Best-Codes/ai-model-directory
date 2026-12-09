@@ -1,0 +1,25 @@
+id = "codestral-eu"
+name = "Codestral (EU)"
+release_date = "1789567087"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 256000
+input = 256000
+output = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0396
+cache_write = 0.396
+input = 0.396
+output = 1.188

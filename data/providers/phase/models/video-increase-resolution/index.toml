@@ -1,0 +1,6 @@
+id = "video-increase-resolution"
+name = "Video Increase Resolution"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

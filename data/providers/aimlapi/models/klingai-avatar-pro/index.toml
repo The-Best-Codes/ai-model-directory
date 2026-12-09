@@ -1,0 +1,7 @@
+id = "klingai/avatar-pro"
+name = "Kling Avatar Professional"
+release_date = "1763942400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

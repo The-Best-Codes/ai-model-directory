@@ -1,0 +1,6 @@
+id = "gemma-4-31b-darkidol-uncensored"
+name = "gemma-4-31b-darkidol-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

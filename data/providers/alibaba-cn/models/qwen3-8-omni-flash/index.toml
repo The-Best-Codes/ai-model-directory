@@ -1,7 +1,7 @@
 id = "qwen3.8-omni-flash"
-last_updated = "1789559445"
+last_updated = "1788943907"
 name = "Qwen3.8-Omni-Flash"
-release_date = "1789559445"
+release_date = "1788943907"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.014
-input = 0.113
-output = 0.382
+cache_read = 0.014987374
+input = 0.119898992
+output = 0.404659098

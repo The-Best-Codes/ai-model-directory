@@ -1,3 +1,6 @@
 id = "black-forest-labs/FLUX-3"
 name = "FLUX 3"
 release_date = "1785896986"
+
+[modalities]
+output = [ "video" ]

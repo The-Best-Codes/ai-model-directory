@@ -1,0 +1,20 @@
+id = "phi-4"
+name = "Microsoft: Phi 4"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 16384
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0769
+output = 0.1537

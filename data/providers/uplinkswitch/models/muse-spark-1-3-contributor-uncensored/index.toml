@@ -1,0 +1,7 @@
+id = "muse-spark-1.3-contributor-uncensored"
+name = "muse-spark-1.3-contributor-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

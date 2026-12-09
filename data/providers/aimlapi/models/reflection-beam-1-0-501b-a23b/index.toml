@@ -1,0 +1,11 @@
+id = "reflection/beam-1.0-501b-a23b"
+name = "Beam 1.0 501B A23B"
+release_date = "1792108800"
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

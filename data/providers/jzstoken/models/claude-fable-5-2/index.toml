@@ -1,0 +1,15 @@
+id = "claude-fable-5-2"
+name = "claude-fable-5-2"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2335
+cache_write = 2.9192
+input = 2.3353
+output = 11.6766

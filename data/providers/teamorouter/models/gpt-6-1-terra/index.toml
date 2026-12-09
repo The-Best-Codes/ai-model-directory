@@ -1,0 +1,11 @@
+id = "gpt-6.1-terra"
+name = "GPT 6.1 Terra"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.00855
+cache_write = 0.21375
+input = 0.171
+output = 0.855

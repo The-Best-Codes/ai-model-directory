@@ -1,0 +1,7 @@
+id = "alibaba/qwen-image-3/text-to-image"
+name = "Qwen Image 3 Text to Image"
+release_date = "1784636435"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "anthropic/claude-sonnet-4-6"
+name = "Claude 4.6 Sonnet"
+release_date = "1771372800"
+
+[limit]
+context = 200000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

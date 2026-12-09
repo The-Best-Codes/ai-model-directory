@@ -1,0 +1,10 @@
+id = "mistralai/mistral-small-2603"
+name = "Small 4"
+release_date = "1773619200"
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

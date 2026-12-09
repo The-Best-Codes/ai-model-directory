@@ -1,0 +1,14 @@
+id = "MiniMax/speech-02-turbo"
+last_updated = "1773909877"
+name = "speech-02-turbo"
+release_date = "1773909877"
+
+[features]
+attachment = false
+
+[limit]
+input = 10000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

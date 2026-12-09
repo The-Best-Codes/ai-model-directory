@@ -1,0 +1,22 @@
+id = "gpt-oss-120b-tl5"
+name = "GPT-OSS 120B TL5"
+open_weights = true
+release_date = "1747853424"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0.55

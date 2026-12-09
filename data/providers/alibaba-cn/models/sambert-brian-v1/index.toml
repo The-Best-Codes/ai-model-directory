@@ -1,0 +1,11 @@
+id = "sambert-brian-v1"
+last_updated = "1742264454"
+name = "Sambert语音合成-Brian"
+release_date = "1742264454"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

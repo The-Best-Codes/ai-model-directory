@@ -1,7 +1,7 @@
 id = "qwen3.5-27b"
-last_updated = "1771850082"
+last_updated = "1771818147"
 name = "Qwen3.5-27B"
-release_date = "1771850082"
+release_date = "1771818147"
 
 [features]
 attachment = true
@@ -19,5 +19,5 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.086
-output = 0.688
+input = 0.089924244
+output = 0.719393952

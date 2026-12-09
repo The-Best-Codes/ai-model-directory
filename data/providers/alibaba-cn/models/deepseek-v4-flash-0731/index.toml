@@ -1,7 +1,7 @@
 id = "deepseek-v4-flash-0731"
-last_updated = "1785514186"
+last_updated = "1785514175"
 name = "DeepSeek-V4-Flash-0731"
-release_date = "1785514186"
+release_date = "1785514175"
 
 [features]
 attachment = false
@@ -19,6 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.042
-input = 0.424
-output = 1.272
+cache_read = 0.044962122
+input = 0.44962122
+output = 1.34886366

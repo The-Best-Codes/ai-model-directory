@@ -1,0 +1,6 @@
+id = "wan2.7-image-edit"
+name = "Wan2.7 Image Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

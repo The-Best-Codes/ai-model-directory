@@ -1,0 +1,9 @@
+id = "gpt-6-luna"
+name = "GPT-6 Luna"
+
+[limit]
+context = 1050000
+
+[pricing]
+input = 0.025
+output = 0.125

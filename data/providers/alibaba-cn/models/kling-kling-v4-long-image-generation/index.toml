@@ -1,0 +1,11 @@
+id = "kling/kling-v4-long-image-generation"
+last_updated = "1796371681"
+name = "Kling Image 4.0"
+release_date = "1796371681"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

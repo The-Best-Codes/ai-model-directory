@@ -1,0 +1,13 @@
+id = "allam-34b"
+name = "allam-34b"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+output = [ "text" ]

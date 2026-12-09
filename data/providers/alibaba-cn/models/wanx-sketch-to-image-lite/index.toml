@@ -1,0 +1,11 @@
+id = "wanx-sketch-to-image-lite"
+last_updated = "1718104869"
+name = "万相-涂鸦作画"
+release_date = "1718104869"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

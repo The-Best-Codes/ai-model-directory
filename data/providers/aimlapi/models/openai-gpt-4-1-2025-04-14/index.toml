@@ -1,0 +1,11 @@
+id = "openai/gpt-4.1-2025-04-14"
+name = "GPT-4.1"
+release_date = "1744588800"
+
+[limit]
+context = 1047576
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

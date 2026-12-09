@@ -1,0 +1,6 @@
+id = "minimax/minimax-h3-turbo"
+name = "MiniMax H3 Turbo"
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

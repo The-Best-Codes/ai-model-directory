@@ -1,0 +1,7 @@
+id = "mirelo/sfx2.0/video-to-audio"
+name = "Mirelo SFX 2.0 Video to Audio"
+release_date = "1791982830"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

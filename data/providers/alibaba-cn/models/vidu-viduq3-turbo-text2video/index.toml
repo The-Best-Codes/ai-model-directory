@@ -1,0 +1,11 @@
+id = "vidu/viduq3-turbo_text2video"
+last_updated = "1774532811"
+name = "ViduQ3-Turbo_text2video"
+release_date = "1774532811"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

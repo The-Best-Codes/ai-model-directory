@@ -1,0 +1,10 @@
+id = "mistralai/mistral-large"
+name = "Large"
+release_date = "1708905600"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

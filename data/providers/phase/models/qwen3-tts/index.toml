@@ -1,0 +1,6 @@
+id = "qwen3-tts"
+name = "Qwen3 TTS"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

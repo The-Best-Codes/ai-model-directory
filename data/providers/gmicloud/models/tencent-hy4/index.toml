@@ -1,0 +1,11 @@
+id = "tencent/hy4"
+name = "tencent/hy4"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.021
+input = 0.417
+output = 1.2505

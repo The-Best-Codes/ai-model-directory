@@ -1,0 +1,22 @@
+id = "z-ai/glm-4.5-air"
+name = "GLM 4.5 Air"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 98304
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.036
+cache_write = 0.24
+input = 0.24
+output = 1.35

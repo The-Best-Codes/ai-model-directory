@@ -1,0 +1,6 @@
+id = "creative"
+name = "Creative"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

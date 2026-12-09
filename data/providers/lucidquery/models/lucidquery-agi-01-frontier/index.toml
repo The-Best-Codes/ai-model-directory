@@ -1,0 +1,17 @@
+id = "lucidquery-agi-01-frontier"
+name = "lucidquery-agi-01-frontier"
+release_date = "1781568000"
+
+[limit]
+context = 300000
+output = 264000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 4.88527317
+input = 4.88527317
+output = 23.88355772
+reasoning = 23.88355772

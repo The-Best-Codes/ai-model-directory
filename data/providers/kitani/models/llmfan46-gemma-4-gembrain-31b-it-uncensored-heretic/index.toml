@@ -1,0 +1,20 @@
+id = "llmfan46/gemma-4-gembrain-31b-it-uncensored-heretic"
+name = "Gemma 4 Gembrain Uncensored Heretic 31B"
+
+[features]
+attachment = false
+reasoning = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 65536
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.296
+output = 0.296

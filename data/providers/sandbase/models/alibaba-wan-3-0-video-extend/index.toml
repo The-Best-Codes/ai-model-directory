@@ -1,0 +1,7 @@
+id = "alibaba/wan/3.0/video-extend"
+name = "Wan 3.0 Video Extend"
+release_date = "1791072000"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

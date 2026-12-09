@@ -1,0 +1,14 @@
+id = "embed-5-fast"
+name = "embed-5-fast"
+release_date = "1796783629"
+
+[limit]
+context = 128000
+input = 128000
+output = 1
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1499208

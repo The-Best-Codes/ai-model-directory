@@ -1,0 +1,6 @@
+id = "qwen3.5-plus"
+name = "qwen3.5-plus"
+
+[pricing]
+input = 0.4376313208
+output = 2.6257879248

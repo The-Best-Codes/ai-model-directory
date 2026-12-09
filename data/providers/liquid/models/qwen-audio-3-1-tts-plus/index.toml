@@ -1,0 +1,12 @@
+id = "qwen-audio-3-1-tts-plus"
+name = "qwen-audio-3-1-tts-plus"
+release_date = "1796783629"
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

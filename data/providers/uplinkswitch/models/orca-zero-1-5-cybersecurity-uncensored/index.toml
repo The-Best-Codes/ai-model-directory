@@ -1,0 +1,7 @@
+id = "orca-zero-1.5-cybersecurity-uncensored"
+name = "orca-zero-1.5-cybersecurity-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

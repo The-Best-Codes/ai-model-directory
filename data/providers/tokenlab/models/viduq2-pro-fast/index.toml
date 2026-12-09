@@ -1,0 +1,7 @@
+id = "viduq2-pro-fast"
+name = "viduq2-pro-fast"
+release_date = "1764633600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,6 @@
+id = "nemotron-3.5-asr-streaming-multilingual-0.6b"
+name = "Nemotron 3.5 ASR Streaming Multilingual 0.6B"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

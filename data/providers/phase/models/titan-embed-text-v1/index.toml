@@ -1,0 +1,11 @@
+id = "titan-embed-text-v1"
+name = "Titan Embeddings G1 Text"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1098

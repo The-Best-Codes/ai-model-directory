@@ -1,0 +1,6 @@
+id = "openai/gpt-6-luna"
+name = "openai/gpt-6-luna"
+
+[pricing]
+input = 0.13
+output = 0.65

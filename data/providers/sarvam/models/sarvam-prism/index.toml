@@ -1,0 +1,5 @@
+id = "sarvam-prism"
+name = "Sarvam Prism"
+
+[limit]
+context = 32768

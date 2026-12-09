@@ -1,0 +1,13 @@
+id = "voyage-4-lite"
+name = "voyage-4-lite"
+release_date = "1768435200"
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

@@ -1,0 +1,11 @@
+id = "mistral-embed-2312"
+name = "Mistral Embed 2312"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1098

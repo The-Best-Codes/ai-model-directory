@@ -1,0 +1,7 @@
+id = "minimax/h3-image"
+name = "MiniMax H3 Image Text to Image"
+release_date = "1794300189"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

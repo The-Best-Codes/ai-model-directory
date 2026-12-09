@@ -1,0 +1,6 @@
+id = "stable-image-inpaint"
+name = "Stable Image Inpaint"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

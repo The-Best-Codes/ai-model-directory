@@ -1,0 +1,11 @@
+id = "wanx-poster-generation-v1"
+last_updated = "1718938160"
+name = "创意海报生成"
+release_date = "1718938160"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

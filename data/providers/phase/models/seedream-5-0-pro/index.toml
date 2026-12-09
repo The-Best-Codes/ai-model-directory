@@ -1,0 +1,6 @@
+id = "seedream-5.0-pro"
+name = "Seedream 5.0 Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

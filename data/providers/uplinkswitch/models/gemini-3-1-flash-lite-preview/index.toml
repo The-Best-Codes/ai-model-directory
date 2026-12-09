@@ -1,0 +1,5 @@
+id = "gemini-3.1-flash-lite-preview"
+name = "gemini-3.1-flash-lite-preview"
+
+[features]
+tool_call = true

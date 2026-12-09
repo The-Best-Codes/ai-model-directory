@@ -1,0 +1,12 @@
+id = "kimi-k3"
+name = "Kimi K3"
+release_date = "1784246400"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0899914508
+input = 0.899914508
+output = 4.49957254

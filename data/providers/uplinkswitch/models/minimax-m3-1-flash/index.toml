@@ -1,0 +1,5 @@
+id = "minimax-m3.1-flash"
+name = "minimax-m3.1-flash"
+
+[features]
+tool_call = true

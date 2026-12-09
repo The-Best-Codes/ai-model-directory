@@ -1,0 +1,10 @@
+id = "flux.2-klein-4b"
+name = "flux.2-klein-4b"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

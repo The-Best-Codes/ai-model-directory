@@ -1,0 +1,6 @@
+id = "openai/gpt-6-astra"
+name = "openai/gpt-6-astra"
+
+[pricing]
+input = 13
+output = 65

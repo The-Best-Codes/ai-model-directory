@@ -1,0 +1,17 @@
+id = "infer/claude-sonnet-5-5:stable"
+name = "claude-sonnet-5-5 (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.18
+cache_write = 2.19
+input = 1.75
+output = 8.74

@@ -1,0 +1,19 @@
+id = "soob3123/Veiled-Calla-12B"
+name = "Veiled Calla 12B"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.28
+output = 0.28

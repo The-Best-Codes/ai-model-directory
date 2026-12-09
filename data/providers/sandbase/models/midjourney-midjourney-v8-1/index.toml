@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v8.1"
+name = "Midjourney V8.1"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

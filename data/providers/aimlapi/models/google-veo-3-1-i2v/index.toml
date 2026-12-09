@@ -1,0 +1,7 @@
+id = "google/veo-3.1-i2v"
+name = "Veo 3.1"
+release_date = "1779840000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

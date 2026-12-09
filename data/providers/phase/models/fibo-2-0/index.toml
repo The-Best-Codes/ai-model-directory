@@ -1,0 +1,6 @@
+id = "fibo-2.0"
+name = "Fibo 2.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

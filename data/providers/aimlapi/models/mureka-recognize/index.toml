@@ -1,0 +1,6 @@
+id = "mureka/recognize"
+name = "Mureka Recognize"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

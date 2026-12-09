@@ -1,0 +1,25 @@
+id = "claude-fable-5"
+name = "Claude Fable 5"
+open_weights = false
+release_date = "1781007515"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.314734854
+cache_write = 3.934185675
+input = 3.14734854
+output = 15.7367427

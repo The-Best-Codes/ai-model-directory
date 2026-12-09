@@ -1,0 +1,6 @@
+id = "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B"
+name = "DeepSeek R1 Distill Qwen 14B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

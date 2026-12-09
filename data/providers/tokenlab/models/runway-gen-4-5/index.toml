@@ -1,0 +1,7 @@
+id = "runway-gen-4-5"
+name = "runway-gen-4-5"
+release_date = "1764547200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

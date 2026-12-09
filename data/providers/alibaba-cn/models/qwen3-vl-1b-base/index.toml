@@ -1,0 +1,11 @@
+id = "qwen3-vl-1b-base"
+last_updated = "1767715200"
+name = "千问3-VL-1B-Base"
+release_date = "1767715200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]

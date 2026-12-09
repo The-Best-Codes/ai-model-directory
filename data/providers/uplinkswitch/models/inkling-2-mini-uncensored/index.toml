@@ -1,0 +1,5 @@
+id = "inkling-2-mini-uncensored"
+name = "inkling-2-mini-uncensored"
+
+[features]
+tool_call = true

@@ -1,0 +1,6 @@
+id = "hailuo-02"
+name = "MiniMax Hailuo 02"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

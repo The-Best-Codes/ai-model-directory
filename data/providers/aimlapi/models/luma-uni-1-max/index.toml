@@ -1,0 +1,7 @@
+id = "luma/uni-1-max"
+name = "Luma Uni-1 Max"
+release_date = "1774224000"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,7 +1,7 @@
 id = "happyhorse-1.0-i2v"
-last_updated = "1776791219"
+last_updated = "1776791227"
 name = "HappyHorse-1.0-I2V"
-release_date = "1776791219"
+release_date = "1776791227"
 
 [features]
 attachment = true

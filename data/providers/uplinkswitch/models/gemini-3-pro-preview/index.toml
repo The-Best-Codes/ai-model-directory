@@ -1,0 +1,5 @@
+id = "gemini-3-pro-preview"
+name = "gemini-3-pro-preview"
+
+[features]
+tool_call = true

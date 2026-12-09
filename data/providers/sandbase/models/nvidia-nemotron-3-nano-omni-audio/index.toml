@@ -1,0 +1,7 @@
+id = "nvidia/nemotron-3-nano-omni/audio"
+name = "Nemotron 3 Nano Omni Audio"
+release_date = "1777391473"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

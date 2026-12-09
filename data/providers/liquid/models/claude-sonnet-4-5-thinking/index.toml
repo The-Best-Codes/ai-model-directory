@@ -1,0 +1,23 @@
+id = "claude-sonnet-4-5:thinking"
+name = "claude-sonnet-4-5:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2998368
+input = 2.998368
+output = 14.99184

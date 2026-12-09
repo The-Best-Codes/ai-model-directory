@@ -1,0 +1,5 @@
+id = "qwen3-coder-next-uncensored"
+name = "qwen3-coder-next-uncensored"
+
+[features]
+tool_call = true

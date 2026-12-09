@@ -1,0 +1,11 @@
+id = "seedvr2-3b"
+name = "SeedVR2 3B"
+open_weights = true
+release_date = "1796771561"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

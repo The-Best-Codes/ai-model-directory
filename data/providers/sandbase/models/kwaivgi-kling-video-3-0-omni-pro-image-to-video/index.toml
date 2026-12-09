@@ -1,0 +1,6 @@
+id = "kwaivgi/kling-video/3.0/omni/pro/image-to-video"
+name = "Kling 3.0 Omni Pro Image to Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

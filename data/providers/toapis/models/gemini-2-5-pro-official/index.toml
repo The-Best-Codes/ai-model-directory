@@ -1,0 +1,7 @@
+id = "gemini-2.5-pro-official"
+name = "Gemini 2.5 Pro Official"
+
+[pricing]
+cache_read = 0.104911618
+input = 1.04911618
+output = 8.39292944

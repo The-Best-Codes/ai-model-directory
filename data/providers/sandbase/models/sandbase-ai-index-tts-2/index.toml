@@ -1,0 +1,7 @@
+id = "sandbase-ai/index-tts-2"
+name = "Index TTS 2.0"
+release_date = "1759857716"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

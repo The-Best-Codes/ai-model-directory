@@ -1,0 +1,6 @@
+id = "flux-1-dev"
+name = "FLUX 1 Dev"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

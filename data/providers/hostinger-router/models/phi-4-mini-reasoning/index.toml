@@ -1,0 +1,25 @@
+id = "phi-4-mini-reasoning"
+name = "Phi 4 Mini Reasoning"
+release_date = "1789567102"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 127000
+input = 128000
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.09
+cache_write = 0.09
+input = 0.09
+output = 0.36

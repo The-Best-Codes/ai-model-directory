@@ -1,0 +1,11 @@
+id = "hy4-flash"
+name = "HY4 Flash"
+
+[limit]
+context = 1048576
+output = 65536
+
+[pricing]
+cache_read = 0.00232
+input = 0.05712
+output = 0.22856

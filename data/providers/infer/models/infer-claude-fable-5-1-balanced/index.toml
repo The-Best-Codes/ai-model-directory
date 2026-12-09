@@ -1,0 +1,17 @@
+id = "infer/claude-fable-5-1:balanced"
+name = "claude-fable-5-1 (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.16
+cache_write = 7.95
+input = 6.36
+output = 31.8

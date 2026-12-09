@@ -1,0 +1,7 @@
+id = "flux-pro-1.1"
+name = "flux-pro-1.1"
+release_date = "1727827200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,23 @@
+id = "qwen3-vl-plus"
+name = "qwen3-vl-plus"
+release_date = "1758585600"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 260096
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+cache_write = 0.25
+input = 0.2
+output = 1.6

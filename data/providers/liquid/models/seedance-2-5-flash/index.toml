@@ -1,0 +1,12 @@
+id = "seedance-2-5-flash"
+name = "seedance-2-5-flash"
+release_date = "1796783629"
+
+[limit]
+context = 20000
+input = 20000
+output = 5120
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

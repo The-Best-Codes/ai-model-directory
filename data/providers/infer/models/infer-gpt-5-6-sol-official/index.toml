@@ -1,0 +1,21 @@
+id = "infer/gpt-5.6-sol:official"
+name = "gpt-5.6-sol (official)"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 271999
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.625
+cache_write = 7.8125
+input = 6.25
+output = 37.5

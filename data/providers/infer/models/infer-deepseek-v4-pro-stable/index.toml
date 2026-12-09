@@ -1,0 +1,16 @@
+id = "infer/deepseek-v4-pro:stable"
+name = "deepseek-v4-pro (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.08
+input = 2.26
+output = 6.77

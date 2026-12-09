@@ -1,0 +1,6 @@
+id = "stable-image-erase-object"
+name = "Stable Image Erase Object"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

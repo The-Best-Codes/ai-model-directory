@@ -1,0 +1,11 @@
+id = "video-style-transform"
+last_updated = "1726156806"
+name = "Video-Style-Transform"
+release_date = "1726156806"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

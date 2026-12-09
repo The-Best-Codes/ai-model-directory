@@ -1,0 +1,7 @@
+id = "minimax-h3-max"
+name = "MiniMax H3 Max"
+release_date = "1793923200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio", "video" ]

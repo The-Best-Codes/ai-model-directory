@@ -1,0 +1,22 @@
+id = "thedrummer/unslopnemo-12b"
+name = "TheDrummer: UnslopNemo 12B"
+release_date = "1796781061"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 1024000
+output = 819200
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.61380862784
+output = 0.61380862784

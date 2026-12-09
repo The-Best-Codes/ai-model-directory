@@ -1,0 +1,15 @@
+id = "kimi-k3.1-pro"
+name = "kimi-k3.1-pro"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1168
+cache_write = 1.1677
+input = 1.1677
+output = 5.8383

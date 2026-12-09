@@ -1,0 +1,10 @@
+id = "Tripo/Tripo-P1.0"
+last_updated = "1777262862"
+name = "Tripo-P1.0"
+release_date = "1777262862"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]

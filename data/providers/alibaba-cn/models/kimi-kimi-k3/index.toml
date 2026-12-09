@@ -1,0 +1,24 @@
+id = "kimi/kimi-k3"
+last_updated = "1784276592"
+name = "kimi/kimi-k3"
+release_date = "1784276592"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1048576
+output = 1048576
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.29974748
+input = 2.9974748
+output = 14.987374

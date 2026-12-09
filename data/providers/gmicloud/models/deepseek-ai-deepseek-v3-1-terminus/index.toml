@@ -1,0 +1,6 @@
+id = "deepseek-ai/DeepSeek-V3.1-Terminus"
+name = "DeepSeek-V3.1-Terminus"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

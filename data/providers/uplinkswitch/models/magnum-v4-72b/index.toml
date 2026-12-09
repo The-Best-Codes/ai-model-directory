@@ -1,0 +1,5 @@
+id = "magnum-v4-72b"
+name = "magnum-v4-72b"
+
+[features]
+tool_call = true

@@ -1,0 +1,20 @@
+id = "glm-5.2"
+name = "Z.ai: GLM 5.2"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.6035
+output = 2.8637

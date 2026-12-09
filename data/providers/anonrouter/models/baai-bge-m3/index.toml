@@ -1,0 +1,6 @@
+id = "baai/bge-m3"
+name = "BGE-M3"
+release_date = "1741910400"
+
+[limit]
+context = 8192

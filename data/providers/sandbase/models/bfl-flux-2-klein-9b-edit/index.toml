@@ -1,0 +1,7 @@
+id = "bfl/flux-2/klein/9b/edit"
+name = "Flux 2 Klein 9B Edit"
+release_date = "1768479909"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

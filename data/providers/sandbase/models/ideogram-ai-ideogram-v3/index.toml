@@ -1,0 +1,7 @@
+id = "ideogram-ai/ideogram-v3"
+name = "Ideogram 3.0 Text to Image"
+release_date = "1746115442"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

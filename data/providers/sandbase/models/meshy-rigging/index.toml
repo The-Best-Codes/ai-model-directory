@@ -1,0 +1,7 @@
+id = "meshy/rigging"
+name = "Meshy Rigging"
+release_date = "1779228809"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

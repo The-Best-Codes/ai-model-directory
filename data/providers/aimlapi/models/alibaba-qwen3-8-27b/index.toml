@@ -1,0 +1,11 @@
+id = "alibaba/qwen3.8-27b"
+name = "Qwen3.8 27B"
+release_date = "1786665600"
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

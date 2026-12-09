@@ -1,0 +1,6 @@
+id = "bytedance/seed-tts-3.0"
+name = "Seed TTS 3.0"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

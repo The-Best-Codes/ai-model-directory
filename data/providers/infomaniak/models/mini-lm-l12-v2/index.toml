@@ -1,0 +1,5 @@
+id = "mini_lm_l12_v2"
+name = "All MiniLM L12 v2"
+
+[limit]
+context = 128

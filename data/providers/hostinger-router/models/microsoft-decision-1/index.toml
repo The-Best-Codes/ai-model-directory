@@ -1,0 +1,20 @@
+id = "microsoft-decision-1"
+name = "Microsoft Decision 1"
+release_date = "1793105831"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0504
+cache_write = 0.0504
+input = 0.0504
+output = 0.0504

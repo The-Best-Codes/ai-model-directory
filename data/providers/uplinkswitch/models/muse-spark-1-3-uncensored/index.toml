@@ -1,0 +1,5 @@
+id = "muse-spark-1.3-uncensored"
+name = "muse-spark-1.3-uncensored"
+
+[features]
+tool_call = true

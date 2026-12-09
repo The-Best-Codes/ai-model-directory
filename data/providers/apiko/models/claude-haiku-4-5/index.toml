@@ -1,0 +1,12 @@
+id = "claude-haiku-4-5"
+name = "Claude Haiku 4.5"
+release_date = "1760486400"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.039699147502
+input = 0.39699147502
+output = 1.9849573751

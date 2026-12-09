@@ -1,0 +1,11 @@
+id = "ibm-granite/granite-4.2-8b"
+name = "Granite 4.2 8B"
+release_date = "1788134400"
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

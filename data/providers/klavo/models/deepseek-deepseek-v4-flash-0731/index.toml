@@ -1,0 +1,19 @@
+id = "deepseek/deepseek-v4-flash-0731"
+name = "DeepSeek V4 Flash (0731)"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.083862506
+cache_write = 0.431292888
+input = 0.431292888
+output = 1.31783938

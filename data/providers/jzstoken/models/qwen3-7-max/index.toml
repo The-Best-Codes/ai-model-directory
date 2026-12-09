@@ -1,0 +1,18 @@
+id = "qwen3.7-max"
+name = "qwen3.7-max"
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0973
+cache_write = 0.9731
+input = 0.7784
+output = 2.3353

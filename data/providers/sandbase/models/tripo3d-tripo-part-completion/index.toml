@@ -1,0 +1,6 @@
+id = "tripo3d/tripo/part-completion"
+name = "Tripo Part Completion"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

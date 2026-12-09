@@ -1,0 +1,11 @@
+id = "vidu/viduq2-pro_reference2image"
+last_updated = "1783582096"
+name = "ViduQ2-Pro_reference2image"
+release_date = "1783582096"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "sandbase-ai/kokoro-tts/british-english"
+name = "Kokoro TTS British English"
+release_date = "1739491200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

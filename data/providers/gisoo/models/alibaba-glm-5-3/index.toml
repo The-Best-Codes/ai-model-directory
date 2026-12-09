@@ -1,0 +1,17 @@
+id = "alibaba/glm-5.3"
+name = "GLM-5.3"
+release_date = "1792140117"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.96
+output = 6.16

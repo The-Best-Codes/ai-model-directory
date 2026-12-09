@@ -1,0 +1,5 @@
+id = "gemma-4-31b-meromero"
+name = "gemma-4-31b-meromero"
+
+[features]
+tool_call = true

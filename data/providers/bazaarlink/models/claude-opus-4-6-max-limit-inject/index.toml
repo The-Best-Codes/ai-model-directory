@@ -1,5 +1,5 @@
 id = "claude-opus-4.6-max-limit-inject"
-name = "Claude Opus 4.6 Max Limit Inject"
+name = "Claude Opus 4.6 Max Reverse Limit (Prompt Injected)"
 
 [features]
 attachment = true

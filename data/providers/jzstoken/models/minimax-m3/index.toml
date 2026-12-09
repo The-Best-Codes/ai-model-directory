@@ -1,0 +1,18 @@
+id = "MiniMax-M3"
+name = "MiniMax-M3"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0078
+cache_write = 0.0195
+input = 0.0778
+output = 0.3892

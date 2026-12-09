@@ -1,0 +1,9 @@
+id = "qwen3-vl-rerank"
+name = "qwen3-vl-rerank"
+release_date = "1769644800"
+
+[limit]
+context = 120000
+
+[pricing]
+input = 0.1

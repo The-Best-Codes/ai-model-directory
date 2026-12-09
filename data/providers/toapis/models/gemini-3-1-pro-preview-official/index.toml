@@ -1,0 +1,7 @@
+id = "gemini-3.1-pro-preview-official"
+name = "Gemini 3.1 Pro Preview Official"
+
+[pricing]
+cache_read = 0.1678585888
+input = 1.678585888
+output = 10.071515328

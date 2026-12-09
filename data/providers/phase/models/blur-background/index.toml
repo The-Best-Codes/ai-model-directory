@@ -1,0 +1,6 @@
+id = "blur-background"
+name = "Blur Background"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

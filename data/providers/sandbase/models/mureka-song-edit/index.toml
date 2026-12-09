@@ -1,0 +1,7 @@
+id = "mureka/song/edit"
+name = "Mureka Song Edit"
+release_date = "1793394838"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

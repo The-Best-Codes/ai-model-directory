@@ -1,0 +1,10 @@
+id = "grok-4.6"
+name = "Grok 4.6"
+
+[limit]
+context = 500000
+
+[pricing]
+cache_read = 0.075
+input = 0.3
+output = 0.9

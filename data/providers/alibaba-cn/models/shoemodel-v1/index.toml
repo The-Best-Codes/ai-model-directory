@@ -1,0 +1,11 @@
+id = "shoemodel-v1"
+last_updated = "1718938044"
+name = "鞋靴模特"
+release_date = "1718938044"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

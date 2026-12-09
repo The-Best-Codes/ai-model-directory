@@ -1,0 +1,7 @@
+id = "hidream-ai/hidream-o1/dev"
+name = "HiDream O1 Dev"
+release_date = "1778365588"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

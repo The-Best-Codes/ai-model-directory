@@ -1,0 +1,22 @@
+id = "meta-llama-3.1-8b-instruct-fp8"
+name = "meta-llama-3.1-8b-instruct-fp8"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+input = 128000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0100131
+input = 0.0200262
+output = 0.0400524

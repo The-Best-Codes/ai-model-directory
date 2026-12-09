@@ -1,0 +1,7 @@
+id = "openimaginglab/flashvsr-plus"
+name = "FlashVSR+"
+release_date = "1794331084"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

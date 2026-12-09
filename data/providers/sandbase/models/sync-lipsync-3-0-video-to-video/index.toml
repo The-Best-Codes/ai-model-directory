@@ -1,0 +1,7 @@
+id = "sync/lipsync/3.0/video-to-video"
+name = "Sync 3 Lipsync"
+release_date = "1775476780"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,6 @@
+id = "meshy/creative-lab/figure"
+name = "Meshy Creative Lab Figure"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

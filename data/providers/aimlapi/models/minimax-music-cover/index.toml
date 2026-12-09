@@ -1,0 +1,7 @@
+id = "minimax/music-cover"
+name = "MiniMax Music Cover"
+release_date = "1776211200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

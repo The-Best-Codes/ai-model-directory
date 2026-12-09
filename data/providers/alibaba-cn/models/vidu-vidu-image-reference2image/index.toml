@@ -1,0 +1,11 @@
+id = "vidu/vidu-image_reference2image"
+last_updated = "1783582027"
+name = "Vidu-image_reference2image"
+release_date = "1783582027"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

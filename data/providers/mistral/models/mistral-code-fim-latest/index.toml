@@ -1,9 +1,11 @@
 id = "mistral-code-fim-latest"
-name = "codestral-2508"
+name = "Codestral"
+release_date = "1753833600"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 temperature = true
 tool_call = true
 
@@ -13,3 +15,7 @@ context = 256000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.3
+output = 0.9

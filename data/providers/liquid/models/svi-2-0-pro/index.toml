@@ -1,0 +1,12 @@
+id = "svi-2-0-pro"
+name = "svi-2-0-pro"
+release_date = "1796783629"
+
+[limit]
+context = 1024
+input = 1024
+output = 1024
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,22 @@
+id = "openrouter/thedrummer/skyfall-36b-v2"
+name = "TheDrummer: Skyfall 36B V2"
+release_date = "1788039866"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 32768
+output = 29491
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.382438
+input = 0.841363
+output = 1.2238

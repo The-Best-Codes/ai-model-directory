@@ -1,0 +1,13 @@
+id = "openrouter/cohere/embed-5-fast"
+name = "Cohere: Embed 5 Fast"
+release_date = "1793765410"
+
+[limit]
+context = 128000
+output = 115200
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.12238

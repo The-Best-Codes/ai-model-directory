@@ -1,0 +1,6 @@
+id = "nvidia/nemotron-3.5-bolt-e4b"
+name = "nvidia/nemotron-3.5-bolt-e4b"
+
+[pricing]
+input = 0
+output = 0

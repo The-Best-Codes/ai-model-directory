@@ -1,0 +1,24 @@
+id = "stepfun/step-5"
+last_updated = "1795659461"
+name = "stepfun/step-5"
+release_date = "1795659461"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 65536
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.104911618
+input = 1.04911618
+output = 2.9974748

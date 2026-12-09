@@ -1,0 +1,6 @@
+id = "gemini/gemini-4-argon"
+name = "gemini/gemini-4-argon"
+
+[pricing]
+input = 5.2
+output = 26

@@ -1,0 +1,7 @@
+id = "nvidia-nemotron-nano-9b-v2"
+name = "nvidia-nemotron-nano-9b-v2"
+
+[pricing]
+cache_read = 0.0140823011546
+input = 0.0938820076974
+output = 0.359877900106

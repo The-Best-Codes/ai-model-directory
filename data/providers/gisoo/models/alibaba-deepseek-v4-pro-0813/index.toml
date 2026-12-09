@@ -1,0 +1,17 @@
+id = "alibaba/deepseek-v4-pro-0813"
+name = "DeepSeek V4 Pro (0813)"
+release_date = "1792140117"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.848
+output = 5.544

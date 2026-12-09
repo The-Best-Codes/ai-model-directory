@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/3/medium/text-to-audio"
+name = "Stable Audio 3 Medium Text to Audio"
+release_date = "1780529968"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

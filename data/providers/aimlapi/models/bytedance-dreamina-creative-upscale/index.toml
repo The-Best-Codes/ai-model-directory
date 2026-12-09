@@ -1,0 +1,7 @@
+id = "bytedance/dreamina-creative-upscale"
+name = "Dreamina Creative Upscale"
+release_date = "1780531200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

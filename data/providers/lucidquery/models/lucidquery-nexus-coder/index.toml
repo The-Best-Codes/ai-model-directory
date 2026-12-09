@@ -1,0 +1,17 @@
+id = "lucidquery-nexus-coder"
+name = "lucidquery-nexus-coder"
+release_date = "1756944000"
+
+[limit]
+context = 128000
+output = 60000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.08561626
+input = 1.08561626
+output = 4.34246504
+reasoning = 4.34246504

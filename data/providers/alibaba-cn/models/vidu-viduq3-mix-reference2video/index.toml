@@ -1,0 +1,11 @@
+id = "vidu/viduq3-mix_reference2video"
+last_updated = "1777344003"
+name = "ViduQ3-mix_reference2video"
+release_date = "1777344003"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

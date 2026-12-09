@@ -1,0 +1,6 @@
+id = "video-foreground-mask"
+name = "Video Foreground Mask"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

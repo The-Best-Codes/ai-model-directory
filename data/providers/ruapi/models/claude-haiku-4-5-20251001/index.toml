@@ -1,0 +1,8 @@
+id = "claude-haiku-4-5-20251001"
+name = "claude-haiku-4-5-20251001"
+
+[pricing]
+cache_read = 0.12
+cache_write = 1.5
+input = 1.2
+output = 6

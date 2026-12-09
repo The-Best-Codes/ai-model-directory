@@ -1,0 +1,6 @@
+id = "zai-org/GLM-4.6"
+name = "GLM-4.6"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

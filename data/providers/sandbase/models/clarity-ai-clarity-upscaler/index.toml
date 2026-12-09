@@ -1,0 +1,7 @@
+id = "clarity-ai/clarity-upscaler"
+name = "Clarity Upscaler"
+release_date = "1707004800"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

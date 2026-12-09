@@ -1,0 +1,6 @@
+id = "kwaivgi/kling-video/3.0/omni/pro/video-to-video/edit"
+name = "Kling 3.0 Omni Pro Video Edit"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,12 @@
+id = "BAAI/bge-multilingual-gemma2"
+name = "BGE Multilingual Gemma2"
+open_weights = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1

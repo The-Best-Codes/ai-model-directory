@@ -1,0 +1,17 @@
+id = "infer/claude-opus-4-8:balanced"
+name = "claude-opus-4-8 (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.32
+cache_write = 3.98
+input = 3.18
+output = 15.9

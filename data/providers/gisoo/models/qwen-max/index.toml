@@ -1,0 +1,16 @@
+id = "qwen-max"
+name = "Qwen Max"
+release_date = "1792140117"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.24
+output = 8.96

@@ -1,0 +1,11 @@
+id = "alibaba/qwen3.8-max-prime"
+name = "Qwen3.8 Max Prime"
+release_date = "1790121600"
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

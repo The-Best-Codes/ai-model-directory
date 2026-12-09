@@ -1,0 +1,23 @@
+id = "deepseek-v4-flash-0423:thinking"
+name = "deepseek-v4-flash-0423:thinking"
+release_date = "1796783629"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.027962144
+input = 0.13981072
+output = 0.27962144

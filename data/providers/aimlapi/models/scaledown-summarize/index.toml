@@ -1,0 +1,11 @@
+id = "scaledown/summarize"
+name = "Summarize"
+release_date = "1791849600"
+
+[limit]
+context = 1000000
+output = 4000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

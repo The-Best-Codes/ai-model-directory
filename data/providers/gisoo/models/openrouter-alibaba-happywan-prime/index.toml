@@ -1,0 +1,7 @@
+id = "openrouter/alibaba/happywan-prime"
+name = "Alibaba: HappyWan Prime"
+release_date = "1796703015"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

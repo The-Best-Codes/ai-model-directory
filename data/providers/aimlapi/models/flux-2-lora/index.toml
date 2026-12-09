@@ -1,0 +1,7 @@
+id = "flux-2/lora"
+name = "Flux 2 LoRA"
+release_date = "1764115200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

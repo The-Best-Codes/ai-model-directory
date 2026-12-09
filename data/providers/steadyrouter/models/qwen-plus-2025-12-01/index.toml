@@ -1,0 +1,6 @@
+id = "qwen-plus-2025-12-01"
+name = "qwen-plus-2025-12-01"
+
+[pricing]
+input = 0.4376313208
+output = 4.37631277037

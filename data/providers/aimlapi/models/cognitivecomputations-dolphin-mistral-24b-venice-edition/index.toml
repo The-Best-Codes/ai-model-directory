@@ -1,0 +1,9 @@
+id = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
+name = "Venice Uncensored"
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

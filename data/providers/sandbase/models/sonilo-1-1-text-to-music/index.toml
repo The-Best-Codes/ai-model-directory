@@ -1,0 +1,7 @@
+id = "sonilo/1.1/text-to-music"
+name = "Sonilo 1.1 Text to Music"
+release_date = "1780512052"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

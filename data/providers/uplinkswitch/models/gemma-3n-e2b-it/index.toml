@@ -1,0 +1,7 @@
+id = "gemma-3n-e2b-it"
+name = "gemma-3n-e2b-it"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

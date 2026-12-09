@@ -1,0 +1,7 @@
+id = "kling-2.6-motion-control"
+name = "kling-2.6-motion-control"
+release_date = "1765929600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

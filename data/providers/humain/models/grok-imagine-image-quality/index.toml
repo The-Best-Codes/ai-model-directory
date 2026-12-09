@@ -1,0 +1,9 @@
+id = "grok-imagine-image-quality"
+name = "grok-imagine-image-quality"
+
+[limit]
+context = 2048
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

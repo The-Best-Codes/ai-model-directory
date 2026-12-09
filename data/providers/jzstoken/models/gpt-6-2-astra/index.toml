@@ -1,0 +1,15 @@
+id = "gpt-6.2-astra"
+name = "gpt-6.2-astra"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0934
+cache_write = 1.1677
+input = 0.9341
+output = 4.6707

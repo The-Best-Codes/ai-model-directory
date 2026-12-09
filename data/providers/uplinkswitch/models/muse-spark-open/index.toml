@@ -1,0 +1,7 @@
+id = "muse-spark-open"
+name = "muse-spark-open"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

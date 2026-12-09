@@ -1,0 +1,7 @@
+id = "fun-asr"
+name = "fun-asr"
+release_date = "1755820800"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,7 @@
+id = "deepseek-r1"
+name = "deepseek-r1"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

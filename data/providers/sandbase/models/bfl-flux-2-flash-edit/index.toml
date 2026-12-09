@@ -1,0 +1,7 @@
+id = "bfl/flux-2/flash/edit"
+name = "Flux 2 Flash Edit"
+release_date = "1765915811"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

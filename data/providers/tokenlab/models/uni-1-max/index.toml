@@ -1,0 +1,7 @@
+id = "uni-1-max"
+name = "uni-1-max"
+release_date = "1777939200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

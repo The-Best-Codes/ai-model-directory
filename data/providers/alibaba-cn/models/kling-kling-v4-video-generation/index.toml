@@ -1,0 +1,11 @@
+id = "kling/kling-v4-video-generation"
+last_updated = "1794895848"
+name = "Kling Video 4.0"
+release_date = "1794895848"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

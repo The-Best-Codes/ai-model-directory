@@ -1,0 +1,7 @@
+id = "ernie-image"
+name = "ernie-image"
+release_date = "1776211200"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

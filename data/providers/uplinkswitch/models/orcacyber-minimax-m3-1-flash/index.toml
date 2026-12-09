@@ -1,0 +1,7 @@
+id = "orcacyber-minimax-m3.1-flash"
+name = "orcacyber-minimax-m3.1-flash"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

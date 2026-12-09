@@ -1,0 +1,7 @@
+id = "x-ai/grok-voice"
+name = "Grok Voice"
+release_date = "1789585585"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

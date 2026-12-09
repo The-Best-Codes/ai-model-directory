@@ -1,0 +1,6 @@
+id = "mureka/v8/extend"
+name = "Mureka 8 Extend"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

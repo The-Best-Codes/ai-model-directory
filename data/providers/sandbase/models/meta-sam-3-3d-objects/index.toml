@@ -1,0 +1,7 @@
+id = "meta/sam-3/3d-objects"
+name = "SAM 3 3D Objects"
+release_date = "1764708589"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

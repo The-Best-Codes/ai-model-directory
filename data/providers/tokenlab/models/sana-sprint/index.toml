@@ -1,0 +1,7 @@
+id = "sana-sprint"
+name = "sana-sprint"
+release_date = "1742601600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

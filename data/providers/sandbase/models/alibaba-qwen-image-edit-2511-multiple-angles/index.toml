@@ -1,0 +1,7 @@
+id = "alibaba/qwen-image-edit/2511/multiple-angles"
+name = "Qwen Image Edit 2511 Multiple Angles"
+release_date = "1767803791"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

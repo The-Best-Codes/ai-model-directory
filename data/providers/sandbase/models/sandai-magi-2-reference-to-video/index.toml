@@ -1,0 +1,7 @@
+id = "sandai/magi-2/reference-to-video"
+name = "MAGI-2 Reference to Video"
+release_date = "1795564800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

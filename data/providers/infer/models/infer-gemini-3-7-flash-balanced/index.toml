@@ -1,0 +1,17 @@
+id = "infer/gemini-3.7-flash:balanced"
+name = "gemini-3.7-flash (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06
+cache_write = 0.39
+input = 0.58
+output = 2.87

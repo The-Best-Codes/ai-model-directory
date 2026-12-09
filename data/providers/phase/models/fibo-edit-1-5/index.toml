@@ -1,0 +1,6 @@
+id = "fibo-edit-1.5"
+name = "Fibo Edit 1.5"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

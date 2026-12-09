@@ -1,0 +1,7 @@
+id = "longcat-2.5-preview"
+name = "longcat-2.5-preview"
+
+[pricing]
+cache_read = 0.0328587026941
+input = 1.6429351347
+output = 6.46215676533

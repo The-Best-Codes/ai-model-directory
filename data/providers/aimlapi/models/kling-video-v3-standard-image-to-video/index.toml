@@ -1,0 +1,7 @@
+id = "kling-video/v3/standard/image-to-video"
+name = "Kling 3.0 Standard Image to Video"
+release_date = "1770249600"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

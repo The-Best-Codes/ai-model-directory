@@ -1,0 +1,5 @@
+id = "uncensored-code-assistant"
+name = "uncensored-code-assistant"
+
+[features]
+tool_call = true

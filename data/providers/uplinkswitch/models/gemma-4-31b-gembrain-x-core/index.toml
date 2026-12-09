@@ -1,0 +1,5 @@
+id = "gemma-4-31b-gembrain-x-core"
+name = "gemma-4-31b-gembrain-x-core"
+
+[features]
+tool_call = true

@@ -1,0 +1,21 @@
+id = "qwen-3-vl-32b-instruct"
+name = "Qwen 3 VL 32B Instruct"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 262000
+output = 262000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.6

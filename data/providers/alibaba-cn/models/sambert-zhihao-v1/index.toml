@@ -1,0 +1,11 @@
+id = "sambert-zhihao-v1"
+last_updated = "1742264325"
+name = "Sambert语音合成-知浩"
+release_date = "1742264325"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,11 @@
+id = "z-ai/glm-4.5v"
+name = "GLM 4.5V"
+release_date = "1754870400"
+
+[limit]
+context = 65536
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

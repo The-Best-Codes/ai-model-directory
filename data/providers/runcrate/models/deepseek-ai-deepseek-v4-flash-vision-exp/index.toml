@@ -1,0 +1,24 @@
+id = "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp"
+name = "DeepSeek V4 Flash Vision Exp"
+release_date = "1791228381"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.007203
+cache_write = 0.22638
+input = 0.22638
+output = 0.67914

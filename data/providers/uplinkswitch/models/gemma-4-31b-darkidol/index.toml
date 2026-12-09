@@ -1,0 +1,5 @@
+id = "gemma-4-31b-darkidol"
+name = "gemma-4-31b-darkidol"
+
+[features]
+tool_call = true

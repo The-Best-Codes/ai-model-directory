@@ -1,0 +1,5 @@
+id = "gemma-4-26b-a4b-it-shadowsiren"
+name = "gemma-4-26b-a4b-it-shadowsiren"
+
+[features]
+tool_call = true

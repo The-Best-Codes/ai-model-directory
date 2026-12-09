@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-motioncontrol"
+last_updated = "1784009984"
+name = "pixverse/pixverse-motioncontrol"
+release_date = "1784009984"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

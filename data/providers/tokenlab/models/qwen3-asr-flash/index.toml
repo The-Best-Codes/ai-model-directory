@@ -1,0 +1,7 @@
+id = "qwen3-asr-flash"
+name = "qwen3-asr-flash"
+release_date = "1757289600"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,7 @@
+id = "Tripo/Tripo-AnimationRetarget"
+last_updated = "1792553167"
+name = "Tripo-Animation Retarget"
+release_date = "1792553167"
+
+[features]
+attachment = true

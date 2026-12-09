@@ -1,0 +1,7 @@
+id = "gpt-5.6-terra-uncensored"
+name = "gpt-5.6-terra-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

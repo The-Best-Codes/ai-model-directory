@@ -1,7 +1,7 @@
 id = "qwen3.6-flash"
-last_updated = "1776393542"
+last_updated = "1776348120"
 name = "Qwen3.6-Flash"
-release_date = "1776393542"
+release_date = "1776348120"
 
 [features]
 attachment = true
@@ -19,7 +19,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.017
-cache_write = 0.206
-input = 0.165
-output = 0.99
+cache_read = 0.0179848488
+cache_write = 0.22481061
+input = 0.179848488
+output = 1.079090928

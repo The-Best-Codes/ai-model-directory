@@ -1,0 +1,7 @@
+id = "mureka/8/song/remix"
+name = "Mureka 8 Song Remix"
+release_date = "1793394913"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

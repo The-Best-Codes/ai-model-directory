@@ -1,0 +1,6 @@
+id = "qwen3.8-27b-fimi-uncensored"
+name = "qwen3.8-27b-fimi-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

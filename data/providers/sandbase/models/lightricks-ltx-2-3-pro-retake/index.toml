@@ -1,0 +1,7 @@
+id = "lightricks/ltx-2.3-pro/retake"
+name = "LTX 2.3 Pro Retake"
+release_date = "1772724492"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

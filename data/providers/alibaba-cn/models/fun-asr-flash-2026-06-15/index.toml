@@ -1,0 +1,11 @@
+id = "fun-asr-flash-2026-06-15"
+last_updated = "1781686612"
+name = "Fun-ASR-Flash-2026-06-15"
+release_date = "1781686612"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

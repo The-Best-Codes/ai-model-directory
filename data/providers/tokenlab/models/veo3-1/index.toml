@@ -1,0 +1,7 @@
+id = "veo3.1"
+name = "veo3.1"
+release_date = "1760486400"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

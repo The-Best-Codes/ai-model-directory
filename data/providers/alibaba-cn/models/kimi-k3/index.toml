@@ -1,7 +1,7 @@
 id = "kimi-k3"
-last_updated = "1785140875"
+last_updated = "1787129468"
 name = "Kimi-K3"
-release_date = "1785140875"
+release_date = "1787129468"
 
 [features]
 attachment = true
@@ -19,7 +19,7 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.283
-cache_write = 2.827
-input = 2.827
-output = 14.133
+cache_read = 0.29974748
+cache_write = 2.9974748
+input = 2.9974748
+output = 14.987374

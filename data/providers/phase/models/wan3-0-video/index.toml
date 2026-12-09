@@ -1,0 +1,6 @@
+id = "wan3.0-video"
+name = "Wan3.0 Video"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,15 @@
+id = "glm-5.3-flash"
+name = "glm-5.3-flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0156
+cache_write = 0.1557
+input = 0.1557
+output = 0.7784

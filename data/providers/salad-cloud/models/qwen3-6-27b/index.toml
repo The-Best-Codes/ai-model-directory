@@ -1,0 +1,6 @@
+id = "qwen3.6-27b"
+name = "qwen3.6-27b"
+
+[pricing]
+input = 0.29
+output = 1.9

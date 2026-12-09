@@ -1,0 +1,11 @@
+id = "paraformer-v2"
+last_updated = "1725552006"
+name = "Paraformer-V2"
+release_date = "1725552006"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

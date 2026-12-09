@@ -1,0 +1,7 @@
+id = "openrouter/minimax/hailuo-3"
+name = "MiniMax: H3"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

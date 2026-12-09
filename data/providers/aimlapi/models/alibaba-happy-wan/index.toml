@@ -1,0 +1,7 @@
+id = "alibaba/happy-wan"
+name = "Happy Wan"
+release_date = "1796515200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

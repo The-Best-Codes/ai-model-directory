@@ -1,0 +1,11 @@
+id = "xai/grok4.7"
+name = "Grok 4.7"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+input = 2
+output = 6

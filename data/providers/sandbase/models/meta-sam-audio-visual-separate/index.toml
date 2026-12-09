@@ -1,0 +1,7 @@
+id = "meta/sam-audio/visual-separate"
+name = "SAM Audio Visual Separate"
+release_date = "1767111380"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

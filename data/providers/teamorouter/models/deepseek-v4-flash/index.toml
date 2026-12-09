@@ -1,0 +1,10 @@
+id = "deepseek-v4-flash"
+name = "DeepSeek V4 Flash"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.0119
+input = 0.374
+output = 1.122

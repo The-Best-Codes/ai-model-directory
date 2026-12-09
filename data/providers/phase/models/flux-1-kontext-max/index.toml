@@ -1,0 +1,6 @@
+id = "flux.1-kontext-max"
+name = "FLUX.1 Kontext [max]"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

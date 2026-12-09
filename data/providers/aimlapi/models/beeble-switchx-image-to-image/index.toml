@@ -1,0 +1,7 @@
+id = "beeble/switchx-image-to-image"
+name = "SwitchX Image to Image"
+release_date = "1781481600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

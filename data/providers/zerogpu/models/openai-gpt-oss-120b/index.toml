@@ -1,0 +1,24 @@
+id = "openai/gpt-oss-120b"
+name = "gpt-oss-120b"
+open_weights = true
+release_date = "1784275286"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.15
+output = 0.6

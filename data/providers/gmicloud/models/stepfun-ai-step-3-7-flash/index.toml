@@ -1,0 +1,11 @@
+id = "stepfun-ai/Step-3.7-Flash"
+name = "StepFun: Step-3.7-Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+input = 0.2
+output = 1.15

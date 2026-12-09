@@ -1,0 +1,6 @@
+id = "kokoro-82m"
+name = "Kokoro 82M"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

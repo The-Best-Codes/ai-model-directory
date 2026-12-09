@@ -1,0 +1,22 @@
+id = "nvidia-nemotron-3-super-120b-a12b-fp8"
+name = "nvidia-nemotron-3-super-120b-a12b-fp8"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.07487505
+input = 0.07487505
+output = 0.3993336

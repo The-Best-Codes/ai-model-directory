@@ -1,0 +1,6 @@
+id = "gemini/gemini-4-carbon"
+name = "gemini/gemini-4-carbon"
+
+[pricing]
+input = 5.2
+output = 26

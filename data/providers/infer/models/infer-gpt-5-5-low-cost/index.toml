@@ -1,0 +1,16 @@
+id = "infer/gpt-5.5:low-cost"
+name = "gpt-5.5 (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.3
+output = 1.77

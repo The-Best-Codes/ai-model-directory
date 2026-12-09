@@ -1,0 +1,11 @@
+id = "sambert-perla-v1"
+last_updated = "1742264420"
+name = "Sambert语音合成-Perla"
+release_date = "1742264420"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

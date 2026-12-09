@@ -1,0 +1,7 @@
+id = "openrouter/alibaba/happyhorse-1.0"
+name = "Alibaba: HappyHorse 1.0"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

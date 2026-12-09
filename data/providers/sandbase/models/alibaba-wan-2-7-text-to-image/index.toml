@@ -1,0 +1,7 @@
+id = "alibaba/wan/2.7/text-to-image"
+name = "Wan 2.7 Text to Image"
+release_date = "1775045980"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

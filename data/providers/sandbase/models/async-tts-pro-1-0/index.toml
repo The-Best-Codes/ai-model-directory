@@ -1,0 +1,7 @@
+id = "async/tts-pro/1.0"
+name = "Async TTS Pro 1.0"
+release_date = "1781786877"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

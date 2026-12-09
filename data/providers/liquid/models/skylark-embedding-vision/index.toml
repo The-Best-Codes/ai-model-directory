@@ -1,0 +1,14 @@
+id = "skylark-embedding-vision"
+name = "skylark-embedding-vision"
+release_date = "1796783629"
+
+[limit]
+context = 8000
+input = 8000
+output = 8000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.16

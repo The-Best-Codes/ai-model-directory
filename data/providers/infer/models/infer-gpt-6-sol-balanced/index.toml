@@ -1,0 +1,17 @@
+id = "infer/gpt-6-sol:balanced"
+name = "gpt-6-sol (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+cache_write = 0.39
+input = 0.31
+output = 1.15

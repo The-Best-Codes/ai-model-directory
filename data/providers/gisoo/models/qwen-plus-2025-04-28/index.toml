@@ -1,0 +1,17 @@
+id = "qwen-plus-2025-04-28"
+name = "Qwen Plus (2025-04-28)"
+release_date = "1792140117"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.56
+output = 5.6

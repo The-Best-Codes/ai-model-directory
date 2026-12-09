@@ -1,0 +1,6 @@
+id = "gemma-4-31b-assguard-uncensored"
+name = "gemma-4-31b-assguard-uncensored"
+
+[features]
+reasoning = true
+tool_call = true

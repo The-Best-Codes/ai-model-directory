@@ -1,0 +1,20 @@
+id = "glm-5.3-flash"
+name = "GLM-5.3-Flash"
+open_weights = true
+release_date = "1787702400"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02101968
+input = 0.1050984
+output = 0.350328

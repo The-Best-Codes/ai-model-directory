@@ -1,0 +1,7 @@
+id = "deepseek-v4-pro-260425"
+name = "DeepSeek V4 Pro 260425"
+
+[pricing]
+cache_read = 0.12325
+input = 1.479
+output = 2.958

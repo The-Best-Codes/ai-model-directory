@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-video/v4/text-to-video"
+name = "Kling V4 Text to Video"
+release_date = "1792595370"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "openrouter/bytedance/seedance-2.0-fast"
+name = "ByteDance: Seedance 2.0 Fast"
+release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

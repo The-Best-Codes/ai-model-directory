@@ -1,0 +1,22 @@
+id = "openrouter/thinkingmachines/inkling-small"
+name = "Thinking Machines: Inkling Small"
+release_date = "1788039864"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[limit]
+context = 524288
+output = 262144
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.152975
+input = 0.688388
+output = 1.8357

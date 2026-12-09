@@ -1,0 +1,10 @@
+id = "scaledown/extract"
+name = "Extract"
+release_date = "1791849600"
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

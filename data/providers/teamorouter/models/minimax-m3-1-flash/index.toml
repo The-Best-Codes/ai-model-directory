@@ -1,0 +1,10 @@
+id = "minimax-m3.1-flash"
+name = "MiniMax M3.1 Flash"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.0075
+input = 0.075
+output = 0.3

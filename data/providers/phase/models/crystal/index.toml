@@ -1,0 +1,6 @@
+id = "crystal"
+name = "Crystal"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

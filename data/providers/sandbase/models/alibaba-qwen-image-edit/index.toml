@@ -1,0 +1,7 @@
+id = "alibaba/qwen-image-edit"
+name = "Qwen Image Edit"
+release_date = "1759252850"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "Qwen/Qwen3-TTS"
+name = "Qwen3 TTS"
+release_date = "1776015681"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

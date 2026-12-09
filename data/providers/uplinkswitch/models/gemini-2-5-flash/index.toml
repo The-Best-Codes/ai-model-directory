@@ -1,0 +1,5 @@
+id = "gemini-2.5-flash"
+name = "gemini-2.5-flash"
+
+[features]
+tool_call = true

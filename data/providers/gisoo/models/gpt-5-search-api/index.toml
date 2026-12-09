@@ -1,0 +1,15 @@
+id = "gpt-5-search-api"
+name = "GPT-5 Search"
+release_date = "1795638707"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.175
+input = 1.75
+output = 14

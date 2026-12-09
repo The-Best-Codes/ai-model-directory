@@ -1,0 +1,11 @@
+id = "Qwen/Qwen3.8-27B"
+name = "Qwen3.8 27B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.25
+input = 0.45
+output = 3.2

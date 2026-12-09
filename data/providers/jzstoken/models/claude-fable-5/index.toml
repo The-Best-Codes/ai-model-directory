@@ -1,0 +1,18 @@
+id = "claude-fable-5"
+name = "claude-fable-5"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2335
+cache_write = 2.9192
+input = 2.3353
+output = 11.6766

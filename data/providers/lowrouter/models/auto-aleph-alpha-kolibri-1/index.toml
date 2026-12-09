@@ -3,6 +3,7 @@ name = "auto/aleph-alpha/kolibri-1"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 262144

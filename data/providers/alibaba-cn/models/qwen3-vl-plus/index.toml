@@ -1,16 +1,17 @@
 id = "qwen3-vl-plus"
-last_updated = "1758641115"
+last_updated = "1769356800"
 name = "Qwen3-VL-Plus"
-release_date = "1758641115"
+release_date = "1769356800"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
+tool_call = true
 
 [limit]
 context = 262144
-input = 258048
+input = 260096
 output = 32768
 
 [modalities]
@@ -18,7 +19,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.014
-cache_write = 0.18
-input = 0.144
-output = 1.434
+cache_read = 0.014987374
+cache_write = 0.187342175
+input = 0.14987374
+output = 1.4987374

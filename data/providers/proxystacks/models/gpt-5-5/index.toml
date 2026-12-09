@@ -1,0 +1,10 @@
+id = "gpt-5.5"
+name = "gpt-5.5"
+
+[limit]
+context = 1050000
+
+[pricing]
+cache_read = 0.35
+input = 3.5
+output = 21

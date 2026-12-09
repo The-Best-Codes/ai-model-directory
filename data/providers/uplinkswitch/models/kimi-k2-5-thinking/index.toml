@@ -1,0 +1,6 @@
+id = "kimi-k2.5-thinking"
+name = "kimi-k2.5-thinking"
+
+[features]
+reasoning = true
+tool_call = true

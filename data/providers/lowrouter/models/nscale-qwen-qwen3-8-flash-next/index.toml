@@ -3,6 +3,7 @@ name = "nscale/qwen/qwen3.8-flash-next"
 
 [features]
 attachment = false
+tool_call = false
 
 [limit]
 context = 1048576
@@ -12,5 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.152142605141
-output = 0.476712555242
+input = 0.152175173629
+output = 0.476814603171

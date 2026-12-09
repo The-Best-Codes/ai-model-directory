@@ -1,0 +1,11 @@
+id = "minimax/m2-7-highspeed"
+name = "MiniMax M2.7 Highspeed"
+release_date = "1776124800"
+
+[limit]
+context = 204800
+output = 204800
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

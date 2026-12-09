@@ -1,0 +1,11 @@
+id = "bge-large-en-v1.5"
+name = "Bge Large En V1.5"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0104

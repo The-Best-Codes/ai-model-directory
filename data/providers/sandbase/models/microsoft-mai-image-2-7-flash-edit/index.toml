@@ -1,0 +1,6 @@
+id = "microsoft/mai-image-2.7-flash/edit"
+name = "MAI Image 2.7 Flash Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

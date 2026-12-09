@@ -1,0 +1,5 @@
+id = "qwen3-32b"
+name = "qwen3-32b"
+
+[features]
+tool_call = true

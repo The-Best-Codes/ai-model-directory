@@ -1,0 +1,19 @@
+id = "mistralai/ministral-14b-2512"
+name = "Ministral 14B"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.18
+output = 0.18

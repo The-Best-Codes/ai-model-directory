@@ -1,0 +1,23 @@
+id = "qwen3.6-27b"
+name = "qwen3.6-27b"
+release_date = "1796783629"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 229376
+input = 229376
+output = 64000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.08625
+input = 0.168125
+output = 1.2

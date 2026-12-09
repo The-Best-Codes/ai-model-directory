@@ -1,0 +1,18 @@
+id = "deepseek-v4.1-flash-1017"
+name = "deepseek-v4.1-flash-1017"
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0014
+cache_write = 0.0683
+input = 0.0683
+output = 0.273

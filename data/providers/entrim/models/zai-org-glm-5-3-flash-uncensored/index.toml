@@ -1,0 +1,11 @@
+id = "zai-org/GLM-5.3-Flash-Uncensored"
+name = "zai-org/GLM-5.3-Flash-Uncensored"
+
+[limit]
+context = 1048576
+output = 131072
+
+[pricing]
+cache_read = 0.02
+input = 0.2
+output = 0.5

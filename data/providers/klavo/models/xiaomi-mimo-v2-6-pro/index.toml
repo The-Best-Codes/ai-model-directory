@@ -1,0 +1,19 @@
+id = "xiaomi/mimo-v2.6-pro"
+name = "MiMo-V2.6-Pro"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.011980358
+cache_write = 0.83862506
+input = 0.83862506
+output = 1.67725012

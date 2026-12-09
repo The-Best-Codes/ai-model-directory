@@ -1,0 +1,22 @@
+id = "deepseek-v3.2-exp"
+name = "deepseek-v3.2-exp"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 163840
+input = 163840
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.27973316
+input = 0.27973316
+output = 0.41959974

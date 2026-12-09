@@ -1,0 +1,10 @@
+id = "deepseek-flash-free"
+name = "DeepSeek V4.1 Flash福利版"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.000006
+input = 0.0003
+output = 0.0012

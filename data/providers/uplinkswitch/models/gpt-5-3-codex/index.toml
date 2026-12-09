@@ -1,0 +1,7 @@
+id = "gpt-5.3-codex"
+name = "gpt-5.3-codex"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

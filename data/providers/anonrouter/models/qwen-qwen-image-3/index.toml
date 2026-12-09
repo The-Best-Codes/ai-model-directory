@@ -1,0 +1,7 @@
+id = "qwen/qwen-image-3"
+name = "Qwen Image 3.0"
+release_date = "1785888000"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

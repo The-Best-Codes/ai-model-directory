@@ -1,0 +1,12 @@
+id = "hunyuan-image-3"
+name = "hunyuan-image-3"
+release_date = "1796783629"
+
+[limit]
+context = 1024
+input = 1024
+output = 1024
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

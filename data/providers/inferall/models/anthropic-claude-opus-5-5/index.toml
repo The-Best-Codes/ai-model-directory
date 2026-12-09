@@ -1,0 +1,6 @@
+id = "anthropic/claude-opus-5-5"
+name = "anthropic/claude-opus-5-5"
+
+[pricing]
+input = 3.4
+output = 17

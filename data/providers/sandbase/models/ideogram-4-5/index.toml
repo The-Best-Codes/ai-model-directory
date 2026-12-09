@@ -1,0 +1,7 @@
+id = "ideogram/4.5"
+name = "Ideogram 4.5 Text to Image"
+release_date = "1790787356"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

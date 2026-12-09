@@ -1,0 +1,12 @@
+id = "nova-3"
+name = "nova-3"
+release_date = "1796783629"
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,15 @@
+id = "MiniMax-M2.7"
+name = "MiniMax-M2.7"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0039
+cache_write = 0.0195
+input = 0.0389
+output = 0.1946

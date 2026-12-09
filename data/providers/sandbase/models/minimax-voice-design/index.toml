@@ -1,0 +1,7 @@
+id = "minimax/voice-design"
+name = "MiniMax Voice Design"
+release_date = "1752873712"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,25 @@
+id = "claude-opus-5"
+name = "Claude Opus 5"
+open_weights = false
+release_date = "1784912544"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.157367427
+cache_write = 1.9670928375
+input = 1.57367427
+output = 7.86837135

@@ -1,0 +1,11 @@
+id = "alibaba/qwen3-next-80b-a3b-instruct"
+name = "Qwen3 Next 80B A3B Instruct"
+release_date = "1759190400"
+
+[limit]
+context = 129024
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

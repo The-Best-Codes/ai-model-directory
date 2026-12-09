@@ -1,0 +1,22 @@
+id = "qwen3.8-27b-synthia"
+name = "qwen3.8-27b-synthia"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05000455
+input = 0.1000091
+output = 0.6000546

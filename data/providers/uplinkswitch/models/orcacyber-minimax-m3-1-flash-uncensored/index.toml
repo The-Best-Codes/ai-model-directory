@@ -1,0 +1,7 @@
+id = "orcacyber-minimax-m3.1-flash-uncensored"
+name = "orcacyber-minimax-m3.1-flash-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

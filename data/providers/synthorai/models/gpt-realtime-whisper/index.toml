@@ -1,0 +1,5 @@
+id = "gpt-realtime-whisper"
+name = "GPT Realtime Whisper"
+
+[limit]
+input = 16000

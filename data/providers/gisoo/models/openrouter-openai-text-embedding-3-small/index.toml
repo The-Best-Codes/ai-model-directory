@@ -1,0 +1,13 @@
+id = "openrouter/openai/text-embedding-3-small"
+name = "OpenAI: Text Embedding 3 Small"
+release_date = "1791480343"
+
+[limit]
+context = 8192
+output = 7372
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.030595

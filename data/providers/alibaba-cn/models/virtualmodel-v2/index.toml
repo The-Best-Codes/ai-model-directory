@@ -1,0 +1,11 @@
+id = "virtualmodel-v2"
+last_updated = "1719328730"
+name = "虚拟模特V2"
+release_date = "1719328730"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

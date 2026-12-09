@@ -1,0 +1,21 @@
+id = "openrouter/tencent/hy-mt2-1.8b"
+name = "Tencent: Hy-MT2-1.8B"
+release_date = "1788039863"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.067309
+output = 0.270766

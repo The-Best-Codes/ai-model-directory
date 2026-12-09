@@ -1,0 +1,11 @@
+id = "perceptron/perceptron-mk1.5"
+name = "Mk1.5"
+release_date = "1790294400"
+
+[limit]
+context = 36864
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,15 @@
+id = "qwen3.7-text-embedding-flash"
+last_updated = "1786872376"
+name = "qwen3.7-text-embedding-flash"
+release_date = "1786872376"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+input = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,6 @@
+id = "ideogram/4.6"
+name = "Ideogram 4.6 Text to Image"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

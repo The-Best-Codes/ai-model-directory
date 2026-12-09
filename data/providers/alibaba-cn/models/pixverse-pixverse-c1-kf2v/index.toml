@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-c1-kf2v"
+last_updated = "1775741696"
+name = "PixVerse-C1-kf2v"
+release_date = "1775741696"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

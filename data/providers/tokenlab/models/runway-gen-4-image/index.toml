@@ -1,0 +1,7 @@
+id = "runway-gen-4-image"
+name = "runway-gen-4-image"
+release_date = "1745971200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

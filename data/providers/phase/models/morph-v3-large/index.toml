@@ -1,0 +1,20 @@
+id = "morph-v3-large"
+name = "Morph: Morph V3 Large"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 262144
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.9875
+output = 2.0847

@@ -1,0 +1,24 @@
+id = "kimi-k3.1-pro-prime"
+last_updated = "1795096805"
+name = "Kimi-K3.1-Pro-Prime"
+release_date = "1795096805"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.194835862
+input = 3.89671724
+output = 20.38282864

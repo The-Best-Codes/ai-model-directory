@@ -1,0 +1,12 @@
+id = "sdadas/stella-pl-retrieval-8k"
+name = "Stella PL Retrieval 8k"
+open_weights = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05

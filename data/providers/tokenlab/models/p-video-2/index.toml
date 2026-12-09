@@ -1,0 +1,7 @@
+id = "p-video-2"
+name = "p-video-2"
+release_date = "1796083917"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

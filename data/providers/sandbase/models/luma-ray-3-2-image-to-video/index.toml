@@ -1,0 +1,7 @@
+id = "luma/ray/3.2/image-to-video"
+name = "Luma Ray 3.2 Image to Video"
+release_date = "1781018078"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

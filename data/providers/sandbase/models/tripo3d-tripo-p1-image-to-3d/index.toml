@@ -1,0 +1,7 @@
+id = "tripo3d/tripo-p1/image-to-3d"
+name = "Tripo P1 Image to 3D"
+release_date = "1776277438"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

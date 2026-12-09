@@ -1,0 +1,12 @@
+id = "deepseek-v4.1-flash-1017"
+name = "DeepSeek V4.1 Flash 1017"
+release_date = "1792195200"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00269974352
+input = 0.134987176
+output = 0.539948704

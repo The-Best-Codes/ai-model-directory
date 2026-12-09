@@ -1,0 +1,13 @@
+id = "openrouter/cohere/embed-v4"
+name = "Cohere: Embed v4"
+release_date = "1796357418"
+
+[limit]
+context = 128000
+output = 115200
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.18357

@@ -1,0 +1,17 @@
+id = "infer/claude-opus-5-5:low-cost"
+name = "claude-opus-5-5 (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 2.46
+input = 1.97
+output = 9.81

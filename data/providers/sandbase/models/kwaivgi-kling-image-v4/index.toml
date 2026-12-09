@@ -1,0 +1,7 @@
+id = "kwaivgi/kling-image/v4"
+name = "Kling Image V4"
+release_date = "1794960000"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

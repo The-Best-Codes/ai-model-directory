@@ -1,0 +1,11 @@
+id = "openrouter/google/gemini-3.8-flash-lite-tts"
+name = "Google: Gemini 3.8 Flash Lite TTS"
+release_date = "1791480341"
+
+[limit]
+context = 32768
+output = 16384
+
+[pricing]
+input = 0.764875
+output = 9.1785

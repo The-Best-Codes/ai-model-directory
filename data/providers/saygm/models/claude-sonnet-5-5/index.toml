@@ -1,0 +1,16 @@
+id = "claude-sonnet-5-5"
+name = "claude-sonnet-5-5"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0824
+cache_write = 2.06
+input = 1.648
+output = 8.24

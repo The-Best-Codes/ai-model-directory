@@ -1,0 +1,5 @@
+id = "mimo-v2.6-flash-uncensored"
+name = "mimo-v2.6-flash-uncensored"
+
+[features]
+tool_call = true

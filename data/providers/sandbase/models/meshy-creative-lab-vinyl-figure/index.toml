@@ -1,0 +1,6 @@
+id = "meshy/creative-lab/vinyl-figure"
+name = "Meshy Creative Lab Vinyl Figure"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,7 @@
+id = "z-image/turbo"
+name = "Z-Image Turbo Text to Image"
+release_date = "1764167890"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

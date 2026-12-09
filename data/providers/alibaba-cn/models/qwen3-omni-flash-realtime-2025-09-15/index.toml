@@ -1,0 +1,16 @@
+id = "qwen3-omni-flash-realtime-2025-09-15"
+last_updated = "1758121515"
+name = "Qwen3-Omni-Flash-Realtime-2025-09-15"
+release_date = "1758121515"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+input = 49152
+output = 16384
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "text" ]

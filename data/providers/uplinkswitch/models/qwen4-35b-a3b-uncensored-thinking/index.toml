@@ -1,0 +1,5 @@
+id = "qwen4-35b-a3b-uncensored-thinking"
+name = "qwen4-35b-a3b-uncensored-thinking"
+
+[features]
+tool_call = true

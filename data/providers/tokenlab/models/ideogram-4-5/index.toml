@@ -1,0 +1,7 @@
+id = "ideogram-4-5"
+name = "ideogram-4-5"
+release_date = "1790726400"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

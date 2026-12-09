@@ -1,0 +1,13 @@
+id = "google/gemma-4-31B-it"
+name = "google/gemma-4-31B-it"
+
+[limit]
+context = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.23413441
+output = 0.46826882

@@ -1,0 +1,11 @@
+id = "wanx2.1-kf2v-plus"
+last_updated = "1745164800"
+name = "Wan2.1-KF2V-Plus"
+release_date = "1745164800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

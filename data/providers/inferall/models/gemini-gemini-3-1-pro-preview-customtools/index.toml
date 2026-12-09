@@ -1,0 +1,6 @@
+id = "gemini/gemini-3.1-pro-preview-customtools"
+name = "gemini/gemini-3.1-pro-preview-customtools"
+
+[pricing]
+input = 2.6
+output = 15.6

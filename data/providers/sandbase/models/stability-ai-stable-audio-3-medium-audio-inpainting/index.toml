@@ -1,0 +1,7 @@
+id = "stability-ai/stable-audio/3/medium/audio-inpainting"
+name = "Stable Audio 3 Medium Audio Inpainting"
+release_date = "1780529987"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

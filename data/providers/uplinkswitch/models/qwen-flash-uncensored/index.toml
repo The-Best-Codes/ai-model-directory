@@ -1,0 +1,5 @@
+id = "qwen-flash-uncensored"
+name = "qwen-flash-uncensored"
+
+[features]
+tool_call = true

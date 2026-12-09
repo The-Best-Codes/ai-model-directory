@@ -1,0 +1,18 @@
+id = "decision-model-preview"
+last_updated = "1790234650"
+name = "Decision-Model-Preview"
+release_date = "1790234650"
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+input = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0

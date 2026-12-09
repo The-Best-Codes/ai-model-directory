@@ -1,0 +1,22 @@
+id = "MiniMax/MiniMax-M3.1-Flash"
+last_updated = "1792487341"
+name = "MiniMax/MiniMax-M3.1-Flash"
+release_date = "1792487341"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.014987374
+input = 0.14987374
+output = 0.59949496

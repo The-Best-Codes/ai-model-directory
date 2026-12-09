@@ -1,0 +1,11 @@
+id = "nvidia/nemotron-3.5-lightning"
+name = "Nemotron 3.5 Lightning"
+release_date = "1786406400"
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

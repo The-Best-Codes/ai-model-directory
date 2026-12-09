@@ -1,0 +1,7 @@
+id = "minimax/h3/reference-to-video"
+name = "MiniMax H3 Reference to Video"
+release_date = "1785283200"
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

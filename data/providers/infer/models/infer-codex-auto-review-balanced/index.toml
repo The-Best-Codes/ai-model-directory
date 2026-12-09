@@ -1,0 +1,16 @@
+id = "infer/codex-auto-review:balanced"
+name = "codex-auto-review (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.2
+output = 1.15

@@ -1,0 +1,7 @@
+id = "lightricks/ltx-2.3-pro/audio-to-video"
+name = "LTX 2.3 Pro Audio to Video"
+release_date = "1772724392"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "video" ]

@@ -1,0 +1,19 @@
+id = "TheDrummer/Cydonia-24B-v4.3"
+name = "The Drummer Cydonia 24B v4.3"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[limit]
+context = 65536
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.108
+output = 0.135

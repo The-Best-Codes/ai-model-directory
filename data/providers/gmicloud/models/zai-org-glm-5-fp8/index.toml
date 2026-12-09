@@ -1,0 +1,11 @@
+id = "zai-org/GLM-5-FP8"
+name = "ZAI: GLM-5 (H200)"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12
+input = 0.6
+output = 1.92

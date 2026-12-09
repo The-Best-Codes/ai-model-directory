@@ -1,0 +1,11 @@
+id = "wanx2.1-t2i-plus"
+last_updated = "1736352550"
+name = "Wan2.1-T2I-Plus"
+release_date = "1736352550"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

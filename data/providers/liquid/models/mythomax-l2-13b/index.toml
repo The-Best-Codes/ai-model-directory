@@ -1,0 +1,22 @@
+id = "mythomax-l2-13b"
+name = "mythomax-l2-13b"
+release_date = "1796783629"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 4096
+input = 4096
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0800556
+input = 0.0800556
+output = 0.11007645

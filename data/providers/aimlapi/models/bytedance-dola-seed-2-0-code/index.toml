@@ -1,0 +1,11 @@
+id = "bytedance/dola-seed-2-0-code"
+name = "Dola-Seed 2.0 Code"
+release_date = "1776988800"
+
+[limit]
+context = 256000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

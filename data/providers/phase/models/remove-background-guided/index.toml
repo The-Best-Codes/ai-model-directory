@@ -1,0 +1,6 @@
+id = "remove-background-guided"
+name = "Remove Background Guided"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

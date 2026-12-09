@@ -1,0 +1,6 @@
+id = "nvidia/riva-translate-4b-instruct-v2"
+name = "nvidia/riva-translate-4b-instruct-v2"
+
+[pricing]
+input = 0
+output = 0

@@ -1,0 +1,7 @@
+id = "z-image/turbo/lora"
+name = "Z-Image Turbo LoRA"
+release_date = "1764633600"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,21 @@
+id = "kimi-k3"
+name = "Kimi K3"
+open_weights = true
+release_date = "1784160000"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 1048576
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2101968
+cache_write = 2.101968
+input = 2.101968
+output = 10.50984

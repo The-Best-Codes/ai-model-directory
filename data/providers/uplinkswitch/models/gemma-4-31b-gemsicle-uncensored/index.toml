@@ -1,0 +1,5 @@
+id = "gemma-4-31b-gemsicle-uncensored"
+name = "gemma-4-31b-gemsicle-uncensored"
+
+[features]
+tool_call = true

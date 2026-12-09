@@ -1,0 +1,6 @@
+id = "whisper-large-v3"
+name = "Whisper Large V3"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

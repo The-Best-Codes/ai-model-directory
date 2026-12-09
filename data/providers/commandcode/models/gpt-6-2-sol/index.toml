@@ -1,0 +1,5 @@
+id = "gpt-6.2-sol"
+name = "GPT-6.2 Sol"
+
+[limit]
+context = 1050000

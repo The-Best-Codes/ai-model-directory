@@ -1,0 +1,8 @@
+id = "Qwen/Qwen3-Embedding-8B"
+name = "Qwen/Qwen3-Embedding-8B"
+
+[limit]
+context = 8192
+
+[pricing]
+input = 0.0819470435

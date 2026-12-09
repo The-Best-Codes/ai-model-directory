@@ -1,0 +1,20 @@
+id = "qwen2.5-vl-72b-instruct"
+name = "Qwen: Qwen2.5 VL 72B Instruct"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 128000
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.8778
+output = 1.0972

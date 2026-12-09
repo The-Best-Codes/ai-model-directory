@@ -1,0 +1,21 @@
+id = "openrouter/writer/palmyra-x5"
+name = "Writer: Palmyra X5"
+release_date = "1788039865"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1040000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.91785
+output = 9.1785

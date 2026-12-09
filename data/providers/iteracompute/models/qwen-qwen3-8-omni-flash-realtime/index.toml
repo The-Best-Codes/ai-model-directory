@@ -1,0 +1,12 @@
+id = "qwen/qwen3.8-omni-flash-realtime"
+name = "qwen/qwen3.8-omni-flash-realtime"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

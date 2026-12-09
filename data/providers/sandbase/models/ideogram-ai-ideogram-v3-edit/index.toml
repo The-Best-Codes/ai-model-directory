@@ -1,0 +1,7 @@
+id = "ideogram-ai/ideogram-v3/edit"
+name = "Ideogram 3.0 Edit"
+release_date = "1746115131"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

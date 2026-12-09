@@ -1,0 +1,7 @@
+id = "heygen/lipsync/precision"
+name = "HeyGen Lipsync Precision"
+release_date = "1776358146"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

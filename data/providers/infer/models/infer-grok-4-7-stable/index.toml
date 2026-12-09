@@ -1,0 +1,16 @@
+id = "infer/grok-4.7:stable"
+name = "grok-4.7 (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.16
+input = 0.62
+output = 1.84

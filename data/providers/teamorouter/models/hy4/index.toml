@@ -1,0 +1,11 @@
+id = "hy4"
+name = "HY4"
+
+[limit]
+context = 1048576
+output = 65536
+
+[pricing]
+cache_read = 0.03432
+input = 0.68568
+output = 2.05712

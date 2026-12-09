@@ -1,0 +1,7 @@
+id = "mureka/lyrics/extend"
+name = "Mureka Lyrics Extension"
+release_date = "1793394218"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

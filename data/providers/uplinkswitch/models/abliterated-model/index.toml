@@ -1,0 +1,5 @@
+id = "abliterated-model"
+name = "abliterated-model"
+
+[features]
+tool_call = true

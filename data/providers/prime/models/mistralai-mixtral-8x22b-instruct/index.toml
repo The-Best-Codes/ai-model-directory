@@ -1,6 +1,0 @@
-id = "mistralai/mixtral-8x22b-instruct"
-name = "mistralai/mixtral-8x22b-instruct"
-
-[pricing]
-input = 2.2
-output = 6.6

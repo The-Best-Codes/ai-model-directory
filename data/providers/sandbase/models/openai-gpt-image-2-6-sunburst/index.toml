@@ -1,0 +1,7 @@
+id = "openai/gpt-image-2.6-sunburst"
+name = "GPT Image 2.6 Sunburst Text to Image"
+release_date = "1793750400"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

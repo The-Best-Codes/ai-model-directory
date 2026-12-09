@@ -1,0 +1,11 @@
+id = "liquid/d1-router"
+name = "d1 Router"
+release_date = "1790726400"
+
+[limit]
+context = 1050000
+output = 384000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

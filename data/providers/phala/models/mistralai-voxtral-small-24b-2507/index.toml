@@ -1,0 +1,22 @@
+id = "mistralai/voxtral-small-24b-2507"
+name = "Mistral: Voxtral Small 24B"
+open_weights = true
+release_date = "1793859850"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

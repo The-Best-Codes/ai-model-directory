@@ -1,0 +1,11 @@
+id = "wan2.2-t2i-flash"
+last_updated = "1753632000"
+name = "Wan2.2-T2I-Flash"
+release_date = "1753632000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,12 @@
+id = "grok-4.7"
+name = "Grok 4.7"
+release_date = "1789948800"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.2
+output = 0.6

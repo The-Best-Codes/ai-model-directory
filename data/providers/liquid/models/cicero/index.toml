@@ -1,0 +1,12 @@
+id = "cicero"
+name = "cicero"
+release_date = "1796783629"
+
+[limit]
+context = 32768
+input = 32768
+output = 32768
+
+[pricing]
+cache_read = 0.01
+input = 0.02

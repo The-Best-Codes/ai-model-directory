@@ -1,0 +1,11 @@
+id = "multi-qa-mpnet-base-dot-v1"
+name = "Multi Qa Mpnet Base Dot V1"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052

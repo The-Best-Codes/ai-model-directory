@@ -1,0 +1,11 @@
+id = "qwen4-max"
+name = "Qwen4 Max"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.071
+cache_write = 1.767
+input = 1.413
+output = 4.24

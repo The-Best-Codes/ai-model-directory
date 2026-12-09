@@ -1,0 +1,7 @@
+id = "gemini-3.5-transcribe"
+name = "Gemini 3.5 Transcribe"
+release_date = "1790799871"
+
+[pricing]
+input = 2.8
+output = 16.8

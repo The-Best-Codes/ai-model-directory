@@ -1,0 +1,13 @@
+id = "Remek/basal-omni-1.0-ultra"
+name = "Basal OMNI 1.0 Ultra"
+open_weights = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.2

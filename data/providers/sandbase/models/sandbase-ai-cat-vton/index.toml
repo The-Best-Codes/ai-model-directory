@@ -1,0 +1,7 @@
+id = "sandbase-ai/cat-vton"
+name = "try-on"
+release_date = "1734393600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

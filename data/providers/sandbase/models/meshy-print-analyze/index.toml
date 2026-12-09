@@ -1,0 +1,6 @@
+id = "meshy/print/analyze"
+name = "Meshy Analyze Printability"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

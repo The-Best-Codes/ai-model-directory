@@ -1,0 +1,11 @@
+id = "upstage/solar-pro4"
+name = "Solar Pro 4"
+release_date = "1786320000"
+
+[limit]
+context = 524288
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

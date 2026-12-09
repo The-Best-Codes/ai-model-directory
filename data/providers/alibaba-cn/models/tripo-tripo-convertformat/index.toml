@@ -1,0 +1,7 @@
+id = "Tripo/Tripo-ConvertFormat"
+last_updated = "1792553092"
+name = "Tripo-Convert Format"
+release_date = "1792553092"
+
+[features]
+attachment = true

@@ -1,0 +1,5 @@
+id = "deepseek/deepseek-v4-flash"
+name = "DeepSeek V4 Flash (latest)"
+
+[limit]
+context = 1000000

@@ -1,0 +1,7 @@
+id = "hy4-uncensored"
+name = "hy4-uncensored"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

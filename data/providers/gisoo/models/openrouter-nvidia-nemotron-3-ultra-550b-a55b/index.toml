@@ -1,0 +1,22 @@
+id = "openrouter/nvidia/nemotron-3-ultra-550b-a55b"
+name = "NVIDIA: Nemotron 3 Ultra"
+release_date = "1788039864"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.152975
+input = 0.382438
+output = 3.0595

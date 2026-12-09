@@ -1,0 +1,11 @@
+id = "openrouter/qwen/qwen-image-3"
+name = "Qwen: Qwen Image 3"
+release_date = "1791480342"
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

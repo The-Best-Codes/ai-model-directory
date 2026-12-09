@@ -1,0 +1,6 @@
+id = "gemma-4-31b-k1-v5"
+name = "gemma-4-31b-k1-v5"
+
+[features]
+reasoning = true
+tool_call = true

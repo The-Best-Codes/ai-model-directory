@@ -1,0 +1,11 @@
+id = "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8"
+name = "Qwen3 Coder 480B A35B Instruct FP8"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.18
+input = 0.9
+output = 4.5

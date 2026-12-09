@@ -1,0 +1,11 @@
+id = "wan2.5-i2v-preview"
+last_updated = "1758271488"
+name = "Wan2.5-I2V-Preview"
+release_date = "1758271488"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "audio", "video" ]

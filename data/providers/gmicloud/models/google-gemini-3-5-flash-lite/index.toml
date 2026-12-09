@@ -1,0 +1,11 @@
+id = "google/gemini-3.5-flash-lite"
+name = "Gemini 3.5 Flash-Lite"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.3
+output = 2.5

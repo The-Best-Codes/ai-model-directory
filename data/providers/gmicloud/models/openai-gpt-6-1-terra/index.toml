@@ -1,0 +1,11 @@
+id = "openai/gpt-6.1-terra"
+name = "gpt-6.1-terra"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 1
+output = 5

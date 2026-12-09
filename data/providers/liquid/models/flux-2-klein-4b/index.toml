@@ -1,0 +1,12 @@
+id = "flux-2-klein-4b"
+name = "flux-2-klein-4b"
+release_date = "1796783629"
+
+[limit]
+context = 512
+input = 512
+output = 512
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

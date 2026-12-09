@@ -1,0 +1,7 @@
+id = "bfl/flux-2/pro"
+name = "Flux 2 Pro Text to Image"
+release_date = "1763856871"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

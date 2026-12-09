@@ -1,0 +1,5 @@
+id = "qwen2.5-7b-instruct-uncensored"
+name = "qwen2.5-7b-instruct-uncensored"
+
+[features]
+tool_call = true

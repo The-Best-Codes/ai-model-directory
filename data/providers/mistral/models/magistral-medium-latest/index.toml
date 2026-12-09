@@ -1,5 +1,6 @@
 id = "magistral-medium-latest"
-name = "mistral-medium-latest"
+name = "Magistral Medium 1.2"
+release_date = "1758153600"
 
 [features]
 attachment = true
@@ -13,3 +14,7 @@ context = 262144
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 2
+output = 5

@@ -1,0 +1,13 @@
+id = "openrouter/amazon/titan-embed-text-v1"
+name = "Amazon: Titan Embeddings G1 - Text"
+release_date = "1793074211"
+
+[limit]
+context = 8192
+output = 7372
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.152975

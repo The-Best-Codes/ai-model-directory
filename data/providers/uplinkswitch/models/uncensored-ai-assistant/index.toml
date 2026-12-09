@@ -1,0 +1,5 @@
+id = "uncensored-ai-assistant"
+name = "uncensored-ai-assistant"
+
+[features]
+tool_call = true

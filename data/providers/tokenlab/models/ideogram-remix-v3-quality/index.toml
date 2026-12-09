@@ -1,0 +1,7 @@
+id = "ideogram-remix-v3-quality"
+name = "ideogram-remix-v3-quality"
+release_date = "1796083917"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

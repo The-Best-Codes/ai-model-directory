@@ -1,0 +1,10 @@
+id = "wand/wand-vega-1.0-lite"
+name = "WAND Vega 1.0 Lite"
+
+[limit]
+context = 131072
+output = 8192
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

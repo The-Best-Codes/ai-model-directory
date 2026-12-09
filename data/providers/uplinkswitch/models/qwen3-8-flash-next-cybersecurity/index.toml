@@ -1,0 +1,7 @@
+id = "qwen3.8-flash-next-cybersecurity"
+name = "qwen3.8-flash-next-cybersecurity"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

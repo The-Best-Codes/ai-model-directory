@@ -1,0 +1,7 @@
+id = "hyper3d/rodin/v2"
+name = "Rodin Gen-2 Image to 3D"
+release_date = "1758916768"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

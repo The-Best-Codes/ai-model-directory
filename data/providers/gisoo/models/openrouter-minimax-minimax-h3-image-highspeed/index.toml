@@ -1,0 +1,15 @@
+id = "openrouter/minimax/minimax-h3-image-highspeed"
+name = "MiniMax: MiniMax H3 Image Highspeed"
+release_date = "1794370213"
+
+[limit]
+context = 4096
+output = 3686
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 3.518425
+output = 11.6261
