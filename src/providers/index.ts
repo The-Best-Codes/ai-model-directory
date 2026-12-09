@@ -129,8 +129,10 @@ import { runcrateProvider } from "./runcrate.ts";
 import { saggProvider } from "./sagg.ts";
 import { sakanaProvider } from "./sakana.ts";
 import { sambanovaProvider } from "./sambanova.ts";
+import { saygmProvider } from "./saygm.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
+import { sokkanProvider } from "./sokkan.ts";
 import { sparrowcodesProvider } from "./sparrowcodes.ts";
 import { spekaProvider } from "./speka.ts";
 import { standardcomputeProvider } from "./standardcompute.ts";
@@ -140,6 +142,7 @@ import { tetrateProvider } from "./tetrate.ts";
 import { theGridAiProvider } from "./the-grid-ai.ts";
 import { tinfoilProvider } from "./tinfoil.ts";
 import { togetheraiProvider } from "./togetherai.ts";
+import { tokenifyProvider } from "./tokenify.ts";
 import { tokenlabProvider } from "./tokenlab.ts";
 import { tokenrouterProvider } from "./tokenrouter.ts";
 import { trustedrouterProvider } from "./trustedrouter.ts";
@@ -294,8 +297,10 @@ export const providers: ProviderDefinition[] = [
   saggProvider,
   sakanaProvider,
   sambanovaProvider,
+  saygmProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,
+  sokkanProvider,
   sparrowcodesProvider,
   spekaProvider,
   standardcomputeProvider,
@@ -305,6 +310,7 @@ export const providers: ProviderDefinition[] = [
   theGridAiProvider,
   tinfoilProvider,
   togetheraiProvider,
+  tokenifyProvider,
   tokenlabProvider,
   tokenrouterProvider,
   trustedrouterProvider,
