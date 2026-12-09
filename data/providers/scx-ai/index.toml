@@ -1,0 +1,7 @@
+name = "SCX.ai"
+website = "https://scx.ai"
+apiBaseUrl = "https://api.scx.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SCX_API_KEY"]
