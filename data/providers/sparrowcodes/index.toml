@@ -1,0 +1,7 @@
+name = "SparrowCodes"
+website = "https://sparrowcodes.com"
+apiBaseUrl = "https://api.sparrowcodes.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SPARROWCODES_API_KEY"]

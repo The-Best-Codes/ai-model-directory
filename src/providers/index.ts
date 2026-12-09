@@ -109,6 +109,7 @@ import { runcrateProvider } from "./runcrate.ts";
 import { sakanaProvider } from "./sakana.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
+import { sparrowcodesProvider } from "./sparrowcodes.ts";
 import { spekaProvider } from "./speka.ts";
 import { standardcomputeProvider } from "./standardcompute.ts";
 import { syntheticProvider } from "./synthetic.ts";
@@ -251,6 +252,7 @@ export const providers: ProviderDefinition[] = [
   sakanaProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,
+  sparrowcodesProvider,
   spekaProvider,
   standardcomputeProvider,
   syntheticProvider,
