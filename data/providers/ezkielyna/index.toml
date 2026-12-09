@@ -1,0 +1,7 @@
+name = "Ezkielyna"
+website = "https://api.ezkielyna.store"
+apiBaseUrl = "https://api.ezkielyna.store/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["EZKIELYNA_API_KEY"]
