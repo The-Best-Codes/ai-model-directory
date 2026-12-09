@@ -127,6 +127,7 @@ import { mistralProvider } from "./mistral.ts";
 import { mixlayerProvider } from "./mixlayer.ts";
 import { mnnProvider } from "./mnn.ts";
 import { moarkProvider } from "./moark.ts";
+import { modalProvider } from "./modal.ts";
 import { modelisProvider } from "./modelis.ts";
 import { modelscopeProvider } from "./modelscope.ts";
 import { moneoProvider } from "./moneo.ts";
@@ -364,6 +365,7 @@ export const providers: ProviderDefinition[] = [
   mixlayerProvider,
   mnnProvider,
   moarkProvider,
+  modalProvider,
   modelisProvider,
   modelscopeProvider,
   moneoProvider,
