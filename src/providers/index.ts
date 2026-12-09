@@ -59,6 +59,7 @@ import { impossiblProvider } from "./impossibl.ts";
 import { inceptionProvider } from "./inception.ts";
 import { inceptronProvider } from "./inceptron.ts";
 import { incoProvider } from "./inco.ts";
+import { inferallProvider } from "./inferall.ts";
 import { inferenceProvider } from "./inference.ts";
 import { inferenceapisProvider } from "./inferenceapis.ts";
 import { infersiaProvider } from "./infersia.ts";
@@ -149,6 +150,7 @@ import { trustedrouterProvider } from "./trustedrouter.ts";
 import { typhoonProvider } from "./typhoon.ts";
 import { umansAiProvider } from "./umans-ai.ts";
 import { unorouterProvider } from "./unorouter.ts";
+import { unrestrictedProvider } from "./unrestricted.ts";
 import { vancineProvider } from "./vancine.ts";
 import { veniceProvider } from "./venice.ts";
 import { vercelProvider } from "./vercel.ts";
@@ -157,6 +159,7 @@ import { vivgridProvider } from "./vivgrid.ts";
 import { voidAiProvider } from "./void-ai.ts";
 import { vultrProvider } from "./vultr.ts";
 import { waferAiProvider } from "./wafer-ai.ts";
+import { wallyProvider } from "./wally.ts";
 import { wandbProvider } from "./wandb.ts";
 import { xaiProvider } from "./xai.ts";
 import { xiaomiProvider } from "./xiaomi.ts";
@@ -227,6 +230,7 @@ export const providers: ProviderDefinition[] = [
   inceptionProvider,
   inceptronProvider,
   incoProvider,
+  inferallProvider,
   inferenceProvider,
   inferenceapisProvider,
   infersiaProvider,
@@ -317,6 +321,7 @@ export const providers: ProviderDefinition[] = [
   typhoonProvider,
   umansAiProvider,
   unorouterProvider,
+  unrestrictedProvider,
   vancineProvider,
   veniceProvider,
   vercelProvider,
@@ -325,6 +330,7 @@ export const providers: ProviderDefinition[] = [
   voidAiProvider,
   vultrProvider,
   waferAiProvider,
+  wallyProvider,
   wandbProvider,
   xaiProvider,
   xiaomiProvider,
