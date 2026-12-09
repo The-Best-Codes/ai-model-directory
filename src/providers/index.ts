@@ -20,6 +20,7 @@ import { bazaarlinkProvider } from "./bazaarlink.ts";
 import { bergetProvider } from "./berget.ts";
 import { bigmodelProvider } from "./bigmodel.ts";
 import { bothubProvider } from "./bothub.ts";
+import { bumoProvider } from "./bumo.ts";
 import { cerebrasProvider } from "./cerebras.ts";
 import { chutesProvider } from "./chutes.ts";
 import { clineProvider } from "./cline.ts";
@@ -165,6 +166,7 @@ export const providers: ProviderDefinition[] = [
   bergetProvider,
   bigmodelProvider,
   bothubProvider,
+  bumoProvider,
   cerebrasProvider,
   chutesProvider,
   clineProvider,

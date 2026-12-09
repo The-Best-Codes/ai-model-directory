@@ -1,0 +1,7 @@
+name = "Bumo Router"
+website = "https://bumo.ai"
+apiBaseUrl = "https://router.bumo.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["BUMO_API_KEY"]
