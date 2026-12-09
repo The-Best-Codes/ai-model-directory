@@ -1,0 +1,7 @@
+name = "Infer by Flow7"
+website = "https://infer.flow7.org"
+apiBaseUrl = "https://infer.flow7.org/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["INFER_API_KEY"]
