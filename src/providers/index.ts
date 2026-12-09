@@ -93,6 +93,7 @@ import { infersiaProvider } from "./infersia.ts";
 import { ioNetProvider } from "./io-net.ts";
 import { isoquantProvider } from "./isoquant.ts";
 import { iteracomputeProvider } from "./iteracompute.ts";
+import { jalapenoProvider } from "./jalapeno.ts";
 import { jiekouProvider } from "./jiekou.ts";
 import { joingonkaProvider } from "./joingonka.ts";
 import { jzstokenProvider } from "./jzstoken.ts";
@@ -317,6 +318,7 @@ export const providers: ProviderDefinition[] = [
   ioNetProvider,
   isoquantProvider,
   iteracomputeProvider,
+  jalapenoProvider,
   jiekouProvider,
   joingonkaProvider,
   jzstokenProvider,
