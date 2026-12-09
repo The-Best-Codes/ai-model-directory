@@ -61,9 +61,12 @@ import { inceptronProvider } from "./inceptron.ts";
 import { incoProvider } from "./inco.ts";
 import { inferenceProvider } from "./inference.ts";
 import { inferenceapisProvider } from "./inferenceapis.ts";
+import { infersiaProvider } from "./infersia.ts";
 import { ioNetProvider } from "./io-net.ts";
+import { isoquantProvider } from "./isoquant.ts";
 import { iteracomputeProvider } from "./iteracompute.ts";
 import { jiekouProvider } from "./jiekou.ts";
+import { joingonkaProvider } from "./joingonka.ts";
 import { kelnProvider } from "./keln.ts";
 import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
@@ -214,9 +217,12 @@ export const providers: ProviderDefinition[] = [
   incoProvider,
   inferenceProvider,
   inferenceapisProvider,
+  infersiaProvider,
   ioNetProvider,
+  isoquantProvider,
   iteracomputeProvider,
   jiekouProvider,
+  joingonkaProvider,
   kelnProvider,
   kenariProvider,
   kiloProvider,

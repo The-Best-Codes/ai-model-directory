@@ -1,0 +1,7 @@
+name = "Infersia"
+website = "https://infersia.com"
+apiBaseUrl = "https://api.infersia.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["INFERSIA_API_KEY"]
