@@ -34,9 +34,12 @@ import { bothubProvider } from "./bothub.ts";
 import { boundlessProvider } from "./boundless.ts";
 import { bumoProvider } from "./bumo.ts";
 import { cerebrasProvider } from "./cerebras.ts";
+import { cheapaimodelProvider } from "./cheapaimodel.ts";
+import { cheapestTokenProvider } from "./cheapest-token.ts";
 import { cheapllmProvider } from "./cheapllm.ts";
 import { chutesProvider } from "./chutes.ts";
 import { clineProvider } from "./cline.ts";
+import { cloudcodeProvider } from "./cloudcode.ts";
 import { cloudferroSherlockProvider } from "./cloudferro-sherlock.ts";
 import { cloudflareWorkersAiProvider } from "./cloudflare-workers-ai.ts";
 import { cohereProvider } from "./cohere.ts";
@@ -71,6 +74,7 @@ import { heliconeProvider } from "./helicone.ts";
 import { hostingerRouterProvider } from "./hostinger-router.ts";
 import { hubrisProvider } from "./hubris.ts";
 import { huggingfaceProvider } from "./huggingface.ts";
+import { humainProvider } from "./humain.ts";
 import { hyperProvider } from "./hyper.ts";
 import { impossiblProvider } from "./impossibl.ts";
 import { inceptionProvider } from "./inception.ts";
@@ -199,6 +203,7 @@ import { vivgridProvider } from "./vivgrid.ts";
 import { voidAiProvider } from "./void-ai.ts";
 import { vultrProvider } from "./vultr.ts";
 import { waferAiProvider } from "./wafer-ai.ts";
+import { wallabyProvider } from "./wallaby.ts";
 import { wallyProvider } from "./wally.ts";
 import { wandbProvider } from "./wandb.ts";
 import { xaiProvider } from "./xai.ts";
@@ -247,9 +252,12 @@ export const providers: ProviderDefinition[] = [
   boundlessProvider,
   bumoProvider,
   cerebrasProvider,
+  cheapaimodelProvider,
+  cheapestTokenProvider,
   cheapllmProvider,
   chutesProvider,
   clineProvider,
+  cloudcodeProvider,
   cloudferroSherlockProvider,
   cloudflareWorkersAiProvider,
   cohereProvider,
@@ -284,6 +292,7 @@ export const providers: ProviderDefinition[] = [
   hostingerRouterProvider,
   hubrisProvider,
   huggingfaceProvider,
+  humainProvider,
   hyperProvider,
   impossiblProvider,
   inceptionProvider,
@@ -412,6 +421,7 @@ export const providers: ProviderDefinition[] = [
   voidAiProvider,
   vultrProvider,
   waferAiProvider,
+  wallabyProvider,
   wallyProvider,
   wandbProvider,
   xaiProvider,
