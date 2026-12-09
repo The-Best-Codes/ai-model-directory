@@ -1,0 +1,7 @@
+name = "Inference APIs"
+website = "https://inferenceapis.com"
+apiBaseUrl = "https://api.inferenceapis.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["INFERENCEAPIS_API_KEY"]

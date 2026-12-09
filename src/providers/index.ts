@@ -52,6 +52,7 @@ import { inceptionProvider } from "./inception.ts";
 import { inceptronProvider } from "./inceptron.ts";
 import { incoProvider } from "./inco.ts";
 import { inferenceProvider } from "./inference.ts";
+import { inferenceapisProvider } from "./inferenceapis.ts";
 import { ioNetProvider } from "./io-net.ts";
 import { jiekouProvider } from "./jiekou.ts";
 import { kelnProvider } from "./keln.ts";
@@ -191,6 +192,7 @@ export const providers: ProviderDefinition[] = [
   inceptronProvider,
   incoProvider,
   inferenceProvider,
+  inferenceapisProvider,
   ioNetProvider,
   jiekouProvider,
   kelnProvider,
