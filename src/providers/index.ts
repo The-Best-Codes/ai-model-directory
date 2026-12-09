@@ -6,6 +6,7 @@ import { aboveProvider } from "./above.ts";
 import { adzukiProvider } from "./adzuki.ts";
 import { agentrouterProvider } from "./agentrouter.ts";
 import { agnesProvider } from "./agnes.ts";
+import { aiRouterProvider } from "./ai-router.ts";
 import { aiandProvider } from "./aiand.ts";
 import { aigatewayProvider } from "./aigateway.ts";
 import { aigrowProvider } from "./aigrow.ts";
@@ -238,6 +239,7 @@ export const providers: ProviderDefinition[] = [
   adzukiProvider,
   agentrouterProvider,
   agnesProvider,
+  aiRouterProvider,
   aiandProvider,
   aigatewayProvider,
   aigrowProvider,
