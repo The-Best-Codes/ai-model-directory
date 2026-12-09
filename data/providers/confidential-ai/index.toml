@@ -1,0 +1,7 @@
+name = "Confidential AI"
+website = "https://confidential.ai"
+apiBaseUrl = "https://api.confidential.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CONFIDENTIAL_API_KEY"]
