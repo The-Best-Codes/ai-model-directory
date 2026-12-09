@@ -1,0 +1,7 @@
+name = "FreeModel"
+website = "https://freemodel.dev"
+apiBaseUrl = "https://cc.freemodel.dev/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/anthropic"
+defaultApiKeyEnv = ["FREEMODEL_API_KEY"]
