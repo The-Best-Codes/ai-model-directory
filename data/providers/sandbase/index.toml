@@ -1,0 +1,7 @@
+name = "SandBase"
+website = "https://sandbase.ai"
+apiBaseUrl = "https://api.sandbase.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SANDBASE_API_KEY"]
