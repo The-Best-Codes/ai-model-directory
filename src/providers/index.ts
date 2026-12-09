@@ -38,6 +38,7 @@ import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
 import { fireworksAiProvider } from "./fireworks-ai.ts";
 import { friendliProvider } from "./friendli.ts";
+import { gisooProvider } from "./gisoo.ts";
 import { githubCopilotProvider } from "./github-copilot.ts";
 import { googleProvider } from "./google.ts";
 import { groqProvider } from "./groq.ts";
@@ -172,6 +173,7 @@ export const providers: ProviderDefinition[] = [
   fastrouterProvider,
   fireworksAiProvider,
   friendliProvider,
+  gisooProvider,
   githubCopilotProvider,
   googleProvider,
   groqProvider,

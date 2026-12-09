@@ -1,0 +1,7 @@
+name = "Gisoo"
+website = "https://gisoo.pro"
+apiBaseUrl = "https://gisoo.pro/api/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["GISOO_API_KEY"]
