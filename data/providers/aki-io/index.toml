@@ -1,0 +1,7 @@
+name = "AKI.IO"
+website = "https://aki.io"
+apiBaseUrl = "https://aki.io/openai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["AKI_IO_API_KEY"]
