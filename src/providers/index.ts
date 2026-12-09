@@ -9,6 +9,7 @@ import { aiandProvider } from "./aiand.ts";
 import { aigatewayProvider } from "./aigateway.ts";
 import { aigrowProvider } from "./aigrow.ts";
 import { aihubmixProvider } from "./aihubmix.ts";
+import { aimlapiProvider } from "./aimlapi.ts";
 import { aionProvider } from "./aion.ts";
 import { aipgProvider } from "./aipg.ts";
 import { alibabaCnProvider } from "./alibaba-cn.ts";
@@ -180,6 +181,7 @@ export const providers: ProviderDefinition[] = [
   aigatewayProvider,
   aigrowProvider,
   aihubmixProvider,
+  aimlapiProvider,
   aionProvider,
   aipgProvider,
   alibabaCnProvider,

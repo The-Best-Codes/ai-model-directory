@@ -1,0 +1,7 @@
+name = "AI/ML API"
+website = "https://aimlapi.com"
+apiBaseUrl = "https://api.aimlapi.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["AIMLAPI_API_KEY"]
