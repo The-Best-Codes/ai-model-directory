@@ -1,0 +1,7 @@
+name = "Entrim"
+website = "https://entrim.ai"
+apiBaseUrl = "https://api.entrim.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ENTRIM_API_KEY"]
