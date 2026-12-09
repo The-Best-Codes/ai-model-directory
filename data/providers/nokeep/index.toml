@@ -1,0 +1,7 @@
+name = "nokeep"
+website = "https://nokeep.ai"
+apiBaseUrl = "https://nokeep.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["NOKEEP_API_KEY"]

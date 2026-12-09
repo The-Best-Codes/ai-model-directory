@@ -1,0 +1,7 @@
+name = "Kitani"
+website = "https://kitani.ai"
+apiBaseUrl = "https://api.kitani.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["KITANI_API_KEY"]

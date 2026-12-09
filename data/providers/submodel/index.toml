@@ -1,0 +1,7 @@
+name = "SubModel"
+website = "https://submodel.ai"
+apiBaseUrl = "https://llm.submodel.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SUBMODEL_INSTAGEN_ACCESS_KEY"]

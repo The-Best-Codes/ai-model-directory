@@ -1,0 +1,7 @@
+name = "Klavo AI"
+website = "https://ai.klavo.ru"
+apiBaseUrl = "https://api.klavo.ru/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["KLAVO_API_KEY"]

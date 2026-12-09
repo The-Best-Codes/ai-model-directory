@@ -1,0 +1,7 @@
+name = "Bee by HEOSSI"
+website = "https://bee.heossi.com"
+apiBaseUrl = "https://api.bee.heossi.com/bee"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["BEE_API_KEY"]

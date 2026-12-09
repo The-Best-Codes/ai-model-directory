@@ -1,0 +1,7 @@
+name = "TrustedTokens"
+website = "https://trustedtokens.eu"
+apiBaseUrl = "https://api.trustedtokens.eu/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TRUSTEDTOKENS_API_KEY"]

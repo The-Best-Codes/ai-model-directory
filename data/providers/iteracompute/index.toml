@@ -1,0 +1,7 @@
+name = "IteraCompute"
+website = "https://iteracompute.com"
+apiBaseUrl = "https://api.iteracompute.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ITERACOMPUTE_API_KEY"]

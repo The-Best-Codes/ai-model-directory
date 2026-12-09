@@ -1,0 +1,7 @@
+name = "Melious"
+website = "https://melious.ai"
+apiBaseUrl = "https://api.melious.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["MELIOUS_API_KEY"]

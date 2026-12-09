@@ -1,0 +1,7 @@
+name = "ZeroGPU"
+website = "https://zerogpu.ai"
+apiBaseUrl = "https://api.zerogpu.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ZEROGPU_API_KEY"]

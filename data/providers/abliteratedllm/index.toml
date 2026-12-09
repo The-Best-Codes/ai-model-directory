@@ -1,0 +1,7 @@
+name = "AbliteratedLLM"
+website = "https://abliteratedllm.dev"
+apiBaseUrl = "https://api.abliteratedllm.dev/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ABLITERATEDLLM_API_KEY"]

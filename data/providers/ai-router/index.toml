@@ -1,0 +1,7 @@
+name = "AI-ROUTER"
+website = "https://ai-router.dev"
+apiBaseUrl = "https://api.ai-router.dev/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["AI_ROUTER_API_KEY"]

@@ -1,0 +1,7 @@
+name = "Hostinger Router"
+website = "https://www.hostinger.com/ai-router"
+apiBaseUrl = "https://router.hostinger.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["HOSTINGER_ROUTER_API_KEY"]

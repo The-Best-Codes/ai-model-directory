@@ -1,0 +1,7 @@
+name = "SOKKAN Router"
+website = "https://router.sokkan.ch"
+apiBaseUrl = "https://router.sokkan.ch/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SOKKAN_API_KEY"]

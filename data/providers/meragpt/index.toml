@@ -1,0 +1,7 @@
+name = "meraGPT"
+website = "https://meragpt.com"
+apiBaseUrl = "https://meragpt.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["MERAGPT_API_KEY"]

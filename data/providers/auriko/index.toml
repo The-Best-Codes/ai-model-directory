@@ -1,0 +1,7 @@
+name = "Auriko"
+website = "https://auriko.ai"
+apiBaseUrl = "https://api.auriko.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["AURIKO_API_KEY"]

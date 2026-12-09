@@ -1,0 +1,7 @@
+name = "GMI Cloud"
+website = "https://www.gmicloud.ai"
+apiBaseUrl = "https://api.gmi-serving.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["GMICLOUD_API_KEY"]

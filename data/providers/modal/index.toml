@@ -1,0 +1,7 @@
+name = "Modal"
+website = "https://modal.com"
+apiBaseUrl = "https://inference.us-west.modal.direct/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["MODAL_PROXY_TOKEN"]

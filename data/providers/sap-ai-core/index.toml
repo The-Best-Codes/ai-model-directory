@@ -1,0 +1,6 @@
+name = "SAP AI Core"
+website = "https://help.sap.com/docs/sap-ai-core"
+
+[aiSdk]
+npmPackage = "@jerome-benoit/sap-ai-provider-v2"
+defaultApiKeyEnv = ["AICORE_SERVICE_KEY"]

@@ -1,0 +1,7 @@
+name = "Architect Inference"
+website = "https://liquidinference.ai"
+apiBaseUrl = "https://router.inference.ai.exchange/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["LIQUID_API_KEY"]

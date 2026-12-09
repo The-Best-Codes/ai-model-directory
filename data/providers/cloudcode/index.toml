@@ -1,0 +1,7 @@
+name = "CloudCode.ONE"
+website = "https://cloudcode.one"
+apiBaseUrl = "https://api.cloudcode.one/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CLOUDCODE_API_KEY"]

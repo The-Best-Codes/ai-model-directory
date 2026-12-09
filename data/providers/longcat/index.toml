@@ -1,0 +1,7 @@
+name = "LongCat"
+website = "https://longcat.chat"
+apiBaseUrl = "https://api.longcat.chat/openai"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["LONGCAT_API_KEY"]

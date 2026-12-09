@@ -1,0 +1,7 @@
+name = "ToAPIs"
+website = "https://toapis.com"
+apiBaseUrl = "https://toapis.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TOAPIS_API_KEY"]

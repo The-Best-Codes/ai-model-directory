@@ -1,0 +1,7 @@
+name = "SayGM"
+website = "https://saygm.com"
+apiBaseUrl = "https://api.saygm.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SAYGM_API_KEY"]

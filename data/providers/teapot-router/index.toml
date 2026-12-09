@@ -1,0 +1,7 @@
+name = "Teapot Router"
+website = "https://teapotrouter.com"
+apiBaseUrl = "https://api.teapotrouter.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TEAPOT_ROUTER_API_KEY"]

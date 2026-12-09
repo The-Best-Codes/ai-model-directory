@@ -1,0 +1,7 @@
+name = "Logits"
+website = "https://logits.com"
+apiBaseUrl = "https://api.logits.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["LOGITS_API_KEY"]

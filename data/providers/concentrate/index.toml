@@ -1,0 +1,7 @@
+name = "Concentrate"
+website = "https://concentrate.ai"
+apiBaseUrl = "https://api.concentrate.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai"
+defaultApiKeyEnv = ["CONCENTRATE_API_KEY"]

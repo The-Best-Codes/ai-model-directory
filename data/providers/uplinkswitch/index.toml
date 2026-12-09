@@ -1,0 +1,7 @@
+name = "UplinkSwitch"
+website = "https://uplinkswitch.ai"
+apiBaseUrl = "https://api.uplinkswitch.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["UPLINKSWITCH_API_KEY"]

@@ -1,0 +1,7 @@
+name = "Jalapeno Cloud"
+website = "https://www.jalapeno-cloud.ai"
+apiBaseUrl = "https://api.jalapeno-cloud.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["JALAPENO_API_KEY"]

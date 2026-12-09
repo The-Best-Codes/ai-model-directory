@@ -1,0 +1,7 @@
+name = "DigitalOcean"
+website = "https://www.digitalocean.com"
+apiBaseUrl = "https://inference.do-ai.run/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["DIGITALOCEAN_ACCESS_TOKEN"]

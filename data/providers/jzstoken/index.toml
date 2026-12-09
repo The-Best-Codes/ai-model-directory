@@ -1,0 +1,7 @@
+name = "JZSTOKEN"
+website = "https://jzstoken.com"
+apiBaseUrl = "https://jzstoken.com/api/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["JZSTOKEN_API_KEY"]

@@ -1,0 +1,7 @@
+name = "CommandCode"
+website = "https://commandcode.ai"
+apiBaseUrl = "https://api.commandcode.ai/provider/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CMD_API_KEY"]

@@ -1,0 +1,7 @@
+name = "cheapaimodel"
+website = "https://cheapaimodel.ai"
+apiBaseUrl = "https://api.cheapaimodel.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CHEAPAIMODEL_API_KEY"]

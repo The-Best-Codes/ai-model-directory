@@ -1,0 +1,7 @@
+name = "TokenLab"
+website = "https://tokenlab.sh"
+apiBaseUrl = "https://api.tokenlab.sh/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TOKENLAB_API_KEY"]

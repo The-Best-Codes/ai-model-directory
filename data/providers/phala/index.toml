@@ -1,0 +1,7 @@
+name = "Phala"
+website = "https://phala.com"
+apiBaseUrl = "https://inference.phala.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["PHALA_AI_API_KEY"]

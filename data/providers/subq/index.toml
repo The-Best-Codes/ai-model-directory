@@ -1,0 +1,7 @@
+name = "SubQ"
+website = "https://subq.ai"
+apiBaseUrl = "https://api.subq.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SUBQ_API_KEY"]

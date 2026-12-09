@@ -1,0 +1,7 @@
+name = "Echo"
+website = "https://tracerml.ai"
+apiBaseUrl = "https://echo.tracerml.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ECHO_API_KEY"]

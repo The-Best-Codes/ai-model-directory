@@ -1,0 +1,7 @@
+name = "CheapestToken"
+website = "https://cheapest-token.com"
+apiBaseUrl = "https://api.cheapest-token.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CHEAPEST_TOKEN_API_KEY"]

@@ -1,0 +1,7 @@
+name = "Wallaby"
+website = "https://wallabytoken.com"
+apiBaseUrl = "https://api.wallabytoken.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["WALLABY_API_KEY"]

@@ -1,0 +1,7 @@
+name = "Phase Router"
+website = "https://router.phase.xyz"
+apiBaseUrl = "https://router.phase.xyz/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["PHASE_API_KEY"]

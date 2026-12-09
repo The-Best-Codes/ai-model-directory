@@ -1,0 +1,7 @@
+name = "Isoquant"
+website = "https://isoquant.ai"
+apiBaseUrl = "https://api.isoquant.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ISOQUANT_API_KEY"]

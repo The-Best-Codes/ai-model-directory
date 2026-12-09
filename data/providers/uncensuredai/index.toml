@@ -1,0 +1,7 @@
+name = "UncensuredAI"
+website = "https://uncensuredai.com"
+apiBaseUrl = "https://uncensuredai.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["UNCENSURED_API_KEY"]

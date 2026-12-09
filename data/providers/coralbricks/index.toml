@@ -1,0 +1,7 @@
+name = "CoralBricks"
+website = "https://www.coralbricks.ai"
+apiBaseUrl = "https://inference.coralbricks.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CORAL_API_KEY"]

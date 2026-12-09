@@ -1,0 +1,7 @@
+name = "Boundless"
+website = "https://boundless.network"
+apiBaseUrl = "https://api.inference.boundless.network/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["BOUNDLESS_API_KEY"]

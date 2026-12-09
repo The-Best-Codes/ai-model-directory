@@ -1,0 +1,7 @@
+name = "Hubris"
+website = "https://hubris.pro"
+apiBaseUrl = "https://api.hubris.pw/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["HUBRIS_API_KEY"]

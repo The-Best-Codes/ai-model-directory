@@ -1,0 +1,7 @@
+name = "AI Power Grid"
+website = "https://aipowergrid.io"
+apiBaseUrl = "https://api.aipowergrid.io/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["AIPG_API_KEY"]

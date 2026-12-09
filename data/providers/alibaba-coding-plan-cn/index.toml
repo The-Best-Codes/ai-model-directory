@@ -1,0 +1,7 @@
+name = "Alibaba Coding Plan (China)"
+website = "https://help.aliyun.com/zh/model-studio/coding-plan"
+apiBaseUrl = "https://coding.dashscope.aliyuncs.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ALIBABA_CODING_PLAN_API_KEY"]
