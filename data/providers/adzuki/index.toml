@@ -1,0 +1,7 @@
+name = "Adzuki AI"
+website = "https://adzukiai.com"
+apiBaseUrl = "https://adzukiai.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ADZUKI_API_KEY"]
