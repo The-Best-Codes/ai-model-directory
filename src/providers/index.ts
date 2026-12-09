@@ -111,6 +111,7 @@ import { tetrateProvider } from "./tetrate.ts";
 import { theGridAiProvider } from "./the-grid-ai.ts";
 import { tinfoilProvider } from "./tinfoil.ts";
 import { togetheraiProvider } from "./togetherai.ts";
+import { tokenlabProvider } from "./tokenlab.ts";
 import { tokenrouterProvider } from "./tokenrouter.ts";
 import { trustedrouterProvider } from "./trustedrouter.ts";
 import { typhoonProvider } from "./typhoon.ts";
@@ -246,6 +247,7 @@ export const providers: ProviderDefinition[] = [
   theGridAiProvider,
   tinfoilProvider,
   togetheraiProvider,
+  tokenlabProvider,
   tokenrouterProvider,
   trustedrouterProvider,
   typhoonProvider,
