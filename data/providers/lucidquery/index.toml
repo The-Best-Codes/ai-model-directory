@@ -1,0 +1,7 @@
+name = "LucidQuery"
+website = "https://lucidquery.com"
+apiBaseUrl = "https://api.lucidquery.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["LUCIDQUERY_API_KEY"]
