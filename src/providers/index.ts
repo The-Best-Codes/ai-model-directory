@@ -13,6 +13,8 @@ import { aimlapiProvider } from "./aimlapi.ts";
 import { aionProvider } from "./aion.ts";
 import { aipgProvider } from "./aipg.ts";
 import { alibabaCnProvider } from "./alibaba-cn.ts";
+import { alibabaCodingPlanProvider } from "./alibaba-coding-plan.ts";
+import { alibabaCodingPlanCnProvider } from "./alibaba-coding-plan-cn.ts";
 import { ambientProvider } from "./ambient.ts";
 import { antLingProvider } from "./ant-ling.ts";
 import { anthropicProvider } from "./anthropic.ts";
@@ -21,17 +23,20 @@ import { apiAirforceProvider } from "./api-airforce.ts";
 import { avianProvider } from "./avian.ts";
 import { basetenProvider } from "./baseten.ts";
 import { bazaarlinkProvider } from "./bazaarlink.ts";
+import { beeProvider } from "./bee.ts";
 import { bergetProvider } from "./berget.ts";
 import { bigmodelProvider } from "./bigmodel.ts";
 import { bothubProvider } from "./bothub.ts";
 import { bumoProvider } from "./bumo.ts";
 import { cerebrasProvider } from "./cerebras.ts";
+import { cheapllmProvider } from "./cheapllm.ts";
 import { chutesProvider } from "./chutes.ts";
 import { clineProvider } from "./cline.ts";
 import { cloudflareWorkersAiProvider } from "./cloudflare-workers-ai.ts";
 import { cohereProvider } from "./cohere.ts";
 import { commandcodeProvider } from "./commandcode.ts";
 import { concentrateProvider } from "./concentrate.ts";
+import { confidentialAiProvider } from "./confidential-ai.ts";
 import { coralbricksProvider } from "./coralbricks.ts";
 import { cortecsProvider } from "./cortecs.ts";
 import { crossmodelProvider } from "./crossmodel.ts";
@@ -39,6 +44,7 @@ import { daoxeProvider } from "./daoxe.ts";
 import { deepinfraProvider } from "./deepinfra.ts";
 import { deepseekProvider } from "./deepseek.ts";
 import { dothooshProvider } from "./dothoosh.ts";
+import { echoProvider } from "./echo.ts";
 import { edenaiProvider } from "./edenai.ts";
 import { electronhubProvider } from "./electronhub.ts";
 import { empiriolabsProvider } from "./empiriolabs.ts";
@@ -47,6 +53,7 @@ import { entrimProvider } from "./entrim.ts";
 import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
 import { fireworksAiProvider } from "./fireworks-ai.ts";
+import { freemodelProvider } from "./freemodel.ts";
 import { friendliProvider } from "./friendli.ts";
 import { gisooProvider } from "./gisoo.ts";
 import { githubCopilotProvider } from "./github-copilot.ts";
@@ -87,6 +94,7 @@ import { lowrouterProvider } from "./lowrouter.ts";
 import { lucidqueryProvider } from "./lucidquery.ts";
 import { mallardProvider } from "./mallard.ts";
 import { meganovaProvider } from "./meganova.ts";
+import { meliousProvider } from "./melious.ts";
 import { meragptProvider } from "./meragpt.ts";
 import { metaProvider } from "./meta.ts";
 import { mistralProvider } from "./mistral.ts";
@@ -97,6 +105,8 @@ import { modelisProvider } from "./modelis.ts";
 import { modelscopeProvider } from "./modelscope.ts";
 import { moneoProvider } from "./moneo.ts";
 import { morseProvider } from "./morse.ts";
+import { munitoProvider } from "./munito.ts";
+import { munitoEuProvider } from "./munito-eu.ts";
 import { nagaProvider } from "./naga.ts";
 import { nanoGptProvider } from "./nano-gpt.ts";
 import { nararouterProvider } from "./nararouter.ts";
@@ -129,6 +139,7 @@ import { qihangAiProvider } from "./qihang-ai.ts";
 import { qiniuProvider } from "./qiniu.ts";
 import { quiverProvider } from "./quiver.ts";
 import { raylineProvider } from "./rayline.ts";
+import { regoloAiProvider } from "./regolo-ai.ts";
 import { requestyProvider } from "./requesty.ts";
 import { routingRunProvider } from "./routing-run.ts";
 import { runcrateProvider } from "./runcrate.ts";
@@ -144,6 +155,7 @@ import { sokkanProvider } from "./sokkan.ts";
 import { sparrowcodesProvider } from "./sparrowcodes.ts";
 import { spekaProvider } from "./speka.ts";
 import { standardcomputeProvider } from "./standardcompute.ts";
+import { subqProvider } from "./subq.ts";
 import { syntheticProvider } from "./synthetic.ts";
 import { tapixProvider } from "./tapix.ts";
 import { tetrateProvider } from "./tetrate.ts";
@@ -194,6 +206,8 @@ export const providers: ProviderDefinition[] = [
   aionProvider,
   aipgProvider,
   alibabaCnProvider,
+  alibabaCodingPlanProvider,
+  alibabaCodingPlanCnProvider,
   ambientProvider,
   antLingProvider,
   anthropicProvider,
@@ -202,17 +216,20 @@ export const providers: ProviderDefinition[] = [
   avianProvider,
   basetenProvider,
   bazaarlinkProvider,
+  beeProvider,
   bergetProvider,
   bigmodelProvider,
   bothubProvider,
   bumoProvider,
   cerebrasProvider,
+  cheapllmProvider,
   chutesProvider,
   clineProvider,
   cloudflareWorkersAiProvider,
   cohereProvider,
   commandcodeProvider,
   concentrateProvider,
+  confidentialAiProvider,
   coralbricksProvider,
   cortecsProvider,
   crossmodelProvider,
@@ -220,6 +237,7 @@ export const providers: ProviderDefinition[] = [
   deepinfraProvider,
   deepseekProvider,
   dothooshProvider,
+  echoProvider,
   edenaiProvider,
   electronhubProvider,
   empiriolabsProvider,
@@ -228,6 +246,7 @@ export const providers: ProviderDefinition[] = [
   fastinoProvider,
   fastrouterProvider,
   fireworksAiProvider,
+  freemodelProvider,
   friendliProvider,
   gisooProvider,
   githubCopilotProvider,
@@ -268,6 +287,7 @@ export const providers: ProviderDefinition[] = [
   lucidqueryProvider,
   mallardProvider,
   meganovaProvider,
+  meliousProvider,
   meragptProvider,
   metaProvider,
   mistralProvider,
@@ -278,6 +298,8 @@ export const providers: ProviderDefinition[] = [
   modelscopeProvider,
   moneoProvider,
   morseProvider,
+  munitoProvider,
+  munitoEuProvider,
   nagaProvider,
   nanoGptProvider,
   nararouterProvider,
@@ -310,6 +332,7 @@ export const providers: ProviderDefinition[] = [
   qiniuProvider,
   quiverProvider,
   raylineProvider,
+  regoloAiProvider,
   requestyProvider,
   routingRunProvider,
   runcrateProvider,
@@ -325,6 +348,7 @@ export const providers: ProviderDefinition[] = [
   sparrowcodesProvider,
   spekaProvider,
   standardcomputeProvider,
+  subqProvider,
   syntheticProvider,
   tapixProvider,
   tetrateProvider,
