@@ -160,6 +160,7 @@ import { sokkanProvider } from "./sokkan.ts";
 import { sparrowcodesProvider } from "./sparrowcodes.ts";
 import { spekaProvider } from "./speka.ts";
 import { standardcomputeProvider } from "./standardcompute.ts";
+import { steadyrouterProvider } from "./steadyrouter.ts";
 import { subqProvider } from "./subq.ts";
 import { syntheticProvider } from "./synthetic.ts";
 import { tapixProvider } from "./tapix.ts";
@@ -363,6 +364,7 @@ export const providers: ProviderDefinition[] = [
   sparrowcodesProvider,
   spekaProvider,
   standardcomputeProvider,
+  steadyrouterProvider,
   subqProvider,
   syntheticProvider,
   tapixProvider,

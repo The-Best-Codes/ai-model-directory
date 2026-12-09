@@ -1,0 +1,7 @@
+name = "SteadyRouter"
+website = "https://www.steadyrouter.com"
+apiBaseUrl = "https://api.steadyrouter.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["STEADYROUTER_API_KEY"]
