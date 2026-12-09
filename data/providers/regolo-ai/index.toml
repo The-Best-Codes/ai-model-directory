@@ -1,0 +1,7 @@
+name = "Regolo AI"
+website = "https://regolo.ai"
+apiBaseUrl = "https://api.regolo.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["REGOLO_API_KEY"]
