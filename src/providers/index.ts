@@ -3,6 +3,7 @@ import { ai302Provider } from "./302ai.ts";
 import { abacusProvider } from "./abacus.ts";
 import { abliteratedllmProvider } from "./abliteratedllm.ts";
 import { aboveProvider } from "./above.ts";
+import { adzukiProvider } from "./adzuki.ts";
 import { agentrouterProvider } from "./agentrouter.ts";
 import { agnesProvider } from "./agnes.ts";
 import { aiandProvider } from "./aiand.ts";
@@ -10,6 +11,7 @@ import { aigatewayProvider } from "./aigateway.ts";
 import { aigrowProvider } from "./aigrow.ts";
 import { aihubmixProvider } from "./aihubmix.ts";
 import { aimlapiProvider } from "./aimlapi.ts";
+import { ainetcafeProvider } from "./ainetcafe.ts";
 import { aionProvider } from "./aion.ts";
 import { aipgProvider } from "./aipg.ts";
 import { alibabaCnProvider } from "./alibaba-cn.ts";
@@ -50,6 +52,7 @@ import { electronhubProvider } from "./electronhub.ts";
 import { empiriolabsProvider } from "./empiriolabs.ts";
 import { engyProvider } from "./engy.ts";
 import { entrimProvider } from "./entrim.ts";
+import { ezkielynaProvider } from "./ezkielyna.ts";
 import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
 import { fireworksAiProvider } from "./fireworks-ai.ts";
@@ -71,6 +74,7 @@ import { incoProvider } from "./inco.ts";
 import { inferallProvider } from "./inferall.ts";
 import { inferenceProvider } from "./inference.ts";
 import { inferenceapisProvider } from "./inferenceapis.ts";
+import { inferrisProvider } from "./inferris.ts";
 import { infersiaProvider } from "./infersia.ts";
 import { ioNetProvider } from "./io-net.ts";
 import { isoquantProvider } from "./isoquant.ts";
@@ -142,6 +146,7 @@ import { raylineProvider } from "./rayline.ts";
 import { regoloAiProvider } from "./regolo-ai.ts";
 import { requestyProvider } from "./requesty.ts";
 import { routingRunProvider } from "./routing-run.ts";
+import { ruapiProvider } from "./ruapi.ts";
 import { runcrateProvider } from "./runcrate.ts";
 import { saggProvider } from "./sagg.ts";
 import { sakanaProvider } from "./sakana.ts";
@@ -158,10 +163,13 @@ import { standardcomputeProvider } from "./standardcompute.ts";
 import { subqProvider } from "./subq.ts";
 import { syntheticProvider } from "./synthetic.ts";
 import { tapixProvider } from "./tapix.ts";
+import { teapotRouterProvider } from "./teapot-router.ts";
 import { tetrateProvider } from "./tetrate.ts";
 import { theGridAiProvider } from "./the-grid-ai.ts";
 import { tinfoilProvider } from "./tinfoil.ts";
+import { toapisProvider } from "./toapis.ts";
 import { togetheraiProvider } from "./togetherai.ts";
+import { tokengoProvider } from "./tokengo.ts";
 import { tokenifyProvider } from "./tokenify.ts";
 import { tokenlabProvider } from "./tokenlab.ts";
 import { tokenrouterProvider } from "./tokenrouter.ts";
@@ -169,6 +177,7 @@ import { tokenwattProvider } from "./tokenwatt.ts";
 import { trustedrouterProvider } from "./trustedrouter.ts";
 import { typhoonProvider } from "./typhoon.ts";
 import { umansAiProvider } from "./umans-ai.ts";
+import { uncensuredaiProvider } from "./uncensuredai.ts";
 import { unorouterProvider } from "./unorouter.ts";
 import { unrestrictedProvider } from "./unrestricted.ts";
 import { uplinkswitchProvider } from "./uplinkswitch.ts";
@@ -185,6 +194,7 @@ import { wandbProvider } from "./wandb.ts";
 import { xaiProvider } from "./xai.ts";
 import { xiaomiProvider } from "./xiaomi.ts";
 import { xpersonaProvider } from "./xpersona.ts";
+import { xxapiProvider } from "./xxapi.ts";
 import { zaiProvider } from "./zai.ts";
 import { zenifraProvider } from "./zenifra.ts";
 import { zenmuxProvider } from "./zenmux.ts";
@@ -196,6 +206,7 @@ export const providers: ProviderDefinition[] = [
   abacusProvider,
   abliteratedllmProvider,
   aboveProvider,
+  adzukiProvider,
   agentrouterProvider,
   agnesProvider,
   aiandProvider,
@@ -203,6 +214,7 @@ export const providers: ProviderDefinition[] = [
   aigrowProvider,
   aihubmixProvider,
   aimlapiProvider,
+  ainetcafeProvider,
   aionProvider,
   aipgProvider,
   alibabaCnProvider,
@@ -243,6 +255,7 @@ export const providers: ProviderDefinition[] = [
   empiriolabsProvider,
   engyProvider,
   entrimProvider,
+  ezkielynaProvider,
   fastinoProvider,
   fastrouterProvider,
   fireworksAiProvider,
@@ -264,6 +277,7 @@ export const providers: ProviderDefinition[] = [
   inferallProvider,
   inferenceProvider,
   inferenceapisProvider,
+  inferrisProvider,
   infersiaProvider,
   ioNetProvider,
   isoquantProvider,
@@ -335,6 +349,7 @@ export const providers: ProviderDefinition[] = [
   regoloAiProvider,
   requestyProvider,
   routingRunProvider,
+  ruapiProvider,
   runcrateProvider,
   saggProvider,
   sakanaProvider,
@@ -351,10 +366,13 @@ export const providers: ProviderDefinition[] = [
   subqProvider,
   syntheticProvider,
   tapixProvider,
+  teapotRouterProvider,
   tetrateProvider,
   theGridAiProvider,
   tinfoilProvider,
+  toapisProvider,
   togetheraiProvider,
+  tokengoProvider,
   tokenifyProvider,
   tokenlabProvider,
   tokenrouterProvider,
@@ -362,6 +380,7 @@ export const providers: ProviderDefinition[] = [
   trustedrouterProvider,
   typhoonProvider,
   umansAiProvider,
+  uncensuredaiProvider,
   unorouterProvider,
   unrestrictedProvider,
   uplinkswitchProvider,
@@ -378,6 +397,7 @@ export const providers: ProviderDefinition[] = [
   xaiProvider,
   xiaomiProvider,
   xpersonaProvider,
+  xxapiProvider,
   zaiProvider,
   zenifraProvider,
   zenmuxProvider,
