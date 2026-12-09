@@ -43,6 +43,7 @@ import { githubCopilotProvider } from "./github-copilot.ts";
 import { googleProvider } from "./google.ts";
 import { groqProvider } from "./groq.ts";
 import { heliconeProvider } from "./helicone.ts";
+import { hubrisProvider } from "./hubris.ts";
 import { huggingfaceProvider } from "./huggingface.ts";
 import { hyperProvider } from "./hyper.ts";
 import { impossiblProvider } from "./impossibl.ts";
@@ -180,6 +181,7 @@ export const providers: ProviderDefinition[] = [
   googleProvider,
   groqProvider,
   heliconeProvider,
+  hubrisProvider,
   huggingfaceProvider,
   hyperProvider,
   impossiblProvider,
