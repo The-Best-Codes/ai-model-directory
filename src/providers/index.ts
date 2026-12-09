@@ -30,15 +30,18 @@ import { clineProvider } from "./cline.ts";
 import { cloudflareWorkersAiProvider } from "./cloudflare-workers-ai.ts";
 import { cohereProvider } from "./cohere.ts";
 import { concentrateProvider } from "./concentrate.ts";
+import { coralbricksProvider } from "./coralbricks.ts";
 import { cortecsProvider } from "./cortecs.ts";
 import { crossmodelProvider } from "./crossmodel.ts";
 import { daoxeProvider } from "./daoxe.ts";
 import { deepinfraProvider } from "./deepinfra.ts";
 import { deepseekProvider } from "./deepseek.ts";
+import { dothooshProvider } from "./dothoosh.ts";
 import { edenaiProvider } from "./edenai.ts";
 import { electronhubProvider } from "./electronhub.ts";
 import { empiriolabsProvider } from "./empiriolabs.ts";
 import { engyProvider } from "./engy.ts";
+import { entrimProvider } from "./entrim.ts";
 import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
 import { fireworksAiProvider } from "./fireworks-ai.ts";
@@ -180,15 +183,18 @@ export const providers: ProviderDefinition[] = [
   cloudflareWorkersAiProvider,
   cohereProvider,
   concentrateProvider,
+  coralbricksProvider,
   cortecsProvider,
   crossmodelProvider,
   daoxeProvider,
   deepinfraProvider,
   deepseekProvider,
+  dothooshProvider,
   edenaiProvider,
   electronhubProvider,
   empiriolabsProvider,
   engyProvider,
+  entrimProvider,
   fastinoProvider,
   fastrouterProvider,
   fireworksAiProvider,
