@@ -1,0 +1,7 @@
+name = "cheapllm.shop"
+website = "https://cheapllm.shop"
+apiBaseUrl = "https://cheapllm.shop/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CHEAPLLM_API_KEY"]
