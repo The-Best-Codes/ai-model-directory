@@ -1,0 +1,7 @@
+name = "Moneo"
+website = "https://moneo.one"
+apiBaseUrl = "https://api.moneo.one/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["MONEO_API_KEY"]

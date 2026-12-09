@@ -90,6 +90,7 @@ import { mnnProvider } from "./mnn.ts";
 import { moarkProvider } from "./moark.ts";
 import { modelisProvider } from "./modelis.ts";
 import { modelscopeProvider } from "./modelscope.ts";
+import { moneoProvider } from "./moneo.ts";
 import { morseProvider } from "./morse.ts";
 import { nagaProvider } from "./naga.ts";
 import { nanoGptProvider } from "./nano-gpt.ts";
@@ -98,6 +99,8 @@ import { nearaiProvider } from "./nearai.ts";
 import { nebiusProvider } from "./nebius.ts";
 import { neonProvider } from "./neon.ts";
 import { neuralwattProvider } from "./neuralwatt.ts";
+import { nodecodeProvider } from "./nodecode.ts";
+import { nokeepProvider } from "./nokeep.ts";
 import { nousPortalProvider } from "./nous-portal.ts";
 import { novitaProvider } from "./novita.ts";
 import { nvidiaProvider } from "./nvidia.ts";
@@ -249,6 +252,7 @@ export const providers: ProviderDefinition[] = [
   moarkProvider,
   modelisProvider,
   modelscopeProvider,
+  moneoProvider,
   morseProvider,
   nagaProvider,
   nanoGptProvider,
@@ -257,6 +261,8 @@ export const providers: ProviderDefinition[] = [
   nebiusProvider,
   neonProvider,
   neuralwattProvider,
+  nodecodeProvider,
+  nokeepProvider,
   nousPortalProvider,
   novitaProvider,
   nvidiaProvider,
