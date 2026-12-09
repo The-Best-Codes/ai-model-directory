@@ -1,0 +1,7 @@
+name = "Nodecode"
+website = "https://nodecode.ai"
+apiBaseUrl = "https://api.nodecode.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["NODECODE_API_KEY"]
