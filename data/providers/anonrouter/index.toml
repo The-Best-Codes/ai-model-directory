@@ -1,0 +1,7 @@
+name = "AnonRouter"
+website = "https://anonrouter.ai"
+apiBaseUrl = "https://api.anonrouter.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ANONROUTER_API_KEY"]

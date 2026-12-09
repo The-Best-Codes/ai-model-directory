@@ -19,11 +19,13 @@ import { alibabaCnProvider } from "./alibaba-cn.ts";
 import { alibabaCodingPlanProvider } from "./alibaba-coding-plan.ts";
 import { alibabaCodingPlanCnProvider } from "./alibaba-coding-plan-cn.ts";
 import { ambientProvider } from "./ambient.ts";
+import { anonrouterProvider } from "./anonrouter.ts";
 import { antLingProvider } from "./ant-ling.ts";
 import { anthropicProvider } from "./anthropic.ts";
 import { anyapiProvider } from "./anyapi.ts";
 import { apiAirforceProvider } from "./api-airforce.ts";
 import { apikoProvider } from "./apiko.ts";
+import { aurikoProvider } from "./auriko.ts";
 import { avianProvider } from "./avian.ts";
 import { basetenProvider } from "./baseten.ts";
 import { bazaarlinkProvider } from "./bazaarlink.ts";
@@ -52,6 +54,7 @@ import { crossmodelProvider } from "./crossmodel.ts";
 import { daoxeProvider } from "./daoxe.ts";
 import { deepinfraProvider } from "./deepinfra.ts";
 import { deepseekProvider } from "./deepseek.ts";
+import { digitaloceanProvider } from "./digitalocean.ts";
 import { dothooshProvider } from "./dothoosh.ts";
 import { doublewordProvider } from "./doubleword.ts";
 import { echoProvider } from "./echo.ts";
@@ -68,6 +71,7 @@ import { freemodelProvider } from "./freemodel.ts";
 import { friendliProvider } from "./friendli.ts";
 import { gisooProvider } from "./gisoo.ts";
 import { githubCopilotProvider } from "./github-copilot.ts";
+import { gmicloudProvider } from "./gmicloud.ts";
 import { googleProvider } from "./google.ts";
 import { groqProvider } from "./groq.ts";
 import { heliconeProvider } from "./helicone.ts";
@@ -80,6 +84,7 @@ import { impossiblProvider } from "./impossibl.ts";
 import { inceptionProvider } from "./inception.ts";
 import { inceptronProvider } from "./inceptron.ts";
 import { incoProvider } from "./inco.ts";
+import { inferProvider } from "./infer.ts";
 import { inferallProvider } from "./inferall.ts";
 import { inferenceProvider } from "./inference.ts";
 import { inferenceapisProvider } from "./inferenceapis.ts";
@@ -176,6 +181,7 @@ import { subqProvider } from "./subq.ts";
 import { syntheticProvider } from "./synthetic.ts";
 import { synthoraiProvider } from "./synthorai.ts";
 import { tapixProvider } from "./tapix.ts";
+import { teamorouterProvider } from "./teamorouter.ts";
 import { teapotRouterProvider } from "./teapot-router.ts";
 import { tetrateProvider } from "./tetrate.ts";
 import { theGridAiProvider } from "./the-grid-ai.ts";
@@ -237,11 +243,13 @@ export const providers: ProviderDefinition[] = [
   alibabaCodingPlanProvider,
   alibabaCodingPlanCnProvider,
   ambientProvider,
+  anonrouterProvider,
   antLingProvider,
   anthropicProvider,
   anyapiProvider,
   apiAirforceProvider,
   apikoProvider,
+  aurikoProvider,
   avianProvider,
   basetenProvider,
   bazaarlinkProvider,
@@ -270,6 +278,7 @@ export const providers: ProviderDefinition[] = [
   daoxeProvider,
   deepinfraProvider,
   deepseekProvider,
+  digitaloceanProvider,
   dothooshProvider,
   doublewordProvider,
   echoProvider,
@@ -286,6 +295,7 @@ export const providers: ProviderDefinition[] = [
   friendliProvider,
   gisooProvider,
   githubCopilotProvider,
+  gmicloudProvider,
   googleProvider,
   groqProvider,
   heliconeProvider,
@@ -298,6 +308,7 @@ export const providers: ProviderDefinition[] = [
   inceptionProvider,
   inceptronProvider,
   incoProvider,
+  inferProvider,
   inferallProvider,
   inferenceProvider,
   inferenceapisProvider,
@@ -394,6 +405,7 @@ export const providers: ProviderDefinition[] = [
   syntheticProvider,
   synthoraiProvider,
   tapixProvider,
+  teamorouterProvider,
   teapotRouterProvider,
   tetrateProvider,
   theGridAiProvider,
