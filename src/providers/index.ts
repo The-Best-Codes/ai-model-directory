@@ -115,6 +115,7 @@ import { literouterProvider } from "./literouter.ts";
 import { llmgatewayProvider } from "./llmgateway.ts";
 import { llmtrProvider } from "./llmtr.ts";
 import { logitsProvider } from "./logits.ts";
+import { longcatProvider } from "./longcat.ts";
 import { lowrouterProvider } from "./lowrouter.ts";
 import { lucidqueryProvider } from "./lucidquery.ts";
 import { mallardProvider } from "./mallard.ts";
@@ -351,6 +352,7 @@ export const providers: ProviderDefinition[] = [
   llmgatewayProvider,
   llmtrProvider,
   logitsProvider,
+  longcatProvider,
   lowrouterProvider,
   lucidqueryProvider,
   mallardProvider,
