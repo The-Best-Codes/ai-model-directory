@@ -1,0 +1,7 @@
+name = "Kimchi Inference"
+website = "https://kimchi.dev"
+apiBaseUrl = "https://llm.kimchi.dev/openai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["KIMCHI_API_KEY"]
