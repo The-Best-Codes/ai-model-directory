@@ -1,0 +1,7 @@
+name = "InferAll"
+website = "https://inferall.ai"
+apiBaseUrl = "https://api.inferall.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["INFERALL_API_KEY"]
