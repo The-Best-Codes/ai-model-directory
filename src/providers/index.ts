@@ -60,6 +60,7 @@ import { kelnProvider } from "./keln.ts";
 import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
 import { kiosapiProvider } from "./kiosapi.ts";
+import { kitaniProvider } from "./kitani.ts";
 import { kosmikProvider } from "./kosmik.ts";
 import { kunavoProvider } from "./kunavo.ts";
 import { liquidProvider } from "./liquid.ts";
@@ -203,6 +204,7 @@ export const providers: ProviderDefinition[] = [
   kenariProvider,
   kiloProvider,
   kiosapiProvider,
+  kitaniProvider,
   kosmikProvider,
   kunavoProvider,
   liquidProvider,
