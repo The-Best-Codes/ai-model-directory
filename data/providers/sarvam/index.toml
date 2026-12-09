@@ -1,0 +1,7 @@
+name = "Sarvam AI"
+website = "https://www.sarvam.ai"
+apiBaseUrl = "https://api.sarvam.ai/v2"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SARVAM_API_KEY"]
