@@ -1,0 +1,7 @@
+name = "JoinGonka"
+website = "https://gate.joingonka.ai"
+apiBaseUrl = "https://gate.joingonka.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["JOINGONKA_API_KEY"]
