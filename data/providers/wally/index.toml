@@ -1,0 +1,7 @@
+name = "Wally"
+website = "https://runanywhere.ai"
+apiBaseUrl = "https://inference.runanywhere.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["WALLY_API_KEY"]
