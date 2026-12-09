@@ -1,0 +1,7 @@
+name = "SambaNova"
+website = "https://sambanova.ai"
+apiBaseUrl = "https://api.sambanova.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SAMBANOVA_API_KEY"]
