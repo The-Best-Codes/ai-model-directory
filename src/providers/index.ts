@@ -57,6 +57,7 @@ import { kiloProvider } from "./kilo.ts";
 import { kiosapiProvider } from "./kiosapi.ts";
 import { kosmikProvider } from "./kosmik.ts";
 import { kunavoProvider } from "./kunavo.ts";
+import { liquidProvider } from "./liquid.ts";
 import { literouterProvider } from "./literouter.ts";
 import { llmgatewayProvider } from "./llmgateway.ts";
 import { llmtrProvider } from "./llmtr.ts";
@@ -190,6 +191,7 @@ export const providers: ProviderDefinition[] = [
   kiosapiProvider,
   kosmikProvider,
   kunavoProvider,
+  liquidProvider,
   literouterProvider,
   llmgatewayProvider,
   llmtrProvider,
