@@ -1,0 +1,7 @@
+name = "xxapi"
+website = "https://xxapi.ai"
+apiBaseUrl = "https://xxapi.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["XXAPI_API_KEY"]
