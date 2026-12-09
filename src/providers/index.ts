@@ -22,6 +22,7 @@ import { antLingProvider } from "./ant-ling.ts";
 import { anthropicProvider } from "./anthropic.ts";
 import { anyapiProvider } from "./anyapi.ts";
 import { apiAirforceProvider } from "./api-airforce.ts";
+import { apikoProvider } from "./apiko.ts";
 import { avianProvider } from "./avian.ts";
 import { basetenProvider } from "./baseten.ts";
 import { bazaarlinkProvider } from "./bazaarlink.ts";
@@ -81,6 +82,7 @@ import { isoquantProvider } from "./isoquant.ts";
 import { iteracomputeProvider } from "./iteracompute.ts";
 import { jiekouProvider } from "./jiekou.ts";
 import { joingonkaProvider } from "./joingonka.ts";
+import { jzstokenProvider } from "./jzstoken.ts";
 import { kelnProvider } from "./keln.ts";
 import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
@@ -151,6 +153,7 @@ import { runcrateProvider } from "./runcrate.ts";
 import { saggProvider } from "./sagg.ts";
 import { sakanaProvider } from "./sakana.ts";
 import { sambanovaProvider } from "./sambanova.ts";
+import { sandbaseProvider } from "./sandbase.ts";
 import { sarvamProvider } from "./sarvam.ts";
 import { saygmProvider } from "./saygm.ts";
 import { scxAiProvider } from "./scx-ai.ts";
@@ -163,6 +166,7 @@ import { standardcomputeProvider } from "./standardcompute.ts";
 import { steadyrouterProvider } from "./steadyrouter.ts";
 import { subqProvider } from "./subq.ts";
 import { syntheticProvider } from "./synthetic.ts";
+import { synthoraiProvider } from "./synthorai.ts";
 import { tapixProvider } from "./tapix.ts";
 import { teapotRouterProvider } from "./teapot-router.ts";
 import { tetrateProvider } from "./tetrate.ts";
@@ -226,6 +230,7 @@ export const providers: ProviderDefinition[] = [
   anthropicProvider,
   anyapiProvider,
   apiAirforceProvider,
+  apikoProvider,
   avianProvider,
   basetenProvider,
   bazaarlinkProvider,
@@ -285,6 +290,7 @@ export const providers: ProviderDefinition[] = [
   iteracomputeProvider,
   jiekouProvider,
   joingonkaProvider,
+  jzstokenProvider,
   kelnProvider,
   kenariProvider,
   kiloProvider,
@@ -355,6 +361,7 @@ export const providers: ProviderDefinition[] = [
   saggProvider,
   sakanaProvider,
   sambanovaProvider,
+  sandbaseProvider,
   sarvamProvider,
   saygmProvider,
   scxAiProvider,
@@ -367,6 +374,7 @@ export const providers: ProviderDefinition[] = [
   steadyrouterProvider,
   subqProvider,
   syntheticProvider,
+  synthoraiProvider,
   tapixProvider,
   teapotRouterProvider,
   tetrateProvider,
