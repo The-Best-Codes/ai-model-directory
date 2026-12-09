@@ -55,6 +55,7 @@ import { daoxeProvider } from "./daoxe.ts";
 import { deepinfraProvider } from "./deepinfra.ts";
 import { deepseekProvider } from "./deepseek.ts";
 import { digitaloceanProvider } from "./digitalocean.ts";
+import { dinferenceProvider } from "./dinference.ts";
 import { dothooshProvider } from "./dothoosh.ts";
 import { doublewordProvider } from "./doubleword.ts";
 import { echoProvider } from "./echo.ts";
@@ -67,6 +68,7 @@ import { ezkielynaProvider } from "./ezkielyna.ts";
 import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
 import { fireworksAiProvider } from "./fireworks-ai.ts";
+import { fortytwoProvider } from "./fortytwo.ts";
 import { freemodelProvider } from "./freemodel.ts";
 import { friendliProvider } from "./friendli.ts";
 import { gisooProvider } from "./gisoo.ts";
@@ -283,6 +285,7 @@ export const providers: ProviderDefinition[] = [
   deepinfraProvider,
   deepseekProvider,
   digitaloceanProvider,
+  dinferenceProvider,
   dothooshProvider,
   doublewordProvider,
   echoProvider,
@@ -295,6 +298,7 @@ export const providers: ProviderDefinition[] = [
   fastinoProvider,
   fastrouterProvider,
   fireworksAiProvider,
+  fortytwoProvider,
   freemodelProvider,
   friendliProvider,
   gisooProvider,

@@ -1,0 +1,7 @@
+name = "Fortytwo"
+website = "https://fortytwo.network"
+apiBaseUrl = "https://api.fortytwo.network/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["FORTYTWO_API_KEY"]
