@@ -1,0 +1,7 @@
+name = "Tokenify"
+website = "https://www.tokenify.dev"
+apiBaseUrl = "https://api.tokenify.dev/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TOKENIFY_API_KEY"]
