@@ -175,6 +175,7 @@ import { sambanovaProvider } from "./sambanova.ts";
 import { sandbaseProvider } from "./sandbase.ts";
 import { sarvamProvider } from "./sarvam.ts";
 import { saygmProvider } from "./saygm.ts";
+import { scalewayProvider } from "./scaleway.ts";
 import { scxAiProvider } from "./scx-ai.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
@@ -405,6 +406,7 @@ export const providers: ProviderDefinition[] = [
   sandbaseProvider,
   sarvamProvider,
   saygmProvider,
+  scalewayProvider,
   scxAiProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,
