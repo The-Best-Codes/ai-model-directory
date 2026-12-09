@@ -1,0 +1,7 @@
+name = "DotHoosh"
+website = "https://gateway.dothoosh.com"
+apiBaseUrl = "https://gateway.dothoosh.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["DOTHOOSH_API_KEY"]
