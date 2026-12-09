@@ -172,6 +172,7 @@ import { ruapiProvider } from "./ruapi.ts";
 import { runcrateProvider } from "./runcrate.ts";
 import { saggProvider } from "./sagg.ts";
 import { sakanaProvider } from "./sakana.ts";
+import { saladCloudProvider } from "./salad-cloud.ts";
 import { sambanovaProvider } from "./sambanova.ts";
 import { sandbaseProvider } from "./sandbase.ts";
 import { sarvamProvider } from "./sarvam.ts";
@@ -406,6 +407,7 @@ export const providers: ProviderDefinition[] = [
   runcrateProvider,
   saggProvider,
   sakanaProvider,
+  saladCloudProvider,
   sambanovaProvider,
   sandbaseProvider,
   sarvamProvider,

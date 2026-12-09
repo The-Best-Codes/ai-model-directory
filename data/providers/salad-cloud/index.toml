@@ -1,0 +1,7 @@
+name = "SaladCloud AI Gateway"
+website = "https://salad.com/ai-gateway"
+apiBaseUrl = "https://ai.salad.cloud/v1"
+
+[aiSdk]
+npmPackage = "@saladtechnologies-oss/ai-sdk-provider"
+defaultApiKeyEnv = ["SALAD_CLOUD_API_KEY"]
