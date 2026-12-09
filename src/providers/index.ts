@@ -10,6 +10,7 @@ import { aigatewayProvider } from "./aigateway.ts";
 import { aigrowProvider } from "./aigrow.ts";
 import { aihubmixProvider } from "./aihubmix.ts";
 import { aionProvider } from "./aion.ts";
+import { aipgProvider } from "./aipg.ts";
 import { alibabaCnProvider } from "./alibaba-cn.ts";
 import { ambientProvider } from "./ambient.ts";
 import { antLingProvider } from "./ant-ling.ts";
@@ -159,6 +160,7 @@ export const providers: ProviderDefinition[] = [
   aigrowProvider,
   aihubmixProvider,
   aionProvider,
+  aipgProvider,
   alibabaCnProvider,
   ambientProvider,
   antLingProvider,
