@@ -14,6 +14,7 @@ import { aimlapiProvider } from "./aimlapi.ts";
 import { ainetcafeProvider } from "./ainetcafe.ts";
 import { aionProvider } from "./aion.ts";
 import { aipgProvider } from "./aipg.ts";
+import { akiIoProvider } from "./aki-io.ts";
 import { alibabaCnProvider } from "./alibaba-cn.ts";
 import { alibabaCodingPlanProvider } from "./alibaba-coding-plan.ts";
 import { alibabaCodingPlanCnProvider } from "./alibaba-coding-plan-cn.ts";
@@ -30,11 +31,13 @@ import { beeProvider } from "./bee.ts";
 import { bergetProvider } from "./berget.ts";
 import { bigmodelProvider } from "./bigmodel.ts";
 import { bothubProvider } from "./bothub.ts";
+import { boundlessProvider } from "./boundless.ts";
 import { bumoProvider } from "./bumo.ts";
 import { cerebrasProvider } from "./cerebras.ts";
 import { cheapllmProvider } from "./cheapllm.ts";
 import { chutesProvider } from "./chutes.ts";
 import { clineProvider } from "./cline.ts";
+import { cloudferroSherlockProvider } from "./cloudferro-sherlock.ts";
 import { cloudflareWorkersAiProvider } from "./cloudflare-workers-ai.ts";
 import { cohereProvider } from "./cohere.ts";
 import { commandcodeProvider } from "./commandcode.ts";
@@ -47,6 +50,7 @@ import { daoxeProvider } from "./daoxe.ts";
 import { deepinfraProvider } from "./deepinfra.ts";
 import { deepseekProvider } from "./deepseek.ts";
 import { dothooshProvider } from "./dothoosh.ts";
+import { doublewordProvider } from "./doubleword.ts";
 import { echoProvider } from "./echo.ts";
 import { edenaiProvider } from "./edenai.ts";
 import { electronhubProvider } from "./electronhub.ts";
@@ -180,6 +184,7 @@ import { tokenlabProvider } from "./tokenlab.ts";
 import { tokenrouterProvider } from "./tokenrouter.ts";
 import { tokenwattProvider } from "./tokenwatt.ts";
 import { trustedrouterProvider } from "./trustedrouter.ts";
+import { trustedtokensProvider } from "./trustedtokens.ts";
 import { typhoonProvider } from "./typhoon.ts";
 import { umansAiProvider } from "./umans-ai.ts";
 import { uncensuredaiProvider } from "./uncensuredai.ts";
@@ -222,6 +227,7 @@ export const providers: ProviderDefinition[] = [
   ainetcafeProvider,
   aionProvider,
   aipgProvider,
+  akiIoProvider,
   alibabaCnProvider,
   alibabaCodingPlanProvider,
   alibabaCodingPlanCnProvider,
@@ -238,11 +244,13 @@ export const providers: ProviderDefinition[] = [
   bergetProvider,
   bigmodelProvider,
   bothubProvider,
+  boundlessProvider,
   bumoProvider,
   cerebrasProvider,
   cheapllmProvider,
   chutesProvider,
   clineProvider,
+  cloudferroSherlockProvider,
   cloudflareWorkersAiProvider,
   cohereProvider,
   commandcodeProvider,
@@ -255,6 +263,7 @@ export const providers: ProviderDefinition[] = [
   deepinfraProvider,
   deepseekProvider,
   dothooshProvider,
+  doublewordProvider,
   echoProvider,
   edenaiProvider,
   electronhubProvider,
@@ -388,6 +397,7 @@ export const providers: ProviderDefinition[] = [
   tokenrouterProvider,
   tokenwattProvider,
   trustedrouterProvider,
+  trustedtokensProvider,
   typhoonProvider,
   umansAiProvider,
   uncensuredaiProvider,
