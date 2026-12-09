@@ -221,6 +221,7 @@ import { waferAiProvider } from "./wafer-ai.ts";
 import { wallabyProvider } from "./wallaby.ts";
 import { wallyProvider } from "./wally.ts";
 import { wandbProvider } from "./wandb.ts";
+import { watsonxProvider } from "./watsonx.ts";
 import { xaiProvider } from "./xai.ts";
 import { xiaomiProvider } from "./xiaomi.ts";
 import { xpersonaProvider } from "./xpersona.ts";
@@ -454,6 +455,7 @@ export const providers: ProviderDefinition[] = [
   wallabyProvider,
   wallyProvider,
   wandbProvider,
+  watsonxProvider,
   xaiProvider,
   xiaomiProvider,
   xpersonaProvider,

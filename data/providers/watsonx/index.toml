@@ -1,0 +1,6 @@
+name = "watsonx.ai"
+website = "https://www.ibm.com/products/watsonx-ai"
+
+[aiSdk]
+npmPackage = "watsonx-ai-provider"
+defaultApiKeyEnv = ["WATSONX_AI_APIKEY", "WATSONX_AI_PROJECT_ID"]
