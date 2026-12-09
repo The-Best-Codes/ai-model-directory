@@ -1,0 +1,7 @@
+name = "ainetcafe"
+website = "https://ainetcafe.com"
+apiBaseUrl = "https://microquickjs.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["AINETCAFE_API_KEY"]
