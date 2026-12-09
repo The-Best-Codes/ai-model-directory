@@ -1,6 +1,7 @@
 import type { ProviderDefinition } from "./types.ts";
 import { ai302Provider } from "./302ai.ts";
 import { abacusProvider } from "./abacus.ts";
+import { abliteratedllmProvider } from "./abliteratedllm.ts";
 import { aboveProvider } from "./above.ts";
 import { agentrouterProvider } from "./agentrouter.ts";
 import { agnesProvider } from "./agnes.ts";
@@ -148,6 +149,7 @@ import { zyloProvider } from "./zylo.ts";
 export const providers: ProviderDefinition[] = [
   ai302Provider,
   abacusProvider,
+  abliteratedllmProvider,
   aboveProvider,
   agentrouterProvider,
   agnesProvider,
