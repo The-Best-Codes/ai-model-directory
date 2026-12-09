@@ -175,6 +175,7 @@ import { sakanaProvider } from "./sakana.ts";
 import { saladCloudProvider } from "./salad-cloud.ts";
 import { sambanovaProvider } from "./sambanova.ts";
 import { sandbaseProvider } from "./sandbase.ts";
+import { sapAiCoreProvider } from "./sap-ai-core.ts";
 import { sarvamProvider } from "./sarvam.ts";
 import { saygmProvider } from "./saygm.ts";
 import { scalewayProvider } from "./scaleway.ts";
@@ -410,6 +411,7 @@ export const providers: ProviderDefinition[] = [
   saladCloudProvider,
   sambanovaProvider,
   sandbaseProvider,
+  sapAiCoreProvider,
   sarvamProvider,
   saygmProvider,
   scalewayProvider,
