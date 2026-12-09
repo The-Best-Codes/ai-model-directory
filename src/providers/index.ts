@@ -7,6 +7,7 @@ import { agentrouterProvider } from "./agentrouter.ts";
 import { agnesProvider } from "./agnes.ts";
 import { aiandProvider } from "./aiand.ts";
 import { aigatewayProvider } from "./aigateway.ts";
+import { aigrowProvider } from "./aigrow.ts";
 import { aihubmixProvider } from "./aihubmix.ts";
 import { aionProvider } from "./aion.ts";
 import { alibabaCnProvider } from "./alibaba-cn.ts";
@@ -155,6 +156,7 @@ export const providers: ProviderDefinition[] = [
   agnesProvider,
   aiandProvider,
   aigatewayProvider,
+  aigrowProvider,
   aihubmixProvider,
   aionProvider,
   alibabaCnProvider,

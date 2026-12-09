@@ -1,0 +1,7 @@
+name = "AIGROW"
+website = "https://aigrow.gg"
+apiBaseUrl = "https://aigrow.gg/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["AIGROW_API_KEY"]
