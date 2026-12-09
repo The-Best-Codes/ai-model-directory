@@ -1,0 +1,7 @@
+name = "ProxyStacks Relay"
+website = "https://proxystacks.com"
+apiBaseUrl = "https://proxystacks.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["RELAY_API_KEY"]

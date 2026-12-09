@@ -157,6 +157,7 @@ import { phaseProvider } from "./phase.ts";
 import { poeProvider } from "./poe.ts";
 import { powerspringProvider } from "./powerspring.ts";
 import { primeProvider } from "./prime.ts";
+import { proxystacksProvider } from "./proxystacks.ts";
 import { qihangAiProvider } from "./qihang-ai.ts";
 import { qiniuProvider } from "./qiniu.ts";
 import { quiverProvider } from "./quiver.ts";
@@ -384,6 +385,7 @@ export const providers: ProviderDefinition[] = [
   poeProvider,
   powerspringProvider,
   primeProvider,
+  proxystacksProvider,
   qihangAiProvider,
   qiniuProvider,
   quiverProvider,
