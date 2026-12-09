@@ -105,6 +105,7 @@ import { qiniuProvider } from "./qiniu.ts";
 import { quiverProvider } from "./quiver.ts";
 import { requestyProvider } from "./requesty.ts";
 import { routingRunProvider } from "./routing-run.ts";
+import { runcrateProvider } from "./runcrate.ts";
 import { sakanaProvider } from "./sakana.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
@@ -246,6 +247,7 @@ export const providers: ProviderDefinition[] = [
   quiverProvider,
   requestyProvider,
   routingRunProvider,
+  runcrateProvider,
   sakanaProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,

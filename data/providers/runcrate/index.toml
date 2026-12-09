@@ -1,0 +1,7 @@
+name = "Runcrate"
+website = "https://www.runcrate.ai"
+apiBaseUrl = "https://api.runcrate.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["RUNCRATE_API_KEY"]
