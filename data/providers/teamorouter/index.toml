@@ -1,0 +1,7 @@
+name = "TeamoRouter"
+website = "https://teamorouter.com"
+apiBaseUrl = "https://api.teamorouter.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TEAMOROUTER_API_KEY"]
