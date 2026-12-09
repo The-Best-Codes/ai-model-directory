@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 96">
+  <rect width="96" height="96" fill="#ffffff"/>
+  <g transform="translate(8.000, 8.000) scale(1.6667)">
+    <rect width="16" height="16" fill="#FFE237"/>
+  <rect x="16" y="16" width="16" height="16" fill="#999489"/>
+  <rect x="32" width="16" height="16" fill="#EB521E"/>
+  <rect y="32" width="16" height="16" fill="#3F7D31"/>
+  <rect x="32" y="32" width="16" height="16" fill="#0834BC"/>
+  </g>
+</svg>

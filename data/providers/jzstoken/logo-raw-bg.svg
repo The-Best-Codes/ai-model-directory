@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 96 96">
+  <rect width="96" height="96" fill="#ffffff"/>
+  <g transform="translate(8.000, 8.000) scale(2.8571)">
+    <rect width="28" height="28" rx="6" fill="#195cc7"/><g transform="translate(6 6) scale(0.6667)" stroke="#fff"><path fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 20v2M12 2v2M17 20v2M17 2v2M2 12h2M2 17h2M2 7h2M20 12h2M20 17h2M20 7h2M7 20v2M7 2v2"/><rect fill="none" stroke-width="2" x="4" y="4" width="16" height="16" rx="2"/><rect fill="none" stroke-width="2" x="8" y="8" width="8" height="8" rx="1"/></g>
+  </g>
+</svg>
