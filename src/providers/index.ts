@@ -202,6 +202,7 @@ import { tinfoilProvider } from "./tinfoil.ts";
 import { toapisProvider } from "./toapis.ts";
 import { togetheraiProvider } from "./togetherai.ts";
 import { tokengoProvider } from "./tokengo.ts";
+import { tokenharborProvider } from "./tokenharbor.ts";
 import { tokenifyProvider } from "./tokenify.ts";
 import { tokenlabProvider } from "./tokenlab.ts";
 import { tokenrouterProvider } from "./tokenrouter.ts";
@@ -440,6 +441,7 @@ export const providers: ProviderDefinition[] = [
   toapisProvider,
   togetheraiProvider,
   tokengoProvider,
+  tokenharborProvider,
   tokenifyProvider,
   tokenlabProvider,
   tokenrouterProvider,

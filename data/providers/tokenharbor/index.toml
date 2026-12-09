@@ -1,0 +1,7 @@
+name = "Token Harbor"
+website = "https://tokenharbor.ai"
+apiBaseUrl = "https://tokenharbor.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TOKENHARBOR_API_KEY"]
