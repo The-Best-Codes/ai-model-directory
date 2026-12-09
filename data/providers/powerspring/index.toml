@@ -1,0 +1,7 @@
+name = "Powerspring"
+website = "https://powerspring.eu"
+apiBaseUrl = "https://api.powerspring.eu/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["POWERSPRING_API_KEY"]

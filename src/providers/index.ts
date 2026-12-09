@@ -118,6 +118,7 @@ import { perplexityProvider } from "./perplexity.ts";
 import { phalaProvider } from "./phala.ts";
 import { phaseProvider } from "./phase.ts";
 import { poeProvider } from "./poe.ts";
+import { powerspringProvider } from "./powerspring.ts";
 import { primeProvider } from "./prime.ts";
 import { qihangAiProvider } from "./qihang-ai.ts";
 import { qiniuProvider } from "./qiniu.ts";
@@ -125,7 +126,9 @@ import { quiverProvider } from "./quiver.ts";
 import { requestyProvider } from "./requesty.ts";
 import { routingRunProvider } from "./routing-run.ts";
 import { runcrateProvider } from "./runcrate.ts";
+import { saggProvider } from "./sagg.ts";
 import { sakanaProvider } from "./sakana.ts";
+import { sambanovaProvider } from "./sambanova.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
 import { sparrowcodesProvider } from "./sparrowcodes.ts";
@@ -280,6 +283,7 @@ export const providers: ProviderDefinition[] = [
   phalaProvider,
   phaseProvider,
   poeProvider,
+  powerspringProvider,
   primeProvider,
   qihangAiProvider,
   qiniuProvider,
@@ -287,7 +291,9 @@ export const providers: ProviderDefinition[] = [
   requestyProvider,
   routingRunProvider,
   runcrateProvider,
+  saggProvider,
   sakanaProvider,
+  sambanovaProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,
   sparrowcodesProvider,
