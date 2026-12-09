@@ -30,6 +30,7 @@ import { chutesProvider } from "./chutes.ts";
 import { clineProvider } from "./cline.ts";
 import { cloudflareWorkersAiProvider } from "./cloudflare-workers-ai.ts";
 import { cohereProvider } from "./cohere.ts";
+import { commandcodeProvider } from "./commandcode.ts";
 import { concentrateProvider } from "./concentrate.ts";
 import { coralbricksProvider } from "./coralbricks.ts";
 import { cortecsProvider } from "./cortecs.ts";
@@ -81,6 +82,7 @@ import { liquidProvider } from "./liquid.ts";
 import { literouterProvider } from "./literouter.ts";
 import { llmgatewayProvider } from "./llmgateway.ts";
 import { llmtrProvider } from "./llmtr.ts";
+import { logitsProvider } from "./logits.ts";
 import { lowrouterProvider } from "./lowrouter.ts";
 import { lucidqueryProvider } from "./lucidquery.ts";
 import { meganovaProvider } from "./meganova.ts";
@@ -125,12 +127,14 @@ import { primeProvider } from "./prime.ts";
 import { qihangAiProvider } from "./qihang-ai.ts";
 import { qiniuProvider } from "./qiniu.ts";
 import { quiverProvider } from "./quiver.ts";
+import { raylineProvider } from "./rayline.ts";
 import { requestyProvider } from "./requesty.ts";
 import { routingRunProvider } from "./routing-run.ts";
 import { runcrateProvider } from "./runcrate.ts";
 import { saggProvider } from "./sagg.ts";
 import { sakanaProvider } from "./sakana.ts";
 import { sambanovaProvider } from "./sambanova.ts";
+import { sarvamProvider } from "./sarvam.ts";
 import { saygmProvider } from "./saygm.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
@@ -152,6 +156,7 @@ import { typhoonProvider } from "./typhoon.ts";
 import { umansAiProvider } from "./umans-ai.ts";
 import { unorouterProvider } from "./unorouter.ts";
 import { unrestrictedProvider } from "./unrestricted.ts";
+import { uplinkswitchProvider } from "./uplinkswitch.ts";
 import { vancineProvider } from "./vancine.ts";
 import { veniceProvider } from "./venice.ts";
 import { vercelProvider } from "./vercel.ts";
@@ -202,6 +207,7 @@ export const providers: ProviderDefinition[] = [
   clineProvider,
   cloudflareWorkersAiProvider,
   cohereProvider,
+  commandcodeProvider,
   concentrateProvider,
   coralbricksProvider,
   cortecsProvider,
@@ -253,6 +259,7 @@ export const providers: ProviderDefinition[] = [
   literouterProvider,
   llmgatewayProvider,
   llmtrProvider,
+  logitsProvider,
   lowrouterProvider,
   lucidqueryProvider,
   meganovaProvider,
@@ -297,12 +304,14 @@ export const providers: ProviderDefinition[] = [
   qihangAiProvider,
   qiniuProvider,
   quiverProvider,
+  raylineProvider,
   requestyProvider,
   routingRunProvider,
   runcrateProvider,
   saggProvider,
   sakanaProvider,
   sambanovaProvider,
+  sarvamProvider,
   saygmProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,
@@ -324,6 +333,7 @@ export const providers: ProviderDefinition[] = [
   umansAiProvider,
   unorouterProvider,
   unrestrictedProvider,
+  uplinkswitchProvider,
   vancineProvider,
   veniceProvider,
   vercelProvider,
