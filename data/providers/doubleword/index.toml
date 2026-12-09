@@ -1,0 +1,7 @@
+name = "Doubleword"
+website = "https://www.doubleword.ai"
+apiBaseUrl = "https://api.doubleword.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["DOUBLEWORD_API_KEY"]
