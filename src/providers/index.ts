@@ -72,6 +72,7 @@ import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
 import { kiosapiProvider } from "./kiosapi.ts";
 import { kitaniProvider } from "./kitani.ts";
+import { klavoProvider } from "./klavo.ts";
 import { kosmikProvider } from "./kosmik.ts";
 import { kunavoProvider } from "./kunavo.ts";
 import { liquidProvider } from "./liquid.ts";
@@ -79,7 +80,9 @@ import { literouterProvider } from "./literouter.ts";
 import { llmgatewayProvider } from "./llmgateway.ts";
 import { llmtrProvider } from "./llmtr.ts";
 import { lowrouterProvider } from "./lowrouter.ts";
+import { lucidqueryProvider } from "./lucidquery.ts";
 import { meganovaProvider } from "./meganova.ts";
+import { meragptProvider } from "./meragpt.ts";
 import { metaProvider } from "./meta.ts";
 import { mistralProvider } from "./mistral.ts";
 import { mixlayerProvider } from "./mixlayer.ts";
@@ -228,6 +231,7 @@ export const providers: ProviderDefinition[] = [
   kiloProvider,
   kiosapiProvider,
   kitaniProvider,
+  klavoProvider,
   kosmikProvider,
   kunavoProvider,
   liquidProvider,
@@ -235,7 +239,9 @@ export const providers: ProviderDefinition[] = [
   llmgatewayProvider,
   llmtrProvider,
   lowrouterProvider,
+  lucidqueryProvider,
   meganovaProvider,
+  meragptProvider,
   metaProvider,
   mistralProvider,
   mixlayerProvider,
