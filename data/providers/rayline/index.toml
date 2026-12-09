@@ -1,0 +1,7 @@
+name = "Rayline"
+website = "https://rayline.ai"
+apiBaseUrl = "https://api.rayline.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/anthropic"
+defaultApiKeyEnv = ["RAYLINE_API_KEY"]
