@@ -93,6 +93,7 @@ import { opperProvider } from "./opper.ts";
 import { orcarouterProvider } from "./orcarouter.ts";
 import { ovhcloudProvider } from "./ovhcloud.ts";
 import { perplexityProvider } from "./perplexity.ts";
+import { phaseProvider } from "./phase.ts";
 import { poeProvider } from "./poe.ts";
 import { primeProvider } from "./prime.ts";
 import { qihangAiProvider } from "./qihang-ai.ts";
@@ -229,6 +230,7 @@ export const providers: ProviderDefinition[] = [
   orcarouterProvider,
   ovhcloudProvider,
   perplexityProvider,
+  phaseProvider,
   poeProvider,
   primeProvider,
   qihangAiProvider,
