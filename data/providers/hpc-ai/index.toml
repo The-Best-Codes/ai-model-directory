@@ -1,0 +1,7 @@
+name = "HPC-AI"
+website = "https://www.hpc-ai.com"
+apiBaseUrl = "https://api.hpc-ai.com/inference/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["HPC_AI_API_KEY"]

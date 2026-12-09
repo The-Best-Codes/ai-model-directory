@@ -76,6 +76,7 @@ import { googleProvider } from "./google.ts";
 import { groqProvider } from "./groq.ts";
 import { heliconeProvider } from "./helicone.ts";
 import { hostingerRouterProvider } from "./hostinger-router.ts";
+import { hpcAiProvider } from "./hpc-ai.ts";
 import { hubrisProvider } from "./hubris.ts";
 import { huggingfaceProvider } from "./huggingface.ts";
 import { humainProvider } from "./humain.ts";
@@ -100,6 +101,7 @@ import { jzstokenProvider } from "./jzstoken.ts";
 import { kelnProvider } from "./keln.ts";
 import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
+import { kimchiProvider } from "./kimchi.ts";
 import { kiosapiProvider } from "./kiosapi.ts";
 import { kitaniProvider } from "./kitani.ts";
 import { klavoProvider } from "./klavo.ts";
@@ -301,6 +303,7 @@ export const providers: ProviderDefinition[] = [
   groqProvider,
   heliconeProvider,
   hostingerRouterProvider,
+  hpcAiProvider,
   hubrisProvider,
   huggingfaceProvider,
   humainProvider,
@@ -325,6 +328,7 @@ export const providers: ProviderDefinition[] = [
   kelnProvider,
   kenariProvider,
   kiloProvider,
+  kimchiProvider,
   kiosapiProvider,
   kitaniProvider,
   klavoProvider,
