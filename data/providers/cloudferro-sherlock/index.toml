@@ -1,0 +1,7 @@
+name = "CloudFerro Sherlock"
+website = "https://sherlock.cloudferro.com"
+apiBaseUrl = "https://api-sherlock.cloudferro.com/openai/v1/"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CLOUDFERRO_SHERLOCK_API_KEY"]
