@@ -1,0 +1,7 @@
+name = "SAGG"
+website = "https://api.privatedeskai.com"
+apiBaseUrl = "https://api.privatedeskai.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SAGG_API_KEY"]
