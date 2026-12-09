@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { compactObject } from "../lib/object.ts";
@@ -6,6 +7,7 @@ import {
   nonNegativeNumber,
   timestampFromDateInput,
 } from "../lib/model.ts";
+import { fetchCurrencyExchangeRate } from "../lib/pricing.ts";
 import {
   filterModalities,
   hasAnyString,
@@ -14,12 +16,13 @@ import {
 import type { ProviderDefinition } from "./types.ts";
 
 const pageSize = 50;
-const endpoint =
-  "https://modelstudio-us-va-cs.data.alibabacloud.com/data/api.json?action=IntlBroadScopeAspnGateway&product=sfm_bailian&api=zeldaHttp.dashscopeModel./zelda/api/v1/modelCenter/listFoundationModels";
+const endpointHost = "bailian-cs.console.aliyun.com";
+const endpoint = `https://${endpointHost}/data/api.json?action=BroadScopeAspnGateway&product=sfm_bailian&api=zeldaHttp.dashscopeModel./zelda/api/v1/modelCenter/listFoundationModels`;
 
 const priceSchema = z.object({
   price: z.string(),
   type: z.string(),
+  timeBand: z.string().nullish(),
 });
 
 const priceGroupSchema = z.object({
@@ -137,13 +140,22 @@ function selectPriceGroup(model: z.infer<typeof modelSchema>) {
   })[0];
 }
 
-function priceMap(model: z.infer<typeof modelSchema>) {
+function priceInUsd(value: string, cnyToUsd: Decimal) {
+  const trimmed = value.trim();
+
+  if (trimmed === "" || !Number.isFinite(Number(trimmed))) {
+    return undefined;
+  }
+
+  return nonNegativeNumber(new Decimal(trimmed).mul(cnyToUsd).toNumber());
+}
+
+function priceMap(model: z.infer<typeof modelSchema>, cnyToUsd: Decimal) {
   const entries = selectPriceGroup(model)?.prices ?? model.prices ?? [];
   return new Map(
-    entries.map((entry) => [
-      entry.type,
-      nonNegativeNumber(Number(entry.price)),
-    ]),
+    entries
+      .filter((entry) => entry.timeBand !== "offpeak")
+      .map((entry) => [entry.type, priceInUsd(entry.price, cnyToUsd)]),
   );
 }
 
@@ -157,6 +169,7 @@ export const alibabaCnProvider: ProviderDefinition = {
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 
+    const cnyToUsd = await fetchCurrencyExchangeRate("cny", "usd");
     const firstPage = await fetchPage(1);
     const models = [...firstPage.list];
     const pageCount = Math.max(
@@ -165,7 +178,7 @@ export const alibabaCnProvider: ProviderDefinition = {
     );
 
     progress?.tick(
-      `modelstudio-us-va-cs.data.alibabacloud.com page 1/${pageCount} (${firstPage.list.length})`,
+      `${endpointHost} page 1/${pageCount} (${firstPage.list.length})`,
       true,
     );
 
@@ -177,12 +190,12 @@ export const alibabaCnProvider: ProviderDefinition = {
           const page = await fetchPage(pageNo);
           models.push(...page.list);
           progress?.tick(
-            `modelstudio-us-va-cs.data.alibabacloud.com page ${pageNo}/${pageCount} (${page.list.length})`,
+            `${endpointHost} page ${pageNo}/${pageCount} (${page.list.length})`,
             true,
           );
         } catch {
           progress?.tick(
-            `modelstudio-us-va-cs.data.alibabacloud.com page ${pageNo}/${pageCount} (0)`,
+            `${endpointHost} page ${pageNo}/${pageCount} (0)`,
             false,
           );
         }
@@ -190,7 +203,7 @@ export const alibabaCnProvider: ProviderDefinition = {
     }
 
     return models.map((model) => {
-      const prices = priceMap(model);
+      const prices = priceMap(model, cnyToUsd);
       const features = model.features ?? [];
       const capabilities = model.capabilities ?? [];
       const input = modalityMap(model.inferenceMetadata?.request_modality);
