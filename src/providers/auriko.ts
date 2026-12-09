@@ -31,7 +31,6 @@ const providerSchema = z.object({
 });
 
 const apiModelSchema = z.object({
-  family: z.string(),
   author: z.string(),
   display_name: z.string().nullish(),
   providers: z.array(providerSchema),
@@ -62,14 +61,14 @@ export const aurikoProvider: ProviderDefinition = {
       { schema: responseSchema, label: "Auriko directory API error" },
     );
 
-    const models = Object.values(response.models);
+    const models = Object.entries(response.models);
 
     progress?.tick(
       `api.auriko.ai/v1/directory/models (${models.length})`,
       true,
     );
 
-    return models.map((model) => {
+    return models.map(([id, model]) => {
       const provider = primaryProvider(model);
       const capabilities = provider?.capabilities;
       const tier =
@@ -77,8 +76,8 @@ export const aurikoProvider: ProviderDefinition = {
         provider?.tiers[0];
 
       return compactObject({
-        id: model.family,
-        name: model.display_name ?? model.family,
+        id,
+        name: model.display_name ?? id,
         features: capabilities
           ? {
               attachment: capabilities.supports_vision ?? false,
