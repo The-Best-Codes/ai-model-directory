@@ -25,6 +25,7 @@ import { chutesProvider } from "./chutes.ts";
 import { clineProvider } from "./cline.ts";
 import { cloudflareWorkersAiProvider } from "./cloudflare-workers-ai.ts";
 import { cohereProvider } from "./cohere.ts";
+import { concentrateProvider } from "./concentrate.ts";
 import { cortecsProvider } from "./cortecs.ts";
 import { crossmodelProvider } from "./crossmodel.ts";
 import { daoxeProvider } from "./daoxe.ts";
@@ -163,6 +164,7 @@ export const providers: ProviderDefinition[] = [
   clineProvider,
   cloudflareWorkersAiProvider,
   cohereProvider,
+  concentrateProvider,
   cortecsProvider,
   crossmodelProvider,
   daoxeProvider,
