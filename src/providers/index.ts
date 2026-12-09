@@ -85,6 +85,7 @@ import { llmtrProvider } from "./llmtr.ts";
 import { logitsProvider } from "./logits.ts";
 import { lowrouterProvider } from "./lowrouter.ts";
 import { lucidqueryProvider } from "./lucidquery.ts";
+import { mallardProvider } from "./mallard.ts";
 import { meganovaProvider } from "./meganova.ts";
 import { meragptProvider } from "./meragpt.ts";
 import { metaProvider } from "./meta.ts";
@@ -136,6 +137,7 @@ import { sakanaProvider } from "./sakana.ts";
 import { sambanovaProvider } from "./sambanova.ts";
 import { sarvamProvider } from "./sarvam.ts";
 import { saygmProvider } from "./saygm.ts";
+import { scxAiProvider } from "./scx-ai.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
 import { sokkanProvider } from "./sokkan.ts";
@@ -151,6 +153,7 @@ import { togetheraiProvider } from "./togetherai.ts";
 import { tokenifyProvider } from "./tokenify.ts";
 import { tokenlabProvider } from "./tokenlab.ts";
 import { tokenrouterProvider } from "./tokenrouter.ts";
+import { tokenwattProvider } from "./tokenwatt.ts";
 import { trustedrouterProvider } from "./trustedrouter.ts";
 import { typhoonProvider } from "./typhoon.ts";
 import { umansAiProvider } from "./umans-ai.ts";
@@ -173,6 +176,7 @@ import { xpersonaProvider } from "./xpersona.ts";
 import { zaiProvider } from "./zai.ts";
 import { zenifraProvider } from "./zenifra.ts";
 import { zenmuxProvider } from "./zenmux.ts";
+import { zerogpuProvider } from "./zerogpu.ts";
 import { zyloProvider } from "./zylo.ts";
 
 export const providers: ProviderDefinition[] = [
@@ -262,6 +266,7 @@ export const providers: ProviderDefinition[] = [
   logitsProvider,
   lowrouterProvider,
   lucidqueryProvider,
+  mallardProvider,
   meganovaProvider,
   meragptProvider,
   metaProvider,
@@ -313,6 +318,7 @@ export const providers: ProviderDefinition[] = [
   sambanovaProvider,
   sarvamProvider,
   saygmProvider,
+  scxAiProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,
   sokkanProvider,
@@ -328,6 +334,7 @@ export const providers: ProviderDefinition[] = [
   tokenifyProvider,
   tokenlabProvider,
   tokenrouterProvider,
+  tokenwattProvider,
   trustedrouterProvider,
   typhoonProvider,
   umansAiProvider,
@@ -350,5 +357,6 @@ export const providers: ProviderDefinition[] = [
   zaiProvider,
   zenifraProvider,
   zenmuxProvider,
+  zerogpuProvider,
   zyloProvider,
 ];
