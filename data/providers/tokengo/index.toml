@@ -1,0 +1,7 @@
+name = "TokenGo"
+website = "https://www.tokengo.com"
+apiBaseUrl = "https://api.tokengo.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["TOKENGO_API_KEY"]
