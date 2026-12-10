@@ -1,6 +1,6 @@
 id = "nvidia/nemotron-3-ultra-550b-a55b"
 name = "NVIDIA: Nemotron 3 Ultra"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.184142588352
-input = 0.92071294176
-output = 3.68248712825
+cache_read = 0.0920105210445
+input = 0.460417244011
+output = 1.84130433726

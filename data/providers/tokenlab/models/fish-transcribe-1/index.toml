@@ -1,6 +1,6 @@
 id = "fish-transcribe-1"
 name = "fish-transcribe-1"
-release_date = "1796083917"
+release_date = "1796883449"
 
 [modalities]
 input = [ "audio" ]

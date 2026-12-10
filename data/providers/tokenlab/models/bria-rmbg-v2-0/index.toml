@@ -1,6 +1,6 @@
 id = "bria-rmbg-v2-0"
 name = "bria-rmbg-v2-0"
-release_date = "1796083917"
+release_date = "1796883449"
 
 [modalities]
 input = [ "image", "text" ]

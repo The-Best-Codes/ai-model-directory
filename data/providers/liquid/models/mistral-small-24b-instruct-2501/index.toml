@@ -1,6 +1,6 @@
 id = "mistral-small-24b-instruct-2501"
 name = "mistral-small-24b-instruct-2501"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.057690575
-input = 0.115381151
-output = 0.346143452
+cache_read = 0.05768584
+input = 0.11537168
+output = 0.346115039

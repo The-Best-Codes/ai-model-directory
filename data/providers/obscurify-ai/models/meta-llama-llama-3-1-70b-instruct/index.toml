@@ -1,5 +1,5 @@
 id = "meta-llama/llama-3.1-70b-instruct"
-name = "Amazon Bedrock: Llama 3.1 70B Instruct"
+name = "Llama 3.1 70B Instruct (Amazon Bedrock)"
 
 [features]
 attachment = false

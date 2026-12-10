@@ -1,0 +1,5 @@
+id = "nemotron-3-super-120b-a12b"
+name = "nemotron-3-super-120b-a12b"
+
+[features]
+tool_call = true

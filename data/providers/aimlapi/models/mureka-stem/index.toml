@@ -1,5 +1,6 @@
 id = "mureka/stem"
 name = "Mureka Stem Separation"
+release_date = "1794268800"
 
 [modalities]
 input = [ "text" ]

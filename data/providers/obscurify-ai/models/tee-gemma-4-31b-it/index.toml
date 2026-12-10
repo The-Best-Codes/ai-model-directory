@@ -1,5 +1,5 @@
 id = "tee/gemma-4-31b-it"
-name = "Phala: Gemma 4 31B TEE"
+name = "Gemma 4 31B TEE (Phala)"
 
 [features]
 attachment = false

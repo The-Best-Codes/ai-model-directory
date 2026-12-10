@@ -1,0 +1,16 @@
+id = "alibaba/qwen-audio-3.1-understanding"
+name = "Qwen Audio 3.1 Understanding (Alibaba)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 64000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 1.053
+output = 0.4797

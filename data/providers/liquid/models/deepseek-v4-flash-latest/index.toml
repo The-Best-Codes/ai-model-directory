@@ -1,6 +1,6 @@
 id = "deepseek-v4-flash-latest"
 name = "deepseek-v4-flash-latest"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.004195649
-input = 0.0998964
-output = 0.5993784
+cache_read = 0.004189681
+input = 0.0997543
+output = 0.5985258

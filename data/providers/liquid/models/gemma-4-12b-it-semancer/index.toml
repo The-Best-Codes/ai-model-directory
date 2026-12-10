@@ -1,6 +1,6 @@
 id = "gemma-4-12b-it-semancer"
 name = "gemma-4-12b-it-semancer"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02495165
-input = 0.0499033
-output = 0.2495165
+cache_read = 0.0250601
+input = 0.0501202
+output = 0.250601

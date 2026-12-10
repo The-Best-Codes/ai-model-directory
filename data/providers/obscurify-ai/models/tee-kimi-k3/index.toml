@@ -1,5 +1,5 @@
 id = "tee/kimi-k3"
-name = "Phala: Kimi K3 TEE"
+name = "Kimi K3 TEE (Phala)"
 
 [features]
 attachment = false

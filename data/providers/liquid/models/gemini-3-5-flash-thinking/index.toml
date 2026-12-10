@@ -1,6 +1,6 @@
 id = "gemini-3.5-flash-thinking"
 name = "gemini-3.5-flash-thinking"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14991375
-input = 1.4991375
-output = 8.994825
+cache_read = 0.1500294
+input = 1.500294
+output = 9.001764

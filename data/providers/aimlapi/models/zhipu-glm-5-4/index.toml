@@ -1,5 +1,6 @@
 id = "zhipu/glm-5.4"
 name = "GLM 5.4"
+release_date = "1796169600"
 
 [limit]
 context = 1000000

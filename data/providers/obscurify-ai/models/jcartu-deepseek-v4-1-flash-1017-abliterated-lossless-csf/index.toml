@@ -1,5 +1,5 @@
 id = "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
-name = "Munito: DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)"
+name = "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu) (Munito)"
 
 [features]
 attachment = false

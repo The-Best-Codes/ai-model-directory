@@ -1,0 +1,20 @@
+id = "vertex/gemini-nano-banana-2.1"
+name = "vertex/gemini-nano-banana-2.1"
+release_date = "1796902285"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

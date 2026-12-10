@@ -1,0 +1,8 @@
+id = "hy-3d-polygen-mesh-3.0"
+name = "hy-3d-polygen-mesh-3.0"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false

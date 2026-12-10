@@ -1,6 +1,6 @@
 id = "voyage-large-2-instruct"
 name = "voyage-large-2-instruct"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [limit]
 context = 16000
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.12007608
+input = 0.11988648

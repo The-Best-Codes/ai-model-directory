@@ -1,7 +1,0 @@
-id = "stable-diffusion-v3-medium"
-name = "Stable Diffusion v3 Medium"
-release_date = "1760313600"
-
-[modalities]
-input = [ "text" ]
-output = [ "image" ]

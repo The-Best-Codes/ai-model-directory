@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-uncensored-thinking:metered:full-context"
+name = "DeepSeek V4.1 Flash Uncensored Thinking (Metered, Full Context)"
+
+[modalities]
+output = [ "text" ]

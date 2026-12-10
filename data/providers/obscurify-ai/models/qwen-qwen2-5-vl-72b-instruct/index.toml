@@ -1,5 +1,5 @@
 id = "qwen/qwen2.5-vl-72b-instruct"
-name = "Parasail: Qwen25 VL 72b"
+name = "Qwen25 VL 72b (Parasail)"
 
 [features]
 attachment = true

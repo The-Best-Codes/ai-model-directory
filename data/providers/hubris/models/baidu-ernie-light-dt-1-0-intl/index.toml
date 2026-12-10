@@ -1,6 +1,6 @@
 id = "baidu/ernie-light-dt-1.0-intl"
 name = "Baidu: ERNIE-Light-DT-1.0"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = false

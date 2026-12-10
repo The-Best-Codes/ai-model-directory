@@ -1,0 +1,16 @@
+id = "relace/relace-apply-3"
+name = "Relace Apply 3 (Relace)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.9945
+output = 1.4625

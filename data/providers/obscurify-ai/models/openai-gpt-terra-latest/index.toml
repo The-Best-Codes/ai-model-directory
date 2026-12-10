@@ -1,5 +1,5 @@
 id = "openai/gpt-terra-latest"
-name = "Novita: GPT Terra Latest"
+name = "GPT Terra Latest (Novita)"
 
 [features]
 attachment = true

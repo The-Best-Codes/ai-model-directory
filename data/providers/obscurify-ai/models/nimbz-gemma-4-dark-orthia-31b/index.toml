@@ -1,5 +1,5 @@
 id = "nimbz/gemma-4-dark-orthia-31b"
-name = "Featherless: Gemma 4 Dark Orthia 31B"
+name = "Gemma 4 Dark Orthia 31B (Featherless)"
 
 [features]
 attachment = false

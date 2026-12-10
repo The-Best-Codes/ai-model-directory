@@ -1,0 +1,20 @@
+id = "google/gemini-nano-banana-3"
+name = "google/gemini-nano-banana-3"
+release_date = "1796902149"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1017:tee"
-name = "Near AI: DeepSeek V4.1 Flash 1017 (TEE)"
+name = "DeepSeek V4.1 Flash 1017 (TEE) (Near AI)"
 
 [features]
 attachment = true

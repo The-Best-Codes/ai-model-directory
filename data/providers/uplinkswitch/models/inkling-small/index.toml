@@ -1,0 +1,5 @@
+id = "inkling-small"
+name = "inkling-small"
+
+[features]
+tool_call = true

@@ -1,6 +1,6 @@
 id = "gemma-4-31b-dark-gemistry"
 name = "gemma-4-31b-dark-gemistry"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.153324054
-input = 0.306648108
-output = 0.306648108
+cache_read = 0.152720316
+input = 0.305440632
+output = 0.305440632

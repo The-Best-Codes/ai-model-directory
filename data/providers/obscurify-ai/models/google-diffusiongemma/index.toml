@@ -1,5 +1,5 @@
 id = "google/diffusiongemma"
-name = "Aoru AI: DiffusionGemma"
+name = "DiffusionGemma (Aoru AI)"
 
 [features]
 attachment = false

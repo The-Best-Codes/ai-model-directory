@@ -1,0 +1,16 @@
+id = "google/gemini-decision-1"
+name = "Gemini Decision 1"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0

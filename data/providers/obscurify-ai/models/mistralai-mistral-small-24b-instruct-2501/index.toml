@@ -1,5 +1,5 @@
 id = "mistralai/mistral-small-24b-instruct-2501"
-name = "DeepInfra: Mistral Small 3"
+name = "Mistral Small 3 (DeepInfra)"
 
 [features]
 attachment = false

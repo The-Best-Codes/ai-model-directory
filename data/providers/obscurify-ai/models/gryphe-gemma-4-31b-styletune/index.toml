@@ -1,5 +1,5 @@
 id = "gryphe/gemma-4-31b-styletune"
-name = "Featherless: Gemma 4 31B StyleTune"
+name = "Gemma 4 31B StyleTune (Featherless)"
 
 [features]
 attachment = false

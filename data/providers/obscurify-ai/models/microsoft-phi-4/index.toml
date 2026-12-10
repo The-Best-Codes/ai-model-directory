@@ -1,5 +1,5 @@
 id = "microsoft/phi-4"
-name = "DeepInfra: Phi 4"
+name = "Phi 4 (DeepInfra)"
 
 [features]
 attachment = false

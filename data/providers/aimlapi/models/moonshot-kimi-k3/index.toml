@@ -1,5 +1,6 @@
 id = "moonshot/kimi-k3"
 name = "Kimi K3"
+release_date = "1784160000"
 
 [limit]
 context = 1048576

@@ -2,6 +2,6 @@ id = "gpt-5.2-chat-latest"
 name = "gpt-5.2-chat-latest"
 
 [pricing]
-cache_read = 0.248968860192
-input = 2.48968860192
-output = 19.9175088154
+cache_read = 0.249348059165
+input = 2.49348059165
+output = 19.9478447332

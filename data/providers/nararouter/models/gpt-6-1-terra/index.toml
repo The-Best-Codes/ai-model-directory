@@ -3,7 +3,7 @@ name = "GPT 6.1 Terra"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0365940971309
-input = 0.197592218658
-output = 0.987961093234
+cache_read = 0.0183029430192
+input = 0.0988279366699
+output = 0.49413968335

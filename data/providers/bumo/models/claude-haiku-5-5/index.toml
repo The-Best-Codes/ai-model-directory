@@ -1,6 +1,6 @@
 id = "claude-haiku-5-5"
 name = "claude-haiku-5-5"
-release_date = "1796812407"
+release_date = "1796910697"
 
 [features]
 attachment = true

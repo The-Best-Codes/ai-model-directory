@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-uncensored-thinking:128k-context"
+name = "DeepSeek V4.1 Flash Uncensored Thinking (128K Context)"
+
+[modalities]
+output = [ "text" ]

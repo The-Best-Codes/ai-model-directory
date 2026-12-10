@@ -1,0 +1,22 @@
+id = "upstage/solar-10.7b-instruct-v1.0"
+name = "upstage/SOLAR-10.7B-Instruct-v1.0"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.454916
+output = 1.1816

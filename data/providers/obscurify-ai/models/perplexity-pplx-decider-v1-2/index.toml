@@ -1,5 +1,5 @@
 id = "perplexity/pplx-decider-v1.2"
-name = "Perplexity: Decider V1.2"
+name = "Decider V1.2 (Perplexity)"
 
 [features]
 attachment = true

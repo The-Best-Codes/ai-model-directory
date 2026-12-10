@@ -2,6 +2,6 @@ id = "qwen3-coder-turbo"
 name = "qwen3-coder-turbo"
 
 [pricing]
-cache_read = 0.0625958286322
-input = 0.547645044902
-output = 2.34704236893
+cache_read = 0.0626911669565
+input = 0.548479150975
+output = 2.35061709734

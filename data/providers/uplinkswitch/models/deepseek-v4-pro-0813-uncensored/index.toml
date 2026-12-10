@@ -1,2 +1,5 @@
 id = "deepseek-v4-pro-0813-uncensored"
 name = "deepseek-v4-pro-0813-uncensored"
+
+[features]
+tool_call = true

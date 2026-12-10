@@ -1,5 +1,5 @@
 id = "particle-ai/particle-1"
-name = "Particle AI: Particle-1"
+name = "Particle-1 (Particle AI)"
 
 [features]
 attachment = true

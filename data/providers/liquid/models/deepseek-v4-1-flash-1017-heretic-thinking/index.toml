@@ -1,6 +1,6 @@
 id = "deepseek-v4.1-flash-1017-heretic:thinking"
 name = "deepseek-v4.1-flash-1017-heretic:thinking"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.013187869
-input = 0.197818038
-output = 0.791272152
+cache_read = 0.013201386
+input = 0.19802079
+output = 0.79208316

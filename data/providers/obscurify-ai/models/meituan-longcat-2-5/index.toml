@@ -1,0 +1,18 @@
+id = "meituan/longcat-2.5"
+name = "LongCat 2.5 (Zenmux)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0184275
+cache_write = 1.15171875
+input = 0.921375
+output = 3.624075

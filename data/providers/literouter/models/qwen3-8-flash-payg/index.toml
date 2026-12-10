@@ -1,6 +1,6 @@
 id = "qwen3.8-flash:payg"
 name = "Qwen3.8 Flash (Pay As You Go)"
-release_date = "1787788800"
+release_date = "1787702400"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0052
-input = 0.1075
-output = 0.3634
+cache_read = 0.0072
+input = 0.0769
+output = 0.2641

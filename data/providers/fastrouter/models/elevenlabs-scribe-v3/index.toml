@@ -1,0 +1,21 @@
+id = "elevenlabs/scribe-v3"
+name = "ElevenLabs: Scribe v3"
+release_date = "1794268800"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input_audio = 55.5556

@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-nano-30b-a3b"
-name = "Novita: Nvidia Nemotron 3 Nano 30B"
+name = "Nvidia Nemotron 3 Nano 30B (Novita)"
 
 [features]
 attachment = false

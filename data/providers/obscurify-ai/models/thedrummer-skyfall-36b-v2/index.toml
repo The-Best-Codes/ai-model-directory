@@ -1,0 +1,17 @@
+id = "thedrummer/skyfall-36b-v2"
+name = "Skyfall 36B V2 (Parasail)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.325
+input = 0.715
+output = 1.04

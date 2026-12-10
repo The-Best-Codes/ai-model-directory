@@ -3,7 +3,7 @@ name = "DeepSeek v4.1 Flash Eco"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00540094118184
-input = 0.0153026666819
-output = 0.170129647337
+cache_read = 0.00540268110458
+input = 0.015307596463
+output = 0.170184454903

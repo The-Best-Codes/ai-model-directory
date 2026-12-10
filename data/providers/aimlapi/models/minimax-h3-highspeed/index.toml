@@ -1,5 +1,6 @@
 id = "minimax/h3-highspeed"
 name = "MiniMax H3 Highspeed"
+release_date = "1792800000"
 
 [modalities]
 input = [ "text" ]

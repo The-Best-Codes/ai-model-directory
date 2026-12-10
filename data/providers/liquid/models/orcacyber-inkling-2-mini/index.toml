@@ -1,6 +1,6 @@
 id = "orcacyber-inkling-2-mini"
 name = "orcacyber-inkling-2-mini"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05006655
-input = 0.2002662
-output = 0.5006655
+cache_read = 0.0500339
+input = 0.2001356
+output = 0.500339

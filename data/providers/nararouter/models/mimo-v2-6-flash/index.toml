@@ -3,7 +3,7 @@ name = "MiMo V2.6 Flash"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0029909699816
-input = 0.040675096198
-output = 0.0813501923961
+cache_read = 0.00299193352786
+input = 0.0406881997521
+output = 0.0813763995042

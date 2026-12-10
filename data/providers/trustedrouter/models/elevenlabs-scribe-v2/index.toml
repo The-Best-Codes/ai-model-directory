@@ -1,0 +1,13 @@
+id = "elevenlabs/scribe-v2"
+name = "ElevenLabs Scribe v2"
+open_weights = false
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

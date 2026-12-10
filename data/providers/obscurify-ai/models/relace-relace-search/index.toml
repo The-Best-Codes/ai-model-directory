@@ -1,5 +1,5 @@
 id = "relace/relace-search"
-name = "Relace: Relace Search"
+name = "Relace Search (Relace)"
 
 [features]
 attachment = false
@@ -12,5 +12,5 @@ context = 256000
 input = [ "text" ]
 
 [pricing]
-input = 1.3
-output = 3.9
+input = 1.17
+output = 3.51

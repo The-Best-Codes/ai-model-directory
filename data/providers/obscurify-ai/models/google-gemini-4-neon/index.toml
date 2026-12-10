@@ -1,5 +1,5 @@
 id = "google/gemini-4-neon"
-name = "Google: Gemini 4 Neon"
+name = "Gemini 4 Neon (Google)"
 
 [features]
 attachment = true

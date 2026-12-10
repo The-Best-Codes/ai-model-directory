@@ -1,6 +1,6 @@
 id = "gemini-3.1-pro-preview"
 name = "gemini-3.1-pro-preview"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.200485
-input = 2.00485
-output = 12.0291
+cache_read = 0.2002846
+input = 2.002846
+output = 12.017076

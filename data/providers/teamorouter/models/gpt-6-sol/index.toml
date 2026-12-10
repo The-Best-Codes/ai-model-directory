@@ -5,7 +5,7 @@ name = "GPT-6 Sol"
 context = 1000000
 
 [pricing]
-cache_read = 0.0326
-cache_write = 0.4075
-input = 0.326
-output = 1.63
+cache_read = 0.032
+cache_write = 0.4
+input = 0.32
+output = 1.6

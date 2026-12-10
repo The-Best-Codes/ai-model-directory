@@ -1,6 +1,6 @@
 id = "step-5"
 name = "step-5"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1001323
-input = 1.001323
-output = 2.7035721
+cache_read = 0.1002172
+input = 1.002172
+output = 2.7058644

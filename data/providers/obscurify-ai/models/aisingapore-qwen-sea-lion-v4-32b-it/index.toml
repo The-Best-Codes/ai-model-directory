@@ -1,5 +1,5 @@
 id = "aisingapore/qwen-sea-lion-v4-32b-it"
-name = "Public AI: Qwen SEA-LION v4 32B"
+name = "Qwen SEA-LION v4 32B (Public AI)"
 
 [features]
 attachment = false

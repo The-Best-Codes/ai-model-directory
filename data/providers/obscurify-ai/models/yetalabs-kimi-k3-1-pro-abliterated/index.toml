@@ -1,5 +1,5 @@
 id = "yetalabs/kimi-k3.1-pro-abliterated"
-name = "RouterHub: Kimi K3.1 Pro Abliterated (YetaLabs)"
+name = "Kimi K3.1 Pro Abliterated (YetaLabs) (RouterHub)"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.171989998915
-cache_write = 2.14987498643
-input = 1.71989998915
-output = 3.43979997829
+cache_read = 0.17199
+cache_write = 2.149875
+input = 1.7199
+output = 3.4398

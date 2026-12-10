@@ -1,5 +1,5 @@
 id = "qwen/qwen3-30b-a3b-instruct-2507"
-name = "Nebius: Qwen3 30B A3B Instruct 2507"
+name = "Qwen3 30B A3B Instruct 2507 (Nebius)"
 
 [features]
 attachment = false

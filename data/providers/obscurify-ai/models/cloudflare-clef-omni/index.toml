@@ -1,5 +1,5 @@
 id = "cloudflare/clef-omni"
-name = "Cloudflare: Clef Omni"
+name = "Clef Omni (Cloudflare)"
 
 [features]
 attachment = true

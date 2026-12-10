@@ -1,5 +1,5 @@
 id = "abliteration-ai/abliterated-model-large-flash"
-name = "Abliteration.ai: Abliterated Large Flash"
+name = "Abliterated Large Flash (Abliteration.ai)"
 
 [features]
 attachment = true

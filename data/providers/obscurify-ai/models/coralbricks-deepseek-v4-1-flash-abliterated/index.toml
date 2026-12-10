@@ -1,0 +1,18 @@
+id = "coralbricks/deepseek-v4.1-flash-abliterated"
+name = "DeepSeek V4.1 Flash Abliterated (CoralBricks)"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.03393
+cache_write = 0.424125
+input = 0.3393
+output = 1.1583

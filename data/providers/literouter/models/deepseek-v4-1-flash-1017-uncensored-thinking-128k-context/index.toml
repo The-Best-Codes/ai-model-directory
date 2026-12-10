@@ -1,0 +1,9 @@
+id = "deepseek-v4.1-flash-1017-uncensored-thinking:128k-context"
+name = "DeepSeek V4.1 Flash 1017 Uncensored Thinking (128K Context)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0.44
+output = 1.32

@@ -1,0 +1,5 @@
+id = "llama-4-scout"
+name = "llama-4-scout"
+
+[features]
+tool_call = true

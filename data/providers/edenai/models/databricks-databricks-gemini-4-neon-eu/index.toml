@@ -1,0 +1,21 @@
+id = "databricks/databricks-gemini-4-neon@eu"
+name = "databricks/databricks-gemini-4-neon@eu"
+release_date = "1796167226"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+output = 65536
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.375
+input = 3.75
+output = 18.75

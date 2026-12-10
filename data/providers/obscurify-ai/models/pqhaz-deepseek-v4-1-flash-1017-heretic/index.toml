@@ -1,5 +1,5 @@
 id = "pqhaz/deepseek-v4.1-flash-1017-heretic"
-name = "Sable: DeepSeek V4.1 Flash Heretic"
+name = "DeepSeek V4.1 Flash Heretic (Sable)"
 
 [features]
 attachment = true

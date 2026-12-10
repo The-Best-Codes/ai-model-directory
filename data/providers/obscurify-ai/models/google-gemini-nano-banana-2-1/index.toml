@@ -1,5 +1,5 @@
 id = "google/gemini-nano-banana-2.1"
-name = "Google: Nano Banana 2.1"
+name = "Nano Banana 2.1 (Google)"
 
 [features]
 attachment = true

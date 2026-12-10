@@ -1,0 +1,16 @@
+id = "thedrummer/unslopnemo-12b"
+name = "UnslopNemo 12B (Parasail)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 1024000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.52
+output = 0.52

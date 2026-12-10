@@ -1,5 +1,5 @@
 id = "tee/deepseek-v3.2"
-name = "Phala: DeepSeek V3.2 TEE"
+name = "DeepSeek V3.2 TEE (Phala)"
 
 [features]
 attachment = false

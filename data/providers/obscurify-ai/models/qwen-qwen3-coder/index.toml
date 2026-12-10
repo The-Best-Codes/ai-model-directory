@@ -1,5 +1,5 @@
 id = "qwen/qwen3-coder"
-name = "Venice: Qwen 3 Coder 480B"
+name = "Qwen 3 Coder 480B (Venice)"
 
 [features]
 attachment = false

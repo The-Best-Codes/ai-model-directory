@@ -1,5 +1,5 @@
 id = "lyber/deepseek-v4.1-flash-1017-abliterated"
-name = "Lyber: DeepSeek V4.1 Flash 1017 Abliterated (Lyber)"
+name = "DeepSeek V4.1 Flash 1017 Abliterated (Lyber)"
 
 [features]
 attachment = true

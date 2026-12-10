@@ -7,7 +7,7 @@ attachment = false
 reasoning = true
 structured_output = true
 temperature = false
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1050000
@@ -19,6 +19,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.128336
-cache_write = 3.208334
-input = 2.566667
+cache_write = 3.208336
+input = 2.566669
 output = 12.833334

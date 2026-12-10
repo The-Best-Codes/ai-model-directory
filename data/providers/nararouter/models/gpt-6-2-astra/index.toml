@@ -9,10 +9,10 @@ reasoning = false
 context = 1000000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.173804703318
-input = 1.59157335342
-output = 7.9578667671
+cache_read = 0.0869303474049
+input = 0.796043040793
+output = 3.98021520397

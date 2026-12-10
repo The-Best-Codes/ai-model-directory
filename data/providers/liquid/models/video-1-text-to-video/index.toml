@@ -1,0 +1,12 @@
+id = "video-1-text-to-video"
+name = "video-1-text-to-video"
+release_date = "1796910770"
+
+[limit]
+context = 32000
+input = 32000
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

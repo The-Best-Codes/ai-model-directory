@@ -1,0 +1,22 @@
+id = "perceptron-mk1.5"
+name = "perceptron-mk1.5"
+release_date = "1796910770"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 36864
+input = 36864
+output = 32768
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.07485045
+input = 0.1497009
+output = 1.497009

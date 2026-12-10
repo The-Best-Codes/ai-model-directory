@@ -1,7 +1,0 @@
-id = "stable-diffusion-v35-large"
-name = "Stable Diffusion v3.5 Large"
-release_date = "1760313600"
-
-[modalities]
-input = [ "text" ]
-output = [ "image" ]

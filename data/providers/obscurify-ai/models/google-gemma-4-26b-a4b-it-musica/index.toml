@@ -1,5 +1,5 @@
 id = "google/gemma-4-26b-a4b-it-musica"
-name = "Aoru AI: Gemma 4 26B A4B Musica"
+name = "Gemma 4 26B A4B Musica (Aoru AI)"
 
 [features]
 attachment = true

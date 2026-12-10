@@ -1,5 +1,6 @@
 id = "thinkingmachines/inkling"
 name = "Inkling"
+release_date = "1784073600"
 
 [limit]
 context = 1048576

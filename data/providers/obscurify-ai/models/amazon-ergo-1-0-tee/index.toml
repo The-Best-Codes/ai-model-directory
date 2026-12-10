@@ -1,5 +1,5 @@
 id = "amazon/ergo-1.0:tee"
-name = "Chutes: Amazon Ergo (TEE)"
+name = "Amazon Ergo (TEE) (Chutes)"
 
 [features]
 attachment = false
@@ -12,6 +12,6 @@ context = 1048576
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.03331575
+cache_read = 0.03828825
 input = 0.9945
 output = 3.1005

@@ -1,5 +1,5 @@
 id = "liquid/lfm-3-1.7b"
-name = "Liquid: LFM3-1.7B"
+name = "LFM3-1.7B (Liquid)"
 
 [features]
 attachment = false

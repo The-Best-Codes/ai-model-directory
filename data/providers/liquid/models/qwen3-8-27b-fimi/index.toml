@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-fimi"
 name = "qwen3.8-27b-fimi"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0499938
-input = 0.0999876
-output = 0.5999256
+cache_read = 0.0499619
+input = 0.0999238
+output = 0.5995428

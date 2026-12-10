@@ -1,5 +1,5 @@
 id = "tee/qwen4-35b-a3b-uncensored"
-name = "Phala: Qwen4 35B A3B Uncensored TEE"
+name = "Qwen4 35B A3B Uncensored TEE (Phala)"
 
 [features]
 attachment = false

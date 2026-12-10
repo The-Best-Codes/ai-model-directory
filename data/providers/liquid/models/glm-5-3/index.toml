@@ -1,6 +1,6 @@
 id = "glm-5.3"
 name = "glm-5.3"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -19,5 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.008655
-input = 0.08
+input = 0.115
 output = 0.035

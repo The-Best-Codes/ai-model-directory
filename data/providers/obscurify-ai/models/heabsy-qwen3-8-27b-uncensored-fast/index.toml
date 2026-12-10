@@ -1,5 +1,5 @@
 id = "heabsy/qwen3.8-27b-uncensored-fast"
-name = "Heabsy: Qwen 3.8 27B Uncensored Fast by Heabsy"
+name = "Qwen 3.8 27B Uncensored Fast (Heabsy)"
 
 [features]
 attachment = false

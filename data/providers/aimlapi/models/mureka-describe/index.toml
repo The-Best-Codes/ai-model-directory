@@ -1,5 +1,6 @@
 id = "mureka/describe"
 name = "Mureka Describe"
+release_date = "1758758400"
 
 [modalities]
 input = [ "text" ]

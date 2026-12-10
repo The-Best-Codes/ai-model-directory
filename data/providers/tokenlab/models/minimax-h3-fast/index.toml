@@ -1,6 +1,6 @@
 id = "minimax-h3-fast"
 name = "minimax-h3-fast"
-release_date = "1796083917"
+release_date = "1796883449"
 
 [modalities]
 input = [ "text" ]

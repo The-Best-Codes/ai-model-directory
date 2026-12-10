@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash-apex"
-name = "Aoru AI: Apex Flash 1"
+name = "Apex Flash 1 (Aoru AI)"
 
 [features]
 attachment = true

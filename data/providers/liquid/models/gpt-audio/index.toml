@@ -1,0 +1,23 @@
+id = "gpt-audio"
+name = "gpt-audio"
+release_date = "1796910770"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+input = 128000
+output = 32768
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+cache_read = 2.50239
+input = 2.50239
+output = 10.00956
+output_audio = 64.061184

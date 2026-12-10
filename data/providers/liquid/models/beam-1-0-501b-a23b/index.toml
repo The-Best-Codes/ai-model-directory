@@ -1,6 +1,6 @@
 id = "beam-1.0-501b-a23b"
 name = "beam-1.0-501b-a23b"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.25020675
-input = 0.25020675
-output = 1.000827
+cache_read = 0.24984
+input = 0.24984
+output = 0.99936

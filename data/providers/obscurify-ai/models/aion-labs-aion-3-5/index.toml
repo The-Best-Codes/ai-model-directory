@@ -1,5 +1,5 @@
 id = "aion-labs/aion-3.5"
-name = "AionLabs: Aion 3.5"
+name = "Aion 3.5 (AionLabs)"
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "z-ai/glm-4.7-flash"
 name = "Z.ai: GLM 4.7 Flash"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = false

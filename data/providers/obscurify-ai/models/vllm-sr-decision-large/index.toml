@@ -1,5 +1,5 @@
 id = "vllm-sr/decision-large"
-name = "Tinfoil: d3 (Decision Large)"
+name = "d3 (Decision Large) (Tinfoil)"
 
 [features]
 attachment = false

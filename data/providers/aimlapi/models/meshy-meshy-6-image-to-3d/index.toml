@@ -1,5 +1,6 @@
 id = "meshy/meshy-6-image-to-3d"
 name = "Meshy 6 Image to 3D"
+release_date = "1768780800"
 
 [modalities]
 input = [ "text" ]

@@ -1,6 +1,6 @@
 id = "seed-tts-2-0"
 name = "seed-tts-2-0"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [limit]
 context = 8192

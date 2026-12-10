@@ -1,0 +1,23 @@
+id = "grok-4.6-stable:32k-context"
+knowledge_cutoff = "1772323200"
+name = "Grok 4.6 Stable (32K Context)"
+release_date = "1786492800"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 500000
+output = 450000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2
+output = 6

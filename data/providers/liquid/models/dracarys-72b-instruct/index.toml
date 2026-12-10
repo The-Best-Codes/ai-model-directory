@@ -1,6 +1,6 @@
 id = "dracarys-72b-instruct"
 name = "dracarys-72b-instruct"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.246057533
-input = 0.492115065
-output = 0.492115065
+cache_read = 0.246881336
+input = 0.493762671
+output = 0.493762671

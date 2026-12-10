@@ -1,0 +1,23 @@
+id = "meituan/longcat-2.5"
+name = "LongCat 2.5"
+open_weights = false
+release_date = "1796860800"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01575
+input = 0.7875
+output = 3.0975

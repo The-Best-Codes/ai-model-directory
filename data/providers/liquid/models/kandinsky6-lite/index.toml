@@ -1,6 +1,6 @@
 id = "kandinsky6-lite"
 name = "kandinsky6-lite"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [limit]
 context = 32000

@@ -1,5 +1,5 @@
 id = "orca/orcacyber-flash-1.0:thinking"
-name = "OrcaRouter: OrcaCyber DeepSeek V4.1 Flash Thinking"
+name = "OrcaCyber DeepSeek V4.1 Flash Thinking (OrcaRouter)"
 
 [features]
 attachment = true

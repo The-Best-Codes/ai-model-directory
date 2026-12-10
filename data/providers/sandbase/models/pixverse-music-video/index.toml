@@ -1,0 +1,7 @@
+id = "pixverse/music-video"
+name = "PixVerse Music Video"
+release_date = "1789603200"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "video" ]

@@ -1,6 +1,6 @@
 id = "solar-pro4"
 name = "solar-pro4"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02997678
-input = 0.1498839
-output = 0.5995356
+cache_read = 0.02992737
+input = 0.14963685
+output = 0.5985474

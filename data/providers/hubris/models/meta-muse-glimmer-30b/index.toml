@@ -1,6 +1,6 @@
 id = "meta/muse-glimmer-30b"
 name = "Meta: Muse Glimmer 30B"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = true

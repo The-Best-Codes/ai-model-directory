@@ -1,0 +1,22 @@
+id = "grok-4-fast-non-reasoning"
+name = "grok-4-fast-non-reasoning"
+release_date = "1796910770"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2004418
+input = 1.25276125
+output = 2.5055225

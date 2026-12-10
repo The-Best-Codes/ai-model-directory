@@ -1,6 +1,6 @@
 id = "google/lyria-3-pro-preview"
 name = "Google: Lyria 3 Pro Preview"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = true

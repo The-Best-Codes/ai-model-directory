@@ -1,0 +1,22 @@
+id = "gpt-4o-mini-2024-07-18"
+name = "gpt-4o-mini-2024-07-18"
+release_date = "1796910770"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+input = 128000
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.074867025
+input = 0.14973405
+output = 0.5989362

@@ -1,5 +1,5 @@
 id = "mistralai/pixtral-large-2502"
-name = "Amazon Bedrock: Pixtral Large 2502"
+name = "Pixtral Large 2502 (Amazon Bedrock)"
 
 [features]
 attachment = true

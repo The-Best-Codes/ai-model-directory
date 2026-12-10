@@ -5,7 +5,7 @@ name = "GPT 6.1 Terra"
 context = 1000000
 
 [pricing]
-cache_read = 0.02905
-cache_write = 0.72625
-input = 0.581
-output = 2.905
+cache_read = 0.008
+cache_write = 0.2
+input = 0.16
+output = 0.8

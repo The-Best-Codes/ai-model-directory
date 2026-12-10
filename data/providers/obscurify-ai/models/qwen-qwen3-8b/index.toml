@@ -1,5 +1,5 @@
 id = "qwen/qwen3-8b"
-name = "Greenference: Qwen 3 8B"
+name = "Qwen 3 8B (Greenference)"
 
 [features]
 attachment = false

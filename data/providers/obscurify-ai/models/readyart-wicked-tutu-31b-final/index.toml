@@ -1,5 +1,5 @@
 id = "readyart/wicked-tutu-31b-final"
-name = "Featherless: Wicked Tutu 31B"
+name = "Wicked Tutu 31B (Featherless)"
 
 [features]
 attachment = false

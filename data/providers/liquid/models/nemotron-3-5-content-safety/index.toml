@@ -1,6 +1,6 @@
 id = "nemotron-3.5-content-safety"
 name = "nemotron-3.5-content-safety"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02503105
-input = 0.0500621
-output = 0.1501863
+cache_read = 0.0249694
+input = 0.0499388
+output = 0.1498164

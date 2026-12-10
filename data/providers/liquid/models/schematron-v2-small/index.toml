@@ -1,6 +1,6 @@
 id = "schematron-v2-small"
 name = "schematron-v2-small"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024980825
-input = 0.04996165
-output = 0.22982359
+cache_read = 0.025020975
+input = 0.05004195
+output = 0.23019297

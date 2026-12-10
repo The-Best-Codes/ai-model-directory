@@ -1,5 +1,5 @@
 id = "lightonai/lightonocr-2-1b"
-name = "IONOS: LightOnOCR 2"
+name = "LightOnOCR 2 (IONOS)"
 
 [features]
 attachment = true

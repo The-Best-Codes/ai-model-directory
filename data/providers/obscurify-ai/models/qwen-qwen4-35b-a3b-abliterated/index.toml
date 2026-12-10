@@ -1,5 +1,5 @@
 id = "qwen/qwen4-35b-a3b-abliterated"
-name = "Kitani: Qwen4 35B A3B Abliterated"
+name = "Qwen4 35B A3B Abliterated (Kitani)"
 
 [features]
 attachment = false

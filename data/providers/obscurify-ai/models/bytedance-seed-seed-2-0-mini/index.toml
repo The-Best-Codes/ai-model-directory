@@ -1,5 +1,5 @@
 id = "bytedance-seed/seed-2.0-mini"
-name = "Seed: Seed-2.0-Mini"
+name = "Seed-2.0-Mini (Seed)"
 
 [features]
 attachment = true

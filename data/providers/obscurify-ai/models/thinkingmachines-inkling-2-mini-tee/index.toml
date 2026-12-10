@@ -1,5 +1,5 @@
 id = "thinkingmachines/inkling-2-mini:tee"
-name = "Chutes: Inkling 2 Mini (TEE)"
+name = "Inkling 2 Mini (TEE) (Chutes)"
 
 [features]
 attachment = true

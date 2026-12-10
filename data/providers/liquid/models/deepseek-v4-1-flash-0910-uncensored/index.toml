@@ -1,6 +1,6 @@
 id = "deepseek-v4.1-flash-0910-uncensored"
 name = "deepseek-v4.1-flash-0910-uncensored"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.009019512
-input = 0.33071544
-output = 1.32286176
+cache_read = 0.008983134
+input = 0.32938158
+output = 1.31752632

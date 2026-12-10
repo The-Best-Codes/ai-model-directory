@@ -1,6 +1,6 @@
 id = "nousresearch/hermes-4-405b"
 name = "Nous: Hermes 4 405B"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = false

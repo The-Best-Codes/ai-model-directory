@@ -1,0 +1,13 @@
+id = "nvidia/parakeet-tdt-0.6b-v3"
+name = "NVIDIA Parakeet TDT 0.6B v3"
+open_weights = false
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

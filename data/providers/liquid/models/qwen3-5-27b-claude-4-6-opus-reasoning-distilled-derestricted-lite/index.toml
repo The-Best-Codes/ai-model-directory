@@ -1,6 +1,6 @@
 id = "qwen3.5-27b-claude-4.6-opus-reasoning-distilled-derestricted-lite"
 name = "qwen3.5-27b-claude-4.6-opus-reasoning-distilled-derestricted-lite"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.030654927
-input = 0.30654927
-output = 0.30654927
+cache_read = 0.030627387
+input = 0.30627387
+output = 0.30627387

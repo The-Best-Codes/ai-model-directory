@@ -1,5 +1,5 @@
 id = "google/gemma-4-26b-a4b-it-cybersecurity"
-name = "Aoru AI: Gemma 4 26B A4B Cybersecurity"
+name = "Gemma 4 26B A4B Cybersecurity (Aoru AI)"
 
 [features]
 attachment = true

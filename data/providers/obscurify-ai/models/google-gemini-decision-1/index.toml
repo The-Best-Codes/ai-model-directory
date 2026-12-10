@@ -1,5 +1,5 @@
 id = "google/gemini-decision-1"
-name = "Google AI Studio: Gemini Decision 1"
+name = "Gemini Decision 1 (Google AI Studio)"
 
 [features]
 attachment = true

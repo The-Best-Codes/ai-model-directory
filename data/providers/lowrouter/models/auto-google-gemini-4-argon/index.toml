@@ -8,3 +8,8 @@ tool_call = true
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_write = 4.0686965784
+input = 4.0686965784
+output = 20.3434818053

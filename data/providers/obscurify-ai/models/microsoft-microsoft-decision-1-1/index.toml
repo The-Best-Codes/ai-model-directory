@@ -1,5 +1,5 @@
 id = "microsoft/microsoft-decision-1.1"
-name = "Azure: Microsoft-Decision-1.1"
+name = "Microsoft-Decision-1.1 (Azure)"
 
 [features]
 attachment = true

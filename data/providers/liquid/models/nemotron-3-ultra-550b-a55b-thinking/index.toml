@@ -1,6 +1,6 @@
 id = "nemotron-3-ultra-550b-a55b:thinking"
 name = "nemotron-3-ultra-550b-a55b:thinking"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15026115
-input = 0.5008705
-output = 2.5043525
+cache_read = 0.1502724
+input = 0.500908
+output = 2.50454

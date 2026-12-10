@@ -1,6 +1,6 @@
 id = "dolly2-security"
 name = "dolly2-security"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false

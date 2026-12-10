@@ -2,6 +2,6 @@ id = "gemini-4-argon-official"
 name = "Gemini 4 Argon Official"
 
 [pricing]
-cache_read = 0.1678585888
-input = 3.357171776
-output = 16.78585888
+cache_read = 0.1677982656
+input = 3.355965312
+output = 16.77982656

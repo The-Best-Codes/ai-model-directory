@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.1-flash"
-name = "Ant Ling (via Novita): Ling 3.1 Flash"
+name = "Ling 3.1 Flash (Ant Ling (via Novita))"
 
 [features]
 attachment = false

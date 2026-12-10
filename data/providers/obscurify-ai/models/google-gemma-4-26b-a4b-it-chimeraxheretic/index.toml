@@ -1,5 +1,5 @@
 id = "google/gemma-4-26b-a4b-it-chimeraxheretic"
-name = "Aoru AI: Gemma 4 26B A4B Chimera X Heretic"
+name = "Gemma 4 26B A4B Chimera X Heretic (Aoru AI)"
 
 [features]
 attachment = true

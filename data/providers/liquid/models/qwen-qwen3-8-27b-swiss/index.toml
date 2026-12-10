@@ -1,6 +1,6 @@
 id = "qwen/qwen3.8-27b-swiss"
 name = "qwen/qwen3.8-27b-swiss"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0425
-input = 0.0425
-output = 0.255
+cache_read = 0.03875
+input = 0.03875
+output = 0.2525

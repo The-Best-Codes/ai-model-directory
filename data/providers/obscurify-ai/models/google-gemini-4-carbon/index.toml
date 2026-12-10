@@ -1,5 +1,5 @@
 id = "google/gemini-4-carbon"
-name = "Google Vertex: Gemini 4 Carbon"
+name = "Gemini 4 Carbon (Google Vertex)"
 
 [features]
 attachment = true

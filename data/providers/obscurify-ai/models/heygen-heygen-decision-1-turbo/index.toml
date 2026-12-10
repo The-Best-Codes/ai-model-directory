@@ -1,5 +1,5 @@
 id = "heygen/heygen-decision-1-turbo"
-name = "HeyGen: HeyGen Decision 1 Turbo"
+name = "HeyGen Decision 1 Turbo (HeyGen)"
 
 [features]
 attachment = true

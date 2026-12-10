@@ -1,0 +1,5 @@
+id = "google/gemini-nano-banana-2.1"
+
+[pricing]
+input = 1.5
+output = 30

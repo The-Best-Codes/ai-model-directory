@@ -3,7 +3,7 @@ name = "MiMo V2.6 Pro"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00431868854243
-input = 0.127175446151
-output = 0.254350892302
+cache_read = 0.00432007981557
+input = 0.127216415945
+output = 0.254432831891

@@ -1,5 +1,5 @@
 id = "vllm-sr/decision-medium"
-name = "Tinfoil: d3 Flash (Decision Medium)"
+name = "d3 Flash (Decision Medium) (Tinfoil)"
 
 [features]
 attachment = false

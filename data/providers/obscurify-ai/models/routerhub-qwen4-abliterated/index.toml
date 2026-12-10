@@ -1,5 +1,5 @@
 id = "routerhub/qwen4-abliterated"
-name = "RouterHub: Qwen4 Abliterated (RouterHub)"
+name = "Qwen4 Abliterated (RouterHub)"
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "qwen3.7-max:thinking"
 name = "qwen3.7-max:thinking"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.29524426
-input = 1.4762213
-output = 4.4286639
+cache_read = 0.295454595
+input = 1.477272975
+output = 4.431818925

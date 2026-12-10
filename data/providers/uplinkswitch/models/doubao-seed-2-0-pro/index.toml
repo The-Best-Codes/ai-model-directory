@@ -1,0 +1,5 @@
+id = "doubao-seed-2.0-pro"
+name = "doubao-seed-2.0-pro"
+
+[features]
+tool_call = true

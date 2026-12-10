@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-kimiko"
 name = "qwen3.8-27b-kimiko"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0500179
-input = 0.1000358
-output = 0.6002148
+cache_read = 0.05012285
+input = 0.1002457
+output = 0.6014742

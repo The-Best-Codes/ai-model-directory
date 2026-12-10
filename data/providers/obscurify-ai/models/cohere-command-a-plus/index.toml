@@ -1,5 +1,5 @@
 id = "cohere/command-a-plus"
-name = "Cohere: Command A+"
+name = "Command A+ (Cohere)"
 
 [features]
 attachment = true

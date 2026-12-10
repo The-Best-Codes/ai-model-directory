@@ -1,0 +1,16 @@
+id = "jaredpalmer/kev-4b"
+name = "Kev-4B"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.04431
+output = 0

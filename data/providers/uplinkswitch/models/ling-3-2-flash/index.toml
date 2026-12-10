@@ -1,0 +1,5 @@
+id = "ling-3.2-flash"
+name = "ling-3.2-flash"
+
+[features]
+tool_call = true

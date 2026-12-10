@@ -1,5 +1,5 @@
 id = "vllm-sr/decision-small"
-name = "Tinfoil: d3 Mini (Decision Small)"
+name = "d3 Mini (Decision Small) (Tinfoil)"
 
 [features]
 attachment = false

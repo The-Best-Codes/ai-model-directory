@@ -1,0 +1,11 @@
+id = "Qwen/Qwen4-max"
+name = "Qwen4-Max"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 1.5
+output = 4.5

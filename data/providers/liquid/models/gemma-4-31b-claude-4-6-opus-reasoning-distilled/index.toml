@@ -1,6 +1,6 @@
 id = "gemma-4-31b-claude-4.6-opus-reasoning-distilled"
 name = "gemma-4-31b-claude-4.6-opus-reasoning-distilled"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.030588464
-input = 0.305884638
-output = 0.305884638
+cache_read = 0.030644003
+input = 0.306440028
+output = 0.306440028

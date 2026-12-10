@@ -1,8 +1,0 @@
-id = "deepseek-v4.1-flash-sg-thinking:64k-context"
-name = "DeepSeek V4.1 Flash Sg Thinking (64K Context)"
-
-[limit]
-context = 1000000
-
-[modalities]
-output = [ "text" ]

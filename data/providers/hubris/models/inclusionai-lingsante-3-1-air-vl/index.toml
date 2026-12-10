@@ -1,6 +1,6 @@
 id = "inclusionai/lingsante-3.1-air-vl"
 name = "inclusionAI: LingSante 3.1 Air VL"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = true

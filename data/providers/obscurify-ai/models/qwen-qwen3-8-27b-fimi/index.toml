@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-fimi"
-name = "Aoru AI: Qwen 3.8 27B Fimi"
+name = "Qwen 3.8 27B Fimi (Aoru AI)"
 
 [features]
 attachment = true

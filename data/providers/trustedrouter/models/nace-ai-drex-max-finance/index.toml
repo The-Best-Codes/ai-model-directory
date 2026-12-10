@@ -1,0 +1,16 @@
+id = "nace-ai/drex-max-finance"
+name = "Drex Max Finance"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1266
+output = 0

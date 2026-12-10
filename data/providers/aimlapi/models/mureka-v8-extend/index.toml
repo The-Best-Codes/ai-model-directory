@@ -1,5 +1,6 @@
 id = "mureka/v8/extend"
 name = "Mureka 8 Extend"
+release_date = "1794268800"
 
 [modalities]
 input = [ "text" ]

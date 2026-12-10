@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-moonlight"
 name = "gemma-4-26b-a4b-it-moonlight"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05998734
-input = 0.11997468
-output = 0.37991982
+cache_read = 0.05988486
+input = 0.11976972
+output = 0.37927078

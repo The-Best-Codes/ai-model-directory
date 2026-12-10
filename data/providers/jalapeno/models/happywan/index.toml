@@ -1,0 +1,10 @@
+id = "HappyWan"
+name = "HappyWan"
+release_date = "1796889029"
+
+[limit]
+context = 1
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

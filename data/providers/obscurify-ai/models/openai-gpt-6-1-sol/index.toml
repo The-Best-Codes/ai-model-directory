@@ -1,5 +1,5 @@
 id = "openai/gpt-6.1-sol"
-name = "OpenAI: GPT 6.1 Sol"
+name = "GPT 6.1 Sol (OpenAI)"
 
 [features]
 attachment = true

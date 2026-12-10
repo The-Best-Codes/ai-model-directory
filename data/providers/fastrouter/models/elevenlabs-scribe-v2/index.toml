@@ -1,0 +1,21 @@
+id = "elevenlabs/scribe-v2"
+name = "ElevenLabs: Scribe v2"
+release_date = "1767916800"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input_audio = 55.5556

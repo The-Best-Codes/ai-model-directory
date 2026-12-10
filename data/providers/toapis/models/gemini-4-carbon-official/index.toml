@@ -1,7 +1,0 @@
-id = "gemini-4-carbon-official"
-name = "Gemini 4 Carbon Official"
-
-[pricing]
-cache_read = 0.1678585888
-input = 3.357171776
-output = 16.78585888

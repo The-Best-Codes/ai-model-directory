@@ -1,5 +1,5 @@
 id = "orca/orcacyber-qwen4-35b-a3b"
-name = "OrcaRouter: OrcaCyber Qwen4 35B A3B"
+name = "OrcaCyber Qwen4 35B A3B (OrcaRouter)"
 
 [features]
 attachment = true

@@ -1,5 +1,5 @@
 id = "aisingapore/gemma-sea-lion-v4-27b-it"
-name = "Public AI: Gemma SEA-LION v4 27B"
+name = "Gemma SEA-LION v4 27B (Public AI)"
 
 [features]
 attachment = false

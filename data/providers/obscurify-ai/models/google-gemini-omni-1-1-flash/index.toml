@@ -1,5 +1,5 @@
 id = "google/gemini-omni-1.1-flash"
-name = "Google AI Studio: Gemini Omni 1.1 Flash"
+name = "Gemini Omni 1.1 Flash (Google AI Studio)"
 
 [features]
 attachment = true

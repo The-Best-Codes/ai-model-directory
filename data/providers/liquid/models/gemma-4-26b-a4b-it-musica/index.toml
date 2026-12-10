@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-musica"
 name = "gemma-4-26b-a4b-it-musica"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05985948
-input = 0.11971896
-output = 0.37911004
+cache_read = 0.06010308
+input = 0.12020616
+output = 0.38065284

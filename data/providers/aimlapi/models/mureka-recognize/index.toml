@@ -1,5 +1,6 @@
 id = "mureka/recognize"
 name = "Mureka Recognize"
+release_date = "1753747200"
 
 [modalities]
 input = [ "text" ]

@@ -1,6 +1,6 @@
 id = "deepseek-v4-pro-qwen3.5-9b-uncensored-heretic"
 name = "deepseek-v4-pro-qwen3.5-9b-uncensored-heretic"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.13988058
-input = 0.27976116
-output = 0.27976116
+cache_read = 0.1396633
+input = 0.2793266
+output = 0.2793266

@@ -1,5 +1,6 @@
 id = "google/gemini-omni-flash-preview"
 name = "Gemini Omni Flash Preview"
+release_date = "1782777600"
 
 [modalities]
 input = [ "text" ]

@@ -1,6 +1,6 @@
 id = "bielik-11b-v3.0-instruct"
 name = "bielik-11b-v3.0-instruct"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.23946768
-input = 0.47893536
-output = 0.47893536
+cache_read = 0.23968776
+input = 0.47937552
+output = 0.47937552

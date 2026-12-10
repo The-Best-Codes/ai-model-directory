@@ -1,0 +1,6 @@
+id = "gpt-image-2.6-flare"
+
+[pricing]
+cache_read = 1.25
+input = 8
+output = 30

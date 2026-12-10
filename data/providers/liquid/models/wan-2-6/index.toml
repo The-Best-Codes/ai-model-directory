@@ -1,6 +1,6 @@
 id = "wan-2-6"
 name = "wan-2-6"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [limit]
 context = 3072

@@ -5,5 +5,5 @@ name = "DeepSeek V4 Flash 0731 Uncensored (64K Context)"
 output = [ "text" ]
 
 [pricing]
-input = 0.09
-output = 0.18
+input = 0.12
+output = 0.48

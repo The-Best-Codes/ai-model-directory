@@ -1,0 +1,18 @@
+id = "ergo-1.0"
+name = "Amazon Ergo 1.0"
+
+[features]
+attachment = false
+reasoning = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00810260944065
+input = 0.150048322789
+output = 0.270086980956

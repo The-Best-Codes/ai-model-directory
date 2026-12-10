@@ -1,5 +1,5 @@
 id = "google/gemma-4-12b-it-semancer"
-name = "Aoru AI: Gemma 4 12B Semancer"
+name = "Gemma 4 12B Semancer (Aoru AI)"
 
 [features]
 attachment = true

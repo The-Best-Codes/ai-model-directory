@@ -1,6 +1,6 @@
 id = "anthropic/voyage-multilingual-2"
 name = "anthropic/voyage-multilingual-2"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [limit]
 context = 32000
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.1202634
+input = 0.12020124

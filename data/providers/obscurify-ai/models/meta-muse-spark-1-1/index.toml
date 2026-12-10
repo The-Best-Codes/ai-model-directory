@@ -1,5 +1,5 @@
 id = "meta/muse-spark-1.1"
-name = "Meta: Muse Spark 1.1"
+name = "Muse Spark 1.1 (Meta)"
 
 [features]
 attachment = true

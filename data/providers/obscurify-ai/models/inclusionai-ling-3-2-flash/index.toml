@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.2-flash"
-name = "Ling 3.2 Flash"
+name = "Ling 3.2 Flash (DeepInfra)"
 
 [features]
 attachment = true

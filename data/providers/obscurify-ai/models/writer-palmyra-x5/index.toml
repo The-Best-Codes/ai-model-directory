@@ -1,5 +1,5 @@
 id = "writer/palmyra-x5"
-name = "Amazon Bedrock: Palmyra X5"
+name = "Palmyra X5 (Amazon Bedrock)"
 
 [features]
 attachment = false

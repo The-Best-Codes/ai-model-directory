@@ -1,5 +1,5 @@
 id = "gemini-omni-flash"
-name = "Gemini Omni Flash"
+name = "Gemini Omni 1.2 Flash"
 
 [features]
 attachment = true

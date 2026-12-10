@@ -1,0 +1,23 @@
+id = "qwen/qwen2.5-vl-3b-instruct"
+name = "Qwen/Qwen2.5-VL-3B-Instruct"
+open_weights = true
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01688
+input = 0.3376
+output = 1.688

@@ -1,5 +1,5 @@
 id = "qwen/qwen3-vl-30b-a3b-instruct"
-name = "DeepInfra: Qwen3 VL 30B A3B Instruct"
+name = "Qwen3 VL 30B A3B Instruct (DeepInfra)"
 
 [features]
 attachment = true

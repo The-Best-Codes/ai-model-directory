@@ -1,6 +1,6 @@
 id = "qwen/qwen3-next-80b-a3b-instruct"
 name = "Qwen: Qwen3 Next 80B A3B Instruct"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = false

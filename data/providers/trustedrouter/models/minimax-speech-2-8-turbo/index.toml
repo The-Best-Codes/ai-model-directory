@@ -1,0 +1,13 @@
+id = "minimax/speech-2.8-turbo"
+name = "MiniMax: Speech 2.8 TURBO"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

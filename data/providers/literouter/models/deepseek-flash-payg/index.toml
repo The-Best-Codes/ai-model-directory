@@ -5,6 +5,6 @@ name = "DeepSeek Flash (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0125
-input = 0.0995
-output = 0.1989
+cache_read = 0.0023
+input = 0.0236
+output = 0.0472

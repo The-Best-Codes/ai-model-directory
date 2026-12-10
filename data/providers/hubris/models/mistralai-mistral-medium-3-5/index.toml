@@ -1,6 +1,6 @@
 id = "mistralai/mistral-medium-3-5"
 name = "Mistral: Mistral Medium 3.5"
-release_date = "1796811021"
+release_date = "1796908950"
 
 [features]
 attachment = true

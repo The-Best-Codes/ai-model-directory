@@ -1,0 +1,18 @@
+id = "mistral-medium-free"
+name = "Mistral Medium Free"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0139947393463
+input = 0.149999999989
+output = 0.75

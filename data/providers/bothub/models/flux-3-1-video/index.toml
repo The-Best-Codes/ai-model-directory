@@ -1,0 +1,9 @@
+id = "flux-3-1-video"
+name = "Flux 3.1 Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

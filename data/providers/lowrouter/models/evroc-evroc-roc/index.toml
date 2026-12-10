@@ -1,0 +1,19 @@
+id = "evroc/evroc/roc"
+name = "evroc/evroc/roc"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5433714
+input = 2.716857
+output = 10.867428

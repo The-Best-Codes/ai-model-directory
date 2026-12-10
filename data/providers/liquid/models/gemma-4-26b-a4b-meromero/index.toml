@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-meromero"
 name = "gemma-4-26b-a4b-meromero"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.060144
-input = 0.120288
-output = 0.380912
+cache_read = 0.05998014
+input = 0.11996028
+output = 0.37987422

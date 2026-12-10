@@ -1,0 +1,7 @@
+id = "lightricks/ltx-2.5/audio-to-video/fast"
+name = "LTX 2.5 Audio to Video Fast"
+release_date = "1786406400"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "video" ]

@@ -1,5 +1,5 @@
 id = "openai/gpt-4.1-nano"
-name = "Azure: GPT-4.1 Nano"
+name = "GPT-4.1 Nano (Azure)"
 
 [features]
 attachment = true

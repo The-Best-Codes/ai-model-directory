@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash-cybersecurity"
-name = "Aoru AI: GLM 5.3 Flash Cybersecurity"
+name = "GLM 5.3 Flash Cybersecurity (Aoru AI)"
 
 [features]
 attachment = true

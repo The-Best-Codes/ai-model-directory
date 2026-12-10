@@ -1,5 +1,5 @@
 id = "qwen/qwen3.6-max-preview"
-name = "Alibaba: Qwen3.6 Max Preview"
+name = "Qwen3.6 Max Preview (Alibaba)"
 
 [features]
 attachment = false

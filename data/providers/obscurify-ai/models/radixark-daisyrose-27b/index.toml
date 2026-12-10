@@ -1,5 +1,5 @@
 id = "radixark/daisyrose-27b"
-name = "DeepInfra: DaisyRose 27B"
+name = "DaisyRose 27B (DeepInfra)"
 
 [features]
 attachment = true

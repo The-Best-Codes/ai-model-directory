@@ -1,5 +1,5 @@
 id = "tee/llama-3.3-70b"
-name = "Phala: Llama 3.3 70B TEE"
+name = "Llama 3.3 70B TEE (Phala)"
 
 [features]
 attachment = false

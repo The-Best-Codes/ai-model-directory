@@ -1,5 +1,6 @@
 id = "mureka/v8/remix"
 name = "Mureka 8 Remix"
+release_date = "1779408000"
 
 [modalities]
 input = [ "text" ]

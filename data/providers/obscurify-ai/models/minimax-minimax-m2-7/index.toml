@@ -1,5 +1,5 @@
 id = "minimax/minimax-m2.7"
-name = "Groq: MiniMax M2.7"
+name = "MiniMax M2.7 (Groq)"
 
 [features]
 attachment = false

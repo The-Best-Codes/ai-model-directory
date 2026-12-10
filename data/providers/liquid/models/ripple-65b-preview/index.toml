@@ -1,6 +1,6 @@
 id = "ripple-65b-preview"
 name = "ripple-65b-preview"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0500298
-input = 0.2001192
-output = 0.6003576
+cache_read = 0.0499166
+input = 0.1996664
+output = 0.5989992

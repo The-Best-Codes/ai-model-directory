@@ -1,6 +1,6 @@
 id = "kimi-k3"
 name = "Kimi K3"
-release_date = "1796720795"
+release_date = "1796893834"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.385001
-input = 3.850001
-output = 19.250003
+cache_read = 0.385002
+input = 3.85
+output = 19.25

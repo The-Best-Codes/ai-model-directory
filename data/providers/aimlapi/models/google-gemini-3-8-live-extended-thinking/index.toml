@@ -1,5 +1,6 @@
 id = "google/gemini-3.8-live-extended-thinking"
 name = "Gemini 3.8 Live Extended Thinking"
+release_date = "1789430400"
 
 [limit]
 context = 131072

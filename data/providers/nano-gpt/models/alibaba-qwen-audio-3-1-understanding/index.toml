@@ -1,0 +1,22 @@
+id = "alibaba/qwen-audio-3.1-understanding"
+name = "Qwen Audio 3.1 Understanding"
+open_weights = false
+release_date = "1796688000"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 64000
+output = 64000
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.9
+output = 0.41

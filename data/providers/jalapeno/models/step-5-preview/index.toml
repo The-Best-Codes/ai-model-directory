@@ -13,3 +13,8 @@ context = 1048575
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 1
+output = 2.7

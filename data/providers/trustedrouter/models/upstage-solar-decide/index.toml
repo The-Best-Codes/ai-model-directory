@@ -1,0 +1,16 @@
+id = "upstage/solar-decide"
+name = "Solar Decide"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 512000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0

@@ -1,6 +1,6 @@
 id = "gemini-2.5-pro"
 name = "gemini-2.5-pro"
-release_date = "1796812550"
+release_date = "1796910770"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1252585
-input = 1.252585
-output = 10.02068
+cache_read = 0.125036875
+input = 1.25036875
+output = 10.00295

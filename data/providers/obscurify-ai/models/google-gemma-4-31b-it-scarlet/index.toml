@@ -1,5 +1,5 @@
 id = "google/gemma-4-31b-it-scarlet"
-name = "Aoru AI: Gemma 4 31B Scarlet"
+name = "Gemma 4 31B Scarlet (Aoru AI)"
 
 [features]
 attachment = true

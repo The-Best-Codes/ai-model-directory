@@ -1,6 +1,6 @@
 id = "glm-5-turbo:payg"
 name = "GLM 5 Turbo (Pay As You Go)"
-release_date = "1773532800"
+release_date = "1768435200"
 
 [features]
 attachment = false
@@ -19,5 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.121
-input = 1.3896
-output = 4.6318
+input = 1.2916
+output = 4.3053

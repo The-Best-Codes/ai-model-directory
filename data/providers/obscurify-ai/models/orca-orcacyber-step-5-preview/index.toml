@@ -1,5 +1,5 @@
 id = "orca/orcacyber-step-5-preview"
-name = "OrcaRouter: OrcaCyber Step 5 Preview"
+name = "OrcaCyber Step 5 Preview (OrcaRouter)"
 
 [features]
 attachment = true
