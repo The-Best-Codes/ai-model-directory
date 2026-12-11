@@ -1,0 +1,22 @@
+id = "microsoft/phi-3.5-mini-instruct"
+name = "microsoft/Phi-3.5-mini-instruct"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.422
+output = 0.844

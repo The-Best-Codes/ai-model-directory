@@ -1,13 +1,10 @@
 id = "magistral-small:payg"
 name = "Magistral Small (Pay As You Go)"
 
-[limit]
-context = 128000
-
 [modalities]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0048
-input = 0.032
-output = 0.0984
+cache_read = 0.0045
+input = 0.0314
+output = 0.0941

@@ -1,9 +1,0 @@
-id = "whisper-1"
-name = "Whisper"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "audio" ]
-output = [ "text" ]

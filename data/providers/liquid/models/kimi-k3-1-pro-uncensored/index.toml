@@ -1,6 +1,6 @@
 id = "kimi-k3.1-pro-uncensored"
 name = "kimi-k3.1-pro-uncensored"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.5997666
-input = 2.5989886
-output = 12.4951375
+cache_read = 0.599148
+input = 2.596308
+output = 12.48225

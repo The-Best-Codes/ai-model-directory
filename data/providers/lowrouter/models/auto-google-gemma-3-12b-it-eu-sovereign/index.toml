@@ -1,0 +1,18 @@
+id = "auto/google/gemma-3-12b-it/eu-sovereign"
+name = "auto/google/gemma-3-12b-it/eu-sovereign"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0509168137296
+cache_write = 0.356416611756
+input = 0.356416611756
+output = 0.458249154863

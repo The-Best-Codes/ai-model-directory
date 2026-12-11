@@ -1,6 +1,6 @@
 id = "meta-llama/llama-guard-4-12b"
 name = "Meta: Llama Guard 4 12B"
-release_date = "1745878562"
+release_date = "1745971200"
 
 [features]
 attachment = true
@@ -11,7 +11,7 @@ tool_call = false
 
 [limit]
 context = 163840
-output = 131072
+output = 16384
 
 [modalities]
 input = [ "image", "text" ]

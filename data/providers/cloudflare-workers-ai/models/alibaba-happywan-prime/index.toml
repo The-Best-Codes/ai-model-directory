@@ -1,0 +1,6 @@
+id = "alibaba/happywan-prime"
+name = "HappyWan Prime"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

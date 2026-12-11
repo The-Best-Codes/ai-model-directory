@@ -1,6 +1,6 @@
 id = "mimo-v2.5:thinking"
 name = "mimo-v2.5:thinking"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.084415952
-input = 0.422079758
-output = 2.11039879
+cache_read = 0.084448108
+input = 0.42224054
+output = 2.1112027

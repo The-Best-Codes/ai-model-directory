@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-cybersecurity"
 name = "gemma-4-26b-a4b-it-cybersecurity"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.052824605
-input = 0.10564921
-output = 0.33455583
+cache_read = 0.052907554
+input = 0.105815107
+output = 0.335081173

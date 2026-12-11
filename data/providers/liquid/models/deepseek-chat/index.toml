@@ -1,6 +1,6 @@
 id = "deepseek-chat"
 name = "deepseek-chat"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.28972566
-input = 0.28972566
-output = 1.15890264
+cache_read = 0.28988052
+input = 0.28988052
+output = 1.15952208

@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v8.1/edit"
+name = "Midjourney V8.1 Canvas Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

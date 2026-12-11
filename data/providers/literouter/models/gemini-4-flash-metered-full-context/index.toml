@@ -1,9 +1,0 @@
-id = "gemini-4-flash:metered:full-context"
-name = "Gemini 4 Flash (Metered, Full Context)"
-
-[modalities]
-output = [ "text" ]
-
-[pricing]
-input = 0.825
-output = 4.125

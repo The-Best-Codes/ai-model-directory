@@ -1,0 +1,19 @@
+id = "auto/qwen/qwen4-35b-a3b/us"
+name = "auto/qwen/qwen4-35b-a3b/us"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0030557028088
+cache_write = 0.0610999596052
+input = 0.0610999596052
+output = 0.366599757631

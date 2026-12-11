@@ -1,6 +1,6 @@
 id = "kimi-k3.1-pro"
 name = "Kimi K3.1 Pro"
-release_date = "1796893834"
+release_date = "1796893809"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.256669
-input = 2.566669
-output = 12.833334
+cache_read = 0.256668
+input = 2.566668
+output = 12.833336

@@ -1,6 +1,6 @@
 id = "mistral-code-latest"
 name = "mistral-code-latest"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1502751
-input = 0.3005502
-output = 0.9016506
+cache_read = 0.1501191
+input = 0.3002382
+output = 0.9007146

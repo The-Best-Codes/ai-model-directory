@@ -1,6 +1,6 @@
 id = "tencent/hy3"
-name = "Tencent: Hy3"
-release_date = "1783344048"
+name = "Tencent: Tencent Hy3"
+release_date = "1783296000"
 
 [features]
 attachment = false
@@ -11,13 +11,14 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 128000
+output = 262144
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.033
-input = 0.132
-output = 0.528
+cache_read = 0.035
+input = 0.14
+output = 0.58
+reasoning = 0

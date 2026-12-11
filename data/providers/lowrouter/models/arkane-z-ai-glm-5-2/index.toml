@@ -1,0 +1,19 @@
+id = "arkane/z-ai/glm-5.2"
+name = "arkane/z-ai/glm-5.2"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 200000
+output = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.254582984296
+input = 1.32383065086
+output = 4.27699066625

@@ -1,0 +1,15 @@
+id = "gemini-nano-banana-3"
+name = "Nano Banana 3"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 1.236
+input = 1.236
+output = 6.18

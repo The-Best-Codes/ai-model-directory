@@ -1,6 +1,6 @@
 id = "google/gemini-2.5-flash-image"
 name = "Google: Nano Banana (Gemini 2.5 Flash Image)"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

@@ -8,5 +8,5 @@ context = 1000000
 output = [ "text" ]
 
 [pricing]
-input = 3
-output = 15
+input = 2
+output = 10

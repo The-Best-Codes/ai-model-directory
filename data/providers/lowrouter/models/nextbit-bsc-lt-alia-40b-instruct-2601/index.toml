@@ -1,0 +1,16 @@
+id = "nextbit/bsc-lt/alia-40b-instruct-2601"
+name = "nextbit/bsc-lt/alia-40b-instruct-2601"
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.305499798026
+output = 0.610999596052

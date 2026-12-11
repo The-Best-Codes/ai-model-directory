@@ -2,6 +2,6 @@ id = "kimi-k3.1-pro-highspeed"
 name = "kimi-k3.1-pro-highspeed"
 
 [pricing]
-cache_read = 0.142440696576
-input = 2.84881393153
-output = 14.901575913
+cache_read = 0.142454007025
+input = 2.84908014049
+output = 14.9029683989

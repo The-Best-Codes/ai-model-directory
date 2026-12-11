@@ -1,0 +1,12 @@
+id = "veo3.1-fast"
+name = "veo3.1-fast"
+release_date = "1796999117"
+
+[limit]
+context = 32000
+input = 32000
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

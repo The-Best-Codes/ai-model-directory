@@ -1,6 +1,6 @@
 id = "fugu-max"
 name = "fugu-max"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24989825
-input = 1.999186
-output = 5.997558
+cache_read = 0.249964
+input = 1.999712
+output = 5.999136

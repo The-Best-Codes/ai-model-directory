@@ -1,6 +1,6 @@
 id = "glm-4.7-flash:thinking"
 name = "glm-4.7-flash:thinking"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.060464063
-input = 0.060464063
-output = 0.3997624
+cache_read = 0.060529464
+input = 0.060529464
+output = 0.4001948

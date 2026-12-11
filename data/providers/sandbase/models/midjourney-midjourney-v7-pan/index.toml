@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7/pan"
+name = "Midjourney V7 Pan"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

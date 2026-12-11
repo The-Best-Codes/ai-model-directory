@@ -6,7 +6,7 @@ attachment = false
 reasoning = true
 
 [pricing]
-cache_read = 0.3
+cache_read = 0.03
 cache_write = 1.25
 input = 1
 output = 3

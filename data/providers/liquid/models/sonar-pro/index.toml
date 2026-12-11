@@ -1,0 +1,22 @@
+id = "sonar-pro"
+name = "sonar-pro"
+release_date = "1796999117"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 3.000255
+input = 3.000255
+output = 15.001275

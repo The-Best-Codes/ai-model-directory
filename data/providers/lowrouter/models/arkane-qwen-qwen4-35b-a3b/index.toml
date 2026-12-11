@@ -1,0 +1,19 @@
+id = "arkane/qwen/qwen4-35b-a3b"
+name = "arkane/qwen/qwen4-35b-a3b"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0030557028088
+input = 0.0610999596052
+output = 0.366599757631

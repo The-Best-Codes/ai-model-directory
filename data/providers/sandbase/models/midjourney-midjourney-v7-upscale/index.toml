@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7/upscale"
+name = "Midjourney V7 Upscale"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

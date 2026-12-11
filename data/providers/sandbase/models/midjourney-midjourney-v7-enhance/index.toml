@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7/enhance"
+name = "Midjourney V7 Enhance"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

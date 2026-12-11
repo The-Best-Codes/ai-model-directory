@@ -2,7 +2,7 @@ id = "text-embedding-ada-002"
 name = "text-embedding-ada-002"
 
 [pricing]
-cache_read = 0.02187370248
-cache_write = 0.0273421281
-input = 0.02187370248
-output = 0.02187370248
+cache_read = 0.02187574648
+cache_write = 0.0273446831
+input = 0.02187574648
+output = 0.02187574648

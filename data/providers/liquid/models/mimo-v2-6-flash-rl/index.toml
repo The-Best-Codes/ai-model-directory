@@ -1,6 +1,6 @@
 id = "mimo-v2.6-flash-rl"
 name = "mimo-v2.6-flash-rl"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1398516
-input = 0.1398516
-output = 0.2697138
+cache_read = 0.300513
+input = 0.300513
+output = 0.2704617

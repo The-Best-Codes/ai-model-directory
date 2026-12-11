@@ -1,6 +1,6 @@
 id = "qwen4-35b-a3b-abliterated"
 name = "qwen4-35b-a3b-abliterated"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -8,8 +8,8 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 524288
-input = 524288
+context = 262144
+input = 262144
 output = 32768
 
 [modalities]
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01998636
-input = 0.1998636
-output = 1.1991816
+cache_read = 0.007487063
+input = 0.04991375
+output = 0.159724

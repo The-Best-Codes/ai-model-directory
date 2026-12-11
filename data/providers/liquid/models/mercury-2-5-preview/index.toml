@@ -1,6 +1,6 @@
 id = "mercury-2.5-preview"
 name = "mercury-2.5-preview"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.003992612
-input = 0.03992612
-output = 0.14972295
+cache_read = 0.00399966
+input = 0.0399966
+output = 0.14998725

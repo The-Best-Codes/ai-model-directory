@@ -1,6 +1,6 @@
 id = "gemma-4-31b-animus-v14.1"
 name = "gemma-4-31b-animus-v14.1"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.152756271
-input = 0.305512542
-output = 0.305512542
+cache_read = 0.152890146
+input = 0.305780292
+output = 0.305780292

@@ -1,6 +1,6 @@
 id = "recraft-v4.1-text-to-image-utility"
 name = "recraft-v4.1-text-to-image-utility"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [limit]
 context = 32001

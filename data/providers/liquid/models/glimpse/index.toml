@@ -1,6 +1,6 @@
 id = "glimpse"
 name = "glimpse"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.063138789
-input = 0.63138789
-output = 3.15693945
+cache_read = 0.062979777
+input = 0.62979777
+output = 3.14898885

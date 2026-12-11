@@ -2,7 +2,7 @@ id = "gpt-image-1"
 name = "gpt-image-1"
 
 [pricing]
-cache_read = 0.6015268182
-cache_write = 3.007634091
-input = 2.4061072728
-output = 19.2488581824
+cache_read = 0.6015830282
+cache_write = 3.007915141
+input = 2.4063321128
+output = 19.2506569024

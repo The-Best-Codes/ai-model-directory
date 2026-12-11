@@ -1,6 +1,6 @@
 id = "coding-router:low"
 name = "coding-router:low"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.028004116
-input = 0.14002058
-output = 0.28004116
+cache_read = 0.027959736
+input = 0.13979868
+output = 0.27959736

@@ -1,6 +1,6 @@
 id = "ornith-1.5-35b-a3b"
 name = "ornith-1.5-35b-a3b"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05007915
-input = 0.1001583
-output = 0.4006332
+cache_read = 0.05007835
+input = 0.1001567
+output = 0.4006268

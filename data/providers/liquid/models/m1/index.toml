@@ -1,0 +1,22 @@
+id = "m1"
+name = "m1"
+release_date = "1796999117"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4007968
+input = 0.4007968
+output = 2.2043824

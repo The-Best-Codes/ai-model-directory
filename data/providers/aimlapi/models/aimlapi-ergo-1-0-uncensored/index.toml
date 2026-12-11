@@ -1,0 +1,10 @@
+id = "aimlapi/ergo-1.0-uncensored"
+name = "Ergo 1.0 Uncensored"
+release_date = "1796169600"
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

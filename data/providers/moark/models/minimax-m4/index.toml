@@ -1,0 +1,16 @@
+id = "MiniMax-M4"
+last_updated = "1796987368"
+name = "MiniMax-M4"
+release_date = "1796987368"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.7491694
+output = 2.9966776

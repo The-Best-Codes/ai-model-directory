@@ -1,7 +1,0 @@
-id = "gemini-4-hydrogen-official"
-name = "Gemini 4 Hydrogen Official"
-
-[pricing]
-cache_read = 0.0629243496
-input = 1.258486992
-output = 6.29243496

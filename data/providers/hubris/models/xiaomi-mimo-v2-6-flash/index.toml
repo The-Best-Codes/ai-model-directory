@@ -1,6 +1,6 @@
 id = "xiaomi/mimo-v2.6-flash"
 name = "Xiaomi: MiMo-V2.6-Flash"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

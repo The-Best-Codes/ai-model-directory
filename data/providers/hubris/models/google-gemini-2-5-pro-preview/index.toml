@@ -1,6 +1,6 @@
 id = "google/gemini-2.5-pro-preview"
 name = "Google: Gemini 2.5 Pro Preview 06-05"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

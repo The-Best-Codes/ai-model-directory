@@ -2,5 +2,5 @@ id = "tts-qwen3-1.7b"
 name = "tts-qwen3-1.7b"
 
 [pricing]
-input = 194.803171223
-output = 194.803171223
+input = 194.620597088
+output = 194.620597088

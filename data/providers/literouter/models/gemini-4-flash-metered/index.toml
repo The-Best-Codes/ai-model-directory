@@ -1,9 +1,0 @@
-id = "gemini-4-flash:metered"
-name = "Gemini 4 Flash (Metered)"
-
-[modalities]
-output = [ "text" ]
-
-[pricing]
-input = 0.825
-output = 4.125

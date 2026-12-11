@@ -1,6 +1,6 @@
 id = "amazon/nova-2-lite-v1"
 name = "Amazon: Nova 2 Lite"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-darksoul"
 name = "gemma-4-26b-a4b-it-darksoul"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06007782
-input = 0.12015564
-output = 0.38049286
+cache_read = 0.06007428
+input = 0.12014856
+output = 0.38047044

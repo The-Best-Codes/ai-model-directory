@@ -1,0 +1,18 @@
+id = "nextbit/google/gemma-4-31b-it"
+name = "nextbit/google/gemma-4-31b-it"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0763752205944
+input = 0.127292034324
+output = 0.34623346588

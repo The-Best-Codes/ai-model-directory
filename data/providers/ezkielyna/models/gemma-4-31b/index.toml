@@ -2,6 +2,6 @@ id = "gemma-4-31b"
 name = "gemma-4-31b"
 
 [pricing]
-cache_read = 0.047012498655
-input = 0.18804999462
-output = 0.56414998386
+cache_read = 0.0469684374305
+input = 0.187873749722
+output = 0.563621249165

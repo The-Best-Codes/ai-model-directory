@@ -1,5 +1,5 @@
 id = "aleph-alpha/kolibri-1"
-name = "Kolibri 1 (Munito)"
+name = "Kolibri 1"
 
 [features]
 attachment = false

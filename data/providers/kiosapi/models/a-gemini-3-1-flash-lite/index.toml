@@ -1,0 +1,8 @@
+id = "[A]gemini-3.1-flash-lite"
+name = "[A]gemini-3.1-flash-lite"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

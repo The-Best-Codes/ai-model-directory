@@ -2,5 +2,4 @@ id = "artemis-v1.1-uncensored"
 name = "artemis-v1.1-uncensored"
 
 [features]
-reasoning = true
 tool_call = true

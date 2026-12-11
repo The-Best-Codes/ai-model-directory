@@ -1,6 +1,6 @@
 id = "l3.1-70b-celeste-v0.1-bf16"
 name = "l3.1-70b-celeste-v0.1-bf16"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.245946115
-input = 0.491892229
-output = 0.491892229
+cache_read = 0.246539687
+input = 0.493079373
+output = 0.493079373

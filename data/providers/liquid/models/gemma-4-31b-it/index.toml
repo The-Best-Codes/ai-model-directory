@@ -1,22 +1,22 @@
 id = "gemma-4-31b-it"
 name = "gemma-4-31b-it"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
-attachment = true
-structured_output = true
+attachment = false
+structured_output = false
 tool_call = true
 
 [limit]
 context = 262144
 input = 262144
-output = 131072
+output = 8192
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
 cache_read = 0.0664125
 input = 0.170775
-output = 0.35
+output = 0.483

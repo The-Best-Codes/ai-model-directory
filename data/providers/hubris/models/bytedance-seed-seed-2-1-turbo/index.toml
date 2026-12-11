@@ -1,6 +1,6 @@
 id = "bytedance-seed/seed-2-1-turbo"
 name = "ByteDance Seed: Seed 2.1 Turbo"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

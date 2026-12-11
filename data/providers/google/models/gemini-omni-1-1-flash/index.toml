@@ -9,7 +9,3 @@ temperature = true
 context = 131072
 input = 131072
 output = 65536
-
-[pricing]
-input = 1.5
-output = 9

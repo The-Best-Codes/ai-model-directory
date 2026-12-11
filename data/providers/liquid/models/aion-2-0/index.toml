@@ -1,6 +1,6 @@
 id = "aion-2.0"
 name = "aion-2.0"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.199792
-input = 0.799168
-output = 1.598336
+cache_read = 0.200284
+input = 0.801136
+output = 1.602272

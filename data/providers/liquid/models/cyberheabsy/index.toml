@@ -1,6 +1,6 @@
 id = "cyberheabsy"
 name = "cyberheabsy"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.274835825
-input = 1.4991045
-output = 4.4973135
+cache_read = 0.2746392
+input = 1.498032
+output = 4.494096

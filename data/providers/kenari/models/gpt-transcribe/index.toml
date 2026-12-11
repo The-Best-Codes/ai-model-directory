@@ -1,9 +1,0 @@
-id = "gpt-transcribe"
-name = "GPT Transcribe"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "audio" ]
-output = [ "text" ]

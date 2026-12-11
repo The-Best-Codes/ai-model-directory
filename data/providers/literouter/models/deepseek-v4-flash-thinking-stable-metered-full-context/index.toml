@@ -1,0 +1,12 @@
+id = "deepseek-v4-flash-thinking-stable:metered:full-context"
+name = "DeepSeek V4 Flash Thinking Stable (Metered, Full Context)"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0.44
+output = 1.32

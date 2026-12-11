@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-shadowsiren"
 name = "gemma-4-26b-a4b-it-shadowsiren"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05989848
-input = 0.11979696
-output = 0.37935704
+cache_read = 0.06008658
+input = 0.12017316
+output = 0.38054834

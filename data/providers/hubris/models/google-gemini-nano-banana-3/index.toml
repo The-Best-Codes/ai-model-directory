@@ -1,11 +1,11 @@
 id = "google/gemini-nano-banana-3"
 name = "Google: Nano Banana 3"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = true
 tool_call = true
 

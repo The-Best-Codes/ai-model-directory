@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v8.1/remove-bg"
+name = "Midjourney V8.1 Remove Background"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -2,6 +2,6 @@ id = "qwen3.8-max-preview"
 name = "qwen3.8-max-preview"
 
 [pricing]
-cache_read = 0.0897653012993
-input = 0.897653012993
-output = 2.69295903898
+cache_read = 0.0896811711379
+input = 0.896811711379
+output = 2.69043513414

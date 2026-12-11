@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v8.2/remix"
+name = "Midjourney V8.2 Remix"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

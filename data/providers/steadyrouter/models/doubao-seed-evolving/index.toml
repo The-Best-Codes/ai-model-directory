@@ -2,7 +2,7 @@ id = "doubao-seed-evolving"
 name = "doubao-seed-evolving"
 
 [pricing]
-cache_read = 0.174989619796
-cache_write = 1.09368512373
-input = 0.874948098981
-output = 4.37474049491
+cache_read = 0.175005971796
+cache_write = 1.09378732373
+input = 0.875029858981
+output = 4.37514929491

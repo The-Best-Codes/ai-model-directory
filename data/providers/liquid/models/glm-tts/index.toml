@@ -1,6 +1,6 @@
 id = "glm-tts"
 name = "glm-tts"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [limit]
 context = 8192

@@ -1,6 +1,6 @@
 id = "meta-llama/llama-4-maverick"
 name = "Meta: Llama 4 Maverick"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

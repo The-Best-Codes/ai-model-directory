@@ -1,0 +1,18 @@
+id = "auto/bsc-lt/alia-40b-instruct-2601/eu"
+name = "auto/bsc-lt/alia-40b-instruct-2601/eu"
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.305499798026
+cache_write = 0.305499798026
+input = 0.305499798026
+output = 0.610999596052

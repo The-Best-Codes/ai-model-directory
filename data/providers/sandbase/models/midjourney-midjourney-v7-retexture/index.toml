@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7/retexture"
+name = "Midjourney V7 Retexture"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

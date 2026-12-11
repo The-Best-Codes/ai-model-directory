@@ -1,0 +1,11 @@
+id = "meta/muse-ember-1.1"
+name = "Muse Ember 1.1"
+release_date = "1796688000"
+
+[limit]
+context = 1048576
+output = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

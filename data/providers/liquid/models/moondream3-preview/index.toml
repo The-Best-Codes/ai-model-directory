@@ -1,6 +1,6 @@
 id = "moondream3-preview"
 name = "moondream3-preview"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1496334
-input = 0.2992668
-output = 2.49389
+cache_read = 0.1499235
+input = 0.299847
+output = 2.498725

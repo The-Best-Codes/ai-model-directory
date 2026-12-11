@@ -1,8 +1,9 @@
 id = "flint-v1.1-free"
-last_updated = "1796774400"
+knowledge_cutoff = "1780272000"
+last_updated = "1796169600"
 name = "Flint 1.1 Free"
-open_weights = false
-release_date = "1796774400"
+open_weights = true
+release_date = "1796169600"
 
 [features]
 attachment = false

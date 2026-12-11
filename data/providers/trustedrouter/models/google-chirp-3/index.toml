@@ -1,0 +1,13 @@
+id = "google/chirp-3"
+name = "Chirp 3"
+open_weights = false
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

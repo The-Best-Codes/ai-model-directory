@@ -1,0 +1,19 @@
+id = "auto/google/gemma-2-27b-it/eu"
+name = "auto/google/gemma-2-27b-it/eu"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+output = 2048
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.66191532543
+cache_write = 0.66191532543
+input = 0.66191532543
+output = 0.66191532543

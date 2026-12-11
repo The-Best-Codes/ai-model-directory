@@ -2,6 +2,6 @@ id = "qwen3.5-flash"
 name = "Qwen3.5 Flash"
 
 [pricing]
-cache_read = 0.02516973984
-input = 0.1258486992
-output = 1.258486992
+cache_read = 0.02517209184
+input = 0.1258604592
+output = 1.258604592

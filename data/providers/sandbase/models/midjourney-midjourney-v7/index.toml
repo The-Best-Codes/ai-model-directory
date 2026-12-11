@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7"
+name = "Midjourney V7"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7/upload-paint"
+name = "Midjourney V7 Upload Paint"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

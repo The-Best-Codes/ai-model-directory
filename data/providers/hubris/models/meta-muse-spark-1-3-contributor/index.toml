@@ -1,6 +1,6 @@
 id = "meta/muse-spark-1.3-contributor"
 name = "Meta: Muse Spark 1.3 Contributor"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

@@ -1,6 +1,6 @@
 id = "grok-4.20-non-reasoning"
 name = "grok-4.20-non-reasoning"
-release_date = "1796883449"
+release_date = "1796977166"
 
 [features]
 attachment = true

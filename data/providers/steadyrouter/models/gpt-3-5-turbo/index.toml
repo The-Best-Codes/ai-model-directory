@@ -2,7 +2,7 @@ id = "gpt-3.5-turbo"
 name = "gpt-3.5-turbo"
 
 [pricing]
-cache_read = 0.48122145456
-cache_write = 0.6015268182
-input = 0.48122145456
-output = 1.44366436368
+cache_read = 0.48126642256
+cache_write = 0.6015830282
+input = 0.48126642256
+output = 1.44379926768

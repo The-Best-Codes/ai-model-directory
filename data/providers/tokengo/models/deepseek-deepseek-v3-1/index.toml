@@ -2,6 +2,6 @@ id = "deepseek/deepseek-v3.1"
 name = "deepseek/deepseek-v3.1"
 
 [pricing]
-cache_read = 0.06562110744
-input = 0.20780017356
-output = 0.77651643804
+cache_read = 0.06562723944
+input = 0.20781959156
+output = 0.77658900004

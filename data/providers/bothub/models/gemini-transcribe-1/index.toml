@@ -1,0 +1,16 @@
+id = "gemini-transcribe-1"
+name = "Gemini Transcribe 1"
+
+[features]
+attachment = true
+reasoning = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 1048576
+output = 32000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]

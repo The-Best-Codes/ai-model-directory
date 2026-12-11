@@ -1,0 +1,13 @@
+id = "google/google/gemini-transcribe-1"
+name = "google/google/gemini-transcribe-1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.27291383713
+output = 7.63748302278

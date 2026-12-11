@@ -1,6 +1,6 @@
 id = "holo3-35b-a3b"
 name = "holo3-35b-a3b"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.125278375
-input = 0.25055675
-output = 1.8040086
+cache_read = 0.125308625
+input = 0.25061725
+output = 1.8044442

@@ -3,7 +3,6 @@ name = "Conatus Free"
 release_date = "1792800000"
 
 [features]
-attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -13,7 +12,7 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

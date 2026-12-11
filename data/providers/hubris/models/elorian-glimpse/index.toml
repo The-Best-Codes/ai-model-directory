@@ -1,6 +1,6 @@
 id = "elorian/glimpse"
 name = "Elorian: Glimpse"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

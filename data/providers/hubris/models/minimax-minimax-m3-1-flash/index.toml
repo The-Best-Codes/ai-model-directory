@@ -1,6 +1,6 @@
 id = "minimax/minimax-m3.1-flash"
 name = "MiniMax: MiniMax M3.1 Flash"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

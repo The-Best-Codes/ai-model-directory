@@ -1,6 +1,6 @@
 id = "mistral-large"
 name = "mistral-large"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2001928
-input = 2.007933784
-output = 6.006784964
+cache_read = 0.1996642
+input = 2.002631926
+output = 5.990924321

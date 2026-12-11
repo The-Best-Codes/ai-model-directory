@@ -1,0 +1,19 @@
+id = "arkane/moonshotai/kimi-k3.1-pro"
+name = "arkane/moonshotai/kimi-k3.1-pro"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.203667254918
+input = 2.03666279002
+output = 10.183310697

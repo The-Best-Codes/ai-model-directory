@@ -1,6 +1,6 @@
 id = "gpt-audio-mini"
 name = "gpt-audio-mini"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,7 +17,7 @@ input = [ "file", "text" ]
 output = [ "audio", "text" ]
 
 [pricing]
-cache_read = 0.5999088
-input = 0.5999088
-output = 2.3996352
-output_audio = 19.99696
+cache_read = 0.6013566
+input = 0.6013566
+output = 2.4054264
+output_audio = 20.04522

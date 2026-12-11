@@ -1,0 +1,19 @@
+id = "arkane/deepseek/deepseek-v4-pro"
+name = "arkane/deepseek/deepseek-v4-pro"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.152750441189
+input = 1.73116299199
+output = 3.46232598399

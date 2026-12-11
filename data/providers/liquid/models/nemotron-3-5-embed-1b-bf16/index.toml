@@ -1,6 +1,6 @@
 id = "nemotron-3.5-embed-1b-bf16"
 name = "nemotron-3.5-embed-1b-bf16"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [limit]
 context = 32768
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.01497192
+input = 0.015013725

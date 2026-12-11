@@ -2,7 +2,7 @@ id = "gpt-5-mini-2025-08-07"
 name = "gpt-5-mini-2025-08-07"
 
 [pricing]
-cache_read = 0.0120305484836
-cache_write = 0.150381704911
-input = 0.120305484908
-output = 0.962443879262
+cache_read = 0.0120316726847
+cache_write = 0.150395757411
+input = 0.120316726919
+output = 0.962533815353

@@ -1,6 +1,6 @@
 id = "deepseek-v4.1-flash-1017-abliterated:thinking"
 name = "deepseek-v4.1-flash-1017-abliterated:thinking"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.007506533
-input = 0.375326625
-output = 1.5013065
+cache_read = 0.00751683
+input = 0.3758415
+output = 1.503366

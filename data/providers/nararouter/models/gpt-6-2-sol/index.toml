@@ -1,5 +1,5 @@
 id = "gpt-6.2-sol"
-name = "gpt-6.2-sol"
+name = "GPT 6.2 SOL"
 
 [features]
 attachment = true
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0149258070135
-input = 0.199010760198
-output = 0.995053800991
+cache_read = 0.0148971245467
+input = 0.198628327307
+output = 0.993141636535

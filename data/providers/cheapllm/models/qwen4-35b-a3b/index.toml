@@ -3,4 +3,4 @@ name = "qwen4-35b-a3b"
 release_date = "1796774400"
 
 [limit]
-context = 262144
+context = 1048576

@@ -1,0 +1,19 @@
+id = "auto/qwen/qwen3-14b/europe"
+name = "auto/qwen/qwen3-14b/europe"
+
+[features]
+attachment = false
+
+[limit]
+context = 40960
+output = 40960
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.17311673294
+cache_write = 0.17311673294
+input = 0.17311673294
+output = 0.34623346588

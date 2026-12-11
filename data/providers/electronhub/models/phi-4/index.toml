@@ -4,7 +4,7 @@ name = "Microsoft: Phi 4"
 [features]
 attachment = false
 reasoning = false
-tool_call = true
+tool_call = false
 
 [limit]
 context = 16000

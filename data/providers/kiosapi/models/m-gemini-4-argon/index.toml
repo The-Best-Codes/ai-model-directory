@@ -1,8 +1,0 @@
-id = "[M]gemini-4-argon"
-name = "[M]gemini-4-argon"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

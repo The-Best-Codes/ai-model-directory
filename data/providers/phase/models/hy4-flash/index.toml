@@ -1,5 +1,5 @@
 id = "hy4-flash"
-name = "Hy4 Flash"
+name = "Tencent: Hy4 Flash"
 
 [features]
 attachment = true
@@ -16,5 +16,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0728
-output = 0.2923
+input = 0.0549
+output = 0.2195

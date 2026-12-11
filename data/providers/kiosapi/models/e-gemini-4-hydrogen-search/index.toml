@@ -1,0 +1,8 @@
+id = "[E]gemini-4-hydrogen-search"
+name = "[E]gemini-4-hydrogen-search"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

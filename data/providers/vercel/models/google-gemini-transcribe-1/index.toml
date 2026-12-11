@@ -1,0 +1,15 @@
+id = "google/gemini-transcribe-1"
+name = "Gemini Transcribe 1"
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.25
+input_audio = 1.25
+output = 7.5

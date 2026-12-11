@@ -2,6 +2,6 @@ id = "abliteration-abliterated-model-large-v2"
 name = "abliteration-abliterated-model-large-v2"
 
 [pricing]
-cache_read = 0.47012498655
-input = 4.7012498655
-output = 7.83557315083
+cache_read = 0.469684374305
+input = 4.69684374305
+output = 7.82822946653

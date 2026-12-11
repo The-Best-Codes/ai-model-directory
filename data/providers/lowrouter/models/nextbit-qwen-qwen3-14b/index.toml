@@ -1,0 +1,17 @@
+id = "nextbit/qwen/qwen3-14b"
+name = "nextbit/qwen/qwen3-14b"
+
+[features]
+attachment = false
+
+[limit]
+context = 40960
+output = 40960
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.17311673294
+output = 0.34623346588

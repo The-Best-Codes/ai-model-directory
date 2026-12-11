@@ -1,6 +1,6 @@
 id = "qwen2.5-32b-instruct-abliterated"
 name = "qwen2.5-32b-instruct-abliterated"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3491551
-input = 0.6983102
-output = 0.6983102
+cache_read = 0.35032025
+input = 0.7006405
+output = 0.7006405

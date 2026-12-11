@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7/variation"
+name = "Midjourney V7 Variation"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

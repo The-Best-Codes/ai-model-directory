@@ -1,0 +1,13 @@
+id = "gemini-nano-banana-3"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

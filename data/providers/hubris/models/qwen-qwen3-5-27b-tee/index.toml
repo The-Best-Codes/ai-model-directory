@@ -1,6 +1,6 @@
 id = "qwen/qwen3.5-27b:tee"
 name = "Qwen: Qwen3.5-27B (TEE)"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0275910016871
+cache_read = 0.0690382773491
 input = 0.276274655659
 output = 2.30160003501

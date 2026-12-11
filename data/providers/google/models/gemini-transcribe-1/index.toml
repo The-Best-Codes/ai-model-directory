@@ -1,0 +1,22 @@
+id = "gemini-transcribe-1"
+last_updated = "1796083200"
+name = "Gemini Transcribe 1"
+
+[features]
+attachment = true
+reasoning = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 1048576
+input = 1048576
+output = 262144
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input_audio = 1.25
+output = 7.5

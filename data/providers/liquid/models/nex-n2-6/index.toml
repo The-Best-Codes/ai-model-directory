@@ -1,6 +1,6 @@
 id = "nex-n2.6"
 name = "nex-n2.6"
-release_date = "1796910770"
+release_date = "1796999117"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02993736
-input = 0.1496868
-output = 0.498956
+cache_read = 0.030039
+input = 0.150195
+output = 0.50065

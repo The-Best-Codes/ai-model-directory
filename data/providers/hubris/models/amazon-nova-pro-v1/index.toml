@@ -1,6 +1,6 @@
 id = "amazon/nova-pro-v1"
 name = "Amazon: Nova Pro 1.0"
-release_date = "1796908950"
+release_date = "1796998588"
 
 [features]
 attachment = true

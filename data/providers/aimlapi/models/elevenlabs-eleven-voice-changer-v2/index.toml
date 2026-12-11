@@ -1,0 +1,7 @@
+id = "elevenlabs/eleven_voice_changer_v2"
+name = "Eleven Voice Changer v2"
+release_date = "1796860800"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

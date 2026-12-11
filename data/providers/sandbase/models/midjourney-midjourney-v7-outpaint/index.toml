@@ -1,0 +1,6 @@
+id = "midjourney/midjourney-v7/outpaint"
+name = "Midjourney V7 Outpaint"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
