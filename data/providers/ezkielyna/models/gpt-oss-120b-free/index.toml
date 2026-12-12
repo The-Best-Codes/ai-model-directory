@@ -1,0 +1,6 @@
+id = "gpt-oss-120b:free"
+name = "gpt-oss-120b:free"
+
+[pricing]
+input = 0
+output = 0

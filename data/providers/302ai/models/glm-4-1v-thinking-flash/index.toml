@@ -1,0 +1,18 @@
+id = "glm-4.1v-thinking-flash"
+last_updated = "1790231474"
+name = "glm-4.1v-thinking-flash"
+release_date = "1751939527"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 0
+output = 0

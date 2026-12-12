@@ -1,0 +1,18 @@
+id = "tencent/Hunyuan-A13B-Instruct"
+last_updated = "1762496499"
+name = "tencent/Hunyuan-A13B-Instruct"
+release_date = "1751444836"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.14
+output = 0.6

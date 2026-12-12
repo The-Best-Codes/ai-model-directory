@@ -1,6 +1,6 @@
 id = "muse-spark-1.3-contributor"
 name = "muse-spark-1.3-contributor"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.001997104
-input = 0.0998552
-output = 0.1997104
+cache_read = 0.001996544
+input = 0.0998272
+output = 0.1996544

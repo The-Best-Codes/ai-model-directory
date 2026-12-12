@@ -1,0 +1,18 @@
+id = "gpt-6.3-astra"
+name = "GPT 6.3 Astra"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0900000000217
+input = 0.959999999978
+output = 4.8

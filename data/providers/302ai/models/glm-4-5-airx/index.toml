@@ -1,0 +1,18 @@
+id = "glm-4.5-airx"
+last_updated = "1792748772"
+name = "glm-4.5-airx"
+release_date = "1753712122"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.572
+output = 1.714

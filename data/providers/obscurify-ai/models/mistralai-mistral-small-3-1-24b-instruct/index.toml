@@ -1,5 +1,5 @@
 id = "mistralai/mistral-small-3.1-24b-instruct"
-name = "Mistral Small 3.1 24B (2503)"
+name = "Mistral Small 3.1 24B (2503) (Cloudflare)"
 
 [features]
 attachment = true
@@ -12,7 +12,5 @@ context = 128000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0585
-cache_write = 0.14625
-input = 0.117
-output = 0.351
+input = 0.4563
+output = 0.7215

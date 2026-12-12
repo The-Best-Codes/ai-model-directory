@@ -1,4 +1,4 @@
-id = "gemini-3-1-pro-preview"
+id = "gemini-3.1-pro-preview"
 last_updated = "1772788226"
 name = "gemini-3.1-pro-preview"
 release_date = "1771521769"
@@ -9,11 +9,8 @@ reasoning = false
 structured_output = false
 tool_call = true
 
-[limit]
-context = 1000000
-
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]

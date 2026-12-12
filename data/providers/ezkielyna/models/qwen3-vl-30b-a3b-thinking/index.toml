@@ -2,6 +2,6 @@ id = "qwen3-vl-30b-a3b-thinking"
 name = "qwen3-vl-30b-a3b-thinking"
 
 [pricing]
-cache_read = 0.0587105467881
-input = 0.391403645254
-output = 1.40905312291
+cache_read = 0.0587298161273
+input = 0.391532107515
+output = 1.40951558705

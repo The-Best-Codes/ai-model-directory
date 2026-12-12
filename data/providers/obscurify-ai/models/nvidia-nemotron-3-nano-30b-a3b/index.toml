@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-nano-30b-a3b"
-name = "Nvidia Nemotron 3 Nano 30B (Novita)"
+name = "Nvidia Nemotron 3 Nano 30B (Nebius)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 262144
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.01404
-cache_write = 0.08775
-input = 0.0702
-output = 0.2808
+cache_read = 0.0156
+input = 0.078
+output = 0.312

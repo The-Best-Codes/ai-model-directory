@@ -2,4 +2,6 @@ id = "deepseek-v4-flash-0731-uncensored"
 name = "deepseek-v4-flash-0731-uncensored"
 
 [features]
+reasoning = true
+structured_output = true
 tool_call = true

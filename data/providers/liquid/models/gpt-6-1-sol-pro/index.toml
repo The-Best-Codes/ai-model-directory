@@ -1,6 +1,6 @@
 id = "gpt-6.1-sol-pro"
 name = "gpt-6.1-sol-pro"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1000429
-input = 2.000858
-output = 10.00429
+cache_read = 0.0999195
+input = 1.99839
+output = 9.99195

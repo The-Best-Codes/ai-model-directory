@@ -1,0 +1,18 @@
+id = "inclusionAI/Ling-mini-2.0"
+last_updated = "1762165244"
+name = "inclusionAI/Ling-mini-2.0"
+release_date = "1757503761"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0715
+output = 0.286

@@ -1,6 +1,6 @@
 id = "gemma-sea-lion-v4-27b-it"
 name = "gemma-sea-lion-v4-27b-it"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11995608
-input = 0.23991216
-output = 0.47982432
+cache_read = 0.1197084
+input = 0.2394168
+output = 0.4788336

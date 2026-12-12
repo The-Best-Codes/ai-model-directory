@@ -1,0 +1,16 @@
+id = "cloudflare/clef-2"
+name = "Cloudflare: clef-2"
+release_date = "1797027954"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 64000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.24

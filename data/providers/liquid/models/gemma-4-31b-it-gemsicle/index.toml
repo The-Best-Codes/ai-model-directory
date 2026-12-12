@@ -1,6 +1,6 @@
 id = "gemma-4-31b-it-gemsicle"
 name = "gemma-4-31b-it-gemsicle"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05004855
-input = 0.1000971
-output = 0.45043695
+cache_read = 0.0499811
+input = 0.0999622
+output = 0.4498299

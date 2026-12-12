@@ -1,0 +1,18 @@
+id = "THUDM/GLM-4-32B-0414"
+last_updated = "1762164632"
+name = "THUDM/GLM-4-32B-0414"
+release_date = "1744736790"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07
+output = 0.07

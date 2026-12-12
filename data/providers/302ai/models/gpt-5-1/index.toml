@@ -1,0 +1,18 @@
+id = "gpt-5.1"
+last_updated = "1765420645"
+name = "gpt-5.1"
+release_date = "1763110518"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.25
+output = 10

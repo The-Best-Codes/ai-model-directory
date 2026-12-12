@@ -1,0 +1,18 @@
+id = "o4-mini-deep-research"
+last_updated = "1764569854"
+name = "o4-mini-deep-research"
+release_date = "1751274616"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 2
+output = 8

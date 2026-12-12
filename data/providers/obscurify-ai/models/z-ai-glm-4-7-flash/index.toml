@@ -1,5 +1,5 @@
 id = "z-ai/glm-4.7-flash"
-name = "GLM 4.7 Flash"
+name = "GLM 4.7 Flash (Cloudflare)"
 
 [features]
 attachment = false
@@ -12,7 +12,5 @@ context = 200000
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.070785
-cache_write = 0.08848125
-input = 0.070785
-output = 0.468
+input = 0.07865
+output = 0.52

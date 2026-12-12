@@ -1,6 +1,6 @@
 id = "codestral-2508"
 name = "codestral-2508"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14976675
-input = 0.2995335
-output = 0.8986005
+cache_read = 0.150108
+input = 0.300216
+output = 0.900648

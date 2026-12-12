@@ -1,8 +1,8 @@
 id = "MiniMaxAI/MiniMax-M2.5"
-name = "MiniMax AI: MiniMax-M2.5 (H200)"
+name = "MiniMaxAI/MiniMax-M2.5"
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

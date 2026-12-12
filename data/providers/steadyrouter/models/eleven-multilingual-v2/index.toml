@@ -2,7 +2,7 @@ id = "eleven_multilingual_v2"
 name = "eleven_multilingual_v2"
 
 [pricing]
-cache_read = 105.003583104
-cache_write = 131.25447888
-input = 105.003583104
-output = 105.003583104
+cache_read = 104.882064384
+cache_write = 131.10258048
+input = 104.882064384
+output = 104.882064384

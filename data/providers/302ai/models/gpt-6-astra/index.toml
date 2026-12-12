@@ -1,0 +1,18 @@
+id = "gpt-6-astra"
+last_updated = "1795599650"
+name = "gpt-6-astra"
+release_date = "1788772550"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 10
+output = 50

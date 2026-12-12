@@ -5,6 +5,6 @@ name = "Claude Haiku 4.5 Thinking Stable (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024
-input = 0.0959
-output = 0.4793
+cache_read = 0.1032
+input = 0.4128
+output = 2.064

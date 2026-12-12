@@ -1,6 +1,6 @@
 id = "amazon/ergo-1.0:tee"
 name = "Amazon Ergo (TEE)"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = false

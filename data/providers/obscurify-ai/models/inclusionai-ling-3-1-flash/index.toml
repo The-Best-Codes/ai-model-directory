@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.1-flash"
-name = "Ling 3.1 Flash (Ant Ling (via Novita))"
+name = "Ling 3.1 Flash (Ant Digital)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 262144
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.07722
-cache_write = 0.482625
-input = 0.3861
-output = 1.1583
+cache_read = 0.078
+input = 0.39
+output = 1.17

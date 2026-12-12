@@ -1,5 +1,5 @@
 id = "perceptron/perceptron-mk1.5"
-name = "Perceptron Mk1.5"
+name = "Perceptron Mk1.5 (Perceptron)"
 
 [features]
 attachment = true
@@ -12,7 +12,5 @@ context = 36864
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.08775
-cache_write = 0.219375
-input = 0.1755
-output = 1.755
+input = 0.195
+output = 1.95

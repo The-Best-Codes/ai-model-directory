@@ -1,5 +1,5 @@
 id = "mistralai/ministral-8b-2512"
-name = "Ministral 8B (Kitani)"
+name = "Ministral 8B (Mistral)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 262144
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.01755
-cache_write = 0.219375
-input = 0.1755
-output = 0.1755
+cache_read = 0.0195
+input = 0.195
+output = 0.195

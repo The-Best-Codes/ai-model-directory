@@ -13,7 +13,7 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

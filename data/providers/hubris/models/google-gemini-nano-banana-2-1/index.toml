@@ -1,6 +1,6 @@
 id = "google/gemini-nano-banana-2.1"
 name = "Google: Nano Banana 2.1"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

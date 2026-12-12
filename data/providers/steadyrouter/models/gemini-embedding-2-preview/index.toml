@@ -2,7 +2,7 @@ id = "gemini-embedding-2-preview"
 name = "gemini-embedding-2-preview"
 
 [pricing]
-cache_read = 0.17500597184
-cache_write = 0.2187574648
-input = 0.17500597184
-output = 0.70002388736
+cache_read = 0.17480344064
+cache_write = 0.2185043008
+input = 0.17480344064
+output = 0.69921376256

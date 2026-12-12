@@ -1,0 +1,18 @@
+id = "glm-4-air-250414"
+last_updated = "1790231357"
+name = "glm-4-air-250414"
+release_date = "1744654875"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07
+output = 0.07

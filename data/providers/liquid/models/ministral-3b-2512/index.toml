@@ -1,6 +1,6 @@
 id = "ministral-3b-2512"
 name = "ministral-3b-2512"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00999225
-input = 0.0999225
-output = 0.0999225
+cache_read = 0.00999658
+input = 0.0999658
+output = 0.0999658

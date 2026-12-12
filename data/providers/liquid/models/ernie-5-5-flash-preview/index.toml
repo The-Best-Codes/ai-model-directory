@@ -1,6 +1,6 @@
 id = "ernie-5.5-flash-preview"
 name = "ernie-5.5-flash-preview"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.031982432
-input = 0.31982432
-output = 1.2992863
+cache_read = 0.0320712
+input = 0.320712
+output = 1.3028925

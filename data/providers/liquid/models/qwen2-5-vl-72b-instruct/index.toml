@@ -1,6 +1,6 @@
 id = "qwen2-5-vl-72b-instruct"
 name = "qwen2-5-vl-72b-instruct"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.349466975
-input = 0.69893395
-output = 0.69893395
+cache_read = 0.35013887
+input = 0.700277739
+output = 0.700277739

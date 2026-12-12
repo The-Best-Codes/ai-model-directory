@@ -1,5 +1,5 @@
 id = "bytedance-seed/seed-2-1-turbo"
-name = "ByteDance Seed 2.1 Turbo"
+name = "ByteDance Seed 2.1 Turbo (Seed)"
 
 [features]
 attachment = true
@@ -12,7 +12,5 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.585
-cache_write = 0.73125
-input = 0.585
-output = 2.925
+input = 0.65
+output = 3.25

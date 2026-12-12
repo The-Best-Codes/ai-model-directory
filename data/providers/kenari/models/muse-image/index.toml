@@ -5,5 +5,5 @@ name = "Muse Image"
 attachment = true
 
 [modalities]
-input = [ "image" ]
+input = [ "image", "text" ]
 output = [ "image" ]

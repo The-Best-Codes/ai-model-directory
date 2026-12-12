@@ -1,0 +1,22 @@
+id = "google/gemini-3-pro-image"
+name = "Google: Nano Banana Pro (Gemini 3 Pro Image)"
+open_weights = false
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 2.11
+output = 126.6

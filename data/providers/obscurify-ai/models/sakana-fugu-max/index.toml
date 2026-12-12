@@ -1,5 +1,5 @@
 id = "sakana/fugu-max"
-name = "Fugu Max"
+name = "Fugu Max (Sakana AI)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1000000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.2925
-cache_write = 2.925
-input = 2.34
-output = 7.02
+cache_read = 0.325
+input = 2.6
+output = 7.8

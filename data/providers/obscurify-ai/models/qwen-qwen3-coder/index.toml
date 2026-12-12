@@ -1,5 +1,5 @@
 id = "qwen/qwen3-coder"
-name = "Qwen 3 Coder 480B (Venice)"
+name = "Qwen 3 Coder 480B (DeepInfra)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 262000
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.117
-cache_write = 0.43875
-input = 0.351
-output = 1.17
+cache_read = 0.13
+input = 0.39
+output = 1.3

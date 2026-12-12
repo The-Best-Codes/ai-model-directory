@@ -1,6 +1,6 @@
 id = "manta-mini-1.0"
 name = "manta-mini-1.0"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01000883
-input = 0.02001766
-output = 0.16014128
+cache_read = 0.01001005
+input = 0.0200201
+output = 0.1601608

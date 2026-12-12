@@ -1,5 +1,5 @@
 id = "qwen/qwen3-vl-8b-instruct"
-name = "Qwen3 VL 8B Instruct"
+name = "Qwen3 VL 8B Instruct (Parasail)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 32768
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.1404
-cache_write = 0.365625
-input = 0.2925
-output = 0.8775
+cache_read = 0.156
+input = 0.325
+output = 0.975

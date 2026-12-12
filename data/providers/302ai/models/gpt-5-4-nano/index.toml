@@ -1,0 +1,18 @@
+id = "gpt-5.4-nano"
+last_updated = "1789465809"
+name = "gpt-5.4-nano"
+release_date = "1773862450"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 0.2
+output = 1.25

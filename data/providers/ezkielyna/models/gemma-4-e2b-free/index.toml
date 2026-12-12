@@ -1,0 +1,6 @@
+id = "gemma-4-e2b:free"
+name = "gemma-4-e2b:free"
+
+[pricing]
+input = 0
+output = 0

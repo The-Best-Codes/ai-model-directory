@@ -1,6 +1,6 @@
 id = "glm-5.3-flashx-legal"
 name = "glm-5.3-flashx-legal"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0750345
-input = 0.3701702
-output = 1.250575
+cache_read = 0.075170625
+input = 0.37084175
+output = 1.25284375

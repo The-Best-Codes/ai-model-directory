@@ -1,5 +1,5 @@
 id = "zai-org/GLM-5.3-Flash"
-name = "GLM-5.3-Flash-H200-dev-TP4"
+name = "GLM-5.3-Flash-B300-dev"
 
 [modalities]
 input = [ "text" ]

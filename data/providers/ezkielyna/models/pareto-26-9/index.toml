@@ -2,6 +2,6 @@ id = "pareto-26.9"
 name = "pareto-26.9"
 
 [pricing]
-cache_read = 0.391403645254
-input = 3.91403645254
-output = 11.7421093576
+cache_read = 0.391532107515
+input = 3.91532107515
+output = 11.7459632255

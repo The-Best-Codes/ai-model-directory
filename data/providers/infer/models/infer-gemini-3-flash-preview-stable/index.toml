@@ -1,0 +1,16 @@
+id = "infer/gemini-3-flash-preview:stable"
+name = "gemini-3-flash-preview (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.21
+output = 1.25

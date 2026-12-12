@@ -1,6 +1,6 @@
 id = "claude-opus-4-6:thinking:max"
 name = "claude-opus-4-6:thinking:max"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.498778
-input = 4.98778
-output = 24.9389
+cache_read = 0.500741
+input = 5.00741
+output = 25.03705

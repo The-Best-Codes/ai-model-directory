@@ -1,0 +1,13 @@
+id = "microsoft/mai-image-2.7"
+name = "microsoft/mai-image-2.7"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]
+
+[pricing]
+input = 5
+output = 5

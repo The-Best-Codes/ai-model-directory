@@ -1,0 +1,13 @@
+id = "fish-audio/s2-pro"
+name = "Fish Audio: S2 Pro"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

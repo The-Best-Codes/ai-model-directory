@@ -1,0 +1,16 @@
+id = "cloudflare/clef-2"
+name = "Cloudflare Clef 2"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.2532
+output = 0

@@ -1,0 +1,20 @@
+id = "google/gemini-2.5-pro-tts"
+name = "Google: Gemini 2.5 Pro Preview TTS"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 1.055
+output = 21.1

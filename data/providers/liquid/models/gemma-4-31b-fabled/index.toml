@@ -1,6 +1,6 @@
 id = "gemma-4-31b-fabled"
 name = "gemma-4-31b-fabled"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.152947674
-input = 0.305895348
-output = 0.305895348
+cache_read = 0.153353124
+input = 0.306706248
+output = 0.306706248

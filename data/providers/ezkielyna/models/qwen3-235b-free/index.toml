@@ -1,0 +1,6 @@
+id = "qwen3-235b:free"
+name = "qwen3-235b:free"
+
+[pricing]
+input = 0
+output = 0

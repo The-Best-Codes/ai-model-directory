@@ -1,5 +1,5 @@
 id = "meta/muse-ember"
-name = "Muse Ember (Meta)"
+name = "Muse Ember (Google)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.00468
-cache_write = 0.14625
-input = 0.117
-output = 0.585
+cache_read = 0.0052
+input = 0.13
+output = 0.65

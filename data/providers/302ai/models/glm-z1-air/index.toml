@@ -1,0 +1,18 @@
+id = "glm-z1-air"
+last_updated = "1790231383"
+name = "glm-z1-air"
+release_date = "1744654572"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07
+output = 0.07

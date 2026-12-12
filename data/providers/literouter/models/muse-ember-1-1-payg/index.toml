@@ -1,0 +1,13 @@
+id = "muse-ember-1.1:payg"
+name = "Muse Ember 1.1 (Pay As You Go)"
+
+[limit]
+context = 1048576
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0042
+input = 0.0339
+output = 0.1678

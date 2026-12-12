@@ -1,6 +1,0 @@
-id = "openai/gpt-oss-20b"
-name = "GPT OSS 20b"
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

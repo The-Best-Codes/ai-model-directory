@@ -3,7 +3,7 @@ name = "Liquid LFM 3-1.7b"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 
 [limit]
 context = 262000
@@ -13,6 +13,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00599039917197
-input = 0.0239615967422
-output = 0.0599039917741
+cache_read = 0.00598646163538
+input = 0.0239458465958
+output = 0.0598646164081

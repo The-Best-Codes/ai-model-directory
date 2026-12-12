@@ -12,7 +12,7 @@ context = 922000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.468
-cache_write = 11.7
-input = 9.36
-output = 46.8
+cache_read = 0.52
+cache_write = 13
+input = 10.4
+output = 52

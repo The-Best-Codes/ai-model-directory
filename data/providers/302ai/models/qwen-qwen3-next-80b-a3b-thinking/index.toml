@@ -1,0 +1,18 @@
+id = "Qwen/Qwen3-Next-80B-A3B-Thinking"
+last_updated = "1762165396"
+name = "Qwen/Qwen3-Next-80B-A3B-Thinking"
+release_date = "1759225122"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.143
+output = 0.572

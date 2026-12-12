@@ -1,6 +1,6 @@
 id = "google/gemma-4-26b-a4b-it:tee"
 name = "Google: Gemma 4 26B A4B  (TEE)"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

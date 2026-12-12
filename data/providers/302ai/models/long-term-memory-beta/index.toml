@@ -1,0 +1,14 @@
+id = "Long-Term Memory(Beta)"
+last_updated = "1763362264"
+name = "Long-Term Memory(Beta)"
+release_date = "1754472358"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

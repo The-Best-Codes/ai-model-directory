@@ -1,0 +1,13 @@
+id = "microsoft/mai-image-2.7-flash"
+name = "microsoft/mai-image-2.7-flash"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]
+
+[pricing]
+input = 1.75
+output = 1.75

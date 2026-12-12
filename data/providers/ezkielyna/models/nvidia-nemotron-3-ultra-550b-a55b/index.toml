@@ -2,6 +2,6 @@ id = "nvidia-nemotron-3-ultra-550b-a55b"
 name = "nvidia-nemotron-3-ultra-550b-a55b"
 
 [pricing]
-cache_read = 0.29355273394
-input = 0.978509113134
-output = 4.89254556567
+cache_read = 0.293649080636
+input = 0.978830268788
+output = 4.89415134394

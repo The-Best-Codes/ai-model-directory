@@ -1,6 +1,6 @@
 id = "qwen/qwen3-coder-next"
 name = "Qwen: Qwen3 Coder Next"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = false

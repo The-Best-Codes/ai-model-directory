@@ -1,0 +1,17 @@
+id = "liquid/lfm-3-1.7b"
+name = "LFM3-1.7B (Liquid)"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.026
+input = 0.104
+output = 0.26

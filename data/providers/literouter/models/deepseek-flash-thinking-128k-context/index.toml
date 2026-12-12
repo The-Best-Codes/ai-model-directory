@@ -3,3 +3,7 @@ name = "DeepSeek Flash Thinking (128K Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.44
+output = 1.32

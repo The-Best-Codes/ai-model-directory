@@ -1,0 +1,18 @@
+id = "gemini-4-carbon"
+last_updated = "1796284967"
+name = "gemini-4-carbon"
+release_date = "1794369090"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 4
+output = 20

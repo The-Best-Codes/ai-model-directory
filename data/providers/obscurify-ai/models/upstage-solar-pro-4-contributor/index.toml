@@ -1,5 +1,5 @@
 id = "upstage/solar-pro-4-contributor"
-name = "Solar Pro 4 Contributor"
+name = "Solar Pro 4 Contributor (Upstage)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 524288
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.02106
-cache_write = 0.131625
-input = 0.1053
-output = 0.4212
+cache_read = 0.0234
+input = 0.117
+output = 0.468

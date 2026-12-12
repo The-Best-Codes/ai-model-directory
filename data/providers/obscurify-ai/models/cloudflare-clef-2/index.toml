@@ -1,0 +1,16 @@
+id = "cloudflare/clef-2"
+name = "Clef 2 (Cloudflare)"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.312
+output = 0

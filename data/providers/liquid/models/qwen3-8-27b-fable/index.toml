@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-fable"
 name = "qwen3.8-27b-fable"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.124914
-input = 0.249828
-output = 1.498968
+cache_read = 0.124936375
+input = 0.24987275
+output = 1.4992365

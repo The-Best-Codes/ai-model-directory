@@ -1,5 +1,5 @@
 id = "aion-labs/aion-2.0"
-name = "Aion-2.0 (Aion)"
+name = "Aion-2.0 (AionLabs)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 131072
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.234
-cache_write = 1.17
-input = 0.936
-output = 1.872
+cache_read = 0.26
+input = 1.04
+output = 2.08

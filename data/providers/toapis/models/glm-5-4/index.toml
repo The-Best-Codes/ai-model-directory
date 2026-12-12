@@ -1,5 +1,5 @@
 id = "glm-5.4"
-name = "GLM"
+name = "GLM-5.4"
 open_weights = true
 release_date = "1796186836"
 
@@ -19,7 +19,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.156542879269
-cache_write = 0.782714396347
-input = 0.626171517077
-output = 2.19160030977
+cache_read = 0.156361715068
+cache_write = 0.781808575338
+input = 0.62544686027
+output = 2.18906401095

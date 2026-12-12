@@ -1,6 +1,6 @@
 id = "ideogram-v2-turbo"
 name = "ideogram-v2-turbo"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [limit]
 context = 32001

@@ -1,0 +1,18 @@
+id = "gemini-4-hydrogen"
+last_updated = "1795599713"
+name = "gemini-4-hydrogen"
+release_date = "1794567161"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

@@ -5,4 +5,4 @@ name = "Bge Multilingual Gemma2"
 context = 8000
 
 [pricing]
-input = 0.075996323
+input = 0.07550306335

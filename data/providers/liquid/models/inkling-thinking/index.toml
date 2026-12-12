@@ -1,6 +1,6 @@
 id = "inkling:thinking"
 name = "inkling:thinking"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.16999354
-input = 0.999962
-output = 4.0498461
+cache_read = 0.17036839
+input = 1.002167
+output = 4.05877635

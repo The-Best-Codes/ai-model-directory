@@ -1,6 +1,6 @@
 id = "hy3"
 name = "hy3"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.028973668
-input = 0.065940072
-output = 0.25976392
+cache_read = 0.028958617
+input = 0.065905818
+output = 0.25962898

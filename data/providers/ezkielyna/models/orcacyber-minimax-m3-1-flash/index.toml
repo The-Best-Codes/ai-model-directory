@@ -2,6 +2,6 @@ id = "orcacyber-minimax-m3.1-flash"
 name = "orcacyber-minimax-m3.1-flash"
 
 [pricing]
-cache_read = 0.234842187152
-input = 1.25249166481
-output = 2.50498332962
+cache_read = 0.234919264509
+input = 1.25290274405
+output = 2.5058054881

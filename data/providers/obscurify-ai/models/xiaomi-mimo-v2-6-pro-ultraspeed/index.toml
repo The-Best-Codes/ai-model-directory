@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-pro-ultraspeed"
-name = "MiMo V2.6 Pro UltraSpeed"
+name = "MiMo V2.6 Pro UltraSpeed (Xiaomi)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.04212
-cache_write = 6.361875
-input = 5.0895
-output = 10.179
+cache_read = 0.0468
+input = 5.655
+output = 11.31

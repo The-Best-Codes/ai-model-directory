@@ -1,0 +1,18 @@
+id = "claude-sonnet-4-6"
+last_updated = "1772787978"
+name = "claude-sonnet-4-6"
+release_date = "1771359295"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 3
+output = 15

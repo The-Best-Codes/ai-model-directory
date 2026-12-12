@@ -1,0 +1,18 @@
+id = "Qwen/Qwen3-8B"
+last_updated = "1762164734"
+name = "Qwen/Qwen3-8B"
+release_date = "1750145148"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

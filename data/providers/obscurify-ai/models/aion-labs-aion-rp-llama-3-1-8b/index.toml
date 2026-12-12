@@ -1,5 +1,5 @@
 id = "aion-labs/aion-rp-llama-3.1-8b"
-name = "Llama 3.1 8b (uncensored)"
+name = "Llama 3.1 8b (uncensored) (AionLabs)"
 
 [features]
 attachment = false
@@ -12,7 +12,5 @@ context = 32768
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.468
-cache_write = 1.17
-input = 0.936
-output = 1.872
+input = 1.04
+output = 2.08

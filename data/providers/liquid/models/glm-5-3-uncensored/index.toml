@@ -1,6 +1,6 @@
 id = "glm-5.3-uncensored"
 name = "glm-5.3-uncensored"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2997732
-input = 0.5495842
-output = 1.3989416
+cache_read = 0.3006315
+input = 0.55115775
+output = 1.402947

@@ -1,0 +1,18 @@
+id = "gpt-4o"
+last_updated = "1769674882"
+name = "gpt-4o"
+release_date = "1715558400"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 2.5
+output = 10

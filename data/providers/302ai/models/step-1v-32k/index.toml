@@ -1,0 +1,18 @@
+id = "step-1v-32k"
+last_updated = "1789115358"
+name = "step-1v-32k"
+release_date = "1754636539"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 2.15
+output = 10

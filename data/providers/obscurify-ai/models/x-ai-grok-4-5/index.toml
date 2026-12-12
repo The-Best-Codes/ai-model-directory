@@ -1,5 +1,5 @@
 id = "x-ai/grok-4.5"
-name = "Grok 4.5 (SpaceXAI)"
+name = "Grok 4.5 (xAI)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 500000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.351
-cache_write = 2.925
-input = 2.34
-output = 7.02
+cache_read = 0.39
+input = 2.6
+output = 7.8

@@ -1,4 +1,4 @@
-id = "doubao-1-5-lite-32k"
+id = "Doubao-1.5-lite-32k"
 last_updated = "1792740881"
 name = "Doubao-1.5-lite-32k"
 release_date = "1737539053"
@@ -8,9 +8,6 @@ attachment = false
 reasoning = false
 structured_output = false
 tool_call = false
-
-[limit]
-context = 32000
 
 [modalities]
 input = [ "text" ]

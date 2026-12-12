@@ -1,6 +1,6 @@
 id = "muse-ember"
 name = "muse-ember"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.004007468
-input = 0.1001867
-output = 0.5009335
+cache_read = 0.004000816
+input = 0.1000204
+output = 0.500102

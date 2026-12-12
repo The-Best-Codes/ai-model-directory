@@ -1,6 +1,6 @@
 id = "gemma-4-31b-it-isometry"
 name = "gemma-4-31b-it-isometry"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0500995
-input = 0.100199
-output = 0.4508955
+cache_read = 0.04992215
+input = 0.0998443
+output = 0.44929935

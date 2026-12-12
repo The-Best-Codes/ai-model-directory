@@ -2,6 +2,6 @@ id = "deepseek-v4-pro-TP"
 name = "deepseek-v4-pro-TP"
 
 [pricing]
-cache_read = 0.101626027781
-input = 1.21951757756
-output = 2.43903515512
+cache_read = 0.101508417844
+input = 1.21810625224
+output = 2.43621250449

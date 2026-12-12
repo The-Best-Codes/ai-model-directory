@@ -1,6 +1,0 @@
-id = "zai-org/GLM-4.5-FP8"
-name = "GLM-4.5-FP8"
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

@@ -1,6 +1,6 @@
 id = "qwen/qwen3-coder"
 name = "Qwen: Qwen3 Coder 480B A35B"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = false

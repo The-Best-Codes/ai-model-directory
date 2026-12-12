@@ -1,6 +1,6 @@
 id = "qwen/qwen3.8-max-0902"
 name = "Qwen: Qwen3.8 Max (0902)"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true
@@ -19,5 +19,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.383600005834
+cache_write = 3.83587851208
 input = 3.06880004667
 output = 9.2061570475

@@ -1,0 +1,6 @@
+id = "solar-pro4"
+name = "solar-pro4"
+
+[features]
+structured_output = true
+tool_call = true

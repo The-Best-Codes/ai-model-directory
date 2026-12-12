@@ -1,6 +1,6 @@
 id = "ergo-1.0:payg"
 name = "Ergo 1.0 (Pay As You Go)"
-release_date = "1796169600"
+release_date = "1796083200"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0105
-input = 0.1017
-output = 0.3051
+cache_read = 0.0082
+input = 0.073
+output = 0.2286

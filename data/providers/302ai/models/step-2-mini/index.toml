@@ -1,0 +1,18 @@
+id = "step-2-mini"
+last_updated = "1789463473"
+name = "step-2-mini"
+release_date = "1737017518"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.143
+output = 0.29

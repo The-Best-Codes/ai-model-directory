@@ -1,0 +1,21 @@
+id = "nvidia/nemotron-3.5-embed-1b"
+name = "NVIDIA: Nemotron 3.5 Embed 1B"
+release_date = "1792591670"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 29491
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.015
+output = 0

@@ -1,0 +1,11 @@
+id = "openai/gpt-6.1-terra-healthcare"
+name = "GPT-6.1 Terra Healthcare"
+release_date = "1795046400"
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

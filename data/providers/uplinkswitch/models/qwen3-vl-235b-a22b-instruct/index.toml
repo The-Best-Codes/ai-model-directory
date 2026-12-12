@@ -1,0 +1,5 @@
+id = "qwen3-vl-235b-a22b-instruct"
+name = "qwen3-vl-235b-a22b-instruct"
+
+[features]
+tool_call = true

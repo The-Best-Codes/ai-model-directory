@@ -5,5 +5,5 @@ name = "Gemini Omni 1.2 Flash"
 attachment = true
 
 [modalities]
-input = [ "image", "video" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

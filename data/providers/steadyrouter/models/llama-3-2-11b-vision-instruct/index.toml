@@ -2,7 +2,7 @@ id = "llama-3.2-11b-vision-instruct"
 name = "llama-3.2-11b-vision-instruct"
 
 [pricing]
-cache_read = 2.187574648
-cache_write = 2.73446831
-input = 2.187574648
-output = 2.187574648
+cache_read = 2.185043008
+cache_write = 2.73130376
+input = 2.185043008
+output = 2.185043008

@@ -1,0 +1,11 @@
+id = "openai/gpt-6-luna-healthcare"
+name = "GPT-6 Luna Healthcare"
+release_date = "1795046400"
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

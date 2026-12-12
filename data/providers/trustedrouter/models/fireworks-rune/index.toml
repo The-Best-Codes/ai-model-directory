@@ -1,0 +1,17 @@
+id = "fireworks/rune"
+name = "Rune on Fireworks"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.04431
+output = 0

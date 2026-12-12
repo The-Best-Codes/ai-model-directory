@@ -1,0 +1,11 @@
+id = "openai/gpt-6.2-astra"
+name = "gpt-6.2-astra"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+input = 8
+output = 40

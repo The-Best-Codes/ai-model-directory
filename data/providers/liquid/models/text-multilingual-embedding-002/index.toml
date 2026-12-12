@@ -1,6 +1,6 @@
 id = "text-multilingual-embedding-002"
 name = "text-multilingual-embedding-002"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [limit]
 context = 2000
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.0250256
+input = 0.024945475

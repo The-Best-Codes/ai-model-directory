@@ -1,0 +1,18 @@
+id = "claude-sonnet-4-5-20250929-thinking"
+last_updated = "1767765680"
+name = "claude-sonnet-4-5-20250929-thinking"
+release_date = "1759170662"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 3
+output = 15

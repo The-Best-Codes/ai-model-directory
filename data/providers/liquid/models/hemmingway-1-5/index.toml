@@ -1,6 +1,6 @@
 id = "hemmingway-1.5"
 name = "hemmingway-1.5"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.71904456
-input = 0.71904456
-output = 2.6964171
+cache_read = 0.72147744
+input = 0.72147744
+output = 2.7055404

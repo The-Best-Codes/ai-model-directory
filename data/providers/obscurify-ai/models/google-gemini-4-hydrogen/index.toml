@@ -1,5 +1,5 @@
 id = "google/gemini-4-hydrogen"
-name = "Gemini 4 Hydrogen (Google Vertex)"
+name = "Gemini 4 Hydrogen (Google)"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.08775
-cache_write = 2.19375
-input = 1.755
-output = 8.775
+cache_read = 0.0975
+cache_write = 0.108333333333
+input = 1.95
+output = 9.75

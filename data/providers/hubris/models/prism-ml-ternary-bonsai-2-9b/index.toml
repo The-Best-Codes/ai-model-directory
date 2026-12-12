@@ -1,6 +1,6 @@
 id = "prism-ml/ternary-bonsai-2-9b"
 name = "PrismML: Ternary Bonsai 2 9B"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

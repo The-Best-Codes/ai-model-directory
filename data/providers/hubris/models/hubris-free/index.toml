@@ -1,6 +1,6 @@
 id = "hubris/free"
 name = "Free Models Router"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

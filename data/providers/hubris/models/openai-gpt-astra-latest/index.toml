@@ -1,6 +1,6 @@
 id = "~openai/gpt-astra-latest"
 name = "OpenAI: GPT Astra Latest"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true
@@ -14,7 +14,7 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "audio", "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-super-120b-a12b"
-name = "Nvidia Nemotron 3 Super 120B"
+name = "Nvidia Nemotron 3 Super 120B (DeepInfra)"
 
 [features]
 attachment = false
@@ -12,7 +12,5 @@ context = 262144
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.02925
-cache_write = 0.073125
-input = 0.0585
-output = 0.2925
+input = 0.0975
+output = 0.52

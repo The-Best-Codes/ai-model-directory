@@ -1,5 +1,5 @@
 id = "minimax/minimax-m4"
-name = "MiniMax M4"
+name = "MiniMax M4 (Minimax)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1000000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0585
-cache_write = 1.17
-input = 0.936
-output = 3.627
+cache_read = 0.065
+input = 1.04
+output = 4.03

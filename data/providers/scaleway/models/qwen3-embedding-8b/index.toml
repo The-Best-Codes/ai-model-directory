@@ -2,4 +2,4 @@ id = "qwen3-embedding-8b"
 name = "qwen3-embedding-8b"
 
 [pricing]
-input = 0.10843516
+input = 0.108026174

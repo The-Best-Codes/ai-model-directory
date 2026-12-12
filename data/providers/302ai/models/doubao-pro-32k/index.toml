@@ -1,4 +1,4 @@
-id = "doubao-pro-32k"
+id = "Doubao-pro-32k"
 last_updated = "1789464468"
 name = "Doubao-pro-32k"
 release_date = "1717632000"
@@ -8,9 +8,6 @@ attachment = false
 reasoning = false
 structured_output = false
 tool_call = true
-
-[limit]
-context = 32000
 
 [modalities]
 input = [ "text" ]

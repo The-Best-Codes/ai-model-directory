@@ -1,6 +1,6 @@
 id = "sd3_base_medium.safetensors"
 name = "sd3_base_medium.safetensors"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [limit]
 context = 32001

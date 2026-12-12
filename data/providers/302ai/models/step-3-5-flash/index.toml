@@ -1,0 +1,18 @@
+id = "step-3.5-flash"
+last_updated = "1789463502"
+name = "step-3.5-flash"
+release_date = "1770035466"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0.3

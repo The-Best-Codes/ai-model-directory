@@ -5,6 +5,6 @@ name = "Claude Sonnet 4.5 Thinking Code (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2968
-input = 1.1869
-output = 5.9341
+cache_read = 0.3579
+input = 1.4313
+output = 7.1561

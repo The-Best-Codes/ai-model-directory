@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flashx-legal"
-name = "GLM 5.3 FlashX Legal"
+name = "GLM 5.3 FlashX Legal (Z.AI)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.08775
-cache_write = 0.541125
-input = 0.4329
-output = 1.4625
+cache_read = 0.0975
+input = 0.481
+output = 1.625

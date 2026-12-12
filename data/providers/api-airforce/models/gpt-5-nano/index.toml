@@ -2,15 +2,16 @@ id = "gpt-5-nano"
 name = "gpt-5-nano"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+tool_call = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.025
+cache_read = 0.015
 cache_write = 0
-input = 0.05
-output = 0.34
+input = 0.03
+output = 0.25

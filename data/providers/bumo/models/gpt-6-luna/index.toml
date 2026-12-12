@@ -1,6 +1,6 @@
 id = "gpt-6-luna"
 name = "gpt-6-luna"
-release_date = "1796998966"
+release_date = "1797084875"
 
 [features]
 attachment = true

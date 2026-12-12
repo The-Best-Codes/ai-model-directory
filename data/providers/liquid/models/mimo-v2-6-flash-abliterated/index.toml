@@ -1,6 +1,6 @@
 id = "mimo-v2.6-flash-abliterated"
 name = "mimo-v2.6-flash-abliterated"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.275498025
-input = 0.5009055
-output = 1.5027165
+cache_read = 0.2755456
+input = 0.500992
+output = 1.502976

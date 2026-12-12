@@ -2,6 +2,6 @@ id = "gpt-5.3-codex-official"
 name = "GPT-5.3 Codex Official"
 
 [pricing]
-cache_read = 0.1468372024
-input = 1.468372024
-output = 11.746976192
+cache_read = 0.1466672704
+input = 1.466672704
+output = 11.733381632

@@ -1,6 +1,0 @@
-id = "deepseek-ai/DeepSeek-V3.2-Exp"
-name = "DeepSeek-V3.2-Exp"
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

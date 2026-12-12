@@ -1,6 +1,6 @@
 id = "google/gemma-4-31b-it"
 name = "Google: Gemma 4 31B"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

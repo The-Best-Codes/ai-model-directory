@@ -5,5 +5,5 @@ name = "GPT Image 2.6 Sunburst"
 attachment = true
 
 [modalities]
-input = [ "image" ]
+input = [ "image", "text" ]
 output = [ "image" ]

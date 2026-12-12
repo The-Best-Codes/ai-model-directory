@@ -1,0 +1,18 @@
+id = "gpt-6-luna"
+last_updated = "1790249879"
+name = "gpt-6-luna"
+release_date = "1790143512"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "image", "text", "video" ]
+
+[pricing]
+input = 0.1
+output = 0.5

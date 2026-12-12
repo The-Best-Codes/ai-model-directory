@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-darkidol"
 name = "qwen3.8-27b-darkidol"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05004535
-input = 0.1000907
-output = 0.6005442
+cache_read = 0.05010005
+input = 0.1002001
+output = 0.6012006

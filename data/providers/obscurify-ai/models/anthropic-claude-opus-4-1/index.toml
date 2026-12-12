@@ -1,5 +1,5 @@
 id = "anthropic/claude-opus-4.1"
-name = "Claude 4.1 Opus"
+name = "Claude 4.1 Opus (Amazon Bedrock)"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 200000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 1.755
-cache_write = 21.9375
-input = 17.55
-output = 87.75
+cache_read = 1.95
+cache_write = 24.375
+input = 19.5
+output = 97.5

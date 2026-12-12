@@ -1,6 +1,6 @@
 id = "deepseek/deepseek-v4-flash-vision-exp"
 name = "DeepSeek: DeepSeek V4 Flash Vision Exp"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

@@ -5,5 +5,5 @@ name = "GPT Image 2.6 Flare"
 attachment = true
 
 [modalities]
-input = [ "image" ]
+input = [ "image", "text" ]
 output = [ "image" ]

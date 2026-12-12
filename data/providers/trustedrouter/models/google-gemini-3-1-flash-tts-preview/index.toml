@@ -1,0 +1,20 @@
+id = "google/gemini-3.1-flash-tts-preview"
+name = "Google: Gemini 3.1 Flash TTS Preview"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 1.055
+output = 21.1

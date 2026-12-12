@@ -1,5 +1,5 @@
 id = "meta/muse-spark-1.3"
-name = "Muse Spark 1.3 (Meta)"
+name = "Muse Spark 1.3 (Google)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.1755
-cache_write = 1.828125
-input = 1.4625
-output = 4.9725
+cache_read = 0.195
+input = 1.625
+output = 5.525

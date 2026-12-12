@@ -1,0 +1,18 @@
+id = "glm-zero-preview"
+last_updated = "1792748794"
+name = "glm-zero-preview"
+release_date = "1735603200"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.5
+output = 1.5

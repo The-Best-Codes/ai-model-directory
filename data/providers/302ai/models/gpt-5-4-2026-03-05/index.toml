@@ -1,0 +1,18 @@
+id = "gpt-5.4-2026-03-05"
+last_updated = "1793185069"
+name = "gpt-5.4-2026-03-05"
+release_date = "1786958506"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 2.5
+output = 15

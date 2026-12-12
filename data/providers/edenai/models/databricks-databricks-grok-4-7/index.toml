@@ -13,7 +13,7 @@ context = 500000
 input = 500000
 
 [modalities]
-input = [ "file", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

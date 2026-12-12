@@ -1,0 +1,18 @@
+id = "devstral-2512"
+last_updated = "1766214984"
+name = "devstral-2512"
+release_date = "1765942906"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1
+output = 3

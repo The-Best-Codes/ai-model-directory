@@ -1,6 +1,6 @@
 id = "seed-asr-2-0"
 name = "seed-asr-2-0"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [limit]
 context = 8192

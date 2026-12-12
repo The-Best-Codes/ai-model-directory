@@ -1,5 +1,5 @@
 id = "qwen/qwen4-max"
-name = "Qwen 4 Max"
+name = "Qwen 4 Max (Alibaba)"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 1000000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.08307
-cache_write = 2.06739
-input = 1.65321
-output = 4.9608
+cache_read = 0.092625
+cache_write = 2.315625
+input = 1.8525
+output = 5.5575

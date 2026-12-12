@@ -2,8 +2,8 @@ id = "nano-banana-pro"
 name = "Nano Banana Pro"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

@@ -1,6 +1,6 @@
 id = "minimax-latest"
 name = "minimax-latest"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06003462
-input = 0.3001731
-output = 1.2006924
+cache_read = 0.0601326
+input = 0.300663
+output = 1.202652

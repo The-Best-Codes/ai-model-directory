@@ -2,7 +2,7 @@ id = "gpt-5-codex"
 name = "gpt-5-codex"
 
 [pricing]
-cache_read = 0.12031660564
-cache_write = 1.5039575705
-input = 1.2031660564
-output = 9.6253284512
+cache_read = 0.12017736544
+cache_write = 1.502217068
+input = 1.2017736544
+output = 9.6141892352

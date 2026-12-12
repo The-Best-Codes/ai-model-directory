@@ -1,0 +1,18 @@
+id = "abab7-chat-preview"
+last_updated = "1792653252"
+name = "abab7-chat-preview"
+release_date = "1743811200"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.4
+output = 1.4

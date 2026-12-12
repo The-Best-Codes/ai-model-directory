@@ -1,4 +1,4 @@
-id = "qwen2-5-math-7b-instruct"
+id = "qwen2.5-math-7b-instruct"
 last_updated = "1767775386"
 name = "qwen2.5-math-7b-instruct"
 release_date = "1767148458"
@@ -8,9 +8,6 @@ attachment = false
 reasoning = false
 structured_output = false
 tool_call = false
-
-[limit]
-context = 4000
 
 [modalities]
 input = [ "text" ]

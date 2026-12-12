@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-chimerax"
 name = "gemma-4-26b-a4b-it-chimerax"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06011316
-input = 0.12022632
-output = 0.38071668
+cache_read = 0.05997552
+input = 0.11995104
+output = 0.37984496

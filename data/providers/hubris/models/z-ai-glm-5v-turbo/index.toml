@@ -1,6 +1,6 @@
 id = "z-ai/glm-5v-turbo"
 name = "Z.ai: GLM 5V Turbo"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

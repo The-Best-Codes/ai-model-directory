@@ -2,6 +2,6 @@ id = "gemma-4-e2b"
 name = "gemma-4-e2b"
 
 [pricing]
-cache_read = 0.00939368748609
-input = 0.0626245832406
-output = 0.125249166481
+cache_read = 0.00939677058036
+input = 0.0626451372024
+output = 0.125290274405

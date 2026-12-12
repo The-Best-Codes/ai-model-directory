@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.2-air"
-name = "Ling 3.2 Air"
+name = "Ling 3.2 Air (Featherless)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0617175
-cache_write = 0.77146875
-input = 0.617175
-output = 1.23435
+cache_read = 0.065
+input = 0.65
+output = 1.3

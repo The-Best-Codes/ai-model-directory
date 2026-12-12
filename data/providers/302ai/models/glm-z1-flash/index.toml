@@ -1,0 +1,18 @@
+id = "glm-z1-flash"
+last_updated = "1790231372"
+name = "glm-z1-flash"
+release_date = "1744654626"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

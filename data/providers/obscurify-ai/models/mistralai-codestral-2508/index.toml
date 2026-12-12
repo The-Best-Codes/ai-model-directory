@@ -1,5 +1,5 @@
 id = "mistralai/codestral-2508"
-name = "Codestral 2508"
+name = "Codestral 2508 (Mistral)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 256000
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.1755
-cache_write = 0.43875
-input = 0.351
-output = 1.053
+cache_read = 0.039
+input = 0.39
+output = 1.17

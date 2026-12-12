@@ -1,6 +1,6 @@
 id = "~x-ai/grok-latest"
 name = "xAI: Grok Latest"
-release_date = "1796998588"
+release_date = "1797084843"
 
 [features]
 attachment = true

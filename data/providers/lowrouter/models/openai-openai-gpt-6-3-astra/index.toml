@@ -1,0 +1,16 @@
+id = "openai/openai/gpt-6.3-astra"
+name = "openai/openai/gpt-6.3-astra"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.408010538151
+cache_write = 10.2002407683
+input = 8.16019347883
+output = 40.8009630731

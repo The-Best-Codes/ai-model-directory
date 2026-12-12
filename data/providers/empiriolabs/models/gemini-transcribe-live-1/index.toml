@@ -1,0 +1,15 @@
+id = "gemini-transcribe-live-1"
+name = "Gemini Transcribe Live 1"
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 3.13
+input = 3.13
+output = 18.75

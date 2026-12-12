@@ -1,6 +1,6 @@
 id = "diffusiongemma"
 name = "diffusiongemma"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.025032075
-input = 0.05006415
-output = 0.15019245
+cache_read = 0.0249486
+input = 0.0498972
+output = 0.1496916

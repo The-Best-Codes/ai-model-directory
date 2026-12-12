@@ -1,0 +1,18 @@
+id = "claude-3-5-haiku-latest"
+last_updated = "1789465117"
+name = "claude-3-5-haiku-latest"
+release_date = "1754472348"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 0.8
+output = 4

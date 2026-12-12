@@ -1,5 +1,5 @@
 id = "qwen/qwen3-30b-a3b"
-name = "Qwen3 30B A3B"
+name = "Qwen3 30B A3B (DeepInfra)"
 
 [features]
 attachment = false
@@ -12,5 +12,5 @@ context = 41000
 input = [ "text" ]
 
 [pricing]
-input = 0.1404
-output = 0.585
+input = 0.156
+output = 0.65

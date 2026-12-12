@@ -1,5 +1,5 @@
 id = "z-ai/glm-4.6v"
-name = "GLM 4.6V"
+name = "GLM 4.6V (Z.AI)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 128000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.06435
-cache_write = 0.43875
-input = 0.351
-output = 1.053
+cache_read = 0.065
+input = 0.39
+output = 1.17

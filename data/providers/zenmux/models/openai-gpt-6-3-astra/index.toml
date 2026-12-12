@@ -1,0 +1,21 @@
+id = "openai/gpt-6.3-astra"
+name = "OpenAI: GPT-6.3 Astra"
+release_date = "1797038769"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 10
+input = 8
+output = 40

@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-flash"
-name = "Qwen3.8 Flash"
+name = "Qwen3.8 Flash (Featherless)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1000000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.01872
-cache_write = 0.234
-input = 0.1755
-output = 0.5499
+cache_read = 0.039
+input = 0.195
+output = 0.65

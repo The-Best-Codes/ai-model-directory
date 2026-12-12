@@ -1,5 +1,5 @@
 id = "amazon/nova-lite-v1"
-name = "Amazon Nova Lite 1.0"
+name = "Amazon Nova Lite 1.0 (Amazon Bedrock)"
 
 [features]
 attachment = false
@@ -12,7 +12,5 @@ context = 300000
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.0348075
-cache_write = 0.08701875
-input = 0.069615
-output = 0.27846
+input = 0.078
+output = 0.312

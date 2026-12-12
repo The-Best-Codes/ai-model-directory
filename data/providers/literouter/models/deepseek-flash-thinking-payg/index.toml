@@ -1,0 +1,10 @@
+id = "deepseek-flash-thinking:payg"
+name = "DeepSeek Flash Thinking (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0399
+input = 0.3209
+output = 0.9625

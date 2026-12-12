@@ -1,6 +1,6 @@
 id = "ui-tars-1.5-7b"
 name = "ui-tars-1.5-7b"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0999792
-input = 0.0999792
-output = 0.1999584
+cache_read = 0.1001355
+input = 0.1001355
+output = 0.200271

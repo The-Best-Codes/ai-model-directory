@@ -1,4 +1,4 @@
-id = "qwen2-5-vl-32b-instruct"
+id = "qwen2.5-vl-32b-instruct"
 last_updated = "1767507963"
 name = "qwen2.5-vl-32b-instruct"
 release_date = "1742888503"
@@ -9,11 +9,8 @@ reasoning = false
 structured_output = false
 tool_call = true
 
-[limit]
-context = 128000
-
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]

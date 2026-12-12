@@ -1,0 +1,22 @@
+id = "grok-voice-tts-1.0"
+last_updated = "1773619200"
+name = "Grok Voice TTS 1.0"
+open_weights = false
+release_date = "1773619200"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 15000
+output = 15000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 15

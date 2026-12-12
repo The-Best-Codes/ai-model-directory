@@ -1,6 +1,6 @@
 id = "assistant-pepe-32b"
 name = "assistant-pepe-32b"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0499577
-input = 0.0999154
-output = 0.4496193
+cache_read = 0.04995705
+input = 0.0999141
+output = 0.44961345

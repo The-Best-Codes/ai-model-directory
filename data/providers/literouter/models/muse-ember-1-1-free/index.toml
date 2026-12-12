@@ -1,0 +1,12 @@
+id = "muse-ember-1.1:free"
+name = "Muse Ember 1.1 (Free)"
+
+[limit]
+context = 1048576
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

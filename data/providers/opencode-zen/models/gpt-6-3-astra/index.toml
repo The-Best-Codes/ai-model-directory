@@ -1,0 +1,29 @@
+id = "gpt-6.3-astra"
+knowledge_cutoff = "1779062400"
+last_updated = "1796947200"
+name = "GPT-6.3 Astra"
+open_weights = false
+release_date = "1796947200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 10
+input = 8
+input_audio = 8
+output = 40

@@ -1,0 +1,16 @@
+id = "fireworks/qwen3-reranker-8b"
+name = "Qwen3 Reranker 8B on Fireworks"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 40960
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.211
+output = 0

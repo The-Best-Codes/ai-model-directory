@@ -1,0 +1,18 @@
+id = "claude-opus-5-thinking"
+last_updated = "1789464846"
+name = "claude-opus-5-thinking"
+release_date = "1785132323"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 5
+output = 25

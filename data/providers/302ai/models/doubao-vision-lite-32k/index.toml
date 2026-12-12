@@ -1,4 +1,4 @@
-id = "doubao-Vision-Lite-32k"
+id = "Doubao-Vision-Lite-32k"
 last_updated = "1792740943"
 name = "Doubao-Vision-Lite-32k"
 release_date = "1734480000"
@@ -9,11 +9,8 @@ reasoning = false
 structured_output = false
 tool_call = false
 
-[limit]
-context = 32000
-
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]

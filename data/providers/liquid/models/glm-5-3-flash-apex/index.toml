@@ -1,6 +1,6 @@
 id = "glm-5.3-flash-apex"
 name = "glm-5.3-flash-apex"
-release_date = "1796999117"
+release_date = "1797085011"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07510425
-input = 0.1502085
-output = 0.500695
+cache_read = 0.07501935
+input = 0.1500387
+output = 0.500129

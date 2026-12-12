@@ -1,5 +1,5 @@
 id = "kimi-k3.1-pro"
-name = "kimi-k3.1-pro"
+name = "Kimi K3.1 Pro"
 open_weights = true
 release_date = "1792778188"
 
@@ -19,6 +19,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.142454007025
-input = 1.42454007025
-output = 7.45148419945
+cache_read = 0.142289147616
+input = 1.42289147616
+output = 7.44286073351
