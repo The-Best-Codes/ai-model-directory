@@ -1,5 +1,5 @@
 id = "jaredpalmer/kev-4b"
-name = "Kev 4B TEE (SiliconFlow)"
+name = "Kev 4B TEE (Redpill)"
 
 [features]
 attachment = false
@@ -12,5 +12,7 @@ context = 8192
 input = [ "text" ]
 
 [pricing]
-input = 0.0546
+cache_read = 0.04914
+cache_write = 0.061425
+input = 0.04914
 output = 0

@@ -1,0 +1,11 @@
+id = "alibaba/happy-wan/prime/extend-video"
+name = "HappyWan Prime Extend Video"
+open_weights = true
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

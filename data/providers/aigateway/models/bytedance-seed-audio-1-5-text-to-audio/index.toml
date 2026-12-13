@@ -1,0 +1,11 @@
+id = "bytedance/seed-audio-1.5/text-to-audio"
+name = "Seed Audio 1.5 Text to Audio"
+open_weights = true
+release_date = "1796860800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

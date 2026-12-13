@@ -1,5 +1,5 @@
 id = "ricursiveai/ripple-65b-preview"
-name = "Ripple 65B Preview (Together)"
+name = "Ripple 65B Preview (Gmicloud)"
 
 [features]
 attachment = false
@@ -12,6 +12,7 @@ context = 16384
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.026
-input = 0.26
-output = 0.78
+cache_read = 0.0585
+cache_write = 0.2925
+input = 0.234
+output = 0.702

@@ -1,0 +1,11 @@
+id = "sand-ai/magi-2/text-to-video"
+name = "Magi 2 Text to Video"
+open_weights = true
+release_date = "1796860800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

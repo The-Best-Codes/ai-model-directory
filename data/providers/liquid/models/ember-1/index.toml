@@ -1,6 +1,6 @@
 id = "ember-1"
 name = "ember-1"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2995041
-input = 2.995041
-output = 14.975205
+cache_read = 0.2993676
+input = 2.993676
+output = 14.96838

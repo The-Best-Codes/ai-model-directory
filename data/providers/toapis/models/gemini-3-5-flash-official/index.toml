@@ -2,5 +2,5 @@ id = "gemini-3.5-flash-official"
 name = "Gemini 3.5 Flash Official"
 
 [pricing]
-input = 1.257148032
-output = 7.542888192
+input = 1.25770974
+output = 7.54625844

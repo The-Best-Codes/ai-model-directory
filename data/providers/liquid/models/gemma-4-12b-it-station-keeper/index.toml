@@ -1,6 +1,6 @@
 id = "gemma-4-12b-it-station-keeper"
 name = "gemma-4-12b-it-station-keeper"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02495445
-input = 0.0499089
-output = 0.2495445
+cache_read = 0.025004925
+input = 0.05000985
+output = 0.25004925

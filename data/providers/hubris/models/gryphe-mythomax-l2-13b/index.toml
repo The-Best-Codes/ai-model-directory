@@ -1,6 +1,6 @@
 id = "gryphe/mythomax-l2-13b"
 name = "MythoMax 13B"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = false

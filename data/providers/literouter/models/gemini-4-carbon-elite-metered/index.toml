@@ -1,0 +1,9 @@
+id = "gemini-4-carbon-elite:metered"
+name = "Gemini 4 Carbon Elite (Metered)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.55
+cache_write = 3

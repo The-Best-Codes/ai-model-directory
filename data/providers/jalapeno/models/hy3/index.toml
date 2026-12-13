@@ -13,8 +13,3 @@ context = 262144
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.0373
-input = 0.1493
-output = 0.597

@@ -1,7 +1,7 @@
 id = "speridlabs/iris-z/text-to-image"
 name = "Iris-Z Text to Image"
 open_weights = true
-release_date = "1794787200"
+release_date = "1796342400"
 
 [features]
 attachment = false

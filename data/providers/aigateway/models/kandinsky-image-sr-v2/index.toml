@@ -1,0 +1,11 @@
+id = "kandinsky/image-sr/v2"
+name = "Kandinsky Image SR 2.0"
+open_weights = true
+release_date = "1796342400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

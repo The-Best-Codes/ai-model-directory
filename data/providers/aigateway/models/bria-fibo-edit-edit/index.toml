@@ -1,7 +1,7 @@
 id = "bria/fibo-edit/edit"
 name = "Fibo Edit"
 open_weights = true
-release_date = "1779235200"
+release_date = "1797033600"
 
 [features]
 attachment = true

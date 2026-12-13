@@ -1,6 +1,6 @@
 id = "claude-fable-latest"
 name = "claude-fable-latest"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2003932
-input = 8.015728
-output = 40.07864
+cache_read = 0.2001384
+input = 8.005536
+output = 40.02768

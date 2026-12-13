@@ -1,6 +1,6 @@
 id = "command-r-plus-08-2024"
 name = "command-r-plus-08-2024"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.429683612
-input = 2.859367224
-output = 14.262796034
+cache_read = 1.430864568
+input = 2.861729136
+output = 14.274577476

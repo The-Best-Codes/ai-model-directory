@@ -1,0 +1,13 @@
+id = "inworld/inworld-stt-1"
+name = "STT-1"
+release_date = "1797033600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 0

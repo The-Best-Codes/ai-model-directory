@@ -1,6 +1,6 @@
 id = "amazon/ergo-1.0:tee"
 name = "Amazon Ergo (TEE)"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0393809891921
-input = 1.17389380746
-output = 3.65951488456
+cache_read = 0.0328174909934
+input = 0.97820432413
+output = 3.04959573713

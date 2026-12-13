@@ -1,6 +1,6 @@
 id = "openai/gpt-chat-latest"
 name = "OpenAI: GPT Chat Latest"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = true

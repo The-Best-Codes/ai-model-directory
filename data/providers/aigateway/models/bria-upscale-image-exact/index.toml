@@ -1,0 +1,11 @@
+id = "bria/upscale/image/exact"
+name = "Bria Upscale Exact"
+open_weights = true
+release_date = "1795996800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -1,5 +1,5 @@
 id = "z-ai/glm-4.6"
-name = "GLM 4.6 (DeepInfra)"
+name = "GLM 4.6"
 
 [features]
 attachment = false
@@ -12,6 +12,7 @@ context = 200000
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.13
-input = 0.65
-output = 2.6
+cache_read = 0.1287
+cache_write = 0.804375
+input = 0.6435
+output = 2.574

@@ -1,0 +1,12 @@
+id = "gemini-transcribe-1"
+name = "gemini-transcribe-1"
+release_date = "1797165475"
+
+[limit]
+context = 1
+input = 1
+output = 1
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

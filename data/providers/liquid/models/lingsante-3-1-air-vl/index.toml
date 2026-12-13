@@ -1,6 +1,6 @@
 id = "lingsante-3.1-air-vl"
 name = "lingsante-3.1-air-vl"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12021108
-input = 0.12021108
-output = 0.36063324
+cache_read = 0.1199448
+input = 0.1199448
+output = 0.3598344

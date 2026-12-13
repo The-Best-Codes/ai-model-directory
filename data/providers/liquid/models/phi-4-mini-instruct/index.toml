@@ -1,6 +1,6 @@
 id = "phi-4-mini-instruct"
 name = "phi-4-mini-instruct"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.085054315
-input = 0.17010863
-output = 0.68043452
+cache_read = 0.08520383
+input = 0.17040766
+output = 0.68163064

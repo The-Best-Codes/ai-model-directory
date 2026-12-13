@@ -1,0 +1,9 @@
+id = "deepseek-flash-cheap:256k-context"
+name = "DeepSeek Flash Cheap (256K Context)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0.0498
+output = 0.1992

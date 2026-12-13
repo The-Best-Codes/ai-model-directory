@@ -1,5 +1,5 @@
 id = "inference-net/schematron-v2-small"
-name = "Schematron V2 Small (InferenceNet)"
+name = "Schematron V2 Small"
 
 [features]
 attachment = false
@@ -12,5 +12,7 @@ context = 128000
 input = [ "text" ]
 
 [pricing]
-input = 0.065
-output = 0.299
+cache_read = 0.02925
+cache_write = 0.073125
+input = 0.0585
+output = 0.2691

@@ -1,7 +1,7 @@
 id = "alibaba/qwen3.8-omni-flash"
 name = "Qwen3.8-Omni-Flash"
 open_weights = true
-release_date = "1788912000"
+release_date = "1796601600"
 
 [features]
 attachment = true
@@ -16,5 +16,5 @@ input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.15
-output = 0.47
+input = 0.113
+output = 0.382

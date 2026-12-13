@@ -1,0 +1,22 @@
+id = "nousresearch/hermes-2-theta-llama-3-70b"
+name = "NousResearch/Hermes-2-Theta-Llama-3-70B"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.7385
+input = 3.6925
+output = 8.7565

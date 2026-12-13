@@ -1,0 +1,17 @@
+id = "perplexity/pplx-decider-v1.2"
+name = "Perplexity Decider v1.2"
+release_date = "1792108800"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.02
+output = 0

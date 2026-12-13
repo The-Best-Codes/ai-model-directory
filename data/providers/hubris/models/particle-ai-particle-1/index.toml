@@ -1,6 +1,6 @@
 id = "particle-ai/particle-1"
 name = "Particle AI: Particle-1"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = true

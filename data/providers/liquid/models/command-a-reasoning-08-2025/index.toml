@@ -1,6 +1,6 @@
 id = "command-a-reasoning-08-2025"
 name = "command-a-reasoning-08-2025"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.25082125
-input = 2.5016425
-output = 10.00657
+cache_read = 1.24692875
+input = 2.4938575
+output = 9.97543

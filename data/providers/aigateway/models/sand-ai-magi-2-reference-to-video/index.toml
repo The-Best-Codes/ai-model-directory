@@ -1,0 +1,11 @@
+id = "sand-ai/magi-2/reference-to-video"
+name = "Magi 2 Reference to Video"
+open_weights = true
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

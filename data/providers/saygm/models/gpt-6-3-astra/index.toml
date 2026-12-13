@@ -1,0 +1,15 @@
+id = "gpt-6.3-astra"
+name = "GPT-6.3 Astra"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3296
+input = 6.592
+output = 32.96

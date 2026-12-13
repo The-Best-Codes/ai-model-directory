@@ -1,7 +1,7 @@
 id = "ideogram/v4.6/edit"
 name = "Ideogram 4.6 Edit"
 open_weights = true
-release_date = "1795392000"
+release_date = "1796860800"
 
 [features]
 attachment = true

@@ -1,6 +1,6 @@
 id = "mimo-v2.6-flash-mopd"
 name = "mimo-v2.6-flash-mopd"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.5007895
-input = 0.5007895
-output = 1.001579
+cache_read = 0.500885
+input = 0.500885
+output = 1.00177

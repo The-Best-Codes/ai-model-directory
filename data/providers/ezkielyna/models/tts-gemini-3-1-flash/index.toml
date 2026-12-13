@@ -2,5 +2,5 @@ id = "tts-gemini-3.1-flash"
 name = "tts-gemini-3.1-flash"
 
 [pricing]
-input = 324.47412225
-output = 324.47412225
+input = 323.980743263
+output = 323.980743263

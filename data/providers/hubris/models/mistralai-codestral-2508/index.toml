@@ -1,6 +1,6 @@
 id = "mistralai/codestral-2508"
 name = "Mistral: Codestral 2508"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = true

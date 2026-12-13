@@ -1,7 +1,7 @@
 id = "krea/v3/text-to-image/lora"
 name = "Krea 3 Text to Image LoRA"
 open_weights = true
-release_date = "1795564800"
+release_date = "1796860800"
 
 [features]
 attachment = false

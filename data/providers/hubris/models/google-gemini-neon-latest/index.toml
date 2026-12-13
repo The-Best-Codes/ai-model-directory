@@ -1,6 +1,6 @@
 id = "~google/gemini-neon-latest"
 name = "Google: Gemini Neon Latest"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = true

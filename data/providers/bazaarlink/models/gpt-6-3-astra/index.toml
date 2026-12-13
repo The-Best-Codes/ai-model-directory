@@ -9,7 +9,7 @@ reasoning = true
 context = 1050000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "audio", "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

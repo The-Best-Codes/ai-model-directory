@@ -1,7 +1,7 @@
 id = "google/virtual-try-on"
 name = "Google Virtual Try On"
 open_weights = true
-release_date = "1792454400"
+release_date = "1796947200"
 
 [features]
 attachment = true

@@ -1,7 +1,7 @@
 id = "alibaba/wan3.0-video"
 name = "Wan3.0-Video"
 open_weights = true
-release_date = "1785974400"
+release_date = "1796601600"
 
 [features]
 attachment = true

@@ -1,7 +1,7 @@
 id = "mureka/api/voice/clone"
 name = "Mureka Voice Cloning"
 open_weights = true
-release_date = "1793318400"
+release_date = "1796947200"
 
 [features]
 attachment = true

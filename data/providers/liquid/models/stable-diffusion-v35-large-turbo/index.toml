@@ -1,6 +1,6 @@
 id = "stable-diffusion-v35-large-turbo"
 name = "stable-diffusion-v35-large-turbo"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [limit]
 context = 32001

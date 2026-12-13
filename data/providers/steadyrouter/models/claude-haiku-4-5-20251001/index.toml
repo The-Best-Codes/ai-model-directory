@@ -2,7 +2,7 @@ id = "claude-haiku-4-5-20251001"
 name = "claude-haiku-4-5-20251001"
 
 [pricing]
-cache_read = 0.0192808195026
-cache_write = 0.241010244746
-input = 0.192808195026
-output = 0.96404097513
+cache_read = 0.0192894343914
+cache_write = 0.241117930857
+input = 0.192894343914
+output = 0.964471719572

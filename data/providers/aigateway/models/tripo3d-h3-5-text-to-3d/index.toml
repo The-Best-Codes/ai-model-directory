@@ -1,0 +1,11 @@
+id = "tripo3d/h3.5/text-to-3d"
+name = "Tripo H3.5 Text to 3D"
+open_weights = true
+release_date = "1796342400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "file" ]

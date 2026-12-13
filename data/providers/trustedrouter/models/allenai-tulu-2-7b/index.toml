@@ -1,0 +1,23 @@
+id = "allenai/tulu-2-7b"
+name = "allenai/tulu-2-7b"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 4096
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0844
+input = 0.422
+output = 0.844

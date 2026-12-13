@@ -1,6 +1,6 @@
 id = "amazon/ergo-1.0"
 name = "Amazon Ergo"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = false

@@ -1,0 +1,11 @@
+id = "recraft/remove-background"
+name = "Recraft Remove Background"
+open_weights = false
+release_date = "1796774400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

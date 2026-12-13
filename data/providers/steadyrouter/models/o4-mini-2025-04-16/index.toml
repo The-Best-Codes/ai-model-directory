@@ -2,7 +2,7 @@ id = "o4-mini-2025-04-16"
 name = "o4-mini-2025-04-16"
 
 [pricing]
-cache_read = 0.264390203968
-cache_write = 1.32195101984
-input = 1.05756081587
-output = 4.23024326349
+cache_read = 0.26450833651
+cache_write = 1.32254168255
+input = 1.05803334604
+output = 4.23213338416

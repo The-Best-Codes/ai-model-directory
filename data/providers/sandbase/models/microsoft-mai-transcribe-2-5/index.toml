@@ -1,0 +1,6 @@
+id = "microsoft/mai-transcribe-2.5"
+name = "MAI Transcribe 2.5"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

@@ -1,6 +1,6 @@
 id = "moonshotai/kimi-k3.1-pro"
 name = "MoonshotAI: Kimi K3.1 Pro"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = true

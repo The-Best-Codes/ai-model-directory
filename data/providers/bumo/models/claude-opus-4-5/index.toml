@@ -1,6 +1,6 @@
 id = "claude-opus-4-5"
 name = "claude-opus-4-5"
-release_date = "1797084875"
+release_date = "1797165341"
 
 [features]
 attachment = true

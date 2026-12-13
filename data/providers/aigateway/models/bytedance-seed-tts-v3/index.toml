@@ -1,7 +1,7 @@
 id = "bytedance/seed-tts/v3"
 name = "Seed TTS 3.0"
 open_weights = true
-release_date = "1795478400"
+release_date = "1796860800"
 
 [features]
 attachment = false

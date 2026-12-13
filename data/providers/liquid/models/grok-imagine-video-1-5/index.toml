@@ -1,6 +1,6 @@
 id = "grok-imagine-video-1-5"
 name = "grok-imagine-video-1-5"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [limit]
 context = 1024

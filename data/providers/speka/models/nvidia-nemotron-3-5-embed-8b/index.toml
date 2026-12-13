@@ -1,0 +1,12 @@
+id = "nvidia/nemotron-3.5-embed-8b"
+name = "Nemotron 3.5 Embed 8B"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.2

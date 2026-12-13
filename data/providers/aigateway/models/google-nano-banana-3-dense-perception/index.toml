@@ -1,0 +1,11 @@
+id = "google/nano-banana-3/dense-perception"
+name = "Nano Banana 3 Dense Perception"
+open_weights = false
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -1,6 +1,6 @@
 id = "microsoft/phi-4"
 name = "Microsoft: Phi 4"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = false

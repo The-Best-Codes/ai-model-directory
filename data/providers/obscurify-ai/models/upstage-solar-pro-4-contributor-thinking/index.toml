@@ -1,5 +1,5 @@
 id = "upstage/solar-pro-4-contributor:thinking"
-name = "Solar Pro 4 Contributor Thinking (Upstage)"
+name = "Solar Pro 4 Contributor Thinking"
 
 [features]
 attachment = false
@@ -12,6 +12,7 @@ context = 524288
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.0234
-input = 0.117
-output = 0.468
+cache_read = 0.02106
+cache_write = 0.131625
+input = 0.1053
+output = 0.4212

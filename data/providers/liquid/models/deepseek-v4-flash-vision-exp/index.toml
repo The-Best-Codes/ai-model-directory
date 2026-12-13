@@ -1,6 +1,6 @@
 id = "deepseek-v4-flash-vision-exp"
 name = "deepseek-v4-flash-vision-exp"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.215368014
-input = 0.215368014
-output = 0.646104043
+cache_read = 0.215067252
+input = 0.215067252
+output = 0.645201757

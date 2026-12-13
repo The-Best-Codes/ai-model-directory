@@ -1,0 +1,11 @@
+id = "veed/reframe"
+name = "Veed Reframe"
+open_weights = true
+release_date = "1796169600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

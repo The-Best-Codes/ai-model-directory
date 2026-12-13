@@ -1,0 +1,11 @@
+id = "alibaba/happy-wan/reference-to-video"
+name = "HappyWan Reference to Video"
+open_weights = true
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

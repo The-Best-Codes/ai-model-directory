@@ -1,0 +1,22 @@
+id = "nousresearch/deephermes-3-mistral-24b-preview"
+name = "NousResearch/DeepHermes-3-Mistral-24B-Preview"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0422
+input = 0.7385
+output = 1.2238

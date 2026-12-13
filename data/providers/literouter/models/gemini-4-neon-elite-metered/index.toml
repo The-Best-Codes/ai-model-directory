@@ -1,0 +1,9 @@
+id = "gemini-4-neon-elite:metered"
+name = "Gemini 4 Neon Elite (Metered)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.45
+cache_write = 2.25

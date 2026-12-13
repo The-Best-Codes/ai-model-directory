@@ -1,0 +1,23 @@
+id = "openai/gpt-6.3-astra-healthcare"
+name = "openai/gpt-6.3-astra-healthcare"
+release_date = "1797085547"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 10
+input = 8
+output = 40

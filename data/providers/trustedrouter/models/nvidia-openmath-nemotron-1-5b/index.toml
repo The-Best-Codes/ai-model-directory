@@ -1,0 +1,22 @@
+id = "nvidia/openmath-nemotron-1.5b"
+name = "nvidia/OpenMath-Nemotron-1.5B"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.0422
+output = 0.0844

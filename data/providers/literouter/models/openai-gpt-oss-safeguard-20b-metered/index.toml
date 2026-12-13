@@ -1,5 +1,0 @@
-id = "openai-gpt-oss-safeguard-20b:metered"
-name = "Openai GPT OSS Safeguard 20B (Metered)"
-
-[modalities]
-output = [ "text" ]

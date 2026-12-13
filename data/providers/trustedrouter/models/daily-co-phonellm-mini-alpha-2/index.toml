@@ -1,0 +1,21 @@
+id = "daily-co/phonellm-mini-alpha-2"
+name = "@cf/daily-co/phonellm-mini-alpha-2"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262140
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0633
+output = 0.2532

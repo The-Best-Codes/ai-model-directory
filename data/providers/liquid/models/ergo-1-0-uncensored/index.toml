@@ -1,0 +1,22 @@
+id = "ergo-1.0-uncensored"
+name = "ergo-1.0-uncensored"
+release_date = "1797165475"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2001292
+input = 1.1007106
+output = 3.33215118

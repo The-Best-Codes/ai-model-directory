@@ -1,0 +1,10 @@
+id = "minimax-m2.1:payg"
+name = "MiniMax M2.1 (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.001
+input = 0.0259
+output = 0.1033

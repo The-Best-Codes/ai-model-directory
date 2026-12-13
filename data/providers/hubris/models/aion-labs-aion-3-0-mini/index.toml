@@ -1,6 +1,6 @@
 id = "aion-labs/aion-3.0-mini"
 name = "AionLabs: Aion-3.0-Mini"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = false

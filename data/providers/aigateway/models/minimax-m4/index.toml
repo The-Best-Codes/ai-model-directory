@@ -1,0 +1,18 @@
+id = "minimax/m4"
+name = "MiniMax M4"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+output = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.8
+output = 3.1

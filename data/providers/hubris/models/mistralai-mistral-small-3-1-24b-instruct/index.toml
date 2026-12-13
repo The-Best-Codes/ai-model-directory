@@ -1,6 +1,6 @@
 id = "mistralai/mistral-small-3.1-24b-instruct"
 name = "Mistral: Mistral Small 3.1 24B"
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = true

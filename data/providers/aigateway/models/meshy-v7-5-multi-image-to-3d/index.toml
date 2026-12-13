@@ -1,0 +1,11 @@
+id = "meshy/v7.5/multi-image-to-3d"
+name = "Meshy 7.5 Multi Image to 3D"
+open_weights = true
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "file" ]

@@ -1,6 +1,6 @@
 id = "qwerky-72b"
 name = "qwerky-72b"
-release_date = "1797085011"
+release_date = "1797165475"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24962
-input = 0.49924
-output = 0.49924
+cache_read = 0.24994525
+input = 0.4998905
+output = 0.4998905

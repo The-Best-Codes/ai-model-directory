@@ -1,6 +1,6 @@
 id = "bytedance/ui-tars-1.5-7b"
 name = "ByteDance: UI-TARS 7B "
-release_date = "1797084843"
+release_date = "1797163506"
 
 [features]
 attachment = true

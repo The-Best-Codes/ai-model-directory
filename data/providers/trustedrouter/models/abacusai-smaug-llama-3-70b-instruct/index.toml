@@ -1,0 +1,22 @@
+id = "abacusai/smaug-llama-3-70b-instruct"
+name = "abacusai/Smaug-Llama-3-70B-Instruct"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.7385
+input = 3.6925
+output = 8.7565

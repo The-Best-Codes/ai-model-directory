@@ -1,0 +1,11 @@
+id = "tripo3d/h3.5/image-to-3d"
+name = "Tripo H3.5 Image to 3D"
+open_weights = true
+release_date = "1796947200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "file" ]
