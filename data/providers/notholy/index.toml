@@ -1,0 +1,7 @@
+name = "NotHoly"
+website = "https://notholy.com"
+apiBaseUrl = "https://api.notholy.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["NOTHOLY_API_KEY"]
