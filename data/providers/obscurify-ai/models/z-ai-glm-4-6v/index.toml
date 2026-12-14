@@ -1,5 +1,5 @@
 id = "z-ai/glm-4.6v"
-name = "GLM 4.6V"
+name = "GLM 4.6V (Zenmux)"
 
 [features]
 attachment = true

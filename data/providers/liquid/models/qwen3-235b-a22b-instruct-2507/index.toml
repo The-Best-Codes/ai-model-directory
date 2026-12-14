@@ -1,6 +1,6 @@
 id = "qwen3-235b-a22b-instruct-2507"
 name = "qwen3-235b-a22b-instruct-2507"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.09010197
-input = 0.09010197
-output = 0.55062315
+cache_read = 0.08984898
+input = 0.08984898
+output = 0.5490771

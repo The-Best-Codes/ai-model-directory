@@ -1,6 +1,6 @@
 id = "gemma-4-31b-it-gembrain"
 name = "gemma-4-31b-it-gembrain"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04991375
-input = 0.0998275
-output = 0.44922375
+cache_read = 0.04993905
+input = 0.0998781
+output = 0.44945145

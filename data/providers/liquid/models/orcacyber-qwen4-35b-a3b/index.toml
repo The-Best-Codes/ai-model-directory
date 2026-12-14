@@ -1,6 +1,6 @@
 id = "orcacyber-qwen4-35b-a3b"
 name = "orcacyber-qwen4-35b-a3b"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.008994636
-input = 0.17989272
-output = 1.07935632
+cache_read = 0.008982117
+input = 0.17964234
+output = 1.07785404

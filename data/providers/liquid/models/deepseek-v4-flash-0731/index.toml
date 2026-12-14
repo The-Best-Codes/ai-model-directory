@@ -1,6 +1,6 @@
 id = "deepseek-v4-flash-0731"
 name = "deepseek-v4-flash-0731"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -11,13 +11,13 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 1048576
+output = 393216
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00475
-input = 0.09132
-output = 0.19
+cache_read = 0.019
+input = 0.099
+output = 0.25

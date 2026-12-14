@@ -1,6 +1,6 @@
 id = "devstral-small-2505"
 name = "devstral-small-2505"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03004074
-input = 0.06008148
-output = 0.06008148
+cache_read = 0.02998221
+input = 0.05996442
+output = 0.05996442

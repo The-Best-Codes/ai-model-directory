@@ -1,6 +1,6 @@
 id = "p-video-2"
 name = "p-video-2"
-release_date = "1797093689"
+release_date = "1797250709"
 
 [modalities]
 input = [ "text" ]

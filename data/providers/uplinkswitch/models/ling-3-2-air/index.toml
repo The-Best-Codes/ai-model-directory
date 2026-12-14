@@ -1,0 +1,7 @@
+id = "ling-3.2-air"
+name = "ling-3.2-air"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

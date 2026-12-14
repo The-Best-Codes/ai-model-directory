@@ -1,6 +1,6 @@
 id = "venice-uncensored"
 name = "venice-uncensored"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4007508
-input = 0.4007508
-output = 1.8033786
+cache_read = 0.400592
+input = 0.400592
+output = 1.802664

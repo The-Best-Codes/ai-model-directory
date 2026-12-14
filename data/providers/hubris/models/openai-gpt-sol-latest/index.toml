@@ -1,6 +1,6 @@
 id = "~openai/gpt-sol-latest"
 name = "OpenAI: GPT Sol Latest"
-release_date = "1797163506"
+release_date = "1797253016"
 
 [features]
 attachment = true

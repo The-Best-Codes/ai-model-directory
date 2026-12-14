@@ -2,7 +2,7 @@ id = "hy4-preview"
 name = "hy4-preview"
 
 [pricing]
-cache_read = 0.0273471015692
-cache_write = 0.683677539366
-input = 0.546942031493
-output = 1.64017412372
+cache_read = 0.0273424148728
+cache_write = 0.683560371957
+input = 0.546848297566
+output = 1.63989303367

@@ -1,6 +1,6 @@
 id = "l3.3-70b-euryale-v2.3"
 name = "l3.3-70b-euryale-v2.3"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.246251775
-input = 0.492503549
-output = 0.492503549
+cache_read = 0.246967857
+input = 0.493935714
+output = 0.493935714

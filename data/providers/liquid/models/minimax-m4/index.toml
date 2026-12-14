@@ -1,6 +1,6 @@
 id = "minimax-m4"
 name = "minimax-m4"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05002265
-input = 0.8003624
-output = 3.1014043
+cache_read = 0.05012005
+input = 0.8019208
+output = 3.1074431

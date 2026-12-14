@@ -1,6 +1,6 @@
 id = "qwen3-vl-30b-a3b-instruct"
 name = "qwen3-vl-30b-a3b-instruct"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1502097
-input = 0.1502097
-output = 0.6008388
+cache_read = 0.1499298
+input = 0.1499298
+output = 0.5997192

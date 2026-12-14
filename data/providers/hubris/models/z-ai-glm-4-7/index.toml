@@ -1,6 +1,6 @@
 id = "z-ai/glm-4.7"
 name = "Z.ai: GLM 4.7"
-release_date = "1797163506"
+release_date = "1797253016"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.122761725568
-input = 0.61380862784
-output = 2.68520004084
+cache_read = 0.168827759222
+input = 0.92071294176
+output = 3.37570436059

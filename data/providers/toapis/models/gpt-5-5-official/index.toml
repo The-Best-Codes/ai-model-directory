@@ -2,7 +2,7 @@ id = "gpt-5.5-official"
 name = "gpt-5.5-official"
 
 [pricing]
-cache_read = 0.41923658
-cache_write = 5.24045725
-input = 4.1923658
-output = 25.1541948
+cache_read = 0.419164732
+cache_write = 5.23955915
+input = 4.19164732
+output = 25.14988392

@@ -1,4 +1,5 @@
 id = "gpt-6.3-astra:metered:full-context"
+knowledge_cutoff = "1779062400"
 name = "GPT 6.3 Astra (Metered, Full Context)"
 release_date = "1796947200"
 
@@ -18,7 +19,7 @@ input = [ "audio", "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.012632
+cache_read = 0.4
 cache_write = 0.315789
 input = 8
 output = 40

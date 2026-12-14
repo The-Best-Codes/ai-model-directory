@@ -1,0 +1,6 @@
+id = "bytedance/seed-tts-3.0-voice-clone"
+name = "Seed TTS 3.0 Voice Clone"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

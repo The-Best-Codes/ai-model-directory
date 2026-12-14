@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-swift"
 name = "qwen3.8-27b-swift"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0498772
-input = 0.0997544
-output = 0.5985264
+cache_read = 0.049894
+input = 0.099788
+output = 0.598728

@@ -1,0 +1,12 @@
+id = "ministral-3-8b-instruct:free"
+name = "Ministral 3 8B Instruct (Free)"
+
+[limit]
+context = 262000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

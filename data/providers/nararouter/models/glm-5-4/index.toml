@@ -2,17 +2,17 @@ id = "glm-5.4"
 name = "GLM 5.4"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 
 [limit]
 context = 1000000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0328812084095
-input = 0.1793520459
-output = 0.657624168353
+cache_read = 0.032873093951
+input = 0.179307785217
+output = 0.657461879183

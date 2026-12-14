@@ -1,6 +1,6 @@
 id = "orcacyber-ergo-1.0"
 name = "orcacyber-ergo-1.0"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.054045468
-input = 1.501263
-output = 4.503789
+cache_read = 0.054086832
+input = 1.502412
+output = 4.507236

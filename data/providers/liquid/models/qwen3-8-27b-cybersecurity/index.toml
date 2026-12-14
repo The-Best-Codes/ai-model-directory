@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-cybersecurity"
 name = "qwen3.8-27b-cybersecurity"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04989835
-input = 0.0997967
-output = 0.5987802
+cache_read = 0.05004805
+input = 0.1000961
+output = 0.6005766

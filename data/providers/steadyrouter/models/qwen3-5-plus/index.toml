@@ -2,5 +2,5 @@ id = "qwen3.5-plus"
 name = "qwen3.5-plus"
 
 [pricing]
-input = 0.437203862
-output = 2.623223172
+input = 0.4371289348
+output = 2.6227736088

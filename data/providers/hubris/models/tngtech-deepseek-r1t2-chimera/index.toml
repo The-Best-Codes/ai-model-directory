@@ -1,6 +1,6 @@
 id = "tngtech/deepseek-r1t2-chimera"
 name = "TNG: DeepSeek R1T2 Chimera"
-release_date = "1797163506"
+release_date = "1797253016"
 
 [features]
 attachment = false

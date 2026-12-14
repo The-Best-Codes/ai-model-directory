@@ -1,0 +1,11 @@
+id = "HappyWan-Prime"
+last_updated = "1797216942"
+name = "HappyWan-Prime"
+release_date = "1797215522"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

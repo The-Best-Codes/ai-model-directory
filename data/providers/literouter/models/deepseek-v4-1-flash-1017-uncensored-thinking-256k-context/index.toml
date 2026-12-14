@@ -1,9 +1,0 @@
-id = "deepseek-v4.1-flash-1017-uncensored-thinking:256k-context"
-name = "DeepSeek V4.1 Flash 1017 Uncensored Thinking (256K Context)"
-
-[modalities]
-output = [ "text" ]
-
-[pricing]
-input = 0.44
-output = 1.32

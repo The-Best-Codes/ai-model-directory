@@ -1,0 +1,22 @@
+id = "whisper-large-v3"
+last_updated = "1699228800"
+name = "Whisper 3 Large"
+open_weights = true
+release_date = "1699228800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 448
+output = 448
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input_audio = 0.00045

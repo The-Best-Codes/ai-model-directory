@@ -1,6 +1,6 @@
 id = "kolibri-1"
 name = "kolibri-1"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -10,13 +10,13 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 131072
+output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.078
-input = 0.13
-output = 0.51
+cache_read = 0.098707797
+input = 0.168013272
+output = 0.588046452

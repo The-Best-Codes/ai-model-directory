@@ -1,0 +1,7 @@
+id = "mercury-2.5-preview"
+name = "mercury-2.5-preview"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

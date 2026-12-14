@@ -1,6 +1,6 @@
 id = "clover-2"
 name = "clover-2"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.100246
-input = 0.751845
-output = 1.50369
+cache_read = 0.0997799
+input = 0.74834925
+output = 1.4966985

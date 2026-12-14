@@ -11,11 +11,11 @@ context = 1048576
 output = 65536
 
 [modalities]
-input = [ "audio", "file", "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0326018358
-cache_write = 0.0163009179
-input = 0.326018358
-output = 1.63009179
+cache_read = 0.0325995828
+cache_write = 0.0162997914
+input = 0.325995828
+output = 1.62997914

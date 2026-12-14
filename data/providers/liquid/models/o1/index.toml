@@ -1,0 +1,22 @@
+id = "o1"
+name = "o1"
+release_date = "1797254400"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 7.487385
+input = 14.97477
+output = 59.89908

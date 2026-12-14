@@ -1,8 +1,0 @@
-id = "gpt-5-mini-2025-08-07"
-name = "gpt-5-mini-2025-08-07"
-
-[pricing]
-cache_read = 0.0120231183171
-cache_write = 0.150288827923
-input = 0.120231183243
-output = 0.961849465943

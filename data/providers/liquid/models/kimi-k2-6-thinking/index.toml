@@ -1,6 +1,6 @@
 id = "kimi-k2.6:thinking"
 name = "kimi-k2.6:thinking"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.13277789
-input = 0.66089446
-output = 2.78134738
+cache_read = 0.16029376
+input = 0.8014688
+output = 3.7067932

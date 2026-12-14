@@ -1,0 +1,23 @@
+id = "gemini-3.8-flash-lite-tts"
+last_updated = "1790035200"
+name = "Gemini 3.8 Flash Lite TTS"
+open_weights = false
+release_date = "1790035200"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0.5
+output_audio = 6

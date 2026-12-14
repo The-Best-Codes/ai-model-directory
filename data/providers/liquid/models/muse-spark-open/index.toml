@@ -1,6 +1,6 @@
 id = "muse-spark-open"
 name = "muse-spark-open"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14981505
-input = 1.24845875
-output = 4.24475975
+cache_read = 0.1500489
+input = 1.2504075
+output = 4.2513855

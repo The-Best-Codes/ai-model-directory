@@ -1,4 +1,5 @@
 id = "gpt-6.3-astra:payg"
+knowledge_cutoff = "1779062400"
 name = "GPT 6.3 Astra (Pay As You Go)"
 release_date = "1796947200"
 

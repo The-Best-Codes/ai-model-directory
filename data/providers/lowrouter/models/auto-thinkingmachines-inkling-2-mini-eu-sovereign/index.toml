@@ -1,0 +1,20 @@
+id = "auto/thinkingmachines/inkling-2-mini/eu-sovereign"
+name = "auto/thinkingmachines/inkling-2-mini/eu-sovereign"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015274426043
+cache_write = 0.0763678157102
+input = 0.0763678157102
+output = 0.305471262841

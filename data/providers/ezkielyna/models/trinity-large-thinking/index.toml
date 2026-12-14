@@ -2,6 +2,6 @@ id = "trinity-large-thinking"
 name = "trinity-large-thinking"
 
 [pricing]
-cache_read = 0.0703686174366
-input = 0.469124116244
-output = 1.56373141668
+cache_read = 0.0703637545051
+input = 0.469091696701
+output = 1.56362335261

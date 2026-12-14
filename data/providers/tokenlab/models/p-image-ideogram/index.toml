@@ -1,6 +1,6 @@
 id = "p-image-ideogram"
 name = "p-image-ideogram"
-release_date = "1797093689"
+release_date = "1797250709"
 
 [modalities]
 input = [ "text" ]

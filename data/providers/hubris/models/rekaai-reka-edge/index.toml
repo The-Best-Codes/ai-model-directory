@@ -1,6 +1,6 @@
 id = "rekaai/reka-edge"
 name = "Reka Edge"
-release_date = "1797163506"
+release_date = "1797253016"
 
 [features]
 attachment = true

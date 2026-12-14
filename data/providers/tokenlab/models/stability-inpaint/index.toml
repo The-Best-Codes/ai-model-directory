@@ -1,6 +1,6 @@
 id = "stability-inpaint"
 name = "stability-inpaint"
-release_date = "1797093689"
+release_date = "1797250709"
 
 [modalities]
 input = [ "image", "text" ]

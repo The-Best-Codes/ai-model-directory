@@ -2,6 +2,6 @@ id = "grok-4.7-build-fast"
 name = "grok-4.7-build-fast"
 
 [pricing]
-cache_read = 0.0329633300086
-input = 0.131853320035
-output = 0.395559960104
+cache_read = 0.032961052027
+input = 0.131844208108
+output = 0.395532624324

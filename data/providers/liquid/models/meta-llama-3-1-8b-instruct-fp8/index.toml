@@ -1,6 +1,6 @@
 id = "meta-llama-3.1-8b-instruct-fp8"
 name = "meta-llama-3.1-8b-instruct-fp8"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00999352
-input = 0.01998704
-output = 0.03997408
+cache_read = 0.01000419
+input = 0.02000838
+output = 0.04001676

@@ -1,6 +1,6 @@
 id = "thinkingmachines/inkling-2-mini:tee"
 name = "Thinking Machines: Inkling 2 Mini (TEE)"
-release_date = "1797163506"
+release_date = "1797253016"
 
 [features]
 attachment = true

@@ -1,0 +1,10 @@
+id = "deepseek-v4.1-flash-uncensored-thinking:payg"
+name = "DeepSeek V4.1 Flash Uncensored Thinking (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0971
+input = 0.3881
+output = 1.5524

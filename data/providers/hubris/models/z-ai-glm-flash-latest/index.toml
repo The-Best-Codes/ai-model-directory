@@ -1,6 +1,6 @@
 id = "~z-ai/glm-flash-latest"
 name = "Z.ai: GLM Flash Latest"
-release_date = "1797163506"
+release_date = "1797253016"
 
 [features]
 attachment = true
@@ -20,4 +20,4 @@ output = [ "text" ]
 [pricing]
 cache_read = 0.0460660336537
 input = 0.0546958183224
-output = 0.120330800309
+output = 0.125071104564

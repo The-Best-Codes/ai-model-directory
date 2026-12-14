@@ -1,0 +1,5 @@
+id = "openai/gpt-audio-1.5"
+
+[pricing]
+input = 2.5
+output = 10

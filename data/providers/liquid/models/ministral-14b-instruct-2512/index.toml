@@ -1,6 +1,6 @@
 id = "ministral-14b-instruct-2512"
 name = "ministral-14b-instruct-2512"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02002136
-input = 0.2002136
-output = 0.2002136
+cache_read = 0.02000548
+input = 0.2000548
+output = 0.2000548

@@ -1,0 +1,5 @@
+id = "deepseek-flash-thinking-official:metered"
+name = "DeepSeek Flash Thinking Official (Metered)"
+
+[modalities]
+output = [ "text" ]

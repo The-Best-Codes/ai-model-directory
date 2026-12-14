@@ -1,0 +1,15 @@
+id = "gemini-nano-banana-3"
+name = "Nano Banana 3"
+release_date = "1797189314"
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 2.1
+output = 42

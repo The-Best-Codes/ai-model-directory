@@ -1,0 +1,22 @@
+id = "whisper-large-v3-turbo"
+last_updated = "1727740800"
+name = "Whisper Large v3 Turbo"
+open_weights = true
+release_date = "1727740800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 448
+output = 448
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input_audio = 0.0002

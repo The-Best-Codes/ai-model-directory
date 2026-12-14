@@ -1,0 +1,22 @@
+id = "seallms/seallms-v3-7b-chat"
+name = "SeaLLMs/SeaLLMs-v3-7B-Chat"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0844
+input = 0.422
+output = 0.844

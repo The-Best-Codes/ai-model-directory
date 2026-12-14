@@ -1,0 +1,7 @@
+id = "gemini-transcribe-1"
+name = "Gemini Transcribe 1"
+release_date = "1797189314"
+
+[pricing]
+input = 1.75
+output = 10.5

@@ -1,6 +1,6 @@
 id = "qwen-turbo"
 name = "qwen-turbo"
-release_date = "1797165475"
+release_date = "1797254400"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024972232
-input = 0.049944464
-output = 0.200457373
+cache_read = 0.024992099
+input = 0.049984198
+output = 0.20061685

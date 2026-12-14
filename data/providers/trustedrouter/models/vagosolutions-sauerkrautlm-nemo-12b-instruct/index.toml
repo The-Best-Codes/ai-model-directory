@@ -1,0 +1,22 @@
+id = "vagosolutions/sauerkrautlm-nemo-12b-instruct"
+name = "VAGOsolutions/SauerkrautLM-Nemo-12b-Instruct"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.211
+input = 0.91785
+output = 1.04445

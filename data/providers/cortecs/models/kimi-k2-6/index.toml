@@ -9,14 +9,14 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 256000
-output = 256000
+context = 262144
+output = 262144
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0970778538
-input = 0.45950184132
-output = 2.87566175812
+cache_read = 0.15855805581
+input = 0.98586437422
+output = 4.15163235927

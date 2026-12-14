@@ -5,6 +5,6 @@ name = "MiniMax M2.1 (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.001
-input = 0.0259
-output = 0.1033
+cache_read = 0.0012
+input = 0.0219
+output = 0.0874

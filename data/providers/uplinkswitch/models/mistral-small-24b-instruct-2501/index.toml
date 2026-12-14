@@ -1,0 +1,5 @@
+id = "mistral-small-24b-instruct-2501"
+name = "mistral-small-24b-instruct-2501"
+
+[features]
+tool_call = true

@@ -1,0 +1,18 @@
+id = "voxtral-small-transcribe-3"
+last_updated = "1792454400"
+name = "Voxtral Small Transcribe 3"
+open_weights = false
+release_date = "1792454400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input_audio = 0.004

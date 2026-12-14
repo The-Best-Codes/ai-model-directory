@@ -1,0 +1,7 @@
+id = "qwen4-35b-a3b-uncensored-roleplay"
+name = "qwen4-35b-a3b-uncensored-roleplay"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

@@ -1,6 +1,6 @@
 id = "xiaomi/mimo-v2.6-pro-ultraspeed"
 name = "Xiaomi: MiMo-V2.6-Pro-UltraSpeed"
-release_date = "1797163506"
+release_date = "1797253016"
 
 [features]
 attachment = true
