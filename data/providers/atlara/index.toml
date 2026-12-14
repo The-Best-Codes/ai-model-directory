@@ -1,0 +1,7 @@
+name = "Atlara"
+website = "https://atlara.ai"
+apiBaseUrl = "https://api.atlara.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ATLARA_API_KEY"]
