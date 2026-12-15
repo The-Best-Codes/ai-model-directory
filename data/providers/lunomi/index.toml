@@ -1,0 +1,7 @@
+name = "Lunomi"
+website = "https://lunomi.io/"
+apiBaseUrl = "https://api.lunomi.io/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["LUNOMI_API_KEY"]
