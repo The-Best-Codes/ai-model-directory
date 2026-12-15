@@ -26,6 +26,7 @@ import { anthropicProvider } from "./anthropic.ts";
 import { anyapiProvider } from "./anyapi.ts";
 import { apiAirforceProvider } from "./api-airforce.ts";
 import { apikoProvider } from "./apiko.ts";
+import { atlaraProvider } from "./atlara.ts";
 import { aurikoProvider } from "./auriko.ts";
 import { avianProvider } from "./avian.ts";
 import { basetenProvider } from "./baseten.ts";
@@ -266,6 +267,7 @@ export const providers: ProviderDefinition[] = [
   anyapiProvider,
   apiAirforceProvider,
   apikoProvider,
+  atlaraProvider,
   aurikoProvider,
   avianProvider,
   basetenProvider,
