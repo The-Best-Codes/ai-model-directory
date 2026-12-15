@@ -3,7 +3,7 @@ name = "Grok 4.5"
 release_date = "1789567098"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,11 +15,11 @@ input = 500000
 output = 500000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.66
-cache_write = 2.64
-input = 2.64
-output = 7.92
+cache_read = 0.36
+cache_write = 2.4
+input = 2.4
+output = 7.2

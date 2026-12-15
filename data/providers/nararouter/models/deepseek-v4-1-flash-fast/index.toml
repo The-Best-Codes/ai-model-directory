@@ -1,5 +1,5 @@
 id = "deepseek-v4.1-flash-fast"
-name = "DeepSeek v4.1 Flash Fast"
+name = "DeepSeek v4.1 Flash 1017 Fast"
 
 [features]
 attachment = true
@@ -9,10 +9,10 @@ reasoning = true
 context = 1000000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00678876576827
-input = 0.13669858751
-output = 0.465003300064
+cache_read = 0.00515347920035
+input = 0.0482799630349
+output = 0.149722132558

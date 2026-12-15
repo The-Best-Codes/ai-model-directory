@@ -1,0 +1,7 @@
+id = "vidu/q1/start-end-to-video"
+name = "Vidu Q1 Start-End to Video"
+release_date = "1746760379"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

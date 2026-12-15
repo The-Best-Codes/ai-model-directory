@@ -1,5 +1,5 @@
 id = "google/gemini-2.5-flash"
-name = "Google: Gemini 2.5 Flash"
+name = "Gemini 2.5 Flash"
 open_weights = false
 
 [features]

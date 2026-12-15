@@ -5,11 +5,9 @@ name = "auto/mistralai/mistral-small-4-119b-2603/cloud-act-free"
 attachment = true
 tool_call = true
 
-[modalities]
-input = [ "image", "text" ]
-output = [ "text" ]
+[limit]
+context = 256000
 
-[pricing]
-cache_read = 0.215725246
-cache_write = 0.215725246
-input = 0.215725246
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]

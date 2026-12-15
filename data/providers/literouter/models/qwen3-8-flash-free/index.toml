@@ -1,6 +1,6 @@
 id = "qwen3.8-flash:free"
 name = "Qwen3.8 Flash (Free)"
-release_date = "1787788800"
+release_date = "1787702400"
 
 [features]
 attachment = true

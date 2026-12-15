@@ -2,5 +2,5 @@ id = "Qwen/Qwen3.5-397B-A17B__pt10"
 name = "Qwen/Qwen3.5-397B-A17B__pt10"
 
 [pricing]
-input = 0.531758367083
-output = 3.1905502025
+input = 0.530851830538
+output = 3.18511098323

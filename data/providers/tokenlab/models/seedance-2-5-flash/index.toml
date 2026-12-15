@@ -1,0 +1,11 @@
+id = "seedance-2.5-flash"
+name = "seedance-2.5-flash"
+release_date = "1794700800"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 7

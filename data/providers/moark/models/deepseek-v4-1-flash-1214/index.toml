@@ -1,0 +1,18 @@
+id = "DeepSeek-V4.1-Flash-1214"
+last_updated = "1797305641"
+name = "DeepSeek-V4.1-Flash-1214"
+release_date = "1797301760"
+
+[features]
+attachment = true
+
+[limit]
+output = 384000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.14944648
+output = 0.59778592

@@ -1,0 +1,7 @@
+id = "vidu/q1/reference-to-video"
+name = "Vidu Q1 Reference to Video"
+release_date = "1751974906"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

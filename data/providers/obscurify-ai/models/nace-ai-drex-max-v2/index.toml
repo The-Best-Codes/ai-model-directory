@@ -1,0 +1,16 @@
+id = "nace-ai/drex-max-v2"
+name = "Drex Max v2 (DeepInfra)"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.078
+output = 0

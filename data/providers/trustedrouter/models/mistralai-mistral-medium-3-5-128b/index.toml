@@ -9,10 +9,14 @@ structured_output = false
 temperature = false
 tool_call = true
 
+[limit]
+context = 256000
+output = 16384
+
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.797879
-output = 8.989392
+input = 1.786912
+output = 8.934558

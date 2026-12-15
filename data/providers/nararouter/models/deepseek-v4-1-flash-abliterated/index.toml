@@ -1,5 +1,5 @@
 id = "deepseek-v4.1-flash-abliterated"
-name = "DeepSeek v4.1 Flash Abliterated"
+name = "DeepSeek v4.1 Flash 1214 Abliterated"
 
 [features]
 attachment = true
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0266119618116
-input = 0.211700871718
-output = 0.758332291379
+cache_read = 0.0233262742753
+input = 0.179015593275
+output = 0.531622064878

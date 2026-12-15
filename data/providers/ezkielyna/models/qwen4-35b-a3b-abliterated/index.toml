@@ -1,0 +1,6 @@
+id = "qwen4-35b-a3b-abliterated"
+name = "qwen4-35b-a3b-abliterated"
+
+[pricing]
+input = 0.630234135141
+output = 3.78140481085

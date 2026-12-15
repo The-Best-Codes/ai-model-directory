@@ -4,13 +4,14 @@ name = "deepseek-v4-pro-0813"
 [features]
 attachment = false
 reasoning = true
+tool_call = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.32
-cache_write = 1.83
-input = 1.46
-output = 4.36
+cache_read = 0.61
+cache_write = 0.7625
+input = 0.61
+output = 1.83

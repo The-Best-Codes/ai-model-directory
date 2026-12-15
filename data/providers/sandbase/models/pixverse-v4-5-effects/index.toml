@@ -1,0 +1,7 @@
+id = "pixverse/v4.5/effects"
+name = "PixVerse V4.5 Effects"
+release_date = "1747323859"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

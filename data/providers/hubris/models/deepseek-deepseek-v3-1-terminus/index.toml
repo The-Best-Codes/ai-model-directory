@@ -1,6 +1,6 @@
 id = "deepseek/deepseek-v3.1-terminus"
 name = "DeepSeek: DeepSeek V3.1 Terminus"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = false

@@ -1,0 +1,21 @@
+id = "arize-ai/qwen-2-1.5b-instruct"
+name = "Arize AI Qwen 2 1.5B Instruct"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0.1055

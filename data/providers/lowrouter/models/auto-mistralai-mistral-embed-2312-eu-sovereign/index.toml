@@ -1,0 +1,17 @@
+id = "auto/mistralai/mistral-embed-2312/eu-sovereign"
+name = "auto/mistralai/mistral-embed-2312/eu-sovereign"
+
+[features]
+attachment = false
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.10057111702
+cache_write = 0.10057111702
+input = 0.10057111702
+output = 0

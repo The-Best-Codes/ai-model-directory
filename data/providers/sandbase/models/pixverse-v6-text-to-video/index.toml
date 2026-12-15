@@ -1,0 +1,7 @@
+id = "pixverse/v6/text-to-video"
+name = "PixVerse V6 Text to Video"
+release_date = "1774777389"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

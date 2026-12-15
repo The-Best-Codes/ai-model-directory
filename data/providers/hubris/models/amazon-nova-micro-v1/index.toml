@@ -1,6 +1,6 @@
 id = "amazon/nova-micro-v1"
 name = "Amazon: Nova Micro 1.0"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = false

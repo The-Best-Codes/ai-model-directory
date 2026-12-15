@@ -11,7 +11,7 @@ context = 8192
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.0107862623
-cache_write = 0.0107862623
-input = 0.0107862623
+cache_read = 0.0107562692
+cache_write = 0.0107562692
+input = 0.0107562692
 output = 0

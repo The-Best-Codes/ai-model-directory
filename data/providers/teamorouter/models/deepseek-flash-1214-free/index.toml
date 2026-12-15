@@ -1,0 +1,10 @@
+id = "deepseek-flash-1214-free"
+name = "DeepSeek Flash 1214福利版"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.000003
+input = 0.00015
+output = 0.0006

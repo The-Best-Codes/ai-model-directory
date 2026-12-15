@@ -1,0 +1,15 @@
+id = "arrow-2.5-telos"
+name = "Arrow 2.5 Telos"
+release_date = "1704067200"
+
+[features]
+attachment = true
+temperature = false
+
+[limit]
+context = 131072
+output = 125000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

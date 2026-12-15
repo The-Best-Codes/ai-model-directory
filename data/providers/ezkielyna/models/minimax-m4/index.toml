@@ -1,0 +1,24 @@
+id = "minimax-m4"
+name = "MiniMax: MiniMax M4"
+open_weights = false
+release_date = "1796311489"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 524288
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.018928607415
+input = 0.30285771864
+output = 1.17354337396

@@ -1,0 +1,17 @@
+id = "nova-2-lite-v1"
+name = "nova-2-lite-v1"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = true
+
+[modalities]
+input = [ "image" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.37
+cache_write = 0.4625
+input = 0.37
+output = 3.06

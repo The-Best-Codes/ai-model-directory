@@ -1,6 +1,6 @@
 id = "google/lyria-3-clip-preview"
 name = "Google: Lyria 3 Clip Preview"
-release_date = "1797253016"
+release_date = "1797297776"
 
 [features]
 attachment = true

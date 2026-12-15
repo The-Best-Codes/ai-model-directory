@@ -1,5 +1,6029 @@
 # Changelog
 
+## Run at 1797361829
+
+### Summary
+
+- **Total models currently tracked: 34950** across 238 providers
+- Providers with changes this run: 229
+- Total models added: 525
+- Total models removed: 443
+- Total field changes: 11879
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 45 |
+| `knowledge_cutoff` | 2 | 0 | 0 |
+| `release_date` | 3 | 0 | 505 |
+| `last_updated` | 0 | 0 | 2 |
+| `open_weights` | 1 | 0 | 1 |
+| `features.attachment` | 0 | 1 | 18 |
+| `features.reasoning` | 3 | 0 | 67 |
+| `features.structured_output` | 2 | 0 | 148 |
+| `features.temperature` | 0 | 0 | 5 |
+| `features.tool_call` | 2 | 9 | 16 |
+| `pricing.input` | 18 | 2 | 3512 |
+| `pricing.output` | 16 | 2 | 3318 |
+| `pricing.reasoning` | 0 | 1 | 5 |
+| `pricing.cache_read` | 31 | 55 | 2489 |
+| `pricing.cache_write` | 31 | 46 | 1247 |
+| `pricing.input_audio` | 5 | 0 | 1 |
+| `pricing.output_audio` | 5 | 0 | 0 |
+| `limit.context` | 0 | 6 | 51 |
+| `limit.output` | 2 | 5 | 168 |
+| `modalities.input` | 0 | 1 | 32 |
+
+<details>
+<summary><strong>Full details</strong></summary>
+
+<details>
+<summary><strong>302ai</strong> — 168 models, 0 added, 93 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 168
+- Models added: 0
+- Models removed: 93
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Removed models (93)</summary>
+
+- `Doubao-1.5-lite-32k`
+- `Doubao-1.5-pro-256k`
+- `Doubao-1.5-pro-32k`
+- `Doubao-1.5-vision-pro-32k`
+- `Doubao-Vision-Lite-32k`
+- `Doubao-pro-128k`
+- `Doubao-pro-32k`
+- `Doubao-vision-pro-32k`
+- `M2-her`
+- `MiniMax-M2.5`
+- `MiniMax-M2.5-highspeed`
+- `MiniMax-M2.7`
+- `MiniMax-M2.7-highspeed`
+- `QVQ-72B-Preview`
+- `Qwen/Qwen3-Next-80B-A3B-Instruct`
+- `Qwen/Qwen3-Next-80B-A3B-Thinking`
+- `abab6.5s-chat`
+- `abab7-chat-preview`
+- `claude-3-5-haiku`
+- `claude-3-5-haiku-latest`
+- `claude-opus-4-5-20251101`
+- `claude-sonnet-4-5-20250929`
+- `claude-sonnet-4-5-20250929-thinking`
+- `deepseek-chat`
+- `deepseek-r1`
+- `deepseek-r1-aliyun`
+- `deepseek-r1-huoshan`
+- `deepseek-reasoner`
+- `deepseek-v3.2`
+- `deepseek-v3.2-thinking`
+- `deepseek-vl2`
+- `devstral-2512`
+- `devstral-small-2505`
+- `doubao-1.5-ui-tars-250328`
+- `doubao-1.5-vision-lite-250315`
+- `doubao-1.5-vision-pro-250328`
+- `doubao-seed-2-0-code-preview-260215`
+- `ernie-4.0-turbo-128k`
+- `ernie-4.0-turbo-8k`
+- `gemini-3-pro-preview`
+- `gemini-3.1-flash-lite`
+- `gemini-3.1-flash-lite-preview`
+- `gemini-3.5-flash`
+- `gemini-3.5-flash-lite`
+- `gemini-3.7-flash`
+- `glm-4-0520`
+- `glm-4-air`
+- `glm-4-air-250414`
+- `glm-4-airx`
+- `glm-4-flash`
+- `glm-4-flash-250414`
+- `glm-4-plus`
+- `glm-4.5`
+- `glm-4.5-air`
+- `glm-4.5-airx`
+- `glm-4.5-flash`
+- `glm-4.5-x`
+- `glm-4.5v`
+- `glm-4v`
+- `glm-4v-plus`
+- `glm-z1-air`
+- `glm-z1-airx`
+- `glm-z1-flash`
+- `glm-zero-preview`
+- `gpt-4-turbo-2024-04-09`
+- `gpt-4.1-nano`
+- `gpt-4.1-nano-2025-04-14`
+- `gpt-4o-2024-05-13`
+- `gpt-5`
+- `gpt-5-2025-08-07`
+- `gpt-5-mini`
+- `gpt-5-mini-2025-08-07`
+- `gpt-5.1-codex`
+- `gpt-5.1-codex-mini`
+- `hunyuan-functioncall`
+- `hunyuan-role`
+- `hunyuan-t1-20250321`
+- `inclusionAI/Ling-mini-2.0`
+- `kimi-k2.6`
+- `kimi-k2.7-code`
+- `mistral-large-2411`
+- `mistral-medium-latest`
+- `mistral-small-2503`
+- `o1`
+- `o1-2024-12-17`
+- `o4-mini`
+- `o4-mini-2025-04-16`
+- `o4-mini-deep-research`
+- `pixtral-large-2411`
+- `qwen-max-2024-04-03`
+- `step-1v-32k`
+- `step-2-mini`
+- `tencent/Hunyuan-A13B-Instruct`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>abacus</strong> — 136 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 136
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>abliteratedllm</strong> — 17 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 17
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>above</strong> — 9 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>adzuki</strong> — 12 models, 0 added, 0 removed, 36 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 0
+- Models removed: 0
+- Total field changes: 36
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 12 |
+| `pricing.output` | 0 | 0 | 12 |
+| `pricing.cache_read` | 0 | 0 | 12 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>agnes</strong> — 14 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>ai-router</strong> — 5 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>aiand</strong> — 14 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aigateway</strong> — 1187 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1187
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>aigrow</strong> — 21 models, 1 added, 0 removed, 2 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 1
+- Models removed: 0
+- Total field changes: 2
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `gemini-4-carbon`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aihubmix</strong> — 1023 models, 3 added, 0 removed, 7 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1023
+- Models added: 3
+- Models removed: 0
+- Total field changes: 7
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.attachment` | 0 | 1 | 0 |
+| `features.reasoning` | 0 | 0 | 1 |
+| `features.structured_output` | 0 | 0 | 1 |
+| `features.tool_call` | 0 | 0 | 1 |
+| `limit.context` | 0 | 2 | 0 |
+| `modalities.input` | 0 | 1 | 0 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `microsoft-decision-1.1`
+- `muse-ember-1.1`
+- `toolcall-fast-free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aimlapi</strong> — 813 models, 6 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 813
+- Models added: 6
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (6)</summary>
+
+- `aimlapi/deepseek-v4.1-flash-1214-uncensored`
+- `aimlapi/glm-5.3-flash-uncensored`
+- `aimlapi/glm-5.3-uncensored`
+- `aimlapi/kimi-k3.1-pro-uncensored`
+- `aimlapi/wan-3.0-uncensored`
+- `deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ainetcafe</strong> — 9 models, 0 added, 0 removed, 24 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 0
+- Models removed: 0
+- Total field changes: 24
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 8 |
+| `pricing.output` | 0 | 0 | 8 |
+| `pricing.cache_read` | 0 | 0 | 4 |
+| `pricing.cache_write` | 0 | 0 | 4 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>aion</strong> — 6 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>aipg</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>aki-io</strong> — 32 models, 2 added, 6 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 32
+- Models added: 2
+- Models removed: 6
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `amazon-ergo-tl2`
+- `deepseek-v4.1-flash-1214-tl5`
+
+</details>
+
+<details>
+<summary>Removed models (6)</summary>
+
+- `deepseek-v4-flash-0731-tl1`
+- `deepseek-v4-pro-0813-tl1`
+- `qwen3.6-27b-tl0`
+- `qwen3.6-27b-tl3`
+- `qwen3.8-max-0902-tl0`
+- `qwen3.8-max-0902-tl1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>alibaba-cn</strong> — 410 models, 4 added, 0 removed, 354 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 410
+- Models added: 4
+- Models removed: 0
+- Total field changes: 354
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 120 |
+| `pricing.output` | 0 | 0 | 119 |
+| `pricing.cache_read` | 0 | 0 | 84 |
+| `pricing.cache_write` | 0 | 0 | 31 |
+
+</details>
+
+<details>
+<summary>Added models (4)</summary>
+
+- `deepseek-v4.1-flash-1214`
+- `pixverse/pixverse-v7-it2v`
+- `pixverse/pixverse-v7-r2v`
+- `pixverse/pixverse-v7-t2v`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>alibaba-coding-plan</strong> — 6 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>alibaba-coding-plan-cn</strong> — 6 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>ambient</strong> — 5 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>anonrouter</strong> — 268 models, 2 added, 17 removed, 14 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 268
+- Models added: 2
+- Models removed: 17
+- Total field changes: 14
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 1 | 0 | 0 |
+| `features.structured_output` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 3 |
+| `pricing.output` | 0 | 0 | 3 |
+| `pricing.cache_read` | 0 | 0 | 3 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+- `deepseek/deepseek-v4.1-flash-1214-uncensored`
+
+</details>
+
+<details>
+<summary>Removed models (17)</summary>
+
+- `anthropic/claude-sonnet-4.5`
+- `meta/muse-spark-1.1`
+- `meta/muse-spark-1.2`
+- `meta/muse-spark-1.3`
+- `minimax/minimax-m2.7`
+- `mistralai/mistral-large-4`
+- `mistralai/mistral-small-4`
+- `moonshotai/kimi-k2.7-code`
+- `openai/gpt-5-mini`
+- `openai/gpt-5-nano`
+- `qwen/qwen-3.8-omni-flash`
+- `qwen/qwen3-vl-235b-a22b-thinking`
+- `qwen/qwen3-vl-30b-a3b-thinking`
+- `reflection/beam:free`
+- `tencent/hy3`
+- `z-ai/glm-4.5`
+- `z-ai/glm-4.5-air`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ant-ling</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>anthropic</strong> — 14 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>anyapi</strong> — 197 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 197
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>api-airforce</strong> — 352 models, 15 added, 51 removed, 545 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 352
+- Models added: 15
+- Models removed: 51
+- Total field changes: 545
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `knowledge_cutoff` | 2 | 0 | 0 |
+| `release_date` | 2 | 0 | 0 |
+| `features.attachment` | 0 | 0 | 1 |
+| `features.structured_output` | 2 | 0 | 0 |
+| `features.tool_call` | 1 | 8 | 0 |
+| `pricing.input` | 0 | 0 | 117 |
+| `pricing.output` | 0 | 0 | 125 |
+| `pricing.cache_read` | 0 | 44 | 100 |
+| `pricing.cache_write` | 0 | 43 | 95 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 1 | 0 | 1 |
+| `modalities.input` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (15)</summary>
+
+- `deepseek-v4.1-flash-abliterated`
+- `deepseek-v4.1-flash-abliterated-fast`
+- `ergo-1.0`
+- `glm-5.3-abliterated`
+- `glm-5.3-flash-abliterated`
+- `gpt-oss-safeguard-20b`
+- `kimi-3.1-pro-fast`
+- `kimi-k3.1-pro-abliterated`
+- `ling-3.1-flash`
+- `llama-3.1-70b-instruct`
+- `llama-4-maverick`
+- `mistral-large-4`
+- `nova-2-lite-v1`
+- `qwen4-35b`
+- `qwen4-35b-abliterated`
+
+</details>
+
+<details>
+<summary>Removed models (51)</summary>
+
+- `deepseek-r1`
+- `gemini-2.5-pro`
+- `gpt-3.5-turbo-instruct`
+- `gpt-4-turbo`
+- `gpt-5-codex`
+- `granite-4.0-h-micro`
+- `hermes-3-llama-3.1-405b`
+- `hermes-3-llama-3.1-70b`
+- `hunyuan-a13b-instruct`
+- `hy3`
+- `hy3-preview`
+- `hy4-preview`
+- `l3.1-euryale-70b`
+- `laguna-s-2.1`
+- `laguna-xs-2.1`
+- `ling-3.0-flash-vl`
+- `llama-3.2-1b-instruct`
+- `longcat-2.0`
+- `magnum-v4-72b`
+- `mercury-2`
+- `mercury-2.5`
+- `mercury-3`
+- `mimo-v2.5`
+- `mimo-v2.5-pro`
+- `minimax-01`
+- `minimax-m1`
+- `minimax-m2`
+- `minimax-m2-her`
+- `mistral-large`
+- `mistral-medium-3.1`
+- `mistral-saba`
+- `mixtral-8x22b-instruct`
+- `moondream3-preview`
+- `moondream3.1-9b-a2b`
+- `nemotron-3.5-content-safety`
+- `nex-n2.5-mini`
+- `nex-n2.5-pro`
+- `nova-premier-v1`
+- `o3`
+- `pareto-26.10`
+- `pareto-26.9`
+- `qwen-2.5-7b-instruct`
+- `remm-slerp-l2-13b`
+- `seed-1.6`
+- `seed-1.6-flash`
+- `seed-2.0-code`
+- `solar-mini4`
+- `solar-pro-3`
+- `step-3.5-flash`
+- `step-5-preview`
+- `weaver`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>apiko</strong> — 47 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 47
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>auriko</strong> — 200 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 200
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>avian</strong> — 19 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 19
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>baseten</strong> — 25 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 25
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>bazaarlink</strong> — 243 models, 2 added, 0 removed, 8 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 243
+- Models added: 2
+- Models removed: 0
+- Total field changes: 8
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 2 |
+| `pricing.cache_read` | 0 | 0 | 2 |
+| `limit.context` | 0 | 0 | 1 |
+| `modalities.input` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash-1214-abliterated`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>bee</strong> — 13 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>berget</strong> — 59 models, 0 added, 0 removed, 77 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 59
+- Models added: 0
+- Models removed: 0
+- Total field changes: 77
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 44 |
+| `pricing.output` | 0 | 0 | 31 |
+| `pricing.cache_read` | 0 | 0 | 2 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>bigmodel</strong> — 34 models, 0 added, 0 removed, 77 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 34
+- Models added: 0
+- Models removed: 0
+- Total field changes: 77
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 28 |
+| `pricing.output` | 0 | 0 | 28 |
+| `pricing.cache_read` | 0 | 0 | 21 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>bothub</strong> — 553 models, 1 added, 1 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 553
+- Models added: 1
+- Models removed: 1
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 2 |
+| `limit.output` | 0 | 0 | 4 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `gpt-image-2.6-flare`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `ling-3.0-flash-vl`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>boundless</strong> — 26 models, 3 added, 0 removed, 42 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 26
+- Models added: 3
+- Models removed: 0
+- Total field changes: 42
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 14 |
+| `pricing.output` | 0 | 0 | 14 |
+| `pricing.cache_read` | 0 | 0 | 14 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `boundless/deepseek-v4.1-flash-1214-abliterated`
+- `boundless/ergo-cyber`
+- `deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>bumo</strong> — 42 models, 0 added, 0 removed, 42 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 42
+- Models added: 0
+- Models removed: 0
+- Total field changes: 42
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 42 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cerebras</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>cheapaimodel</strong> — 5 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>cheapest-token</strong> — 9 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>cheapllm</strong> — 3 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>chutes</strong> — 24 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cline</strong> — 360 models, 8 added, 5 removed, 57 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 360
+- Models added: 8
+- Models removed: 5
+- Total field changes: 57
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 4 |
+| `pricing.input` | 0 | 0 | 16 |
+| `pricing.output` | 0 | 0 | 14 |
+| `pricing.cache_read` | 0 | 0 | 13 |
+| `limit.context` | 0 | 0 | 2 |
+| `limit.output` | 0 | 0 | 8 |
+
+</details>
+
+<details>
+<summary>Added models (8)</summary>
+
+- `cohere/command-a`
+- `cohere/command-r-08-2024`
+- `cohere/command-r-plus-08-2024`
+- `cohere/command-r7b-12-2024`
+- `deepseek/deepseek-v4.1-flash-1214`
+- `scaledown/toolcall-fast:free`
+- `z-ai/glm-5.3:free`
+- `~z-ai/glm-latest:free`
+
+</details>
+
+<details>
+<summary>Removed models (5)</summary>
+
+- `elorian/glimpse`
+- `inclusionai/ling-3.0-flash`
+- `inclusionai/ling-3.0-flash-vl`
+- `ricursiveai/ripple-65b-preview`
+- `stepfun/step-5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cloudcode</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>cloudferro-sherlock</strong> — 16 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 16
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>cloudflare-workers-ai</strong> — 334 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 334
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `@cf/deepseek-ai/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cohere</strong> — 39 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 39
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>commandcode</strong> — 115 models, 1 added, 1 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 115
+- Models added: 1
+- Models removed: 1
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `subquadratic/subq-savant-1.4:free`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `meta/muse-ember-1.1:free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>concentrate</strong> — 214 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 214
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4-1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>confidential-ai</strong> — 1 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>coralbricks</strong> — 9 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `coralbricks/qwen4-35b-a3b`
+- `coralbricks/qwen4-35b-a3b-value`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>cortecs</strong> — 207 models, 3 added, 2 removed, 576 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 207
+- Models added: 3
+- Models removed: 2
+- Total field changes: 576
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 1 |
+| `features.structured_output` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 198 |
+| `pricing.output` | 0 | 0 | 198 |
+| `pricing.cache_read` | 0 | 0 | 129 |
+| `pricing.cache_write` | 0 | 0 | 49 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `deepseek-v4.1-flash-1214`
+- `ergo`
+- `ergo:latest`
+
+</details>
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `deepseek-v3.2`
+- `deepseek-v3:latest`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>crossmodel</strong> — 85 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 85
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>deepinfra</strong> — 164 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 164
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>deepseek</strong> — 2 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>digitalocean</strong> — 70 models, 0 added, 0 removed, 14 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 70
+- Models added: 0
+- Models removed: 0
+- Total field changes: 14
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.reasoning` | 0 | 0 | 14 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>dinference</strong> — 4 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>doubleword</strong> — 24 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>echo</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>edenai</strong> — 1335 models, 14 added, 6 removed, 233 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1335
+- Models added: 14
+- Models removed: 6
+- Total field changes: 233
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.tool_call` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 88 |
+| `pricing.output` | 0 | 0 | 87 |
+| `pricing.cache_read` | 0 | 0 | 43 |
+| `pricing.cache_write` | 0 | 0 | 11 |
+| `limit.output` | 0 | 0 | 3 |
+
+</details>
+
+<details>
+<summary>Added models (14)</summary>
+
+- `arkanecloud/deepseek-ai/DeepSeek-V4.1-Flash-1214`
+- `cloudflare/@cf/deepseek-ai/deepseek-v4.1-flash-1214`
+- `deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1214`
+- `fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1214`
+- `fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast`
+- `fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us`
+- `fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot`
+- `fireworks_ai/accounts/fireworks/routers/spot-deepseek-v4-flash`
+- `flexai/DeepSeek-V4.1-Flash-1214`
+- `lyceum/deepseek/deepseek-v4.1-flash-1214`
+- `minimax/DeepSeek-Flash`
+- `minimax/MiniMax-M4-Highspeed`
+- `qwen/deepseek-v4.1-flash-1214`
+- `tensorx/deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+<details>
+<summary>Removed models (6)</summary>
+
+- `databricks/databricks-gpt-5`
+- `databricks/databricks-gpt-5-mini`
+- `databricks/databricks-gpt-5-mini@eu`
+- `databricks/databricks-gpt-5-nano`
+- `databricks/databricks-gpt-5-nano@eu`
+- `databricks/databricks-gpt-5@eu`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>electronhub</strong> — 508 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 508
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `fishlive`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>empiriolabs</strong> — 266 models, 5 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 266
+- Models added: 5
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (5)</summary>
+
+- `deepseek-v4-1-flash-1214`
+- `ernie-5-5-flash-preview`
+- `ernie-light-dt-1-0`
+- `minimax-m4-highspeed`
+- `pixverse-v7`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>engy</strong> — 13 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>entrim</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>ezkielyna</strong> — 294 models, 20 added, 12 removed, 654 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 294
+- Models added: 20
+- Models removed: 12
+- Total field changes: 654
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 220 |
+| `pricing.output` | 0 | 0 | 220 |
+| `pricing.cache_read` | 0 | 0 | 209 |
+| `pricing.cache_write` | 0 | 0 | 3 |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (20)</summary>
+
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash-1214-uncensored`
+- `deepseek-v4.1-flash-1214-uncensored-thinking`
+- `deepseek-v4.1-flash-fast`
+- `ergo-1.0`
+- `gemma-4-26b-a4b-uncensored`
+- `glm-5.4`
+- `gpt-6.3-astra`
+- `kimi-k3.1-pro-fast`
+- `kimi-k3.1-pro-uncensored`
+- `ling-3.2-flash-abliterated`
+- `mimo-v2.6-flash-abliterated`
+- `mimo-v2.6-flash-uncensored`
+- `mimo-v2.6-flash-uncensored-thinking`
+- `minimax-m4`
+- `qwen3.8-27b-uncensored`
+- `qwen3.8-27b-uncensored-thinking`
+- `qwen4-35b-a3b-abliterated`
+- `qwen4-35b-a3b-uncensored`
+- `qwen4-35b-abliterated`
+
+</details>
+
+<details>
+<summary>Removed models (12)</summary>
+
+- `gemma-4-uncensored`
+- `gpt-5.4-pro`
+- `gpt-5.5-pro`
+- `longcat-2.5-preview`
+- `muse-chat`
+- `ripple-65b-preview`
+- `tts-elevenlabs-turbo-v2.5`
+- `tts-gemini-3.1-flash`
+- `tts-minimax-speech-02-hd`
+- `tts-qwen3-0.6b`
+- `tts-qwen3-1.7b`
+- `venice-uncensored`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>fastino</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>fireworks-ai</strong> — 312 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 312
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `accounts/fireworks/models/deepseek-v4p1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>fortytwo</strong> — 4 models, 2 added, 2 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 2
+- Models removed: 2
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `qwen/qwen4-35b-a3b`
+- `qwen/qwen4-35b-a3b:free`
+
+</details>
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `nvidia/nemotron-3.5-super-vl`
+- `qwen/qwen3.8-27b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>freemodel</strong> — 10 models, 0 added, 2 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 10
+- Models added: 0
+- Models removed: 2
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `claude-fable-5-1`
+- `claude-fable-5-2`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>friendli</strong> — 5 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>gisoo</strong> — 727 models, 3 added, 0 removed, 52 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 727
+- Models added: 3
+- Models removed: 0
+- Total field changes: 52
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 2 |
+| `pricing.input` | 0 | 0 | 15 |
+| `pricing.output` | 0 | 0 | 12 |
+| `pricing.cache_read` | 0 | 0 | 13 |
+| `limit.output` | 0 | 0 | 10 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `openrouter/deepseek/deepseek-v4.1-flash-1214`
+- `openrouter/stepfun/stepaudio-3-asr-max`
+- `openrouter/stepfun/stepaudio-3-tts`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>github-copilot</strong> — 44 models, 0 added, 4 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 44
+- Models added: 0
+- Models removed: 4
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (4)</summary>
+
+- `claude-fable-5`
+- `gemini-3.8-flash`
+- `gemini-4-argon`
+- `grok-4.6`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>gmicloud</strong> — 89 models, 3 added, 1 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 89
+- Models added: 3
+- Models removed: 1
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `Qwen/Qwen4-Max`
+- `nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16`
+- `openai/gpt-6.3-astra`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `gmicloud/Ripple-65B-Preview`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>groq</strong> — 15 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>helicone</strong> — 111 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 111
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>hostinger-router</strong> — 191 models, 29 added, 0 removed, 261 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 191
+- Models added: 29
+- Models removed: 0
+- Total field changes: 261
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 8 |
+| `release_date` | 0 | 0 | 1 |
+| `features.attachment` | 0 | 0 | 16 |
+| `features.temperature` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 39 |
+| `pricing.output` | 0 | 0 | 38 |
+| `pricing.cache_read` | 0 | 0 | 39 |
+| `pricing.cache_write` | 0 | 0 | 35 |
+| `limit.context` | 0 | 0 | 21 |
+| `limit.output` | 0 | 0 | 43 |
+| `modalities.input` | 0 | 0 | 20 |
+
+</details>
+
+<details>
+<summary>Added models (29)</summary>
+
+- `claude-opus-5.5-eu`
+- `claude-sonnet-5.5-us`
+- `deepseek-v4.1-flash-1017`
+- `deepseek-v4.1-flash-1017-eu`
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash-1214-eu`
+- `deepseek-v4.1-flash-1214-ultra-fast`
+- `gemini-3.1-flash-image-nano-banana-2-eu`
+- `gemini-4-argon-eu`
+- `gemini-4-argon-us`
+- `gemini-4-carbon-eu`
+- `gemini-4-carbon-us`
+- `glm-5.3-eu`
+- `gpt-5.4-mini-eu`
+- `gpt-5.4-nano-us`
+- `gpt-6.1-terra-eu`
+- `gpt-6.1-terra-us`
+- `gpt-6.3-astra-eu`
+- `gpt-6.3-astra-us`
+- `hy4`
+- `hy4-flash`
+- `kimi-k3-us`
+- `microsoft-decision-1-us`
+- `microsoft-decision-1.1`
+- `minimax-m3.1-flash-eu`
+- `muse-image-1`
+- `qwen-3.8-flash-eu`
+- `qwen-4-35b-eu`
+- `ultramarine-1-flash-us`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>hpc-ai</strong> — 26 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 26
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>hubris</strong> — 362 models, 0 added, 1 removed, 413 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 362
+- Models added: 0
+- Models removed: 1
+- Total field changes: 413
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 361 |
+| `features.structured_output` | 0 | 0 | 2 |
+| `pricing.input` | 0 | 0 | 15 |
+| `pricing.output` | 0 | 0 | 14 |
+| `pricing.cache_read` | 0 | 0 | 14 |
+| `limit.output` | 0 | 0 | 7 |
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `inclusionai/ling-3.0-flash-vl`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>huggingface</strong> — 106 models, 5 added, 3 removed, 10 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 106
+- Models added: 5
+- Models removed: 3
+- Total field changes: 10
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 6 |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (5)</summary>
+
+- `CohereLabs/c4ai-command-a-03-2025`
+- `CohereLabs/c4ai-command-r-08-2024`
+- `CohereLabs/c4ai-command-r-plus-08-2024`
+- `CohereLabs/c4ai-command-r7b-12-2024`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+<details>
+<summary>Removed models (3)</summary>
+
+- `Qwen/Qwen3-14B`
+- `inclusionAI/Ling-3.0-flash`
+- `inclusionAI/Ling-3.0-flash-VL`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>humain</strong> — 84 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 84
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `allam-gemma`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>hyper</strong> — 24 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>impossibl</strong> — 182 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 182
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inception</strong> — 4 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `mercury-2`
+- `mercury-2.5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inceptron</strong> — 5 models, 0 added, 0 removed, 4 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 4
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 3 |
+| `pricing.output` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inco</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>infer</strong> — 173 models, 0 added, 3 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 173
+- Models added: 0
+- Models removed: 3
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 2 |
+| `pricing.cache_read` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Removed models (3)</summary>
+
+- `infer/gemini-3.6-flash:balanced`
+- `infer/gemini-3.6-flash:low-cost`
+- `infer/gemini-3.6-flash:stable`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inferall</strong> — 79 models, 1 added, 1 removed, 28 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 79
+- Models added: 1
+- Models removed: 1
+- Total field changes: 28
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 14 |
+| `pricing.output` | 0 | 0 | 14 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `qwen/qwen4-35b-a3b`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `mistralai/mistral-large-4-1t-a52b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inference</strong> — 72 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 72
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inferenceapis</strong> — 32 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 32
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `Qwen/Qwen3.7-Max`
+- `Qwen/Qwen3.8-Max`
+- `Qwen/Qwen4-Max`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>inferris</strong> — 4 models, 0 added, 0 removed, 12 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 12
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 4 |
+| `pricing.output` | 0 | 0 | 4 |
+| `pricing.cache_read` | 0 | 0 | 4 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>infersia</strong> — 21 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>infomaniak</strong> — 15 models, 0 added, 0 removed, 16 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 0
+- Models removed: 0
+- Total field changes: 16
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 9 |
+| `pricing.output` | 0 | 0 | 7 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>io-net</strong> — 42 models, 0 added, 4 removed, 113 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 42
+- Models added: 0
+- Models removed: 4
+- Total field changes: 113
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 39 |
+| `pricing.output` | 0 | 0 | 40 |
+| `pricing.cache_read` | 0 | 0 | 34 |
+
+</details>
+
+<details>
+<summary>Removed models (4)</summary>
+
+- `XiaomiMiMo/MiMo-V2.5`
+- `moonshotai/Kimi-K2-Instruct-0905`
+- `moonshotai/Kimi-K2-Thinking`
+- `tencent/Hy4-preview`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>isoquant</strong> — 2 models, 0 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.cache_read` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>iteracompute</strong> — 72 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 72
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>jalapeno</strong> — 51 models, 2 added, 0 removed, 25 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 51
+- Models added: 2
+- Models removed: 0
+- Total field changes: 25
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 4 | 2 | 2 |
+| `pricing.output` | 4 | 2 | 2 |
+| `pricing.cache_read` | 4 | 2 | 2 |
+| `pricing.cache_write` | 0 | 1 | 0 |
+
+</details>
+
+<details>
+<summary>Added models (2)</summary>
+
+- `DeepSeek-V4.1-Flash-1214`
+- `Hy3-preview`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>jiekou</strong> — 192 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 192
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+- `gpt-6.3-astra`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>joingonka</strong> — 3 models, 0 added, 0 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 3 |
+| `pricing.output` | 0 | 0 | 3 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>jzstoken</strong> — 94 models, 1 added, 0 removed, 246 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 94
+- Models added: 1
+- Models removed: 0
+- Total field changes: 246
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 69 |
+| `pricing.output` | 0 | 0 | 69 |
+| `pricing.cache_read` | 0 | 0 | 41 |
+| `pricing.cache_write` | 0 | 0 | 67 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>keln</strong> — 12 models, 1 added, 4 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 1
+- Models removed: 4
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/deepseek-v4.1-flash-1214`
+
+</details>
+
+<details>
+<summary>Removed models (4)</summary>
+
+- `deepseek-ai/deepseek-v4.1-flash`
+- `qwen/qwen3.8-27b`
+- `zai-org/glm-5.2`
+- `zai-org/glm-5.3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kenari</strong> — 96 models, 4 added, 3 removed, 213 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 96
+- Models added: 4
+- Models removed: 3
+- Total field changes: 213
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 11 |
+| `pricing.input` | 0 | 0 | 59 |
+| `pricing.output` | 0 | 0 | 59 |
+| `pricing.cache_read` | 0 | 0 | 59 |
+| `pricing.cache_write` | 0 | 0 | 23 |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (4)</summary>
+
+- `deepseek-v4-1-flash-1017`
+- `deepseek-v4-1-flash-1214`
+- `deepseek-v4-1-flash-1214-fast`
+- `deepseek-v4-flash-0731`
+
+</details>
+
+<details>
+<summary>Removed models (3)</summary>
+
+- `deepseek-v4-1-flash`
+- `deepseek-v4-flash`
+- `step-3-7-flash`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kilo</strong> — 467 models, 3 added, 5 removed, 40 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 467
+- Models added: 3
+- Models removed: 5
+- Total field changes: 40
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 1 |
+| `release_date` | 0 | 0 | 1 |
+| `features.structured_output` | 0 | 0 | 3 |
+| `pricing.input` | 0 | 0 | 7 |
+| `pricing.output` | 0 | 0 | 8 |
+| `pricing.reasoning` | 0 | 1 | 1 |
+| `pricing.cache_read` | 0 | 0 | 8 |
+| `pricing.cache_write` | 0 | 0 | 1 |
+| `limit.context` | 0 | 0 | 2 |
+| `limit.output` | 0 | 0 | 7 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `quiverai/arrow-2.5`
+- `quiverai/arrow-2.5-telos`
+- `scaledown/toolcall-fast:free`
+
+</details>
+
+<details>
+<summary>Removed models (5)</summary>
+
+- `anthropic/claude-fable-5.2-fast`
+- `anthropic/claude-opus-4.8-fast`
+- `anthropic/claude-opus-5-fast`
+- `anthropic/claude-opus-5.5-fast`
+- `reflection/beam-contributor`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kimchi</strong> — 12 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kiosapi</strong> — 132 models, 6 added, 2 removed, 79 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 132
+- Models added: 6
+- Models removed: 2
+- Total field changes: 79
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 20 |
+| `pricing.output` | 0 | 0 | 20 |
+| `pricing.cache_read` | 0 | 0 | 20 |
+| `pricing.cache_write` | 0 | 0 | 15 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 3 |
+
+</details>
+
+<details>
+<summary>Added models (6)</summary>
+
+- `codex-auto-review`
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash-1214-free`
+- `gpt-6-luna`
+- `recursive/flint-v1.1`
+- `solar-mini-4-5-free`
+
+</details>
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `mistral-large-4`
+- `reflection/beam-contributor`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kitani</strong> — 57 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 57
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>klavo</strong> — 13 models, 0 added, 0 removed, 49 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 49
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 13 |
+| `pricing.output` | 0 | 0 | 12 |
+| `pricing.cache_read` | 0 | 0 | 12 |
+| `pricing.cache_write` | 0 | 0 | 12 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>kosmik</strong> — 15 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>kunavo</strong> — 23 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 23
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>literouter</strong> — 2038 models, 48 added, 37 removed, 1381 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2038
+- Models added: 48
+- Models removed: 37
+- Total field changes: 1381
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 38 |
+| `features.structured_output` | 0 | 0 | 121 |
+| `features.tool_call` | 0 | 0 | 12 |
+| `pricing.input` | 0 | 0 | 411 |
+| `pricing.output` | 0 | 0 | 412 |
+| `pricing.cache_read` | 10 | 7 | 282 |
+| `pricing.cache_write` | 16 | 0 | 24 |
+| `limit.output` | 0 | 0 | 48 |
+
+</details>
+
+<details>
+<summary>Added models (48)</summary>
+
+- `deepseek-v4-pro-cheap:free`
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash-1214-thinking`
+- `deepseek-v4.1-flash-1214-thinking:128k-context`
+- `deepseek-v4.1-flash-1214-thinking:256k-context`
+- `deepseek-v4.1-flash-1214-thinking:32k-context`
+- `deepseek-v4.1-flash-1214-thinking:64k-context`
+- `deepseek-v4.1-flash-1214-thinking:free`
+- `deepseek-v4.1-flash-1214-thinking:full-context`
+- `deepseek-v4.1-flash-1214-thinking:metered`
+- `deepseek-v4.1-flash-1214-thinking:metered:full-context`
+- `deepseek-v4.1-flash-1214-thinking:payg`
+- `deepseek-v4.1-flash-1214:128k-context`
+- `deepseek-v4.1-flash-1214:256k-context`
+- `deepseek-v4.1-flash-1214:32k-context`
+- `deepseek-v4.1-flash-1214:64k-context`
+- `deepseek-v4.1-flash-1214:free`
+- `deepseek-v4.1-flash-1214:full-context`
+- `deepseek-v4.1-flash-1214:metered`
+- `deepseek-v4.1-flash-1214:metered:full-context`
+- `deepseek-v4.1-flash-1214:payg`
+- `gemini-4-argon-thinking-vertex:metered`
+- `gemini-4-argon-thinking-vertex:metered:full-context`
+- `gemini-4-argon-thinking-vertex:payg`
+- `gemini-4-argon-vertex:metered`
+- `gemini-4-argon-vertex:metered:full-context`
+- `gemini-4-argon-vertex:payg`
+- `minimax-m2.7:free`
+- `muse-spark-1.1`
+- `muse-spark-1.1:128k-context`
+- `muse-spark-1.1:256k-context`
+- `muse-spark-1.1:32k-context`
+- `muse-spark-1.1:64k-context`
+- `muse-spark-1.1:full-context`
+- `muse-spark-1.1:metered`
+- `muse-spark-1.1:metered:full-context`
+- `muse-spark-1.1:payg`
+- `muse-spark-1.2`
+- `muse-spark-1.2:128k-context`
+- `muse-spark-1.2:256k-context`
+- `muse-spark-1.2:32k-context`
+- `muse-spark-1.2:64k-context`
+- `muse-spark-1.2:full-context`
+- `muse-spark-1.2:metered`
+- `muse-spark-1.2:metered:full-context`
+- `muse-spark-1.2:payg`
+- `qwen3.6-27b:free`
+- `qwen3.8-27b:free`
+
+</details>
+
+<details>
+<summary>Removed models (37)</summary>
+
+- `deepseek-flash-cheap:256k-context`
+- `deepseek-flash-cheap:free`
+- `deepseek-flash-thinking:256k-context`
+- `deepseek-flash:256k-context`
+- `deepseek-flash:free`
+- `gemini-3-flash-preview-thinking-vertex:metered`
+- `gemini-3-flash-preview-thinking-vertex:metered:full-context`
+- `gemini-3-flash-preview-thinking-vertex:payg`
+- `gemini-3.1-pro-preview-thinking-vertex:metered`
+- `gemini-3.1-pro-preview-thinking-vertex:metered:full-context`
+- `gemini-3.1-pro-preview-thinking-vertex:payg`
+- `gemini-4-carbon-thinking-vertex:metered`
+- `gemini-4-carbon-thinking-vertex:metered:full-context`
+- `gemini-4-carbon-thinking-vertex:payg`
+- `gemini-4-carbon-vertex:metered`
+- `gemini-4-carbon-vertex:metered:full-context`
+- `gemini-4-carbon-vertex:payg`
+- `glm-5.1-cheap:free`
+- `glm-5.3-cheap:free`
+- `glm-5.3-flash-cheap:free`
+- `glm-5.3-flash:free`
+- `gpt-5.2`
+- `gpt-5.2:128k-context`
+- `gpt-5.2:256k-context`
+- `gpt-5.2:32k-context`
+- `gpt-5.2:64k-context`
+- `gpt-5.2:full-context`
+- `hy4:free`
+- `minimax-m2.1:256k-context`
+- `openai-gpt-oss-20b`
+- `openai-gpt-oss-20b:128k-context`
+- `openai-gpt-oss-20b:32k-context`
+- `openai-gpt-oss-20b:64k-context`
+- `openai-gpt-oss-20b:free`
+- `openai-gpt-oss-20b:full-context`
+- `openai-gpt-oss-20b:metered`
+- `openai-gpt-oss-20b:metered:full-context`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>llmgateway</strong> — 354 models, 1 added, 1 removed, 7 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 354
+- Models added: 1
+- Models removed: 1
+- Total field changes: 7
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 2 |
+| `pricing.cache_read` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `ling-3.0-flash-vl`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>llmtr</strong> — 444 models, 3 added, 3 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 444
+- Models added: 3
+- Models removed: 3
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.cache_read` | 0 | 0 | 6 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `tensorx/deepseek-v4.1-flash-1214-tensorx`
+- `tensorx/minimax-m3.1-flash-tensorx`
+- `tensorx/qwen4-35b-a3b-tensorx`
+
+</details>
+
+<details>
+<summary>Removed models (3)</summary>
+
+- `aleph-alpha/bienenelfe-1.1`
+- `moonshot/kimi-k3.1-pro-free`
+- `sandbase/deepseek-v4.1-flash-sandbase-free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>logits</strong> — 5 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>longcat</strong> — 1 models, 0 added, 1 removed, 3 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1
+- Models added: 0
+- Models removed: 1
+- Total field changes: 3
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `LongCat-2.6-Flash-Preview`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>lowrouter</strong> — 1327 models, 28 added, 13 removed, 3216 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1327
+- Models added: 28
+- Models removed: 13
+- Total field changes: 3216
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 13 | 0 | 959 |
+| `pricing.output` | 12 | 0 | 820 |
+| `pricing.cache_read` | 13 | 1 | 759 |
+| `pricing.cache_write` | 12 | 0 | 617 |
+| `limit.context` | 0 | 3 | 0 |
+| `limit.output` | 0 | 2 | 0 |
+| `modalities.input` | 0 | 0 | 5 |
+
+</details>
+
+<details>
+<summary>Added models (28)</summary>
+
+- `arkane/deepseek/deepseek-v4.1-flash-1214`
+- `auto/deepseek/deepseek-v4.1-flash-1214`
+- `auto/deepseek/deepseek-v4.1-flash-1214/cloud-act-free`
+- `auto/deepseek/deepseek-v4.1-flash-1214/eu`
+- `auto/deepseek/deepseek-v4.1-flash-1214/eu-sovereign`
+- `auto/deepseek/deepseek-v4.1-flash-1214/europe`
+- `auto/deepseek/deepseek-v4.1-flash-1214/us`
+- `auto/mistralai/codestral-2508/cloud-act-free`
+- `auto/mistralai/codestral-2508/eu-sovereign`
+- `auto/mistralai/codestral-embed-2505/cloud-act-free`
+- `auto/mistralai/codestral-embed-2505/eu-sovereign`
+- `auto/mistralai/ministral-3-14b-instruct-2512/eu-sovereign`
+- `auto/mistralai/ministral-3-3b-instruct-2512/cloud-act-free`
+- `auto/mistralai/ministral-3-3b-instruct-2512/eu-sovereign`
+- `auto/mistralai/ministral-3-8b-instruct-2512/cloud-act-free`
+- `auto/mistralai/ministral-3-8b-instruct-2512/eu-sovereign`
+- `auto/mistralai/mistral-embed-2312/cloud-act-free`
+- `auto/mistralai/mistral-embed-2312/eu-sovereign`
+- `auto/mistralai/mistral-large-3-675b-instruct-2512/cloud-act-free`
+- `auto/mistralai/mistral-large-3-675b-instruct-2512/eu-sovereign`
+- `auto/mistralai/mistral-large-4/cloud-act-free`
+- `auto/mistralai/mistral-large-4/eu-sovereign`
+- `auto/z-ai/glm-5.4/eu`
+- `auto/z-ai/glm-5.4/eu-sovereign`
+- `auto/z-ai/glm-5.4/europe`
+- `deepinfra/deepseek/deepseek-v4.1-flash-1214`
+- `green-pt/deepseek/deepseek-v4.1-flash-1214`
+- `hetzner/qwen/qwen4-35b-a3b`
+
+</details>
+
+<details>
+<summary>Removed models (13)</summary>
+
+- `auto/aleph-alpha/kolibri-1`
+- `auto/aleph-alpha/kolibri-1/cloud-act-free`
+- `auto/aleph-alpha/kolibri-1/eu`
+- `auto/aleph-alpha/kolibri-1/eu-sovereign`
+- `auto/aleph-alpha/kolibri-1/europe`
+- `auto/inclusionai/ling-3.0-flash`
+- `auto/inclusionai/ling-3.0-flash-vl`
+- `auto/inclusionai/ling-3.0-flash-vl/us`
+- `auto/inclusionai/ling-3.0-flash/us`
+- `deepinfra/inclusionai/ling-3.0-flash`
+- `deepinfra/inclusionai/ling-3.0-flash-vl`
+- `google/google/gemini-4-argon`
+- `hetzner/aleph-alpha/kolibri-1`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>lucidquery</strong> — 4 models, 0 added, 0 removed, 16 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 16
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 4 |
+| `pricing.output` | 0 | 0 | 4 |
+| `pricing.reasoning` | 0 | 0 | 4 |
+| `pricing.cache_read` | 0 | 0 | 4 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>mallard</strong> — 1 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>meganova</strong> — 161 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 161
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>melious</strong> — 42 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 42
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>meragpt</strong> — 4 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>meta</strong> — 11 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 11
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>mistral</strong> — 50 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 50
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>mixlayer</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>mnn</strong> — 91 models, 3 added, 1 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 91
+- Models added: 3
+- Models removed: 1
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `deepseek-v4.1-flash-1214`
+- `mimo-v2.6-flash`
+- `mimo-v2.6-pro`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `gemini-4-argon-direct`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>moark</strong> — 184 models, 1 added, 0 removed, 166 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 184
+- Models added: 1
+- Models removed: 0
+- Total field changes: 166
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 94 |
+| `pricing.output` | 0 | 0 | 72 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>modal</strong> — 18 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 18
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>modelis</strong> — 109 models, 0 added, 0 removed, 231 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 109
+- Models added: 0
+- Models removed: 0
+- Total field changes: 231
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 105 |
+| `pricing.output` | 0 | 0 | 105 |
+| `pricing.cache_read` | 0 | 0 | 18 |
+| `pricing.cache_write` | 0 | 0 | 3 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>modelscope</strong> — 43 models, 1 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 43
+- Models added: 1
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>moneo</strong> — 12 models, 0 added, 1 removed, 2 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 0
+- Models removed: 1
+- Total field changes: 2
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `bytedance-seed-2-0-code`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>morse</strong> — 88 models, 2 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 88
+- Models added: 2
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+- `deepseek/deepseek-v4.1-flash-1214-uncensored`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>munito</strong> — 14 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>munito-eu</strong> — 14 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>naga</strong> — 783 models, 4 added, 0 removed, 30 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 783
+- Models added: 4
+- Models removed: 0
+- Total field changes: 30
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 11 |
+| `pricing.output` | 0 | 0 | 10 |
+| `pricing.cache_read` | 0 | 0 | 9 |
+
+</details>
+
+<details>
+<summary>Added models (4)</summary>
+
+- `deepseek-v4.1-flash-1214`
+- `glm-5.3:free`
+- `stepaudio-3-asr-max`
+- `stepaudio-3-tts`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nano-gpt</strong> — 608 models, 14 added, 17 removed, 9 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 608
+- Models added: 14
+- Models removed: 17
+- Total field changes: 9
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 3 |
+| `pricing.output` | 0 | 0 | 3 |
+| `pricing.cache_read` | 0 | 0 | 3 |
+
+</details>
+
+<details>
+<summary>Added models (14)</summary>
+
+- `TEE/deepseek-v4.1-flash-1214`
+- `TEE/deepseek-v4.1-flash-1214:thinking`
+- `deepseek/deepseek-v4.1-flash-1214`
+- `deepseek/deepseek-v4.1-flash-1214-abliterated`
+- `deepseek/deepseek-v4.1-flash-1214-uncensored`
+- `deepseek/deepseek-v4.1-flash-1214-uncensored:thinking`
+- `deepseek/deepseek-v4.1-flash-1214:thinking`
+- `google/gemini-nano-banana-3`
+- `lyber/deepseek-v4.1-flash-1214-abliterated`
+- `lyber/deepseek-v4.1-flash-1214-abliterated:thinking`
+- `obliteratus/kimi-k3.1-pro-obliterated`
+- `openuncensored/deepseek-v4.1-flash-1214-uncensored`
+- `openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking`
+- `orca/orcacyber-flash-1214`
+
+</details>
+
+<details>
+<summary>Removed models (17)</summary>
+
+- `EVA-UNIT-01/EVA-LLaMA-3.33-70B-v0.0`
+- `Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted`
+- `Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite`
+- `Steelskull/L3.3-Cu-Mai-R1-70b`
+- `Steelskull/L3.3-Electra-R1-70b`
+- `Steelskull/L3.3-MS-Nevoria-70b`
+- `TEE/deepseek-v4.1-flash-1017`
+- `abacusai/Dracarys-72B-Instruct`
+- `anthropic/claude-opus-4.1`
+- `featherless-ai/Qwerky-72B`
+- `kitani/clover-2`
+- `kitani/clover-2:thinking`
+- `lyber/deepseek-v4.1-flash-1017-abliterated`
+- `pqhaz/DeepSeek-V4.1-Flash-1017-heretic`
+- `pqhaz/DeepSeek-V4.1-Flash-1017-heretic:thinking`
+- `qwen/qwen-turbo`
+- `soob3123/GrayLine-Qwen3-8B`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nararouter</strong> — 49 models, 8 added, 6 removed, 116 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 49
+- Models added: 8
+- Models removed: 6
+- Total field changes: 116
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 3 |
+| `features.reasoning` | 0 | 0 | 3 |
+| `pricing.input` | 0 | 0 | 38 |
+| `pricing.output` | 0 | 0 | 35 |
+| `pricing.cache_read` | 0 | 0 | 35 |
+| `modalities.input` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (8)</summary>
+
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash-1214-fast`
+- `gpt-6-luna-fast`
+- `gpt-6-luna-free`
+- `gpt-6.1-terra-fast`
+- `gpt-6.2-sol-fast`
+- `gpt-6.3-astra-fast`
+- `kimi-k3.1-pro-abliterated`
+
+</details>
+
+<details>
+<summary>Removed models (6)</summary>
+
+- `deepseek-v4-flash`
+- `deepseek-v4-pro`
+- `gpt-6-astra`
+- `gpt-6.2-astra`
+- `muse-spark-1.2`
+- `muse-spark-1.2-contributor`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nearai</strong> — 62 models, 0 added, 1 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 62
+- Models added: 0
+- Models removed: 1
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `openai/gpt-5-nano`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nebius</strong> — 24 models, 0 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 0
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>neon</strong> — 67 models, 0 added, 3 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 67
+- Models added: 0
+- Models removed: 3
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (3)</summary>
+
+- `gpt-5`
+- `gpt-5-mini`
+- `gpt-5-nano`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>neuralwatt</strong> — 29 models, 3 added, 0 removed, 10 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 29
+- Models added: 3
+- Models removed: 0
+- Total field changes: 10
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 2 |
+| `pricing.cache_read` | 0 | 0 | 2 |
+| `limit.context` | 0 | 0 | 2 |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-kestrel-1017`
+- `qwen4-35b`
+- `qwen4-35b-flex`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nodecode</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>nokeep</strong> — 11 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 11
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>nous-portal</strong> — 411 models, 1 added, 2 removed, 55 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 411
+- Models added: 1
+- Models removed: 2
+- Total field changes: 55
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `open_weights` | 1 | 0 | 0 |
+| `features.structured_output` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 13 |
+| `pricing.output` | 0 | 0 | 12 |
+| `pricing.cache_read` | 0 | 0 | 13 |
+| `pricing.cache_write` | 1 | 0 | 0 |
+| `limit.context` | 0 | 0 | 5 |
+| `limit.output` | 0 | 0 | 8 |
+| `modalities.input` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `elorian/glimpse`
+- `inclusionai/ling-3.0-flash-vl`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>novita</strong> — 46 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 46
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>nvidia</strong> — 34 models, 2 added, 1 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 34
+- Models added: 2
+- Models removed: 1
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (2)</summary>
+
+- `nvidia/nemotron-3.5-decision-8b`
+- `qwen/qwen4-35b-a3b`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `mistralai/mistral-large-4-1t-a52b`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>oathbreaker</strong> — 7 models, 1 added, 0 removed, 2 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 1
+- Models removed: 0
+- Total field changes: 2
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 1 |
+| `limit.context` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `oathbreaker-deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>obscurify-ai</strong> — 459 models, 15 added, 8 removed, 108 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 459
+- Models added: 15
+- Models removed: 8
+- Total field changes: 108
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 8 |
+| `features.tool_call` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 24 |
+| `pricing.output` | 0 | 0 | 25 |
+| `pricing.cache_read` | 0 | 1 | 21 |
+| `pricing.cache_write` | 1 | 2 | 16 |
+| `limit.context` | 0 | 0 | 9 |
+
+</details>
+
+<details>
+<summary>Added models (15)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214-abliterated`
+- `deepseek/deepseek-v4.1-flash-1214-uncensored`
+- `deepseek/deepseek-v4.1-flash-1214-uncensored:thinking`
+- `deepseek/deepseek-v4.1-flash-1214:thinking`
+- `lyber/deepseek-v4.1-flash-1214-abliterated`
+- `lyber/deepseek-v4.1-flash-1214-abliterated:thinking`
+- `minimax/minimax-m3`
+- `nace-ai/drex-max-v2`
+- `nvidia/nemotron-3.5-decision-8b`
+- `obliteratus/kimi-k3.1-pro-obliterated`
+- `openuncensored/deepseek-v4.1-flash-1214-uncensored`
+- `openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking`
+- `orca/orcacyber-flash-1214`
+- `qwen/qwen3.7-plus`
+- `z-ai/glm-5.1`
+
+</details>
+
+<details>
+<summary>Removed models (8)</summary>
+
+- `abliteration-ai/abliterated-model-large`
+- `anthropic/claude-opus-4.1`
+- `lyber/deepseek-v4.1-flash-1017-abliterated`
+- `nace-ai/drex-v1.5`
+- `nace-ai/drex-v2.0`
+- `openai/gpt-terra-latest`
+- `pqhaz/deepseek-v4.1-flash-1017-heretic`
+- `pqhaz/deepseek-v4.1-flash-1017-heretic:thinking`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ollama-cloud</strong> — 28 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 28
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash:1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>openai</strong> — 94 models, 0 added, 0 removed, 10 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 94
+- Models added: 0
+- Models removed: 0
+- Total field changes: 10
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input_audio` | 5 | 0 | 0 |
+| `pricing.output_audio` | 5 | 0 | 0 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>opencode-zen</strong> — 129 models, 1 added, 0 removed, 7 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 129
+- Models added: 1
+- Models removed: 0
+- Total field changes: 7
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 3 |
+| `release_date` | 0 | 0 | 2 |
+| `last_updated` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-fast`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>openrouter</strong> — 470 models, 2 added, 1 removed, 57 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 470
+- Models added: 2
+- Models removed: 1
+- Total field changes: 57
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.structured_output` | 0 | 0 | 2 |
+| `pricing.input` | 0 | 0 | 16 |
+| `pricing.output` | 0 | 0 | 15 |
+| `pricing.cache_read` | 0 | 0 | 16 |
+| `pricing.cache_write` | 1 | 0 | 0 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 6 |
+
+</details>
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214:batch`
+- `scaledown/toolcall-fast:free`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `inclusionai/ling-3.0-flash-vl`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>opper</strong> — 1661 models, 20 added, 1 removed, 282 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 1661
+- Models added: 20
+- Models removed: 1
+- Total field changes: 282
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 131 |
+| `pricing.output` | 0 | 0 | 116 |
+| `pricing.cache_read` | 0 | 0 | 35 |
+
+</details>
+
+<details>
+<summary>Added models (20)</summary>
+
+- `bytedance-mediakit:ap/mediakit-video-upscale`
+- `bytedance-mediakit:ap/mediakit-video-upscale-pro`
+- `cloudflare:global/deepseek-v4.1-flash-1214`
+- `deepinfra/deepseek-v4.1-flash-1214`
+- `deepseek/deepseek-v4.1-flash-1214`
+- `fireworks/deepseek-v4p1-flash-1214`
+- `greenpt/deepseek-v4.1-flash-1214`
+- `melious/deepseek-v4.1-flash-1214`
+- `morph/morph-dsv41flash-1214`
+- `munito/deepseek-v4.1-flash-1214`
+- `munito:flex/deepseek-v4.1-flash-1214`
+- `munito:global/deepseek-v4.1-flash-1214`
+- `munito:global:flex/deepseek-v4.1-flash-1214`
+- `munito:global:priority/deepseek-v4.1-flash-1214`
+- `munito:priority/deepseek-v4.1-flash-1214`
+- `novita/deepseek/deepseek-v4.1-flash-1214`
+- `tensorx/deepseek/deepseek-v4.1-flash-1214`
+- `topaz/starlight-2.7`
+- `topaz/starlight-fast-3`
+- `veed/fabric-2.0`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1017`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>orcarouter</strong> — 219 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 219
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>ovhcloud</strong> — 33 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 33
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>perplexity</strong> — 31 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 31
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>phala</strong> — 32 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 32
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>phase</strong> — 371 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 371
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>poe</strong> — 286 models, 0 added, 1 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 286
+- Models added: 0
+- Models removed: 1
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `flux-pro-1.1-t`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>powerspring</strong> — 8 models, 0 added, 0 removed, 24 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 24
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 8 |
+| `pricing.output` | 0 | 0 | 8 |
+| `pricing.cache_read` | 0 | 0 | 8 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>prime</strong> — 127 models, 2 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 127
+- Models added: 2
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+- `openai/gpt-6.3-astra`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>proxystacks</strong> — 24 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>qiniu</strong> — 92 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 92
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>quiver</strong> — 5 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `arrow-2.5`
+- `arrow-2.5-telos`
+- `auto`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>rayline</strong> — 2 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>regolo-ai</strong> — 18 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 18
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>requesty</strong> — 803 models, 10 added, 5 removed, 47 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 803
+- Models added: 10
+- Models removed: 5
+- Total field changes: 47
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.reasoning` | 0 | 0 | 47 |
+
+</details>
+
+<details>
+<summary>Added models (10)</summary>
+
+- `deepinfra/deepseek-v4.1-flash-1214`
+- `doubleword/deepseek-v4.1-flash-1214`
+- `fireworks/deepseek-v4.1-flash-1017:flex`
+- `fireworks/deepseek-v4.1-flash-1214`
+- `fireworks/glm-5.3:flex`
+- `lyceum/deepseek-v4.1-flash-1214`
+- `melious/deepseek-v4.1-flash-1214`
+- `parasail/deepseek-v4.1-flash-1214`
+- `tensorx/deepseek-v4.1-flash-1214`
+- `vertex/claude-fable-5.2`
+
+</details>
+
+<details>
+<summary>Removed models (5)</summary>
+
+- `inceptron/deepseek-v4-flash-0731`
+- `thinkingmachines/inkling`
+- `thinkingmachines/inkling-256k`
+- `vertex/claude-sonnet-4-5`
+- `vertex/claude-sonnet-4-5@us-east5`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>routing-run</strong> — 29 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 29
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>ruapi</strong> — 81 models, 2 added, 0 removed, 2 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 81
+- Models added: 2
+- Models removed: 0
+- Total field changes: 2
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (2)</summary>
+
+- `MiniMax-M4`
+- `gpt-6.3-astra`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>runcrate</strong> — 114 models, 1 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 114
+- Models added: 1
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.cache_read` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sagg</strong> — 2 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 2
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sakana</strong> — 6 models, 0 added, 0 removed, 3 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 0
+- Models removed: 0
+- Total field changes: 3
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>salad-cloud</strong> — 4 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sambanova</strong> — 4 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sandbase</strong> — 853 models, 62 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 853
+- Models added: 62
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (62)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+- `kwaivgi/kling-video/v4.5-preview/image-to-video`
+- `kwaivgi/kling-video/v4.5-preview/text-to-video`
+- `pixverse/c1/reference-to-video`
+- `pixverse/c1/text-to-video`
+- `pixverse/c1/transition`
+- `pixverse/extend`
+- `pixverse/extend/fast`
+- `pixverse/lipsync`
+- `pixverse/sound-effects`
+- `pixverse/swap`
+- `pixverse/v3.5/effects`
+- `pixverse/v3.5/image-to-video`
+- `pixverse/v3.5/image-to-video/fast`
+- `pixverse/v3.5/text-to-video`
+- `pixverse/v3.5/text-to-video/fast`
+- `pixverse/v3.5/transition`
+- `pixverse/v4.5/effects`
+- `pixverse/v4.5/image-to-video`
+- `pixverse/v4.5/image-to-video/fast`
+- `pixverse/v4.5/text-to-video`
+- `pixverse/v4.5/text-to-video/fast`
+- `pixverse/v4.5/transition`
+- `pixverse/v4/effects`
+- `pixverse/v4/image-to-video`
+- `pixverse/v4/image-to-video/fast`
+- `pixverse/v4/text-to-video`
+- `pixverse/v4/text-to-video/fast`
+- `pixverse/v5.5/effects`
+- `pixverse/v5.5/image-to-video`
+- `pixverse/v5.5/text-to-video`
+- `pixverse/v5.5/transition`
+- `pixverse/v5.6/image-to-video`
+- `pixverse/v5.6/text-to-video`
+- `pixverse/v5.6/transition`
+- `pixverse/v5/effects`
+- `pixverse/v5/image-to-video`
+- `pixverse/v5/text-to-video`
+- `pixverse/v5/transition`
+- `pixverse/v6/extend`
+- `pixverse/v6/max/image-to-video`
+- `pixverse/v6/max/text-to-video`
+- `pixverse/v6/text-to-video`
+- `pixverse/v6/transition`
+- `pixverse/v7/image-to-video`
+- `pixverse/v7/text-to-video`
+- `vidu/2.0/image-to-video`
+- `vidu/2.0/reference-to-image`
+- `vidu/2.0/reference-to-video`
+- `vidu/2.0/start-end-to-video`
+- `vidu/2.0/template-to-video`
+- `vidu/q1/image-to-video`
+- `vidu/q1/reference-to-video`
+- `vidu/q1/start-end-to-video`
+- `vidu/q1/text-to-video`
+- `vidu/q2/image-to-video/pro`
+- `vidu/q2/image-to-video/turbo`
+- `vidu/q2/reference-to-image`
+- `vidu/q2/reference-to-video/pro`
+- `vidu/q2/text-to-image`
+- `vidu/q2/text-to-video`
+- `vidu/q2/video-extension/pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sap-ai-core</strong> — 78 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 78
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sarvam</strong> — 13 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>saygm</strong> — 64 models, 0 added, 1 removed, 24 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 64
+- Models added: 0
+- Models removed: 1
+- Total field changes: 24
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 8 |
+| `pricing.output` | 0 | 0 | 8 |
+| `pricing.cache_read` | 0 | 0 | 8 |
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `gemini-4-argon`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>scaleway</strong> — 16 models, 0 added, 0 removed, 30 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 16
+- Models added: 0
+- Models removed: 0
+- Total field changes: 30
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 15 |
+| `pricing.output` | 0 | 0 | 12 |
+| `pricing.cache_read` | 0 | 0 | 3 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>scx-ai</strong> — 21 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sea-lion</strong> — 12 models, 0 added, 1 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 0
+- Models removed: 1
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `aisingapore/Qwen-SEA-LION-v4-32B-IT`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>sensenova-token-plan</strong> — 4 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sokkan</strong> — 4 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 4
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>sparrowcodes</strong> — 72 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 72
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>speka</strong> — 10 models, 1 added, 1 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 10
+- Models added: 1
+- Models removed: 1
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `qwen/qwen4-35b-a3b`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `moonshotai/kimi-k3.1-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>standardcompute</strong> — 75 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 75
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>steadyrouter</strong> — 237 models, 1 added, 9 removed, 632 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 237
+- Models added: 1
+- Models removed: 9
+- Total field changes: 632
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 178 |
+| `pricing.output` | 0 | 0 | 177 |
+| `pricing.cache_read` | 0 | 0 | 137 |
+| `pricing.cache_write` | 0 | 0 | 137 |
+| `limit.context` | 0 | 0 | 1 |
+| `limit.output` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `wan3.0-video`
+
+</details>
+
+<details>
+<summary>Removed models (9)</summary>
+
+- `flux-2-max`
+- `flux-2-pro`
+- `flux-kontext-max`
+- `flux-pro-1.1`
+- `gemini-4-argon`
+- `gpt-3.5-turbo-0125`
+- `gpt-4-turbo-2024-04-09`
+- `gpt-5-codex`
+- `o4-mini-2025-04-16`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>submodel</strong> — 12 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>subq</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>synthetic</strong> — 15 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 15
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `hf:deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>synthorai</strong> — 136 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 136
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tapix</strong> — 57 models, 1 added, 0 removed, 4 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 57
+- Models added: 1
+- Models removed: 0
+- Total field changes: 4
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `happywan-prime`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>teamorouter</strong> — 91 models, 1 added, 0 removed, 114 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 91
+- Models added: 1
+- Models removed: 0
+- Total field changes: 114
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 33 |
+| `pricing.output` | 0 | 0 | 33 |
+| `pricing.cache_read` | 0 | 0 | 30 |
+| `pricing.cache_write` | 0 | 0 | 18 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-flash-1214-free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>teapot-router</strong> — 13 models, 0 added, 0 removed, 40 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 40
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 13 |
+| `pricing.output` | 0 | 0 | 13 |
+| `pricing.cache_read` | 0 | 0 | 13 |
+| `pricing.cache_write` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tetrate</strong> — 209 models, 4 added, 9 removed, 16 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 209
+- Models added: 4
+- Models removed: 9
+- Total field changes: 16
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 5 |
+| `pricing.output` | 0 | 0 | 6 |
+| `pricing.cache_read` | 0 | 0 | 5 |
+
+</details>
+
+<details>
+<summary>Added models (4)</summary>
+
+- `deepinfra/Qwen/Qwen4-35B-A3B`
+- `deepinfra/inclusionAI/Ling-3.2-flash`
+- `gemini-nano-banana-3`
+- `gpt-6.3-astra`
+
+</details>
+
+<details>
+<summary>Removed models (9)</summary>
+
+- `deepinfra/inclusionAI/Ling-3.0-flash`
+- `deepinfra/inclusionAI/Ling-3.0-flash-VL`
+- `gemini-4-argon`
+- `gpt-5`
+- `gpt-5-mini`
+- `gpt-5-nano`
+- `gpt-5-pro`
+- `o3`
+- `o3-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>the-grid-ai</strong> — 18 models, 0 added, 0 removed, 24 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 18
+- Models added: 0
+- Models removed: 0
+- Total field changes: 24
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 12 |
+| `pricing.output` | 0 | 0 | 12 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tinfoil</strong> — 21 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 21
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>toapis</strong> — 196 models, 3 added, 3 removed, 384 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 196
+- Models added: 3
+- Models removed: 3
+- Total field changes: 384
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 114 |
+| `pricing.output` | 0 | 0 | 114 |
+| `pricing.cache_read` | 0 | 0 | 99 |
+| `pricing.cache_write` | 0 | 0 | 57 |
+
+</details>
+
+<details>
+<summary>Added models (3)</summary>
+
+- `claude-fable-5-2-official`
+- `claude-haiku-5-5-official`
+- `pixverse-v7`
+
+</details>
+
+<details>
+<summary>Removed models (3)</summary>
+
+- `claude-fable-5-official`
+- `claude-opus-4-5-official`
+- `claude-sonnet-4-5-official`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>togetherai</strong> — 220 models, 0 added, 51 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 220
+- Models added: 0
+- Models removed: 51
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Removed models (51)</summary>
+
+- `ByteDance-Seed/Seedream-3.0`
+- `ByteDance-Seed/Seedream-4.0`
+- `ByteDance/Seedance-1.0-lite`
+- `ByteDance/Seedance-1.0-pro`
+- `ByteDance/Seedance-2.0`
+- `ByteDance/Seedance-2.5`
+- `HappyHorse/HappyHorse-1.0-T2V`
+- `MiniMaxAI/MiniMax-H3`
+- `Qwen/Qwen-Image`
+- `Qwen/Qwen3.6-Plus`
+- `Qwen/Qwen3.7-Max`
+- `Qwen/Qwen3.7-Plus`
+- `Qwen/Qwen3.8-Flash`
+- `Qwen/Qwen4-Max`
+- `RunDiffusion/Juggernaut-pro-flux`
+- `Rundiffusion/Juggernaut-Lightning-Flux`
+- `Wan-AI/wan2.7-i2v`
+- `Wan-AI/wan2.7-r2v`
+- `Wan-AI/wan2.7-t2v`
+- `alibaba/happyhorse-1.0-i2v`
+- `alibaba/happyhorse-1.0-r2v`
+- `alibaba/happyhorse-1.0-t2v`
+- `alibaba/happyhorse-1.1-i2v`
+- `alibaba/happyhorse-1.1-r2v`
+- `alibaba/happyhorse-1.1-t2v`
+- `black-forest-labs/FLUX-3`
+- `black-forest-labs/FLUX.1-kontext-max`
+- `black-forest-labs/FLUX.1-kontext-pro`
+- `black-forest-labs/FLUX.1.1-pro`
+- `black-forest-labs/FLUX.2-dev`
+- `black-forest-labs/FLUX.2-flex`
+- `black-forest-labs/FLUX.2-max`
+- `black-forest-labs/FLUX.2-pro`
+- `cartesia/sonic-3`
+- `google/flash-image-2.5`
+- `google/flash-image-3.1-lite`
+- `google/veo-3.1`
+- `google/veo-3.1-lite`
+- `ideogram/ideogram-3.0`
+- `ideogram/ideogram-4.0`
+- `minimax/hailuo-02`
+- `minimax/video-01-director`
+- `openai/gpt-image-2`
+- `pixverse/pixverse-v5`
+- `pixverse/pixverse-v5.6`
+- `pixverse/pixverse-v6`
+- `prunaai/p-image-ideogram`
+- `stabilityai/stable-diffusion-xl-base-1.0`
+- `vidu/vidu-q1`
+- `vidu/vidu-q3`
+- `vidu/vidu-q3-turbo`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokengo</strong> — 13 models, 0 added, 0 removed, 39 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 39
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 13 |
+| `pricing.output` | 0 | 0 | 13 |
+| `pricing.cache_read` | 0 | 0 | 12 |
+| `pricing.cache_write` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenharbor</strong> — 61 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 61
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenify</strong> — 32 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 32
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>tokenlab</strong> — 381 models, 1 added, 2 removed, 57 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 381
+- Models added: 1
+- Models removed: 2
+- Total field changes: 57
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `release_date` | 0 | 0 | 56 |
+| `pricing.output` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `seedance-2.5-flash`
+
+</details>
+
+<details>
+<summary>Removed models (2)</summary>
+
+- `seedance-1.0-pro`
+- `seedance-1.0-pro-fast`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenrouter</strong> — 174 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 174
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+- `deepseek/deepseek-v4.1-flash-1214-free`
+- `moonshotai/kimi-k3.1-pro-hy`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>tokenwatt</strong> — 5 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>trustedrouter</strong> — 949 models, 43 added, 6 removed, 129 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 949
+- Models added: 43
+- Models removed: 6
+- Total field changes: 129
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 6 |
+| `open_weights` | 0 | 0 | 1 |
+| `features.attachment` | 0 | 0 | 1 |
+| `features.reasoning` | 0 | 0 | 2 |
+| `features.structured_output` | 0 | 0 | 3 |
+| `features.temperature` | 0 | 0 | 4 |
+| `features.tool_call` | 0 | 0 | 1 |
+| `pricing.input` | 0 | 0 | 39 |
+| `pricing.output` | 0 | 0 | 43 |
+| `pricing.cache_read` | 2 | 0 | 14 |
+| `limit.context` | 0 | 1 | 1 |
+| `limit.output` | 1 | 3 | 6 |
+| `modalities.input` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (43)</summary>
+
+- `abliteration/abliterated-model-large-flash-v2`
+- `arize-ai/qwen-2-1.5b-instruct`
+- `baai/bge-m3-multi`
+- `baai/bge-m3-multi-8k`
+- `black-forest-labs/flux-1-dev`
+- `black-forest-labs/flux-1-krea-dev`
+- `black-forest-labs/flux-2-dev`
+- `coralbricks/qwen4-35b-a3b`
+- `coralbricks/qwen4-35b-a3b-value`
+- `deepseek/deepseek-v4.1-flash-1214`
+- `deepseek/deepseek-v4.1-flash-1214-ultrafast`
+- `google/embeddinggemma-2`
+- `inclusionai/ling-3.0-flash-fin`
+- `inclusionai/ling-3.0-flash-sante`
+- `inclusionai/ling-3.0-flash-vl`
+- `inclusionai/ling-3.1-flash`
+- `inworld-ai/realtime-tts-2`
+- `krea/krea-3`
+- `liquid/lfm2.5-24b-a2b`
+- `liquid/lfm3-1.7b`
+- `liquid/lfm3-omni-2b`
+- `liquid/lfm3-vl-2b`
+- `lyber/deepseek-v4.1-flash-1017-abliterated`
+- `midjourney/niji-8`
+- `midjourney/v8.1`
+- `midjourney/v8.2`
+- `nace-ai/drex-max-v2`
+- `nvidia/llama-nemotron-embed-vl-1b-v2`
+- `nvidia/llama-nemotron-rerank-vl-1b-v2`
+- `nvidia/nemotron-3-embed-1b-nvfp4`
+- `nvidia/nemotron-3.5-embed-1b-bf16`
+- `nvidia/nemotron-3.5-embed-8b-bf16`
+- `nvidia/nemotron-3.5-rerank-8b-bf16`
+- `qwen/qwen-image`
+- `qwen/qwen-image-2512`
+- `qwen/qwen3-embedding-8b-phala`
+- `qwen/qwen3-reranker-4b`
+- `resembleai/chatterbox-turbo`
+- `ricursiveai/ripple-65b-preview`
+- `sand-ai/magi-2`
+- `sentence-transformers/clip-vit-b-32`
+- `sentence-transformers/clip-vit-b-32-multilingual-v1`
+- `tongyi-mai/z-image-turbo`
+
+</details>
+
+<details>
+<summary>Removed models (6)</summary>
+
+- `gmicloud/ripple-65b-preview`
+- `kwaipilot/kat-coder-air-v2.5`
+- `mistralai/mistral-large-4-1t-a52b`
+- `nomic-ai/nomic-embed-text`
+- `qwen/qwen3-235b-a22b-instruct-2507-fp8`
+- `xiaomi/mimo-v2.5-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>typhoon</strong> — 7 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 7
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>umans-ai</strong> — 8 models, 1 added, 0 removed, 1 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 1
+- Models removed: 0
+- Total field changes: 1
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `limit.context` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `umans-deepseek-v4.1-flash-1214-lab`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>uncensuredai</strong> — 5 models, 0 added, 0 removed, 4 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 5
+- Models added: 0
+- Models removed: 0
+- Total field changes: 4
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 0 | 0 | 1 |
+| `pricing.cache_write` | 0 | 0 | 1 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>unorouter</strong> — 252 models, 19 added, 27 removed, 105 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 252
+- Models added: 19
+- Models removed: 27
+- Total field changes: 105
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 34 |
+| `pricing.output` | 0 | 0 | 34 |
+| `pricing.cache_read` | 1 | 0 | 34 |
+| `pricing.cache_write` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (19)</summary>
+
+- `bge-base-en-v1.5:free`
+- `bge-large-en-v1.5:free`
+- `bge-small-en-v1.5:free`
+- `deepseek-v4-flash-0731:free`
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash:free`
+- `embeddinggemma-300m:free`
+- `gemma-4-12b:free`
+- `gemma-4-31b:free`
+- `gemma-sea-lion-v4-27b:free`
+- `glm-5v-turbo`
+- `gpt-5.4:free`
+- `k-exaone-2.5:free`
+- `kimi-k3.1-pro:free`
+- `llama-3.2-11b-vision:free`
+- `llama-3.2-3b:free`
+- `minimax-m3.1-flash`
+- `qwen3-embedding-0.6b:free`
+- `qwen3.8-flash`
+
+</details>
+
+<details>
+<summary>Removed models (27)</summary>
+
+- `agnes-image-2.0-flash:free`
+- `agnes-image-2.1-flash:free`
+- `agnes-image-2.5-flash:free`
+- `command-a-plus-05-2026:free`
+- `deepseek-flash:free`
+- `deepseek-v4-flash:free`
+- `dots-3-note-preview:free`
+- `ergo-1.0`
+- `gemini-2.5-flash-lite:free`
+- `gemini-2.5-flash:free`
+- `gemini-robotics-er-2-preview:free`
+- `hy4`
+- `kimi-k2.7-code`
+- `l3.3-ms-nevoria-70b:free`
+- `llama-3.1-8b:free`
+- `manta-flash-1.0:free`
+- `manta-mini-1.0:free`
+- `mercury-decide:free`
+- `minicpm5-2b:free`
+- `mn-violet-lotus-12b:free`
+- `qwen-sea-lion-v4-32b-it:free`
+- `qwen2.5-vl-7b-instruct-awq:free`
+- `qwen3-235b:free`
+- `qwen3.7-max`
+- `qwen3.8-27b:free`
+- `step-5-preview:free`
+- `text-embedding-3-small-databricks-new:free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>unrestricted</strong> — 6 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 6
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214-uncensored`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>uplinkswitch</strong> — 559 models, 1 added, 0 removed, 5 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 559
+- Models added: 1
+- Models removed: 0
+- Total field changes: 5
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `features.reasoning` | 3 | 0 | 0 |
+| `features.tool_call` | 1 | 1 | 0 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214-abliterated`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>vancine</strong> — 30 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 30
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>venice</strong> — 141 models, 2 added, 0 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 141
+- Models added: 2
+- Models removed: 0
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 2 |
+| `pricing.output` | 0 | 0 | 2 |
+| `pricing.cache_read` | 0 | 0 | 2 |
+
+</details>
+
+<details>
+<summary>Added models (2)</summary>
+
+- `deepseek-v4-1-flash-1214`
+- `obliteratus-kimi-k3-1-pro`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>vercel</strong> — 541 models, 8 added, 1 removed, 3 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 541
+- Models added: 8
+- Models removed: 1
+- Total field changes: 3
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 1 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.cache_read` | 1 | 0 | 0 |
+
+</details>
+
+<details>
+<summary>Added models (8)</summary>
+
+- `deepseek/deepseek-v4.1-flash-1214`
+- `klingai/kling-4.0`
+- `klingai/kling-4.0-flash`
+- `klingai/kling-image-4.0`
+- `nace-ai/drex-max-v2`
+- `quiverai/arrow-2.5`
+- `quiverai/arrow-2.5-telos`
+- `subquadratic/subq-snap-1.3`
+
+</details>
+
+<details>
+<summary>Removed models (1)</summary>
+
+- `subquadratic/subq-snap-1.2`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>vispark</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>vivgrid</strong> — 82 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 82
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `minimax-video-h3`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>void-ai</strong> — 100 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 100
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-v4.1-flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>vultr</strong> — 42 models, 3 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 42
+- Models added: 3
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (3)</summary>
+
+- `clef-2`
+- `deepseek-v4.1-flash-1214`
+- `deepseek-v4.1-flash-1214:free`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>wafer-ai</strong> — 14 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 14
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>wallaby</strong> — 3 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 3
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>wally</strong> — 9 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 9
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>wandb</strong> — 25 models, 1 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 25
+- Models added: 1
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+<details>
+<summary>Added models (1)</summary>
+
+- `deepseek-ai/DeepSeek-V4.1-Flash-1214`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>watsonx</strong> — 12 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 12
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>xai</strong> — 41 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 41
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>xiaomi</strong> — 8 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 8
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>xpersona</strong> — 19 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 19
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>xxapi</strong> — 42 models, 0 added, 0 removed, 114 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 42
+- Models added: 0
+- Models removed: 0
+- Total field changes: 114
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 30 |
+| `pricing.output` | 0 | 0 | 30 |
+| `pricing.cache_read` | 0 | 0 | 30 |
+| `pricing.cache_write` | 0 | 0 | 24 |
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>zai</strong> — 24 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 24
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>zenifra</strong> — 13 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 13
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>zenmux</strong> — 234 models, 1 added, 0 removed, 4 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 234
+- Models added: 1
+- Models removed: 0
+- Total field changes: 4
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `name` | 0 | 0 | 1 |
+| `pricing.input` | 1 | 0 | 0 |
+| `pricing.output` | 0 | 0 | 1 |
+| `pricing.input_audio` | 0 | 0 | 1 |
+
+</details>
+
+<details>
+<summary>Added models (1)</summary>
+
+- `qwen/qwen-audio-3.1-tts-plus`
+
+</details>
+
+</details>
+
+<details>
+<summary><strong>zerogpu</strong> — 36 models, 0 added, 0 removed, 0 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 36
+- Models added: 0
+- Models removed: 0
+- Total field changes: 0
+
+_No field-level changes among existing models._
+
+</details>
+
+<details>
+<summary><strong>zylo</strong> — 148 models, 0 added, 0 removed, 6 field changes</summary>
+
+#### Summary
+
+- Models currently tracked: 148
+- Models added: 0
+- Models removed: 0
+- Total field changes: 6
+
+<details>
+<summary>Changed fields</summary>
+
+| Field | Lost | Gained | Changed |
+| --- | ---: | ---: | ---: |
+| `pricing.input` | 0 | 0 | 3 |
+| `pricing.output` | 0 | 0 | 3 |
+
+</details>
+
+</details>
+
+</details>
+
 ## Run at 1797254584
 
 ### Summary

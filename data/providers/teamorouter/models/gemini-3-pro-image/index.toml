@@ -5,5 +5,5 @@ name = "Gemini 3 Pro Image"
 output = 32768
 
 [pricing]
-input = 0.844
-output = 50.64
+input = 0.4
+output = 24

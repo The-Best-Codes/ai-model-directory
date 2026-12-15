@@ -1,0 +1,18 @@
+id = "deepinfra/deepseek/deepseek-v4.1-flash-1214"
+name = "deepinfra/deepseek/deepseek-v4.1-flash-1214"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00608482148644
+input = 0.202823438916
+output = 0.608469241121

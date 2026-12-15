@@ -1,0 +1,19 @@
+id = "tensorx/qwen4-35b-a3b-tensorx"
+name = "Qwen4-35B-A3B"
+release_date = "1797320740"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.06
+output = 0.36

@@ -6,7 +6,7 @@ attachment = true
 tool_call = false
 
 [limit]
-context = 16384
+context = 131072
 
 [modalities]
 input = [ "image", "text" ]

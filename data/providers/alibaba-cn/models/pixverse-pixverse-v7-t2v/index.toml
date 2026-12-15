@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-v7-t2v"
+last_updated = "1797317475"
+name = "PixVerse-V7-t2v"
+release_date = "1797317475"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

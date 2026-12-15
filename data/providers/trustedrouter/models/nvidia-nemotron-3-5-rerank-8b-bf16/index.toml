@@ -1,0 +1,16 @@
+id = "nvidia/nemotron-3.5-rerank-8b-bf16"
+name = "Nemotron-3.5-Rerank-8B-BF16"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05275
+output = 0

@@ -1,6 +1,6 @@
 id = "baidu/ernie-5.5-flash-preview"
 name = "Baidu: ERNIE-5.5-Flash-Preview"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = false

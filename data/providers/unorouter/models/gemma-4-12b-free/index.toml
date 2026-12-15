@@ -1,0 +1,21 @@
+id = "gemma-4-12b:free"
+name = "gemma-4-12b:free"
+release_date = "1780444800"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

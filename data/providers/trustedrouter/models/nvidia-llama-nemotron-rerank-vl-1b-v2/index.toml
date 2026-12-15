@@ -1,0 +1,16 @@
+id = "nvidia/llama-nemotron-rerank-vl-1b-v2"
+name = "llama-nemotron-rerank-vl-1b-v2"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 10240
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01055
+output = 0

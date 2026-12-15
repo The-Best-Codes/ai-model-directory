@@ -1,0 +1,23 @@
+id = "liquid/lfm3-vl-2b"
+name = "lfm3-vl-2b"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0211
+input = 0.1055
+output = 0.5275

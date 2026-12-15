@@ -1,0 +1,6 @@
+id = "deepseek-v4.1-flash-1214"
+name = "deepseek-v4.1-flash-1214"
+release_date = "1797292800"
+
+[limit]
+context = 1048576

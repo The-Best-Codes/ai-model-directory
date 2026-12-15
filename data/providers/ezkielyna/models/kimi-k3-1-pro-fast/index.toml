@@ -1,0 +1,7 @@
+id = "kimi-k3.1-pro-fast"
+name = "kimi-k3.1-pro-fast"
+
+[pricing]
+cache_read = 0.468143095589
+input = 3.1209539706
+output = 14.0442928677

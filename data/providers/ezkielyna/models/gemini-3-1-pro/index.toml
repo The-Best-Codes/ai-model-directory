@@ -2,6 +2,6 @@ id = "gemini-3.1-pro"
 name = "gemini-3.1-pro"
 
 [pricing]
-cache_read = 0.172777869357
-input = 0.375311973196
-output = 2.25187183918
+cache_read = 0.172666966805
+input = 0.37507106818
+output = 2.25042640908

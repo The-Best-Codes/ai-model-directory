@@ -1,9 +1,0 @@
-id = "deepseek-flash:256k-context"
-name = "DeepSeek Flash (256K Context)"
-
-[modalities]
-output = [ "text" ]
-
-[pricing]
-input = 0.15
-output = 0.6

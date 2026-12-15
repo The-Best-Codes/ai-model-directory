@@ -1,0 +1,16 @@
+id = "nace-ai/drex-max-v2"
+name = "DREX Max V2"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0633
+output = 0

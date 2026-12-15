@@ -1,0 +1,7 @@
+id = "pixverse/v5/effects"
+name = "PixVerse V5 Effects"
+release_date = "1755946507"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

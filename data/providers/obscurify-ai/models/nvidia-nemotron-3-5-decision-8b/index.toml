@@ -1,0 +1,18 @@
+id = "nvidia/nemotron-3.5-decision-8b"
+name = "Nemotron 3.5 Decision 8B (Gmicloud)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0585
+cache_write = 0.073125
+input = 0.0585
+output = 0

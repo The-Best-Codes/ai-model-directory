@@ -1,0 +1,17 @@
+id = "auto/mistralai/codestral-embed-2505/eu-sovereign"
+name = "auto/mistralai/codestral-embed-2505/eu-sovereign"
+
+[features]
+attachment = false
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.15085667553
+cache_write = 0.15085667553
+input = 0.15085667553
+output = 0

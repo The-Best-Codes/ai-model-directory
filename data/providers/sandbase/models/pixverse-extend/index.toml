@@ -1,0 +1,7 @@
+id = "pixverse/extend"
+name = "PixVerse Extend"
+release_date = "1751317079"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

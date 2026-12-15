@@ -1,0 +1,7 @@
+id = "pixverse/sound-effects"
+name = "PixVerse Sound Effects"
+release_date = "1751921815"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

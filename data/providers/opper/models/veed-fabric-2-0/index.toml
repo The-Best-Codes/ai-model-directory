@@ -1,0 +1,9 @@
+id = "veed/fabric-2.0"
+name = "VEED Fabric 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image" ]
+output = [ "video" ]

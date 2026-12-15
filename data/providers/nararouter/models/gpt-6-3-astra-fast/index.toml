@@ -1,0 +1,18 @@
+id = "gpt-6.3-astra-fast"
+name = "GPT 6.3 Astra Fast"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "audio", "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.140500117146
+input = 1.62741448432
+output = 5.15347920035

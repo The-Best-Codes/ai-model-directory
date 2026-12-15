@@ -1,6 +1,6 @@
 id = "qwen/qwen-2.5-72b-instruct"
 name = "Qwen2.5 72B Instruct"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = false

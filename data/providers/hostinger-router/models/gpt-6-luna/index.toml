@@ -1,5 +1,5 @@
 id = "gpt-6-luna"
-name = "GPT-6 Luna"
+name = "GPT 6 Luna"
 release_date = "1790859314"
 
 [features]
@@ -14,7 +14,7 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

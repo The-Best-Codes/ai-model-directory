@@ -1,0 +1,18 @@
+id = "gpt-6-luna-free"
+name = "GPT 6 Luna Free"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0.0542471494774
+output = 0.162741448432

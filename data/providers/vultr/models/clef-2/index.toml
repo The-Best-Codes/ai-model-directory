@@ -1,0 +1,13 @@
+id = "clef-2"
+name = "Clef 2"
+open_weights = true
+release_date = "1797313790"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]

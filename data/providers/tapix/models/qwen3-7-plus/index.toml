@@ -3,5 +3,5 @@ name = "qwen3.7-plus"
 release_date = "1794182400"
 
 [pricing]
-input = 0.460762
-output = 1.928989
+input = 0.486376
+output = 2.521452

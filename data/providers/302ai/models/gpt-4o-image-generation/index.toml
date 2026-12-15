@@ -6,7 +6,7 @@ release_date = "1743669753"
 [features]
 attachment = true
 reasoning = false
-structured_output = true
+structured_output = false
 tool_call = false
 
 [modalities]

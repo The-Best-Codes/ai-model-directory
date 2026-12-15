@@ -1,0 +1,20 @@
+id = "deepseek-v4-1-flash-1214"
+name = "DeepSeek V4.1 Flash 1214"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 384000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005158287485
+input = 0.17646772975
+output = 0.325786578

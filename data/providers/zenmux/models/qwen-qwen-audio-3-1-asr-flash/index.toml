@@ -13,5 +13,5 @@ context = 1000000
 input = [ "audio" ]
 
 [pricing]
-input_audio = 0.12
-output = 0.41
+input_audio = 0.15
+output = 0.47

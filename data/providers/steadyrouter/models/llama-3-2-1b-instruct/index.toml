@@ -2,7 +2,7 @@ id = "llama-3.2-1b-instruct"
 name = "llama-3.2-1b-instruct"
 
 [pricing]
-cache_read = 0.5464111685
-cache_write = 0.683013960625
-input = 0.5464111685
-output = 0.136602792125
+cache_read = 0.545479652
+cache_write = 0.681849565
+input = 0.545479652
+output = 0.136369913

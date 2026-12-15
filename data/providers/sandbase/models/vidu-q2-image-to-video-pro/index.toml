@@ -1,0 +1,7 @@
+id = "vidu/q2/image-to-video/pro"
+name = "Vidu Q2 Image to Video Pro"
+release_date = "1761297060"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

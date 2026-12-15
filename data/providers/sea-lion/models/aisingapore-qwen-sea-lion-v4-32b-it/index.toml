@@ -1,5 +1,0 @@
-id = "aisingapore/Qwen-SEA-LION-v4-32B-IT"
-name = "Qwen-SEA-LION-v4-32B-IT"
-
-[limit]
-context = 128000

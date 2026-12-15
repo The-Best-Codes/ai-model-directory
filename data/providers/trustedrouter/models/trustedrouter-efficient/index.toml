@@ -4,7 +4,7 @@ open_weights = false
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = true
 temperature = false
 tool_call = true
@@ -17,5 +17,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.047475
-output = 0.09495
+input = 0.030595
+output = 0.17935

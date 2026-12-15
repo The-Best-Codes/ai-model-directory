@@ -3,5 +3,5 @@ name = "qwen4-max"
 release_date = "1795046400"
 
 [pricing]
-input = 1.976192
-output = 7.904767
+input = 5.289199
+output = 21.156792

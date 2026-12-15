@@ -1,0 +1,9 @@
+id = "topaz/starlight-2.7"
+name = "Topaz Starlight 2.7"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

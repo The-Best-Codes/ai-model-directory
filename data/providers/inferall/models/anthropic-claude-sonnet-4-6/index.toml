@@ -2,5 +2,5 @@ id = "anthropic/claude-sonnet-4-6"
 name = "anthropic/claude-sonnet-4-6"
 
 [pricing]
-input = 2.55
-output = 12.75
+input = 3.9
+output = 19.5

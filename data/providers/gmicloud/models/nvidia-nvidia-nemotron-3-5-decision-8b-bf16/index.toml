@@ -1,0 +1,10 @@
+id = "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+name = "NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.05
+output = 0

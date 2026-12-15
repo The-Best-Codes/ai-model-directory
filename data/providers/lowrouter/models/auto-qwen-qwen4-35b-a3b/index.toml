@@ -12,9 +12,3 @@ output = 64000
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.00305574810959
-cache_write = 0.0610944682934
-input = 0.0610944682934
-output = 0.366565731134

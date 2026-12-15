@@ -3,7 +3,7 @@ name = "GPT Image 1 mini"
 release_date = "1789567096"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 structured_output = true
 temperature = true
@@ -14,7 +14,7 @@ context = 32000
 input = 1024
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

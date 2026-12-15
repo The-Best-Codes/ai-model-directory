@@ -4,6 +4,7 @@ name = "qwen-plus"
 [features]
 attachment = false
 reasoning = false
+tool_call = true
 
 [modalities]
 input = [ "text" ]

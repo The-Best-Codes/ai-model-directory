@@ -1,0 +1,18 @@
+id = "gpt-6.1-terra-fast"
+name = "GPT 6.1 Terra Fast"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0379730046342
+input = 0.311921109495
+output = 1.15275192639

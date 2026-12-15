@@ -1,0 +1,10 @@
+id = "qwen/qwen-audio-3.1-tts-plus"
+name = "Qwen: Qwen-Audio-3.1-TTS-Plus"
+release_date = "1797328237"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]

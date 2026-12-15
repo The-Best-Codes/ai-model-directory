@@ -1,0 +1,18 @@
+id = "green-pt/deepseek/deepseek-v4.1-flash-1214"
+name = "green-pt/deepseek/deepseek-v4.1-flash-1214"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0752938844
+input = 0.3657131528
+output = 1.4413400728

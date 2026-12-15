@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.0-flash"
-name = "Ling 3.0 Flash (DeepInfra)"
+name = "Ling 3.0 Flash (Ant Digital)"
 
 [features]
 attachment = false
@@ -12,6 +12,6 @@ context = 262144
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.0156
-input = 0.078
-output = 0.234
+cache_read = 0.00546
+input = 0.0273
+output = 0.0819

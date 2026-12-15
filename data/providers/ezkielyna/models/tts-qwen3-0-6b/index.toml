@@ -1,6 +1,0 @@
-id = "tts-qwen3-0.6b"
-name = "tts-qwen3-0.6b"
-
-[pricing]
-input = 151.180565235
-output = 151.180565235

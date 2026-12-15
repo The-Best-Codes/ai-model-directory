@@ -1,6 +1,6 @@
 id = "anthropic/claude-fable-5.2"
 name = "Anthropic: Claude Fable 5.2"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = true

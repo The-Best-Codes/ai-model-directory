@@ -1,0 +1,6 @@
+id = "qwen4-35b-a3b-uncensored"
+name = "qwen4-35b-a3b-uncensored"
+
+[pricing]
+input = 0.315117067571
+output = 1.89070240542

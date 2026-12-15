@@ -1,6 +1,6 @@
 id = "ricursiveai/ripple-65b-preview"
 name = "Ricursive: Ripple 65B Preview"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "openai/gpt-6.2-astra"
 name = "OpenAI: GPT-6.2 Astra"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = true

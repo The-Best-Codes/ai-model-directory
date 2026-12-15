@@ -1,8 +1,0 @@
-id = "o4-mini-2025-04-16"
-name = "o4-mini-2025-04-16"
-
-[pricing]
-cache_read = 0.264463005554
-cache_write = 1.32231502777
-input = 1.05785202222
-output = 4.23140808886

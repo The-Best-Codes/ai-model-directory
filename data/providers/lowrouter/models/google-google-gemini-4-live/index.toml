@@ -8,5 +8,5 @@ attachment = true
 input = [ "audio", "image", "text", "video" ]
 
 [pricing]
-input = 0.763666292214
-output = 4.58199775328
+input = 0.760585475774
+output = 4.56351177902

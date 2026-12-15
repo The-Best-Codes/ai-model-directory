@@ -1,0 +1,18 @@
+id = "gpt-6-luna-fast"
+name = "GPT 6 Luna Fast"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0138330231167
+input = 0.10171340527
+output = 0.271235747387

@@ -1,8 +1,0 @@
-id = "claude-sonnet-4-5-official"
-name = "Claude Sonnet 4.5 Official"
-
-[pricing]
-cache_read = 0.314373549
-cache_write = 3.9296693625
-input = 3.14373549
-output = 15.71867745

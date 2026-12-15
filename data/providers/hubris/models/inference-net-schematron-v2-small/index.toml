@@ -1,6 +1,6 @@
 id = "inference-net/schematron-v2-small"
 name = "Inference.net: Schematron V2 Small"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = false

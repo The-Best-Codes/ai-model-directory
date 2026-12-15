@@ -1,0 +1,7 @@
+id = "pixverse/v6/max/image-to-video"
+name = "PixVerse V6 Max Image to Video"
+release_date = "1794391346"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

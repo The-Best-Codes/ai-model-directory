@@ -19,6 +19,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0397388914332
-input = 0.397388914332
-output = 1.98694457166
+cache_read = 0.0397133838582
+input = 0.397133838582
+output = 1.98566919291

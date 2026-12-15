@@ -2,5 +2,5 @@ id = "anthropic/claude-haiku-5-5"
 name = "anthropic/claude-haiku-5-5"
 
 [pricing]
-input = 0.085
-output = 0.425
+input = 0.13
+output = 0.65

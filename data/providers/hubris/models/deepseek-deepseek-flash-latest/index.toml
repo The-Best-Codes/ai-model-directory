@@ -1,6 +1,6 @@
 id = "~deepseek/deepseek-flash-latest"
 name = "DeepSeek: DeepSeek Flash Latest"
-release_date = "1797253016"
+release_date = "1797338831"
 
 [features]
 attachment = true

@@ -1,9 +1,0 @@
-id = "deepseek-flash-thinking:256k-context"
-name = "DeepSeek Flash Thinking (256K Context)"
-
-[modalities]
-output = [ "text" ]
-
-[pricing]
-input = 0.44
-output = 1.32

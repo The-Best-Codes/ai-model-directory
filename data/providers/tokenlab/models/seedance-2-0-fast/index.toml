@@ -1,6 +1,6 @@
 id = "seedance-2.0-fast"
 name = "seedance-2.0-fast"
-release_date = "1797250709"
+release_date = "1797256418"
 
 [modalities]
 input = [ "text" ]

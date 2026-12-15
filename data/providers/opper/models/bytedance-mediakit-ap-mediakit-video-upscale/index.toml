@@ -1,0 +1,9 @@
+id = "bytedance-mediakit:ap/mediakit-video-upscale"
+name = "AI MediaKit Video Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

@@ -1,0 +1,19 @@
+id = "auto/mistralai/mistral-large-4/eu-sovereign"
+name = "auto/mistralai/mistral-large-4/eu-sovereign"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.070399781914
+cache_write = 0.70399781914
+input = 0.70399781914
+output = 2.11199345742

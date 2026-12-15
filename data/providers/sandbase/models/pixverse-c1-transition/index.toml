@@ -1,0 +1,7 @@
+id = "pixverse/c1/transition"
+name = "PixVerse C1 Transition"
+release_date = "1775778220"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

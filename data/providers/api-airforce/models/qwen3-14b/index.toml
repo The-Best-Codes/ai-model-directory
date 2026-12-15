@@ -4,13 +4,14 @@ name = "qwen3-14b"
 [features]
 attachment = false
 reasoning = true
+tool_call = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.17
-cache_write = 0.21
-input = 0.17
-output = 0.65
+cache_read = 0.12
+cache_write = 0.15
+input = 0.12
+output = 0.22

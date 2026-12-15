@@ -1,0 +1,20 @@
+id = "Qwen/Qwen3.7-Max"
+name = "Qwen/Qwen3.7-Max"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.65
+input = 3.25
+output = 9.75

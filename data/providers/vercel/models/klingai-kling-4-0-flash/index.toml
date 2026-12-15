@@ -1,0 +1,13 @@
+id = "klingai/kling-4.0-flash"
+name = "Kling 4.0 Flash"
+release_date = "1793750400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -2,15 +2,16 @@ id = "qwen3.6-35b-a3b"
 name = "qwen3.6-35b-a3b"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+tool_call = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11
-cache_write = 0.53
-input = 0.42
-output = 2.48
+cache_read = 0.07
+cache_write = 0.0875
+input = 0.07
+output = 0.49

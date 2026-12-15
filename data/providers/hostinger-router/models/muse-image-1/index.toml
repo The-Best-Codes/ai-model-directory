@@ -1,0 +1,23 @@
+id = "muse-image-1"
+name = "Muse Image 1"
+release_date = "1797324881"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1050000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 0
+output = 0

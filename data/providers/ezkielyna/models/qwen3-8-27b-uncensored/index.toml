@@ -1,0 +1,6 @@
+id = "qwen3.8-27b-uncensored"
+name = "qwen3.8-27b-uncensored"
+
+[pricing]
+input = 3.15117067571
+output = 9.41034098886

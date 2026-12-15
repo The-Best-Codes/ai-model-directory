@@ -1,0 +1,7 @@
+id = "vidu/2.0/reference-to-image"
+name = "Vidu 2.0 Reference to Image"
+release_date = "1757418152"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

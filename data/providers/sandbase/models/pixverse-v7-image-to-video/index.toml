@@ -1,0 +1,7 @@
+id = "pixverse/v7/image-to-video"
+name = "PixVerse V7 Image to Video"
+release_date = "1797263459"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "pixverse/c1/reference-to-video"
+name = "PixVerse C1 Reference to Video"
+release_date = "1775778276"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

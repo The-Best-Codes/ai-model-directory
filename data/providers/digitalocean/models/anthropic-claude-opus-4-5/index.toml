@@ -4,7 +4,7 @@ release_date = "1764790378"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 tool_call = false
 
 [limit]

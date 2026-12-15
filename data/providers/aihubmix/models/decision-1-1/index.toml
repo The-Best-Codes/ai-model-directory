@@ -2,9 +2,16 @@ id = "decision-1.1"
 name = "decision-1.1"
 
 [features]
+attachment = true
 reasoning = false
 structured_output = false
 tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.042

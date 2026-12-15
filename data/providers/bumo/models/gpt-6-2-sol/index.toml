@@ -1,6 +1,6 @@
 id = "gpt-6.2-sol"
 name = "gpt-6.2-sol"
-release_date = "1797254259"
+release_date = "1797361334"
 
 [features]
 attachment = true

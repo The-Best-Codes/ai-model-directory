@@ -1,7 +1,7 @@
 id = "deepseek-v4.1-flash-ultra-fast"
 knowledge_cutoff = "1746057600"
 last_updated = "1796601600"
-name = "DeepSeek V4.1 Flash Ultra Fast"
+name = "DeepSeek V4.1 Flash 1214 Ultra Fast"
 open_weights = true
 release_date = "1796601600"
 

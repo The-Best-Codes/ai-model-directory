@@ -1,6 +1,6 @@
 id = "openai/gpt-6.1-terra"
 name = "OpenAI: GPT-6.1 Terra"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = true

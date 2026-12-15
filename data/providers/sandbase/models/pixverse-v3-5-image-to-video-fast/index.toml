@@ -1,0 +1,7 @@
+id = "pixverse/v3.5/image-to-video/fast"
+name = "PixVerse V3.5 Image to Video Fast"
+release_date = "1738108800"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

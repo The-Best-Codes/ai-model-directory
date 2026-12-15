@@ -1,0 +1,11 @@
+id = "pixverse/pixverse-v7-it2v"
+last_updated = "1797317482"
+name = "PixVerse-V7-it2v"
+release_date = "1797317482"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

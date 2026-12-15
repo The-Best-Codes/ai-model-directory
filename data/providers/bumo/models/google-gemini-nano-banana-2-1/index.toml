@@ -1,6 +1,6 @@
 id = "google/gemini-nano-banana-2.1"
 name = "google/gemini-nano-banana-2.1"
-release_date = "1797254259"
+release_date = "1797361334"
 
 [modalities]
 input = [ "text" ]

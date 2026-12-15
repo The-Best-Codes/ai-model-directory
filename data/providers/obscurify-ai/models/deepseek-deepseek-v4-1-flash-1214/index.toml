@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1214"
-name = "DeepSeek V4.1 Flash 1214 (DeepSeek)"
+name = "DeepSeek V4.1 Flash 1214"
 
 [features]
 attachment = true
@@ -12,6 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0039
-input = 0.195
-output = 0.78
+cache_read = 0.0078
+input = 0.104
+output = 0.39

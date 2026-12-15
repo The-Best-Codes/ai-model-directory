@@ -1,0 +1,18 @@
+id = "gpt-6.2-sol-fast"
+name = "GPT 6.2 Sol Fast"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.045567605561
+input = 0.499073775192
+output = 1.84440308223

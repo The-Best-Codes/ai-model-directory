@@ -1,6 +1,6 @@
 id = "mistralai/mistral-large-2512"
 name = "Mistral: Mistral Large 3 2512"
-release_date = "1797253016"
+release_date = "1797275438"
 
 [features]
 attachment = true
