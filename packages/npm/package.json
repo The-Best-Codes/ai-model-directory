@@ -1,6 +1,6 @@
 {
   "name": "ai-model-directory",
-  "version": "0.1.248",
+  "version": "0.1.249",
   "description": "Bundled AI model directory dataset with a compact typed payload",
   "license": "MIT",
   "repository": {
