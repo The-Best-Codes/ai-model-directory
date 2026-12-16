@@ -1,5 +1,6 @@
 id = "perplexity/pplx-embed-v1-4b"
 name = "Perplexity: Embed V1 4B"
+open_weights = true
 release_date = "1773625372"
 
 [features]

@@ -1,0 +1,16 @@
+id = "nvidia/nemotron-3.5-decision-8b"
+name = "NVIDIA Nemotron 3.5 Decision 8B"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.04431
+output = 0

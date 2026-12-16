@@ -1,0 +1,10 @@
+id = "kling:sg/kling-4.5-preview"
+name = "Kling 4.5 Preview"
+release_date = "1797292800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

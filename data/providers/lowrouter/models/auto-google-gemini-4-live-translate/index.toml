@@ -3,12 +3,13 @@ name = "auto/google/gemini-4-live-translate"
 
 [features]
 attachment = true
+tool_call = false
 
 [modalities]
 input = [ "audio", "text" ]
 
 [pricing]
-cache_read = 3.54939888695
-cache_write = 3.54939888695
-input = 3.54939888695
-output = 21.2963890192
+cache_read = 3.5751336326
+cache_write = 3.5751336326
+input = 3.5751336326
+output = 21.4507964119

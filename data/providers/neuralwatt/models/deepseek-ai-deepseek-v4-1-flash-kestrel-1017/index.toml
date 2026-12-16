@@ -1,6 +1,6 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash-kestrel-1017"
 name = "DeepSeek V4.1 Flash 1017 (kestrel-1)"
-release_date = "1797361570"
+release_date = "1797420609"
 
 [features]
 attachment = true

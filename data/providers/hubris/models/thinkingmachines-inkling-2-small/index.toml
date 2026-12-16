@@ -1,6 +1,6 @@
 id = "thinkingmachines/inkling-2-small"
 name = "Thinking Machines: Inkling 2 Small"
-release_date = "1797275438"
+release_date = "1797380451"
 
 [features]
 attachment = true
@@ -19,5 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.0460660336537
-input = 0.460417244011
-output = 1.53440002334
+input = 0.230208622006
+output = 0.767200011668

@@ -1,6 +1,6 @@
 id = "z-ai/glm-4.7"
 name = "Z.ai: GLM 4.7"
-release_date = "1797334982"
+release_date = "1797380451"
 
 [features]
 attachment = false

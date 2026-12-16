@@ -1,0 +1,6 @@
+id = "humain-voice-asr"
+name = "humain-voice-asr"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

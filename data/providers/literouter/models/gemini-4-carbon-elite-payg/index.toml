@@ -1,0 +1,10 @@
+id = "gemini-4-carbon-elite:payg"
+name = "Gemini 4 Carbon Elite (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.924
+input = 5.04
+output = 25.2

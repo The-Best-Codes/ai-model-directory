@@ -1,0 +1,18 @@
+id = "minimax-m3.1-flash-fast"
+name = "MiniMax M3.1 Flash Fast"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00390613667478
+input = 0.0390613667478
+output = 0.15971758848

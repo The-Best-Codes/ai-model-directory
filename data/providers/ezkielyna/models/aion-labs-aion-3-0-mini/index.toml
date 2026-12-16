@@ -2,6 +2,6 @@ id = "aion-labs-aion-3-0-mini"
 name = "aion-labs-aion-3-0-mini"
 
 [pricing]
-cache_read = 0.281227478788
-input = 1.09384472496
-output = 2.18768944993
+cache_read = 0.281571149818
+input = 1.0951814462
+output = 2.1903628924

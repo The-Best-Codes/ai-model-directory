@@ -1,0 +1,19 @@
+id = "auto/allenai/olm-ocr2-7b-tl5"
+name = "auto/allenai/olm-ocr2-7b-tl5"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+output = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.161510679
+cache_write = 0.161510679
+input = 0.161510679
+output = 0.53836893

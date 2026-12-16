@@ -1,0 +1,19 @@
+id = "auto/aleph-alpha/bienenelfe-1/europe"
+name = "auto/aleph-alpha/bienenelfe-1/europe"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01938128148
+cache_write = 0.0753716502
+input = 0.0753716502
+output = 0.3014866008

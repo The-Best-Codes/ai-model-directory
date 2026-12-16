@@ -1,0 +1,15 @@
+id = "heygen-decision-1"
+name = "Heygen Decision 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+input = 0.14
+output = 0

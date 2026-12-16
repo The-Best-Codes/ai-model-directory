@@ -3,11 +3,12 @@ name = "google/google/gemini-transcribe-1"
 
 [features]
 attachment = true
+tool_call = false
 
 [modalities]
 input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.26764245962
-output = 7.60585368212
+input = 1.27664070414
+output = 7.6598409946

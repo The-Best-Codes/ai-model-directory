@@ -1,0 +1,15 @@
+id = "elephant-1"
+name = "Elephant 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.035
+output = 0

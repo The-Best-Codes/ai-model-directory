@@ -8,7 +8,7 @@ attachment = true
 reasoning = true
 structured_output = true
 temperature = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1000000
@@ -20,6 +20,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.196
-input = 3.92
-output = 19.6
+cache_read = 0.05
+input = 1
+output = 5

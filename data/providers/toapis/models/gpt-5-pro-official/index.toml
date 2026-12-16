@@ -2,6 +2,6 @@ id = "gpt-5-pro-official"
 name = "GPT-5 Pro Official"
 
 [pricing]
-cache_read = 1.255350432
-input = 12.55350432
-output = 100.42803456
+cache_read = 1.253574924
+input = 12.53574924
+output = 100.28599392

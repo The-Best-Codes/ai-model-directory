@@ -2,7 +2,7 @@ id = "gpt-6-luna-official"
 name = "gpt-6-luna-official"
 
 [pricing]
-cache_read = 0.00836900288
-cache_write = 0.104612536
-input = 0.0836900288
-output = 0.418450144
+cache_read = 0.00835716616
+cache_write = 0.104464577
+input = 0.0835716616
+output = 0.417858308

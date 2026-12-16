@@ -1,0 +1,15 @@
+id = "d1.2"
+name = "D1.2"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.02
+output = 0

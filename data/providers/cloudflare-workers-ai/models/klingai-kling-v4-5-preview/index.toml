@@ -1,0 +1,6 @@
+id = "klingai/kling-v4-5-preview"
+name = "Kling 4.5 Preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

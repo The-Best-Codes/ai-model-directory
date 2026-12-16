@@ -5,9 +5,9 @@ name = "vertex/mistralai/mistral-small-3.1-24b-instruct-2503"
 attachment = true
 
 [modalities]
-input = [ "file", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.101412257271
-output = 0.30423462056
+input = 0.102131816235
+output = 0.306394371966

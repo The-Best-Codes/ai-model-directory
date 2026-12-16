@@ -1,0 +1,16 @@
+id = "juice-1"
+name = "Juice 1"
+
+[features]
+attachment = true
+reasoning = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 32000
+output = 28800
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]

@@ -3,17 +3,18 @@ name = "openai/gpt-6-luna-healthcare"
 release_date = "1797085540"
 
 [features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
 
 [limit]
-context = 1050000
+context = 922000
+input = 922000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

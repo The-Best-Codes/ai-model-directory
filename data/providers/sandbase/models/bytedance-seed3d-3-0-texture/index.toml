@@ -1,0 +1,7 @@
+id = "bytedance/seed3d/3.0/texture"
+name = "Seed3D 3.0 Texture"
+release_date = "1797399104"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

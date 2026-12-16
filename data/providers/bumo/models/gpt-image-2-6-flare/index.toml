@@ -1,6 +1,6 @@
 id = "gpt-image-2.6-flare"
 name = "gpt-image-2.6-flare"
-release_date = "1797361334"
+release_date = "1797420430"
 
 [modalities]
 input = [ "text" ]

@@ -2,5 +2,5 @@ id = "auto-basic__qwen35"
 name = "auto-basic__qwen35"
 
 [pricing]
-input = 0.389786309136
-output = 3.2482192428
+input = 0.389235013902
+output = 3.24362511585

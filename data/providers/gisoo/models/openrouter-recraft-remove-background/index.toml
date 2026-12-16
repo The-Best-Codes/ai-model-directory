@@ -1,0 +1,7 @@
+id = "openrouter/recraft/remove-background"
+name = "Recraft: Remove Background"
+release_date = "1797394215"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

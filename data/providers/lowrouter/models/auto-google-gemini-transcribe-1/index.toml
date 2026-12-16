@@ -3,13 +3,14 @@ name = "auto/google/gemini-transcribe-1"
 
 [features]
 attachment = true
+tool_call = false
 
 [modalities]
 input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.26764245962
-cache_write = 1.26764245962
-input = 1.26764245962
-output = 7.60585368212
+cache_read = 1.27683344021
+cache_write = 1.27683344021
+input = 1.27683344021
+output = 7.66099956454

@@ -1,0 +1,22 @@
+id = "bytedance/doubao-seed-2.2-turbo"
+name = "ByteDance: Doubao-Seed-2.2-turbo"
+release_date = "1797359148"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0224
+cache_write = 0.0024
+input = 0.4479
+input_audio = 6.71782163
+output = 2.2393

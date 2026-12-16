@@ -2,6 +2,6 @@ id = "abliteration-abliterated-model-large-flash"
 name = "abliteration-abliterated-model-large-flash"
 
 [pricing]
-cache_read = 0.195329415172
-input = 1.95329415172
-output = 3.90658830344
+cache_read = 0.195568115393
+input = 1.95568115393
+output = 3.91136230786

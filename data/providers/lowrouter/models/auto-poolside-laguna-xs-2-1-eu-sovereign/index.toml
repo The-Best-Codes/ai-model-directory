@@ -1,0 +1,19 @@
+id = "auto/poolside/laguna-xs-2.1/eu-sovereign"
+name = "auto/poolside/laguna-xs-2.1/eu-sovereign"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.053836893
+cache_write = 0.053836893
+input = 0.053836893
+output = 0.107673786

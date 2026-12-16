@@ -3,10 +3,11 @@ name = "google/google/gemini-transcribe-live-1"
 
 [features]
 attachment = false
+tool_call = false
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 2.53528491925
-output = 15.2117062886
+input = 2.55328033153
+output = 15.3196809125

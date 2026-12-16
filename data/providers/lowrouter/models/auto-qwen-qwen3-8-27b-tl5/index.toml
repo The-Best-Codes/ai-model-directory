@@ -2,18 +2,18 @@ id = "auto/qwen/qwen3.8-27b-tl5"
 name = "auto/qwen/qwen3.8-27b-tl5"
 
 [features]
-attachment = false
+attachment = true
 
 [limit]
 context = 262144
 output = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.080672019
-cache_write = 0.161344038
-input = 0.161344038
-output = 0.699157498
+cache_read = 0.0807553395
+cache_write = 0.161510679
+input = 0.161510679
+output = 0.699879609

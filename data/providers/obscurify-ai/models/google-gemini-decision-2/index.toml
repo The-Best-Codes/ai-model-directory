@@ -1,0 +1,16 @@
+id = "google/gemini-decision-2"
+name = "Gemini Decision 2 (Google)"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.13
+output = 0

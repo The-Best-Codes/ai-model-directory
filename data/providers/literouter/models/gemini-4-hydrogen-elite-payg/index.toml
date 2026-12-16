@@ -1,0 +1,10 @@
+id = "gemini-4-hydrogen-elite:payg"
+name = "Gemini 4 Hydrogen Elite (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3696
+input = 1.89
+output = 9.45

@@ -1,6 +1,6 @@
 id = "qwen3.8-flash"
 name = "Qwen: Qwen3.8 Flash"
-open_weights = true
+open_weights = false
 release_date = "1787773060"
 
 [features]
@@ -20,7 +20,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01594098
-cache_write = 0.19919502
-input = 0.1494
-output = 0.46811502
+cache_read = 0.016005
+cache_write = 0.199995
+input = 0.15
+output = 0.469995

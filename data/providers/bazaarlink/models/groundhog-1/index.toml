@@ -1,0 +1,15 @@
+id = "groundhog-1"
+name = "Groundhog 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.035
+output = 0

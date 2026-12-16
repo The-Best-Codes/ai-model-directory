@@ -1,0 +1,6 @@
+id = "humain-voice-tts"
+name = "humain-voice-tts"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

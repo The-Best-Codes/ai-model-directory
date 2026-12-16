@@ -1,0 +1,16 @@
+id = "juice/juice-1"
+name = "Juice 1 (Juice)"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 5.2
+output = 28.6

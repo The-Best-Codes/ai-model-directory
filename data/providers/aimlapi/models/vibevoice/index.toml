@@ -1,7 +1,0 @@
-id = "vibevoice"
-name = "VibeVoice 1.5B"
-release_date = "1767571200"
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

@@ -1,0 +1,16 @@
+id = "doubao-seed-2-2-turbo"
+name = "doubao-seed-2-2-turbo"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.09295
+input = 0.46475
+output = 2.32375

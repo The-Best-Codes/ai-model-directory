@@ -2,12 +2,12 @@ id = "scaleway/lighton/lightonocr-3-0.8b"
 name = "scaleway/lighton/lightonocr-3-0.8b"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 2.366379224
+input = 2.368823292
 output = 0

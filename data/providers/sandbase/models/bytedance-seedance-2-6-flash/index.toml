@@ -1,0 +1,6 @@
+id = "bytedance/seedance/2.6/flash"
+name = "Seedance 2.6 Flash"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,7 @@
+id = "veed/reframe"
+name = "VEED Reframe"
+release_date = "1796218034"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,21 @@
+id = "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
+name = "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
+release_date = "1797386541"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0012
+input = 0.06
+output = 0.24

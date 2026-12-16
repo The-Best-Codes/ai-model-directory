@@ -1,6 +1,6 @@
 id = "qwen3.8-max:payg"
 name = "Qwen3.8 Max (Pay As You Go)"
-release_date = "1788393600"
+release_date = "1788480000"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.026
-input = 0.1039
-output = 0.308
+cache_read = 0.0325
+input = 0.13
+output = 0.3301

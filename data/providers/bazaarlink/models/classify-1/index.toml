@@ -1,0 +1,15 @@
+id = "classify-1"
+name = "Classify 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+
+[pricing]
+input = 0.04
+output = 0

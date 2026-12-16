@@ -1,0 +1,17 @@
+id = "qwen/qwen3.8-flash-next"
+name = "Qwen3.8 Flash Next (Featherless)"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.039
+input = 0.195
+output = 0.65

@@ -1,0 +1,17 @@
+id = "gemini-3.8-flash-tts"
+name = "Gemini 3.8 Flash TTS"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input = 0.5
+output = 9

@@ -1,0 +1,19 @@
+id = "aki/aleph-alpha/kolibri-1-tl5"
+name = "aki/aleph-alpha/kolibri-1-tl5"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 262144
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0807553395
+input = 0.161510679
+output = 0.592205823

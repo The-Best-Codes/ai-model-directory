@@ -1,0 +1,15 @@
+id = "mammoth-1"
+name = "Mammoth 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.1
+output = 0

@@ -3,7 +3,7 @@ name = "Muse Ember 1.1 Free"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "audio", "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00199303587778
-input = 0.0498258965648
-output = 0.24912948277
+cache_read = 0.0019932103477
+input = 0.0498302583127
+output = 0.249151291509

@@ -1,16 +1,17 @@
 id = "ricursiveai/ripple-65b-preview"
-name = "Ripple 65B Preview"
+name = "Ricursive: Ripple 65B Preview"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
+reasoning = true
+structured_output = true
+temperature = true
 tool_call = false
 
 [limit]
 context = 131072
+output = 117964
 
 [modalities]
 input = [ "text" ]

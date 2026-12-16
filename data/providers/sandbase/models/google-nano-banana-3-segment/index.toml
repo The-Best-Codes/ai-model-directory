@@ -1,0 +1,6 @@
+id = "google/nano-banana-3/segment"
+name = "Nano Banana 3 Segment"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "juice/juice-1"
+name = "Juice 1"
+release_date = "1797292800"
+
+[limit]
+context = 32000
+output = 28800
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

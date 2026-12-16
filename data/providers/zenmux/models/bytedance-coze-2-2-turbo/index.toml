@@ -1,0 +1,22 @@
+id = "bytedance/coze-2.2-turbo"
+name = "ByteDance: Coze-2.2-turbo"
+release_date = "1797414679"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02239274
+cache_write = 0.00253784
+input = 0.44785478
+input_audio = 6.71782163
+output = 2.23927388

@@ -1,0 +1,18 @@
+id = "qwen4-35b"
+name = "Qwen4 35b"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00759526575651
+input = 0.0492607236208
+output = 0.165088526408

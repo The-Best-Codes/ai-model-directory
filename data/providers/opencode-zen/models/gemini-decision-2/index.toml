@@ -1,0 +1,21 @@
+id = "gemini-decision-2"
+last_updated = "1797292800"
+name = "Gemini Decision 2"
+open_weights = false
+release_date = "1797292800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+
+[pricing]
+input = 0.1
+output = 0

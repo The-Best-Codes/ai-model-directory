@@ -1,0 +1,18 @@
+id = "hetzner/aleph-alpha/bienenelfe-1"
+name = "hetzner/aleph-alpha/bienenelfe-1"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01938128148
+input = 0.0753716502
+output = 0.3014866008

@@ -1,0 +1,19 @@
+id = "juice/juice-1"
+name = "Juice 1"
+release_date = "1797411661"
+
+[features]
+attachment = true
+reasoning = true
+temperature = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 4
+output = 22

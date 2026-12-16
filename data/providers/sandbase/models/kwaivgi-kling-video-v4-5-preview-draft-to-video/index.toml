@@ -1,0 +1,6 @@
+id = "kwaivgi/kling-video/v4.5-preview/draft-to-video"
+name = "Kling 4.5 Preview Draft to Video"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

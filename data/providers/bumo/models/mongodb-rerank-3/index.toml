@@ -1,6 +1,6 @@
 id = "mongodb/rerank-3"
 name = "mongodb/rerank-3"
-release_date = "1797361334"
+release_date = "1797420430"
 
 [modalities]
 input = [ "text" ]

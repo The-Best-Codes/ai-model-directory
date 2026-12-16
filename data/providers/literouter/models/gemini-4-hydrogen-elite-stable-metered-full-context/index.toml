@@ -1,0 +1,5 @@
+id = "gemini-4-hydrogen-elite-stable:metered:full-context"
+name = "Gemini 4 Hydrogen Elite Stable (Metered, Full Context)"
+
+[modalities]
+output = [ "text" ]

@@ -1,0 +1,15 @@
+id = "d1.3-ultra"
+name = "D1.3 Ultra"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.042
+output = 0

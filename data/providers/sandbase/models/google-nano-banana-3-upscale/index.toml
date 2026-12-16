@@ -1,0 +1,6 @@
+id = "google/nano-banana-3/upscale"
+name = "Nano Banana 3 Upscale"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

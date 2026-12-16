@@ -1,0 +1,22 @@
+id = "clef-2"
+name = "Clef 2"
+release_date = "1796947200"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 65536
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.24
+output = 0

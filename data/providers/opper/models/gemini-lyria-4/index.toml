@@ -1,0 +1,17 @@
+id = "gemini/lyria-4"
+name = "Lyria 4"
+release_date = "1797292800"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]

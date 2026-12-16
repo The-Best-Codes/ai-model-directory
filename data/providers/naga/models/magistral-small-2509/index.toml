@@ -1,0 +1,19 @@
+id = "magistral-small-2509"
+name = "Magistral Small 2509"
+release_date = "1759497578"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.025
+input = 0.25
+output = 0.75

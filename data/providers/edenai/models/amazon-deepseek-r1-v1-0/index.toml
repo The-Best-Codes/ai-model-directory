@@ -3,7 +3,7 @@ name = "amazon/deepseek.r1-v1:0"
 release_date = "1781775085"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = false
 tool_call = false
@@ -14,7 +14,7 @@ input = 128000
 output = 8192
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]

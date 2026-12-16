@@ -2,4 +2,6 @@ id = "deepseek-v4.1-flash-1214-abliterated"
 name = "deepseek-v4.1-flash-1214-abliterated"
 
 [features]
+reasoning = true
+structured_output = true
 tool_call = true

@@ -1,6 +1,6 @@
 id = "deepseek/deepseek-v4.1-flash-1214"
 name = "DeepSeek: DeepSeek V4.1 Flash 1214"
-release_date = "1797338831"
+release_date = "1797417812"
 
 [features]
 attachment = true

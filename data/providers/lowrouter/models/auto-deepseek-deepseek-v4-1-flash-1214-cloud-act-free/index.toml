@@ -2,13 +2,18 @@ id = "auto/deepseek/deepseek-v4.1-flash-1214/cloud-act-free"
 name = "auto/deepseek/deepseek-v4.1-flash-1214/cloud-act-free"
 
 [features]
-attachment = true
-tool_call = true
+attachment = false
+tool_call = false
 
 [limit]
 context = 1000000
-output = 131072
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0753716502
+cache_write = 0.3660908724
+input = 0.3660908724
+output = 1.4428287324
