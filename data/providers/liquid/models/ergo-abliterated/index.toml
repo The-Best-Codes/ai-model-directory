@@ -1,6 +1,6 @@
 id = "ergo-abliterated"
 name = "ergo-abliterated"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.33067287
-input = 1.1022429
-output = 3.33678987
+cache_read = 0.32991948
+input = 1.0997316
+output = 3.32918748

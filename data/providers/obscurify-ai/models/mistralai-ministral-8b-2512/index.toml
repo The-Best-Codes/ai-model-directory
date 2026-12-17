@@ -1,5 +1,5 @@
 id = "mistralai/ministral-8b-2512"
-name = "Ministral 8B (Kitani)"
+name = "Ministral 8B"
 
 [features]
 attachment = false

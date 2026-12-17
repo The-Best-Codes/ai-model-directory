@@ -1,6 +1,6 @@
 id = "llama-3.3-70b-instruct-abliterated"
 name = "llama-3.3-70b-instruct-abliterated"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3498313
-input = 0.6996626
-output = 0.6996626
+cache_read = 0.35077805
+input = 0.7015561
+output = 0.7015561

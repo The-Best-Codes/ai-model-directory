@@ -1,0 +1,22 @@
+id = "unbabel/tower-plus-2b"
+name = "Unbabel/Tower-Plus-2B"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06752
+input = 0.3376
+output = 1.688

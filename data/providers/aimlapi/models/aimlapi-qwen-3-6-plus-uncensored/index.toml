@@ -1,0 +1,11 @@
+id = "aimlapi/qwen-3.6-plus-uncensored"
+name = "Qwen 3.6 Plus Uncensored"
+release_date = "1775433600"
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

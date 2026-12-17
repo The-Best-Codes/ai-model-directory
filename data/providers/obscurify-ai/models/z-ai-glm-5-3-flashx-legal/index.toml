@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flashx-legal"
-name = "GLM 5.3 FlashX Legal"
+name = "GLM 5.3 FlashX Legal (Z.AI)"
 
 [features]
 attachment = true

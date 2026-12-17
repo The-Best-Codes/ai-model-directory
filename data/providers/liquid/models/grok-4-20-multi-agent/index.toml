@@ -1,6 +1,6 @@
 id = "grok-4.20-multi-agent"
 name = "grok-4.20-multi-agent"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2004764
-input = 1.2529775
-output = 2.505955
+cache_read = 0.200239
+input = 1.25149375
+output = 2.5029875

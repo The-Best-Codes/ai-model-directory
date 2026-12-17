@@ -1,6 +1,6 @@
 id = "mimo-v2.6-pro-rl"
 name = "mimo-v2.6-pro-rl"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.387465174
-input = 0.387465174
-output = 0.783941166
+cache_read = 0.387452016
+input = 0.387452016
+output = 0.783914544

@@ -1,5 +1,5 @@
 id = "jaredpalmer/kev-4b"
-name = "Kev 4B TEE (Redpill)"
+name = "Kev 4B TEE"
 
 [features]
 attachment = false

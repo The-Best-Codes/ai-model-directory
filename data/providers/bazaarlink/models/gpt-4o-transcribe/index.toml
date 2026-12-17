@@ -8,5 +8,5 @@ attachment = true
 input = [ "audio" ]
 
 [pricing]
-input = 2.5
+input = 6
 output = 10

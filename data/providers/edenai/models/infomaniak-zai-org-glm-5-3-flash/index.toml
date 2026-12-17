@@ -1,0 +1,22 @@
+id = "infomaniak/zai-org/GLM-5.3-Flash"
+name = "infomaniak/zai-org/GLM-5.3-Flash"
+open_weights = true
+release_date = "1797436938"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 400000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.107040022264
+output = 0.428160089057

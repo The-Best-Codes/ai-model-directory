@@ -1,6 +1,6 @@
 id = "gemma-4-31b-agares-v1"
 name = "gemma-4-31b-agares-v1"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.152818083
-input = 0.305636166
-output = 0.305636166
+cache_read = 0.152814411
+input = 0.305628822
+output = 0.305628822

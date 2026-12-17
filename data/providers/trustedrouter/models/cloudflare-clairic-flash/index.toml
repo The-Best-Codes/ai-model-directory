@@ -1,0 +1,21 @@
+id = "cloudflare/clairic-flash"
+name = "Cloudflare Clairic Flash"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0

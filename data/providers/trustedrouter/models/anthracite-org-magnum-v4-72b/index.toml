@@ -1,0 +1,22 @@
+id = "anthracite-org/magnum-v4-72b"
+name = "Magnum 72B v4"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 4.21156
+output = 8.42312

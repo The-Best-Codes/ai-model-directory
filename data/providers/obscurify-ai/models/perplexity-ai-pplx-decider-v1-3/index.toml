@@ -1,0 +1,18 @@
+id = "perplexity-ai/pplx-decider-v1.3"
+name = "PPLX Decider v1.3"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0234
+cache_write = 0.02925
+input = 0.0234
+output = 0

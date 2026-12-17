@@ -1,7 +1,7 @@
 id = "alibaba/happy-wan/image-to-video"
 name = "HappyWan Image to Video"
 open_weights = true
-release_date = "1796860800"
+release_date = "1796688000"
 
 [features]
 attachment = true

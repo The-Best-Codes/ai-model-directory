@@ -1,0 +1,15 @@
+id = "muse-video-2.0"
+last_updated = "1797379200"
+name = "Muse Video 2"
+open_weights = false
+release_date = "1797379200"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

@@ -1,5 +1,5 @@
 id = "qwen4-35b-a3b"
-last_updated = "1796389063"
+last_updated = "1797424822"
 name = "qwen4-35b-a3b"
 release_date = "1796381989"
 
@@ -7,12 +7,12 @@ release_date = "1796381989"
 attachment = false
 
 [limit]
-output = 64000
+context = 256000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.059694044
-output = 0.358164264
+input = 0.05959804
+output = 0.35758824

@@ -1,0 +1,9 @@
+id = "muse-video-2.0"
+name = "Muse Video 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "audio", "video" ]

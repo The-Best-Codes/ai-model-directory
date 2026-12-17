@@ -1,0 +1,16 @@
+id = "quiverai/arrow-2"
+name = "Arrow 2"
+
+[features]
+attachment = true
+temperature = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 5
+input = 4
+output = 20

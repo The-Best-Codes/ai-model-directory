@@ -1,6 +1,9 @@
 id = "gemma-4-26b-a4b-it"
 name = "Gemma 4 26B A4B"
 
+[features]
+reasoning = true
+
 [limit]
 context = 256000
 output = 25600

@@ -1,0 +1,15 @@
+id = "quiverai/arrow-2-telos"
+name = "Arrow 2 Telos"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0.6
+cache_write = 7.5
+input = 6
+output = 30

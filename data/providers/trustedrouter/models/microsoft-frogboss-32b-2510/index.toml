@@ -1,0 +1,22 @@
+id = "microsoft/frogboss-32b-2510"
+name = "microsoft/FrogBoss-32B-2510"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.086088
+input = 0.43044
+output = 2.08046

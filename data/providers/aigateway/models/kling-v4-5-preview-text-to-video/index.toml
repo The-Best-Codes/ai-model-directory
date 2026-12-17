@@ -1,0 +1,11 @@
+id = "kling/v4.5-preview/text-to-video"
+name = "Kling 4.5 Preview Text to Video"
+open_weights = true
+release_date = "1797292800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

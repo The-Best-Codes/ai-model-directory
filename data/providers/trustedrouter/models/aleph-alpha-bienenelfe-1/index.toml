@@ -1,0 +1,22 @@
+id = "aleph-alpha/bienenelfe-1"
+name = "Bienenelfe-1"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.022155
+input = 0.0844
+output = 0.34815

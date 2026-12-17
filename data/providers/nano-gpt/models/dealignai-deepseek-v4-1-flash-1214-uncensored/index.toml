@@ -1,0 +1,22 @@
+id = "dealignai/deepseek-v4.1-flash-1214-uncensored"
+name = "DeepSeek V4.1 Flash 1214 Uncensored (DealignAI)"
+release_date = "1797379200"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = true
+
+[limit]
+context = 262144
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.15
+output = 0.6

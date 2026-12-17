@@ -1,6 +1,6 @@
 id = "ling-3.1-flash-abliterated"
 name = "ling-3.1-flash-abliterated"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02897709
-input = 0.2897709
-output = 0.9892179
+cache_read = 0.029070528
+input = 0.29070528
+output = 0.99240768

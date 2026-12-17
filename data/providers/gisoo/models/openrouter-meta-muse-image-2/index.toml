@@ -1,0 +1,11 @@
+id = "openrouter/meta/muse-image-2"
+name = "Meta: Muse Image 2"
+release_date = "1797480638"
+
+[limit]
+context = 65536
+output = 58982
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

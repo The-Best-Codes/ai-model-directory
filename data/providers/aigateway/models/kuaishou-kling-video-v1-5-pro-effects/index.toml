@@ -4,8 +4,8 @@ open_weights = true
 release_date = "1794009600"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "video" ]

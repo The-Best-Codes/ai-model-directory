@@ -1,6 +1,6 @@
 id = "mistral-small-4-119b-2603"
 name = "mistral-small-4-119b-2603"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true

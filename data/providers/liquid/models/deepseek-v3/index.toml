@@ -1,6 +1,6 @@
 id = "deepseek-v3"
 name = "deepseek-v3"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.31922656
-input = 0.31922656
-output = 0.88784887
+cache_read = 0.32014688
+input = 0.32014688
+output = 0.89040851

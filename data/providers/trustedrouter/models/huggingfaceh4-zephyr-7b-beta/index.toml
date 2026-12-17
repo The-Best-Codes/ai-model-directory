@@ -1,0 +1,22 @@
+id = "huggingfaceh4/zephyr-7b-beta"
+name = "HuggingFaceH4/zephyr-7b-beta"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0844
+input = 0.422
+output = 0.844

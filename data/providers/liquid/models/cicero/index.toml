@@ -1,6 +1,6 @@
 id = "cicero"
 name = "cicero"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [limit]
 context = 32768

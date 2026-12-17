@@ -1,0 +1,12 @@
+id = "sandai/magi-2"
+name = "sandai/magi-2"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+output = 0.64

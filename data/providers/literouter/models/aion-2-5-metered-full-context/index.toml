@@ -1,0 +1,5 @@
+id = "aion-2.5:metered:full-context"
+name = "Aion 2.5 (Metered, Full Context)"
+
+[modalities]
+output = [ "text" ]

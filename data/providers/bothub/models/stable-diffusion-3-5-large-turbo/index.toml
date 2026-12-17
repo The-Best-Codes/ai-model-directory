@@ -1,9 +1,0 @@
-id = "stable-diffusion-3.5-large-turbo"
-name = "Stable Diffusion 3.5 Large Turbo"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "image" ]

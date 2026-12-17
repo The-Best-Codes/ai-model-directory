@@ -1,0 +1,7 @@
+id = "google/lyria-4"
+name = "Lyria 4"
+release_date = "1797292800"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

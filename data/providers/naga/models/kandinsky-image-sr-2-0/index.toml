@@ -1,0 +1,13 @@
+id = "kandinsky-image-sr-2.0"
+name = "Kandinsky Image SR 2.0"
+release_date = "1796256000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

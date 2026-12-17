@@ -1,6 +1,6 @@
 id = "mistral-medium-3.5:thinking"
 name = "mistral-medium-3.5:thinking"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.74939475
-input = 1.4987895
-output = 7.4939475
+cache_read = 0.7484415
+input = 1.496883
+output = 7.484415

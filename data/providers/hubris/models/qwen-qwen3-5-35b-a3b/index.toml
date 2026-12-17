@@ -1,6 +1,6 @@
 id = "qwen/qwen3.5-35b-a3b"
 name = "Qwen: Qwen3.5-35B-A3B"
-release_date = "1797380451"
+release_date = "1797421620"
 
 [features]
 attachment = true
@@ -11,13 +11,13 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
+output = 131072
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0766956919143
-input = 0.230208622006
-output = 1.53440002334
+cache_read = 0.0498339678048
+input = 0.0997894818726
+output = 1.1508000175

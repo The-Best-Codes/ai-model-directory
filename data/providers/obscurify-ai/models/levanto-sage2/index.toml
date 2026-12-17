@@ -1,0 +1,16 @@
+id = "levanto/sage2"
+name = "Sage 2 (Near AI)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.13
+output = 1.3

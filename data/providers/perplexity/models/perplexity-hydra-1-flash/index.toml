@@ -1,0 +1,6 @@
+id = "perplexity/hydra-1-flash"
+
+[pricing]
+cache_read = 0.03
+input = 0.15
+output = 0.5

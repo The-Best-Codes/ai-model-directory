@@ -2,7 +2,7 @@ id = "deepseek-v4.1-flash"
 name = "deepseek-v4.1-flash"
 
 [limit]
-context = 1000000
+context = 1048576
 
 [pricing]
 cache_read = 0.0036

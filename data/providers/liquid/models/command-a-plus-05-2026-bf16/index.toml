@@ -1,6 +1,6 @@
 id = "command-a-plus-05-2026-bf16"
 name = "command-a-plus-05-2026-bf16"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.300423
-input = 0.300423
-output = 1.502115
+cache_read = 0.3004503
+input = 0.3004503
+output = 1.5022515

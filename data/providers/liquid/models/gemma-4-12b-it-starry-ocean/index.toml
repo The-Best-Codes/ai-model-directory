@@ -1,6 +1,6 @@
 id = "gemma-4-12b-it-starry-ocean"
 name = "gemma-4-12b-it-starry-ocean"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024973025
-input = 0.04994605
-output = 0.24973025
+cache_read = 0.025033675
+input = 0.05006735
+output = 0.25033675

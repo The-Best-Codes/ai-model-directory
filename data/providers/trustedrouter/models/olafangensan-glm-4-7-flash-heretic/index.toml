@@ -1,0 +1,23 @@
+id = "olafangensan/glm-4.7-flash-heretic"
+name = "GLM 4.7 Flash Heretic"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 200000
+output = 24000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.036925
+input = 0.07385
+output = 0.422

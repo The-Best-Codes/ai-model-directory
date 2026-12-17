@@ -1,6 +1,6 @@
 id = "lfm-2.5-2.6b"
 name = "lfm-2.5-2.6b"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0500915
-input = 0.100183
-output = 0.200366
+cache_read = 0.05006865
+input = 0.1001373
+output = 0.2002746

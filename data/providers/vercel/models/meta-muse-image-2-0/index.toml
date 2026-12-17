@@ -1,0 +1,13 @@
+id = "meta/muse-image-2.0"
+name = "Muse Image 2.0"
+release_date = "1797379200"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

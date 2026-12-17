@@ -2,5 +2,5 @@ id = "deepseek-v4-flash__pt10"
 name = "deepseek-v4-flash__pt10"
 
 [pricing]
-input = 0.37070001324
-output = 1.48280005296
+input = 0.3701038284
+output = 1.4804153136

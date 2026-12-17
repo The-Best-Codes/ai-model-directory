@@ -1,0 +1,19 @@
+id = "upstage/solar-mini-4-5-261203"
+name = "solar-mini-4-5-261203"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.03165
+output = 0.1266

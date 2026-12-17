@@ -1,6 +1,6 @@
 id = "reflection/beam-1.0-501b-a23b"
 name = "Reflection: Beam 1.0 501B A23B"
-release_date = "1797294160"
+release_date = "1797464008"
 
 [features]
 attachment = false
@@ -19,5 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.061380862784
-input = 0.460417244011
+input = 0.399036381227
 output = 1.53440002334

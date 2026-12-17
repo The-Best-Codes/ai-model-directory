@@ -1,6 +1,6 @@
 id = "gemma4-31b-splituntied"
 name = "gemma4-31b-splituntied"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true

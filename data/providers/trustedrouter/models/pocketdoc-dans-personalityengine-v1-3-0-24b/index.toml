@@ -1,0 +1,23 @@
+id = "pocketdoc/dans-personalityengine-v1.3.0-24b"
+name = "DansPE v1.3.0 24B"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.210578
+input = 0.421156
+output = 2.10578

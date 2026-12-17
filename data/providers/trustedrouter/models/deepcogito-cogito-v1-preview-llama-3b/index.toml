@@ -1,0 +1,21 @@
+id = "deepcogito/cogito-v1-preview-llama-3b"
+name = "deepcogito/cogito-v1-preview-llama-3B"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.214798
+output = 1.4137

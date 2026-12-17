@@ -1,0 +1,12 @@
+id = "kling-4-5-preview"
+name = "kling-4-5-preview"
+release_date = "1797484674"
+
+[limit]
+context = 1024
+input = 1024
+output = 1024
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

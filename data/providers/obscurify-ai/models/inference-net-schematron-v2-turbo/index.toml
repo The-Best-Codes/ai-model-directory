@@ -1,5 +1,5 @@
 id = "inference-net/schematron-v2-turbo"
-name = "Schematron V2 Turbo"
+name = "Schematron V2 Turbo (InferenceNet)"
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "llama-4-maverick"
 name = "llama-4-maverick"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.16961223
-input = 0.34920165
-output = 0.997719
+cache_read = 0.16997365
+input = 0.34994575
+output = 0.999845

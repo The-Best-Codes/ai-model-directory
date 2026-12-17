@@ -1,7 +1,7 @@
 id = "topaz/upscale/image/generative"
 name = "Topaz Upscale Image Generative"
 open_weights = true
-release_date = "1788134400"
+release_date = "1797292800"
 
 [features]
 attachment = true

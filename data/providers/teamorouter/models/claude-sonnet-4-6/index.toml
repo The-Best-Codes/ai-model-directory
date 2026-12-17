@@ -5,7 +5,7 @@ name = "Claude Sonnet 4.6"
 context = 1000000
 
 [pricing]
-cache_read = 0.0915
-cache_write = 1.14375
-input = 0.915
-output = 4.575
+cache_read = 0.0888
+cache_write = 1.11
+input = 0.888
+output = 4.44

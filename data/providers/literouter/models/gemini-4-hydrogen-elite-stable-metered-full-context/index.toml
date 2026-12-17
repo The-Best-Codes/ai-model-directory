@@ -3,3 +3,7 @@ name = "Gemini 4 Hydrogen Elite Stable (Metered, Full Context)"
 
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

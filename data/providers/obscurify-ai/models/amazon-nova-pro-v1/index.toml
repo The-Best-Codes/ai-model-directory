@@ -1,5 +1,5 @@
 id = "amazon/nova-pro-v1"
-name = "Amazon Nova Pro 1.0"
+name = "Amazon Nova Pro 1.0 (Amazon Bedrock)"
 
 [features]
 attachment = false

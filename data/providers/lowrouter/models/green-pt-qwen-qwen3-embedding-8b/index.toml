@@ -5,11 +5,11 @@ name = "green-pt/qwen/qwen3-embedding-8b"
 attachment = false
 
 [limit]
-context = 32000
+context = 8000
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.269184465
+input = 0.2676047425
 output = 0

@@ -1,5 +1,5 @@
 id = "ricursiveai/ripple-65b-preview"
-name = "Ripple 65B Preview (Gmicloud)"
+name = "Ripple 65B Preview"
 
 [features]
 attachment = false

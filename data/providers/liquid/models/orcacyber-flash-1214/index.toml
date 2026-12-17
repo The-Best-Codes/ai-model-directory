@@ -1,0 +1,22 @@
+id = "orcacyber-flash-1214"
+name = "orcacyber-flash-1214"
+release_date = "1797484674"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048064
+input = 1048064
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2994528
+input = 1.5970816
+output = 3.1941632

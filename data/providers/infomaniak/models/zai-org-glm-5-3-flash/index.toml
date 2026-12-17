@@ -1,0 +1,9 @@
+id = "zai-org/GLM-5.3-Flash"
+name = "zai-org/GLM-5.3-Flash"
+
+[limit]
+context = 400000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,0 +1,13 @@
+id = "mistralai/voxtral-small-24b-2507"
+name = "Voxtral-Small-24B-2507"
+open_weights = false
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

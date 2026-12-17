@@ -1,0 +1,13 @@
+id = "xiaomi/mimo-v2.5-tts"
+name = "Xiaomi: MiMo-V2.5-TTS"
+release_date = "1797302650"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0

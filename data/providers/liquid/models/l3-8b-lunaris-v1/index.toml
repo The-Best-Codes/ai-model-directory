@@ -1,6 +1,6 @@
 id = "l3-8b-lunaris-v1"
 name = "l3-8b-lunaris-v1"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04001368
-input = 0.04001368
-output = 0.0500171
+cache_read = 0.03990208
+input = 0.03990208
+output = 0.0498776

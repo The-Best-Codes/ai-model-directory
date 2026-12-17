@@ -1,2 +1,5 @@
 id = "gemini-3.1-pro"
 name = "gemini-3.1-pro"
+
+[features]
+tool_call = true

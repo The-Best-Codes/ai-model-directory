@@ -1,0 +1,19 @@
+id = "upstage/solar-pro4-260806"
+name = "solar-pro4-260806"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03165
+input = 0.15825
+output = 0.633

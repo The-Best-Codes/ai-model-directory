@@ -1,6 +1,6 @@
 id = "orcacyber-k3.1-pro"
 name = "orcacyber-k3.1-pro"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3500287
-input = 2.000164
-output = 5.00041
+cache_read = 0.34982605
+input = 1.999006
+output = 4.997515

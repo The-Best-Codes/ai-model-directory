@@ -1,6 +1,6 @@
 id = "vertex/claude-fable-5.2"
 name = "vertex/claude-fable-5.2"
-release_date = "1797358946"
+release_date = "1794182400"
 
 [features]
 attachment = true

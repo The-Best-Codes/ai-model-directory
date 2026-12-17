@@ -1,0 +1,9 @@
+id = "muse-image-2.0"
+name = "Muse Image 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

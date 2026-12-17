@@ -1,6 +1,6 @@
 id = "claude-sonnet-5"
 name = "claude-sonnet-5"
-release_date = "1797420430"
+release_date = "1797484530"
 
 [features]
 attachment = true

@@ -1,0 +1,25 @@
+id = "kling-v4-5-preview"
+name = "Kling 4.5 Preview"
+release_date = "1797379200"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 16000
+output = 1
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 0
+output = 0
+reasoning = 0

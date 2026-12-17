@@ -1,0 +1,20 @@
+id = "typesafe-ai/jev-1.16.0"
+name = "Jev 1.16.0"
+release_date = "1797379200"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.021
+output = 0

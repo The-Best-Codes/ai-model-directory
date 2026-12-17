@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it:thinking"
 name = "gemma-4-26b-a4b-it:thinking"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04607843
-input = 0.07011935
-output = 0.2404092
+cache_read = 0.038322675
+input = 0.07664535
+output = 0.22993605

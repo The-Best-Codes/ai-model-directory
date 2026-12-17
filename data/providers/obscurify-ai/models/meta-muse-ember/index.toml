@@ -1,5 +1,5 @@
 id = "meta/muse-ember"
-name = "Muse Ember (Meta)"
+name = "Muse Ember"
 
 [features]
 attachment = true

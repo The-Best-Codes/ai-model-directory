@@ -1,0 +1,10 @@
+id = "qwen4-35b-a3b-vip"
+name = "qwen4-35b-a3b-vip"
+
+[limit]
+context = 262144
+
+[pricing]
+cache_read = 0.00003
+input = 0.0006
+output = 0.0036

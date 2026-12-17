@@ -1,0 +1,21 @@
+id = "tokyotech-llm/qwen3-swallow-8b-rl-v0.2"
+name = "tokyotech-llm/Qwen3-Swallow-8B-RL-v0.2"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.49374
+output = 1.9201

@@ -1,11 +1,11 @@
 id = "abliterated-model"
 name = "abliterated-model"
-release_date = "1797254400"
+release_date = "1797484674"
 
 [features]
 attachment = true
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 262144
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0999872
-input = 0.999872
-output = 2.999616
+cache_read = 0.09995
+input = 0.9995
+output = 2.9985

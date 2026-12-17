@@ -1,5 +1,5 @@
 id = "openai/gpt-5.6-terra"
-name = "GPT 5.6 Terra (OpenAI)"
+name = "GPT 5.6 Terra"
 
 [features]
 attachment = true
