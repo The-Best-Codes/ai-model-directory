@@ -1,0 +1,11 @@
+id = "mistralai/mistral-5-nano"
+name = "Mistral 5 Nano"
+release_date = "1797465600"
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

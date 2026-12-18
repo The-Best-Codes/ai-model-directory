@@ -6,7 +6,8 @@ attachment = true
 reasoning = true
 
 [limit]
-context = 262144
+context = 256000
+output = 16384
 
 [modalities]
 input = [ "image", "text", "video" ]

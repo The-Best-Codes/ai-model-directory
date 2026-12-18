@@ -1,0 +1,7 @@
+id = "meta/muse-image-2/text-to-image"
+name = "Meta Muse Image 2 Text to Image"
+release_date = "1797458810"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -11,5 +11,5 @@ context = 32768
 input = [ "text" ]
 
 [pricing]
-input = 0.0203593688094
+input = 0.0202123795749
 output = 0

@@ -1,0 +1,6 @@
+id = "qwen3-asr-1.7b"
+name = "qwen3-asr-1.7b"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

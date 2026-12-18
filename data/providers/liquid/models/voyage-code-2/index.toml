@@ -1,6 +1,6 @@
 id = "voyage-code-2"
 name = "voyage-code-2"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [limit]
 context = 4000
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.0999379
+input = 0.099898

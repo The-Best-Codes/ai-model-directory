@@ -12,5 +12,5 @@ context = 1048576
 input = [ "audio", "text", "video" ]
 
 [pricing]
-input = 0.508960671018
-output = 2.03583947281
+input = 0.505288133378
+output = 2.02115146571

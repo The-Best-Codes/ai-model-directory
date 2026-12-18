@@ -1,6 +1,6 @@
 id = "inkling-2-mini-uncensored"
 name = "inkling-2-mini-uncensored"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.018000846
-input = 0.06000282
-output = 0.24001128
+cache_read = 0.018013572
+input = 0.06004524
+output = 0.24018096

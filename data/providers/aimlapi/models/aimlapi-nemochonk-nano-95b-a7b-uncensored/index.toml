@@ -1,0 +1,10 @@
+id = "aimlapi/nemochonk-nano-95b-a7b-uncensored"
+name = "NemoChonk Nano 95B A7B Uncensored"
+release_date = "1797465600"
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

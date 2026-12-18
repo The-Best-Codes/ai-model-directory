@@ -1,0 +1,18 @@
+id = "openai/gpt-realtime-2.1"
+name = "GPT Realtime 2.1"
+release_date = "1783296000"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "audio", "image", "text" ]
+
+[pricing]
+cache_read = 0.4
+input = 4
+input_audio = 32
+output = 24

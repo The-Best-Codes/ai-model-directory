@@ -2,6 +2,6 @@ id = "deepseek-v4.1-flash-abliterated-fast"
 name = "deepseek-v4.1-flash-abliterated-fast"
 
 [pricing]
-cache_read = 0.0440510754221
-input = 0.211445500339
-output = 0.79292062627
+cache_read = 0.043970816723
+input = 0.211060257967
+output = 0.791475967375

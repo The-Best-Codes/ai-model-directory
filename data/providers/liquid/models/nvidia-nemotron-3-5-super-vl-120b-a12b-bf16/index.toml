@@ -1,6 +1,6 @@
 id = "nvidia-nemotron-3.5-super-vl-120b-a12b-bf16"
 name = "nvidia-nemotron-3.5-super-vl-120b-a12b-bf16"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1001565
-input = 0.1001565
-output = 0.400626
+cache_read = 0.1001894
+input = 0.1001894
+output = 0.4007576

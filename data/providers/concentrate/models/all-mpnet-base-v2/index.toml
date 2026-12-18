@@ -1,0 +1,22 @@
+id = "all-mpnet-base-v2"
+name = "all-mpnet-base-v2"
+release_date = "1646179200"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 384
+output = 384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.005
+output = 0

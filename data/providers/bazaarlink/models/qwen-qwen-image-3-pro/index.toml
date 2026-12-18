@@ -4,6 +4,9 @@ name = "Qwen Image 3 Pro"
 [features]
 attachment = true
 
+[limit]
+output = 58982
+
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]

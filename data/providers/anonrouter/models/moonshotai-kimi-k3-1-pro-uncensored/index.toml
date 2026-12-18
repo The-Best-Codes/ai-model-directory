@@ -2,7 +2,7 @@ id = "moonshotai/kimi-k3.1-pro-uncensored"
 name = "Kimi K3.1 Pro Uncensored"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 tool_call = true
@@ -12,7 +12,7 @@ context = 1048576
 output = 131072
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

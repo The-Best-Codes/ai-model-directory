@@ -2,7 +2,7 @@ id = "llama-3.1-8b"
 name = "llama-3.1-8b"
 
 [pricing]
-cache_read = 2.17532846
-cache_write = 2.719160575
-input = 2.17532846
-output = 2.17532846
+cache_read = 2.17387138
+cache_write = 2.717339225
+input = 2.17387138
+output = 2.17387138

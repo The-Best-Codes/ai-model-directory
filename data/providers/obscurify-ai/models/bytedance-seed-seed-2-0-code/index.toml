@@ -3,10 +3,10 @@ name = "ByteDance Seed 2.0 Code (Zenmux)"
 
 [features]
 attachment = true
-tool_call = true
+tool_call = false
 
 [limit]
-context = 262144
+context = 62000
 
 [modalities]
 input = [ "image", "text" ]

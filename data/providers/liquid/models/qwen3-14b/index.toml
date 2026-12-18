@@ -1,6 +1,6 @@
 id = "qwen3-14b"
 name = "qwen3-14b"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -8,15 +8,15 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 16384
-input = 16384
-output = 16384
+context = 41000
+input = 41000
+output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0437
-input = 0.0874
-output = 0.2622
+cache_read = 0.040019
+input = 0.080038
+output = 0.240114

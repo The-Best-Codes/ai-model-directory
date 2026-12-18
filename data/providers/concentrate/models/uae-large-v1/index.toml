@@ -1,0 +1,22 @@
+id = "uae-large-v1"
+name = "UAE Large V1"
+release_date = "1701648000"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 512
+output = 512
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.016
+output = 0

@@ -1,6 +1,6 @@
 id = "gemini-3-flash-preview-thinking"
 name = "gemini-3-flash-preview-thinking"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05011575
-input = 0.5011575
-output = 3.006945
+cache_read = 0.0498875
+input = 0.498875
+output = 2.99325

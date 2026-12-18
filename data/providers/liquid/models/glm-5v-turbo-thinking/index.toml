@@ -1,6 +1,6 @@
 id = "glm-5v-turbo:thinking"
 name = "glm-5v-turbo:thinking"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24035712
-input = 1.2017856
-output = 4.005952
+cache_read = 0.24000552
+input = 1.2000276
+output = 4.000092

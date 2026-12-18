@@ -1,0 +1,22 @@
+id = "jev-1.16.0"
+name = "Jev 1.16"
+release_date = "1797379200"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 64000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.021
+output = 0

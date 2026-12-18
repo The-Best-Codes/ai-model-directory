@@ -1,0 +1,19 @@
+id = "vertexai/gemini-transcribe-live-1-us"
+name = "Gemini Transcribe Live 1"
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "audio", "text" ]
+
+[pricing]
+input = 2.5
+input_audio = 2.5
+output = 15
+output_audio = 15

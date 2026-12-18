@@ -1,5 +1,0 @@
-id = "aion-2.5:metered"
-name = "Aion 2.5 (Metered)"
-
-[modalities]
-output = [ "text" ]

@@ -6,6 +6,7 @@ attachment = false
 
 [limit]
 context = 32768
+output = 16384
 
 [modalities]
 input = [ "text" ]

@@ -1,0 +1,5 @@
+id = "mistral/mistral-5-flash"
+name = "Mistral 5 Flash"
+
+[limit]
+context = 1048576

@@ -1,0 +1,17 @@
+id = "deepseek/deepseek-v4.1-flash-1214:tee"
+name = "DeepSeek V4.1 Flash 1214 (TEE) (Tinfoil)"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.013
+input = 0.78
+output = 1.885

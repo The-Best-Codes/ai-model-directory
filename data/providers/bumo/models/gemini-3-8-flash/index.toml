@@ -1,6 +1,6 @@
 id = "gemini-3.8-flash"
 name = "gemini-3.8-flash"
-release_date = "1797484530"
+release_date = "1797568954"
 
 [features]
 attachment = true

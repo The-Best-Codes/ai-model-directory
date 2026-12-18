@@ -2,6 +2,6 @@ id = "gpt-4o-official"
 name = "gpt-4o-official"
 
 [pricing]
-cache_read = 1.0429657
-input = 2.0859314
-output = 8.3437256
+cache_read = 1.0422671
+input = 2.0845342
+output = 8.3381368

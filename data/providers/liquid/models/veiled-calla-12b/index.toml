@@ -1,6 +1,6 @@
 id = "veiled-calla-12b"
 name = "veiled-calla-12b"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1502547
-input = 0.3005094
-output = 0.3005094
+cache_read = 0.14981565
+input = 0.2996313
+output = 0.2996313

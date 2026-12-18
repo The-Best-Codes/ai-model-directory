@@ -1,6 +1,6 @@
 id = "bedrock/ergo-1.0@us-east-2"
 name = "bedrock/ergo-1.0@us-east-2"
-release_date = "1796155122"
+release_date = "1796083200"
 
 [features]
 attachment = false

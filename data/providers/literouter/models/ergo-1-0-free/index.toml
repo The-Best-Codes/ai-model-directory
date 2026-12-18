@@ -1,6 +1,6 @@
 id = "ergo-1.0:free"
 name = "Ergo 1.0 (Free)"
-release_date = "1796169600"
+release_date = "1796083200"
 
 [features]
 attachment = false

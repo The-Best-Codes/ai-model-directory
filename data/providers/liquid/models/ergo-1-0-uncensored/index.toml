@@ -1,6 +1,6 @@
 id = "ergo-1.0-uncensored"
 name = "ergo-1.0-uncensored"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2000918
-input = 1.1005049
-output = 3.33152847
+cache_read = 0.2003378
+input = 1.1018579
+output = 3.33562437

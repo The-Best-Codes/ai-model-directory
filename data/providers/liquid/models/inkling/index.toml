@@ -1,6 +1,6 @@
 id = "inkling"
 name = "inkling"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.16991109
-input = 0.999477
-output = 4.04788185
+cache_read = 0.16972834
+input = 0.998402
+output = 4.0435281

@@ -1,0 +1,13 @@
+id = "vertexai/gemini-transcribe-1-eu"
+name = "Gemini Transcribe 1"
+release_date = "1796860800"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "audio", "text" ]

@@ -1,0 +1,13 @@
+id = "deepseek-v4-pro-0813"
+name = "deepseek-v4-pro-0813"
+
+[features]
+reasoning = false
+tool_call = true
+
+[limit]
+context = 1048576
+output = 393216
+
+[modalities]
+output = [ "text" ]

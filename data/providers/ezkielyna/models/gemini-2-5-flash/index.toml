@@ -2,5 +2,5 @@ id = "gemini-2.5-flash"
 name = "gemini-2.5-flash"
 
 [pricing]
-input = 0.0953551488688
-output = 0.794626208788
+input = 0.0951814168968
+output = 0.793178442413

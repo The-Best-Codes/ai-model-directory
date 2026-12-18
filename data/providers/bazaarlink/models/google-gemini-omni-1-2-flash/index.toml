@@ -5,6 +5,9 @@ name = "Gemini Omni 1.2 Flash"
 attachment = true
 reasoning = true
 
+[limit]
+output = 65536
+
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "video" ]

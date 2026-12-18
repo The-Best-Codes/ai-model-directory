@@ -1,0 +1,13 @@
+id = "google/google/gemini-3.8-live-extended-thinking"
+name = "google/google/gemini-3.8-live-extended-thinking"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+
+[pricing]
+input = 0.757932733967
+output = 4.5475910648

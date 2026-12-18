@@ -1,6 +1,6 @@
 id = "gpt-image-2.6-sunburst"
 name = "gpt-image-2.6-sunburst"
-release_date = "1797484530"
+release_date = "1797568954"
 
 [modalities]
 input = [ "text" ]

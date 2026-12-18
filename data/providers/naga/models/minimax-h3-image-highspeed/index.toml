@@ -11,3 +11,6 @@ tool_call = false
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]
+
+[pricing]
+input = 1.15

@@ -1,0 +1,14 @@
+id = "infomaniak/z-ai/glm-5.3-flash"
+name = "infomaniak/z-ai/glm-5.3-flash"
+
+[features]
+attachment = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.106779965
+output = 0.42711986

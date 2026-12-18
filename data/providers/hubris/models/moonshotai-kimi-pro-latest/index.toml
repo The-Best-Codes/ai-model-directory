@@ -1,6 +1,6 @@
 id = "~moonshotai/kimi-pro-latest"
 name = "MoonshotAI: Kimi Pro Latest"
-release_date = "1797436708"
+release_date = "1797508887"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.276153109396
-input = 0.32221914305
+cache_read = 0.237866036571
+input = 0.317721931321
 output = 12.428348478

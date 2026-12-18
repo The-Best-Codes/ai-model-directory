@@ -1,6 +1,6 @@
 id = "qwen3-vl-8b-instruct"
 name = "qwen3-vl-8b-instruct"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.25034825
-input = 0.25034825
-output = 0.75104475
+cache_read = 0.2495225
+input = 0.2495225
+output = 0.7485675

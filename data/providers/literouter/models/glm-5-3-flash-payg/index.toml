@@ -1,13 +1,13 @@
 id = "glm-5.3-flash:payg"
 name = "GLM 5.3 Flash (Pay As You Go)"
-release_date = "1789689600"
+release_date = "1787702400"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
-tool_call = false
+tool_call = true
 
 [limit]
 context = 1048576
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0064
-input = 0.0253
-output = 0.0757
+cache_read = 0.0036
+input = 0.0235
+output = 0.0776

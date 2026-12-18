@@ -1,0 +1,7 @@
+id = "meta/muse-video-2/continue-video"
+name = "Meta Muse Video 2 Continue Video"
+release_date = "1797460313"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

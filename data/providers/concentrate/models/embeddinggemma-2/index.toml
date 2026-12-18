@@ -1,0 +1,22 @@
+id = "embeddinggemma-2"
+name = "EmbeddingGemma 2"
+release_date = "1789344000"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0017
+output = 0

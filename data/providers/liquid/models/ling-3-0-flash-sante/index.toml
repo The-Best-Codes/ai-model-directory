@@ -1,6 +1,6 @@
 id = "ling-3.0-flash-sante"
 name = "ling-3.0-flash-sante"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01500708
-input = 0.0750354
-output = 0.22010384
+cache_read = 0.015009375
+input = 0.075046875
+output = 0.2201375

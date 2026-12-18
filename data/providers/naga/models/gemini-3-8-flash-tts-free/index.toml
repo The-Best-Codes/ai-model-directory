@@ -13,5 +13,4 @@ input = [ "text" ]
 output = [ "audio" ]
 
 [pricing]
-cache_read = 0
 input = 0

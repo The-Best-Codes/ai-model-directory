@@ -1,6 +1,6 @@
 id = "claude-sonnet-5:thinking"
 name = "claude-sonnet-5:thinking"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.199854
-input = 1.99854
-output = 9.9927
+cache_read = 0.1999816
+input = 1.999816
+output = 9.99908

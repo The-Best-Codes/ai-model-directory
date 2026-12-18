@@ -1,0 +1,22 @@
+id = "embed-v5.0-pro"
+name = "Embed 5 Pro"
+release_date = "1790726400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.12
+output = 0

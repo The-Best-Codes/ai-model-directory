@@ -1,0 +1,9 @@
+id = "meta_muse_image2"
+name = "Meta Muse Image 2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

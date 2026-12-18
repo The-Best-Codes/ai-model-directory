@@ -1,2 +1,5 @@
 id = "mythomax-l2-13b-uncensored"
 name = "mythomax-l2-13b-uncensored"
+
+[features]
+tool_call = true

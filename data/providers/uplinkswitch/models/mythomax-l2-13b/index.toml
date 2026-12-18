@@ -1,2 +1,5 @@
 id = "mythomax-l2-13b"
 name = "mythomax-l2-13b"
+
+[features]
+tool_call = true

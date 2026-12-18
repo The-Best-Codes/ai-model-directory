@@ -7,7 +7,7 @@ release_date = "1755734400"
 attachment = false
 reasoning = true
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 131100
@@ -19,5 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.0318
-input = 0.0657
-output = 0.2461
+input = 0.0851
+output = 0.2551

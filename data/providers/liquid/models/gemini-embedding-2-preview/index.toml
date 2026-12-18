@@ -1,6 +1,6 @@
 id = "gemini-embedding-2-preview"
 name = "gemini-embedding-2-preview"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [limit]
 context = 8192
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.200478
+input = 0.1995446

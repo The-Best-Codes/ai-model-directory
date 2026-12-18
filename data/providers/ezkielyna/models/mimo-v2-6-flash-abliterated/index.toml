@@ -2,5 +2,6 @@ id = "mimo-v2.6-flash-abliterated"
 name = "mimo-v2.6-flash-abliterated"
 
 [pricing]
-input = 1.5720212852
-output = 4.72470997266
+cache_read = 1.56915714665
+input = 1.57490497502
+output = 4.71610180425

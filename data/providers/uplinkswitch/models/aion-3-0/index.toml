@@ -1,0 +1,5 @@
+id = "aion-3.0"
+name = "aion-3.0"
+
+[features]
+tool_call = true

@@ -8,8 +8,3 @@ attachment = true
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.15
-input = 0.15
-output = 1.25

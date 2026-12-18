@@ -1,6 +1,6 @@
 id = "MiniMax-M4-Highspeed"
 name = "MiniMax-M4-Highspeed"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1001948
-input = 1.6031168
-output = 6.2120776
+cache_read = 0.100045
+input = 1.60072
+output = 6.20279

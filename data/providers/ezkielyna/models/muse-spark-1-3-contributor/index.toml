@@ -1,24 +1,7 @@
 id = "muse-spark-1.3-contributor"
-name = "Meta: Muse Spark 1.3 Contributor"
-open_weights = false
-release_date = "1788381519"
-
-[features]
-attachment = true
-reasoning = true
-structured_output = true
-temperature = true
-tool_call = true
-
-[limit]
-context = 1048576
-output = 943718
-
-[modalities]
-input = [ "file", "image", "text", "video" ]
-output = [ "text" ]
+name = "muse-spark-1.3-contributor"
 
 [pricing]
-cache_read = 0.00312676761122
-input = 0.156338380561
-output = 0.312676761122
+cache_read = 0.00312107080817
+input = 0.16754919716
+output = 0.312107080817

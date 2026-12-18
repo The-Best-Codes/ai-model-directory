@@ -1,17 +1,18 @@
 id = "amazon/ergo-1.0"
-name = "Amazon Ergo"
+name = "Amazon Ergo 1.0"
 
 [features]
 attachment = false
 tool_call = true
 
 [limit]
-context = 1048576
+context = 1000000
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.033462
-input = 1.014
-output = 3.042
+cache_read = 0.0351
+cache_write = 1.4625
+input = 1.17
+output = 3.51

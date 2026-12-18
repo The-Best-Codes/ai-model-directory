@@ -1,6 +1,6 @@
 id = "neuraldaredevil-8b-abliterated"
 name = "neuraldaredevil-8b-abliterated"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2195391
-input = 0.4390782
-output = 0.4390782
+cache_read = 0.2198482
+input = 0.4396964
+output = 0.4396964

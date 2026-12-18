@@ -5,6 +5,6 @@ name = "GLM-5.3-Flash (Ox Alpha)"
 context = 1000000
 
 [pricing]
-cache_read = 0.01518
-input = 0.057684
-output = 0.2024
+cache_read = 0.01509
+input = 0.057342
+output = 0.2012

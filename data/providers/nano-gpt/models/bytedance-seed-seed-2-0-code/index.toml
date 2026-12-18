@@ -7,14 +7,14 @@ release_date = "1786406400"
 attachment = true
 reasoning = true
 structured_output = false
-tool_call = true
+tool_call = false
 
 [limit]
-context = 262144
-output = 131072
+context = 62000
+output = 32000
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

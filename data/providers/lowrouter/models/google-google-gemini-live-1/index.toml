@@ -1,0 +1,14 @@
+id = "google/google/gemini-live-1"
+name = "google/google/gemini-live-1"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.0378972773782
+input = 0.757932733967
+output = 4.5475910648

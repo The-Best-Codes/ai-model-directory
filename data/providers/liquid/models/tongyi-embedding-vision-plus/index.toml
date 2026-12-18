@@ -1,6 +1,6 @@
 id = "tongyi-embedding-vision-plus"
 name = "tongyi-embedding-vision-plus"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [limit]
 context = 1024

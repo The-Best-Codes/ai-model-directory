@@ -1,6 +1,6 @@
 id = "gpt-6.3-astra-healthcare"
 name = "gpt-6.3-astra-healthcare"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -17,7 +17,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3993844
-cache_write = 9.98461
-input = 7.987688
-output = 39.93844
+cache_read = 0.40063
+cache_write = 10.01575
+input = 8.0126
+output = 40.063

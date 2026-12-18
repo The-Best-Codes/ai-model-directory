@@ -1,6 +1,6 @@
 id = "gpt-6-luna-healthcare"
 name = "gpt-6-luna-healthcare"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = false
@@ -17,7 +17,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01001574
-cache_write = 0.12519675
-input = 0.1001574
-output = 0.500787
+cache_read = 0.01000237
+cache_write = 0.125029625
+input = 0.1000237
+output = 0.5001185

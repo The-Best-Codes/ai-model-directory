@@ -1,0 +1,5 @@
+id = "glm-5.3-flash-uncensored-fast"
+name = "glm-5.3-flash-uncensored-fast"
+
+[features]
+tool_call = true

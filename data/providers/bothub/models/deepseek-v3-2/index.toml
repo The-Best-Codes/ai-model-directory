@@ -9,7 +9,7 @@ tool_call = true
 
 [limit]
 context = 163840
-output = 65536
+output = 147456
 
 [modalities]
 input = [ "file", "text" ]

@@ -1,0 +1,18 @@
+id = "google/gemini-live-1"
+name = "Gemini Live 1"
+release_date = "1797379200"
+
+[features]
+attachment = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.0375
+input = 0.75
+input_audio = 3
+output = 4.5

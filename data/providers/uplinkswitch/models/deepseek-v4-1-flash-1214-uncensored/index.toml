@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-1214-uncensored"
+name = "deepseek-v4.1-flash-1214-uncensored"
+
+[features]
+tool_call = true

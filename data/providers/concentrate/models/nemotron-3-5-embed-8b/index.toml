@@ -1,0 +1,22 @@
+id = "nemotron-3.5-embed-8b"
+name = "Nemotron 3.5 Embed 8B"
+release_date = "1792454400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.035
+output = 0

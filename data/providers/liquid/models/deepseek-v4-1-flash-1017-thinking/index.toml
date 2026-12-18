@@ -1,6 +1,6 @@
 id = "deepseek-v4.1-flash-1017:thinking"
 name = "deepseek-v4.1-flash-1017:thinking"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true

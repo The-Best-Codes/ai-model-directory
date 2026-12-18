@@ -5,6 +5,6 @@ name = "DeepSeek V4.1 Flash Uncensored Thinking (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0789
-input = 0.3153
-output = 1.261
+cache_read = 0.0681
+input = 0.2724
+output = 1.0893

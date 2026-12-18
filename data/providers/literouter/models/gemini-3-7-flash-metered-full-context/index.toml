@@ -1,7 +1,6 @@
 id = "gemini-3.7-flash:metered:full-context"
-knowledge_cutoff = "1785542400"
 name = "Gemini 3.7 Flash (Metered, Full Context)"
-release_date = "1786579200"
+release_date = "1786665600"
 
 [features]
 attachment = true

@@ -6,7 +6,8 @@ attachment = false
 reasoning = true
 
 [limit]
-context = 131072
+context = 200000
+output = 117964
 
 [modalities]
 input = [ "text" ]

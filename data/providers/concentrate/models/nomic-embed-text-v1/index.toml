@@ -1,0 +1,22 @@
+id = "nomic-embed-text-v1"
+name = "Nomic Embed Text v1"
+release_date = "1706659200"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.008
+output = 0

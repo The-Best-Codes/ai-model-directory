@@ -1,0 +1,5 @@
+id = "kimi-k3.1-pro-abliterated:full-context"
+name = "Kimi K3.1 Pro Abliterated (Full Context)"
+
+[modalities]
+output = [ "text" ]

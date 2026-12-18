@@ -10,3 +10,7 @@ tool_call = false
 
 [modalities]
 input = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

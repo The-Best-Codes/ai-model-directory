@@ -8,5 +8,5 @@ attachment = false
 input = [ "text" ]
 
 [pricing]
-input = 0.0101796844047
+input = 0.0101067236873
 output = 0

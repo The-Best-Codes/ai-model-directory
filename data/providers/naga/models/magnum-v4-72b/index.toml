@@ -8,8 +8,3 @@ attachment = false
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 1.25
-input = 1.25
-output = 2.5

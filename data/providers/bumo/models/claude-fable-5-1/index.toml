@@ -1,6 +1,6 @@
 id = "claude-fable-5-1"
 name = "claude-fable-5-1"
-release_date = "1797484530"
+release_date = "1797568954"
 
 [features]
 attachment = true

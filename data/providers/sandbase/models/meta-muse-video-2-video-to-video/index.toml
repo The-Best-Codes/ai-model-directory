@@ -1,0 +1,7 @@
+id = "meta/muse-video-2/video-to-video"
+name = "Meta Muse Video 2 Video to Video"
+release_date = "1797460324"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

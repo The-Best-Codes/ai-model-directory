@@ -6,6 +6,7 @@ attachment = true
 
 [limit]
 context = 262144
+output = 235929
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]

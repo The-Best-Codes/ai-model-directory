@@ -1,0 +1,5 @@
+id = "glm-4.7-flash-heretic"
+name = "glm-4.7-flash-heretic"
+
+[features]
+tool_call = true

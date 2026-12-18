@@ -1,6 +1,6 @@
 id = "dall-e-3-hd"
 name = "dall-e-3-hd"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [limit]
 context = 32001

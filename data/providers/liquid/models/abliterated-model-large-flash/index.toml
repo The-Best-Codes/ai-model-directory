@@ -1,6 +1,6 @@
 id = "abliterated-model-large-flash"
 name = "abliterated-model-large-flash"
-release_date = "1797484674"
+release_date = "1797569018"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0998647
-input = 0.998647
-output = 1.997294
+cache_read = 0.0999829
+input = 0.999829
+output = 1.999658

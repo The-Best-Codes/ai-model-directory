@@ -4,6 +4,9 @@ name = "Grok Imagine Image 2.0"
 [features]
 attachment = true
 
+[limit]
+output = 58982
+
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]

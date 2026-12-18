@@ -2,6 +2,6 @@ id = "moondream3-preview"
 name = "moondream3-preview"
 
 [pricing]
-cache_read = 0.0703522712524
-input = 0.469015141683
-output = 3.90844388018
+cache_read = 0.0702240931838
+input = 0.468160621225
+output = 3.90132290486
