@@ -144,6 +144,7 @@ import { neonProvider } from "./neon.ts";
 import { neuralwattProvider } from "./neuralwatt.ts";
 import { nodecodeProvider } from "./nodecode.ts";
 import { nokeepProvider } from "./nokeep.ts";
+import { notholyProvider } from "./notholy.ts";
 import { nousPortalProvider } from "./nous-portal.ts";
 import { novitaProvider } from "./novita.ts";
 import { nvidiaProvider } from "./nvidia.ts";
@@ -384,6 +385,7 @@ export const providers: ProviderDefinition[] = [
   neuralwattProvider,
   nodecodeProvider,
   nokeepProvider,
+  notholyProvider,
   nousPortalProvider,
   novitaProvider,
   nvidiaProvider,
