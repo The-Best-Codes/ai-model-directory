@@ -1,0 +1,11 @@
+id = "meta/muse-image-2/edit"
+name = "Muse Image 2 Edit "
+open_weights = true
+release_date = "1797379200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

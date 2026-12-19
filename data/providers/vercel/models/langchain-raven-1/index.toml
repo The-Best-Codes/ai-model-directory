@@ -1,0 +1,17 @@
+id = "langchain/raven-1"
+name = "raven-1"
+release_date = "1797379200"
+
+[features]
+attachment = false
+
+[limit]
+context = 5000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

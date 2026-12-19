@@ -1,0 +1,5 @@
+id = "fugu-max"
+name = "fugu-max"
+
+[features]
+tool_call = true

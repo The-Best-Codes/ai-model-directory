@@ -1,0 +1,5 @@
+id = "minimax-h3-hyper-text-to-video"
+name = "minimax-h3-hyper-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

@@ -10,5 +10,5 @@ context = 1048576
 output = 1048576
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]

@@ -22,4 +22,3 @@ cache_read = 0.4
 cache_write = 5
 input = 4
 output = 20
-reasoning = 0

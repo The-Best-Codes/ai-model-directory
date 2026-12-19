@@ -1,6 +1,6 @@
 id = "~google/gemini-neon-latest"
 name = "Google: Gemini Neon Latest"
-release_date = "1797275438"
+release_date = "1797611525"
 
 [features]
 attachment = true
@@ -19,6 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.230208622006
-cache_write = 0.127866668611
 input = 4.60307852375
 output = 23.0153926187

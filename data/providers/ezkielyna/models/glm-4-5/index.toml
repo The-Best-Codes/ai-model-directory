@@ -1,25 +1,7 @@
 id = "glm-4.5"
-knowledge_cutoff = "1735603200"
-name = "Z.ai: GLM 4.5"
-open_weights = true
-release_date = "1753471347"
-
-[features]
-attachment = false
-reasoning = true
-structured_output = true
-temperature = true
-tool_call = true
-
-[limit]
-context = 131072
-output = 98304
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]
+name = "glm-4.5"
 
 [pricing]
-cache_read = 0.171627683741
-input = 0.93632124245
-output = 3.43320909969
+cache_read = 0.171793013493
+input = 0.937223205089
+output = 3.4365163261

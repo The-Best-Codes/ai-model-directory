@@ -1,0 +1,5 @@
+id = "kling-o3-standard-text-to-video"
+name = "kling-o3-standard-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

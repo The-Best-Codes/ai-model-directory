@@ -1,6 +1,6 @@
 id = "nvidia/nemotron-3.5-lightning"
 name = "NVIDIA: Nemotron 3.5 Lightning"
-release_date = "1797275438"
+release_date = "1797615218"
 
 [features]
 attachment = false
@@ -10,14 +10,14 @@ temperature = true
 tool_call = true
 
 [limit]
-context = 1048576
-output = 943718
+context = 262144
+output = 65536
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00923751598333
-input = 0.0460660336537
-output = 0.230208622006
+cache_read = 0.0153148291303
+input = 0.0307512045235
+output = 0.147314070682

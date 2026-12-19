@@ -1,0 +1,9 @@
+id = "gemini-nano-banana-3"
+name = "Nano Banana 3"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

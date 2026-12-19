@@ -9,7 +9,7 @@ tool_call = false
 input = [ "text" ]
 
 [pricing]
-cache_read = 2.52643959909
-cache_write = 2.52643959909
-input = 2.52643959909
-output = 15.1586343912
+cache_read = 2.56045069491
+cache_write = 2.56045069491
+input = 2.56045069491
+output = 15.3627020238

@@ -1,0 +1,11 @@
+id = "nex-agi/nex-ic"
+name = "Nex-IC"
+release_date = "1797465600"
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

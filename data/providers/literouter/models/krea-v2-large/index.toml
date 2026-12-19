@@ -1,0 +1,5 @@
+id = "krea-v2-large"
+name = "krea-v2-large (Image)"
+
+[modalities]
+output = [ "image" ]

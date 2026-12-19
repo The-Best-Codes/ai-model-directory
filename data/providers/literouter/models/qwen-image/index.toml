@@ -1,0 +1,5 @@
+id = "qwen-image"
+name = "qwen-image (Image)"
+
+[modalities]
+output = [ "image" ]

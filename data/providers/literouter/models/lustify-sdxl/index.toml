@@ -1,0 +1,5 @@
+id = "lustify-sdxl"
+name = "lustify-sdxl (Image)"
+
+[modalities]
+output = [ "image" ]

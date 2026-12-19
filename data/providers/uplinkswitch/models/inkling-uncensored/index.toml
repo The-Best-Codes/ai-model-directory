@@ -2,5 +2,4 @@ id = "inkling-uncensored"
 name = "inkling-uncensored"
 
 [features]
-structured_output = true
 tool_call = true

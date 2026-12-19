@@ -1,0 +1,9 @@
+id = "seedance-2.6"
+name = "Seedance 2.6"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

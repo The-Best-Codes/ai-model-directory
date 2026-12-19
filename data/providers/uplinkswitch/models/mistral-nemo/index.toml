@@ -1,0 +1,5 @@
+id = "mistral-nemo"
+name = "mistral-nemo"
+
+[features]
+tool_call = true

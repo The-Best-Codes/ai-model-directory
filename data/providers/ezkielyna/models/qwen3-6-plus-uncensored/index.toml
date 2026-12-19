@@ -2,6 +2,6 @@ id = "qwen3.6-plus-uncensored"
 name = "qwen3.6-plus-uncensored"
 
 [pricing]
-cache_read = 0.0975334627553
-input = 0.975334627553
-output = 5.85200776532
+cache_read = 0.0976274171968
+input = 0.976274171968
+output = 5.85764503181

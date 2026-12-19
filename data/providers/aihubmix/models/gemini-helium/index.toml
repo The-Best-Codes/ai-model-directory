@@ -1,0 +1,16 @@
+id = "gemini-helium"
+name = "gemini-helium"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.0825
+input = 1.65
+output = 8.25

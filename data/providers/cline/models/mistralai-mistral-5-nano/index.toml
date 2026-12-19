@@ -1,5 +1,6 @@
 id = "mistralai/mistral-5-nano"
 name = "Mistral: Mistral 5 Nano"
+open_weights = true
 release_date = "1797522689"
 
 [features]

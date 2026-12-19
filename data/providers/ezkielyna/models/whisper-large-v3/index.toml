@@ -2,5 +2,5 @@ id = "whisper-large-v3"
 name = "whisper-large-v3"
 
 [pricing]
-input = 10.3460910768
-output = 10.3460910768
+input = 10.3560575148
+output = 10.3560575148

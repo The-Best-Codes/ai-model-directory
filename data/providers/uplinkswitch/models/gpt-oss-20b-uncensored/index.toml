@@ -2,5 +2,4 @@ id = "gpt-oss-20b-uncensored"
 name = "gpt-oss-20b-uncensored"
 
 [features]
-reasoning = true
 tool_call = true

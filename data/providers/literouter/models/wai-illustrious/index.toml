@@ -1,0 +1,5 @@
+id = "wai-illustrious"
+name = "wai-illustrious (Image)"
+
+[modalities]
+output = [ "image" ]

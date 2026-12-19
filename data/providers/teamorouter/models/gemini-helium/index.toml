@@ -1,0 +1,12 @@
+id = "gemini-helium"
+name = "Gemini-Helium"
+
+[limit]
+context = 1000000
+output = 65536
+
+[pricing]
+cache_read = 0.042525
+cache_write = 1.063125
+input = 0.8505
+output = 4.2525

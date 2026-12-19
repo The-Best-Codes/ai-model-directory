@@ -1,0 +1,6 @@
+id = "google/lyria-4"
+name = "Lyria 4"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,5 @@
+id = "minimax-h3-image"
+name = "minimax-h3-image (Image)"
+
+[modalities]
+output = [ "image" ]

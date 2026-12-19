@@ -1,0 +1,17 @@
+id = "kwaivgi/kling-4.0"
+name = "Kling 4.0"
+release_date = "1797616801"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 0

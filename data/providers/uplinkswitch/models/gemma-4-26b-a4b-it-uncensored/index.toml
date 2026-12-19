@@ -2,6 +2,4 @@ id = "gemma-4-26b-a4b-it-uncensored"
 name = "gemma-4-26b-a4b-it-uncensored"
 
 [features]
-reasoning = true
-structured_output = true
 tool_call = true

@@ -1,0 +1,14 @@
+id = "muse-spark-1.3-contributor"
+last_updated = "1797616007"
+name = "muse-spark-1.3-contributor"
+release_date = "1797610455"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

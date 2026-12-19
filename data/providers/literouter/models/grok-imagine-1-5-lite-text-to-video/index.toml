@@ -1,0 +1,5 @@
+id = "grok-imagine-1.5-lite-text-to-video"
+name = "grok-imagine-1.5-lite-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

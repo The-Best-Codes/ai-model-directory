@@ -1,0 +1,16 @@
+id = "celeris/celeris-1.1-decision"
+name = "Celeris 1.1 Decision (Celeris)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0052
+output = 0

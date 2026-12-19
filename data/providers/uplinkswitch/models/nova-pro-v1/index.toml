@@ -1,2 +1,5 @@
 id = "nova-pro-v1"
 name = "nova-pro-v1"
+
+[features]
+tool_call = true

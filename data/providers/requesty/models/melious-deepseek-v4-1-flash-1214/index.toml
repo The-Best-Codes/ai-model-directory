@@ -1,6 +1,6 @@
 id = "melious/deepseek-v4.1-flash-1214"
 name = "melious/deepseek-v4.1-flash-1214"
-release_date = "1797330931"
+release_date = "1797292800"
 
 [features]
 attachment = true

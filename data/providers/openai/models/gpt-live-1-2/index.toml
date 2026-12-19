@@ -1,0 +1,11 @@
+id = "gpt-live-1.2"
+name = "GPT-Live-1.2"
+release_date = "1797375733"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "audio", "text" ]

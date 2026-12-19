@@ -1,6 +1,6 @@
 id = "google/gemini-4-hydrogen"
 name = "Google: Gemini 4 Hydrogen"
-release_date = "1797275438"
+release_date = "1797607644"
 
 [features]
 attachment = true
@@ -19,6 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.115104311003
-cache_write = 0.127866668611
 input = 2.30160003501
 output = 11.5077570825

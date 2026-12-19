@@ -1,17 +1,17 @@
 id = "google/gemma-4-31b-it:tee"
-name = "Gemma 4 31B (TEE) (Chutes)"
+name = "Gemma 4 31B (TEE) (Cohere)"
 
 [features]
 attachment = true
 tool_call = true
 
 [limit]
-context = 131072
+context = 262144
 
 [modalities]
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.09204
-input = 0.156
-output = 0.481
+cache_read = 0.073632
+input = 0.1248
+output = 0.3848

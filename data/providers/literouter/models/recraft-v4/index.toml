@@ -1,0 +1,5 @@
+id = "recraft-v4"
+name = "recraft-v4 (Image)"
+
+[modalities]
+output = [ "image" ]

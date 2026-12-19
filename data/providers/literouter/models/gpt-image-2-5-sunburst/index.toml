@@ -1,0 +1,5 @@
+id = "gpt-image-2.5-sunburst"
+name = "gpt-image-2.5-sunburst (Image)"
+
+[modalities]
+output = [ "image" ]

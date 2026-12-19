@@ -2,6 +2,4 @@ id = "mistral-large-4"
 name = "mistral-large-4"
 
 [features]
-reasoning = true
-structured_output = true
 tool_call = true

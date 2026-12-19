@@ -2,6 +2,6 @@ id = "gpt-5.6"
 name = "gpt-5.6"
 
 [pricing]
-cache_read = 0.0148983711506
-input = 0.148983711506
-output = 0.893902269036
+cache_read = 0.0149127228213
+input = 0.149127228213
+output = 0.894763369279

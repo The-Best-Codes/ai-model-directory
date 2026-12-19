@@ -1,0 +1,21 @@
+id = "general-reasoning/relic-y2k-20b-chat"
+name = "Relic Y2K 20B Chat"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1055
+output = 0.3165

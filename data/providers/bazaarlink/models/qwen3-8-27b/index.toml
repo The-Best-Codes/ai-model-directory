@@ -7,7 +7,7 @@ reasoning = true
 
 [limit]
 context = 1024000
-output = 900000
+output = 65536
 
 [modalities]
 input = [ "image", "text", "video" ]

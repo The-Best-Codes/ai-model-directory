@@ -1,0 +1,5 @@
+id = "nemotron-3.5-decision-8b:free"
+name = "Nemotron 3.5 Decision 8B"
+
+[features]
+attachment = false

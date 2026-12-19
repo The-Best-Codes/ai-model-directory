@@ -1,7 +1,7 @@
 id = "meta/sam-3-3d-body"
 name = "Sam 3 3d Body"
 open_weights = true
-release_date = "1792454400"
+release_date = "1797465600"
 
 [features]
 attachment = true

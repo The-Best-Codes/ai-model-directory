@@ -1,0 +1,5 @@
+id = "gemini-4-neon-xhigh:metered"
+name = "Gemini 4 Neon Xhigh (Metered)"
+
+[modalities]
+output = [ "text" ]

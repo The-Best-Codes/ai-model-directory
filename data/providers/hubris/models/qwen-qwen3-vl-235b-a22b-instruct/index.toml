@@ -1,6 +1,6 @@
 id = "qwen/qwen3-vl-235b-a22b-instruct"
 name = "Qwen: Qwen3 VL 235B A22B Instruct"
-release_date = "1797440451"
+release_date = "1797573766"
 
 [features]
 attachment = true
@@ -11,7 +11,7 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 32768
+output = 235929
 
 [modalities]
 input = [ "image", "text" ]

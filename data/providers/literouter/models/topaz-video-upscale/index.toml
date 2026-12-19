@@ -1,0 +1,5 @@
+id = "topaz-video-upscale"
+name = "topaz-video-upscale (Video)"
+
+[modalities]
+output = [ "video" ]

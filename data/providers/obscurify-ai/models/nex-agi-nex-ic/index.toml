@@ -1,0 +1,17 @@
+id = "nex-agi/nex-ic"
+name = "Nex-IC (Nex AGI)"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.0156
+input = 0.78
+output = 3.12

@@ -1,2 +1,5 @@
 id = "codestral-2508"
 name = "codestral-2508"
+
+[features]
+tool_call = true

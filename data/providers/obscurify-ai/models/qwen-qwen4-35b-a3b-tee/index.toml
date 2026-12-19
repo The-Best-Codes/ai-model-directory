@@ -1,5 +1,5 @@
 id = "qwen/qwen4-35b-a3b:tee"
-name = "Qwen4 35B A3B (TEE) (Chutes)"
+name = "Qwen4 35B A3B (TEE) (Cohere)"
 
 [features]
 attachment = true
@@ -12,6 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.00234
-input = 0.0468
-output = 0.286
+cache_read = 0.001885
+input = 0.0377
+output = 0.2275

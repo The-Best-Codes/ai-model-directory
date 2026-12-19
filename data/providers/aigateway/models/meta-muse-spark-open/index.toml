@@ -1,0 +1,18 @@
+id = "meta/muse-spark-open"
+name = "Muse Spark Open"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 1040000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.25
+output = 4.25

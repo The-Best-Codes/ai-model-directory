@@ -1,0 +1,5 @@
+id = "parakeet-asr"
+name = "parakeet-asr (Transcription)"
+
+[modalities]
+output = [ "audio" ]

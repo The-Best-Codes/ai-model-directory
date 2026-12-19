@@ -1,0 +1,5 @@
+id = "video-gen"
+name = "video-gen (Video)"
+
+[modalities]
+output = [ "video" ]

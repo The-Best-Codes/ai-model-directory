@@ -2,6 +2,4 @@ id = "muse-ember-1.1"
 name = "muse-ember-1.1"
 
 [features]
-reasoning = true
-structured_output = true
 tool_call = true

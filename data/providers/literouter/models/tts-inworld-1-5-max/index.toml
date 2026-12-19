@@ -1,0 +1,5 @@
+id = "tts-inworld-1.5-max"
+name = "tts-inworld-1.5-max (Text to speech)"
+
+[modalities]
+output = [ "audio" ]

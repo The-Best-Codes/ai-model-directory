@@ -1,0 +1,5 @@
+id = "sage2"
+name = "Sage 2"
+
+[features]
+attachment = false

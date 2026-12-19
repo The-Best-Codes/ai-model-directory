@@ -1,0 +1,5 @@
+id = "hunyuan-image-v3"
+name = "hunyuan-image-v3 (Image)"
+
+[modalities]
+output = [ "image" ]

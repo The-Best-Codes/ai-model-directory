@@ -1,0 +1,5 @@
+id = "sd35"
+name = "sd35 (Image)"
+
+[modalities]
+output = [ "image" ]

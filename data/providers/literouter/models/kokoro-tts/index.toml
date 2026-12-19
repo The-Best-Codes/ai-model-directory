@@ -1,0 +1,5 @@
+id = "kokoro-tts"
+name = "kokoro-tts (Text to speech)"
+
+[modalities]
+output = [ "audio" ]

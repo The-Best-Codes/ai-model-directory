@@ -1,0 +1,5 @@
+id = "chroma"
+name = "chroma (Image)"
+
+[modalities]
+output = [ "image" ]

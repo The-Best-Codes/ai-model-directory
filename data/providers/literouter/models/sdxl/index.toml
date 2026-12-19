@@ -1,0 +1,5 @@
+id = "sdxl"
+name = "sdxl (Image)"
+
+[modalities]
+output = [ "image" ]

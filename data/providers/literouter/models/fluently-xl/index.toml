@@ -1,5 +1,0 @@
-id = "fluently-xl"
-name = "Fluently Xl"
-
-[modalities]
-output = [ "image" ]

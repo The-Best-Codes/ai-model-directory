@@ -1,5 +1,0 @@
-id = "boltning"
-name = "Boltning"
-
-[modalities]
-output = [ "image" ]

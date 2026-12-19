@@ -1,0 +1,5 @@
+id = "muse-image"
+name = "muse-image (Image)"
+
+[modalities]
+output = [ "image" ]

@@ -1,0 +1,5 @@
+id = "whisper-large-v3"
+name = "whisper-large-v3 (Transcription)"
+
+[modalities]
+output = [ "audio" ]

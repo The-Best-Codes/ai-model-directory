@@ -2,6 +2,4 @@ id = "doubao-seed-2.1-turbo"
 name = "doubao-seed-2.1-turbo"
 
 [features]
-reasoning = true
-structured_output = true
 tool_call = true

@@ -1,6 +1,6 @@
 id = "doubleword/deepseek-v4.1-flash-1214"
 name = "doubleword/deepseek-v4.1-flash-1214"
-release_date = "1797331006"
+release_date = "1797292800"
 
 [features]
 attachment = true

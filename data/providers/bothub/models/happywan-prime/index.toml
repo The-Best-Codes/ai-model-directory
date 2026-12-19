@@ -1,0 +1,9 @@
+id = "happywan-prime"
+name = "HappyWan Prime"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

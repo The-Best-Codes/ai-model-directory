@@ -1,0 +1,5 @@
+id = "krea-2-turbo"
+name = "krea-2-turbo (Image)"
+
+[modalities]
+output = [ "image" ]

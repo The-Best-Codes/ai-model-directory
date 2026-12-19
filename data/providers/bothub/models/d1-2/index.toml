@@ -1,0 +1,5 @@
+id = "d1.2"
+name = "Liquid AI D1.2"
+
+[features]
+attachment = false

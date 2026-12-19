@@ -2,6 +2,4 @@ id = "ernie-5.5-flash-preview"
 name = "ernie-5.5-flash-preview"
 
 [features]
-reasoning = true
-structured_output = true
 tool_call = true

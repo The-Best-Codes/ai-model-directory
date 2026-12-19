@@ -1,0 +1,9 @@
+id = "kling-v4.5-preview"
+name = "Kling 4.5 Preview"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,0 +1,14 @@
+id = "glm-5.4"
+last_updated = "1797615106"
+name = "glm-5.4"
+release_date = "1797610368"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "image", "text", "video" ]

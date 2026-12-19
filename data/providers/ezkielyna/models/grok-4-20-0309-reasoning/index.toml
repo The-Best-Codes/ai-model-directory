@@ -2,6 +2,6 @@ id = "grok-4.20-0309-reasoning"
 name = "grok-4.20-0309-reasoning"
 
 [pricing]
-cache_read = 0.0721557911565
-input = 0.450973694728
-output = 0.901947389457
+cache_read = 0.0722252991682
+input = 0.451408119801
+output = 0.902816239602

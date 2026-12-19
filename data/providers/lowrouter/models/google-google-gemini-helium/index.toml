@@ -1,0 +1,15 @@
+id = "google/google/gemini-helium"
+name = "google/google/gemini-helium"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.076813842702
+input = 1.53627041695
+output = 7.68135101188

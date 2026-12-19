@@ -1,0 +1,5 @@
+id = "seedream-v5-lite"
+name = "seedream-v5-lite (Image)"
+
+[modalities]
+output = [ "image" ]

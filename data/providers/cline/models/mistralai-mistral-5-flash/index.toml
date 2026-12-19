@@ -1,5 +1,6 @@
 id = "mistralai/mistral-5-flash"
 name = "Mistral: Mistral 5 Flash"
+open_weights = true
 release_date = "1797522689"
 
 [features]

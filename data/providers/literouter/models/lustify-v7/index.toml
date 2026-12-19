@@ -1,0 +1,5 @@
+id = "lustify-v7"
+name = "lustify-v7 (Image)"
+
+[modalities]
+output = [ "image" ]

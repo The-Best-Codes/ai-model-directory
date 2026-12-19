@@ -1,0 +1,5 @@
+id = "ltx-2-v2-3-full-text-to-video"
+name = "ltx-2-v2-3-full-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

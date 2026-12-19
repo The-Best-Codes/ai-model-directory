@@ -2,5 +2,5 @@ id = "qwen-flash"
 name = "qwen-flash"
 
 [pricing]
-input = 0.0543467845
-output = 0.434774276
+input = 0.0544292745
+output = 0.435434196

@@ -1,6 +1,6 @@
 id = "tensorx/deepseek-v4.1-flash-1214"
 name = "tensorx/deepseek-v4.1-flash-1214"
-release_date = "1797265285"
+release_date = "1797206400"
 
 [features]
 attachment = true

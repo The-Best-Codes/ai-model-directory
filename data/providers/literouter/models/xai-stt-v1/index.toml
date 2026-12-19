@@ -1,0 +1,5 @@
+id = "xai-stt-v1"
+name = "xai-stt-v1 (Transcription)"
+
+[modalities]
+output = [ "audio" ]

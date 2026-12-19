@@ -12,3 +12,7 @@ output = 128000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 3.07254083389
+output = 15.3627020238

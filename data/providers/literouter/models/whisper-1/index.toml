@@ -1,0 +1,5 @@
+id = "whisper-1"
+name = "whisper-1 (Transcription)"
+
+[modalities]
+output = [ "audio" ]

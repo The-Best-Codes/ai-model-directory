@@ -1,0 +1,5 @@
+id = "solar-decide-flash"
+name = "Solar Decide Flash"
+
+[features]
+attachment = false

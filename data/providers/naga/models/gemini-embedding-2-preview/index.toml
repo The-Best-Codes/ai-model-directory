@@ -16,4 +16,3 @@ input = [ "audio", "file", "image", "text" ]
 
 [pricing]
 input = 0.1
-input_audio = 3.25

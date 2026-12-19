@@ -1,0 +1,14 @@
+id = "grok-4.7-fast"
+last_updated = "1797615132"
+name = "grok-4.7-fast"
+release_date = "1797610393"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]

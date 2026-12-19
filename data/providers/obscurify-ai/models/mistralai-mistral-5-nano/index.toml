@@ -1,5 +1,5 @@
 id = "mistralai/mistral-5-nano"
-name = "Mistral 5 Nano (Mistral)"
+name = "Mistral 5 Nano"
 
 [features]
 attachment = true

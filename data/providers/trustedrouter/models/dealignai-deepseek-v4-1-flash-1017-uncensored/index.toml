@@ -1,23 +1,22 @@
 id = "dealignai/deepseek-v4.1-flash-1017-uncensored"
-name = "dealignai/DeepSeek-V4.1-Flash-1017-Abliterated/Uncensored"
+name = "DeepSeek V4.1 Flash Abliterated/Uncensored"
 open_weights = false
 
 [features]
-attachment = true
-reasoning = true
-structured_output = true
+attachment = false
+reasoning = false
+structured_output = false
 temperature = false
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1048576
-output = 393216
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.051695
-input = 0.36925
-output = 1.477
+cache_read = 0.13715
+input = 0.68575
+output = 1.52975

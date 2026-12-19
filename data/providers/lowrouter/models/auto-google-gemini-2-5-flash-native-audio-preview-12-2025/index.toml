@@ -12,7 +12,7 @@ context = 1048576
 input = [ "audio", "text", "video" ]
 
 [pricing]
-cache_read = 0.505288133378
-cache_write = 0.505288133378
-input = 0.505288133378
-output = 2.02115146571
+cache_read = 0.512090138982
+cache_write = 0.512090138982
+input = 0.512090138982
+output = 2.04836055593

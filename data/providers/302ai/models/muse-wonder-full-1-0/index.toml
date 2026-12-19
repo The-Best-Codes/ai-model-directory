@@ -1,0 +1,14 @@
+id = "muse-wonder-full-1.0"
+last_updated = "1797615176"
+name = "muse-wonder-full-1.0"
+release_date = "1797610457"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "image", "text", "video" ]

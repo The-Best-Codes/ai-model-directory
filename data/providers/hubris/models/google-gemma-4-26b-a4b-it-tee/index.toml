@@ -1,6 +1,6 @@
 id = "google/gemma-4-26b-a4b-it:tee"
 name = "Google: Gemma 4 26B A4B  (TEE)"
-release_date = "1797566116"
+release_date = "1797630324"
 
 [features]
 attachment = true
@@ -11,13 +11,13 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 65536
+output = 235929
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0165302917596
-input = 0.061380862784
-output = 0.224131308859
+cache_read = 0.0132485426603
+input = 0.0491046902272
+output = 0.17952383036

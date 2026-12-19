@@ -1,6 +1,6 @@
 id = "fireworks_ai/accounts/fireworks/models/minimax-m4"
 name = "fireworks_ai/accounts/fireworks/models/minimax-m4"
-release_date = "1797471139"
+release_date = "1796311489"
 
 [features]
 attachment = true
@@ -14,7 +14,7 @@ input = 1048576
 output = 524288
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

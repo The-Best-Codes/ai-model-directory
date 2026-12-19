@@ -1,0 +1,5 @@
+id = "kling-2.5-turbo-pro-text-to-video"
+name = "kling-2.5-turbo-pro-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

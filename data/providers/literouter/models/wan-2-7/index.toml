@@ -1,0 +1,5 @@
+id = "wan-2.7"
+name = "wan-2.7 (Image)"
+
+[modalities]
+output = [ "image" ]

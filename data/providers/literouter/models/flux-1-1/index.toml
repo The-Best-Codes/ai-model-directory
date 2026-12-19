@@ -1,0 +1,5 @@
+id = "flux-1.1"
+name = "flux-1.1 (Image)"
+
+[modalities]
+output = [ "image" ]

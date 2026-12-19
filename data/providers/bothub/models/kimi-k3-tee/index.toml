@@ -1,0 +1,16 @@
+id = "kimi-k3:tee"
+name = "Kimi K3"
+
+[features]
+attachment = true
+reasoning = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65535
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]

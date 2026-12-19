@@ -2,6 +2,4 @@ id = "kimi-k3.1-pro-highspeed-uncensored"
 name = "kimi-k3.1-pro-highspeed-uncensored"
 
 [features]
-reasoning = true
-structured_output = true
 tool_call = true

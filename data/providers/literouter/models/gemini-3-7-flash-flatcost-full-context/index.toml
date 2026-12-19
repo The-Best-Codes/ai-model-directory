@@ -1,6 +1,7 @@
 id = "gemini-3.7-flash-flatcost:full-context"
+knowledge_cutoff = "1785542400"
 name = "Gemini 3.7 Flash Flat Cost (Full Context)"
-release_date = "1786665600"
+release_date = "1786579200"
 
 [features]
 attachment = true

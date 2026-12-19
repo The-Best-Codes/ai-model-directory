@@ -1,0 +1,5 @@
+id = "fal-wizper"
+name = "fal-wizper (Transcription)"
+
+[modalities]
+output = [ "audio" ]

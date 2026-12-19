@@ -1,6 +1,6 @@
 id = "google/gemma-4-31b-it:tee"
 name = "Google: Gemma 4 31B (TEE)"
-release_date = "1797566116"
+release_date = "1797634128"
 
 [features]
 attachment = true
@@ -10,14 +10,14 @@ temperature = true
 tool_call = true
 
 [limit]
-context = 131072
-output = 65536
+context = 262144
+output = 235929
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.108662359067
-input = 0.184142588352
-output = 0.567742594186
+cache_read = 0.0869055780011
+input = 0.147314070682
+output = 0.454218384602

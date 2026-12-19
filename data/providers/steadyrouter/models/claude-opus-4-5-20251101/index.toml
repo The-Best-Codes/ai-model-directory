@@ -2,7 +2,7 @@ id = "claude-opus-4-5-20251101"
 name = "claude-opus-4-5-20251101"
 
 [pricing]
-cache_read = 0.231880003211
-cache_write = 2.89849517587
-input = 2.31880003257
-output = 11.5940001629
+cache_read = 0.232231961135
+cache_write = 2.90289464254
+input = 2.32231961181
+output = 11.6115980591

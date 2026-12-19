@@ -2,5 +2,5 @@ id = "bytedance/seedance-2.0"
 name = "Seedance 2.0"
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

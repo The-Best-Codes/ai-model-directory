@@ -1,0 +1,16 @@
+id = "typesafe/jev-1.16.0"
+name = "Jev 1.16"
+release_date = "1797379200"
+
+[features]
+attachment = true
+
+[limit]
+context = 64000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.021
+output = 0

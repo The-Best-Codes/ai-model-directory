@@ -1,0 +1,5 @@
+id = "glimpse"
+name = "glimpse"
+
+[features]
+tool_call = true

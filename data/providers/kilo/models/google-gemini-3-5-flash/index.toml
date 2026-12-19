@@ -19,7 +19,7 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.15
-cache_write = 0.0416666666667
+cache_write = 0.0833333333333
 input = 1.5
 output = 9
-reasoning = 4.5
+reasoning = 9

@@ -1,0 +1,5 @@
+id = "ideogram-v4"
+name = "ideogram-v4 (Image)"
+
+[modalities]
+output = [ "image" ]

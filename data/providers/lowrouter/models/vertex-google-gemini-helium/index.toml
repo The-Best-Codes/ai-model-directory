@@ -1,0 +1,13 @@
+id = "vertex/google/gemini-helium"
+name = "vertex/google/gemini-helium"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.53627041695
+output = 7.68135101188

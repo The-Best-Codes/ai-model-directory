@@ -3,7 +3,7 @@ name = "Grok 4.6 (US)"
 release_date = "1789567099"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,7 +15,7 @@ input = 500000
 output = 500000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

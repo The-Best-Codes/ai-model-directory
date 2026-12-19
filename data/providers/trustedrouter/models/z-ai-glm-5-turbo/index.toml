@@ -1,5 +1,5 @@
 id = "z-ai/glm-5-turbo"
-name = "Z.ai: GLM 5 Turbo"
+name = "GLM 5 Turbo"
 open_weights = true
 
 [features]
@@ -10,13 +10,14 @@ temperature = false
 tool_call = true
 
 [limit]
-context = 202752
-output = 131072
+context = 200000
+output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.2532
 input = 1.266
 output = 4.22

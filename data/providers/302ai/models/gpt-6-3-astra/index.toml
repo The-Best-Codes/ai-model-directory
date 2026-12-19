@@ -1,0 +1,14 @@
+id = "gpt-6.3-astra"
+last_updated = "1797615137"
+name = "gpt-6.3-astra"
+release_date = "1797610378"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "image", "text", "video" ]

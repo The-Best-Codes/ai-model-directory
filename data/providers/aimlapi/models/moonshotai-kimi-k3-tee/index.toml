@@ -1,0 +1,11 @@
+id = "moonshotai/kimi-k3-tee"
+name = "Kimi K3 (TEE)"
+release_date = "1784160000"
+
+[limit]
+context = 1048576
+output = 65535
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

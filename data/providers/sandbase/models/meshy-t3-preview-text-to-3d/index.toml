@@ -1,0 +1,6 @@
+id = "meshy/t3-preview/text-to-3d"
+name = "Meshy T3 Preview Text to 3D"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

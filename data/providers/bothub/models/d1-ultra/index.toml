@@ -1,0 +1,5 @@
+id = "d1-ultra"
+name = "D1 Ultra"
+
+[features]
+attachment = false

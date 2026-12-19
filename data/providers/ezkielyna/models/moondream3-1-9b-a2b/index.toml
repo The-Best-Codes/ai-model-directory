@@ -2,6 +2,6 @@ id = "moondream3.1-9b-a2b"
 name = "moondream3.1-9b-a2b"
 
 [pricing]
-cache_read = 0.0702240931838
-input = 0.468160621225
-output = 3.90132290486
+cache_read = 0.0702917403817
+input = 0.468611602545
+output = 3.90508106749

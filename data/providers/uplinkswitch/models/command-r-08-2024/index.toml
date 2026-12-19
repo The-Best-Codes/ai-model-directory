@@ -1,0 +1,5 @@
+id = "command-r-08-2024"
+name = "command-r-08-2024"
+
+[features]
+tool_call = true

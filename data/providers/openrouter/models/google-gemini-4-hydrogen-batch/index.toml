@@ -20,7 +20,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.0375
-cache_write = 0.0833333333333
 input = 0.75
 input_audio = 0.75
 output = 3.75

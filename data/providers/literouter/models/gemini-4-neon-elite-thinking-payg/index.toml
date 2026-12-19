@@ -5,6 +5,6 @@ name = "Gemini 4 Neon Elite Thinking (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.9
-input = 3.6
-output = 17.9999
+cache_read = 0.0931
+input = 0.3723
+output = 1.8611

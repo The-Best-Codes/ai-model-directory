@@ -1,0 +1,5 @@
+id = "kling-v4-text-to-image"
+name = "kling-v4-text-to-image (Image)"
+
+[modalities]
+output = [ "image" ]

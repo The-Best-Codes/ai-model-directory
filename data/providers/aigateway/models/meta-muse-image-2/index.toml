@@ -1,0 +1,11 @@
+id = "meta/muse-image-2"
+name = "Muse Image 2"
+open_weights = true
+release_date = "1797379200"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

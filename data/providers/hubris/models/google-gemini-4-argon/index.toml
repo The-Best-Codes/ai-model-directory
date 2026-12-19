@@ -1,6 +1,6 @@
 id = "google/gemini-4-argon"
 name = "Google: Gemini 4 Argon"
-release_date = "1797275438"
+release_date = "1797607644"
 
 [features]
 attachment = true
@@ -19,6 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.30690431392
-cache_write = 0.575400008751
 input = 6.13747854708
 output = 30.6871496429

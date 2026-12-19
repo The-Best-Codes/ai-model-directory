@@ -1,0 +1,5 @@
+id = "z-image-turbo"
+name = "z-image-turbo (Image)"
+
+[modalities]
+output = [ "image" ]

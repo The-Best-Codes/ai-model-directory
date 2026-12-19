@@ -1,0 +1,9 @@
+id = "pixverse-v7"
+name = "PixVerse V7"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,0 +1,23 @@
+id = "moonshotai/kimi-k3:tee"
+name = "MoonshotAI: Kimi K3 (TEE)"
+release_date = "1784215858"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65535
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.140045
+input = 1.85
+output = 9.5
