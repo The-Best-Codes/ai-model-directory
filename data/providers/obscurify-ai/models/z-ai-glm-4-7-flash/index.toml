@@ -1,5 +1,5 @@
 id = "z-ai/glm-4.7-flash"
-name = "GLM 4.7 Flash"
+name = "GLM 4.7 Flash (Cloudflare)"
 
 [features]
 attachment = false

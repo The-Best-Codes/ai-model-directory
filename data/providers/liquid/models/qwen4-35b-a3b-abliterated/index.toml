@@ -1,6 +1,6 @@
 id = "qwen4-35b-a3b-abliterated"
 name = "qwen4-35b-a3b-abliterated"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00751713
-input = 0.0501142
-output = 0.16036544
+cache_read = 0.007486463
+input = 0.04990975
+output = 0.1597112

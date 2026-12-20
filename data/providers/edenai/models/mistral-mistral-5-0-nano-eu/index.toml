@@ -1,5 +1,6 @@
 id = "mistral/mistral-5-0-nano@eu"
 name = "mistral/mistral-5-0-nano@eu"
+open_weights = true
 release_date = "1797522689"
 
 [features]

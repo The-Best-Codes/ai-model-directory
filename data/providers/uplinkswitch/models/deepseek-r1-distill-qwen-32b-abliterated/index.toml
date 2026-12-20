@@ -1,2 +1,5 @@
 id = "deepseek-r1-distill-qwen-32b-abliterated"
 name = "deepseek-r1-distill-qwen-32b-abliterated"
+
+[features]
+tool_call = true

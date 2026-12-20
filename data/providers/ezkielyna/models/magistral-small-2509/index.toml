@@ -2,6 +2,6 @@ id = "magistral-small-2509"
 name = "magistral-small-2509"
 
 [pricing]
-cache_read = 0.117152900636
-input = 0.781019337575
-output = 2.34305801272
+cache_read = 0.117173394882
+input = 0.781155965877
+output = 2.34346789763

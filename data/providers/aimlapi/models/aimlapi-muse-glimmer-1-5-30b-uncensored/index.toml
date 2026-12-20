@@ -1,0 +1,11 @@
+id = "aimlapi/muse-glimmer-1.5-30b-uncensored"
+name = "Muse Glimmer 1.5 30B Uncensored"
+release_date = "1797638400"
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

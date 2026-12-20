@@ -1,0 +1,22 @@
+id = "prime-intellect/intellect-4:free"
+name = "Prime Intellect: INTELLECT-4 (free)"
+release_date = "1797656792"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

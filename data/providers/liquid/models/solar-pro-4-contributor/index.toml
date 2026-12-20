@@ -1,6 +1,6 @@
 id = "solar-pro-4-contributor"
 name = "solar-pro-4-contributor"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.017968374
-input = 0.08984187
-output = 0.35936748
+cache_read = 0.018036756
+input = 0.09018378
+output = 0.36073512

@@ -1,6 +1,6 @@
 id = "doubao-seed-character"
 name = "doubao-seed-character"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03000663
-input = 0.15003315
-output = 0.37008177
+cache_read = 0.02995869
+input = 0.14979345
+output = 0.36949051

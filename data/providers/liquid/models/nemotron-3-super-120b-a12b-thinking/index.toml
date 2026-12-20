@@ -1,6 +1,6 @@
 id = "nemotron-3-super-120b-a12b:thinking"
 name = "nemotron-3-super-120b-a12b:thinking"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024947775
-input = 0.04989555
-output = 0.24947775
+cache_read = 0.02498785
+input = 0.0499757
+output = 0.2498785

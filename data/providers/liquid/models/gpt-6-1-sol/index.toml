@@ -1,6 +1,6 @@
 id = "gpt-6.1-sol"
 name = "gpt-6.1-sol"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = true
@@ -8,9 +8,9 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 922000
-input = 922000
-output = 128000
+context = 272000
+input = 272000
+output = 32768
 
 [modalities]
 input = [ "image", "text" ]

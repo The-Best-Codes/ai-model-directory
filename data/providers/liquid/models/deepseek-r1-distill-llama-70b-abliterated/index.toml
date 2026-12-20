@@ -1,6 +1,6 @@
 id = "deepseek-r1-distill-llama-70b-abliterated"
 name = "deepseek-r1-distill-llama-70b-abliterated"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.35026915
-input = 0.7005383
-output = 0.7005383
+cache_read = 0.3498215
+input = 0.699643
+output = 0.699643

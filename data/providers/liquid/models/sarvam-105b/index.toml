@@ -1,6 +1,6 @@
 id = "sarvam-105b"
 name = "sarvam-105b"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.033573053
-input = 0.053956692
-output = 0.212229655
+cache_read = 0.033617539
+input = 0.054028188
+output = 0.212510873

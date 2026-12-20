@@ -1,6 +1,6 @@
 id = "qwen3-30b-a3b"
 name = "qwen3-30b-a3b"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -8,8 +8,8 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 41000
-input = 41000
+context = 40960
+input = 40960
 output = 32768
 
 [modalities]
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11982084
-input = 0.11982084
-output = 0.4992535
+cache_read = 0.1200006
+input = 0.1200006
+output = 0.5000025

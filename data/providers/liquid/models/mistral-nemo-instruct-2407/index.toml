@@ -1,6 +1,6 @@
 id = "mistral-nemo-instruct-2407"
 name = "mistral-nemo-instruct-2407"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.050062087
-input = 0.100124174
-output = 0.120488413
+cache_read = 0.050161735
+input = 0.10032347
+output = 0.120728244

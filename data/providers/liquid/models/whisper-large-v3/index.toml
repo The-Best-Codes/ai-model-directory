@@ -1,6 +1,6 @@
 id = "whisper-large-v3"
 name = "whisper-large-v3"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [limit]
 context = 1

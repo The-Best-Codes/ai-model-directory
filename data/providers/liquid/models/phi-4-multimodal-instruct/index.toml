@@ -1,6 +1,6 @@
 id = "phi-4-multimodal-instruct"
 name = "phi-4-multimodal-instruct"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03492461
-input = 0.06984922
-output = 0.10976306
+cache_read = 0.03493413
+input = 0.06986826
+output = 0.10979298

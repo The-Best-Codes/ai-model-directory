@@ -1,6 +1,6 @@
 id = "orcacyber-minimax-m3.1-flash"
 name = "orcacyber-minimax-m3.1-flash"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1501101
-input = 0.8005872
-output = 1.6011744
+cache_read = 0.1497666
+input = 0.7987552
+output = 1.5975104

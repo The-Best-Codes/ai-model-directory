@@ -1,6 +1,6 @@
 id = "manta-flash-1.0"
 name = "manta-flash-1.0"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00998185
-input = 0.0199637
-output = 0.1597096
+cache_read = 0.01002242
+input = 0.02004484
+output = 0.16035872

@@ -1,6 +1,6 @@
 id = "hermes-4-405b"
 name = "hermes-4-405b"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.99885
-input = 0.99885
-output = 2.99655
+cache_read = 0.999303
+input = 0.999303
+output = 2.997909

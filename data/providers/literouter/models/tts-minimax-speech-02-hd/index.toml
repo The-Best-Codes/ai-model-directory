@@ -1,0 +1,5 @@
+id = "tts-minimax-speech-02-hd"
+name = "tts-minimax-speech-02-hd (Text to speech)"
+
+[modalities]
+output = [ "audio" ]

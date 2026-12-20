@@ -1,6 +1,6 @@
 id = "deepseek-v4.1-flash-1017-abliterated"
 name = "deepseek-v4.1-flash-1017-abliterated"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.032924628
-input = 0.21949752
-output = 0.834090576
+cache_read = 0.033068112
+input = 0.22045408
+output = 0.837725504

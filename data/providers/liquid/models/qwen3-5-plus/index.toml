@@ -1,6 +1,6 @@
 id = "qwen3.5-plus"
 name = "qwen3.5-plus"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false

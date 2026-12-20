@@ -1,6 +1,6 @@
 id = "relace-search"
 name = "relace-search"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.001091
-input = 1.001091
-output = 3.003273
+cache_read = 1.000159
+input = 1.000159
+output = 3.000477

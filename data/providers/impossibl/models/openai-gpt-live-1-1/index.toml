@@ -1,0 +1,14 @@
+id = "openai/gpt-live-1.1"
+name = "GPT-Live-1.1"
+release_date = "1792022400"
+
+[features]
+attachment = true
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

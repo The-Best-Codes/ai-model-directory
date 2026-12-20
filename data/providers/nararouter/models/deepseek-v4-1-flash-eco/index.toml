@@ -1,5 +1,5 @@
 id = "deepseek-v4.1-flash-eco"
-name = "DeepSeek v4.1 Flash Eco"
+name = "DeepSeek v4.1 Flash 1214 Eco"
 
 [features]
 attachment = true
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00179016898047
-input = 0.0423673325378
-output = 0.147824559751
+cache_read = 0.00179012664237
+input = 0.042366330536
+output = 0.14782106365

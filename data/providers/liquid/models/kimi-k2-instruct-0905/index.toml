@@ -1,6 +1,6 @@
 id = "kimi-k2-instruct-0905"
 name = "kimi-k2-instruct-0905"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.6013596
-input = 0.6013596
-output = 2.505665
+cache_read = 0.6012168
+input = 0.6012168
+output = 2.50507

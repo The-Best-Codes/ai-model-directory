@@ -1,0 +1,22 @@
+id = "deepseek-tng-r1t2-chimera:latest"
+name = "deepseek-tng-r1t2-chimera:latest"
+release_date = "1797585039"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 65536
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.213347586
+input = 1.06673793
+output = 3.20021379

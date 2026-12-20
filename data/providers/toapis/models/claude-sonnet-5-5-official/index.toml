@@ -2,7 +2,7 @@ id = "claude-sonnet-5-5-official"
 name = "Claude Sonnet 5.5 Official"
 
 [pricing]
-cache_read = 0.10438491
-cache_write = 2.60962275
-input = 2.0876982
-output = 10.438491
+cache_read = 0.104388725
+cache_write = 2.609718125
+input = 2.0877745
+output = 10.4388725

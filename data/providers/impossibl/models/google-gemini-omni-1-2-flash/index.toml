@@ -1,0 +1,17 @@
+id = "google/gemini-omni-1.2-flash"
+name = "Gemini Omni 1.2 Flash"
+release_date = "1793836800"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 1.5
+output = 12

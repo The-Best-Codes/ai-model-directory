@@ -1,7 +1,0 @@
-id = "stability-inpaint"
-name = "stability-inpaint"
-release_date = "1797256418"
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "image" ]

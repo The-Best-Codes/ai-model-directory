@@ -1,6 +1,6 @@
 id = "wan2.7-image"
 name = "wan2.7-image"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [limit]
 context = 3072

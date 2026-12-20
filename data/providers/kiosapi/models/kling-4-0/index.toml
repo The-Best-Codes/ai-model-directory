@@ -1,0 +1,8 @@
+id = "kling-4.0"
+name = "kling-4.0"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

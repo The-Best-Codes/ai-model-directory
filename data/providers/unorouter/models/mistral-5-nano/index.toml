@@ -1,0 +1,25 @@
+id = "mistral-5-nano"
+name = "Mistral: Mistral 5 Nano"
+open_weights = true
+release_date = "1797522689"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 256000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.019992
+input = 0.168
+output = 0.504

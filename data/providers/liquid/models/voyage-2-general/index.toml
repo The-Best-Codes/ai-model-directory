@@ -1,0 +1,14 @@
+id = "voyage-2-general"
+name = "voyage-2-general"
+release_date = "1797740631"
+
+[limit]
+context = 4000
+input = 4000
+output = 1
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0997624

@@ -1,6 +1,6 @@
 id = "glm-5v-turbo"
 name = "glm-5v-turbo"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2403636
-input = 1.201818
-output = 4.00606
+cache_read = 0.23950464
+input = 1.1975232
+output = 3.991744

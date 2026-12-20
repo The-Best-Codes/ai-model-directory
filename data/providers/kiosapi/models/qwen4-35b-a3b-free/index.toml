@@ -1,0 +1,12 @@
+id = "qwen4-35b-a3b-free"
+name = "qwen4-35b-a3b-free"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

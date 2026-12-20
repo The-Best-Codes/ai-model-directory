@@ -1,0 +1,22 @@
+id = "gemini-4-helium"
+name = "gemini-4-helium"
+release_date = "1797552000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0500025
+input = 1.00005
+output = 5.00025

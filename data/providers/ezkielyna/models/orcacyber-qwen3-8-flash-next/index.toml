@@ -2,6 +2,6 @@ id = "orcacyber-qwen3.8-flash-next"
 name = "orcacyber-qwen3.8-flash-next"
 
 [pricing]
-cache_read = 0.234305801272
-input = 1.24963094012
-output = 2.49926188024
+cache_read = 0.234346789763
+input = 1.2498495454
+output = 2.49969909081

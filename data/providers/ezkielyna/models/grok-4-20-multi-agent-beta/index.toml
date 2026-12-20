@@ -2,6 +2,6 @@ id = "grok-4.20-multi-agent-beta"
 name = "grok-4.20-multi-agent-beta"
 
 [pricing]
-cache_read = 0.468611602545
-input = 2.94032924648
-output = 5.85764503181
+cache_read = 0.468693579526
+input = 2.94084361555
+output = 5.85866974408

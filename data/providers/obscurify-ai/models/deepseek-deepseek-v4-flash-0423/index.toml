@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-flash-0423"
-name = "DeepSeek V4 Flash 0423 (Wafer)"
+name = "DeepSeek V4 Flash 0423 (DeepInfra)"
 
 [features]
 attachment = false

@@ -1,7 +1,0 @@
-id = "stability-style-guide"
-name = "stability-style-guide"
-release_date = "1721865600"
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "image" ]

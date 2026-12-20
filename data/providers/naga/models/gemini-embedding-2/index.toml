@@ -15,4 +15,4 @@ context = 8192
 input = [ "audio", "file", "image", "text" ]
 
 [pricing]
-input = 0.1
+input = 0.231

@@ -5,4 +5,4 @@ name = "Qwen/Qwen3-Embedding-8B"
 context = 8192
 
 [pricing]
-input = 0.0807849105
+input = 0.0805535409

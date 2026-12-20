@@ -1,0 +1,22 @@
+id = "openrouter/meta/muse-glimmer-1.5"
+name = "Meta: Muse Glimmer 1.5"
+release_date = "1797739815"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06119
+input = 0.458925
+output = 1.8357

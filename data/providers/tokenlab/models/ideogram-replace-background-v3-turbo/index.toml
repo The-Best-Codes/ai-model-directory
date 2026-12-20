@@ -1,6 +1,6 @@
 id = "ideogram-replace-background-v3-turbo"
 name = "ideogram-replace-background-v3-turbo"
-release_date = "1797256418"
+release_date = "1797715998"
 
 [modalities]
 input = [ "image", "text" ]

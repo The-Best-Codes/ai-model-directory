@@ -1,0 +1,12 @@
+id = "grok-composer-2.5-fast-free"
+name = "grok-composer-2.5-fast-free"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

@@ -1,0 +1,8 @@
+id = "[AIS]gemini-helium"
+name = "[AIS]gemini-helium"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

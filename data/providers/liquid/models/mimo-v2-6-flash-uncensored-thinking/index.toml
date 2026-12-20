@@ -1,6 +1,6 @@
 id = "mimo-v2.6-flash-uncensored:thinking"
 name = "mimo-v2.6-flash-uncensored:thinking"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.199333418
-input = 0.4995825
-output = 1.4987475
+cache_read = 0.199464888
+input = 0.499912
+output = 1.499736

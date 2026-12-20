@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-antislop"
 name = "qwen3.8-27b-antislop"
-release_date = "1797569018"
+release_date = "1797740631"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04988545
-input = 0.0997709
-output = 0.5986254
+cache_read = 0.0499971
+input = 0.0999942
+output = 0.5999652

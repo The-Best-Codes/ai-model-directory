@@ -5,7 +5,7 @@ name = "Claude Opus 4.7"
 context = 1000000
 
 [pricing]
-cache_read = 0.156
-cache_write = 1.95
-input = 1.56
-output = 7.8
+cache_read = 0.1575
+cache_write = 1.96875
+input = 1.575
+output = 7.875

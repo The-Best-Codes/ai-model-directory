@@ -1,6 +1,6 @@
 id = "deepseek-v4-pro:latest"
 name = "deepseek-v4-pro:latest"
-release_date = "1788161882"
+release_date = "1777621082"
 
 [features]
 attachment = false
@@ -9,14 +9,14 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 1048576
-output = 64000
+context = 1000000
+output = 384000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.481709201
-input = 1.925763955
-output = 3.85152791
+cache_read = 0.14400962055
+input = 1.62784208118
+output = 3.25568416236

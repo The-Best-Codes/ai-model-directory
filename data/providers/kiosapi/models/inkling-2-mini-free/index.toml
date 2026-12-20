@@ -1,0 +1,12 @@
+id = "inkling-2-mini-free"
+name = "inkling-2-mini-free"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

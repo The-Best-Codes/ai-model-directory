@@ -1,0 +1,8 @@
+id = "happywan"
+name = "happywan"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

@@ -1,0 +1,17 @@
+id = "tensorx/clef-flash-tensorx"
+name = "Clef Flash"
+release_date = "1797692594"
+
+[features]
+attachment = false
+structured_output = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0
