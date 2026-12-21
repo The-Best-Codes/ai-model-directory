@@ -1,5 +1,0 @@
-id = "elevenlabs-tts-v3"
-name = "elevenlabs-tts-v3 (Text to speech)"
-
-[modalities]
-output = [ "audio" ]

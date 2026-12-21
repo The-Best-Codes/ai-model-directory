@@ -1,6 +1,6 @@
 id = "beam-1.0"
 name = "beam-1.0"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0499311
-input = 0.499311
-output = 1.497933
+cache_read = 0.0500738
+input = 0.500738
+output = 1.502214

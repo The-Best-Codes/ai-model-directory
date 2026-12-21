@@ -1,6 +1,6 @@
 id = "seedream-5.0-flash"
 name = "seedream-5.0-flash"
-release_date = "1797715998"
+release_date = "1797766770"
 
 [modalities]
 input = [ "image", "text" ]

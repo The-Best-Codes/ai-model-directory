@@ -2,5 +2,5 @@ id = "qwen3.6-plus-2026-04-02"
 name = "qwen3.6-plus-2026-04-02"
 
 [pricing]
-input = 0.81646895625
-output = 4.8988137375
+input = 0.81656476875
+output = 4.8993886125

@@ -2,6 +2,6 @@ id = "openai-gpt-oss-120b"
 name = "openai-gpt-oss-120b"
 
 [pricing]
-cache_read = 0.0164042752834
-input = 0.109361835223
-output = 0.468692017214
+cache_read = 0.0163955277913
+input = 0.109303518608
+output = 0.4684420897

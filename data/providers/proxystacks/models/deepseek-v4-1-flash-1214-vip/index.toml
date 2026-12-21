@@ -1,0 +1,10 @@
+id = "deepseek-v4.1-flash-1214-vip"
+name = "deepseek-v4.1-flash-1214-vip"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.0143
+input = 0.143
+output = 1.43

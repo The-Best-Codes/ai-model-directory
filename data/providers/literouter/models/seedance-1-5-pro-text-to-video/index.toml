@@ -1,0 +1,5 @@
+id = "seedance-1.5-pro-text-to-video"
+name = "seedance-1.5-pro-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

@@ -1,0 +1,15 @@
+id = "mo"
+name = "Mo"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.04
+output = 0

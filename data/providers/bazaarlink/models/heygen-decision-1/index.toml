@@ -5,7 +5,7 @@ name = "Heygen Decision 1"
 attachment = true
 
 [limit]
-context = 262144
+context = 131072
 output = 235929
 
 [modalities]

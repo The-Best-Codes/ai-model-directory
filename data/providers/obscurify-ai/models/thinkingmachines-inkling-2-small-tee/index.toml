@@ -1,0 +1,17 @@
+id = "thinkingmachines/inkling-2-small:tee"
+name = "Inkling 2 Small (TEE) (Tinfoil)"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.039
+input = 0.39
+output = 1.3

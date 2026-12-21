@@ -1,6 +1,6 @@
 id = "abliterated-model"
 name = "abliterated-model"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1000062
-input = 1.000062
-output = 3.000186
+cache_read = 0.0998509
+input = 0.998509
+output = 2.995527

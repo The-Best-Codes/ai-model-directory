@@ -1,0 +1,8 @@
+id = "gemini-4-neon-c"
+name = "gemini-4-neon-c"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

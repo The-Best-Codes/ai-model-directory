@@ -1,6 +1,6 @@
 id = "longcat-2.0"
 name = "longcat-2.0"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01499055
-input = 0.7495275
-output = 2.99811
+cache_read = 0.01502598
+input = 0.751299
+output = 3.005196

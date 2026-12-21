@@ -1,6 +1,6 @@
 id = "gemma-4-26b-uncensored"
 name = "gemma-4-26b-uncensored"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.19028044
-input = 0.19028044
-output = 0.88129888
+cache_read = 0.18992989
+input = 0.18992989
+output = 0.87967528

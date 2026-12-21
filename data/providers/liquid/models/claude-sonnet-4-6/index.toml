@@ -1,6 +1,6 @@
 id = "claude-sonnet-4-6"
 name = "claude-sonnet-4-6"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.300501
-input = 3.00501
-output = 15.02505
+cache_read = 0.3003195
+input = 3.003195
+output = 15.015975

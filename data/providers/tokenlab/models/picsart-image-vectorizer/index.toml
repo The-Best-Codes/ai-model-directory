@@ -1,6 +1,6 @@
 id = "picsart-image-vectorizer"
 name = "picsart-image-vectorizer"
-release_date = "1797715998"
+release_date = "1797766770"
 
 [modalities]
 input = [ "image", "text" ]

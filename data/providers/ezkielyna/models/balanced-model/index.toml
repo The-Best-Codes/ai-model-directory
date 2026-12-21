@@ -2,6 +2,6 @@ id = "balanced-model"
 name = "balanced-model"
 
 [pricing]
-cache_read = 0.0182074076732
-input = 0.0364148153463
-output = 0.153751434481
+cache_read = 0.0181976986703
+input = 0.0363953973406
+output = 0.15366944735

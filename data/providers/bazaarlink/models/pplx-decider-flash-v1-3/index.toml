@@ -1,0 +1,15 @@
+id = "pplx-decider-flash-v1.3"
+name = "Pplx Decider Flash V1.3"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.01
+output = 0

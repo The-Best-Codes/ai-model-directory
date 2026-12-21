@@ -1,0 +1,23 @@
+id = "gemini-decision-1"
+name = "Gemini Decision 1"
+release_date = "1794355200"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 0.1
+output = 0
+reasoning = 0

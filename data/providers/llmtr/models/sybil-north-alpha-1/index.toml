@@ -1,0 +1,20 @@
+id = "sybil/north-alpha-1"
+name = "North Alpha 1"
+release_date = "1797768801"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

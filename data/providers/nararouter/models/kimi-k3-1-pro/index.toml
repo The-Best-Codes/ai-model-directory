@@ -3,7 +3,7 @@ name = "Kimi K3.1 Pro"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.191359670714
-input = 0.553088037259
-output = 3.08013795642
+cache_read = 0.191452122686
+input = 0.553355251763
+output = 3.08162606949

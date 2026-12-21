@@ -1,0 +1,5 @@
+id = "veo3-1-fast-text-to-video"
+name = "veo3-1-fast-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

@@ -1,0 +1,22 @@
+id = "c4ai-command-r-08-2024"
+name = "c4ai-command-r-08-2024"
+release_date = "1797828672"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+input = 128000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15004275
+input = 0.15004275
+output = 0.600171

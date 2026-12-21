@@ -5,5 +5,5 @@ name = "Gemini 3.1 Flash Image"
 output = 32768
 
 [pricing]
-input = 0.15
-output = 18
+input = 0.16
+output = 19.2

@@ -1,0 +1,15 @@
+id = "parallel/parallel-decisions-fast"
+name = "Parallel Decisions Fast"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

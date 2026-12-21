@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b:tee"
-name = "Qwen3.8 27B (TEE) (Chutes)"
+name = "Qwen3.8 27B (TEE) (Cohere)"
 
 [features]
 attachment = true
@@ -12,6 +12,6 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.02652
-input = 0.0975
-output = 2.028
+cache_read = 0.021216
+input = 0.052
+output = 1.625

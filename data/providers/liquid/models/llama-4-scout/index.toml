@@ -1,6 +1,6 @@
 id = "llama-4-scout"
 name = "llama-4-scout"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.042406245
-input = 0.08481249
-output = 0.45898524
+cache_read = 0.042598388
+input = 0.085196775
+output = 0.4610649

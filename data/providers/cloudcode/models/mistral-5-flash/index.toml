@@ -1,0 +1,14 @@
+id = "mistral-5-flash"
+name = "mistral-5-flash"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.055
+input = 0.462
+output = 1.32

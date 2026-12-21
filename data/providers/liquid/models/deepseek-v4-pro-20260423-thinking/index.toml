@@ -1,6 +1,6 @@
 id = "deepseek-v4-pro-20260423:thinking"
 name = "deepseek-v4-pro-20260423:thinking"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0998802
-input = 1.2984426
-output = 2.5968852
+cache_read = 0.0999015
+input = 1.2987195
+output = 2.597439

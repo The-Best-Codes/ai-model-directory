@@ -1,6 +1,6 @@
 id = "google/gemini-3.1-flash-image"
 name = "Google: Nano Banana 2 (Gemini 3.1 Flash Image)"
-release_date = "1797275438"
+release_date = "1797813669"
 
 [features]
 attachment = true
@@ -11,7 +11,7 @@ tool_call = false
 
 [limit]
 context = 131072
-output = 32768
+output = 58982
 
 [modalities]
 input = [ "image", "text" ]

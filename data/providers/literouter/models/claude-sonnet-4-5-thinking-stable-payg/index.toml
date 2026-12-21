@@ -5,6 +5,6 @@ name = "Claude Sonnet 4.5 Thinking Stable (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.504
-input = 2.016
-output = 10.08
+cache_read = 0.882
+input = 3.528
+output = 17.64

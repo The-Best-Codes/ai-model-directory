@@ -1,0 +1,19 @@
+id = "minimax-h3-image"
+last_updated = "1794268800"
+name = "MiniMax H3 Image"
+open_weights = true
+release_date = "1794268800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 2.3
+output = 3.8

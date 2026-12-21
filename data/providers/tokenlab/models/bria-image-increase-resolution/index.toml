@@ -1,6 +1,6 @@
 id = "bria-image-increase-resolution"
 name = "bria-image-increase-resolution"
-release_date = "1797715998"
+release_date = "1797766770"
 
 [modalities]
 input = [ "image", "text" ]

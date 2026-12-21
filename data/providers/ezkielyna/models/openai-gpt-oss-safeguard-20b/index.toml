@@ -2,6 +2,6 @@ id = "openai-gpt-oss-safeguard-20b"
 name = "openai-gpt-oss-safeguard-20b"
 
 [pricing]
-cache_read = 0.0585866974408
-input = 0.117173394882
-output = 0.468693579526
+cache_read = 0.0585554563973
+input = 0.117110912795
+output = 0.468443651179

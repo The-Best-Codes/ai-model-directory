@@ -1,0 +1,13 @@
+id = "seedance-2.6"
+name = "Seedance 2.6"
+release_date = "1797613136"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

@@ -5,6 +5,6 @@ name = "DeepSeek V4 Flash"
 context = 1000000
 
 [pricing]
-cache_read = 0.0119
-input = 0.374
-output = 1.122
+cache_read = 0.011914
+input = 0.37444
+output = 1.12332

@@ -2,7 +2,7 @@ id = "claude-fable-5-1-official"
 name = "Claude Fable 5.1 Official"
 
 [pricing]
-cache_read = 0.2609718125
-cache_write = 13.048590625
-input = 10.4388725
-output = 52.1943625
+cache_read = 0.2610024375
+cache_write = 13.050121875
+input = 10.4400975
+output = 52.2004875

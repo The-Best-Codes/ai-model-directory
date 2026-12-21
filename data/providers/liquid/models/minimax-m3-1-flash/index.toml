@@ -1,6 +1,6 @@
 id = "MiniMax-M3.1-Flash"
 name = "MiniMax-M3.1-Flash"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01498788
-input = 0.1498788
-output = 0.5995152
+cache_read = 0.01501416
+input = 0.1501416
+output = 0.6005664

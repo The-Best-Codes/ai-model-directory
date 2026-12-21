@@ -1,0 +1,16 @@
+id = "drex-max-v2"
+name = "Drex Max V2"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.09
+output = 0

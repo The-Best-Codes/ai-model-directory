@@ -1,6 +1,6 @@
 id = "qwen/qwen3.5-9b"
 name = "Qwen: Qwen3.5-9B"
-release_date = "1797720283"
+release_date = "1797826365"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.117413689999
-input = 0.130540686396
-output = 0.191800002917
+cache_read = 0.102828138446
+input = 0.115104311003
+output = 0.168827759222

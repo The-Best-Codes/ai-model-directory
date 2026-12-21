@@ -1,6 +1,6 @@
 id = "anthropic/claude-opus-4.5"
 name = "Anthropic: Claude Opus 4.5"
-release_date = "1797724046"
+release_date = "1797787617"
 
 [features]
 attachment = true

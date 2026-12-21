@@ -1,6 +1,6 @@
 id = "gemini-transcribe-1"
 name = "gemini-transcribe-1"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [limit]
 context = 1

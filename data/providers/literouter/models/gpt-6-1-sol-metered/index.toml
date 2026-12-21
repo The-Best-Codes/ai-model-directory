@@ -6,9 +6,9 @@ release_date = "1790640000"
 [features]
 attachment = true
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = false
-tool_call = false
+tool_call = true
 
 [limit]
 context = 1050000

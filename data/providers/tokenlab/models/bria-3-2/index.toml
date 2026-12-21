@@ -1,6 +1,6 @@
 id = "bria-3-2"
 name = "bria-3-2"
-release_date = "1797715998"
+release_date = "1797766770"
 
 [modalities]
 input = [ "text" ]

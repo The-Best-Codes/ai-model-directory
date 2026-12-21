@@ -1,6 +1,6 @@
 id = "glm-4.6-derestricted-v5"
 name = "glm-4.6-derestricted-v5"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.200441
-input = 0.400882
-output = 1.5033075
+cache_read = 0.1996766
+input = 0.3993532
+output = 1.4975745

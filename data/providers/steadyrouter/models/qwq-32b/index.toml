@@ -2,7 +2,7 @@ id = "qwq-32b"
 name = "qwq-32b"
 
 [pricing]
-cache_read = 2.17725055
-cache_write = 2.7215631875
-input = 2.17725055
-output = 6.53175165
+cache_read = 2.17750605
+cache_write = 2.7218825625
+input = 2.17750605
+output = 6.53251815

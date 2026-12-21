@@ -2,15 +2,16 @@ id = "kimi-k2.7-code"
 name = "kimi-k2.7-code"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+tool_call = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.058
-cache_write = 0.58
-input = 0.58
-output = 2.4
+cache_read = 0.067
+cache_write = 0.67
+input = 0.67
+output = 2.8

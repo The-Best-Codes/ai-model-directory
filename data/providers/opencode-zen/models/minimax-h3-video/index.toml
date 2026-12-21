@@ -1,0 +1,15 @@
+id = "minimax-h3-video"
+last_updated = "1785456000"
+name = "MiniMax H3"
+open_weights = true
+release_date = "1785456000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "video" ]

@@ -10,7 +10,7 @@ tool_call = false
 
 [limit]
 context = 131072
-output = 32768
+output = 58982
 
 [modalities]
 input = [ "image", "text" ]

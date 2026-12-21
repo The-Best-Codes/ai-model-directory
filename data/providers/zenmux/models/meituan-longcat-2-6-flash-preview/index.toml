@@ -1,0 +1,20 @@
+id = "meituan/longcat-2.6-flash-preview"
+name = "Meituan: LongCat-2.6-Flash-Preview"
+release_date = "1797820931"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015
+input = 0.75
+output = 3

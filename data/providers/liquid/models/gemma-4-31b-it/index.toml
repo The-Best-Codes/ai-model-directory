@@ -1,6 +1,6 @@
 id = "gemma-4-31b-it"
 name = "gemma-4-31b-it"
-release_date = "1797740631"
+release_date = "1797828672"
 
 [features]
 attachment = true

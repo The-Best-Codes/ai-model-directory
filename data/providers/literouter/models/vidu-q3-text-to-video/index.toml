@@ -1,5 +1,0 @@
-id = "vidu-q3-text-to-video"
-name = "vidu-q3-text-to-video (Video)"
-
-[modalities]
-output = [ "video" ]

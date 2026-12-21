@@ -1,6 +1,6 @@
 id = "gpt-image-2-2026-04-21"
 name = "gpt-image-2-2026-04-21"
-release_date = "1797740495"
+release_date = "1797828599"
 
 [modalities]
 input = [ "text" ]

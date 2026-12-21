@@ -1,0 +1,7 @@
+id = "alibaba/qwen-image-3/pro/edit"
+name = "Qwen Image 3 Pro Edit"
+release_date = "1797811200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

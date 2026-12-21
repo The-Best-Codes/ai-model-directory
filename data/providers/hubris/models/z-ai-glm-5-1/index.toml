@@ -1,6 +1,6 @@
 id = "z-ai/glm-5.1"
 name = "Z.ai: GLM 5.1"
-release_date = "1797645414"
+release_date = "1797780066"
 
 [features]
 attachment = false
@@ -11,13 +11,13 @@ tool_call = true
 
 [limit]
 context = 204800
-output = 65535
+output = 128000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.261081372792
-input = 1.44238950229
-output = 4.52638283183
+cache_read = 0.275302285556
+input = 1.48225667654
+output = 4.65838207338

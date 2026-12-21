@@ -1,6 +1,6 @@
 id = "kimi-k2.7-code"
 name = "Kimi K2.7 Code"
-release_date = "1797518389"
+release_date = "1797601225"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.243833
-input = 1.219167
-output = 5.133333
+cache_read = 0.301892
+input = 1.509447
+output = 6.355556

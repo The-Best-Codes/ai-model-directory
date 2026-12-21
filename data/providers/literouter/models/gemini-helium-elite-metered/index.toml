@@ -1,0 +1,9 @@
+id = "gemini-helium-elite:metered"
+name = "Gemini Helium Elite (Metered)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.22
+cache_write = 1.125

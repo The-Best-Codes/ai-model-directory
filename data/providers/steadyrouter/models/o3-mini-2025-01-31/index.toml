@@ -2,7 +2,7 @@ id = "o3-mini-2025-01-31"
 name = "o3-mini-2025-01-31"
 
 [pricing]
-cache_read = 0.11974878025
-cache_write = 0.299371950625
-input = 0.2394975605
-output = 0.957990242
+cache_read = 0.11976283275
+cache_write = 0.299407081875
+input = 0.2395256655
+output = 0.958102662

@@ -1,0 +1,15 @@
+id = "gemini-decision-1"
+name = "Gemini Decision 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+
+[pricing]
+input = 0.1
+output = 0

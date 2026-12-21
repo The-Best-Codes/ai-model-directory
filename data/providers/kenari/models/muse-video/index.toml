@@ -1,9 +1,0 @@
-id = "muse-video"
-name = "Muse Video"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "video" ]

@@ -5,7 +5,7 @@ name = "Bison 1"
 attachment = true
 
 [limit]
-context = 135168
+context = 131072
 output = 121651
 
 [modalities]

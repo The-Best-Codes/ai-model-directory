@@ -1,0 +1,15 @@
+id = "jev-1.16"
+name = "Jev 1.16"
+
+[features]
+attachment = true
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.021
+output = 0
