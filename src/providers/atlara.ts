@@ -6,8 +6,6 @@ import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-// Atlara's public catalogue (no key needed) lists every model the API serves,
-// including image, audio and embedding models. Prices are USD per 1M tokens.
 const apiModelSchema = z.object({
   model_id: z.string(),
   type: z.string().nullish(),
@@ -74,7 +72,6 @@ export const atlaraProvider: ProviderDefinition = {
             reasoning:
               capabilities.includes("reasoning") ||
               (model.supported_reasoning_efforts?.length ?? 0) > 0,
-            // Only a json_mode tag is evidence; its absence is not.
             structured_output: capabilities.includes("json_mode") || undefined,
             tool_call: capabilities.includes("tool_use"),
           }),
