@@ -1,0 +1,7 @@
+name = "Synap"
+website = "https://synap.linkrra.com"
+apiBaseUrl = "https://synap402.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SYNAP_API_KEY"]
