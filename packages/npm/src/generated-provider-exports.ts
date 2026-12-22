@@ -149,6 +149,7 @@ export const neon = modelDirectory["neon"]!;
 export const neuralwatt = modelDirectory["neuralwatt"]!;
 export const nodecode = modelDirectory["nodecode"]!;
 export const nokeep = modelDirectory["nokeep"]!;
+export const notholy = modelDirectory["notholy"]!;
 export const nousPortal = modelDirectory["nous-portal"]!;
 export const novita = modelDirectory["novita"]!;
 export const nvidia = modelDirectory["nvidia"]!;
