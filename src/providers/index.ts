@@ -194,6 +194,7 @@ import { standardcomputeProvider } from "./standardcompute.ts";
 import { steadyrouterProvider } from "./steadyrouter.ts";
 import { submodelProvider } from "./submodel.ts";
 import { subqProvider } from "./subq.ts";
+import { synapProvider } from "./synap.ts";
 import { syntheticProvider } from "./synthetic.ts";
 import { synthoraiProvider } from "./synthorai.ts";
 import { tapixProvider } from "./tapix.ts";
@@ -436,6 +437,7 @@ export const providers: ProviderDefinition[] = [
   steadyrouterProvider,
   submodelProvider,
   subqProvider,
+  synapProvider,
   syntheticProvider,
   synthoraiProvider,
   tapixProvider,
