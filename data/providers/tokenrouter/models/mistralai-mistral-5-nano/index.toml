@@ -1,0 +1,14 @@
+id = "mistralai/mistral-5-nano"
+name = "mistralai/mistral-5-nano"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0125
+input = 0.105
+output = 0.3

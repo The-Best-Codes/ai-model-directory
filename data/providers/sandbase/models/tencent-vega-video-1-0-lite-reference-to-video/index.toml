@@ -1,0 +1,7 @@
+id = "tencent/vega-video/1.0-lite/reference-to-video"
+name = "Vega Video 1.0 Lite Reference to Video"
+release_date = "1797811200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

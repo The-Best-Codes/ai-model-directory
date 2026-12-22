@@ -1,9 +1,9 @@
 id = "kimi-k3.1-pro"
 name = "Kimi K3.1 Pro"
-release_date = "1797601225"
+release_date = "1797852644"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -13,10 +13,10 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.317778
-input = 3.177778
-output = 15.888891
+cache_read = 0.317779
+input = 3.177779
+output = 15.88889

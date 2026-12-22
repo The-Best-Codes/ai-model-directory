@@ -1,0 +1,22 @@
+id = "grok-4.3-latest"
+name = "grok-4.3-latest"
+release_date = "1797919490"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2000592
+input = 1.25037
+output = 2.50074

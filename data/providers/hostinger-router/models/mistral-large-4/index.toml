@@ -1,13 +1,13 @@
 id = "mistral-large-4"
 name = "Mistral Large 4"
-release_date = "1793106764"
+release_date = "1797848830"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = true
-temperature = false
-tool_call = false
+temperature = true
+tool_call = true
 
 [limit]
 context = 1048576

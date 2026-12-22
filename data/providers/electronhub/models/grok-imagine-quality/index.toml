@@ -1,5 +1,5 @@
 id = "grok-imagine-quality"
-name = "xAI: Grok Imagine High Quality"
+name = "xAI: Grok Imagine Image 2.0"
 
 [features]
 attachment = false

@@ -1,0 +1,7 @@
+id = "tencent/vega-video/1.0-rtc/image-to-video"
+name = "Vega Video 1.0 RTC Image to Video"
+release_date = "1797811200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

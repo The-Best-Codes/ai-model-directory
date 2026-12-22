@@ -1,6 +1,6 @@
 id = "google/gemma-3-4b-it"
 name = "Google: Gemma 3 4B"
-release_date = "1797813669"
+release_date = "1797908649"
 
 [features]
 attachment = true
@@ -11,12 +11,13 @@ tool_call = false
 
 [limit]
 context = 131072
-output = 16384
+output = 117964
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0768172381772
-output = 0.153512930091
+cache_read = 0.0306296582605
+input = 0.061380862784
+output = 0.0768172381772

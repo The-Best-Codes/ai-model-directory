@@ -3,7 +3,7 @@ name = "GPT-6 Astra"
 release_date = "1787853604"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -14,11 +14,11 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
 cache_read = 1.588891
 cache_write = 19.861113
-input = 15.888891
-output = 79.444447
+input = 15.88889
+output = 79.444445

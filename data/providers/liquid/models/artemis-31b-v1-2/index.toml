@@ -1,6 +1,6 @@
 id = "artemis-31b-v1.2"
 name = "artemis-31b-v1.2"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04997885
-input = 0.0999577
-output = 0.44980965
+cache_read = 0.04992245
+input = 0.0998449
+output = 0.44930205

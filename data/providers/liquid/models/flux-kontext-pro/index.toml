@@ -1,0 +1,12 @@
+id = "flux-kontext-pro"
+name = "flux-kontext-pro"
+release_date = "1797919490"
+
+[limit]
+context = 32001
+input = 32001
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

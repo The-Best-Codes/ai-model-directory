@@ -1,0 +1,14 @@
+id = "mistralai/mistral-5-flash"
+name = "mistralai/mistral-5-flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.025
+input = 0.21
+output = 0.6

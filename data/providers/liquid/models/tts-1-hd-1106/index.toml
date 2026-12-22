@@ -1,0 +1,12 @@
+id = "tts-1-hd-1106"
+name = "tts-1-hd-1106"
+release_date = "1797919490"
+
+[limit]
+context = 4097
+input = 4097
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

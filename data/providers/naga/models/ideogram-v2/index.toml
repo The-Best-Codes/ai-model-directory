@@ -1,0 +1,13 @@
+id = "ideogram-v2"
+name = "Ideogram V2"
+release_date = "1733270400"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,23 @@
+id = "midm-k-3.0-pro"
+name = "midm-k-3.0-pro"
+release_date = "1793897701"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 261795
+output = 235615
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.046
+cache_write = 0.23
+input = 0.23
+output = 0.89

@@ -1,6 +1,6 @@
 id = "nvidia-nemotron-3-nano-30b-a3b-bf16"
 name = "nvidia-nemotron-3-nano-30b-a3b-bf16"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05988552
-input = 0.05988552
-output = 0.23954208
+cache_read = 0.06001908
+input = 0.06001908
+output = 0.24007632

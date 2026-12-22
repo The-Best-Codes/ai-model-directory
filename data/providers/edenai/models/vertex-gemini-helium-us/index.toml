@@ -1,0 +1,25 @@
+id = "vertex/gemini-helium@us"
+name = "vertex/gemini-helium@us"
+release_date = "1797612338"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 65536
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0825
+input = 1.65
+input_audio = 1.65
+output = 8.25
+reasoning = 8.25

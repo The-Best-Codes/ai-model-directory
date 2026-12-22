@@ -1,0 +1,14 @@
+id = "nvidia/nemotron-3.5-super-vl"
+name = "nvidia/nemotron-3.5-super-vl"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.15
+output = 0.47

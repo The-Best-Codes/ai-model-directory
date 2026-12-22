@@ -1,0 +1,22 @@
+id = "grok-3-mini-fast"
+name = "grok-3-mini-fast"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+input = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.14972805
+input = 0.5989122
+output = 3.992748

@@ -1,0 +1,12 @@
+id = "eleven_multilingual_v2"
+name = "eleven_multilingual_v2"
+release_date = "1797919490"
+
+[limit]
+context = 4097
+input = 4097
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

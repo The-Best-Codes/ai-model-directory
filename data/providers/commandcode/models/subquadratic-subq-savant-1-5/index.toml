@@ -1,0 +1,5 @@
+id = "subquadratic/subq-savant-1.5"
+name = "SubQ Savant 1.5"
+
+[limit]
+context = 4194304

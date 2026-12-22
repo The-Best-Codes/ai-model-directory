@@ -3,7 +3,6 @@ name = "infercom/google/gemma-4-31b-it"
 
 [features]
 attachment = false
-tool_call = false
 
 [limit]
 context = 131072
@@ -14,5 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.2240904624
-output = 0.3948260528
+input = 0.22434216
+output = 0.39526952

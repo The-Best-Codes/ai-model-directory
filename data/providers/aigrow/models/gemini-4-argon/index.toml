@@ -5,5 +5,5 @@ name = "Gemini 4 Argon"
 context = 1048576
 
 [pricing]
-input = 1
-output = 5
+input = 2
+output = 10

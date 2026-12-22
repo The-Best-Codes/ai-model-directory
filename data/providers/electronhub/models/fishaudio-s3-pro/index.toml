@@ -1,5 +1,5 @@
 id = "fishaudio-s3-pro"
-name = "Fish Audio: S3 Pro TTS"
+name = "Fish Audio: S3 Pro"
 
 [features]
 attachment = false

@@ -3,7 +3,7 @@ name = "GPT-6 Luna"
 release_date = "1789406102"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -14,11 +14,11 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.015889
+cache_read = 0.01589
 cache_write = 0.198613
-input = 0.158891
+input = 0.158889
 output = 0.794447

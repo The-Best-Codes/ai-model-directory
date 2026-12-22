@@ -1,0 +1,13 @@
+id = "inkling-2-mini-uncensored"
+name = "inkling-2-mini-uncensored"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0325
+input = 0.195
+output = 0.65

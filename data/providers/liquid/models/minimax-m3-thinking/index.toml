@@ -1,6 +1,6 @@
 id = "MiniMax-M3:thinking"
 name = "MiniMax-M3:thinking"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06001104
-input = 0.3000552
-output = 1.2002208
+cache_read = 0.05991846
+input = 0.2995923
+output = 1.1983692

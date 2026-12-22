@@ -1,0 +1,16 @@
+id = "deepgram/nova-3"
+name = "Nova-3"
+release_date = "1797811200"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 0

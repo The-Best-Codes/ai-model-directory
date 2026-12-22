@@ -1,0 +1,22 @@
+id = "deepseek-pro-latest"
+name = "deepseek-pro-latest"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.021984688
+input = 0.65954064
+output = 1.97862192

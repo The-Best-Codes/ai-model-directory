@@ -5,7 +5,7 @@ release_date = "1782278004"
 [features]
 attachment = false
 reasoning = false
-structured_output = false
+structured_output = true
 tool_call = false
 
 [limit]
@@ -17,5 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0
-output = 0
+input = 0.000011
+output = 0.00011

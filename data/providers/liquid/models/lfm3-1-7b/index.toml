@@ -1,6 +1,6 @@
 id = "lfm3-1.7b"
 name = "lfm3-1.7b"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07997912
-input = 0.07997912
-output = 0.1999478
+cache_read = 0.08005616
+input = 0.08005616
+output = 0.2001404

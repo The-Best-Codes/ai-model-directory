@@ -1,4 +1,5 @@
 id = "grok-4.5"
+knowledge_cutoff = "1767225600"
 last_updated = "1783468800"
 name = "Grok 4.5"
 open_weights = false

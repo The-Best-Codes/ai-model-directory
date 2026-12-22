@@ -1,6 +1,6 @@
 id = "nova-lite-v1"
 name = "nova-lite-v1"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.029716561
-input = 0.059433122
-output = 0.237732488
+cache_read = 0.029792424
+input = 0.059584847
+output = 0.238339388

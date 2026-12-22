@@ -3,7 +3,7 @@ name = "Amazon Ergo 1.0"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00897284760011
-input = 0.299094920384
-output = 0.897284761151
+cache_read = 0.00898225439173
+input = 0.299408480105
+output = 0.898225440314

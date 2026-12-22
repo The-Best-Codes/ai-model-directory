@@ -1,0 +1,25 @@
+id = "openai/gpt-6.2-cyber"
+name = "OpenAI: GPT-6.2 Cyber"
+open_weights = false
+release_date = "1797888342"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 2
+cache_write = 50
+input = 40
+output = 200

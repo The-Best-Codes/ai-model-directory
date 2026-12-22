@@ -2,6 +2,6 @@ id = "qwen4-35b-abliterated"
 name = "qwen4-35b-abliterated"
 
 [pricing]
-cache_read = 0.0131992410001
-input = 0.0879949400004
-output = 0.281583808001
+cache_read = 0.0132073007784
+input = 0.0880486718562
+output = 0.28175574994

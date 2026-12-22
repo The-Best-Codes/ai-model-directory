@@ -3,7 +3,7 @@ name = "DeepSeek V4 Pro"
 release_date = "1792062221"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -14,10 +14,10 @@ context = 1048576
 output = 393216
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.069914
-input = 2.097335
-output = 6.292002
+cache_read = 0.069912
+input = 2.097336
+output = 6.292001

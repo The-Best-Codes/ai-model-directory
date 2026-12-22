@@ -3,7 +3,7 @@ name = "GPT-6.1 Sol"
 release_date = "1790552874"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -14,11 +14,11 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.158891
-cache_write = 3.972225
-input = 3.177778
-output = 15.888891
+cache_read = 0.158889
+cache_write = 3.972223
+input = 3.177779
+output = 15.88889

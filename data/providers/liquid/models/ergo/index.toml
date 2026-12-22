@@ -1,6 +1,6 @@
 id = "ergo"
 name = "ergo"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -19,5 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.03
-input = 0.974568
-output = 2.93287
+input = 0.979478
+output = 2.938433

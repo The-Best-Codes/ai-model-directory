@@ -1,0 +1,22 @@
+id = "gpt-5.5-2026-04-23"
+name = "gpt-5.5-2026-04-23"
+release_date = "1797919490"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 272000
+input = 272000
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.498963
+input = 4.98963
+output = 29.93778

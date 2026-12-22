@@ -5,6 +5,6 @@ name = "GLM-5.2"
 context = 1000000
 
 [pricing]
-cache_read = 0.13
-input = 0.7
-output = 2.2
+cache_read = 0.13052
+input = 0.7028
+output = 2.2088

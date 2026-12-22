@@ -1,0 +1,22 @@
+id = "grok-4"
+name = "grok-4"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 256000
+input = 256000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 2.997102
+input = 2.997102
+output = 14.98551

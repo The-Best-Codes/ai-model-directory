@@ -1,0 +1,12 @@
+id = "scribe-v3"
+name = "Scribe v3"
+release_date = "1794513018"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]

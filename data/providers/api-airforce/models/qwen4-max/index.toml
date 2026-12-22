@@ -1,0 +1,23 @@
+id = "qwen4-max"
+name = "qwen4-max"
+release_date = "1794795526"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.072168
+cache_write = 1.614755
+input = 1.29
+output = 3.87

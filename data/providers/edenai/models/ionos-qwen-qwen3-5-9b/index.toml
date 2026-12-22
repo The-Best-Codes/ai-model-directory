@@ -10,12 +10,12 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 262144
+context = 262000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.107040022264
-output = 0.160560033396
+input = 0.107070049509
+output = 0.160605074264

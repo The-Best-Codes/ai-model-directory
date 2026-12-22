@@ -1,0 +1,23 @@
+id = "gpt-6.3-astra-healthcare"
+name = "gpt-6.3-astra-healthcare"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 272000
+input = 272000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3995912
+cache_write = 9.98978
+input = 7.991824
+output = 39.95912

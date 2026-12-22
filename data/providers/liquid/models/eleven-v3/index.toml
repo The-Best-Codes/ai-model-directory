@@ -1,0 +1,12 @@
+id = "eleven_v3"
+name = "eleven_v3"
+release_date = "1797919490"
+
+[limit]
+context = 4097
+input = 4097
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

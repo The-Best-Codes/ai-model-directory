@@ -1,0 +1,12 @@
+id = "enhanced"
+name = "enhanced"
+release_date = "1797919490"
+
+[limit]
+context = 1
+input = 1
+output = 1
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

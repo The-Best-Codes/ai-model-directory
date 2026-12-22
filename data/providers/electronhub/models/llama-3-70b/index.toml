@@ -1,5 +1,5 @@
 id = "llama-3-70b"
-name = "Meta: Llama 3 70B"
+name = "Meta: Llama 3.1 70B"
 
 [features]
 attachment = false

@@ -11,8 +11,7 @@ temperature = false
 tool_call = false
 
 [limit]
-context = 15000
-output = 15000
+context = 60000
 
 [modalities]
 input = [ "text" ]

@@ -1,6 +1,6 @@
 id = "nova-pro-v1"
 name = "nova-pro-v1"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3985412
-input = 0.7970824
-output = 3.1883296
+cache_read = 0.400126416
+input = 0.800252832
+output = 3.201011328

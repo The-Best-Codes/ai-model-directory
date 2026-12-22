@@ -5,5 +5,5 @@ name = "DeepSeek Flash (Metered, Full Context)"
 output = [ "text" ]
 
 [pricing]
-input = 0.15
-output = 0.6
+input = 0.034
+output = 0.46

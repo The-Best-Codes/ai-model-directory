@@ -1,6 +1,6 @@
 id = "qwen-flash"
 name = "qwen-flash"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01001615
-input = 0.05008075
-output = 0.400646
+cache_read = 0.00997549
+input = 0.04987745
+output = 0.3990196

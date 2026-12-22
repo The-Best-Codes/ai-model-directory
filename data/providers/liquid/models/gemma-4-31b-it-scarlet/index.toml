@@ -1,6 +1,6 @@
 id = "gemma-4-31b-it-scarlet"
 name = "gemma-4-31b-it-scarlet"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05004705
-input = 0.1000941
-output = 0.45042345
+cache_read = 0.05007055
+input = 0.1001411
+output = 0.45063495

@@ -1,0 +1,22 @@
+id = "deepseek-r1-turbo"
+name = "deepseek-r1-turbo"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 40960
+input = 40960
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.001144
+input = 1.001144
+output = 3.003432

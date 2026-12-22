@@ -1,6 +1,6 @@
 id = "nemotron-3.5-lightning:thinking"
 name = "nemotron-3.5-lightning:thinking"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00997531
-input = 0.04987655
-output = 0.1995062
+cache_read = 0.0099864
+input = 0.049932
+output = 0.199728

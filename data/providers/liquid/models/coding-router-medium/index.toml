@@ -1,6 +1,6 @@
 id = "coding-router:medium"
 name = "coding-router:medium"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.027985132
-input = 0.13992566
-output = 0.27985132
+cache_read = 0.028027972
+input = 0.14013986
+output = 0.28027972

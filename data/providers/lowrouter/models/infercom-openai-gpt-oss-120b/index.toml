@@ -3,7 +3,6 @@ name = "infercom/openai/gpt-oss-120b"
 
 [features]
 attachment = false
-tool_call = false
 
 [limit]
 context = 131072
@@ -14,5 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.2454324112
-output = 0.6616004128
+input = 0.24570808
+output = 0.66234352

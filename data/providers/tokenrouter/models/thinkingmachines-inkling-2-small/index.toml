@@ -1,0 +1,14 @@
+id = "thinkingmachines/inkling-2-small"
+name = "thinkingmachines/inkling-2-small"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.3
+output = 1

@@ -1,6 +1,6 @@
 id = "hy4"
 name = "hy4"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.021011529
-input = 0.417228933
-output = 1.251186525
+cache_read = 0.021023562
+input = 0.417467874
+output = 1.251903061

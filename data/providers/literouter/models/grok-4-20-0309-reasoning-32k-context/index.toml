@@ -1,0 +1,9 @@
+id = "grok-4.20-0309-reasoning:32k-context"
+name = "Grok 4.20 0309 Reasoning (32K Context)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 1.25
+output = 2.5

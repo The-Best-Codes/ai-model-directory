@@ -1,0 +1,12 @@
+id = "neural"
+name = "neural"
+release_date = "1797919490"
+
+[limit]
+context = 4097
+input = 4097
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

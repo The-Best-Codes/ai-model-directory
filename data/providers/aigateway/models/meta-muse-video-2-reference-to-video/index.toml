@@ -1,7 +1,7 @@
 id = "meta/muse-video-2/reference-to-video"
 name = "Muse Video 2 Reference to Video"
 open_weights = true
-release_date = "1797465600"
+release_date = "1797638400"
 
 [features]
 attachment = true

@@ -1,0 +1,18 @@
+id = "subq-savant-1.5"
+name = "Subq Savant 1.5"
+
+[features]
+attachment = true
+
+[limit]
+context = 4194304
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005
+input = 0.05
+output = 0.25

@@ -1,0 +1,13 @@
+id = "deepgram/flux-general-multi"
+name = "Flux General (Multilingual)"
+release_date = "1797811200"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

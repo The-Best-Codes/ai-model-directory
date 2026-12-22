@@ -3,7 +3,7 @@ name = "Gemini 3.8 Flash"
 release_date = "1792089257"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -14,10 +14,10 @@ context = 1048576
 output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.238334
-input = 2.383334
-output = 11.916669
+cache_read = 0.238336
+input = 2.383335
+output = 11.916668

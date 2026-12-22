@@ -1,6 +1,6 @@
 id = "claude-haiku-5-5"
 name = "claude-haiku-5-5"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01000092
-input = 0.1000092
-output = 0.500046
+cache_read = 0.0099796
+input = 0.099796
+output = 0.49898

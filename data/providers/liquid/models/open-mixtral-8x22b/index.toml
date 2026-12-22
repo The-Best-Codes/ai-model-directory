@@ -1,0 +1,22 @@
+id = "open-mixtral-8x22b"
+name = "open-mixtral-8x22b"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 65336
+input = 65336
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.997414
+input = 1.997414
+output = 5.992242

@@ -1,0 +1,23 @@
+id = "gemini-3.1-pro-preview-customtools"
+name = "gemini-3.1-pro-preview-customtools"
+release_date = "1797919490"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2001222
+cache_write = 0.375229125
+input = 2.001222
+output = 12.007332

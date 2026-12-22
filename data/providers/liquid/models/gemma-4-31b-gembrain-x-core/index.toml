@@ -1,6 +1,6 @@
 id = "gemma-4-31b-gembrain-x-core"
 name = "gemma-4-31b-gembrain-x-core"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.152958384
-input = 0.305916768
-output = 0.305916768
+cache_read = 0.153104346
+input = 0.306208692
+output = 0.306208692

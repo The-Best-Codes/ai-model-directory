@@ -1,6 +1,6 @@
 id = "coralbricks/amazon-ergo-1.0-value"
 name = "amazon-ergo-1.0-value"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

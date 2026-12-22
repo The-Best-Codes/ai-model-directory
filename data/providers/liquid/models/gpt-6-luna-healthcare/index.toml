@@ -1,0 +1,23 @@
+id = "gpt-6-luna-healthcare"
+name = "gpt-6-luna-healthcare"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 272000
+input = 272000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01002006
+cache_write = 0.12525075
+input = 0.1002006
+output = 0.501003

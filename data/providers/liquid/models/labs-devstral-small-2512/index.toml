@@ -1,0 +1,22 @@
+id = "labs-devstral-small-2512"
+name = "labs-devstral-small-2512"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 256000
+input = 256000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1001515
+input = 0.1001515
+output = 0.3004545

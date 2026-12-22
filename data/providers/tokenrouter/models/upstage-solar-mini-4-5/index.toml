@@ -1,0 +1,14 @@
+id = "upstage/solar-mini-4-5"
+name = "upstage/solar-mini-4-5"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.03
+output = 0.12

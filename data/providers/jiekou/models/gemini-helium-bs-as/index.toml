@@ -1,0 +1,21 @@
+id = "gemini-helium-bs-as"
+name = "gemini-helium-bs-as"
+release_date = "1797838351"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 1048576
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

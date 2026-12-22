@@ -1,6 +1,6 @@
 id = "glm-4.5-air"
 name = "glm-4.5-air"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02502735
-input = 0.13014222
-output = 0.8509299
+cache_read = 0.02506145
+input = 0.13031954
+output = 0.8520893

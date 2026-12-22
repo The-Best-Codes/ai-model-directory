@@ -1,7 +1,7 @@
 id = "meta/muse-video-2/image-to-video"
 name = "Muse Video 2 Image to Video"
 open_weights = true
-release_date = "1797379200"
+release_date = "1797638400"
 
 [features]
 attachment = true

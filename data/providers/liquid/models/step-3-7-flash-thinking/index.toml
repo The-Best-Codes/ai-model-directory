@@ -1,6 +1,6 @@
 id = "step-3.7-flash:thinking"
 name = "step-3.7-flash:thinking"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03994516
-input = 0.1997258
-output = 1.14842335
+cache_read = 0.04007164
+input = 0.2003582
+output = 1.15205965

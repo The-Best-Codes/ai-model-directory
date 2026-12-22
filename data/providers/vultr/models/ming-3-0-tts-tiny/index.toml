@@ -1,0 +1,10 @@
+id = "ming-3.0-tts-tiny"
+name = "Ming 3.0 TTS Tiny"
+open_weights = true
+release_date = "1797904241"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

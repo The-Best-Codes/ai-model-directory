@@ -3,7 +3,7 @@ name = "GPT-6.1 Terra"
 release_date = "1791908780"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -14,11 +14,11 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.079447
+cache_read = 0.079446
 cache_write = 1.986113
 input = 1.588891
-output = 7.944447
+output = 7.944445

@@ -1,6 +1,6 @@
 id = "amazon/ergo"
 name = "Amazon Ergo"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

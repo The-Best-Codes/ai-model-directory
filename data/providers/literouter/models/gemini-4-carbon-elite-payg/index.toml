@@ -5,6 +5,6 @@ name = "Gemini 4 Carbon Elite (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.924
-input = 5.04
-output = 25.2
+cache_read = 0.0394
+input = 0.1698
+output = 0.849

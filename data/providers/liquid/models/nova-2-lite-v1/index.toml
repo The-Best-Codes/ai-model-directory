@@ -1,6 +1,6 @@
 id = "nova-2-lite-v1"
 name = "nova-2-lite-v1"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true

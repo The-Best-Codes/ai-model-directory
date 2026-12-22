@@ -1,0 +1,12 @@
+id = "detect_entities"
+name = "detect_entities"
+release_date = "1797919490"
+
+[limit]
+context = 1
+input = 1
+output = 1
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

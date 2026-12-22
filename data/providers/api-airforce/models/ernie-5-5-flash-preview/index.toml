@@ -1,0 +1,23 @@
+id = "ernie-5.5-flash-preview"
+name = "ernie-5.5-flash-preview"
+release_date = "1794333533"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1024000
+output = 921600
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.034286
+cache_write = 0.32
+input = 0.32
+output = 1.26

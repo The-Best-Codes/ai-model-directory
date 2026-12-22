@@ -1,0 +1,15 @@
+id = "qwen3-30b-a3b-instruct-2507:free"
+name = "Alibaba: Qwen3 30B A3B Instruct 2507 (free)"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = true
+
+[limit]
+context = 32000
+input = 32000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

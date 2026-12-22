@@ -1,0 +1,22 @@
+id = "deepseek-r1"
+name = "deepseek-r1"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 163840
+input = 163840
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.698873
+input = 0.698873
+output = 2.396136

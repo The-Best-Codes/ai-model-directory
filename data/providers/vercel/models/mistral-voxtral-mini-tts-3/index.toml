@@ -10,4 +10,4 @@ input = [ "text" ]
 output = [ "audio" ]
 
 [pricing]
-input = 16
+input = 13

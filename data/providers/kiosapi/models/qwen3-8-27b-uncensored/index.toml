@@ -1,0 +1,13 @@
+id = "qwen3.8-27b-uncensored"
+name = "qwen3.8-27b-uncensored"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.08125
+input = 0.455
+output = 2.275

@@ -1,0 +1,22 @@
+id = "claude-4-opus"
+name = "claude-4-opus"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 16.509768
+input = 16.509768
+output = 82.54884

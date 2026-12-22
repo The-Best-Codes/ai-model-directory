@@ -2,6 +2,6 @@ id = "ministral-3-3b-instruct"
 name = "ministral-3-3b-instruct"
 
 [pricing]
-cache_read = 0.0156147883726
-input = 0.156147883726
-output = 0.156147883726
+cache_read = 0.0156243231431
+input = 0.156243231431
+output = 0.156243231431

@@ -1,0 +1,7 @@
+id = "openrouter/mistralai/voxtral-mini-transcribe-3-1"
+name = "Mistral: Voxtral Mini Transcribe 3.1"
+release_date = "1797912621"
+
+[limit]
+context = 65536
+output = 52428

@@ -1,0 +1,22 @@
+id = "deepseek-r1-0528-turbo"
+name = "deepseek-r1-0528-turbo"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+input = 32768
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.001722
+input = 1.001722
+output = 3.005166

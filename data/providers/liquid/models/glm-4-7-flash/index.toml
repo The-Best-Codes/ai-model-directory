@@ -1,6 +1,6 @@
 id = "glm-4.7-flash"
 name = "glm-4.7-flash"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.060545194
-input = 0.060545194
-output = 0.4002988
+cache_read = 0.060404168
+input = 0.060404168
+output = 0.3993664

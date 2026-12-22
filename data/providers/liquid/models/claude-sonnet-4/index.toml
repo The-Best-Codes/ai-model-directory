@@ -1,0 +1,22 @@
+id = "claude-sonnet-4"
+name = "claude-sonnet-4"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 200000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 3.2937993
+input = 3.2937993
+output = 16.4689965

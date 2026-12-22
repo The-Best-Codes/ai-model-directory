@@ -2,6 +2,6 @@ id = "gpt-4o-mini-official"
 name = "gpt-4o-mini-official"
 
 [pricing]
-cache_read = 0.062640585
-input = 0.12528117
-output = 0.50112468
+cache_read = 0.0626309166
+input = 0.1252618332
+output = 0.5010473328

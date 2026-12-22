@@ -1,0 +1,23 @@
+id = "ripple-65b-preview"
+name = "ripple-65b-preview"
+release_date = "1793818990"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 117964
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.023
+cache_write = 0.23
+input = 0.23
+output = 0.67

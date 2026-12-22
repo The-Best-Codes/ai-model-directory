@@ -1,6 +1,6 @@
 id = "qwen3.7-flash:thinking"
 name = "qwen3.7-flash:thinking"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.006000348
-input = 0.03000174
-output = 0.13000754
+cache_read = 0.006008658
+input = 0.03004329
+output = 0.13018759

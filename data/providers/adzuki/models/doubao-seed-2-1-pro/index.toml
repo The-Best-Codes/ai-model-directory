@@ -2,6 +2,6 @@ id = "doubao-seed-2.1-pro"
 name = "doubao-seed-2.1-pro"
 
 [pricing]
-cache_read = 0.108279471221
-input = 0.541394224077
-output = 2.70696798836
+cache_read = 0.108262758586
+input = 0.541310661385
+output = 2.70655017538

@@ -1,7 +1,7 @@
 id = "google/nano-banana-2.1/edit"
 name = "Nano Banana 2.1 Edit"
 open_weights = false
-release_date = "1796860800"
+release_date = "1797638400"
 
 [features]
 attachment = true

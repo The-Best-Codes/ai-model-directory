@@ -6,7 +6,7 @@ release_date = "1784160000"
 [features]
 attachment = true
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = true
 tool_call = true
 
@@ -19,6 +19,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0508
-input = 0.1261
-output = 0.6302
+cache_read = 0.0509
+input = 0.1394
+output = 0.6924

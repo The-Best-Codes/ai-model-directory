@@ -1,5 +1,0 @@
-id = "ideogram-v4-5"
-name = "ideogram-v4-5 (Image)"
-
-[modalities]
-output = [ "image" ]

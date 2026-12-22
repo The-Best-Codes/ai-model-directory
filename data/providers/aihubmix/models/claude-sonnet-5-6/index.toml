@@ -1,0 +1,16 @@
+id = "claude-sonnet-5-6"
+name = "claude-sonnet-5-6"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "file", "image", "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 2
+output = 10

@@ -1,5 +1,5 @@
 id = "aws-polly"
-name = "AWS: Polly Neural"
+name = "AWS: Polly"
 
 [features]
 attachment = false

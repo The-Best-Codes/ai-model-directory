@@ -1,0 +1,22 @@
+id = "llama3-8b-instruct"
+name = "llama3-8b-instruct"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 8192
+input = 8192
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02996238
+input = 0.02996238
+output = 0.05992476

@@ -2,7 +2,7 @@ id = "eleven_v4_turbo"
 name = "eleven_v4_turbo"
 
 [pricing]
-cache_read = 52.2601452
-cache_write = 65.3251815
-input = 52.2601452
-output = 52.2601452
+cache_read = 52.252078992
+cache_write = 65.31509874
+input = 52.252078992
+output = 52.252078992

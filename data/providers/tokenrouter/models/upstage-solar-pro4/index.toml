@@ -1,0 +1,14 @@
+id = "upstage/solar-pro4"
+name = "upstage/solar-pro4"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.15
+output = 0.6

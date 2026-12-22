@@ -1,0 +1,22 @@
+id = "grok-4.1-fast"
+name = "grok-4.1-fast"
+release_date = "1797919490"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+input = 128000
+output = 32768
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04997635
+input = 0.1999054
+output = 0.4997635

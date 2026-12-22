@@ -1,6 +1,6 @@
 id = "glm-5.4"
 name = "glm-5.4"
-release_date = "1797828672"
+release_date = "1797919490"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.25979486
-input = 1.3988954
-output = 4.3965284
+cache_read = 0.25968852
+input = 1.3983228
+output = 4.3947288

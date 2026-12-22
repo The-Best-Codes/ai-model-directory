@@ -1,0 +1,22 @@
+id = "qwen3-235b-a22b"
+name = "qwen3-235b-a22b"
+release_date = "1797919490"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 40960
+input = 40960
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.18018378
+input = 0.18018378
+output = 0.54055134

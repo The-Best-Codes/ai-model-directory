@@ -1,0 +1,23 @@
+id = "solar-mini-4-5"
+name = "solar-mini-4-5"
+release_date = "1795562304"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 524288
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.013333
+cache_write = 0.04
+input = 0.04
+output = 0.14

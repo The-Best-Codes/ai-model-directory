@@ -1,0 +1,18 @@
+id = "impossibl/ergo-1.0-abliterated"
+name = "Ergo 1.0 Abliterated"
+
+[features]
+attachment = false
+reasoning = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.3
+input = 2
+output = 5

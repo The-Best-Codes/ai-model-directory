@@ -1,0 +1,15 @@
+id = "deepseek-v4.1-flash-1214"
+name = "deepseek-v4.1-flash-1214"
+
+[features]
+attachment = true
+reasoning = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12819552
+input = 0.6409776
+output = 1.9229328

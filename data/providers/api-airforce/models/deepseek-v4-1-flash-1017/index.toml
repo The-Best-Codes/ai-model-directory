@@ -2,15 +2,12 @@ id = "deepseek-v4.1-flash-1017"
 name = "deepseek-v4.1-flash-1017"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
-
-[limit]
-context = 1048576
-output = 262144
+tool_call = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
