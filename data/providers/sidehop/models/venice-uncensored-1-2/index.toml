@@ -1,0 +1,14 @@
+id = "venice-uncensored-1.2"
+name = "venice-uncensored-1.2"
+
+[features]
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 128000
+
+[pricing]
+input = 0.13
+output = 0.56

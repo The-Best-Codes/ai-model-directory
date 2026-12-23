@@ -2,5 +2,5 @@ id = "gemini-3-pro-preview"
 name = "gemini-3-pro-preview"
 
 [pricing]
-input = 1.6328774685
-output = 9.797264811
+input = 1.6324869915
+output = 9.794921949

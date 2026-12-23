@@ -1,0 +1,6 @@
+id = "bytedance/seedance-2.6"
+name = "Seedance 2.6"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

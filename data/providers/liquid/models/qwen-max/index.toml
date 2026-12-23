@@ -1,6 +1,6 @@
 id = "qwen-max"
 name = "qwen-max"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.798596635
-input = 1.59719327
-output = 6.381983736
+cache_read = 0.801303327
+input = 1.602606655
+output = 6.403614264

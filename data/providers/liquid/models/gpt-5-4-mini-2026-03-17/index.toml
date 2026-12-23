@@ -1,6 +1,6 @@
 id = "gpt-5.4-mini-2026-03-17"
 name = "gpt-5.4-mini-2026-03-17"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.075131175
-input = 0.75131175
-output = 4.5078705
+cache_read = 0.07490055
+input = 0.7490055
+output = 4.494033

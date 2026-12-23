@@ -1,6 +1,6 @@
 id = "deepseek-pro-latest"
 name = "deepseek-pro-latest"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.021984688
-input = 0.65954064
-output = 1.97862192
+cache_read = 0.021984666
+input = 0.65953998
+output = 1.97861994

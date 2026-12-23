@@ -5,6 +5,6 @@ name = "DeepSeek V4 Pro 正式版"
 context = 1000000
 
 [pricing]
-cache_read = 0.0374
-input = 1.122
-output = 3.366
+cache_read = 0.0187
+input = 0.561
+output = 1.683

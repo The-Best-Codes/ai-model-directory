@@ -1,0 +1,22 @@
+id = "subq-savant-1.5"
+name = "SubQ Savant 1.5"
+release_date = "1797869677"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 4194304
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0
+output = 0

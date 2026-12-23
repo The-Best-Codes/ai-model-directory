@@ -1,6 +1,6 @@
 id = "mistral-5-nano"
 name = "mistral-5-nano"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.006238225
-input = 0.05240109
-output = 0.1497174
+cache_read = 0.006238331
+input = 0.052401983
+output = 0.14971995

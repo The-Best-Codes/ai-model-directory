@@ -1,6 +1,6 @@
 id = "qwen/qwen3.8-27b:tee"
 name = "Qwen: Qwen3.8 27B (TEE)"
-release_date = "1797822568"
+release_date = "1797972613"
 
 [features]
 attachment = true
@@ -11,7 +11,7 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 65536
+output = 235929
 
 [modalities]
 input = [ "image", "text", "video" ]

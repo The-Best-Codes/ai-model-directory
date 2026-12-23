@@ -1,6 +1,6 @@
 id = "grok-4.1-fast-non-reasoning-latest"
 name = "grok-4.1-fast-non-reasoning-latest"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04997205
-input = 0.1998882
-output = 0.4997205
+cache_read = 0.0500887
+input = 0.2003548
+output = 0.500887

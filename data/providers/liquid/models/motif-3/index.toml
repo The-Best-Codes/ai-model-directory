@@ -1,0 +1,22 @@
+id = "motif-3"
+name = "motif-3"
+release_date = "1798003762"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2995116
+input = 0.2995116
+output = 1.1980464

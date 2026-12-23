@@ -1,6 +1,6 @@
 id = "labs-devstral-small-2512"
 name = "labs-devstral-small-2512"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1001515
-input = 0.1001515
-output = 0.3004545
+cache_read = 0.0999464
+input = 0.0999464
+output = 0.2998392

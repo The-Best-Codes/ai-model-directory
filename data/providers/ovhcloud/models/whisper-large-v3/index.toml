@@ -1,6 +1,6 @@
 id = "whisper-large-v3"
 name = "whisper-large-v3"
-release_date = "1754992184"
+release_date = "1752537600"
 
 [features]
 attachment = true

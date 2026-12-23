@@ -1,6 +1,6 @@
 id = "synth-2.5-pro"
 name = "synth-2.5-pro"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04994405
-input = 0.0998881
-output = 0.1997762
+cache_read = 0.0500266
+input = 0.1000532
+output = 0.2001064

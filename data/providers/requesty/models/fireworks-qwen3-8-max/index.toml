@@ -1,9 +1,9 @@
 id = "fireworks/qwen3.8-max"
 name = "fireworks/qwen3.8-max"
-release_date = "1785731612"
+release_date = "1785715200"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 tool_call = true
 
@@ -12,7 +12,7 @@ context = 1000000
 output = 131072
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

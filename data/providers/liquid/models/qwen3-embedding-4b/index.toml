@@ -1,6 +1,6 @@
 id = "qwen3-embedding-4b"
 name = "qwen3-embedding-4b"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [limit]
 context = 32768
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.01999116
+input = 0.02001168

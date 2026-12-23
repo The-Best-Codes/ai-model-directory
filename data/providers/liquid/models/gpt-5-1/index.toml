@@ -1,6 +1,6 @@
 id = "gpt-5.1"
 name = "gpt-5.1"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.125115625
-input = 1.25115625
-output = 10.00925
+cache_read = 0.12521
+input = 1.2521
+output = 10.0168

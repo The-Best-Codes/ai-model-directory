@@ -1,0 +1,13 @@
+id = "bytedance/seedance-2.6-flash"
+name = "Seedance 2.6 Flash"
+release_date = "1797897600"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,0 +1,19 @@
+id = "qwen3-embedding-0.6b"
+name = "qwen3-embedding-0.6b"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0045
+input = 0.009

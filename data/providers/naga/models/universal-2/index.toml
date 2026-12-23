@@ -1,0 +1,16 @@
+id = "universal-2"
+name = "Universal-2"
+release_date = "1797923899"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

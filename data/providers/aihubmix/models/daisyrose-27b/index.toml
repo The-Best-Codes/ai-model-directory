@@ -3,9 +3,12 @@ name = "daisyrose-27b"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = false
-tool_call = false
+tool_call = true
+
+[limit]
+context = 262144
 
 [modalities]
 input = [ "image", "text" ]

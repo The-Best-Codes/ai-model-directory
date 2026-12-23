@@ -5,7 +5,7 @@ name = "Gemini 2.5 Flash Native Audio Preview 12 2025"
 attachment = true
 reasoning = true
 temperature = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 131072

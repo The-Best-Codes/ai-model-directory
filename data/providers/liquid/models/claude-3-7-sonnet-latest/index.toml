@@ -1,6 +1,6 @@
 id = "claude-3.7-sonnet-latest"
 name = "claude-3.7-sonnet-latest"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.33025674
-input = 3.3025674
-output = 16.512837
+cache_read = 0.33063558
+input = 3.3063558
+output = 16.531779

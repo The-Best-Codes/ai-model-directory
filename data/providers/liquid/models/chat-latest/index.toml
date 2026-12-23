@@ -1,6 +1,6 @@
 id = "chat-latest"
 name = "chat-latest"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.498959
-input = 4.98959
-output = 29.93754
+cache_read = 0.5005765
+input = 5.005765
+output = 30.03459

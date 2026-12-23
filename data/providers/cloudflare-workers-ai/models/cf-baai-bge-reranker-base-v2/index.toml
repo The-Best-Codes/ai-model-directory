@@ -1,0 +1,13 @@
+id = "@cf/baai/bge-reranker-base-v2"
+name = "bge-reranker-base-v2"
+
+[features]
+attachment = false
+reasoning = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.00311

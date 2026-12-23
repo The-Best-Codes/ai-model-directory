@@ -1,6 +1,6 @@
 id = "grok-3-mini-fast"
 name = "grok-3-mini-fast"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14972805
-input = 0.5989122
-output = 3.992748
+cache_read = 0.1497675
+input = 0.59907
+output = 3.9938

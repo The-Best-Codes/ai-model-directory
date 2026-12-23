@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-abliterated:64k-context"
+name = "DeepSeek V4.1 Flash Abliterated (64K Context)"
+
+[modalities]
+output = [ "text" ]

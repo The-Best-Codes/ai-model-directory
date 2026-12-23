@@ -12,9 +12,3 @@ output = 128000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.253697865784
-cache_write = 12.6848409427
-input = 10.1478729678
-output = 50.7393637708

@@ -1,9 +1,9 @@
 id = "alibaba/qwen-plus"
 name = "alibaba/qwen-plus"
-release_date = "1738409840"
+release_date = "1738368000"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 tool_call = true
 
@@ -11,7 +11,7 @@ tool_call = true
 context = 131072
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

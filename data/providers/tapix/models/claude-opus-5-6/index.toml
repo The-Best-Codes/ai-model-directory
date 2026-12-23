@@ -1,0 +1,7 @@
+id = "claude-opus-5-6"
+name = "claude-opus-5-6"
+release_date = "1797897600"
+
+[pricing]
+input = 1.213704
+output = 4.854817

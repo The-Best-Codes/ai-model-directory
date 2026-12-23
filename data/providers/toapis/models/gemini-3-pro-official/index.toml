@@ -2,6 +2,6 @@ id = "gemini-3-pro-official"
 name = "Gemini 3 Pro Official"
 
 [pricing]
-cache_read = 0.208769722
-input = 2.08769722
-output = 12.52618332
+cache_read = 0.208719798
+input = 2.08719798
+output = 12.52318788

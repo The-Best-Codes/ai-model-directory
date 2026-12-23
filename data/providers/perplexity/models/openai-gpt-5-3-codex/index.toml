@@ -1,0 +1,6 @@
+id = "openai/gpt-5.3-codex"
+
+[pricing]
+cache_read = 0.35
+input = 3.5
+output = 28

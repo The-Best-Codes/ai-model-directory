@@ -1,6 +1,6 @@
 id = "llama-3.1-nemotron-70b-instruct"
 name = "llama-3.1-nemotron-70b-instruct"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.5990796
-input = 0.5990796
-output = 0.5990796
+cache_read = 0.601428
+input = 0.601428
+output = 0.601428

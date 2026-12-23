@@ -1,6 +1,6 @@
 id = "ling-3.1-flash"
 name = "ling-3.1-flash"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.066092466
-input = 0.33046233
-output = 0.99138699
+cache_read = 0.065951886
+input = 0.32975943
+output = 0.98927829

@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1214-uncensored"
-name = "DeepSeek V4.1 Flash 1214 Uncensored (Sable)"
+name = "DeepSeek V4.1 Flash 1214 Uncensored"
 
 [features]
 attachment = true

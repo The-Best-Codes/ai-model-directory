@@ -1,0 +1,13 @@
+id = "recraft-crisp-upscale"
+name = "Recraft Crisp Upscale"
+release_date = "1746623279"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

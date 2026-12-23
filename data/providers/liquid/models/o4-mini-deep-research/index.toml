@@ -1,6 +1,6 @@
 id = "o4-mini-deep-research"
 name = "o4-mini-deep-research"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.498772
-input = 1.995088
-output = 7.980352
+cache_read = 0.499593
+input = 1.998372
+output = 7.993488

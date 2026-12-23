@@ -1,10 +1,10 @@
 id = "wan2.7-image"
 name = "wan2.7-image"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [limit]
-context = 32001
-input = 32001
+context = 3072
+input = 3072
 output = 3072
 
 [modalities]

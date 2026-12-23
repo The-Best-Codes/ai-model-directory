@@ -1,0 +1,10 @@
+id = "gemini-4-neon-xhigh-thinking:payg"
+name = "Gemini 4 Neon Xhigh Thinking (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1736
+input = 0.6944
+output = 3.4718

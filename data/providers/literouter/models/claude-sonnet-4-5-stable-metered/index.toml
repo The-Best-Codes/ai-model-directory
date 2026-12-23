@@ -1,5 +1,4 @@
 id = "claude-sonnet-4.5-stable:metered"
-knowledge_cutoff = "1738281600"
 name = "Claude Sonnet 4.5 Stable (Metered)"
 release_date = "1759104000"
 

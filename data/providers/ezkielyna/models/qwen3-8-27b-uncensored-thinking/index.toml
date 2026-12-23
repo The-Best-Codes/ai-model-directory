@@ -2,6 +2,6 @@ id = "qwen3.8-27b-uncensored-thinking"
 name = "qwen3.8-27b-uncensored-thinking"
 
 [pricing]
-cache_read = 3.15076129682
-input = 3.16227092712
-output = 9.40911846068
+cache_read = 3.14891798915
+input = 3.16042088591
+output = 9.40361379098

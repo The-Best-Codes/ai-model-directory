@@ -1,6 +1,6 @@
 id = "~gemini-hydrogen-latest"
 name = "~gemini-hydrogen-latest"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.074856375
-input = 1.4971275
-output = 7.4856375
+cache_read = 0.074909325
+input = 1.4981865
+output = 7.4909325

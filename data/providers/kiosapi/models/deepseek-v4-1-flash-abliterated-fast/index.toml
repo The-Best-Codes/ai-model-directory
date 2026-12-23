@@ -1,0 +1,13 @@
+id = "deepseek-v4.1-flash-abliterated-fast"
+name = "deepseek-v4.1-flash-abliterated-fast"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.056
+input = 0.56
+output = 1.36

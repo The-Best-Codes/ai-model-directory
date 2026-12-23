@@ -1,0 +1,22 @@
+id = "mancer/weaver-alpha"
+name = "Weaver Alpha"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8000
+output = 6000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.505388
+output = 0.842312

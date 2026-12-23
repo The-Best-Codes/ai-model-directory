@@ -1,6 +1,6 @@
 id = "qwen/qwen3.6-35b-a3b"
 name = "Qwen: Qwen3.6 35B A3B"
-release_date = "1797863464"
+release_date = "1797965024"
 
 [features]
 attachment = true

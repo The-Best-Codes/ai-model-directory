@@ -1,0 +1,7 @@
+id = "microsoft/mai-voice-2.1/text-to-speech"
+name = "MAI Voice 2.1"
+release_date = "1797859092"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

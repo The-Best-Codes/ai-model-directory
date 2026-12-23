@@ -3,7 +3,7 @@ name = "Kimi K3.1 Pro Abliterated"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000

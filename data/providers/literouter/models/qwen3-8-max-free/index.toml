@@ -1,6 +1,6 @@
 id = "qwen3.8-max:free"
 name = "Qwen3.8 Max (Free)"
-release_date = "1788480000"
+release_date = "1788393600"
 
 [features]
 attachment = true

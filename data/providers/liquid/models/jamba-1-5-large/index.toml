@@ -1,6 +1,6 @@
 id = "jamba-1.5-large"
 name = "jamba-1.5-large"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.996608
-input = 1.996608
-output = 7.986432
+cache_read = 2.0007
+input = 2.0007
+output = 8.0028

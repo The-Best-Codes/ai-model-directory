@@ -1,22 +1,22 @@
 id = "glm-4.7"
 name = "glm-4.7"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
-structured_output = true
-tool_call = true
+structured_output = false
+tool_call = false
 
 [limit]
-context = 202752
-input = 202752
-output = 32768
+context = 119807
+input = 119807
+output = 8192
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4005564
-input = 0.4005564
-output = 1.75243425
+cache_read = 0.154664
+input = 0.77332
+output = 3.383274

@@ -5,5 +5,5 @@ name = "Gemini 4 Carbon Elite Stable (Metered, Full Context)"
 output = [ "text" ]
 
 [pricing]
-input = 1.5
-output = 7.5
+input = 3
+output = 15

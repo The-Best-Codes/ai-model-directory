@@ -2,11 +2,15 @@ id = "muse-glimmer-1.5"
 name = "Muse Glimmer 1.5"
 
 [features]
-attachment = false
+attachment = true
 
 [limit]
 context = 1048576
 output = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.04

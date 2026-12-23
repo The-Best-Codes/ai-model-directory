@@ -1,0 +1,23 @@
+id = "lyber/deepseek-v4.1-flash-1214-fast-abliterated"
+name = "DeepSeek V4.1 Flash 1214 Fast (Abliterated/Uncensored)"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1040000
+output = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0422
+input = 0.633
+output = 2.532

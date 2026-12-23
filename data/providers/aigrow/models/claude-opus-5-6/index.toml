@@ -1,0 +1,9 @@
+id = "claude-opus-5.6"
+name = "Claude Opus 5.6"
+
+[limit]
+context = 1000000
+
+[pricing]
+input = 2
+output = 10

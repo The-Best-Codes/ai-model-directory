@@ -5,6 +5,6 @@ name = "DeepSeek V4 Flash Vision Exp"
 context = 1000000
 
 [pricing]
-cache_read = 0.0051
-input = 0.255
-output = 1.02
+cache_read = 0.00255
+input = 0.1275
+output = 0.51

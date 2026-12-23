@@ -1,6 +1,6 @@
 id = "kimi-k2.8-preview"
 name = "kimi-k2.8-preview"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.25020925
-input = 1.000837
-output = 4.003348
+cache_read = 0.24964975
+input = 0.998599
+output = 3.994396

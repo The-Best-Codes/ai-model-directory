@@ -1,5 +1,0 @@
-id = "seedream-4.5"
-name = "seedream-4.5 (Image)"
-
-[modalities]
-output = [ "image" ]

@@ -1,0 +1,16 @@
+id = "tensorx/cloudflare/clef-flash"
+name = "Clef-flash"
+release_date = "1790812800"
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0

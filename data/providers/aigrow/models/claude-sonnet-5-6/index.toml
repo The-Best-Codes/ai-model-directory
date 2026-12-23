@@ -1,0 +1,9 @@
+id = "claude-sonnet-5.6"
+name = "Claude Sonnet 5.6"
+
+[limit]
+context = 1000000
+
+[pricing]
+input = 1
+output = 5

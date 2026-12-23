@@ -2,5 +2,5 @@ id = "qwen4-35b-a3b-uncensored"
 name = "qwen4-35b-a3b-uncensored"
 
 [pricing]
-input = 0.315076129682
-output = 1.89045677809
+input = 0.314891798915
+output = 1.88935079349

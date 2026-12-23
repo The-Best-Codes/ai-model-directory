@@ -1,6 +1,6 @@
 id = "gpt-6.2-sol-healthcare"
 name = "gpt-6.2-sol-healthcare"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,7 +17,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0999029
-cache_write = 2.4975725
-input = 1.998058
-output = 9.99029
+cache_read = 0.099956
+cache_write = 2.4989
+input = 1.99912
+output = 9.9956

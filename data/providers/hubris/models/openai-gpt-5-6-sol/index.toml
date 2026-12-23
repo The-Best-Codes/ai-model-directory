@@ -1,6 +1,6 @@
 id = "openai/gpt-5.6-sol"
 name = "OpenAI: GPT-5.6 Sol"
-release_date = "1797452633"
+release_date = "1797987650"
 
 [features]
 attachment = true
@@ -18,7 +18,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.767200011668
-cache_write = 9.58975705333
-input = 7.67187857042
-output = 46.0307852375
+cache_read = 0.843895703583
+cache_write = 10.5487570679
+input = 8.43907858209
+output = 50.6338637612

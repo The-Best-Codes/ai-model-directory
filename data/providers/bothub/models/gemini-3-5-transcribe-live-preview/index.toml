@@ -5,7 +5,7 @@ name = "Gemini 3.5 Transcribe Live Preview"
 attachment = true
 reasoning = true
 temperature = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 65536

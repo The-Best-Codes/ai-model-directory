@@ -1,0 +1,9 @@
+id = "gemini-helium"
+name = "Gemini Helium"
+
+[limit]
+context = 1048576
+
+[pricing]
+input = 0.75
+output = 3.75

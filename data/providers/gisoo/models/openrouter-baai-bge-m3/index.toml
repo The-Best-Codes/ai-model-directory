@@ -4,7 +4,7 @@ release_date = "1791480343"
 
 [limit]
 context = 8194
-output = 7372
+output = 7374
 
 [modalities]
 input = [ "text" ]

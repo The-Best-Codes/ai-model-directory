@@ -1,6 +1,6 @@
 id = "mistral-large-4-1t-a52b"
 name = "mistral-large-4-1t-a52b"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.7001442
-input = 0.7001442
-output = 2.1004326
+cache_read = 0.7011585
+input = 0.7011585
+output = 2.1034755

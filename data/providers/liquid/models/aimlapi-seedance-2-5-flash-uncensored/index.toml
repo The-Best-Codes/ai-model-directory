@@ -1,0 +1,12 @@
+id = "aimlapi-seedance-2.5-flash-uncensored"
+name = "aimlapi-seedance-2.5-flash-uncensored"
+release_date = "1798003762"
+
+[limit]
+context = 32000
+input = 32000
+output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

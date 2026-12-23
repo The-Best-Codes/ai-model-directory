@@ -1,6 +1,6 @@
 id = "Qwen3Guard-Gen-0.6B"
 name = "Qwen3Guard-Gen-0.6B"
-release_date = "1769078772"
+release_date = "1768953600"
 
 [features]
 attachment = false

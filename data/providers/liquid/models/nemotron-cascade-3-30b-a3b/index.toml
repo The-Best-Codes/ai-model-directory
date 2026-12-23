@@ -1,0 +1,22 @@
+id = "nemotron-cascade-3-30b-a3b"
+name = "nemotron-cascade-3-30b-a3b"
+release_date = "1798003762"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+input = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06
+input = 0.3
+output = 1.2

@@ -1,0 +1,7 @@
+id = "anthropic/claude-opus-4-7"
+
+[pricing]
+cache_read = 0.5
+cache_write = 6.25
+input = 5
+output = 25

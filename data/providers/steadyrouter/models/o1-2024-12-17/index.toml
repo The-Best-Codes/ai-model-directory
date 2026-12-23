@@ -2,7 +2,7 @@ id = "o1-2024-12-17"
 name = "o1-2024-12-17"
 
 [pricing]
-cache_read = 1.6328774685
-cache_write = 4.08219367125
-input = 3.265754937
-output = 13.063019748
+cache_read = 1.6324869915
+cache_write = 4.08121747875
+input = 3.264973983
+output = 13.059895932

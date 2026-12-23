@@ -1,6 +1,6 @@
 id = "ernie-light-dt-1.0-intl"
 name = "ernie-light-dt-1.0-intl"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12981176
-input = 1.2981176
-output = 4.493484
+cache_read = 0.13004017
+input = 1.3004017
+output = 4.5013905

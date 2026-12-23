@@ -1,6 +1,6 @@
 id = "deepseek-v3.1-terminus:thinking"
 name = "deepseek-v3.1-terminus:thinking"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.31964576
-input = 0.33962362
-output = 1.23862732
+cache_read = 0.32075712
+input = 0.34080444
+output = 1.24293384

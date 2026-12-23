@@ -1,6 +1,6 @@
 id = "gemma-4-31b-it-garnet"
 name = "gemma-4-31b-it-garnet"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0499736
-input = 0.0999472
-output = 0.4497624
+cache_read = 0.0499496
+input = 0.0998992
+output = 0.4495464

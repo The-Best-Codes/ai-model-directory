@@ -1,6 +1,6 @@
 id = "gpt-4o-mini"
 name = "gpt-4o-mini"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.074873325
-input = 0.14974665
-output = 0.5989866
+cache_read = 0.075067425
+input = 0.15013485
+output = 0.6005394

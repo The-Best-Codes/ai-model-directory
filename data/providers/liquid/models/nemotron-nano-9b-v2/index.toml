@@ -1,6 +1,6 @@
 id = "nemotron-nano-9b-v2"
 name = "nemotron-nano-9b-v2"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04009048
-input = 0.04009048
-output = 0.16036192
+cache_read = 0.04002292
+input = 0.04002292
+output = 0.16009168

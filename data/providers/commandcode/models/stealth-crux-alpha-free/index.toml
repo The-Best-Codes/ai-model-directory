@@ -1,0 +1,5 @@
+id = "stealth/crux-alpha:free"
+name = "Crux Alpha"
+
+[limit]
+context = 1048576

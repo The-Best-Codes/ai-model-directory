@@ -1,6 +1,6 @@
 id = "mistral-code-agent-latest"
 name = "mistral-code-agent-latest"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1995622
-input = 0.3991244
-output = 1.995622
+cache_read = 0.1997726
+input = 0.3995452
+output = 1.997726

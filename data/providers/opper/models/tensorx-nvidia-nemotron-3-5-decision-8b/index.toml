@@ -1,0 +1,16 @@
+id = "tensorx/nvidia/nemotron-3.5-decision-8b"
+name = "Nemotron 3.5 Decision 8B"
+release_date = "1797292800"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05
+output = 0

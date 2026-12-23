@@ -1,0 +1,13 @@
+id = "qwen3.8-flash-free"
+name = "qwen3.8-flash-free"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

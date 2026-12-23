@@ -2,6 +2,6 @@ id = "step-5-preview"
 name = "step-5-preview"
 
 [pricing]
-cache_read = 0.0395232308501
-input = 0.395232308501
-output = 1.06712723295
+cache_read = 0.0395001083513
+input = 0.395001083513
+output = 1.06650292548

@@ -1,6 +1,6 @@
 id = "mistral-medium-2312"
 name = "mistral-medium-2312"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 2.7030618
-input = 2.7030618
-output = 8.1091854
+cache_read = 2.6952372
+input = 2.6952372
+output = 8.0857116

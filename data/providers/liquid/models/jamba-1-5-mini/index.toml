@@ -1,6 +1,6 @@
 id = "jamba-1.5-mini"
 name = "jamba-1.5-mini"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1998364
-input = 0.1998364
-output = 0.3996728
+cache_read = 0.2001182
+input = 0.2001182
+output = 0.4002364

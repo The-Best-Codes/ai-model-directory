@@ -1,0 +1,18 @@
+id = "voyage-3.5-lite"
+name = "voyage-3.5-lite"
+release_date = "1747699200"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0

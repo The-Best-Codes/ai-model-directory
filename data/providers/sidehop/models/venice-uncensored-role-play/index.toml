@@ -1,0 +1,14 @@
+id = "venice-uncensored-role-play"
+name = "venice-uncensored-role-play"
+
+[features]
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 128000
+
+[pricing]
+input = 0.31
+output = 1.24

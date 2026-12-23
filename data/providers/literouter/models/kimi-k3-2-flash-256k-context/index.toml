@@ -1,0 +1,13 @@
+id = "kimi-k3.2-flash:256k-context"
+name = "Kimi K3.2 Flash (256K Context)"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.006
+input = 0.3
+output = 1.2

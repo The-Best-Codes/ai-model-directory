@@ -1,0 +1,18 @@
+id = "voyage-3-large"
+name = "voyage-3-large"
+release_date = "1736208000"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0

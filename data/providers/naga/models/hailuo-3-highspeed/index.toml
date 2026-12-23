@@ -1,0 +1,13 @@
+id = "hailuo-3-highspeed"
+name = "MiniMax H3 Highspeed"
+release_date = "1793304506"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,6 +1,6 @@
 id = "open-mixtral-8x22b"
 name = "open-mixtral-8x22b"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.997414
-input = 1.997414
-output = 5.992242
+cache_read = 2.003934
+input = 2.003934
+output = 6.011802

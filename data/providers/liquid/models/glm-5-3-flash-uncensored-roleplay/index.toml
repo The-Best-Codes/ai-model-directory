@@ -1,6 +1,6 @@
 id = "glm-5.3-flash-uncensored-roleplay"
 name = "glm-5.3-flash-uncensored-roleplay"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12017184
-input = 0.3004296
-output = 1.001432
+cache_read = 0.12025704
+input = 0.3006426
+output = 1.002142

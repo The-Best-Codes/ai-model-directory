@@ -2,5 +2,5 @@ id = "gemini-2.5-pro"
 name = "gemini-2.5-pro"
 
 [pricing]
-input = 0.83066118367
-output = 6.64528946936
+input = 0.830175217268
+output = 6.64140173814

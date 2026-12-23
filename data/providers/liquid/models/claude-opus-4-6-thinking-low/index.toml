@@ -1,6 +1,6 @@
 id = "claude-opus-4-6:thinking:low"
 name = "claude-opus-4-6:thinking:low"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.5001135
-input = 5.001135
-output = 25.005675
+cache_read = 0.500795
+input = 5.00795
+output = 25.03975

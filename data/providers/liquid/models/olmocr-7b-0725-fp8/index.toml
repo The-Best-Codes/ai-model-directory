@@ -1,6 +1,6 @@
 id = "olmocr-7b-0725-fp8"
 name = "olmocr-7b-0725-fp8"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.27022734
-input = 0.27022734
-output = 1.501263
+cache_read = 0.26960661
+input = 0.26960661
+output = 1.4978145

@@ -1,6 +1,6 @@
 id = "phi-4"
 name = "phi-4"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06986322
-input = 0.06986322
-output = 0.13972644
+cache_read = 0.06990732
+input = 0.06990732
+output = 0.13981464

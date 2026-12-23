@@ -6,9 +6,15 @@ attachment = true
 tool_call = true
 
 [limit]
-context = 1000000
-output = 64000
+context = 1048576
+output = 131072
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0152375918758
+cache_write = 0.152372713094
+input = 0.152372713094
+output = 0.60948764671

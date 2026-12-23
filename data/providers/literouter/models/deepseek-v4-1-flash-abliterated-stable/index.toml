@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-abliterated-stable"
+name = "DeepSeek V4.1 Flash Abliterated Stable"
+
+[modalities]
+output = [ "text" ]

@@ -1,6 +1,6 @@
 id = "llama-guard-3-8b"
 name = "llama-guard-3-8b"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05500715
-input = 0.05500715
-output = 0.05500715
+cache_read = 0.054999175
+input = 0.054999175
+output = 0.054999175

@@ -3,9 +3,12 @@ name = "ling-3.1-flash"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = false
 tool_call = false
+
+[limit]
+context = 1000000
 
 [modalities]
 input = [ "text" ]

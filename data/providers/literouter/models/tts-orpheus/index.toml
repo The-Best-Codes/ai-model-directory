@@ -1,5 +1,0 @@
-id = "tts-orpheus"
-name = "tts-orpheus (Text to speech)"
-
-[modalities]
-output = [ "audio" ]

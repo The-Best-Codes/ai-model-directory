@@ -1,0 +1,19 @@
+id = "deepseek/deepseek-v4-pro"
+name = "deepseek/deepseek-v4-pro"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.462
+output = 0.9135

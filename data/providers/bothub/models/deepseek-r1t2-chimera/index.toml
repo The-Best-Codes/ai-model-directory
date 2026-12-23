@@ -5,7 +5,7 @@ name = "DeepSeek R1T2 Chimera"
 attachment = true
 reasoning = true
 temperature = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 131072

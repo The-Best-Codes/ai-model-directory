@@ -1,5 +1,0 @@
-id = "grok-imagine-text-to-video"
-name = "grok-imagine-text-to-video (Video)"
-
-[modalities]
-output = [ "video" ]

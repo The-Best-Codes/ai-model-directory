@@ -1,22 +1,22 @@
 id = "gpt-6-astra"
 name = "gpt-6-astra"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
-attachment = true
-structured_output = true
-tool_call = true
+attachment = false
+structured_output = false
+tool_call = false
 
 [limit]
 context = 272000
 input = 272000
-output = 32768
+output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.997868
-input = 9.97868
-output = 49.8934
+cache_read = 1
+input = 10
+output = 50

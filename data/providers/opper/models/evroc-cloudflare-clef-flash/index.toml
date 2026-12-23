@@ -1,0 +1,16 @@
+id = "evroc/Cloudflare/clef-flash"
+name = "Clef-flash"
+release_date = "1790812800"
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1069
+output = 0

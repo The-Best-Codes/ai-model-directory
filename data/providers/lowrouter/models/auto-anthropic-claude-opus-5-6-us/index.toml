@@ -1,0 +1,15 @@
+id = "auto/anthropic/claude-opus-5.6/us"
+name = "auto/anthropic/claude-opus-5.6/us"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.223479694256
+cache_write = 5.58696884819
+input = 4.46957465113
+output = 22.3478721871

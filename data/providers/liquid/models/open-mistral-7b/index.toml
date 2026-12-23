@@ -1,6 +1,6 @@
 id = "open-mistral-7b"
 name = "open-mistral-7b"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.25047825
-input = 0.25047825
-output = 0.25047825
+cache_read = 0.25005025
+input = 0.25005025
+output = 0.25005025

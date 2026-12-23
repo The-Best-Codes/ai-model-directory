@@ -1,6 +1,6 @@
 id = "hydra-1-flash"
 name = "hydra-1-flash"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03000654
-input = 0.1500327
-output = 0.500109
+cache_read = 0.03000795
+input = 0.15003975
+output = 0.5001325

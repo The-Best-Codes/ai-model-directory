@@ -11,7 +11,3 @@ tool_call = false
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

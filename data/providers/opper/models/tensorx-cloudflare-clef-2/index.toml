@@ -1,0 +1,16 @@
+id = "tensorx/cloudflare/clef-2"
+name = "Clef 2"
+release_date = "1796947200"
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.24
+output = 0

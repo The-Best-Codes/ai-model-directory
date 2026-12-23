@@ -1,5 +1,4 @@
 id = "claude-sonnet-4.5-stable:payg"
-knowledge_cutoff = "1738281600"
 name = "Claude Sonnet 4.5 Stable (Pay As You Go)"
 release_date = "1759104000"
 
@@ -20,5 +19,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.4032
-input = 3.528
-output = 17.64
+input = 3.0044
+output = 15.0218

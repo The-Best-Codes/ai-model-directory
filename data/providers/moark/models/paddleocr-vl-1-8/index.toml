@@ -1,0 +1,11 @@
+id = "PaddleOCR-VL-1.8"
+last_updated = "1797995459"
+name = "PaddleOCR-VL-1.8"
+release_date = "1797939018"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

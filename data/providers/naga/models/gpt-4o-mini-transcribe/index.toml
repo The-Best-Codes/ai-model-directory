@@ -12,5 +12,4 @@ tool_call = false
 input = [ "audio" ]
 
 [pricing]
-input_audio = 0.625
 output = 2.5

@@ -1,6 +1,6 @@
 id = "grok-4.3-latest"
 name = "grok-4.3-latest"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2000592
-input = 1.25037
-output = 2.50074
+cache_read = 0.1999838
+input = 1.24989875
+output = 2.4997975

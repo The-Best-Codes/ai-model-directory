@@ -1,6 +1,6 @@
 id = "grok-imagine-video-1.5-lite"
 name = "grok-imagine-video-1.5-lite"
-release_date = "1797766770"
+release_date = "1797945500"
 
 [modalities]
 input = [ "text" ]

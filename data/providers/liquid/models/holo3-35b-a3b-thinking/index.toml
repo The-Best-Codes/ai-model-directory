@@ -1,6 +1,6 @@
 id = "holo3-35b-a3b:thinking"
 name = "holo3-35b-a3b:thinking"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12488925
-input = 0.2497785
-output = 1.7984052
+cache_read = 0.125178875
+input = 0.25035775
+output = 1.8025758

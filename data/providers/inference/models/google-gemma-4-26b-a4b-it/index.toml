@@ -1,0 +1,19 @@
+id = "google/gemma-4-26b-a4b-it"
+name = "google/gemma-4-26b-a4b-it"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 262144
+output = 235929
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.04
+input = 0.08
+output = 0.24

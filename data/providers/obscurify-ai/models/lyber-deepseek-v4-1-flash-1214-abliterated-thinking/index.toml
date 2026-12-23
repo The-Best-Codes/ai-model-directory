@@ -1,5 +1,5 @@
 id = "lyber/deepseek-v4.1-flash-1214-abliterated:thinking"
-name = "DeepSeek V4.1 Flash 1214 Abliterated (Dealign) Thinking (Lyber)"
+name = "DeepSeek V4.1 Flash 1214 Abliterated (Dealign) Thinking"
 
 [features]
 attachment = true

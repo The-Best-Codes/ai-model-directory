@@ -1,6 +1,6 @@
 id = "devstral-2-123b-instruct-2512"
 name = "devstral-2-123b-instruct-2512"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2003094
-input = 0.4006188
-output = 1.4021658
+cache_read = 0.2003416
+input = 0.4006832
+output = 1.4023912

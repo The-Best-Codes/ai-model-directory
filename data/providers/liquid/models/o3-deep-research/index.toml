@@ -1,6 +1,6 @@
 id = "o3-deep-research"
 name = "o3-deep-research"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 2.497835
-input = 9.99134
-output = 39.96536
+cache_read = 2.4966675
+input = 9.98667
+output = 39.94668

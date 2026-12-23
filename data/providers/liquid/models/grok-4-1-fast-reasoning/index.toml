@@ -1,6 +1,6 @@
 id = "grok-4.1-fast-reasoning"
 name = "grok-4.1-fast-reasoning"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.050003
-input = 0.200012
-output = 0.50003
+cache_read = 0.0500327
+input = 0.2001308
+output = 0.500327

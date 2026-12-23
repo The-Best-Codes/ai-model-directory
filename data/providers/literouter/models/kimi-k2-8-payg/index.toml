@@ -8,6 +8,6 @@ context = 1000000
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.032
-input = 0.1277
-output = 1.12
+cache_read = 0.0041
+input = 0.0323
+output = 2.688

@@ -1,6 +1,6 @@
 id = "bge-multilingual-gemma2"
 name = "bge-multilingual-gemma2"
-release_date = "1742826442"
+release_date = "1742774400"
 
 [features]
 attachment = false

@@ -5,7 +5,7 @@ name = "Claude Fable 5"
 context = 1000000
 
 [pricing]
-cache_read = 0.337
-cache_write = 4.2125
-input = 3.37
-output = 16.85
+cache_read = 0.34
+cache_write = 4.25
+input = 3.4
+output = 17

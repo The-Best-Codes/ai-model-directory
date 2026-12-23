@@ -1,0 +1,13 @@
+id = "qwen-image-2.0-pro"
+name = "Qwen-Image 2.0 Pro"
+release_date = "1772496000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,6 +1,6 @@
 id = "llama-3.3-70b-instruct"
 name = "llama-3.3-70b-instruct"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false

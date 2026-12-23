@@ -1,0 +1,21 @@
+id = "voxtral-mini-transcribe-3-1"
+name = "Voxtral Mini Transcribe 3.1"
+release_date = "1797811200"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 0
+output = 0
+reasoning = 0

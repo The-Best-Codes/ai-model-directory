@@ -1,0 +1,12 @@
+id = "inworld-tts-2-flash"
+name = "Inworld TTS-2 Flash"
+release_date = "1797906119"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]

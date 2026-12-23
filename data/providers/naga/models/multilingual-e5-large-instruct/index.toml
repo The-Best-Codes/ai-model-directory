@@ -1,0 +1,18 @@
+id = "multilingual-e5-large-instruct"
+name = "Multilingual E5 Large Instruct"
+release_date = "1707350400"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0

@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-nano-30b-a3b"
-name = "NVIDIA: Nemotron 3 Nano 30B A3B"
+name = "nemotron-nano-3-30b"
 open_weights = true
 
 [features]
@@ -10,7 +10,7 @@ temperature = false
 tool_call = false
 
 [limit]
-context = 262144
+context = 256000
 output = 8000
 
 [modalities]

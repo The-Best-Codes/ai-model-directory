@@ -1,5 +1,4 @@
 id = "minimax-m2.7:128k-context"
-knowledge_cutoff = "1772323200"
 name = "MiniMax M2.7 (128K Context)"
 release_date = "1773792000"
 

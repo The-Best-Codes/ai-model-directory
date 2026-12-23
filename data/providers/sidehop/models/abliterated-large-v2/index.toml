@@ -1,0 +1,15 @@
+id = "abliterated-large-v2"
+name = "abliterated-large-v2"
+release_date = "1786665600"
+
+[features]
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[pricing]
+input = 1.85
+output = 3.1

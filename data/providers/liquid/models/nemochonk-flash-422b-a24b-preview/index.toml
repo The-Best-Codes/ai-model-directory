@@ -1,6 +1,6 @@
 id = "nemochonk-flash-422b-a24b-preview"
 name = "nemochonk-flash-422b-a24b-preview"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.105230685
-input = 0.105230685
-output = 0.3006591
+cache_read = 0.105219345
+input = 0.105219345
+output = 0.3006267

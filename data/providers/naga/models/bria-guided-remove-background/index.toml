@@ -1,0 +1,13 @@
+id = "bria-guided-remove-background"
+name = "Bria Guided Remove Background"
+release_date = "1791602884"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

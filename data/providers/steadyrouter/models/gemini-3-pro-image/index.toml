@@ -17,7 +17,3 @@ output = 32768
 [modalities]
 input = [ "image", "text" ]
 output = [ "image", "text" ]
-
-[pricing]
-input = 1.7417359664
-output = 104.504157984

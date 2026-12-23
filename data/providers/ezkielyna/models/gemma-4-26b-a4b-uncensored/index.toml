@@ -2,5 +2,5 @@ id = "gemma-4-26b-a4b-uncensored"
 name = "gemma-4-26b-a4b-uncensored"
 
 [pricing]
-input = 0.472182583386
-output = 2.20122076723
+input = 0.471906339743
+output = 2.19993297461

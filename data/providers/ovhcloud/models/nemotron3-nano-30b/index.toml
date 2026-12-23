@@ -1,6 +1,6 @@
 id = "nemotron3-nano-30b"
 name = "nemotron3-nano-30b"
-release_date = "1794912820"
+release_date = "1794873600"
 
 [features]
 attachment = false

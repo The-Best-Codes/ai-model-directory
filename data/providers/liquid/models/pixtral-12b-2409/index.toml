@@ -1,6 +1,6 @@
 id = "pixtral-12b-2409"
 name = "pixtral-12b-2409"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14996505
-input = 0.14996505
-output = 0.14996505
+cache_read = 0.1497045
+input = 0.1497045
+output = 0.1497045

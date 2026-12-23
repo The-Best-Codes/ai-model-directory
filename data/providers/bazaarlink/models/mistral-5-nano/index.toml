@@ -1,0 +1,19 @@
+id = "mistral-5-nano"
+name = "Mistral 5 Nano"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0125
+input = 0.105
+output = 0.3

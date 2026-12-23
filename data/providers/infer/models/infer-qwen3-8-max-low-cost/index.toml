@@ -1,0 +1,17 @@
+id = "infer/qwen3.8-max:low-cost"
+name = "qwen3.8-max (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.36
+cache_write = 3.55
+input = 2.84
+output = 8.51

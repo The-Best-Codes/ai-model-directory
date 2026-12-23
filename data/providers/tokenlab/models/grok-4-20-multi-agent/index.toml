@@ -1,6 +1,6 @@
 id = "grok-4.20-multi-agent"
 name = "grok-4.20-multi-agent"
-release_date = "1797766770"
+release_date = "1797945500"
 
 [features]
 attachment = true

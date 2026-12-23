@@ -1,6 +1,6 @@
 id = "qwen3.8-max:64k-context"
 name = "Qwen3.8 Max (64K Context)"
-release_date = "1788480000"
+release_date = "1788393600"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2
+cache_read = 0.25
 input = 2
 output = 6

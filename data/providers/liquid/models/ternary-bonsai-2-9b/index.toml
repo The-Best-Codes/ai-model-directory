@@ -1,6 +1,6 @@
 id = "ternary-bonsai-2-9b"
 name = "ternary-bonsai-2-9b"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03993408
-input = 0.07986816
-output = 0.12978576
+cache_read = 0.03994408
+input = 0.07988816
+output = 0.12981826

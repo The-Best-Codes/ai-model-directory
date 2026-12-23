@@ -1,5 +1,0 @@
-id = "luma-uni-1"
-name = "luma-uni-1 (Image)"
-
-[modalities]
-output = [ "image" ]

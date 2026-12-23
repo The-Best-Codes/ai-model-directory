@@ -1,0 +1,10 @@
+id = "happyoyster-1-5"
+name = "HappyOyster 1.5"
+release_date = "1797897600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]

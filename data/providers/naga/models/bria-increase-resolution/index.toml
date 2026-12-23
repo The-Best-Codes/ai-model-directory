@@ -1,0 +1,13 @@
+id = "bria-increase-resolution"
+name = "Bria Increase Resolution"
+release_date = "1788767366"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

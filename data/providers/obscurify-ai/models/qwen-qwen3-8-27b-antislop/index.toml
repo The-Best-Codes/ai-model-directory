@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-antislop"
-name = "Qwen 3.8 27B Antislop"
+name = "Qwen 3.8 27B Antislop (Aoru AI)"
 
 [features]
 attachment = true

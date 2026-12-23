@@ -1,0 +1,7 @@
+id = "openrouter/resembleai/chatterbox-multilingual"
+name = "Resemble AI: Chatterbox Multilingual"
+release_date = "1797999021"
+
+[limit]
+context = 4096
+output = 3686

@@ -1,0 +1,16 @@
+id = "assemblyai-stt-3-7"
+name = "AssemblyAI STT 3.7"
+release_date = "1795737600"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

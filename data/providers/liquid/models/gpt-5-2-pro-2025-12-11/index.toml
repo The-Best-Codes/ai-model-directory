@@ -1,6 +1,6 @@
 id = "gpt-5.2-pro-2025-12-11"
 name = "gpt-5.2-pro-2025-12-11"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 21.039501
-input = 21.039501
-output = 168.316008
+cache_read = 20.951784
+input = 20.951784
+output = 167.614272

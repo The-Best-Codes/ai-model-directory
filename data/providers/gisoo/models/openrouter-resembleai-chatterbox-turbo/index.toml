@@ -1,0 +1,7 @@
+id = "openrouter/resembleai/chatterbox-turbo"
+name = "Resemble AI: Chatterbox Turbo"
+release_date = "1797999021"
+
+[limit]
+context = 4096
+output = 3686

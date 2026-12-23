@@ -1,6 +1,6 @@
 id = "deepseek-r1-0528-turbo"
 name = "deepseek-r1-0528-turbo"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.001722
-input = 1.001722
-output = 3.005166
+cache_read = 0.998911
+input = 0.998911
+output = 2.996733

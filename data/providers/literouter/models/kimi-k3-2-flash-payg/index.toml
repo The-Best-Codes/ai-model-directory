@@ -1,0 +1,13 @@
+id = "kimi-k3.2-flash:payg"
+name = "Kimi K3.2 Flash (Pay As You Go)"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0083
+input = 0.0661
+output = 0.2641

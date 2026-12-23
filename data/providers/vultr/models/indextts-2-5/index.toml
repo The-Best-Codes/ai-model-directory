@@ -1,0 +1,10 @@
+id = "indextts-2.5"
+name = "IndexTTS 2.5"
+open_weights = true
+release_date = "1797950713"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]

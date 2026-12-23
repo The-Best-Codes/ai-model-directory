@@ -1,6 +1,6 @@
 id = "omnihuman-1-5"
 name = "omnihuman-1-5"
-release_date = "1797766770"
+release_date = "1797945500"
 
 [modalities]
 input = [ "text" ]

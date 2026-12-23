@@ -5,7 +5,10 @@ name = "flint-v1.1-free"
 attachment = false
 reasoning = false
 structured_output = false
-tool_call = false
+tool_call = true
+
+[limit]
+context = 262144
 
 [modalities]
 input = [ "text" ]

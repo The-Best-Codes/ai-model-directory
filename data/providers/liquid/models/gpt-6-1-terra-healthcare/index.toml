@@ -1,6 +1,6 @@
 id = "gpt-6.1-terra-healthcare"
 name = "gpt-6.1-terra-healthcare"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,7 +17,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0500301
-cache_write = 1.2507525
-input = 1.000602
-output = 5.00301
+cache_read = 0.050052
+cache_write = 1.2513
+input = 1.00104
+output = 5.0052

@@ -18,5 +18,5 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.10707
-output = 0.160605
+input = 0.1069
+output = 0.16035

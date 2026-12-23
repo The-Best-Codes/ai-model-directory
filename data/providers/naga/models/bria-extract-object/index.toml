@@ -1,0 +1,13 @@
+id = "bria-extract-object"
+name = "Bria Extract Object"
+release_date = "1782675163"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

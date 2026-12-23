@@ -1,6 +1,6 @@
 id = "deepseek-r1-distill-qwen-32b"
 name = "deepseek-r1-distill-qwen-32b"
-release_date = "1797919490"
+release_date = "1798003762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.26989038
-input = 0.26989038
-output = 0.26989038
+cache_read = 0.26947809
+input = 0.26947809
+output = 0.26947809

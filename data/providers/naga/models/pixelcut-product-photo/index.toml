@@ -1,0 +1,13 @@
+id = "pixelcut-product-photo"
+name = "Pixelcut Product Photo"
+release_date = "1785257000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

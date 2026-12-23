@@ -1,5 +1,2 @@
 id = "gpt-6-luna-pro"
 name = "gpt-6-luna-pro"
-
-[features]
-tool_call = true

@@ -5,7 +5,7 @@ name = "UnslopNemo 12B"
 attachment = true
 reasoning = false
 temperature = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1024000

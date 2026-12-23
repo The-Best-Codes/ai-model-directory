@@ -2,6 +2,6 @@ id = "glm-5.3-flash-abliterated"
 name = "glm-5.3-flash-abliterated"
 
 [pricing]
-cache_read = 0.0440242654892
-input = 0.211316812455
-output = 0.880486789001
+cache_read = 0.0439985097246
+input = 0.211193184587
+output = 0.879971672844

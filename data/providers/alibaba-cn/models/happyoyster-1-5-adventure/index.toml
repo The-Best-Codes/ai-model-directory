@@ -1,0 +1,11 @@
+id = "happyoyster-1.5-adventure"
+last_updated = "1797948849"
+name = "HappyOyster-1.5-Adventure"
+release_date = "1797948849"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

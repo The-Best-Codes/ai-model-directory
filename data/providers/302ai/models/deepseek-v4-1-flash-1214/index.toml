@@ -1,0 +1,18 @@
+id = "deepseek-v4.1-flash-1214"
+last_updated = "1797939945"
+name = "deepseek-v4.1-flash-1214"
+release_date = "1797939724"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.3
+output = 1.2

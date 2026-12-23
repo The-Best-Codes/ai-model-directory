@@ -1,10 +1,11 @@
 id = "thinkingmachines/Inkling-2-Mini"
 name = "Inkling: 2 Mini"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = true
 

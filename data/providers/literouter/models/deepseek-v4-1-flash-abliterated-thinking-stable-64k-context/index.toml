@@ -1,0 +1,9 @@
+id = "deepseek-v4.1-flash-abliterated-thinking-stable:64k-context"
+name = "DeepSeek V4.1 Flash Abliterated Thinking Stable (64K Context)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0.44
+output = 1.32

@@ -1,0 +1,9 @@
+id = "deepseek-flash-thinking:free"
+name = "DeepSeek Flash Thinking (Free)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0
