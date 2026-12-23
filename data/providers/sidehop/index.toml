@@ -1,0 +1,7 @@
+name = "Sidehop"
+website = "https://sidehop.com"
+apiBaseUrl = "https://api.sidehop.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["SIDEHOP_API_KEY"]

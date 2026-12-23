@@ -187,6 +187,7 @@ import { scalewayProvider } from "./scaleway.ts";
 import { scxAiProvider } from "./scx-ai.ts";
 import { seaLionProvider } from "./sea-lion.ts";
 import { sensenovaTokenPlanProvider } from "./sensenova-token-plan.ts";
+import { sidehopProvider } from "./sidehop.ts";
 import { sokkanProvider } from "./sokkan.ts";
 import { sparrowcodesProvider } from "./sparrowcodes.ts";
 import { spekaProvider } from "./speka.ts";
@@ -430,6 +431,7 @@ export const providers: ProviderDefinition[] = [
   scxAiProvider,
   seaLionProvider,
   sensenovaTokenPlanProvider,
+  sidehopProvider,
   sokkanProvider,
   sparrowcodesProvider,
   spekaProvider,
