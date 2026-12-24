@@ -1,0 +1,10 @@
+id = "p-image-upscale"
+name = "P-Image Upscale"
+release_date = "1773964800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

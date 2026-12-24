@@ -1,6 +1,6 @@
 id = "openai/gpt-5.5:flex"
 name = "openai/gpt-5.5:flex"
-release_date = "1777051893"
+release_date = "1776988800"
 
 [features]
 attachment = true

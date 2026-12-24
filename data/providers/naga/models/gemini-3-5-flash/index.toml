@@ -13,7 +13,7 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "audio", "file", "image", "text" ]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

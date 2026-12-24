@@ -1,0 +1,14 @@
+id = "klingai/kling-4.5-preview"
+name = "KlingAI: Kling 4.5 Preview"
+release_date = "1797521255"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 20000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

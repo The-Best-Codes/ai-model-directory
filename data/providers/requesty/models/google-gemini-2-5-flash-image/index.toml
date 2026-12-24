@@ -1,6 +1,6 @@
 id = "google/gemini-2.5-flash-image"
 name = "google/gemini-2.5-flash-image"
-release_date = "1759870431"
+release_date = "1759795200"
 
 [features]
 attachment = true

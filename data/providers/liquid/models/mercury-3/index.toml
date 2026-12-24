@@ -1,6 +1,6 @@
 id = "mercury-3"
 name = "mercury-3"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01000422
-input = 0.1000422
-output = 0.3501477
+cache_read = 0.00999138
+input = 0.0999138
+output = 0.3496983

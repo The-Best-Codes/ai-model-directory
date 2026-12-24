@@ -1,0 +1,12 @@
+id = "mai-transcribe-2.5"
+name = "mai-transcribe-2.5"
+release_date = "1798090332"
+
+[limit]
+context = 1
+input = 1
+output = 1
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

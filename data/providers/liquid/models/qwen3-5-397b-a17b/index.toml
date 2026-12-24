@@ -1,6 +1,6 @@
 id = "qwen3.5-397b-a17b"
 name = "qwen3.5-397b-a17b"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2375
-input = 0.2375
-output = 1.425
+cache_read = 0.25
+input = 0.25
+output = 1.5

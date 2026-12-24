@@ -1,0 +1,13 @@
+id = "heygen-lipsync-speed"
+name = "HeyGen Lipsync Speed"
+release_date = "1776124800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

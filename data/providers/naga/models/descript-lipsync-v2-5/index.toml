@@ -1,0 +1,13 @@
+id = "descript-lipsync-v2.5"
+name = "Descript Lip Sync 2.5"
+release_date = "1796688000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

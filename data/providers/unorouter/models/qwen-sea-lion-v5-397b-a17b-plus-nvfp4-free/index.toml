@@ -1,0 +1,19 @@
+id = "qwen-sea-lion-v5-397b-a17b-plus-nvfp4:free"
+name = "qwen-sea-lion-v5-397b-a17b-plus-nvfp4:free"
+release_date = "1794960000"
+
+[features]
+attachment = false
+reasoning = true
+
+[limit]
+context = 262144
+input = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

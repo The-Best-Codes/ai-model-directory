@@ -1,0 +1,5 @@
+id = "gemini-4-carbon-elite-thinking:metered"
+name = "Gemini 4 Carbon Elite Thinking (Metered)"
+
+[modalities]
+output = [ "text" ]

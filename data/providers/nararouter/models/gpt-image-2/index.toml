@@ -2,9 +2,9 @@ id = "gpt-image-2"
 name = "GPT Image 2"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

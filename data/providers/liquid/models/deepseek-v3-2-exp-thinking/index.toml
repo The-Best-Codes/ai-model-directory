@@ -1,6 +1,6 @@
 id = "deepseek-v3.2-exp-thinking"
 name = "deepseek-v3.2-exp-thinking"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.27934648
-input = 0.27934648
-output = 0.41901972
+cache_read = 0.27948116
+input = 0.27948116
+output = 0.41922174

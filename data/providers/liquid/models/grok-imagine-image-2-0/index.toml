@@ -1,6 +1,6 @@
 id = "grok-imagine-image-2-0"
 name = "grok-imagine-image-2-0"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [limit]
 context = 3072

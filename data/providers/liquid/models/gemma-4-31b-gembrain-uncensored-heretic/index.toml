@@ -1,6 +1,6 @@
 id = "gemma-4-31b-gembrain-uncensored-heretic"
 name = "gemma-4-31b-gembrain-uncensored-heretic"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.153155448
-input = 0.306310896
-output = 0.306310896
+cache_read = 0.153020196
+input = 0.306040392
+output = 0.306040392

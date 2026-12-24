@@ -6,5 +6,5 @@ release_date = "1797552000"
 attachment = true
 
 [modalities]
-input = [ "audio", "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

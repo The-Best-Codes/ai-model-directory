@@ -1,0 +1,10 @@
+id = "bria-blur-background"
+name = "Bria Blur Background"
+release_date = "1798084248"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

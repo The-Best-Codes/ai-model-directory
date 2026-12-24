@@ -1,6 +1,6 @@
 id = "qwen-sea-lion-v4.5-27b-it:free"
 name = "qwen-sea-lion-v4.5-27b-it:free"
-release_date = "1769904000"
+release_date = "1778716800"
 
 [features]
 attachment = true

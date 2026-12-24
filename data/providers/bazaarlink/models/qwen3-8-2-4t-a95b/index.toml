@@ -7,7 +7,7 @@ reasoning = true
 
 [limit]
 context = 1000000
-output = 900000
+output = 131072
 
 [modalities]
 input = [ "text" ]

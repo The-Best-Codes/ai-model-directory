@@ -5,7 +5,7 @@ name = "Claude Haiku 4.5"
 context = 200000
 
 [pricing]
-cache_read = 0.0315
-cache_write = 0.39375
-input = 0.315
-output = 1.575
+cache_read = 0.0308
+cache_write = 0.385
+input = 0.308
+output = 1.54

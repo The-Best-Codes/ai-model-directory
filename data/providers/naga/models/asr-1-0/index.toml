@@ -1,0 +1,17 @@
+id = "asr-1.0"
+name = "MiniMax ASR 1.0"
+release_date = "1798005241"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

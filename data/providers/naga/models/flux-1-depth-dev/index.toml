@@ -1,0 +1,10 @@
+id = "flux-1-depth-dev"
+name = "FLUX.1 Depth [dev]"
+release_date = "1732147200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

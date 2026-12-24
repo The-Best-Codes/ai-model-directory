@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-synthia"
 name = "qwen3.8-27b-synthia"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04995375
-input = 0.0999075
-output = 0.599445
+cache_read = 0.05009845
+input = 0.1001969
+output = 0.6011814

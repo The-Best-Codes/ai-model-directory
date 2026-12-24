@@ -9,14 +9,14 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 1000000
-output = 384000
+context = 1048576
+output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14425490205
-input = 1.63061467058
-output = 3.26122934116
+cache_read = 0.15275861029
+input = 1.7305520886
+output = 3.4611041772

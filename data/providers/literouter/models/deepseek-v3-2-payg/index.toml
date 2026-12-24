@@ -1,4 +1,5 @@
 id = "deepseek-v3.2:payg"
+knowledge_cutoff = "1719792000"
 name = "DeepSeek V3.2 (Pay As You Go)"
 release_date = "1764547200"
 
@@ -18,6 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0161
-input = 0.0711
-output = 0.1039
+cache_read = 0.0167
+input = 0.0626
+output = 0.0914

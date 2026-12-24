@@ -1,0 +1,9 @@
+id = "deepseek-v4.1-flash-1214-unrestricted-thinking:free"
+name = "DeepSeek V4.1 Flash 1214 Unrestricted Thinking (Free)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

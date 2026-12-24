@@ -1,0 +1,13 @@
+id = "sync-lipsync-1.9"
+name = "sync Lipsync 1.9"
+release_date = "1736726400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

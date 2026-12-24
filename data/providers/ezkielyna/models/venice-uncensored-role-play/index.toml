@@ -2,6 +2,6 @@ id = "venice-uncensored-role-play"
 name = "venice-uncensored-role-play"
 
 [pricing]
-cache_read = 0.117113867678
-input = 0.780759117857
-output = 3.12303647143
+cache_read = 0.117092643885
+input = 0.780617625903
+output = 3.12247050361

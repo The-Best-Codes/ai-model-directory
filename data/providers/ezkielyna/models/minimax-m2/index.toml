@@ -2,6 +2,6 @@ id = "minimax-m2"
 name = "minimax-m2"
 
 [pricing]
-cache_read = 0.0702683206071
-input = 0.468455470714
-output = 1.87382188286
+cache_read = 0.0702555863313
+input = 0.468370575542
+output = 1.87348230217

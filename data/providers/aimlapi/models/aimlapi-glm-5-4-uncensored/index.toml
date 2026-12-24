@@ -1,0 +1,10 @@
+id = "aimlapi/glm-5.4-uncensored"
+name = "GLM 5.4 Uncensored"
+release_date = "1797984000"
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

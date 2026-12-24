@@ -1,0 +1,13 @@
+id = "sync-react-1"
+name = "sync React-1"
+release_date = "1765324800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

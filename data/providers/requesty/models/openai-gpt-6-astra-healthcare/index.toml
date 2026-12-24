@@ -1,6 +1,6 @@
 id = "openai/gpt-6-astra-healthcare"
 name = "openai/gpt-6-astra-healthcare"
-release_date = "1792179292"
+release_date = "1792108800"
 
 [features]
 attachment = true

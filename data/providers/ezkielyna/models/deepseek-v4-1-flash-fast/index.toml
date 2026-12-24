@@ -2,6 +2,6 @@ id = "deepseek-v4.1-flash-fast"
 name = "deepseek-v4.1-flash-fast"
 
 [pricing]
-cache_read = 0.00624794676473
-input = 0.0437225106
-output = 0.281074531643
+cache_read = 0.00624681448953
+input = 0.0437145870506
+output = 0.281023594313

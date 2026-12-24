@@ -1,5 +1,5 @@
 id = "z-ai/glm-5"
-name = "GLM 5"
+name = "GLM 5 (Amazon Bedrock)"
 
 [features]
 attachment = false
@@ -12,7 +12,5 @@ context = 200000
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.1989
-cache_write = 1.25775
-input = 1.0062
-output = 3.2058
+input = 1.3
+output = 4.16

@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1214-ultrafast"
-name = "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast"
+name = "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast (new)"
 release_date = "1797811200"
 
 [features]

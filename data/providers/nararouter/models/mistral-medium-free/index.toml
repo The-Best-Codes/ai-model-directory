@@ -3,7 +3,7 @@ name = "Mistral Medium Free"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 256000
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0139626473659
-input = 0.14965602809
-output = 0.748280140507
+cache_read = 0.0139489885781
+input = 0.149509628924
+output = 0.747548144675

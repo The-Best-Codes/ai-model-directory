@@ -1,4 +1,5 @@
 id = "gemini-3.8-flash-lite-tts"
+knowledge_cutoff = "1735689600"
 last_updated = "1790035200"
 name = "Gemini 3.8 Flash Lite TTS"
 open_weights = false

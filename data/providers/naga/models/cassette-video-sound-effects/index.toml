@@ -1,0 +1,13 @@
+id = "cassette-video-sound-effects"
+name = "Cassette Video Sound Effects"
+release_date = "1743984000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,6 +1,6 @@
 id = "coding-router:high"
 name = "coding-router:high"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1101749
-input = 1.101749
-output = 2.203498
+cache_read = 0.10981498
+input = 1.0981498
+output = 2.1962996

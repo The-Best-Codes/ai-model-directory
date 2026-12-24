@@ -2,6 +2,6 @@ id = "deepseek-v4.1-flash-uncensored"
 name = "deepseek-v4.1-flash-uncensored"
 
 [pricing]
-cache_read = 0.0232313664608
-input = 0.309715495371
-output = 1.24145013325
+cache_read = 0.0232271563897
+input = 0.309659367623
+output = 1.24122515323

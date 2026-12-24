@@ -1,6 +1,6 @@
 id = "hermes-medium"
 name = "hermes-medium"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2003442
-input = 0.6010326
-output = 1.1018931
+cache_read = 0.1995074
+input = 0.5985222
+output = 1.0972907

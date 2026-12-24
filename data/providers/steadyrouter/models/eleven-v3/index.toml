@@ -2,7 +2,7 @@ id = "eleven_v3"
 name = "eleven_v3"
 
 [pricing]
-cache_read = 104.479167456
-cache_write = 130.59895932
-input = 104.479167456
-output = 104.479167456
+cache_read = 104.483491392
+cache_write = 130.60436424
+input = 104.483491392
+output = 104.483491392

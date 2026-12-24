@@ -1,0 +1,5 @@
+id = "step-3.7-flash"
+name = "step-3.7-flash"
+
+[features]
+tool_call = true

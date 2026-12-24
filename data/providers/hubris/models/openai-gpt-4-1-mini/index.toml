@@ -1,6 +1,6 @@
 id = "openai/gpt-4.1-mini"
 name = "OpenAI: GPT-4.1 Mini"
-release_date = "1797787617"
+release_date = "1798055361"
 
 [features]
 attachment = true

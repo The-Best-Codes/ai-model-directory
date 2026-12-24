@@ -1,6 +1,6 @@
 id = "gemma-4-26b-a4b-it-luminous"
 name = "gemma-4-26b-a4b-it-luminous"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06013602
-input = 0.12027204
-output = 0.38086146
+cache_read = 0.06007398
+input = 0.12014796
+output = 0.38046854

@@ -1,0 +1,7 @@
+id = "happywan-prime"
+name = "happywan-prime"
+release_date = "1796688000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

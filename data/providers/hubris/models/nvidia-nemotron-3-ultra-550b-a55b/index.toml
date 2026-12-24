@@ -1,6 +1,6 @@
 id = "nvidia/nemotron-3-ultra-550b-a55b"
 name = "NVIDIA: Nemotron 3 Ultra"
-release_date = "1797478537"
+release_date = "1798085347"
 
 [features]
 attachment = false

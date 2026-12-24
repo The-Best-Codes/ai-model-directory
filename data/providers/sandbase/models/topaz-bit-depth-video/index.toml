@@ -1,0 +1,7 @@
+id = "topaz/bit-depth/video"
+name = "Topaz Bit Depth Video"
+release_date = "1797388081"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

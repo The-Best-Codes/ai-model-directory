@@ -3,5 +3,5 @@ name = "claude-sonnet-5-6"
 release_date = "1797897600"
 
 [pricing]
-input = 0.60679
-output = 2.427161
+input = 1.4
+output = 7

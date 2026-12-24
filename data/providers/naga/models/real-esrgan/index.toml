@@ -1,0 +1,10 @@
+id = "real-esrgan"
+name = "Real-ESRGAN"
+release_date = "1655856000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

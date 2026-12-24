@@ -1,6 +1,6 @@
 id = "azure/gpt-5.4@westeurope"
 name = "azure/gpt-5.4@westeurope"
-release_date = "1772734352"
+release_date = "1772668800"
 
 [features]
 attachment = true

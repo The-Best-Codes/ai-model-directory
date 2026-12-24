@@ -1,4 +1,5 @@
 id = "gemini-3.8-flash"
+knowledge_cutoff = "1772323200"
 last_updated = "1788307200"
 name = "Gemini 3.8 Flash"
 open_weights = false

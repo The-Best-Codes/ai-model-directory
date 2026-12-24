@@ -1,4 +1,5 @@
 id = "gemini-nano-banana-3"
+knowledge_cutoff = "1772323200"
 last_updated = "1796688000"
 name = "Nano Banana 3"
 open_weights = false

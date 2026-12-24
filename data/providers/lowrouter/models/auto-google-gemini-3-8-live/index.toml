@@ -9,7 +9,7 @@ tool_call = true
 input = [ "audio", "image", "text" ]
 
 [pricing]
-cache_read = 0.761859291248
-cache_write = 0.761859291248
-input = 0.761859291248
-output = 4.57115574749
+cache_read = 0.761231407062
+cache_write = 0.761231407062
+input = 0.761231407062
+output = 4.56738523765

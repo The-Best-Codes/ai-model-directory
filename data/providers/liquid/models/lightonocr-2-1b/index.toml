@@ -1,6 +1,6 @@
 id = "lightonocr-2-1b"
 name = "lightonocr-2-1b"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.08926312
-input = 0.17852624
-output = 0.346550936
+cache_read = 0.089277935
+input = 0.178555871
+output = 0.346608455

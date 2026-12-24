@@ -3,7 +3,7 @@ name = "Kimi K3.1 Pro Abliterated"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.190152785139
-input = 1.74294042858
-output = 3.42356507301
+cache_read = 0.189966770519
+input = 1.74123541857
+output = 3.42021601264

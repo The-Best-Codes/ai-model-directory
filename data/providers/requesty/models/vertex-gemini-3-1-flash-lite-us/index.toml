@@ -1,6 +1,6 @@
 id = "vertex/gemini-3.1-flash-lite@us"
 name = "vertex/gemini-3.1-flash-lite@us"
-release_date = "1778168828"
+release_date = "1778112000"
 
 [features]
 attachment = true

@@ -1,0 +1,10 @@
+id = "marigold-v2"
+name = "Marigold V2 Depth"
+release_date = "1787871280"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

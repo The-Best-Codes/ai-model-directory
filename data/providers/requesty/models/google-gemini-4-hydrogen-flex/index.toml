@@ -1,6 +1,6 @@
 id = "google/gemini-4-hydrogen:flex"
 name = "google/gemini-4-hydrogen:flex"
-release_date = "1794508014"
+release_date = "1794441600"
 
 [features]
 attachment = true

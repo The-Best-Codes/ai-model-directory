@@ -2,7 +2,7 @@ id = "qwen3-rerank"
 name = "qwen3-rerank"
 
 [pricing]
-cache_read = 0.1088324661
-cache_write = 0.136040582625
-input = 0.1088324661
+cache_read = 0.1088369702
+cache_write = 0.13604621275
+input = 0.1088369702
 output = 0

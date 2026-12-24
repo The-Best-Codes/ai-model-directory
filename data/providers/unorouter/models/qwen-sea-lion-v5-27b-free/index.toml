@@ -1,8 +1,14 @@
 id = "qwen-sea-lion-v5-27b:free"
 name = "qwen-sea-lion-v5-27b:free"
+release_date = "1794960000"
 
 [features]
 attachment = false
+reasoning = true
+
+[limit]
+context = 262144
+input = 262144
 
 [modalities]
 input = [ "text" ]

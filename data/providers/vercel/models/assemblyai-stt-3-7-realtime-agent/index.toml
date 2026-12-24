@@ -1,0 +1,13 @@
+id = "assemblyai/stt-3.7-realtime-agent"
+name = "STT-3.7 Realtime Agent"
+release_date = "1797897600"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

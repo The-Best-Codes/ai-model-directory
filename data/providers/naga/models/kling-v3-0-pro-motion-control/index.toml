@@ -1,0 +1,13 @@
+id = "kling-v3.0-pro-motion-control"
+name = "Kling 3.0 Pro Motion Control"
+release_date = "1772668800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

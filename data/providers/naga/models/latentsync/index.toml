@@ -1,0 +1,13 @@
+id = "latentsync"
+name = "LatentSync"
+release_date = "1742860800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

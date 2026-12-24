@@ -1,9 +1,9 @@
 id = "claude-sonnet-latest"
 name = "claude-sonnet-latest"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
-attachment = true
+attachment = false
 structured_output = true
 tool_call = true
 
@@ -13,10 +13,10 @@ input = 1000000
 output = 32768
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1002172
-input = 2.004344
-output = 10.02172
+cache_read = 0.0998547
+input = 1.997094
+output = 9.98547

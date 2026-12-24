@@ -1,0 +1,7 @@
+id = "happywan"
+name = "happywan"
+release_date = "1796688000"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

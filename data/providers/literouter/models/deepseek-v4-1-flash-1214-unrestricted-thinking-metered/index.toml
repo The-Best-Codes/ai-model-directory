@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-1214-unrestricted-thinking:metered"
+name = "DeepSeek V4.1 Flash 1214 Unrestricted Thinking (Metered)"
+
+[modalities]
+output = [ "text" ]

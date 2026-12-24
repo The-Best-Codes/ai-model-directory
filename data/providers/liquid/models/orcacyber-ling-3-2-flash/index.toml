@@ -1,6 +1,6 @@
 id = "orcacyber-ling-3.2-flash"
 name = "orcacyber-ling-3.2-flash"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11980296
-input = 0.5990148
-output = 1.7970444
+cache_read = 0.11979324
+input = 0.5989662
+output = 1.7968986

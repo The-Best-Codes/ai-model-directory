@@ -1,0 +1,10 @@
+id = "google-virtual-try-on"
+name = "Google Virtual Try-On"
+release_date = "1787613791"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -2,7 +2,7 @@ id = "gpt-6.1-terra-official"
 name = "gpt-6.1-terra-official"
 
 [pricing]
-cache_read = 0.0834879192
-cache_write = 1.04359899
-input = 0.834879192
-output = 4.17439596
+cache_read = 0.0834913744
+cache_write = 1.04364218
+input = 0.834913744
+output = 4.17456872

@@ -1,6 +1,6 @@
 id = "vertex/claude-opus-5-5@us"
 name = "vertex/claude-opus-5-5@us"
-release_date = "1790098200"
+release_date = "1790035200"
 
 [features]
 attachment = true

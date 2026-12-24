@@ -1,4 +1,5 @@
 id = "claude-sonnet-4.5-stable:metered:full-context"
+knowledge_cutoff = "1738281600"
 name = "Claude Sonnet 4.5 Stable (Metered, Full Context)"
 release_date = "1759104000"
 

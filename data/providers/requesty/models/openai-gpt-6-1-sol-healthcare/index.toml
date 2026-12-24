@@ -1,6 +1,6 @@
 id = "openai/gpt-6.1-sol-healthcare"
 name = "openai/gpt-6.1-sol-healthcare"
-release_date = "1793049919"
+release_date = "1792972800"
 
 [features]
 attachment = true

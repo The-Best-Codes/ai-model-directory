@@ -1,6 +1,6 @@
 id = "nvidia-nemotron-3-ultra-550b-a55b-bf16"
 name = "nvidia-nemotron-3-ultra-550b-a55b-bf16"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.25047125
-input = 0.25047125
-output = 2.00377
+cache_read = 0.2497595
+input = 0.2497595
+output = 1.998076

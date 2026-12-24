@@ -1,6 +1,6 @@
 id = "gemini-nano-banana-3"
 name = "gemini-nano-banana-3"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15016785
-input = 1.5016785
-output = 7.5083925
+cache_read = 0.1500966
+input = 1.500966
+output = 7.50483

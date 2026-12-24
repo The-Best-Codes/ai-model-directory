@@ -1,5 +1,2 @@
 id = "inkling-2-small-uncensored"
 name = "inkling-2-small-uncensored"
-
-[features]
-tool_call = true

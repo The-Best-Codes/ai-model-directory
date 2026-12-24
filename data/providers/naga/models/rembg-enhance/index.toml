@@ -1,0 +1,10 @@
+id = "rembg-enhance"
+name = "Rembg Enhance"
+release_date = "1746761352"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

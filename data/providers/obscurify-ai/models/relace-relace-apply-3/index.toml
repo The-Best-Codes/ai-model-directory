@@ -12,5 +12,5 @@ context = 256000
 input = [ "text" ]
 
 [pricing]
-input = 0.9945
-output = 1.4625
+input = 1.105
+output = 1.625

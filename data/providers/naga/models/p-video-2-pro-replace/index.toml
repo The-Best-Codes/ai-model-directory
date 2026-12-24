@@ -1,0 +1,10 @@
+id = "p-video-2-pro-replace"
+name = "P-Video 2 Pro Replace"
+release_date = "1793577600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

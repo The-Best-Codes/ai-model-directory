@@ -1,6 +1,6 @@
 id = "azure/gpt-6.2-astra@swedencentral"
 name = "azure/gpt-6.2-astra@swedencentral"
-release_date = "1794951158"
+release_date = "1794873600"
 
 [features]
 attachment = true

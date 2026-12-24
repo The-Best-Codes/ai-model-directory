@@ -1,6 +1,6 @@
 id = "qwen-audio-3-1-understanding"
 name = "qwen-audio-3-1-understanding"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.8987247
-input = 0.8987247
-output = 0.40941903
+cache_read = 0.8992773
+input = 0.8992773
+output = 0.40967077

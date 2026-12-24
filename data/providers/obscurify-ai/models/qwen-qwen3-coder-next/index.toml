@@ -1,5 +1,5 @@
 id = "qwen/qwen3-coder-next"
-name = "Qwen3 Coder Next"
+name = "Qwen3 Coder Next (Parasail)"
 
 [features]
 attachment = false
@@ -12,7 +12,6 @@ context = 262144
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.0819
-cache_write = 0.1755
-input = 0.1404
-output = 0.936
+cache_read = 0.091
+input = 0.156
+output = 1.04

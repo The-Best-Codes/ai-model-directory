@@ -2,7 +2,7 @@ id = "gpt-5.4-nano-official"
 name = "gpt-5.4"
 
 [pricing]
-cache_read = 0.01669758384
-cache_write = 0.208719798
-input = 0.1669758384
-output = 1.04359899
+cache_read = 0.01669827488
+cache_write = 0.208728436
+input = 0.1669827488
+output = 1.04364218

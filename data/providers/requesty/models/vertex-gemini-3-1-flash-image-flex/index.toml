@@ -1,6 +1,6 @@
 id = "vertex/gemini-3.1-flash-image:flex"
 name = "vertex/gemini-3.1-flash-image:flex"
-release_date = "1781754065"
+release_date = "1781740800"
 
 [features]
 attachment = true

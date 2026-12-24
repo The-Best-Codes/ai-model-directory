@@ -1,6 +1,6 @@
 id = "gemini-3.5-flash-lite"
 name = "gemini-3.5-flash-lite"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03006036
-input = 0.3006036
-output = 2.50503
+cache_read = 0.03002172
+input = 0.3002172
+output = 2.50181

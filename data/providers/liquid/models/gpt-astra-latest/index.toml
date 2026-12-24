@@ -1,6 +1,6 @@
 id = "gpt-astra-latest"
 name = "gpt-astra-latest"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,7 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.399134
-cache_write = 10.01571
-input = 7.98268
-output = 39.9134
+cache_read = 0.3999952
+input = 7.999904
+output = 39.99952

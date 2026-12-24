@@ -1,0 +1,19 @@
+id = "tensorx/z-ai/glm-5.4"
+name = "tensorx/z-ai/glm-5.4"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 64000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.263894238123
+input = 1.42096486589
+output = 4.46588835765

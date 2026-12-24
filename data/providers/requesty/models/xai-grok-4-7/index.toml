@@ -1,6 +1,6 @@
 id = "xai/grok-4.7"
 name = "xai/grok-4.7"
-release_date = "1790008976"
+release_date = "1789948800"
 
 [features]
 attachment = true

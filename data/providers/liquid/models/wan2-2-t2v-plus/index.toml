@@ -1,6 +1,6 @@
 id = "wan2.2-t2v-plus"
 name = "wan2.2-t2v-plus"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [limit]
 context = 3072

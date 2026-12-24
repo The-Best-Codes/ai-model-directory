@@ -1,0 +1,21 @@
+id = "notholy-phantom"
+name = "NotHoly Phantom"
+release_date = "1798054363"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.234
+input = 1.665
+output = 3.06

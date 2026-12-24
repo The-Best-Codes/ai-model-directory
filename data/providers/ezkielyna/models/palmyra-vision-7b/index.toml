@@ -2,6 +2,6 @@ id = "palmyra-vision-7b"
 name = "palmyra-vision-7b"
 
 [pricing]
-cache_read = 0.0351341603035
-input = 0.245730632121
-output = 0.936910941428
+cache_read = 0.0351277931656
+input = 0.245686099939
+output = 0.936741151084

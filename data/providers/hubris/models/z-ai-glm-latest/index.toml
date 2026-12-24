@@ -1,6 +1,6 @@
 id = "~z-ai/glm-latest"
 name = "Z.ai: GLM Latest"
-release_date = "1797275438"
+release_date = "1798059161"
 
 [features]
 attachment = true

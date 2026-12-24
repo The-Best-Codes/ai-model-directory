@@ -12,5 +12,5 @@ context = 32000
 input = [ "image", "text" ]
 
 [pricing]
-input = 4.16
-output = 22.88
+input = 5.2
+output = 28.6

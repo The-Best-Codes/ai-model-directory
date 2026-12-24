@@ -1,0 +1,10 @@
+id = "flux-video-upscale-v2"
+name = "FLUX Video Upscale V2"
+release_date = "1797897600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

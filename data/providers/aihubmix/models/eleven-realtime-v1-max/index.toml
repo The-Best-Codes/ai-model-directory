@@ -1,0 +1,16 @@
+id = "eleven_realtime_v1_max"
+name = "eleven_realtime_v1_max"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+
+[pricing]
+cache_read = 0
+input = 1.98
+output = 9.9

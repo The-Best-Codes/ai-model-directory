@@ -1,6 +1,6 @@
 id = "gemma-4-31b-styletune"
 name = "gemma-4-31b-styletune"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.153197676
-input = 0.306395352
-output = 0.306395352
+cache_read = 0.152636778
+input = 0.305273556
+output = 0.305273556

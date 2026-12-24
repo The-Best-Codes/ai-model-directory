@@ -1,6 +1,6 @@
 id = "qwen-text-embedding-v3"
 name = "qwen-text-embedding-v3"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [limit]
 context = 8192
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.06983921
+input = 0.07004606

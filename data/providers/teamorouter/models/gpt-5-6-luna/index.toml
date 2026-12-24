@@ -5,7 +5,7 @@ name = "GPT-5.6 Luna"
 context = 1000000
 
 [pricing]
-cache_read = 0.01144
-cache_write = 0.143
-input = 0.1144
-output = 0.6864
+cache_read = 0.0116
+cache_write = 0.145
+input = 0.116
+output = 0.696

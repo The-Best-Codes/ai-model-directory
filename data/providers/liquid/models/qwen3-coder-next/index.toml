@@ -1,6 +1,6 @@
 id = "qwen3-coder-next"
 name = "qwen3-coder-next"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11977476
-input = 0.11977476
-output = 0.7984984
+cache_read = 0.12004536
+input = 0.12004536
+output = 0.8003024

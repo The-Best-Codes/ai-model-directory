@@ -1,6 +1,6 @@
 id = "qwen-audio-3-1-tts-plus"
 name = "qwen-audio-3-1-tts-plus"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [limit]
 context = 8192

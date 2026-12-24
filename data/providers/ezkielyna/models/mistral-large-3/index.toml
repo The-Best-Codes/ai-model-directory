@@ -2,6 +2,6 @@ id = "mistral-large-3"
 name = "mistral-large-3"
 
 [pricing]
-cache_read = 0.0780759117857
-input = 0.780759117857
-output = 2.34227735357
+cache_read = 0.0780617625903
+input = 0.780617625903
+output = 2.34185287771

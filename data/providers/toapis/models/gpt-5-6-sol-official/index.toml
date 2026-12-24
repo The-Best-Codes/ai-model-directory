@@ -2,7 +2,7 @@ id = "gpt-5.6-sol-official"
 name = "gpt-5.6-sol-official"
 
 [pricing]
-cache_read = 0.3339516768
-cache_write = 4.17439596
-input = 3.339516768
-output = 16.69758384
+cache_read = 0.3339654976
+cache_write = 4.17456872
+input = 3.339654976
+output = 16.69827488

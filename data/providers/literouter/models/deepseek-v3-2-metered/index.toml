@@ -1,4 +1,5 @@
 id = "deepseek-v3.2:metered"
+knowledge_cutoff = "1719792000"
 name = "DeepSeek V3.2 (Metered)"
 release_date = "1764547200"
 

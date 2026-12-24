@@ -1,6 +1,6 @@
 id = "bedrock/gpt-6.3-astra@us-east-2"
 name = "bedrock/gpt-6.3-astra@us-east-2"
-release_date = "1797109195"
+release_date = "1797033600"
 
 [features]
 attachment = true

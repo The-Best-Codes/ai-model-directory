@@ -1,6 +1,6 @@
 id = "qwen4-35b-a3b-unc-fast"
 name = "qwen4-35b-a3b-unc-fast"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.018110625
-input = 0.181106247
-output = 1.095842882
+cache_read = 0.018074986
+input = 0.180749858
+output = 1.093686434

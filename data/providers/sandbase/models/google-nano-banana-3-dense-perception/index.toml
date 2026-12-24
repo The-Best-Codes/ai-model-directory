@@ -1,6 +1,0 @@
-id = "google/nano-banana-3/dense-perception"
-name = "Nano Banana 3 Dense Perception"
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "image" ]

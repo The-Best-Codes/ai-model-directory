@@ -1,0 +1,14 @@
+id = "z-ai/glm-5.4-ne"
+name = "z-ai/glm-5.4-ne"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.26
+input = 1.4
+output = 4.4

@@ -12,7 +12,8 @@ tool_call = false
 context = 8192
 
 [modalities]
-input = [ "audio", "file", "image", "text" ]
+input = [ "audio", "file", "image", "text", "video" ]
 
 [pricing]
 input = 0.1
+input_audio = 3.25

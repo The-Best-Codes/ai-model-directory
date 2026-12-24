@@ -1,6 +1,6 @@
 id = "vertex/gemini-4-neon"
 name = "vertex/gemini-4-neon"
-release_date = "1795082108"
+release_date = "1795046400"
 
 [features]
 attachment = true

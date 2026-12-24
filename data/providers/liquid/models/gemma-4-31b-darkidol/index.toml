@@ -1,6 +1,6 @@
 id = "gemma-4-31b-darkidol"
 name = "gemma-4-31b-darkidol"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.153380358
-input = 0.306760716
-output = 0.306760716
+cache_read = 0.153298044
+input = 0.306596088
+output = 0.306596088

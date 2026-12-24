@@ -1,0 +1,14 @@
+id = "elevenlabs-v4"
+name = "Elevenlabs v4"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

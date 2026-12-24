@@ -1,0 +1,9 @@
+id = "deepseek-v4.1-flash-1214-unrestricted:32k-context"
+name = "DeepSeek V4.1 Flash 1214 Unrestricted (32K Context)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0.09
+output = 0.18

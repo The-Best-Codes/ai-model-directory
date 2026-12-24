@@ -1,0 +1,7 @@
+id = "bytedance/dreamina-seedance-2-6"
+name = "Seedance 2.6"
+release_date = "1797379200"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

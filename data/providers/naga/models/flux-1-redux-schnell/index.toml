@@ -1,0 +1,10 @@
+id = "flux-1-redux-schnell"
+name = "FLUX.1 Redux [schnell]"
+release_date = "1732147200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

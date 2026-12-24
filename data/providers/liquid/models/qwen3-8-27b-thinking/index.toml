@@ -1,6 +1,6 @@
 id = "qwen3.8-27b:thinking"
 name = "qwen3.8-27b:thinking"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03998824
-input = 0.1499559
-output = 0.6997942
+cache_read = 0.03997624
+input = 0.1499109
+output = 0.6995842

@@ -1,0 +1,10 @@
+id = "fashn-tryon-v1.5"
+name = "FASHN Virtual Try-On v1.5"
+release_date = "1745239960"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

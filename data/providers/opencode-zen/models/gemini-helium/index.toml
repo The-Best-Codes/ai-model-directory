@@ -1,4 +1,5 @@
 id = "gemini-helium"
+knowledge_cutoff = "1772323200"
 last_updated = "1797552000"
 name = "Gemini Helium"
 open_weights = false

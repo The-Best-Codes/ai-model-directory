@@ -1,0 +1,13 @@
+id = "veed-lipsync"
+name = "VEED Lipsync"
+release_date = "1748390400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

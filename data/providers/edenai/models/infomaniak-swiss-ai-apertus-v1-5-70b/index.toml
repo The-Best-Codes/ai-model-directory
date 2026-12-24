@@ -6,7 +6,7 @@ release_date = "1792029544"
 attachment = true
 reasoning = false
 structured_output = false
-tool_call = false
+tool_call = true
 
 [limit]
 context = 100000
@@ -16,5 +16,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.748299756054
-output = 2.67249912877
+input = 0.747459970849
+output = 2.66949989589

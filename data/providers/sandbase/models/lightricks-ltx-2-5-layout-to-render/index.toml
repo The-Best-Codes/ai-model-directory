@@ -1,0 +1,7 @@
+id = "lightricks/ltx-2.5/layout-to-render"
+name = "LTX 2.5 Layout to Render"
+release_date = "1797358148"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

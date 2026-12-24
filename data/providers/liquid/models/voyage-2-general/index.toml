@@ -1,6 +1,6 @@
 id = "voyage-2-general"
 name = "voyage-2-general"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [limit]
 context = 4000
@@ -11,4 +11,4 @@ output = 1
 input = [ "text" ]
 
 [pricing]
-input = 0.10008
+input = 0.0998282

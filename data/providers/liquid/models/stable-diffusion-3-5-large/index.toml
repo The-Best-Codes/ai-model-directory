@@ -1,6 +1,6 @@
 id = "stable-diffusion-3.5-large"
 name = "stable-diffusion-3.5-large"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [limit]
 context = 32001

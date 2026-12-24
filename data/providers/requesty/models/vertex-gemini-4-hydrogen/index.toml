@@ -1,6 +1,6 @@
 id = "vertex/gemini-4-hydrogen"
 name = "vertex/gemini-4-hydrogen"
-release_date = "1794508107"
+release_date = "1794441600"
 
 [features]
 attachment = true

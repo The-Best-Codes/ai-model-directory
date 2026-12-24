@@ -1,6 +1,6 @@
 id = "inkling-2-mini"
 name = "inkling-2-mini"
-release_date = "1798003762"
+release_date = "1798090332"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.014989
-input = 0.074946
-output = 0.299784
+cache_read = 0.015
+input = 0.075
+output = 0.3

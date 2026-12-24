@@ -1,5 +1,5 @@
 id = "meta-llama/llama-4-maverick"
-name = "Llama 4 Maverick"
+name = "Llama 4 Maverick (Parasail)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.1989
-cache_write = 0.511875
-input = 0.4095
-output = 1.17
+cache_read = 0.221
+input = 0.455
+output = 1.3

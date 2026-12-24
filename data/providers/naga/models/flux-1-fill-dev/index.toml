@@ -1,0 +1,10 @@
+id = "flux-1-fill-dev"
+name = "FLUX.1 Fill [dev]"
+release_date = "1732147200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

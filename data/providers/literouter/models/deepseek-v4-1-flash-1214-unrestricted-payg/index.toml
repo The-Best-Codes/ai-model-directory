@@ -1,0 +1,10 @@
+id = "deepseek-v4.1-flash-1214-unrestricted:payg"
+name = "DeepSeek V4.1 Flash 1214 Unrestricted (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0031
+input = 0.0887
+output = 0.2668

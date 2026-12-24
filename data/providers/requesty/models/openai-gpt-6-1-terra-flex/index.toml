@@ -1,6 +1,6 @@
 id = "openai/gpt-6.1-terra:flex"
 name = "openai/gpt-6.1-terra:flex"
-release_date = "1793039391"
+release_date = "1792972800"
 
 [features]
 attachment = true

@@ -1,0 +1,10 @@
+id = "p-video-animate"
+name = "P-Video Animate"
+release_date = "1779840000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

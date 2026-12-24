@@ -1,0 +1,10 @@
+id = "flux-1-canny-dev"
+name = "FLUX.1 Canny [dev]"
+release_date = "1732147200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

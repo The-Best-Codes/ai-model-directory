@@ -1,0 +1,13 @@
+id = "google/medgemma-2-26B-A4B"
+name = "google/medgemma-2-26B-A4B"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

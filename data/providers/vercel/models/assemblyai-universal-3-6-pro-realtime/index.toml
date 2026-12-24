@@ -1,0 +1,13 @@
+id = "assemblyai/universal-3.6-pro-realtime"
+name = "Universal-3.6 Pro Realtime"
+release_date = "1797897600"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

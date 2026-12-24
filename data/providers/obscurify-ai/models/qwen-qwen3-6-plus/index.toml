@@ -1,5 +1,5 @@
 id = "qwen/qwen3.6-plus"
-name = "Qwen 3.6 Plus"
+name = "Qwen 3.6 Plus (Alibaba)"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 991808
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.038025
-cache_write = 0.4753125
-input = 0.38025
-output = 2.2815
+cache_write = 0.528125
+input = 0.4225
+output = 2.535

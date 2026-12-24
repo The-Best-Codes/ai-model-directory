@@ -1,6 +1,6 @@
 id = "vertex/claude-sonnet-5@eu"
 name = "vertex/claude-sonnet-5@eu"
-release_date = "1782843083"
+release_date = "1782777600"
 
 [features]
 attachment = true

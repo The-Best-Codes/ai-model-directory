@@ -2,6 +2,6 @@ id = "gemini-4-hydrogen-official"
 name = "Gemini 4 Hydrogen Official"
 
 [pricing]
-cache_read = 0.07826992425
-input = 1.565398485
-output = 7.826992425
+cache_read = 0.0782731635
+input = 1.56546327
+output = 7.82731635

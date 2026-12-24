@@ -2,6 +2,6 @@ id = "venice-uncensored-1.2"
 name = "venice-uncensored-1.2"
 
 [pricing]
-cache_read = 0.0468455470714
-input = 0.312303647143
-output = 1.40536641214
+cache_read = 0.0468370575542
+input = 0.312247050361
+output = 1.40511172663

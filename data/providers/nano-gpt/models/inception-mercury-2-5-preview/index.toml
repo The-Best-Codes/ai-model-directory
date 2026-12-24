@@ -11,7 +11,7 @@ tool_call = true
 
 [limit]
 context = 260000
-output = 65536
+output = 50000
 
 [modalities]
 input = [ "text" ]
