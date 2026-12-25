@@ -1,0 +1,23 @@
+id = "abliteration-ai/abliteration-abliterated-model-large-v2"
+name = "Abliterated Large V2"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.084375
+cache_write = 0.84375
+input = 0.84375
+output = 1.40625

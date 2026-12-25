@@ -1,0 +1,22 @@
+id = "inference-net/schematron-v2-turbo"
+name = "Schematron V2 Turbo"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.021
+input = 0.021
+output = 0.105

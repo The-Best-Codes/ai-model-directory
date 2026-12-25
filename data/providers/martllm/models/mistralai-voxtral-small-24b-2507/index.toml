@@ -1,0 +1,23 @@
+id = "mistralai/voxtral-small-24b-2507"
+name = "Voxtral Small 24B 2507"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 32000
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.000113
+cache_write = 0.001125
+input = 0.001125
+output = 0.003375

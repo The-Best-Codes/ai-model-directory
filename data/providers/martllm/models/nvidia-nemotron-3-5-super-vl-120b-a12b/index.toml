@@ -1,0 +1,22 @@
+id = "nvidia/nemotron-3-5-super-vl-120b-a12b"
+name = "NVIDIA Nemotron 3.5 Super VL 120B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 102400
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.035
+input = 0.175
+output = 0.4375

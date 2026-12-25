@@ -1,0 +1,23 @@
+id = "meta-llama/muse-glimmer-1.5"
+name = "Muse Glimmer 1.5"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 1048576
+output = 524288
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0193
+cache_write = 0.14475
+input = 0.14475
+output = 0.579

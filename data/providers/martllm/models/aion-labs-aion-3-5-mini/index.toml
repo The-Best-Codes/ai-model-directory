@@ -1,0 +1,23 @@
+id = "aion-labs/aion-3-5-mini"
+name = "Aion 3.5 Mini"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.071719
+cache_write = 0.278906
+input = 0.278906
+output = 0.557812

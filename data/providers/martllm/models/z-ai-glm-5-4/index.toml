@@ -1,0 +1,23 @@
+id = "z-ai/glm-5.4"
+name = "GLM 5.4"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0325
+cache_write = 0.174999
+input = 0.174999
+output = 0.549995

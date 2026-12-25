@@ -1,0 +1,23 @@
+id = "openai/gpt-oss-20b"
+name = "GPT-OSS 20B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 16000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.000193
+cache_write = 0.000375
+input = 0.000375
+output = 0.001875

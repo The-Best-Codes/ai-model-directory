@@ -1,0 +1,22 @@
+id = "qwen/e2ee-qwen3.8-27b"
+name = "Qwen 3.8 27B E2EE"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.041125
+input = 0.41125
+output = 3.08875

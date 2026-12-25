@@ -1,0 +1,21 @@
+id = "qwen/e2ee-qwen3-vl-30b-a3b-p"
+name = "Qwen3 VL 30B A3B E2EE"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.21875
+output = 0.7875

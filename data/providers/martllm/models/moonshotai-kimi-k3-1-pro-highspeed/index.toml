@@ -1,0 +1,22 @@
+id = "moonshotai/kimi-k3.1-pro-highspeed"
+name = "Kimi K3.1 Pro Highspeed"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.328125
+input = 4.375
+output = 21.875

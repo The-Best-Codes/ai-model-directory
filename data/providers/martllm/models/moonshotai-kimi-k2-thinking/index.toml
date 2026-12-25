@@ -1,0 +1,23 @@
+id = "moonshotai/kimi-k2-thinking"
+name = "Kimi K2 Thinking"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 256000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005625
+cache_write = 0.0375
+input = 0.0375
+output = 0.15625

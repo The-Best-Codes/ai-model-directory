@@ -1,0 +1,23 @@
+id = "aion-labs/aion-3-0"
+name = "Aion 3.0"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.281191
+cache_write = 1.124766
+input = 1.124766
+output = 2.249531
