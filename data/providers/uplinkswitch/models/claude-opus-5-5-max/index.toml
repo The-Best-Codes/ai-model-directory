@@ -1,0 +1,7 @@
+id = "claude-opus-5-5-max"
+name = "claude-opus-5-5-max"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

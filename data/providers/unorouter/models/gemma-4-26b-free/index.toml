@@ -3,7 +3,7 @@ name = "gemma-4-26b:free"
 release_date = "1775174400"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,7 +15,7 @@ input = 262144
 output = 32768
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

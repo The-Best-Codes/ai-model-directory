@@ -1,0 +1,17 @@
+id = "z-ai/glm-5v-turbo:thinking"
+name = "GLM 5V Turbo Thinking (Z.AI)"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 202800
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.312
+input = 1.56
+output = 5.2

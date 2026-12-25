@@ -1,0 +1,18 @@
+id = "black-forest-labs/flux-3.1-image"
+name = "FLUX 3.1 Image"
+release_date = "1796256000"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 10

@@ -1,6 +1,11 @@
 id = "deepseek-v4-flash-uncensored"
 name = "DeepSeek V4 Flash Uncensored"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

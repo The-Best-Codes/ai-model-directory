@@ -1,6 +1,11 @@
 id = "deepseek-v4.1-flash-1214-unrestricted:metered"
 name = "DeepSeek V4.1 Flash 1214 Unrestricted (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

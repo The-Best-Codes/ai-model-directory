@@ -1,5 +1,5 @@
 id = "tencent/hy4.1-flash"
-name = "Hy4.1 flash (Tencent)"
+name = "Tencent Hy4.1 Flash (DeepInfra)"
 
 [features]
 attachment = true
@@ -12,6 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.00195
-input = 0.0455
-output = 0.18265
+cache_read = 0.00312
+input = 0.0728
+output = 0.29224

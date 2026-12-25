@@ -1,10 +1,16 @@
 id = "cydonia-24b-v4.1"
+knowledge_cutoff = "1714435200"
 name = "cydonia-24b-v4.1"
+release_date = "1758931878"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 131072
 
 [modalities]
 input = [ "text" ]

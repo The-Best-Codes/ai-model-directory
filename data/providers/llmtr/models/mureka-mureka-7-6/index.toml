@@ -1,0 +1,10 @@
+id = "mureka/mureka-7.6"
+name = "Mureka V7.6"
+release_date = "1798107852"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

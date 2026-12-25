@@ -3,4 +3,3 @@ name = "gemma-4-31b-styletune-uncensored"
 
 [features]
 reasoning = true
-tool_call = true

@@ -3,4 +3,3 @@ name = "gemma-4-26b-a4b-it-chimerax-uncensored"
 
 [features]
 reasoning = true
-tool_call = true

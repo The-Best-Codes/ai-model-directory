@@ -1,0 +1,17 @@
+id = "tensorx/clef-2-tensorx"
+name = "Clef 2"
+release_date = "1798125423"
+
+[features]
+attachment = true
+structured_output = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.24
+output = 0

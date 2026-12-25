@@ -1,6 +1,6 @@
 id = "kimi-k3.1-pro-obliterated"
 name = "kimi-k3.1-pro-obliterated"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0997536
-input = 0.997536
-output = 4.98768
+cache_read = 0.1000625
+input = 1.000625
+output = 5.003125

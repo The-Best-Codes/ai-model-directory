@@ -5,6 +5,6 @@ name = "Gemini 3 Pro Preview Thinking (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4159
-input = 1.6636
-output = 9.7291
+cache_read = 0.5234
+input = 2.0933
+output = 12.5597

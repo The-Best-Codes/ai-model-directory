@@ -1,0 +1,5 @@
+id = "qwen4-35b-abliterated"
+name = "qwen4-35b-abliterated"
+
+[features]
+tool_call = true

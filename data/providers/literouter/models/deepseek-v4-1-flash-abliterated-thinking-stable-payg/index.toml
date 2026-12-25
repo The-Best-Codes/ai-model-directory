@@ -1,10 +1,15 @@
 id = "deepseek-v4.1-flash-abliterated-thinking-stable:payg"
 name = "DeepSeek V4.1 Flash Abliterated Thinking Stable (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0373
-input = 0.1492
-output = 0.746
+cache_read = 0.0588
+input = 0.2352
+output = 0.924

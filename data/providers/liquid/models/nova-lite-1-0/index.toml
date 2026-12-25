@@ -1,6 +1,6 @@
 id = "nova-lite-1-0"
 name = "nova-lite-1-0"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -13,7 +13,7 @@ input = 317379
 output = 10000
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

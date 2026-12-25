@@ -1,6 +1,11 @@
 id = "gemini-4-carbon-elite-stable:payg"
 name = "Gemini 4 Carbon Elite Stable (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

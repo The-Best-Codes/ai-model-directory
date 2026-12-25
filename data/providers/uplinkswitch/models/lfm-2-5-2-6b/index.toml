@@ -1,5 +1,0 @@
-id = "lfm-2.5-2.6b"
-name = "lfm-2.5-2.6b"
-
-[features]
-reasoning = true

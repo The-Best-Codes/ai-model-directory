@@ -1,6 +1,11 @@
 id = "claude-haiku-4.5-thinking-code:payg"
 name = "Claude Haiku 4.5 Thinking Code (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

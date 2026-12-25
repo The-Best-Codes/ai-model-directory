@@ -1,10 +1,17 @@
 id = "unslopnemo-12b"
+knowledge_cutoff = "1714435200"
 name = "unslopnemo-12b"
+release_date = "1731103448"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 1024000
+output = 819200
 
 [modalities]
 input = [ "text" ]

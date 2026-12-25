@@ -1,13 +1,18 @@
 id = "doubao-seed-2-1-turbo-260628"
 name = "doubao-seed-2-1-turbo-260628"
+release_date = "1782172800"
 
 [features]
-attachment = false
-reasoning = false
+attachment = true
+reasoning = true
 tool_call = true
 
+[limit]
+context = 262144
+output = 262144
+
 [modalities]
-input = [ "text" ]
+input = [ "file", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

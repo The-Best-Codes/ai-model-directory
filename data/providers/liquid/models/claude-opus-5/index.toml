@@ -1,6 +1,6 @@
 id = "claude-opus-5"
 name = "claude-opus-5"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4990815
-input = 4.990815
-output = 24.954075
+cache_read = 0.499302
+input = 4.99302
+output = 24.9651

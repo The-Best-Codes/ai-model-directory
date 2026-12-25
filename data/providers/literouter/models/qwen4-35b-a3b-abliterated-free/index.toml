@@ -1,0 +1,14 @@
+id = "qwen4-35b-a3b-abliterated:free"
+name = "Qwen4 35B A3B Abliterated (Free)"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

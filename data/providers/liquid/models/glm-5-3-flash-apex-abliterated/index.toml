@@ -1,9 +1,9 @@
 id = "glm-5.3-flash-apex-abliterated"
 name = "glm-5.3-flash-apex-abliterated"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
-attachment = true
+attachment = false
 structured_output = true
 tool_call = true
 
@@ -13,10 +13,10 @@ input = 1048576
 output = 32768
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07495305
-input = 0.1499061
-output = 0.499687
+cache_read = 0.015
+input = 0.075
+output = 0.25

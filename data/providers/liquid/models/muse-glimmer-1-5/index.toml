@@ -1,6 +1,6 @@
 id = "muse-glimmer-1.5"
 name = "muse-glimmer-1.5"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04003808
-input = 0.3002856
-output = 1.2011424
+cache_read = 0.03997988
+input = 0.2998491
+output = 1.1993964

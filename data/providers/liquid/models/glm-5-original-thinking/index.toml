@@ -1,6 +1,6 @@
 id = "glm-5-original:thinking"
 name = "glm-5-original:thinking"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.16999303
-input = 0.85996474
-output = 2.73988766
+cache_read = 0.1701972
+input = 0.8609976
+output = 2.7431784

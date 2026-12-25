@@ -1,5 +1,5 @@
 id = "mistralai/mistral-5-nano"
-name = "Mistral: Mistral 5 Nano (new)"
+name = "Mistral: Mistral 5 Nano"
 release_date = "1797522689"
 
 [features]

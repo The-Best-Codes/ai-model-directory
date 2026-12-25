@@ -1,0 +1,10 @@
+id = "seedance-2.6-flash"
+name = "Seedance 2.6 Flash"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

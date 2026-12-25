@@ -1,6 +1,6 @@
 id = "orcacyber-hy4"
 name = "orcacyber-hy4"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14962545
-input = 0.7980024
-output = 1.5960048
+cache_read = 0.1497741
+input = 0.7987952
+output = 1.5975904

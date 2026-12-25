@@ -1,0 +1,17 @@
+id = "nace/drex-max-v2"
+name = "Drex Max v2"
+release_date = "1798126520"
+
+[features]
+attachment = true
+structured_output = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.035
+output = 0

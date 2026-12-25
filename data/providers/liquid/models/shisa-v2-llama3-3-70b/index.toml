@@ -1,6 +1,6 @@
 id = "shisa-v2-llama3.3-70b"
 name = "shisa-v2-llama3.3-70b"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24964525
-input = 0.4992905
-output = 0.4992905
+cache_read = 0.2500405
+input = 0.500081
+output = 0.500081

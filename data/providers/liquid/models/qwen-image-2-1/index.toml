@@ -1,6 +1,6 @@
 id = "qwen-image-2-1"
 name = "qwen-image-2-1"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [limit]
 context = 3072

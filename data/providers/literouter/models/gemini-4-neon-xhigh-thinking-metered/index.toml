@@ -1,5 +1,0 @@
-id = "gemini-4-neon-xhigh-thinking:metered"
-name = "Gemini 4 Neon Xhigh Thinking (Metered)"
-
-[modalities]
-output = [ "text" ]

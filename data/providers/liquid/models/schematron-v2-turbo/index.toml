@@ -1,6 +1,6 @@
 id = "schematron-v2-turbo"
 name = "schematron-v2-turbo"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.015035595
-input = 0.03007119
-output = 0.15035595
+cache_read = 0.01503411
+input = 0.03006822
+output = 0.1503411

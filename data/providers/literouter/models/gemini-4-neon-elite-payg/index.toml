@@ -1,6 +1,11 @@
 id = "gemini-4-neon-elite:payg"
 name = "Gemini 4 Neon Elite (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-1214-abliterated:thinking"
+name = "deepseek-v4.1-flash-1214-abliterated:thinking"
+
+[features]
+tool_call = true

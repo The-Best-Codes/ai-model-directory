@@ -3,4 +3,5 @@ name = "doubao-seed-character"
 
 [features]
 reasoning = true
+structured_output = true
 tool_call = true

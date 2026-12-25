@@ -1,5 +1,2 @@
 id = "muse-ember-1.1"
 name = "muse-ember-1.1"
-
-[features]
-tool_call = true

@@ -1,6 +1,6 @@
 id = "doubao-seed-2.0-lite-260215"
 name = "doubao-seed-2.0-lite-260215"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12510075
-input = 0.2502015
-output = 2.001612
+cache_read = 0.125202
+input = 0.250404
+output = 2.003232

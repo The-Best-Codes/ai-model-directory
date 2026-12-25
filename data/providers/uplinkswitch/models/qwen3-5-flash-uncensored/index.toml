@@ -2,4 +2,6 @@ id = "qwen3.5-flash-uncensored"
 name = "qwen3.5-flash-uncensored"
 
 [features]
+reasoning = true
+structured_output = true
 tool_call = true

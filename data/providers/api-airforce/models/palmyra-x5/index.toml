@@ -1,10 +1,15 @@
 id = "palmyra-x5"
 name = "palmyra-x5"
+release_date = "1769003823"
 
 [features]
 attachment = false
 reasoning = false
 tool_call = false
+
+[limit]
+context = 1040000
+output = 8192
 
 [modalities]
 input = [ "text" ]

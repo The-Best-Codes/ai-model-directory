@@ -1,6 +1,6 @@
 id = "mercury-coder-small"
 name = "mercury-coder-small"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.124893875
-input = 0.24978775
-output = 0.999151
+cache_read = 0.12492525
+input = 0.2498505
+output = 0.999402

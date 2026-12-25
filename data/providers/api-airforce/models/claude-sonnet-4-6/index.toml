@@ -1,6 +1,7 @@
 id = "claude-sonnet-4.6"
-knowledge_cutoff = "1767225600"
+knowledge_cutoff = "1754006400"
 name = "claude-sonnet-4.6"
+release_date = "1771342990"
 
 [features]
 attachment = true

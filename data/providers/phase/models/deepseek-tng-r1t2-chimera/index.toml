@@ -4,7 +4,7 @@ name = "DeepSeek TNG R1T2 Chimera"
 [features]
 attachment = false
 reasoning = false
-structured_output = false
+structured_output = true
 tool_call = false
 
 [limit]

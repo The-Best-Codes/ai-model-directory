@@ -2,9 +2,9 @@ id = "seedance-2.5"
 name = "Seedance 2.5"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

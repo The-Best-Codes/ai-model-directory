@@ -1,0 +1,17 @@
+id = "google/gemma-4-31b-it:thinking"
+name = "Gemma 4 31B Thinking"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.117
+input = 0.14365
+output = 0.4212

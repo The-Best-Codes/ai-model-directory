@@ -1,6 +1,6 @@
 id = "llama-guard-4-12b"
 name = "llama-guard-4-12b"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.17976582
-input = 0.17976582
-output = 0.17976582
+cache_read = 0.17958708
+input = 0.17958708
+output = 0.17958708

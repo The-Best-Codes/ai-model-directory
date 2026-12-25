@@ -1,9 +1,14 @@
 id = "qwen3"
 name = "qwen3"
+release_date = "1745798400"
 
 [features]
 attachment = false
 reasoning = true
+tool_call = true
+
+[limit]
+context = 40960
 
 [modalities]
 input = [ "text" ]

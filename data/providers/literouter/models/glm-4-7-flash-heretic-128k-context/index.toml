@@ -1,5 +1,10 @@
 id = "glm-4.7-flash-heretic:128k-context"
 name = "GLM 4.7 Flash Heretic (128K Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]

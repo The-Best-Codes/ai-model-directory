@@ -1,0 +1,10 @@
+id = "nano-banana-pro"
+name = "Nano Banana Pro"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

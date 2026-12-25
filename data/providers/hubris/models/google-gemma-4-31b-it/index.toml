@@ -1,6 +1,6 @@
 id = "google/gemma-4-31b-it"
 name = "Google: Gemma 4 31B"
-release_date = "1798066774"
+release_date = "1798174726"
 
 [features]
 attachment = true
@@ -18,5 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.30690431392
-output = 0.61380862784
+cache_read = 0.0521433468007
+input = 0.105988341282
+output = 0.176485173787

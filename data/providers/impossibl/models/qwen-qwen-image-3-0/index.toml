@@ -1,0 +1,18 @@
+id = "qwen/qwen-image-3.0"
+name = "Qwen Image 3.0"
+release_date = "1785801600"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 10

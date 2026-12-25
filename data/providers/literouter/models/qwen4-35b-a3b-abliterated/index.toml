@@ -1,0 +1,14 @@
+id = "qwen4-35b-a3b-abliterated"
+name = "Qwen4 35B A3B Abliterated"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0056
+cache_write = 0.045

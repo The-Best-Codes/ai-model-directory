@@ -1,6 +1,0 @@
-id = "particle-1"
-name = "particle-1"
-
-[features]
-reasoning = true
-tool_call = true

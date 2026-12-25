@@ -5,6 +5,10 @@ name = "glm-4"
 attachment = false
 reasoning = false
 
+[limit]
+context = 202752
+output = 131072
+
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
@@ -13,4 +17,4 @@ output = [ "text" ]
 cache_read = 1.22
 cache_write = 7.63
 input = 6.1
-output = 7.71
+output = 7.72

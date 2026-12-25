@@ -1,6 +1,7 @@
 id = "gpt-4o"
 knowledge_cutoff = "1696118400"
 name = "gpt-4o"
+release_date = "1715558400"
 
 [features]
 attachment = true

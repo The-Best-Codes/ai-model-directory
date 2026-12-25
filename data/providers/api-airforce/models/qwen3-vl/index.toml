@@ -1,16 +1,22 @@
 id = "qwen3-vl"
 name = "qwen3-vl"
+release_date = "1758585600"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
 cache_read = 0.016
 cache_write = 0.16
 input = 0.16
-output = 1.55
+output = 1.56

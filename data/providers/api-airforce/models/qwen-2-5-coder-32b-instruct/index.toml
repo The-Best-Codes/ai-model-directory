@@ -1,10 +1,16 @@
 id = "qwen-2.5-coder-32b-instruct"
+knowledge_cutoff = "1719705600"
 name = "qwen-2.5-coder-32b-instruct"
+release_date = "1731368400"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 32768
 
 [modalities]
 input = [ "text" ]

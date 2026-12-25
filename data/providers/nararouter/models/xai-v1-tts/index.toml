@@ -1,0 +1,14 @@
+id = "xai-v1-tts"
+name = "xAI v1 TTS"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

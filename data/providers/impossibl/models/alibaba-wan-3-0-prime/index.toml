@@ -1,0 +1,17 @@
+id = "alibaba/wan-3.0-prime"
+name = "Wan 3.0 Prime"
+release_date = "1787184000"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 10

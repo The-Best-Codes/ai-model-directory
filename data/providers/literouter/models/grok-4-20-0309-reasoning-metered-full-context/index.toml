@@ -1,6 +1,11 @@
 id = "grok-4.20-0309-reasoning:metered:full-context"
 name = "Grok 4.20 0309 Reasoning (Metered, Full Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

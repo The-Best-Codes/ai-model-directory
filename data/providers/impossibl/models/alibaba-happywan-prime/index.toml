@@ -1,0 +1,17 @@
+id = "alibaba/happywan-prime"
+name = "HappyWan Prime"
+release_date = "1796601600"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 10

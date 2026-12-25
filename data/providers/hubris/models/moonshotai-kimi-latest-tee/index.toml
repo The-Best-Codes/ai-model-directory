@@ -1,6 +1,6 @@
 id = "~moonshotai/kimi-latest:tee"
 name = "MoonshotAI: Kimi Latest (TEE)"
-release_date = "1797630401"
+release_date = "1798137620"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.214893792875
-input = 2.83859142467
-output = 14.5764355829
+cache_read = 0.267158685939
+input = 3.52909574442
+output = 18.412314095

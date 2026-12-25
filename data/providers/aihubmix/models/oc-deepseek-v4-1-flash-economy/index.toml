@@ -1,0 +1,16 @@
+id = "oc-deepseek-v4-1-flash-economy"
+name = "oc-deepseek-v4-1-flash-economy"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.000799999999988
+input = 0.0375
+output = 0.15

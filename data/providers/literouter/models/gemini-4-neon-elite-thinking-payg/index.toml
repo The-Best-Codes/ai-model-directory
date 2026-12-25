@@ -1,10 +1,15 @@
 id = "gemini-4-neon-elite-thinking:payg"
 name = "Gemini 4 Neon Elite Thinking (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2631
-input = 1.0521
-output = 5.2603
+cache_read = 0.945
+input = 3.78
+output = 18.9

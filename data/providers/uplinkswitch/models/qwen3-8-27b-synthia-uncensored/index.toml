@@ -2,4 +2,6 @@ id = "qwen3.8-27b-synthia-uncensored"
 name = "qwen3.8-27b-synthia-uncensored"
 
 [features]
+reasoning = true
+structured_output = true
 tool_call = true

@@ -1,6 +1,11 @@
 id = "gemini-4-carbon-elite:metered"
 name = "Gemini 4 Carbon Elite (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

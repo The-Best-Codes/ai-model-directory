@@ -2,6 +2,6 @@ id = "glm-4.5"
 name = "glm-4.5"
 
 [pricing]
-cache_read = 0.171704652994
-input = 0.936741151084
-output = 3.43474877868
+cache_read = 0.171712765182
+input = 0.93678540743
+output = 3.43491105342

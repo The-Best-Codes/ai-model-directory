@@ -1,10 +1,15 @@
 id = "relace-apply-3"
 name = "relace-apply-3"
+release_date = "1758891572"
 
 [features]
 attachment = false
 reasoning = false
 tool_call = false
+
+[limit]
+context = 256000
+output = 128000
 
 [modalities]
 input = [ "text" ]

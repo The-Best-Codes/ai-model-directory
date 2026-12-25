@@ -1,0 +1,7 @@
+id = "gpt-5.5"
+name = "gpt-5.5"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

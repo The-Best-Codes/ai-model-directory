@@ -1,6 +1,11 @@
 id = "claude-opus-4.6-thinking-code:metered"
 name = "Claude Opus 4.6 Thinking Code (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1000000
 

@@ -1,6 +1,6 @@
 id = "orcacyber-zero-1.5"
 name = "orcacyber-zero-1.5"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.74951475
-input = 2.998059
-output = 7.4951475
+cache_read = 0.7481865
+input = 2.992746
+output = 7.481865

@@ -1,5 +1,5 @@
 id = "phi-4"
-name = "Microsoft: Phi 4"
+name = "Phi 4"
 
 [features]
 attachment = false
@@ -16,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0769
-output = 0.1537
+input = 0.0728
+output = 0.1456

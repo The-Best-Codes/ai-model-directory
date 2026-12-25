@@ -1,6 +1,6 @@
 id = "gpt-chat-latest"
 name = "gpt-chat-latest"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1001681
-input = 2.003362
-output = 10.01681
+cache_read = 0.0998008
+input = 1.996016
+output = 9.98008

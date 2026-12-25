@@ -1,6 +1,6 @@
 id = "glm-4.7-original"
 name = "glm-4.7-original"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.080014975
-input = 0.400074875
-output = 1.92763349
+cache_read = 0.079976777
+input = 0.399883884
+output = 1.926713261

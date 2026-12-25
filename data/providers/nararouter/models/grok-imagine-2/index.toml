@@ -1,0 +1,10 @@
+id = "grok-imagine-2"
+name = "Grok Imagine 2"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

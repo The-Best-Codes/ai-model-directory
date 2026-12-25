@@ -1,6 +1,7 @@
 id = "claude-haiku-4.5"
-knowledge_cutoff = "1754006400"
+knowledge_cutoff = "1738368000"
 name = "claude-haiku-4.5"
+release_date = "1760547638"
 
 [features]
 attachment = true

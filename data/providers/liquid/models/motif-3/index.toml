@@ -1,6 +1,6 @@
 id = "motif-3"
 name = "motif-3"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2997669
-input = 0.2997669
-output = 1.1990676
+cache_read = 0.2993547
+input = 0.2993547
+output = 1.1974188

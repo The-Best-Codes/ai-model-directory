@@ -1,10 +1,16 @@
 id = "phi-4"
+knowledge_cutoff = "1719705600"
 name = "phi-4"
+release_date = "1736489872"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 16384
 
 [modalities]
 input = [ "text" ]

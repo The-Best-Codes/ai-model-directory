@@ -1,6 +1,0 @@
-id = "glm-5.3-flashx-legal"
-name = "glm-5.3-flashx-legal"
-
-[features]
-reasoning = true
-tool_call = true

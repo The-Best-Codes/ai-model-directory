@@ -1,10 +1,13 @@
 id = "PaddleOCR-VL-1.8"
-last_updated = "1797995459"
+last_updated = "1798168247"
 name = "PaddleOCR-VL-1.8"
 release_date = "1797939018"
 
 [features]
 attachment = true
+
+[limit]
+output = 16000
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,5 +1,10 @@
 id = "gemini-4-neon-elite-thinking:metered"
 name = "Gemini 4 Neon Elite Thinking (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]

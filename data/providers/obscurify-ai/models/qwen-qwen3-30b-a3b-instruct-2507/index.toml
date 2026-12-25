@@ -1,5 +1,5 @@
 id = "qwen/qwen3-30b-a3b-instruct-2507"
-name = "Qwen3 30B A3B Instruct 2507 (Nebius)"
+name = "Qwen3 30B A3B Instruct 2507 (SiliconFlow)"
 
 [features]
 attachment = false
@@ -12,5 +12,5 @@ context = 262144
 input = [ "text" ]
 
 [pricing]
-input = 0.13
+input = 0.117
 output = 0.39

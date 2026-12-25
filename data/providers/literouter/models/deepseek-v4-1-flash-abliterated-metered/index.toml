@@ -1,5 +1,14 @@
 id = "deepseek-v4.1-flash-abliterated:metered"
 name = "DeepSeek V4.1 Flash Abliterated (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0045
+cache_write = 0.14

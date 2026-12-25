@@ -1,10 +1,16 @@
 id = "gpt-4-vision"
+knowledge_cutoff = "1680307200"
 name = "gpt-4-vision"
+release_date = "1699228800"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 
+[limit]
+context = 128000
+output = 4096
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]

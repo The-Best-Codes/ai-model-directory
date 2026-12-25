@@ -1,5 +1,2 @@
 id = "ling-3.2-flash-abliterated"
 name = "ling-3.2-flash-abliterated"
-
-[features]
-tool_call = true

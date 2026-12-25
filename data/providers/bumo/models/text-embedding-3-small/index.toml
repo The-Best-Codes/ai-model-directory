@@ -1,6 +1,6 @@
 id = "text-embedding-3-small"
 name = "text-embedding-3-small"
-release_date = "1798090279"
+release_date = "1798175841"
 
 [modalities]
 input = [ "text" ]

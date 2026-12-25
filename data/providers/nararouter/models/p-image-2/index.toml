@@ -1,0 +1,10 @@
+id = "p-image-2"
+name = "P Image 2"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

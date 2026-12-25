@@ -1,10 +1,15 @@
 id = "hy-mt2-1.8b"
 name = "hy-mt2-1.8b"
+release_date = "1787231581"
 
 [features]
 attachment = false
 reasoning = false
 tool_call = false
+
+[limit]
+context = 8192
+output = 4096
 
 [modalities]
 input = [ "text" ]

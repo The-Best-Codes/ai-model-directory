@@ -1,0 +1,10 @@
+id = "kling-v4-flash"
+name = "Kling v4 Flash"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

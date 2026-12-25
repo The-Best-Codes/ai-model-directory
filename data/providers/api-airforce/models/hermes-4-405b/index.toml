@@ -1,10 +1,15 @@
 id = "hermes-4-405b"
+knowledge_cutoff = "1722470400"
 name = "hermes-4-405b"
+release_date = "1756166400"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 tool_call = false
+
+[limit]
+context = 131072
 
 [modalities]
 input = [ "text" ]

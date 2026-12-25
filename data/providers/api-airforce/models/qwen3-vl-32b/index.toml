@@ -5,6 +5,9 @@ name = "qwen3-vl-32b"
 attachment = false
 reasoning = true
 
+[limit]
+context = 262144
+
 [modalities]
 input = [ "text" ]
 output = [ "text" ]

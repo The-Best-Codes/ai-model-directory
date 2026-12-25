@@ -2,6 +2,6 @@ id = "minimax-m3-preview"
 name = "minimax-m3-preview"
 
 [pricing]
-cache_read = 0.0936741151084
-input = 0.468370575542
-output = 1.87348230217
+cache_read = 0.093678540743
+input = 0.468392703715
+output = 1.87357081486

@@ -1,7 +1,6 @@
 id = "gemini-4-argon"
-knowledge_cutoff = "1780272000"
 name = "gemini-4-argon"
-release_date = "1790553600"
+release_date = "1791907477"
 
 [features]
 attachment = true
@@ -10,11 +9,11 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 1000000
-output = 128000
+context = 1048576
+output = 65536
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

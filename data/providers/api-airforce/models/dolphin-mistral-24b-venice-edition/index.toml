@@ -1,10 +1,17 @@
 id = "dolphin-mistral-24b-venice-edition"
+knowledge_cutoff = "1714435200"
 name = "dolphin-mistral-24b-venice-edition"
+release_date = "1752094966"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 128000
+output = 8192
 
 [modalities]
 input = [ "text" ]

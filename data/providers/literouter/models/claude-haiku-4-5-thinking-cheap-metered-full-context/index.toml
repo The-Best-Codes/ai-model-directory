@@ -1,6 +1,11 @@
 id = "claude-haiku-4.5-thinking-cheap:metered:full-context"
 name = "Claude Haiku 4.5 Thinking Cheap (Metered, Full Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

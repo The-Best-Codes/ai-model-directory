@@ -1,6 +1,6 @@
 id = "glm-5.3-flash-cheap:64k-context"
 name = "GLM 5.3 Flash Cheap (64K Context)"
-release_date = "1789689600"
+release_date = "1787702400"
 
 [features]
 attachment = true
@@ -19,4 +19,4 @@ output = [ "text" ]
 
 [pricing]
 input = 0.37
-output = 1.250008
+output = 1.25

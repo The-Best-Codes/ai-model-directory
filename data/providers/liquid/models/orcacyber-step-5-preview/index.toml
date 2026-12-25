@@ -1,6 +1,6 @@
 id = "orcacyber-step-5-preview"
 name = "orcacyber-step-5-preview"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1999946
-input = 1.999946
-output = 5.3998542
+cache_read = 0.2000618
+input = 2.000618
+output = 5.4016686

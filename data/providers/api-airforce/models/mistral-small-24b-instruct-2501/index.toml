@@ -1,10 +1,17 @@
 id = "mistral-small-24b-instruct-2501"
+knowledge_cutoff = "1698710400"
 name = "mistral-small-24b-instruct-2501"
+release_date = "1738255409"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 32768
+output = 16384
 
 [modalities]
 input = [ "text" ]

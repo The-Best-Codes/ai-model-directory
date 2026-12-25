@@ -2,7 +2,7 @@ id = "deepseek-ai/DeepSeek-V4.1-Flash"
 name = "deepseek-ai/DeepSeek-V4.1-Flash"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -11,10 +11,10 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01
-input = 0.4
-output = 1.6
+cache_read = 0.004
+input = 0.13
+output = 0.39

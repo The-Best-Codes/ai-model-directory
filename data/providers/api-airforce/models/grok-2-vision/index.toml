@@ -2,9 +2,12 @@ id = "grok-2-vision"
 name = "grok-2-vision"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 
+[limit]
+context = 32768
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]

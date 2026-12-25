@@ -1,0 +1,14 @@
+id = "gemini-3-8-flash-tts"
+name = "Gemini 3.8 Flash TTS"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

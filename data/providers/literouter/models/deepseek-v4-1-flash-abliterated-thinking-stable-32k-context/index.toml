@@ -1,6 +1,11 @@
 id = "deepseek-v4.1-flash-abliterated-thinking-stable:32k-context"
 name = "DeepSeek V4.1 Flash Abliterated Thinking Stable (32K Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

@@ -3,7 +3,7 @@ name = "doubao-seed-2-0-lite-260215"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 
 [modalities]
 input = [ "text" ]

@@ -1,10 +1,15 @@
 id = "deepseek-v4-flash-0731-uncensored:payg"
 name = "DeepSeek V4 Flash 0731 Uncensored (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0049
-input = 0.0196
-output = 0.0498
+cache_read = 0.0025
+input = 0.0098
+output = 0.0196

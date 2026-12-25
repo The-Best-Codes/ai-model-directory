@@ -1,6 +1,11 @@
 id = "claude-sonnet-4.6-thinking-cheap:payg"
 name = "Claude Sonnet 4.6 Thinking Cheap (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1000000
 
@@ -8,6 +13,6 @@ context = 1000000
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2361
-input = 0.9443
-output = 4.7215
+cache_read = 0.2371
+input = 0.9482
+output = 4.7408

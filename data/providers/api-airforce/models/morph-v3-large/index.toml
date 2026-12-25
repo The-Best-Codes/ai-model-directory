@@ -1,10 +1,16 @@
 id = "morph-v3-large"
 name = "morph-v3-large"
+release_date = "1751910858"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 262144
+output = 131072
 
 [modalities]
 input = [ "text" ]

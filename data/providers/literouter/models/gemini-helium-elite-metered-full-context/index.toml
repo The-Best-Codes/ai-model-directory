@@ -1,6 +1,11 @@
 id = "gemini-helium-elite:metered:full-context"
 name = "Gemini Helium Elite (Metered, Full Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

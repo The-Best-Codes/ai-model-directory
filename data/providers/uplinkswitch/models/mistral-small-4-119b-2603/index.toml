@@ -1,7 +1,0 @@
-id = "mistral-small-4-119b-2603"
-name = "mistral-small-4-119b-2603"
-
-[features]
-reasoning = true
-structured_output = true
-tool_call = true

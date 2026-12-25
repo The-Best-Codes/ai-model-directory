@@ -1,7 +1,0 @@
-id = "mercury-3"
-name = "mercury-3"
-
-[features]
-reasoning = true
-structured_output = true
-tool_call = true

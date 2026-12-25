@@ -1,0 +1,13 @@
+id = "inworld/inworld-tts-2"
+name = "Inworld TTS-2"
+release_date = "1797969175"
+
+[features]
+attachment = true
+
+[limit]
+context = 4000
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

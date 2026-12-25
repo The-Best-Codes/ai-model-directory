@@ -1,6 +1,6 @@
 id = "magnum-v2-72b"
 name = "magnum-v2-72b"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.004782331
-input = 2.009564662
-output = 2.997316784
+cache_read = 1.004106309
+input = 2.008212618
+output = 2.995300176

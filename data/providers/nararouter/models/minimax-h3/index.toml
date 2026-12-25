@@ -1,0 +1,10 @@
+id = "minimax-h3"
+name = "MiniMax H3"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

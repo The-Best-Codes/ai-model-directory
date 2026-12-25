@@ -1,0 +1,23 @@
+id = "o1-2024-12-17"
+last_updated = "1798096198"
+name = "o1-2024-12-17"
+release_date = "1754472347"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 7.5
+cache_write = 0
+input = 15
+output = 60

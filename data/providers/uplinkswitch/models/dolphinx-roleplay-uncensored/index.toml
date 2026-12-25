@@ -1,0 +1,5 @@
+id = "dolphinx-roleplay-uncensored"
+name = "dolphinx-roleplay-uncensored"
+
+[features]
+tool_call = true

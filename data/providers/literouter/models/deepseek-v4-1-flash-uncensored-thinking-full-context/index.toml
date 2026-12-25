@@ -1,6 +1,11 @@
 id = "deepseek-v4.1-flash-uncensored-thinking:full-context"
 name = "DeepSeek V4.1 Flash Uncensored Thinking (Full Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

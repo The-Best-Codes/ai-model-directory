@@ -1,0 +1,23 @@
+id = "gpt-5.2-pro-2025-12-11"
+last_updated = "1798096198"
+name = "gpt-5.2-pro-2025-12-11"
+release_date = "1798096198"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[limit]
+context = 272000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 21
+output = 168

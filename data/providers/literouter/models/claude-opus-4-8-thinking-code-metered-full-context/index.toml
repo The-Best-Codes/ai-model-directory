@@ -1,6 +1,11 @@
 id = "claude-opus-4.8-thinking-code:metered:full-context"
 name = "Claude Opus 4.8 Thinking Code (Metered, Full Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1000000
 

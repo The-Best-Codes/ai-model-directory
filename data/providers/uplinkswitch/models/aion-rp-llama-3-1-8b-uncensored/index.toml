@@ -2,4 +2,6 @@ id = "aion-rp-llama-3.1-8b-uncensored"
 name = "aion-rp-llama-3.1-8b-uncensored"
 
 [features]
+reasoning = true
+structured_output = true
 tool_call = true

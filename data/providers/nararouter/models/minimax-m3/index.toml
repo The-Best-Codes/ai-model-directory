@@ -3,7 +3,7 @@ name = "MiniMax M3"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +13,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0149802367609
-input = 0.0623252057872
-output = 0.129893138877
+cache_read = 0.0149766482456
+input = 0.0623102757861
+output = 0.12986202298

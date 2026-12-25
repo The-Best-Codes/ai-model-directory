@@ -1,7 +1,0 @@
-id = "ernie-light-dt-1.0-intl"
-name = "ernie-light-dt-1.0-intl"
-
-[features]
-reasoning = true
-structured_output = true
-tool_call = true

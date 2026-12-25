@@ -1,0 +1,11 @@
+id = "kling/kling-v4.5-preview-video-generation"
+last_updated = "1798183955"
+name = "Kling Video 4.5 Preview"
+release_date = "1798183955"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

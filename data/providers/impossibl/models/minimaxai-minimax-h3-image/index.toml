@@ -1,0 +1,18 @@
+id = "minimaxai/minimax-h3-image"
+name = "MiniMax H3 Image"
+release_date = "1794268800"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 10

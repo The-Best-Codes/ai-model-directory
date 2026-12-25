@@ -1,6 +1,6 @@
 id = "reka-edge-2603"
 name = "reka-edge-2603"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.10503255
-input = 0.10503255
-output = 0.10503255
+cache_read = 0.1051386
+input = 0.1051386
+output = 0.1051386

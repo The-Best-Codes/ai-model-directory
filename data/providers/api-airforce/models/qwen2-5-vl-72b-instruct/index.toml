@@ -1,13 +1,19 @@
 id = "qwen2.5-vl-72b-instruct"
+knowledge_cutoff = "1719705600"
 name = "qwen2.5-vl-72b-instruct"
+release_date = "1738410311"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = true
 tool_call = false
 
+[limit]
+context = 128000
+
 [modalities]
-input = [ "image" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

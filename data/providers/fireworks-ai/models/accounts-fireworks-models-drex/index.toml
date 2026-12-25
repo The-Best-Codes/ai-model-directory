@@ -1,0 +1,18 @@
+id = "accounts/fireworks/models/drex"
+name = "Drex"
+open_weights = true
+
+[features]
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.007
+input = 0.035
+output = 0

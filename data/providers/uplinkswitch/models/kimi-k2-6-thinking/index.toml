@@ -1,6 +1,0 @@
-id = "kimi-k2.6-thinking"
-name = "kimi-k2.6-thinking"
-
-[features]
-reasoning = true
-tool_call = true

@@ -1,6 +1,11 @@
 id = "claude-sonnet-4.5-thinking-stable:metered"
 name = "Claude Sonnet 4.5 Thinking Stable (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

@@ -1,0 +1,22 @@
+id = "zai-org/GLM-5.4"
+name = "zai-org/GLM-5.4"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.261
+input = 1.307
+output = 4.107

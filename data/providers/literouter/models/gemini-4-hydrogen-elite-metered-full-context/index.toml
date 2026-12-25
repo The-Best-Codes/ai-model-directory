@@ -1,6 +1,11 @@
 id = "gemini-4-hydrogen-elite:metered:full-context"
 name = "Gemini 4 Hydrogen Elite (Metered, Full Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

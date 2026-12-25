@@ -1,6 +1,11 @@
 id = "claude-sonnet-4.5-thinking:metered"
 name = "Claude Sonnet 4.5 Thinking (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
 

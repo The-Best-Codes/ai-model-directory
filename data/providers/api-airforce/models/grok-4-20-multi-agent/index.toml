@@ -1,12 +1,19 @@
 id = "grok-4.20-multi-agent"
+knowledge_cutoff = "1756684800"
 name = "grok-4.20-multi-agent"
+release_date = "1774979158"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
+structured_output = true
+tool_call = false
+
+[limit]
+context = 1000000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

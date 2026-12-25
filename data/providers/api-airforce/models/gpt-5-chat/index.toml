@@ -1,12 +1,18 @@
 id = "gpt-5-chat"
+knowledge_cutoff = "1725148800"
 name = "gpt-5-chat"
+release_date = "1754524800"
 
 [features]
-attachment = false
-reasoning = true
+attachment = true
+reasoning = false
+
+[limit]
+context = 128000
+output = 16384
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

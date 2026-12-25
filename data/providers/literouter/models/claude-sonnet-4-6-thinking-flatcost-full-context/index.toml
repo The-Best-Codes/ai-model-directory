@@ -1,6 +1,11 @@
 id = "claude-sonnet-4.6-thinking-flatcost:full-context"
 name = "Claude Sonnet 4.6 Thinking Flat Cost (Full Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1000000
 

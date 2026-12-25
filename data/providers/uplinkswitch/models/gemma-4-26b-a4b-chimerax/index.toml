@@ -1,5 +1,2 @@
 id = "gemma-4-26b-a4b-chimerax"
 name = "gemma-4-26b-a4b-chimerax"
-
-[features]
-tool_call = true

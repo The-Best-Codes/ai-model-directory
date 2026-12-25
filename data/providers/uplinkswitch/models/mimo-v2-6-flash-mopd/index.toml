@@ -1,0 +1,5 @@
+id = "mimo-v2.6-flash-mopd"
+name = "mimo-v2.6-flash-mopd"
+
+[features]
+tool_call = true

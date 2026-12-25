@@ -1,0 +1,18 @@
+id = "gryphe/mythomax-l2-13b"
+name = "MythoMax 13B"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0586755
+cache_write = 0.14668875
+input = 0.117351
+output = 0.117351

@@ -1,9 +1,17 @@
 id = "qwen3-30b-a3b"
+knowledge_cutoff = "1743379200"
 name = "qwen3-30b-a3b"
+release_date = "1745878604"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 40960
+output = 16384
 
 [modalities]
 input = [ "text" ]

@@ -1,0 +1,5 @@
+id = "dolphinx-uncensored"
+name = "dolphinx-uncensored"
+
+[features]
+tool_call = true

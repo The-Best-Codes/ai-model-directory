@@ -1,6 +1,6 @@
 id = "whisper-1"
 name = "whisper-1"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [limit]
 context = 8192

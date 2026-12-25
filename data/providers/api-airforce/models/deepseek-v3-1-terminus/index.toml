@@ -1,9 +1,16 @@
 id = "deepseek-v3.1-terminus"
+knowledge_cutoff = "1743379200"
 name = "deepseek-v3.1-terminus"
+release_date = "1758548275"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 163840
 
 [modalities]
 input = [ "text" ]

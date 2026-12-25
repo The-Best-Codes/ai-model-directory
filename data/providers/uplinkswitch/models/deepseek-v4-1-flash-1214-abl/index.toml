@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-1214-abl"
+name = "deepseek-v4.1-flash-1214-abl"
+
+[features]
+tool_call = true

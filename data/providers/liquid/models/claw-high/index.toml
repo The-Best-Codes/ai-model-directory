@@ -1,6 +1,6 @@
 id = "claw-high"
 name = "claw-high"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1999984
-input = 0.5999952
-output = 1.0999912
+cache_read = 0.199809
+input = 0.599427
+output = 1.0989495

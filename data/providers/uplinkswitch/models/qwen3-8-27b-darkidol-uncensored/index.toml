@@ -3,4 +3,5 @@ name = "qwen3.8-27b-darkidol-uncensored"
 
 [features]
 reasoning = true
+structured_output = true
 tool_call = true

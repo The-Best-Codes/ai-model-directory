@@ -1,6 +1,6 @@
 id = "mn-12b-mag-mell-r1"
 name = "mn-12b-mag-mell-r1"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.246848305
-input = 0.493696609
-output = 0.493696609
+cache_read = 0.246314879
+input = 0.492629757
+output = 0.492629757

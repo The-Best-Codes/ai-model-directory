@@ -1,7 +1,0 @@
-id = "gpt-5.5"
-name = "gpt-5.5"
-release_date = "1794182400"
-
-[pricing]
-input = 5.747106
-output = 33.858666

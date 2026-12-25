@@ -1,0 +1,21 @@
+id = "heabsy/qwen3.8-27b-fable-heabsy"
+name = "Qwen3.8 27B Fable"
+release_date = "1798008492"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.18
+input = 0.2
+output = 1.4

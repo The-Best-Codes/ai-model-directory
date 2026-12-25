@@ -1,9 +1,16 @@
 id = "gpt-4"
+knowledge_cutoff = "1630454400"
 name = "gpt-4"
+release_date = "1686614400"
 
 [features]
 attachment = false
 reasoning = false
+tool_call = true
+
+[limit]
+context = 8192
+output = 8192
 
 [modalities]
 input = [ "text" ]

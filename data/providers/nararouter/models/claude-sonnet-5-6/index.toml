@@ -1,0 +1,18 @@
+id = "claude-sonnet-5.6"
+name = "Claude Sonnet 5.6"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0462862380873
+input = 0.400096968111
+output = 2.00048484044

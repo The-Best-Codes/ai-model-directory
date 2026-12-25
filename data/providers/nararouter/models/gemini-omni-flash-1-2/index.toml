@@ -1,0 +1,10 @@
+id = "gemini-omni-flash-1.2"
+name = "Gemini Omni Flash 1.2"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -3,4 +3,5 @@ name = "kimi-k2.5-thinking"
 
 [features]
 reasoning = true
+structured_output = true
 tool_call = true

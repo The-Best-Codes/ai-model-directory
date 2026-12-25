@@ -1,0 +1,19 @@
+id = "hy4"
+name = "Hy4"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 64000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.042
+input = 0.834
+output = 2.501

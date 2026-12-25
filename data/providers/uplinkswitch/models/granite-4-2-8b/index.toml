@@ -1,7 +1,0 @@
-id = "granite-4.2-8b"
-name = "granite-4.2-8b"
-
-[features]
-reasoning = true
-structured_output = true
-tool_call = true

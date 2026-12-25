@@ -1,6 +1,6 @@
 id = "muse-wonder"
 name = "muse-wonder"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.200072
-input = 4.00144
-output = 20.0072
+cache_read = 0.2004464
+input = 4.008928
+output = 20.04464

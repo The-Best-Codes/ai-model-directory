@@ -1,5 +1,2 @@
 id = "gemma-4-26b-a4b-it-luminous"
 name = "gemma-4-26b-a4b-it-luminous"
-
-[features]
-tool_call = true

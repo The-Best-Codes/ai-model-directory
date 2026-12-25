@@ -1,13 +1,18 @@
 id = "reka-edge"
 name = "reka-edge"
+release_date = "1774026965"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = true
 tool_call = true
 
+[limit]
+context = 16384
+
 [modalities]
-input = [ "image" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

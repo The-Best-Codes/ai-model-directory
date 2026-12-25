@@ -1,0 +1,22 @@
+id = "gemini-3-flash-preview"
+name = "gemini-3-flash-preview"
+release_date = "1798175946"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 32768
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0500112
+input = 0.500112
+output = 3.000672

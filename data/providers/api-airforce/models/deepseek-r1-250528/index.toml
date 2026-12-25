@@ -1,9 +1,14 @@
 id = "deepseek-r1-250528"
+knowledge_cutoff = "1719792000"
 name = "deepseek-r1-250528"
+release_date = "1748390400"
 
 [features]
 attachment = false
 reasoning = true
+
+[limit]
+context = 128000
 
 [modalities]
 input = [ "text" ]

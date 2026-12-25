@@ -1,0 +1,10 @@
+id = "kling-v4"
+name = "Kling v4"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

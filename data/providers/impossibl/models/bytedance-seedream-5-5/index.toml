@@ -1,0 +1,18 @@
+id = "bytedance/seedream-5.5"
+name = "Seedream 5.5"
+release_date = "1793145600"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 10

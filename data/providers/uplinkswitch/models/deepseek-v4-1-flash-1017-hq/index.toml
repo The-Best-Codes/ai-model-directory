@@ -1,0 +1,7 @@
+id = "deepseek-v4.1-flash-1017-hq"
+name = "deepseek-v4.1-flash-1017-hq"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true

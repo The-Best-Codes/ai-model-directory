@@ -9,6 +9,15 @@ reasoning = true
 structured_output = false
 tool_call = true
 
+[limit]
+context = 922000
+
 [modalities]
 input = [ "audio", "image", "text", "video" ]
 output = [ "audio", "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 10
+input = 8
+output = 40

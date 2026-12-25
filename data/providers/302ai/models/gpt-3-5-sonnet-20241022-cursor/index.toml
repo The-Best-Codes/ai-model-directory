@@ -1,0 +1,20 @@
+id = "gpt-3.5-sonnet-20241022-cursor"
+last_updated = "1798096198"
+name = "gpt-3.5-sonnet-20241022-cursor"
+release_date = "1738511804"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 3
+output = 15

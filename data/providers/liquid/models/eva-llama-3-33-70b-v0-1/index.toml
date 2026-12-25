@@ -1,6 +1,6 @@
 id = "eva-llama-3.33-70b-v0.1"
 name = "eva-llama-3.33-70b-v0.1"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.001570725
-input = 2.00314145
-output = 2.00314145
+cache_read = 1.001579752
+input = 2.003159504
+output = 2.003159504

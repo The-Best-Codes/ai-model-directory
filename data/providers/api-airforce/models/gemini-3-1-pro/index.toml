@@ -1,5 +1,5 @@
 id = "gemini-3.1-pro"
-knowledge_cutoff = "1772323200"
+knowledge_cutoff = "1735689600"
 name = "gemini-3.1-pro"
 
 [features]
@@ -8,7 +8,7 @@ reasoning = true
 tool_call = true
 
 [limit]
-context = 2000000
+context = 1048576
 output = 65536
 
 [modalities]

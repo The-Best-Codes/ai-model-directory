@@ -1,14 +1,14 @@
 id = "text-embedding-3-large"
 name = "text-embedding-3-large"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [limit]
-context = 8000
-input = 8000
+context = 8191
+input = 8191
 output = 1
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.13031551
+input = 0.13027404

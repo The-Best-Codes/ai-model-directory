@@ -1,5 +1,0 @@
-id = "deepseek-r1-distill-llama-70b-abliterated"
-name = "deepseek-r1-distill-llama-70b-abliterated"
-
-[features]
-reasoning = true

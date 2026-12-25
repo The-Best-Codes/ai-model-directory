@@ -1,0 +1,5 @@
+id = "abliterated-large-flash"
+name = "abliterated-large-flash"
+
+[features]
+tool_call = true

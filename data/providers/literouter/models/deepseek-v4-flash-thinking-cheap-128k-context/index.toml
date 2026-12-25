@@ -1,6 +1,11 @@
 id = "deepseek-v4-flash-thinking-cheap:128k-context"
 name = "DeepSeek V4 Flash Thinking Cheap (128K Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1000000
 

@@ -1,10 +1,16 @@
 id = "skyfall-36b-v2"
+knowledge_cutoff = "1719705600"
 name = "skyfall-36b-v2"
+release_date = "1741636566"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 32768
 
 [modalities]
 input = [ "text" ]

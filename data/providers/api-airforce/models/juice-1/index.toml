@@ -9,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 32000
-output = 28800
 
 [modalities]
 input = [ "image", "text" ]

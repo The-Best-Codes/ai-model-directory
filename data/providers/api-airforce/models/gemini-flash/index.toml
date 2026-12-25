@@ -1,10 +1,17 @@
 id = "gemini-flash"
 name = "gemini-flash"
+release_date = "1777318398"
 
 [features]
-attachment = false
-reasoning = false
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]

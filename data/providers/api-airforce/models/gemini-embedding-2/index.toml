@@ -1,12 +1,17 @@
 id = "gemini-embedding-2"
 name = "gemini-embedding-2"
+release_date = "1776816000"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
+tool_call = false
+
+[limit]
+context = 8192
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

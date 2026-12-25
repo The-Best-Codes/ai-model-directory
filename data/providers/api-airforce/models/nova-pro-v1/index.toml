@@ -1,13 +1,19 @@
 id = "nova-pro-v1"
+knowledge_cutoff = "1730332800"
 name = "nova-pro-v1"
+release_date = "1733436303"
 
 [features]
 attachment = true
 reasoning = false
 tool_call = true
 
+[limit]
+context = 300000
+output = 5120
+
 [modalities]
-input = [ "image" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

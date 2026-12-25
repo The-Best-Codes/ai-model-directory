@@ -1,5 +1,10 @@
 id = "kimi-k3.1-pro-abliterated:metered"
 name = "Kimi K3.1 Pro Abliterated (Metered)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]

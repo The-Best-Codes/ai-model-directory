@@ -3,11 +3,7 @@ name = "qwen4-35b"
 
 [features]
 attachment = true
-reasoning = true
-
-[limit]
-context = 1048576
-output = 66560
+reasoning = false
 
 [modalities]
 input = [ "image", "text" ]

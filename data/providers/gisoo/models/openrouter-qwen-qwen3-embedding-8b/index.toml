@@ -3,7 +3,7 @@ name = "Qwen: Qwen3 Embedding 8B"
 release_date = "1791480343"
 
 [limit]
-context = 40960
+context = 32768
 output = 29491
 
 [modalities]

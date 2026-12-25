@@ -1,0 +1,17 @@
+id = "bytedance/seedance-2.6"
+name = "Seedance 2.6"
+release_date = "1797292800"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0
+output = 10

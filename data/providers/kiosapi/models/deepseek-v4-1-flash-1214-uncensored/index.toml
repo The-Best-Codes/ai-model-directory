@@ -1,0 +1,13 @@
+id = "deepseek-v4.1-flash-1214-uncensored"
+name = "deepseek-v4.1-flash-1214-uncensored"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.025
+input = 0.25
+output = 0.75

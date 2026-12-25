@@ -1,0 +1,11 @@
+id = "kling/kling-v4-flash-omni-reference-video-generation"
+last_updated = "1798165140"
+name = "Kling Video 4.0 Flash"
+release_date = "1798165140"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

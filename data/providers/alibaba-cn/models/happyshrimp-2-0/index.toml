@@ -1,0 +1,11 @@
+id = "happyshrimp-2.0"
+last_updated = "1798171200"
+name = "HappyShrimp-2.0"
+release_date = "1798171200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]

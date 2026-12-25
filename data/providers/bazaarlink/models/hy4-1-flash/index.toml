@@ -1,0 +1,19 @@
+id = "hy4.1-flash"
+name = "Hy4.1 flash"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1024000
+output = 64000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.07
+output = 0.281

@@ -1,0 +1,18 @@
+id = "microsoft/mai-image-2.7-flash"
+name = "MAI-Image-2.7-Flash"
+release_date = "1794873600"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 5000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 10

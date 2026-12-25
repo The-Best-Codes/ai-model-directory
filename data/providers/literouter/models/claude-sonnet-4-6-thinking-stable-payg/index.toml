@@ -1,6 +1,11 @@
 id = "claude-sonnet-4.6-thinking-stable:payg"
 name = "Claude Sonnet 4.6 Thinking Stable (Pay As You Go)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1000000
 
@@ -8,6 +13,6 @@ context = 1000000
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2553
-input = 1.0209
-output = 5.1044
+cache_read = 0.239
+input = 0.9559
+output = 4.7795

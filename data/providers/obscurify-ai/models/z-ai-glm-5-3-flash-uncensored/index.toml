@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash-uncensored"
-name = "GLM 5.3 Flash Uncensored (Gondola)"
+name = "GLM 5.3 Flash Uncensored"
 
 [features]
 attachment = true
@@ -12,6 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0105014
-input = 0.0525096
-output = 0.175032
+cache_read = 0.038831305238
+input = 0.194159969903
+output = 0.647194160154

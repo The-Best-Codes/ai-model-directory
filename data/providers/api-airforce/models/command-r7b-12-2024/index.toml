@@ -1,10 +1,17 @@
 id = "command-r7b-12-2024"
+knowledge_cutoff = "1725062400"
 name = "command-r7b-12-2024"
+release_date = "1734158152"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 128000
+output = 4000
 
 [modalities]
 input = [ "text" ]

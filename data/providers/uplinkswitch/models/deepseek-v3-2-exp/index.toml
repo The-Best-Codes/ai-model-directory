@@ -2,4 +2,6 @@ id = "deepseek-v3.2-exp"
 name = "deepseek-v3.2-exp"
 
 [features]
+reasoning = true
+structured_output = true
 tool_call = true

@@ -1,10 +1,16 @@
 id = "schematron-v2-turbo"
 name = "schematron-v2-turbo"
+release_date = "1789176949"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
 tool_call = false
+
+[limit]
+context = 128000
+output = 8192
 
 [modalities]
 input = [ "text" ]

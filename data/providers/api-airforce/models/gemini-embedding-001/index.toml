@@ -1,9 +1,14 @@
 id = "gemini-embedding-001"
 name = "gemini-embedding-001"
+release_date = "1752451200"
 
 [features]
 attachment = false
 reasoning = false
+tool_call = false
+
+[limit]
+context = 2048
 
 [modalities]
 input = [ "text" ]

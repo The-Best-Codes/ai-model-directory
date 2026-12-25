@@ -1,6 +1,0 @@
-id = "ling-3.0-flash-vl"
-name = "ling-3.0-flash-vl"
-
-[features]
-reasoning = true
-tool_call = true

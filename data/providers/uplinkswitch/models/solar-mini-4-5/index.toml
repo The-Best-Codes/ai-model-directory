@@ -1,6 +1,0 @@
-id = "solar-mini-4-5"
-name = "solar-mini-4-5"
-
-[features]
-structured_output = true
-tool_call = true

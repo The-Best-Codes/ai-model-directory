@@ -2,6 +2,6 @@ id = "seed-2.0-code"
 name = "seed-2.0-code"
 
 [pricing]
-cache_read = 0.117092643885
-input = 0.780617625903
-output = 4.68370575542
+cache_read = 0.117098175929
+input = 0.780654506192
+output = 4.68392703715

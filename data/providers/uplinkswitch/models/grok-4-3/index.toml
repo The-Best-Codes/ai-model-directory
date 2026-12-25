@@ -1,5 +1,2 @@
 id = "grok-4.3"
 name = "grok-4.3"
-
-[features]
-tool_call = true

@@ -1,5 +1,5 @@
 id = "inkling-2-small"
-name = "Thinking Machines: Inkling 2 Small"
+name = "Inkling 2 Small"
 
 [features]
 attachment = true
@@ -16,5 +16,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.1646
-output = 0.5486
+input = 0.312
+output = 1.04

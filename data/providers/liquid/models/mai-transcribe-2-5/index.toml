@@ -1,6 +1,6 @@
 id = "mai-transcribe-2.5"
 name = "mai-transcribe-2.5"
-release_date = "1798090332"
+release_date = "1798175946"
 
 [limit]
 context = 1

@@ -1,5 +1,14 @@
 id = "deepseek-v4.1-flash-1214-unrestricted-thinking:128k-context"
 name = "DeepSeek V4.1 Flash 1214 Unrestricted Thinking (128K Context)"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [modalities]
 output = [ "text" ]
+
+[pricing]
+input = 0.44
+output = 1.32

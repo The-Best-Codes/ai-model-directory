@@ -1,0 +1,5 @@
+id = "muse-glimmer-1.5-30b-uncensored"
+name = "muse-glimmer-1.5-30b-uncensored"
+
+[features]
+tool_call = true

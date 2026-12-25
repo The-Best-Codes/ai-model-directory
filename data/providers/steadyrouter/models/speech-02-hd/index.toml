@@ -2,7 +2,7 @@ id = "speech-02-hd"
 name = "speech-02-hd"
 
 [pricing]
-cache_read = 0.660277619086
-cache_write = 0.825347023858
-input = 0.660277619086
-output = 0.660277619086
+cache_read = 0.662641597066
+cache_write = 0.828301996332
+input = 0.662641597066
+output = 0.662641597066

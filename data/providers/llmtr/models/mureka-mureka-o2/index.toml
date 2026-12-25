@@ -1,0 +1,10 @@
+id = "mureka/mureka-o2"
+name = "Mureka O2"
+release_date = "1798107852"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

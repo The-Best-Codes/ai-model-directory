@@ -2,4 +2,6 @@ id = "llama-3.2-3b-instruct-uncensored"
 name = "llama-3.2-3b-instruct-uncensored"
 
 [features]
+reasoning = true
+structured_output = true
 tool_call = true

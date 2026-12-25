@@ -1,5 +1,2 @@
 id = "gemma-4-26b-a4b-luminous-mirror"
 name = "gemma-4-26b-a4b-luminous-mirror"
-
-[features]
-tool_call = true

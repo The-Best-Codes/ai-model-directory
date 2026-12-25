@@ -1,0 +1,16 @@
+id = "qwen/qwen3-coder-30b-a3b-instruct"
+name = "Qwen3 Coder 30B A3B Instruct (Amazon Bedrock)"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.195
+output = 0.78
