@@ -1,0 +1,23 @@
+id = "anthropic/claude-opus-5-fast"
+name = "Claude Opus 5 (Fast)"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.636863
+cache_write = 7.960781
+input = 6.368625
+output = 31.843125

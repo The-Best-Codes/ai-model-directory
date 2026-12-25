@@ -1,0 +1,21 @@
+id = "google/gemini-3-flash-thinking"
+name = "Gemini 3 Flash Thinking"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.045
+input = 0.45
+output = 2.7

@@ -1,0 +1,23 @@
+id = "qwen/qwen3-next-80b-a3b-instruct"
+name = "Qwen3 Next 80B A3B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 256000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.000831
+cache_write = 0.001188
+input = 0.001188
+output = 0.01375

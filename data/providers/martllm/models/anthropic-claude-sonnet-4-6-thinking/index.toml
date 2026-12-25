@@ -1,0 +1,23 @@
+id = "anthropic/claude-sonnet-4-6-thinking"
+name = "Claude Sonnet 4.6 Thinking"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.320625
+cache_write = 4.007813
+input = 3.20625
+output = 16.03125

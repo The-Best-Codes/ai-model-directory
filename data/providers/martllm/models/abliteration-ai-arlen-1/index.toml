@@ -1,0 +1,22 @@
+id = "abliteration-ai/arlen-1"
+name = "Arlen"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.164063
+input = 1.640625
+output = 5.46875

@@ -1,0 +1,23 @@
+id = "anthropic/claude-haiku-4-5-20251001-thinking"
+name = "Claude Haiku 4.5 20251001 Thinking"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 200000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.106875
+cache_write = 1.335938
+input = 1.06875
+output = 5.34375

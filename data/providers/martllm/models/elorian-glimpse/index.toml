@@ -1,0 +1,23 @@
+id = "elorian/glimpse"
+name = "Glimpse"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.051233
+cache_write = 0.640406
+input = 0.512325
+output = 2.561625

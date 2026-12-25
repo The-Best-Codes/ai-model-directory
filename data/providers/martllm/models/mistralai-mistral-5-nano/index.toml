@@ -1,0 +1,23 @@
+id = "mistralai/mistral-5-nano"
+name = "Mistral 5 Nano"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.001178
+cache_write = 0.009891
+input = 0.009891
+output = 0.02826

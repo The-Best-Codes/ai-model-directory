@@ -1,0 +1,23 @@
+id = "mistralai/voxtral-mini-3b-2507"
+name = "Voxtral Mini 3B 2507"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 32000
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.000068
+cache_write = 0.00045
+input = 0.00045
+output = 0.00045

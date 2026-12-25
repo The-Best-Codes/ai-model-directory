@@ -1,0 +1,23 @@
+id = "qwen/qwen3-coder-30b-a3b-instruct"
+name = "Qwen3 Coder 30B A3B Instruct"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 256000
+output = 16000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.000186
+cache_write = 0.001237
+input = 0.001237
+output = 0.00495
