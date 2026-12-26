@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-pro-20260423"
-name = "DeepSeek V4 Pro (April preview) (DeepInfra)"
+name = "DeepSeek V4 Pro (April preview)"
 
 [features]
 attachment = false

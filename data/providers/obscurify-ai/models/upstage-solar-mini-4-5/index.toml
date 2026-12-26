@@ -1,5 +1,5 @@
 id = "upstage/solar-mini-4-5"
-name = "Solar Mini 4.5 Preview (Upstage)"
+name = "Solar Mini 4.5 Preview"
 
 [features]
 attachment = false
@@ -12,6 +12,7 @@ context = 524288
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.0039
-input = 0.039
-output = 0.156
+cache_read = 0.00351
+cache_write = 0.043875
+input = 0.0351
+output = 0.1404

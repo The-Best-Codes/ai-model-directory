@@ -1,6 +1,6 @@
 id = "llama-3.1-8b-instruct"
 name = "llama-3.1-8b-instruct"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02003782
-input = 0.02003782
-output = 0.04007564
+cache_read = 0.02000662
+input = 0.02000662
+output = 0.04001324

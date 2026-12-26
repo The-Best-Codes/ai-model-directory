@@ -1,6 +1,6 @@
 id = "speech-to-text"
 name = "speech-to-text"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [limit]
 context = 1

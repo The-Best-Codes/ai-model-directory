@@ -9,6 +9,9 @@ structured_output = false
 temperature = false
 tool_call = false
 
+[limit]
+context = 262144
+
 [modalities]
 input = [ "text" ]
 output = [ "text" ]

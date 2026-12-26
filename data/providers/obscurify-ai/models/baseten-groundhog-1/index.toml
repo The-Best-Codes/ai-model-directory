@@ -1,5 +1,5 @@
 id = "baseten/groundhog-1"
-name = "Groundhog 1 (BaseTen)"
+name = "Groundhog 1"
 
 [features]
 attachment = true

@@ -1,0 +1,13 @@
+id = "minimax-m4-highspeed"
+name = "minimax-m4-highspeed"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.8
+output = 3.1

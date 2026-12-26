@@ -1,5 +1,5 @@
 id = "scaledown/summarize"
-name = "Summarize (ScaleDown)"
+name = "Summarize"
 
 [features]
 attachment = true

@@ -1,0 +1,16 @@
+id = "tinfoil/decision-medium"
+name = "Decision Medium"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0633
+output = 0

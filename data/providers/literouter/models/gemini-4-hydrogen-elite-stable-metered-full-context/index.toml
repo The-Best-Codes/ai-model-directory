@@ -10,5 +10,5 @@ tool_call = true
 output = [ "text" ]
 
 [pricing]
-input = 3
-output = 15
+input = 1.5
+output = 7.5

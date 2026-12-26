@@ -2,7 +2,7 @@ id = "gpt-6.3-astra-official"
 name = "gpt-6.3-astra-official"
 
 [pricing]
-cache_read = 0.3351611872
-cache_write = 8.37902968
-input = 6.703223744
-output = 33.51611872
+cache_read = 0.3351071584
+cache_write = 8.37767896
+input = 6.702143168
+output = 33.51071584

@@ -1,6 +1,6 @@
 id = "deepseek-v4-flash-0423:thinking"
 name = "deepseek-v4-flash-0423:thinking"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.028040796
-input = 0.14020398
-output = 0.28040796
+cache_read = 0.027991012
+input = 0.13995506
+output = 0.27991012

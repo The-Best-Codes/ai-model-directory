@@ -1,5 +1,5 @@
 id = "scaledown/classify-1"
-name = "Classify-1 (ScaleDown)"
+name = "Classify-1"
 
 [features]
 attachment = true

@@ -2,7 +2,7 @@ id = "claude-opus-4-8-official"
 name = "Claude Opus 4.8 Official"
 
 [pricing]
-cache_read = 0.523689355
-cache_write = 6.5461169375
-input = 5.23689355
-output = 26.18446775
+cache_read = 0.523604935
+cache_write = 6.5450616875
+input = 5.23604935
+output = 26.18024675

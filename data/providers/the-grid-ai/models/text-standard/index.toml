@@ -18,3 +18,7 @@ output = 65536
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.0292
+output = 0.0292

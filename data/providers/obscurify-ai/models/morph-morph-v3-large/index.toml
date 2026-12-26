@@ -1,5 +1,5 @@
 id = "morph/morph-v3-large"
-name = "Morph V3 Large (Morph)"
+name = "Morph V3 Large"
 
 [features]
 attachment = false

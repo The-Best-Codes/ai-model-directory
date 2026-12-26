@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-flash-vision-exp"
-name = "DeepSeek V4 Flash Vision Exp (DeepInfra)"
+name = "DeepSeek V4 Flash Vision Exp"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.00897
-input = 0.28028
-output = 0.84084
+cache_read = 0.008073
+cache_write = 0.315315
+input = 0.252252
+output = 0.756756

@@ -1,5 +1,5 @@
 id = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
-name = "Uncensored (Venice)"
+name = "Uncensored"
 
 [features]
 attachment = false

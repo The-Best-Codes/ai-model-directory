@@ -1,5 +1,5 @@
 id = "respan/span-01"
-name = "Span-01 (Respan)"
+name = "Span-01"
 
 [features]
 attachment = false

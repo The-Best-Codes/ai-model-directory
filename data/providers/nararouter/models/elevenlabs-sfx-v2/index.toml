@@ -1,0 +1,14 @@
+id = "elevenlabs-sfx-v2"
+name = "Elevenlabs Sound Effects v2"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

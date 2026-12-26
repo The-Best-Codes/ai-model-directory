@@ -1,6 +1,6 @@
 id = "manta-pro-1.0"
 name = "manta-pro-1.0"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02997795
-input = 0.0599559
-output = 0.4996325
+cache_read = 0.03003111
+input = 0.06006222
+output = 0.5005185

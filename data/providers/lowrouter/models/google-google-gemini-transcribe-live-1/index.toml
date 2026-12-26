@@ -9,5 +9,5 @@ tool_call = false
 input = [ "text" ]
 
 [pricing]
-input = 2.53749387417
-output = 15.2249621763
+input = 2.54146161891
+output = 15.2487686432

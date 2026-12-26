@@ -1,6 +1,6 @@
 id = "ousia-1"
 name = "ousia-1"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.99567
-input = 1.99567
-output = 9.97835
+cache_read = 1.999044
+input = 1.999044
+output = 9.99522

@@ -1,12 +1,12 @@
 id = "meta/muse-spark-1.1"
-name = "Muse Spark 1.1 (Meta)"
+name = "Muse Spark 1.1"
 
 [features]
 attachment = true
-tool_call = false
+tool_call = true
 
 [limit]
-context = 1000000
+context = 1048576
 
 [modalities]
 input = [ "image", "text" ]

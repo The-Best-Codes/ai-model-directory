@@ -1,5 +1,5 @@
 id = "nex-agi/nex-ic"
-name = "Nex-IC (Nex AGI)"
+name = "Nex-IC"
 
 [features]
 attachment = true

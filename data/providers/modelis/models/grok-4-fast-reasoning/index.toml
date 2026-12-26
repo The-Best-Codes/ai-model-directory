@@ -5,5 +5,5 @@ name = "grok-4-fast-reasoning"
 reasoning = true
 
 [pricing]
-input = 1.63386051342
-output = 3.26759713691
+input = 1.63359713113
+output = 3.26707039229

@@ -8,6 +8,6 @@ attachment = false
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.15
-input = 0.875
-output = 2.5
+cache_read = 0.24
+input = 1.4
+output = 4

@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.1:tee"
-name = "GLM 5.1 (TEE) (Chutes)"
+name = "GLM 5.1 (TEE)"
 
 [features]
 attachment = false

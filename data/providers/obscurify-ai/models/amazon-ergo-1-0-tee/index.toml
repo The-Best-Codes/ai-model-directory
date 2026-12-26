@@ -1,5 +1,5 @@
 id = "amazon/ergo-1.0:tee"
-name = "Amazon Ergo (TEE) (Chutes)"
+name = "Amazon Ergo (TEE)"
 
 [features]
 attachment = false

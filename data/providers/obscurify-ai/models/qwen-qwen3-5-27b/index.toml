@@ -1,5 +1,5 @@
 id = "qwen/qwen3.5-27b"
-name = "Qwen3.5 27B (DeepInfra)"
+name = "Qwen3.5 27B"
 
 [features]
 attachment = true
@@ -12,5 +12,7 @@ context = 260096
 input = [ "image", "text" ]
 
 [pricing]
-input = 0.338
-output = 3.38
+cache_read = 0.1521
+cache_write = 0.38025
+input = 0.3042
+output = 3.042

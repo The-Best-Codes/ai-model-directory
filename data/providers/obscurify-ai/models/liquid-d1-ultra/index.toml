@@ -1,5 +1,5 @@
 id = "liquid/d1-ultra"
-name = "d1-ultra (Liquid)"
+name = "d1-ultra"
 
 [features]
 attachment = true

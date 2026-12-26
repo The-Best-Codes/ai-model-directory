@@ -3,7 +3,7 @@ name = "MiniMax M3"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 
 [limit]
 context = 1000000

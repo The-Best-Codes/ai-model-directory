@@ -14,7 +14,7 @@ context = 262144
 output = 40960
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

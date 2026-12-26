@@ -1,0 +1,17 @@
+id = "openai/gpt-oss-120b"
+name = "gpt-oss-120b"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.039
+input = 0.0481
+output = 0.221

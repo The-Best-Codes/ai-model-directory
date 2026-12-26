@@ -1,6 +1,6 @@
 id = "pokee-isaac"
 name = "pokee-isaac"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.075039525
-input = 0.15007905
-output = 1.000527
+cache_read = 0.0748701
+input = 0.1497402
+output = 0.998268

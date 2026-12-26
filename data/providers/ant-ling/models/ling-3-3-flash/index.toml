@@ -1,0 +1,15 @@
+id = "Ling-3.3-flash"
+open_weights = true
+
+[features]
+attachment = true
+temperature = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.035
+input = 0.35
+output = 1.4

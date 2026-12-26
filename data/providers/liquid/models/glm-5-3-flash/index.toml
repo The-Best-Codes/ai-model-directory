@@ -1,6 +1,6 @@
 id = "glm-5.3-flash"
 name = "glm-5.3-flash"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [features]
 attachment = true
@@ -18,6 +18,6 @@ input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0042
-input = 0.0095
-output = 0.07969
+cache_read = 0.001862
+input = 0.00931
+output = 0.078096

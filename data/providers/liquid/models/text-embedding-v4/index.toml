@@ -1,6 +1,6 @@
 id = "text-embedding-v4"
 name = "text-embedding-v4"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [limit]
 context = 8192

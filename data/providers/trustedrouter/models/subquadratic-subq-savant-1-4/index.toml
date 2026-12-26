@@ -1,0 +1,22 @@
+id = "subquadratic/subq-savant-1.4"
+name = "SubQ Savant 1.4"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 4000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.05275
+output = 0.26375

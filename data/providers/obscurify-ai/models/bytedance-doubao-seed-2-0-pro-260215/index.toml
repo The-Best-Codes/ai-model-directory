@@ -1,0 +1,18 @@
+id = "bytedance/doubao-seed-2-0-pro-260215"
+name = "Doubao Seed 2.0 Pro"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.45747
+cache_write = 1.143675
+input = 0.91494
+output = 4.53492

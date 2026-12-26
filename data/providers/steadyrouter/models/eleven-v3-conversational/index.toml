@@ -2,7 +2,7 @@ id = "eleven_v3_conversational"
 name = "eleven_v3_conversational"
 
 [pricing]
-cache_read = 52.428785712
-cache_write = 65.53598214
-input = 52.428785712
-output = 52.428785712
+cache_read = 52.420334064
+cache_write = 65.52541758
+input = 52.420334064
+output = 52.420334064

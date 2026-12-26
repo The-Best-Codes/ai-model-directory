@@ -1,5 +1,5 @@
 id = "z-ai/glm-4.7:thinking"
-name = "GLM 4.7 Thinking (DeepInfra)"
+name = "GLM 4.7 Thinking"
 
 [features]
 attachment = false
@@ -12,6 +12,7 @@ context = 200000
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.104
-input = 0.52
-output = 2.275
+cache_read = 0.0936936
+cache_write = 0.585585
+input = 0.468468
+output = 2.257164

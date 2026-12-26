@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-max-prime"
-name = "Qwen3.8 Max Prime (Alibaba)"
+name = "Qwen3.8 Max Prime"
 
 [features]
 attachment = true

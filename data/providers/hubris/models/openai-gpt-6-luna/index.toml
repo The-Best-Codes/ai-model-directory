@@ -1,6 +1,6 @@
 id = "openai/gpt-6-luna"
 name = "OpenAI: GPT-6 Luna"
-release_date = "1798118973"
+release_date = "1798227260"
 
 [features]
 attachment = true

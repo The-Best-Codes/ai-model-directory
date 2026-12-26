@@ -1,0 +1,18 @@
+id = "mlabonne/neuraldaredevil-8b-abliterated"
+name = "Neural Daredevil 8B abliterated"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.2574
+cache_write = 0.6435
+input = 0.5148
+output = 0.5148

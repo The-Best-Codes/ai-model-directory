@@ -1,0 +1,16 @@
+id = "perplexity/sonar-pro"
+name = "Sonar Pro"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 200000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 3.9
+output = 19.5

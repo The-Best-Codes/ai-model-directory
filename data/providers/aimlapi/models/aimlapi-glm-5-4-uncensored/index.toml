@@ -3,7 +3,8 @@ name = "GLM 5.4 Uncensored"
 release_date = "1797984000"
 
 [limit]
-context = 131072
+context = 1048576
+output = 131072
 
 [modalities]
 input = [ "text" ]

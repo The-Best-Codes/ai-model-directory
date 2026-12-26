@@ -1,0 +1,18 @@
+id = "unsloth/gemma-3-4b-it"
+name = "Gemma 3 4B IT"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.117351
+cache_write = 0.2933775
+input = 0.234702
+output = 0.234702

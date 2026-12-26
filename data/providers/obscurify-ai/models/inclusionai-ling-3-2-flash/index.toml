@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.2-flash"
-name = "Ling 3.2 Flash (DeepInfra)"
+name = "Ling 3.2 Flash"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.078
-input = 0.39
-output = 1.17
+cache_read = 0.0702
+cache_write = 0.43875
+input = 0.351
+output = 1.053

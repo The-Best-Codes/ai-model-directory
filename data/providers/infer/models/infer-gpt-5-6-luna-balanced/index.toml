@@ -1,0 +1,17 @@
+id = "infer/gpt-5.6-luna:balanced"
+name = "gpt-5.6-luna (balanced)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+cache_write = 0.1
+input = 0.08
+output = 0.35

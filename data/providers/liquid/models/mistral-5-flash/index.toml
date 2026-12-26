@@ -1,6 +1,6 @@
 id = "mistral-5-flash"
 name = "mistral-5-flash"
-release_date = "1798175946"
+release_date = "1798262212"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.012502975
-input = 0.10502499
-output = 0.3000714
+cache_read = 0.012517988
+input = 0.105151095
+output = 0.3004317

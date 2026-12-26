@@ -1,5 +1,5 @@
 id = "tencent/hy4"
-name = "Tencent Hy4"
+name = "Hy4"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.02457
-cache_write = 0.6098625
-input = 0.48789
-output = 1.463085
+cache_read = 0.06825
+input = 1.35525
+output = 4.064125

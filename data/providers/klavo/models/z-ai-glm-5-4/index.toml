@@ -1,0 +1,19 @@
+id = "z-ai/glm-5.4"
+name = "GLM 5.4"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.341245996
+cache_write = 1.852478264
+input = 1.852478264
+output = 5.801181932

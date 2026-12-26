@@ -1,5 +1,5 @@
 id = "qwen/qwen3.5-122b-a10b:thinking"
-name = "Qwen3.5 122B A10B Thinking (Alibaba)"
+name = "Qwen3.5 122B A10B Thinking"
 
 [features]
 attachment = false
@@ -12,5 +12,7 @@ context = 131072
 input = [ "text" ]
 
 [pricing]
-input = 0.338
-output = 2.704
+cache_read = 0.234
+cache_write = 0.585
+input = 0.468
+output = 3.744

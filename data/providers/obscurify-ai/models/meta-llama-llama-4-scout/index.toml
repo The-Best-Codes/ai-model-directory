@@ -1,5 +1,5 @@
 id = "meta-llama/llama-4-scout"
-name = "Llama 4 Scout (DeepInfra)"
+name = "Llama 4 Scout"
 
 [features]
 attachment = true

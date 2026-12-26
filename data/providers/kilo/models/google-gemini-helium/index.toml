@@ -1,5 +1,5 @@
 id = "google/gemini-helium"
-name = "Google: Gemini Helium (new)"
+name = "Google: Gemini Helium"
 release_date = "1797612338"
 
 [features]

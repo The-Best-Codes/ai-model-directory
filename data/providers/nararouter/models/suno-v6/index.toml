@@ -1,0 +1,14 @@
+id = "suno-v6"
+name = "Suno v6"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

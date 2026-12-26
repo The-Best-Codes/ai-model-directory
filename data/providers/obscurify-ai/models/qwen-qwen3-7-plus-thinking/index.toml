@@ -1,5 +1,5 @@
 id = "qwen/qwen3.7-plus:thinking"
-name = "Qwen3.7 Plus Thinking (Alibaba)"
+name = "Qwen3.7 Plus Thinking"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 983616
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0832
-cache_write = 0.52
-input = 0.416
-output = 1.664
+cache_read = 0.0936
+cache_write = 0.585
+input = 0.468
+output = 1.872

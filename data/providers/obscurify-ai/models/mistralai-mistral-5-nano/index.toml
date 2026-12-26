@@ -1,5 +1,5 @@
 id = "mistralai/mistral-5-nano"
-name = "Mistral 5 Nano (Mistral)"
+name = "Mistral 5 Nano"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.008125
-input = 0.06825
-output = 0.195
+cache_read = 0.0073125
+cache_write = 0.07678125
+input = 0.061425
+output = 0.1755

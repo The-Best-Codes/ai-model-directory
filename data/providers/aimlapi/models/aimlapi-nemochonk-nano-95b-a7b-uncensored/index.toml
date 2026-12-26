@@ -3,7 +3,8 @@ name = "NemoChonk Nano 95B A7B Uncensored"
 release_date = "1797465600"
 
 [limit]
-context = 262144
+context = 1048576
+output = 131072
 
 [modalities]
 input = [ "text" ]

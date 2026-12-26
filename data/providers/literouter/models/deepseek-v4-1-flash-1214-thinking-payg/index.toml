@@ -5,19 +5,19 @@ release_date = "1797206400"
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
-tool_call = false
+tool_call = true
 
 [limit]
 context = 1048576
-output = 262144
+output = 943718
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0083
-input = 0.0331
-output = 0.0792
+cache_read = 0.0075
+input = 0.0299
+output = 0.0761

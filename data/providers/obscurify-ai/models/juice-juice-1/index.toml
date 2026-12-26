@@ -1,5 +1,5 @@
 id = "juice/juice-1"
-name = "Juice 1 (Juice)"
+name = "Juice 1"
 
 [features]
 attachment = true

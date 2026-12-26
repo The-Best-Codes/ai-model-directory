@@ -2,6 +2,6 @@ id = "tencent/hunyuan-4"
 name = "tencent/hunyuan-4"
 
 [pricing]
-cache_read = 0.045875187498
-input = 0.910950151746
-output = 2.7306659225
+cache_read = 0.045867792306
+input = 0.910803304362
+output = 2.7302257325

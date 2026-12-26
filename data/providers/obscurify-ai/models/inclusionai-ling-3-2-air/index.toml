@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.2-air"
-name = "Ling 3.2 Air (Featherless)"
+name = "Ling 3.2 Air"
 
 [features]
 attachment = true

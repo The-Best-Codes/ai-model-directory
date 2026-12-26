@@ -1,0 +1,5 @@
+id = "gemini-omni-flash-1.1-text-to-video"
+name = "gemini-omni-flash-1.1-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

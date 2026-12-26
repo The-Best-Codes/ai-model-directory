@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v3.2-exp"
-name = "DeepSeek V3.2 Exp (SiliconFlow)"
+name = "DeepSeek V3.2 Exp"
 
 [features]
 attachment = false

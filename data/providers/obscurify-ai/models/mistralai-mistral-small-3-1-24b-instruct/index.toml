@@ -1,9 +1,9 @@
 id = "mistralai/mistral-small-3.1-24b-instruct"
-name = "Mistral Small 3.1 24B (2503) (Cloudflare)"
+name = "Mistral Small 3.1 24B"
 
 [features]
 attachment = true
-tool_call = false
+tool_call = true
 
 [limit]
 context = 128000

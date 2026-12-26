@@ -1,0 +1,16 @@
+id = "qwen/qwen-2.5-coder-32b-instruct"
+name = "Qwen2.5 Coder 32B Instruct"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.858
+output = 1.3

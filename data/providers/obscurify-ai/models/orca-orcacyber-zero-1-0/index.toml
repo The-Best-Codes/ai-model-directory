@@ -1,5 +1,5 @@
 id = "orca/orcacyber-zero-1.0"
-name = "OrcaCyber Zero 1.0 (OrcaRouter)"
+name = "OrcaCyber Zero 1.0"
 
 [features]
 attachment = false

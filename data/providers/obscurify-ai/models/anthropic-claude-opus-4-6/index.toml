@@ -1,5 +1,5 @@
 id = "anthropic/claude-opus-4.6"
-name = "Claude 4.6 Opus"
+name = "Claude Opus 4.6"
 
 [features]
 attachment = true

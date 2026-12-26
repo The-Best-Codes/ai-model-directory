@@ -1,5 +1,5 @@
 id = "perplexity/sonar-reasoning-pro"
-name = "Sonar Reasoning Pro (Perplexity)"
+name = "Sonar Reasoning Pro"
 
 [features]
 attachment = true

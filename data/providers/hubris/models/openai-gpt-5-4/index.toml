@@ -1,6 +1,6 @@
 id = "openai/gpt-5.4"
 name = "OpenAI: GPT-5.4"
-release_date = "1798174726"
+release_date = "1798253776"
 
 [features]
 attachment = true

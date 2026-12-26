@@ -1,5 +1,2 @@
 id = "step-5"
 name = "step-5"
-
-[features]
-tool_call = true

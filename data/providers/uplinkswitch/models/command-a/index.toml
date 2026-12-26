@@ -1,5 +1,2 @@
 id = "command-a"
 name = "command-a"
-
-[features]
-tool_call = true

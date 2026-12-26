@@ -1,0 +1,16 @@
+id = "perplexity/sonar-deep-research"
+name = "Sonar Deep Research"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 2.6
+output = 10.4

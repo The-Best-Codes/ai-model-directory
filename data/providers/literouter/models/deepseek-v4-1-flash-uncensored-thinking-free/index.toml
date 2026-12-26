@@ -1,0 +1,14 @@
+id = "deepseek-v4.1-flash-uncensored-thinking:free"
+name = "DeepSeek V4.1 Flash Uncensored Thinking (Free)"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

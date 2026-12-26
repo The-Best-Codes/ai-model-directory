@@ -1,5 +1,5 @@
 id = "perplexity/sonar"
-name = "Sonar (Perplexity)"
+name = "Sonar"
 
 [features]
 attachment = true

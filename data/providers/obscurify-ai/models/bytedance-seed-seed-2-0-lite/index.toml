@@ -1,5 +1,5 @@
 id = "bytedance-seed/seed-2.0-lite"
-name = "ByteDance Seed 2.0 Lite (Seed)"
+name = "ByteDance Seed 2.0 Lite"
 
 [features]
 attachment = true
@@ -12,5 +12,7 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-input = 0.325
-output = 2.6
+cache_read = 0.14625
+cache_write = 0.365625
+input = 0.2925
+output = 2.34

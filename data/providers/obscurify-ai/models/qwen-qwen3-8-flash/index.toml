@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-flash"
-name = "Qwen3.8 Flash (Alibaba)"
+name = "Qwen3.8 Flash"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 1000000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.01872
-cache_write = 0.234
-input = 0.1755
-output = 0.5499
+cache_read = 0.184275
+cache_write = 0.23034375
+input = 0.184275
+output = 0.577395

@@ -1,5 +1,5 @@
 id = "mistralai/voxtral-small-24b-2507"
-name = "Voxtral Small 24B 2507 (Mistral)"
+name = "Voxtral Small 24B 2507"
 
 [features]
 attachment = false

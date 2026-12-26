@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1017-uncensored:thinking"
-name = "DeepSeek V4.1 Flash 1017 Uncensored Thinking (Sable)"
+name = "DeepSeek V4.1 Flash 1017 Uncensored Thinking"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0546975
-cache_write = 0.45849375
-input = 0.366795
-output = 1.46718
+cache_read = 0.04914
+cache_write = 0.61425
+input = 0.4914
+output = 1.7199

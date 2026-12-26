@@ -1,5 +1,5 @@
 id = "inclusionai/lingsante-3.1-air-vl"
-name = "LingSante 3.1 Air VL (DeepInfra)"
+name = "LingSante 3.1 Air VL"
 
 [features]
 attachment = true

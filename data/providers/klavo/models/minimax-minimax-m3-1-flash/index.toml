@@ -5,15 +5,15 @@ name = "MiniMax M3.1 Flash"
 attachment = false
 
 [limit]
-context = 1000000
-output = 524288
+context = 1048576
+output = 943718
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03020668
-cache_write = 0.289984128
-input = 0.289984128
-output = 1.14785384
+cache_read = 0.0304683925
+cache_write = 0.292496568
+input = 0.292496568
+output = 1.157798915

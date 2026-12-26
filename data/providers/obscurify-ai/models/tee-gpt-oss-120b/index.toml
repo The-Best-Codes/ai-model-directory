@@ -1,5 +1,5 @@
 id = "tee/gpt-oss-120b"
-name = "GPT-OSS 120B TEE (Phala)"
+name = "GPT-OSS 120B TEE"
 
 [features]
 attachment = false

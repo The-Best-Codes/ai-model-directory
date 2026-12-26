@@ -2,5 +2,5 @@ id = "gpt-4o-mini__pt10"
 name = "gpt-4o-mini__pt10"
 
 [pricing]
-input = 0.148667926608
-output = 0.74333963304
+input = 0.148643960976
+output = 0.74321980488

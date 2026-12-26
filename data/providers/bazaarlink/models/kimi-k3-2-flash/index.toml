@@ -1,0 +1,20 @@
+id = "kimi-k3.2-flash"
+name = "Kimi K3.2 Flash"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.006
+cache_write = 0.3
+input = 0.3
+output = 1.2

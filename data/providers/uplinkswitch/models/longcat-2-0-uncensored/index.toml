@@ -1,5 +1,0 @@
-id = "longcat-2.0-uncensored"
-name = "longcat-2.0-uncensored"
-
-[features]
-tool_call = true

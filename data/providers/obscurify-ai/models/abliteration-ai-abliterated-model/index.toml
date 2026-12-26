@@ -1,5 +1,5 @@
 id = "abliteration-ai/abliterated-model"
-name = "Abliterated Model (Abliteration.ai)"
+name = "Abliterated Model"
 
 [features]
 attachment = true

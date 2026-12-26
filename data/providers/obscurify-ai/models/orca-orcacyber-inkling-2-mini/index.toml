@@ -1,5 +1,5 @@
 id = "orca/orcacyber-inkling-2-mini"
-name = "OrcaCyber Inkling 2 Mini (OrcaRouter)"
+name = "OrcaCyber Inkling 2 Mini"
 
 [features]
 attachment = false

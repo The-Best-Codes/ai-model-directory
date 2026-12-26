@@ -6,10 +6,10 @@ release_date = "1790121600"
 attachment = true
 
 [limit]
-output = 50000
+output = 11000
 
 [modalities]
-input = [ "audio", "text" ]
+input = [ "audio", "text", "video" ]
 output = [ "audio" ]
 
 [pricing]

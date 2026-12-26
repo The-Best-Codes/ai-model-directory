@@ -1,5 +1,5 @@
 id = "baidu/ernie-light-dt-1.0-intl"
-name = "ERNIE-Light-DT-1.0 (Baidu)"
+name = "ERNIE-Light-DT-1.0"
 
 [features]
 attachment = false

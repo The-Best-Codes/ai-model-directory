@@ -1,5 +1,5 @@
 id = "qwen/qwen3.8-27b-uncensored:thinking"
-name = "Qwen 3.8 27B Uncensored Thinking (Phala)"
+name = "Qwen 3.8 27B Uncensored Thinking"
 
 [features]
 attachment = true

@@ -1,5 +1,5 @@
 id = "moonshotai/kimi-k3:tee"
-name = "Kimi K3 (TEE) (Chutes)"
+name = "Kimi K3 (TEE)"
 
 [features]
 attachment = true

@@ -1,5 +1,5 @@
 id = "celeris/celeris-1.1-decision"
-name = "Celeris 1.1 Decision (Celeris)"
+name = "Celeris 1.1 Decision"
 
 [features]
 attachment = false

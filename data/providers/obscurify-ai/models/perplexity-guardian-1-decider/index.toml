@@ -1,5 +1,5 @@
 id = "perplexity/guardian-1-decider"
-name = "Guardian 1 Decider (Perplexity)"
+name = "Guardian 1 Decider"
 
 [features]
 attachment = true

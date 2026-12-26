@@ -1,5 +1,5 @@
 id = "cloudflare/clef-2"
-name = "Clef 2 (Cloudflare)"
+name = "Clef 2"
 
 [features]
 attachment = true

@@ -1,5 +1,5 @@
 id = "nace-ai/drex-max-v2"
-name = "Drex Max v2 (DeepInfra)"
+name = "Drex Max v2"
 
 [features]
 attachment = true

@@ -1,5 +1,5 @@
 id = "radixark/daisyrose-27b"
-name = "DaisyRose 27B (DeepInfra)"
+name = "DaisyRose 27B"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.065
-input = 0.26
-output = 3.25
+cache_read = 0.0585
+cache_write = 0.2925
+input = 0.234
+output = 2.925

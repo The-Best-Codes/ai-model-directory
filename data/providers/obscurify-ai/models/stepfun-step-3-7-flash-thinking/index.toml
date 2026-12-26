@@ -1,5 +1,5 @@
 id = "stepfun/step-3.7-flash:thinking"
-name = "Step 3.7 Flash Thinking (StepFun)"
+name = "Step 3.7 Flash Thinking"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.052
-input = 0.26
-output = 1.495
+cache_read = 0.0468
+cache_write = 0.2925
+input = 0.234
+output = 1.3455

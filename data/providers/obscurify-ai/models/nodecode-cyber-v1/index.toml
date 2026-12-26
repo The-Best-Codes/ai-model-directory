@@ -1,5 +1,5 @@
 id = "nodecode/cyber-v1"
-name = "Cyber v1 (Nodecode)"
+name = "Cyber v1"
 
 [features]
 attachment = false

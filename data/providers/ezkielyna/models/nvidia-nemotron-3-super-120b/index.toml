@@ -2,6 +2,6 @@ id = "nvidia-nemotron-3-super-120b"
 name = "nvidia-nemotron-3-super-120b"
 
 [pricing]
-cache_read = 0.0174827576662
-input = 0.117098175929
-output = 0.624519701681
+cache_read = 0.0174926669414
+input = 0.117164547497
+output = 0.624873681168

@@ -1,5 +1,5 @@
 id = "typesafe/jev-1.13"
-name = "Jev 1.13 (TypeSafe)"
+name = "Jev 1.13"
 
 [features]
 attachment = true

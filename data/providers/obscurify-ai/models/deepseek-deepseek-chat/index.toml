@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-chat"
-name = "DeepSeek V3 (DeepInfra)"
+name = "DeepSeek V3"
 
 [features]
 attachment = false

@@ -2,7 +2,7 @@ id = "grok-4"
 name = "grok-4"
 
 [pricing]
-cache_read = 0.481886654569
-cache_write = 0.602357597851
-input = 0.481886654617
-output = 2.40943327309
+cache_read = 0.481808973266
+cache_write = 0.602260496339
+input = 0.481808973315
+output = 2.40904486657

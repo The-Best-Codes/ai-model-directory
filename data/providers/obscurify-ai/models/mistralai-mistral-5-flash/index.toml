@@ -1,5 +1,5 @@
 id = "mistralai/mistral-5-flash"
-name = "Mistral 5 Flash (Mistral)"
+name = "Mistral 5 Flash"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.01625
-input = 0.1365
-output = 0.39
+cache_read = 0.014625
+cache_write = 0.1535625
+input = 0.12285
+output = 0.351

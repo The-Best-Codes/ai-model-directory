@@ -1,0 +1,18 @@
+id = "unsloth/gemma-3-27b-it"
+name = "Gemma 3 27B IT"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.175032
+cache_write = 0.43758
+input = 0.350064
+output = 0.350064

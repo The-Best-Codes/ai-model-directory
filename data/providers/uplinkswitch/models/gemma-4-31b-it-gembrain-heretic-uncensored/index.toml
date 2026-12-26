@@ -1,2 +1,5 @@
 id = "gemma-4-31b-it-gembrain-heretic-uncensored"
 name = "gemma-4-31b-it-gembrain-heretic-uncensored"
+
+[features]
+tool_call = true

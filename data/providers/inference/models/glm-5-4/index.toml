@@ -2,7 +2,7 @@ id = "glm-5.4"
 name = "glm-5.4"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 tool_call = true
 
@@ -11,10 +11,10 @@ context = 1048576
 output = 943718
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.21
-input = 1.35
-output = 4.2
+cache_read = 0.185
+input = 1.15
+output = 4.1

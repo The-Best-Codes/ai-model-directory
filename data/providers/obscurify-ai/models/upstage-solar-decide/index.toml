@@ -1,5 +1,5 @@
 id = "upstage/solar-decide"
-name = "Solar Decide (Upstage)"
+name = "Solar Decide"
 
 [features]
 attachment = false

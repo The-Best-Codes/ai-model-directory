@@ -2,7 +2,7 @@ id = "o3"
 name = "o3"
 
 [pricing]
-cache_read = 0.1092266369
-cache_write = 0.5461331845
-input = 0.4369065476
-output = 1.7476261904
+cache_read = 0.1092090293
+cache_write = 0.5460451465
+input = 0.4368361172
+output = 1.7473444688

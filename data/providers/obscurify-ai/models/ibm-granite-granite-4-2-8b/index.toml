@@ -1,5 +1,5 @@
 id = "ibm-granite/granite-4.2-8b"
-name = "Granite 4.2 8B (CoreWeave)"
+name = "Granite 4.2 8B"
 
 [features]
 attachment = false
@@ -12,6 +12,7 @@ context = 131072
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.0195
-input = 0.078
-output = 0.195
+cache_read = 0.01755
+cache_write = 0.08775
+input = 0.0702
+output = 0.1755

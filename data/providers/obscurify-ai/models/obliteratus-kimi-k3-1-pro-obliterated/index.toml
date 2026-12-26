@@ -1,5 +1,5 @@
 id = "obliteratus/kimi-k3.1-pro-obliterated"
-name = "Obliteratus Kimi K3.1 Pro (Gondola)"
+name = "Obliteratus Kimi K3.1 Pro"
 
 [features]
 attachment = true
@@ -12,6 +12,6 @@ context = 1000000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.088842
-input = 0.88842
-output = 4.4421
+cache_read = 0.0965328
+input = 0.965328
+output = 4.82664

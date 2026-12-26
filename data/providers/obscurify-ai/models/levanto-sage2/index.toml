@@ -1,5 +1,5 @@
 id = "levanto/sage2"
-name = "Sage2 (Near AI)"
+name = "Sage2"
 
 [features]
 attachment = false

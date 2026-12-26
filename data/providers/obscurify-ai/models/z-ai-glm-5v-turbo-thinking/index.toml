@@ -1,5 +1,5 @@
 id = "z-ai/glm-5v-turbo:thinking"
-name = "GLM 5V Turbo Thinking (Z.AI)"
+name = "GLM 5V Turbo Thinking"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 202800
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.312
-input = 1.56
-output = 5.2
+cache_read = 0.2808
+cache_write = 1.755
+input = 1.404
+output = 4.68

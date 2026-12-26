@@ -1,5 +1,5 @@
 id = "subquadratic/subq-snap-1.3"
-name = "SubQ Snap 1.3 (Subquadratic)"
+name = "SubQ Snap 1.3"
 
 [features]
 attachment = true

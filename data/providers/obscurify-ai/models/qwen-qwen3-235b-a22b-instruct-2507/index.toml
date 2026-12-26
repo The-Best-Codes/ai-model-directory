@@ -1,0 +1,18 @@
+id = "qwen/qwen3-235b-a22b-instruct-2507"
+name = "Qwen 3 235b A22B 2507"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.05554575
+cache_write = 0.138864375
+input = 0.1110915
+output = 0.6788925

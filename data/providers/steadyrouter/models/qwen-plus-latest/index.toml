@@ -2,7 +2,7 @@ id = "qwen-plus-latest"
 name = "qwen-plus-latest"
 
 [pricing]
-cache_read = 0.116508412664
-cache_write = 0.14563551583
-input = 0.116508412664
-output = 0.291271031661
+cache_read = 0.116489631224
+cache_write = 0.14561203903
+input = 0.116489631224
+output = 0.291224078061

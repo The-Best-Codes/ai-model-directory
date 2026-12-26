@@ -1,5 +1,5 @@
 id = "relace/relace-apply-3"
-name = "Relace Apply 3 (Relace)"
+name = "Relace Apply 3"
 
 [features]
 attachment = false
@@ -12,5 +12,5 @@ context = 256000
 input = [ "text" ]
 
 [pricing]
-input = 1.105
-output = 1.625
+input = 0.9945
+output = 1.4625

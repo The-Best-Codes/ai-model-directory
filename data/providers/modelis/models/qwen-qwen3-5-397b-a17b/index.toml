@@ -12,12 +12,12 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 81920
+output = 235929
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.483170761476
-output = 2.89902456886
+input = 0.483092873172
+output = 2.89855723903

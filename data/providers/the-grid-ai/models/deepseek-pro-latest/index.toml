@@ -18,3 +18,7 @@ output = 384000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.332
+output = 0.332

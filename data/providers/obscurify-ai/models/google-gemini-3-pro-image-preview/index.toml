@@ -1,0 +1,18 @@
+id = "google/gemini-3-pro-image-preview"
+name = "Nano Banana Pro (Gemini 3 Pro Image Preview)"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.26
+cache_write = 0.4875
+input = 2.6
+output = 15.6

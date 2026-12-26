@@ -10,6 +10,6 @@ tool_call = true
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0194
-input = 0.3871
-output = 1.9351
+cache_read = 0.0599
+input = 0.6844
+output = 3.4216
