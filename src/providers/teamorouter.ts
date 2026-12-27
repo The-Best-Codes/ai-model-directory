@@ -29,14 +29,14 @@ export const teamorouterProvider: ProviderDefinition = {
     progress?.beginPhase("fetching", 1);
 
     const response = await fetchJson(
-      "https://teamorouter.com/v1/models/pricing",
+      "https://api.teamorouter.com/v1/models/pricing",
       { schema: responseSchema, label: "TeamoRouter pricing API error" },
     );
 
     const models = response.models.filter((model) => !model.service_tier);
 
     progress?.tick(
-      `teamorouter.com/v1/models/pricing (${models.length})`,
+      `api.teamorouter.com/v1/models/pricing (${models.length})`,
       true,
     );
 

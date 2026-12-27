@@ -5,7 +5,7 @@ name = "Qwen4 Max"
 context = 1000000
 
 [pricing]
-cache_read = 0.043097
-cache_write = 1.072569
-input = 0.857691
-output = 2.57368
+cache_read = 0.036281
+cache_write = 0.902937
+input = 0.722043
+output = 2.16664
