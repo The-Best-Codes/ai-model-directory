@@ -60,6 +60,7 @@ import { digitaloceanProvider } from "./digitalocean.ts";
 import { dinferenceProvider } from "./dinference.ts";
 import { dothooshProvider } from "./dothoosh.ts";
 import { doublewordProvider } from "./doubleword.ts";
+import { droprouterProvider } from "./droprouter.ts";
 import { echoProvider } from "./echo.ts";
 import { edenaiProvider } from "./edenai.ts";
 import { electronhubProvider } from "./electronhub.ts";
@@ -304,6 +305,7 @@ export const providers: ProviderDefinition[] = [
   dinferenceProvider,
   dothooshProvider,
   doublewordProvider,
+  droprouterProvider,
   echoProvider,
   edenaiProvider,
   electronhubProvider,
