@@ -1,12 +1,11 @@
 id = "o3-pro-2025-06-10"
 last_updated = "1798096198"
 name = "o3-pro-2025-06-10"
-release_date = "1749628509"
+release_date = "1749600000"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [limit]
@@ -14,10 +13,8 @@ context = 200000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 20
 output = 80

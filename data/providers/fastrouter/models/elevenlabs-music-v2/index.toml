@@ -1,0 +1,10 @@
+id = "elevenlabs/music-v2"
+name = "ElevenLabs: Eleven Music v2"
+release_date = "1779753600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

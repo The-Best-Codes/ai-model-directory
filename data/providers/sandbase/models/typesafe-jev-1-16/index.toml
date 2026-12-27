@@ -2,12 +2,6 @@ id = "typesafe/jev-1.16"
 name = "TypeSafe: Jev 1.16"
 release_date = "1797379200"
 
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
-
 [limit]
 context = 32000
 

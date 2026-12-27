@@ -3,7 +3,7 @@ name = "HY4 Flash (Pay As You Go)"
 release_date = "1794787200"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = true
@@ -14,10 +14,10 @@ context = 1048576
 output = 471859
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0026
-input = 0.0102
-output = 0.0363
+cache_read = 0.0025
+input = 0.0099
+output = 0.0351

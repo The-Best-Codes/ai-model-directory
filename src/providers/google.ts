@@ -1,3 +1,4 @@
+import * as cheerio from "cheerio";
 import { z } from "zod";
 
 import { mapWithConcurrency } from "../lib/async.ts";
@@ -22,6 +23,15 @@ const responseSchema = z.object({
   nextPageToken: z.string().optional(),
 });
 
+type Pricing = NonNullable<ModelRecord["pricing"]>;
+type Lifecycle = { releaseDate?: string; routesTo?: string };
+
+const docsBaseUrl = "https://aistudio.google.com/docs";
+const docsAttempts = 4;
+const alternateTierPattern = /^(?:Batch|Flex|Priority)\s*$/m;
+const ignoresTemperaturePattern =
+  /^gemini-(?:3\.[5-8]-flash(?:-lite)?$|4-|helium$)/;
+
 const modalityKeywords: ReadonlyArray<[RegExp, ModelModality]> = [
   [/\baudio\b/i, "audio"],
   [/\bimages?\b/i, "image"],
@@ -33,9 +43,10 @@ const modalityKeywords: ReadonlyArray<[RegExp, ModelModality]> = [
 
 function parseModalities(value: string): ModelModality[] {
   const found = new Set<ModelModality>();
+  const supported = value.replace(/[^.]*\bnot supported\b[^.]*/gi, "");
 
   for (const [pattern, modality] of modalityKeywords) {
-    if (pattern.test(value)) {
+    if (pattern.test(supported)) {
       found.add(modality);
     }
   }
@@ -51,81 +62,38 @@ function parseInteger(value: string): number | undefined {
   return Number.isFinite(parsed) ? parsed : undefined;
 }
 
-function markdocCellText(lines: readonly string[]): string {
-  return lines
-    .join(" ")
-    .replace(
-      /\{%\s*badge\b([^%]*?)\/%\}/g,
-      (_, attributes: string) =>
-        attributes.match(/label=([^"]*?)\s+type=/)?.[1]?.trim() ??
-        (/type="not-supported"/.test(attributes)
-          ? "Not supported"
-          : /type="supported"/.test(attributes)
-            ? "Supported"
-            : ""),
-    )
-    .replace(/\{%[^%]*%\}/g, " ")
-    .replace(/\|/g, "/")
-    .replace(/\s+/g, " ")
-    .trim();
+function tableRows(html: string): string[][] {
+  const $ = cheerio.load(html);
+
+  return $("tr")
+    .toArray()
+    .map((row) =>
+      $(row)
+        .children("th, td")
+        .toArray()
+        .map((cell) =>
+          $(cell)
+            .text()
+            .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+            .replace(/\s+/g, " ")
+            .trim(),
+        ),
+    );
 }
 
-function markdocTableToMarkdown(body: string): string {
-  const rows = body.split(/^\s*---\s*$/m).map((row) => {
-    const lines = row.split("\n");
-    const indent = lines
-      .map((line) => line.match(/^(\s*)\* /)?.[1]?.length)
-      .find((value) => value !== undefined);
-    const cells: string[][] = [];
-
-    for (const line of lines) {
-      const cellStart =
-        indent === undefined
-          ? undefined
-          : line.match(new RegExp(`^\\s{${indent}}\\* (.*)$`));
-
-      if (cellStart) {
-        cells.push([cellStart[1] ?? ""]);
-      } else if (cells.length > 0) {
-        cells[cells.length - 1]?.push(line);
-      }
-    }
-
-    return `| ${cells.map(markdocCellText).join(" | ")} |`;
-  });
-
-  return `\n${rows.join("\n")}\n\n`;
-}
-
-export function normalizeMarkdocTables(text: string): string {
-  return text.replace(
-    /\{%\s*table\b[^%]*%\}([\s\S]*?)\{%\s*\/table\s*%\}/g,
-    (_, body: string) => markdocTableToMarkdown(body),
+function extractTables(text: string): string[][][] {
+  return Array.from(text.matchAll(/<table>[\s\S]*?<\/table>/g), ([table]) =>
+    tableRows(table),
   );
 }
 
-function extractRow(table: string, label: RegExp): string | undefined {
-  const lines = table.split("\n");
+function extractRow(
+  rows: readonly string[][],
+  label: RegExp,
+): string | undefined {
+  const row = rows.find((cells) => cells.length >= 2 && label.test(cells[0]!));
 
-  for (const line of lines) {
-    const trimmed = line.trim();
-
-    if (!trimmed.startsWith("|")) {
-      continue;
-    }
-
-    const cells = trimmed
-      .replace(/^\|/, "")
-      .replace(/\|$/, "")
-      .split("|")
-      .map((cell) => cell.trim());
-
-    if (cells.length >= 2 && cells[0] && label.test(cells[0])) {
-      return cells.slice(1).join(" | ");
-    }
-  }
-
-  return undefined;
+  return row?.slice(1).join(" | ");
 }
 
 function extractField(row: string, field: string): string | undefined {
@@ -146,7 +114,7 @@ function isSupported(value: string | undefined): boolean | undefined {
     return true;
   }
 
-  if (/^not supported\b/i.test(value)) {
+  if (/^not[- ]supported\b/i.test(value)) {
     return false;
   }
 
@@ -154,15 +122,19 @@ function isSupported(value: string | undefined): boolean | undefined {
 }
 
 export function parseDetails(
-  source: string,
+  text: string,
+  id: string,
+  routesTo?: string,
 ): Omit<ModelRecord, "id"> | undefined {
-  const text = normalizeMarkdocTables(source);
+  const table = extractTables(text).find((rows) => {
+    const code = extractRow(rows, /^(?:model|agent) code/i);
 
-  if (text.includes('class="devsite-404"')) {
-    return undefined;
-  }
+    return [id, routesTo].some(
+      (candidate) => candidate && code?.includes(`\`${candidate}\``),
+    );
+  });
 
-  if (!/Model code/i.test(text)) {
+  if (!table) {
     return undefined;
   }
 
@@ -174,10 +146,10 @@ export function parseDetails(
     output: [],
   };
 
-  const dataTypesRow = extractRow(text, /supported data types/i);
+  const dataTypesRow = extractRow(table, /supported data types/i);
 
   if (dataTypesRow) {
-    const inputs = extractField(dataTypesRow, "Inputs");
+    const inputs = extractField(dataTypesRow, "Inputs?");
     const output = extractField(dataTypesRow, "Output");
 
     if (inputs) {
@@ -189,7 +161,7 @@ export function parseDetails(
     }
   }
 
-  const tokenLimitsRow = extractRow(text, /token limits/i);
+  const tokenLimitsRow = extractRow(table, /token limits/i);
 
   if (tokenLimitsRow) {
     const inputLimit = extractField(tokenLimitsRow, "Input token limit");
@@ -212,10 +184,7 @@ export function parseDetails(
     }
   }
 
-  const capabilitiesRow = extractRow(text, /capabilities/i)?.replace(
-    /\[([^\]]+)\]\([^)]*\)/g,
-    "$1",
-  );
+  const capabilitiesRow = extractRow(table, /capabilities/i);
 
   if (capabilitiesRow) {
     const functionCalling = isSupported(
@@ -261,13 +230,13 @@ export function parseDetails(
       modalities.input.includes("file");
   }
 
-  const latestUpdateRow = extractRow(text, /latest update/i);
+  const latestUpdateRow = extractRow(table, /latest update/i);
 
   if (latestUpdateRow) {
     result.last_updated = documentationTimestamp(latestUpdateRow);
   }
 
-  const knowledgeCutoffRow = extractRow(text, /knowledge cutoff/i);
+  const knowledgeCutoffRow = extractRow(table, /knowledge cutoff/i);
 
   if (knowledgeCutoffRow) {
     result.knowledge_cutoff = documentationTimestamp(knowledgeCutoffRow);
@@ -287,39 +256,96 @@ export function parseDetails(
   });
 }
 
+async function fetchDocs(path: string): Promise<string | undefined> {
+  const label = "Google docs error";
+
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await fetchText(`${docsBaseUrl}/${path}.md`, { label });
+    } catch (error) {
+      if (error instanceof Error && error.message.startsWith(`${label}: 404`)) {
+        return undefined;
+      }
+
+      if (attempt === docsAttempts) {
+        throw error;
+      }
+
+      await Bun.sleep(5_000 * 2 ** attempt);
+    }
+  }
+}
+
 async function fetchModelDetails(
   id: string,
+  routesTo: string | undefined,
 ): Promise<Omit<ModelRecord, "id"> | undefined> {
-  try {
-    const text = await fetchText(
-      `https://ai.google.dev/gemini-api/docs/models/${encodeURIComponent(id)}.md.txt`,
-      {
-        init: { redirect: "follow" },
-        label: "Google model docs error",
-      },
-    );
+  const text = await fetchDocs(`models/${encodeURIComponent(id)}`);
+  return text ? parseDetails(text, id, routesTo) : undefined;
+}
 
-    return parseDetails(text);
-  } catch {
-    return undefined;
+export function parseLifecycles(text: string): Map<string, Lifecycle> {
+  const lifecycles = new Map<string, Lifecycle>();
+
+  for (const [header = [], ...rows] of extractTables(text)) {
+    if (header[1] !== "Release date") continue;
+
+    for (const [model = "", releaseDate = "", , replacement = ""] of rows) {
+      const id = model.match(/`([^`]+)`/)?.[1];
+
+      if (!id) continue;
+
+      lifecycles.set(id, {
+        releaseDate: /^\w+ \d{1,2}, \d{4}$/.test(releaseDate)
+          ? documentationTimestamp(releaseDate)
+          : undefined,
+        routesTo: replacement.match(/\brout(?:e|es|ed)\b.*? to `([^`]+)`/)?.[1],
+      });
+    }
   }
+
+  return lifecycles;
+}
+
+export function parseStatedRates(text: string): Map<string, string> {
+  const notices = text.replace(/\n>? */g, " ");
+
+  return new Map(
+    [
+      ...notices.matchAll(
+        /API requests to `([^`]+)`(?:(?!API requests)[^#])*?\brates\]\(\/docs\/pricing#([^)]+)\)/g,
+      ),
+    ].map(([, id = "", billedAs = ""]) => [id, billedAs]),
+  );
+}
+
+function hasExpired(description: string): boolean {
+  const lastDay = documentationTimestamp(
+    description.match(/\bthrough (\w+ \d{1,2}, \d{4})/)?.[1],
+  );
+
+  return lastDay !== undefined && Date.now() / 1000 >= Number(lastDay) + 86_400;
 }
 
 function parseTokenPrices(value: string): { token?: number; audio?: number } {
   const result: { token?: number; audio?: number } = {};
 
-  const tokenPrices = value.replace(/\s+or\s+\$[\d.]+\s*\/min\b/gi, "");
+  const tokenPrices = value.replace(/\s+or\s+~?\$[\d.]+\s*\/min\b/gi, "");
 
   for (const match of tokenPrices.matchAll(/\$\s*(\d+(?:\.\d+)?)([^$]*)/g)) {
     const amount = match[1];
     const description = match[2] ?? "";
 
-    if (!amount || /^\s*(?:per\b|\/)/i.test(description)) {
+    if (
+      !amount ||
+      /^\s*(?:per\b|\/)/i.test(description) ||
+      hasExpired(description)
+    ) {
       continue;
     }
 
     const modalities = description.match(/\(([^)]+)\)/)?.[1] ?? "";
-    const audio = /\baudio\b/i.test(modalities);
+    const audio = /\baudio\b(?! included)/i.test(modalities);
     const text = /\btext\b/i.test(modalities);
 
     if (audio) {
@@ -334,21 +360,8 @@ function parseTokenPrices(value: string): { token?: number; audio?: number } {
   return result;
 }
 
-function extractSectionTable(section: string): string | undefined {
-  const standardIndex = section.search(
-    /^###\s+Standard\b|\{%\s*tab\s+title="Standard"/m,
-  );
-  const start = standardIndex >= 0 ? standardIndex : 0;
-  const after = section.slice(start);
-  const tableMatch = after.match(/(\|[\s\S]*?)(?=\n\n|\n###\s|$)/);
-  return tableMatch?.[1];
-}
-
-export function parsePricingSections(
-  source: string,
-): Map<string, ModelRecord["pricing"]> {
-  const text = normalizeMarkdocTables(source);
-  const result = new Map<string, ModelRecord["pricing"]>();
+export function parsePricingSections(text: string): Map<string, Pricing> {
+  const result = new Map<string, Pricing>();
   const sections = text.split(/^## /m).slice(1);
 
   for (const section of sections) {
@@ -366,7 +379,7 @@ export function parsePricingSections(
       continue;
     }
 
-    const table = extractSectionTable(section);
+    const [table] = extractTables(section.split(alternateTierPattern)[0] ?? "");
 
     if (!table) {
       continue;
@@ -379,7 +392,7 @@ export function parsePricingSections(
     const outputRow = extractRow(table, /^\s*Output price(\s+\(.*\))?\s*$/i);
     const cacheRow = extractRow(table, /^\s*Context caching price\s*$/i);
 
-    const pricing: NonNullable<ModelRecord["pricing"]> = {};
+    const pricing: Pricing = {};
 
     if (inputRow) {
       const prices = parseTokenPrices(inputRow);
@@ -415,23 +428,6 @@ export function parsePricingSections(
   }
 
   return result;
-}
-
-async function fetchPricing(): Promise<Map<string, ModelRecord["pricing"]>> {
-  const text = await fetchText(
-    "https://ai.google.dev/gemini-api/docs/pricing.md.txt",
-    {
-      init: { redirect: "follow" },
-      label: "Google pricing docs error",
-    },
-  );
-  const pricing = parsePricingSections(text);
-
-  if (pricing.size === 0) {
-    throw new Error("Google pricing docs contained no recognized token prices");
-  }
-
-  return pricing;
 }
 
 async function fetchModels(
@@ -472,19 +468,32 @@ export const googleProvider: ProviderDefinition = {
       throw new Error("GOOGLE_GENERATIVE_AI_API_KEY is not set");
     }
 
-    progress?.beginPhase("fetching", 2);
+    progress?.beginPhase("fetching", 3);
 
-    const [response, pricing] = await Promise.all([
+    const [response, pricingText, deprecationsText] = await Promise.all([
       fetchModels(apiKey),
-      fetchPricing(),
+      fetchDocs("pricing"),
+      fetchDocs("deprecations"),
     ]);
+    const pricing = parsePricingSections(pricingText ?? "");
+    const lifecycles = parseLifecycles(deprecationsText ?? "");
+    const statedRates = parseStatedRates(deprecationsText ?? "");
+
+    if (pricing.size === 0) {
+      throw new Error("Google pricing docs contained no token prices");
+    }
+
+    if (lifecycles.size === 0) {
+      throw new Error("Google deprecation docs contained no models");
+    }
 
     progress?.tick(
       `generativelanguage.googleapis.com/v1beta/models (${response.length})`,
       true,
     );
+    progress?.tick(`aistudio.google.com/docs/pricing (${pricing.size})`, true);
     progress?.tick(
-      `ai.google.dev/gemini-api/docs/pricing (${pricing.size})`,
+      `aistudio.google.com/docs/deprecations (${lifecycles.size})`,
       true,
     );
 
@@ -496,35 +505,45 @@ export const googleProvider: ProviderDefinition = {
         name: model.displayName?.trim() || id,
         features: compactObject({
           reasoning: model.thinking,
-          temperature: model.temperature === undefined ? undefined : true,
+          temperature: ignoresTemperaturePattern.test(id)
+            ? false
+            : model.temperature === undefined
+              ? undefined
+              : true,
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.inputTokenLimit),
           input: integerGreaterThanZero(model.inputTokenLimit),
-          output: integerGreaterThanZero(model.outputTokenLimit),
+          output:
+            model.outputTokenLimit === 1
+              ? undefined
+              : integerGreaterThanZero(model.outputTokenLimit),
         }),
       });
     });
 
     progress?.beginPhase("scraping", basicModels.length);
 
-    return mapWithConcurrency(basicModels, 8, async (model) => {
-      const details = await fetchModelDetails(model.id);
+    const models = await mapWithConcurrency(basicModels, 4, async (model) => {
+      const { releaseDate, routesTo } = lifecycles.get(model.id) ?? {};
+      const details = await fetchModelDetails(model.id, routesTo);
       progress?.tick(model.id, true);
 
-      const modelPricing = pricing.get(model.id);
-      const merged: ModelRecord = compactObject({
+      return compactObject({
         ...details,
         ...model,
+        release_date: releaseDate,
         features: compactObject({ ...details?.features, ...model.features }),
         limit: compactObject({ ...details?.limit, ...model.limit }),
+        pricing:
+          pricing.get(model.id) ?? pricing.get(statedRates.get(model.id) ?? ""),
       });
-
-      if (modelPricing) {
-        merged.pricing = modelPricing;
-      }
-
-      return merged;
     });
+
+    if (!models.some((model) => model.modalities)) {
+      throw new Error("Google model docs contained no model details");
+    }
+
+    return models;
   },
 };

@@ -1,14 +1,17 @@
 id = "MiniMax-M4"
 last_updated = "1797834014"
 name = "MiniMax-M4"
-release_date = "1797610448"
+release_date = "1796256000"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text", "video" ]
-output = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.8
+output = 3.1

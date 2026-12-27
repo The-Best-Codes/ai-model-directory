@@ -1,6 +1,6 @@
 name = "xAI"
-website = "https://x.ai"
-apiBaseUrl = "https://api.x.ai/v1"
+website = "https://spacexsi.com"
+apiBaseUrl = "https://api.grok.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/xai"

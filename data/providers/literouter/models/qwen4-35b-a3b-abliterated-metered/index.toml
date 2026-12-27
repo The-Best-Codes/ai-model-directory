@@ -2,13 +2,11 @@ id = "qwen4-35b-a3b-abliterated:metered"
 name = "Qwen4 35B A3B Abliterated (Metered)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.0056
-cache_write = 0.045

@@ -2,13 +2,14 @@ id = "grok-4.20-0309-reasoning:32k-context"
 name = "Grok 4.20 0309 Reasoning (32K Context)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
-[modalities]
-output = [ "text" ]
+[limit]
+input = 32000
 
-[pricing]
-input = 1.25
-output = 2.5
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]

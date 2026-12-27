@@ -1,12 +1,11 @@
 id = "claude-opus-5-6"
 last_updated = "1797940222"
 name = "claude-opus-5-6"
-release_date = "1797935884"
+release_date = "1797897600"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [limit]
@@ -14,7 +13,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.2

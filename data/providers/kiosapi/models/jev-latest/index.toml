@@ -1,8 +1,13 @@
 id = "jev-latest"
-name = "jev-latest"
+name = "TypeSafe: Jev Latest"
+open_weights = false
+release_date = "1789689685"
 
 [features]
-attachment = false
+attachment = true
+
+[limit]
+context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]

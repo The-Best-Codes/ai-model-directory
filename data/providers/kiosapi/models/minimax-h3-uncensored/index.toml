@@ -1,8 +1,2 @@
 id = "minimax-h3-uncensored"
 name = "minimax-h3-uncensored"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

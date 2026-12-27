@@ -1,8 +1,16 @@
 id = "gpt-4.1-mini-2025-04-14"
 name = "gpt-4.1-mini-2025-04-14"
 
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.0096132808816
-cache_write = 0.0480664044465
-input = 0.0384531235264
-output = 0.153812494106
+cache_read = 0.0088
+cache_write = 0.044
+input = 0.0352
+output = 0.1408

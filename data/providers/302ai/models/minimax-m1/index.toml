@@ -1,12 +1,10 @@
 id = "MiniMax-M1"
 last_updated = "1786955661"
 name = "MiniMax-M1"
-release_date = "1750096027"
+release_date = "1750032000"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
@@ -14,7 +12,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.12
 output = 1.14

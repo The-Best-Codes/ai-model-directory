@@ -16,9 +16,3 @@ output = 393216
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.144942
-cache_write = 0.078
-input = 0.89
-output = 1.5069

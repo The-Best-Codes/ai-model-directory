@@ -1,6 +1,17 @@
 id = "doubao-seed-2-0-code-preview-260215"
 name = "doubao-seed-2-0-code-preview-260215"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 0.78654116304
-output = 3.9327058152
+cache_read = 0.144
+cache_write = 0.9
+input = 0.72
+output = 3.6

@@ -3,4 +3,4 @@ name = "Meshy Creative Lab Keychain"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

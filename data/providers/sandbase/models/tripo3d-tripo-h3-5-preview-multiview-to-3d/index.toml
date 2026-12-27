@@ -3,4 +3,4 @@ name = "Tripo H3.5 Preview Multiview to 3D"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

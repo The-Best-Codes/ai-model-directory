@@ -1,6 +1,5 @@
 id = "vercel/auto"
 name = "Auto"
-release_date = "1795564800"
 
 [features]
 attachment = true

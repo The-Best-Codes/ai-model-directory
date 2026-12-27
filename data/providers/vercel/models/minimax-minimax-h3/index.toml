@@ -6,9 +6,7 @@ release_date = "1785369600"
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-tool_call = false
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

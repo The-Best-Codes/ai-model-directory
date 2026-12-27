@@ -3,7 +3,3 @@ name = "DeepSeek Flash (Metered)"
 
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.034
-output = 0.46

@@ -1,6 +1,13 @@
 id = "qwen-flash"
 name = "qwen-flash"
 
+[features]
+reasoning = true
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
 [pricing]
-input = 0.0546209141
-output = 0.4369673128
+input = 0.05
+output = 0.4

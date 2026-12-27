@@ -1,8 +1,17 @@
 id = "o1-2024-12-17"
 name = "o1-2024-12-17"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 1.638627423
-cache_write = 4.0965685575
-input = 3.277254846
-output = 13.109019384
+cache_read = 1.5
+cache_write = 3.75
+input = 3
+output = 12

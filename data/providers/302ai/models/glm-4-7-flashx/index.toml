@@ -1,12 +1,11 @@
 id = "glm-4.7-flashx"
 last_updated = "1769138651"
 name = "glm-4.7-flashx"
-release_date = "1768875294"
+release_date = "1768867200"
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
@@ -14,7 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.0715
 output = 0.429

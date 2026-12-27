@@ -4,7 +4,7 @@ name = "Claude Haiku 5.5 (Metered, Full Context)"
 release_date = "1791331200"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = false
@@ -15,11 +15,5 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.02
-cache_write = 0.25
-input = 0.1
-output = 0.5

@@ -2,4 +2,5 @@ id = "lustify-v8"
 name = "lustify-v8 (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

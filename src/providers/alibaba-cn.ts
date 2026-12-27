@@ -1,6 +1,7 @@
 import Decimal from "decimal.js";
 import { z } from "zod";
 
+import { fetchJson, fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import {
   integerGreaterThanZero,
@@ -18,9 +19,12 @@ import type { ProviderDefinition } from "./types.ts";
 const pageSize = 50;
 const endpointHost = "bailian-cs.console.aliyun.com";
 const endpoint = `https://${endpointHost}/data/api.json?action=BroadScopeAspnGateway&product=sfm_bailian&api=zeldaHttp.dashscopeModel./zelda/api/v1/modelCenter/listFoundationModels`;
+const pricingDocsUrl =
+  "https://docs.bailian.console.aliyun.com/en/model-studio/model-pricing.md";
 
 const priceSchema = z.object({
   price: z.string(),
+  discount: z.number().nullish(),
   type: z.string(),
   timeBand: z.string().nullish(),
 });
@@ -33,11 +37,11 @@ const priceGroupSchema = z.object({
 const modelSchema = z.object({
   model: z.string(),
   name: z.string(),
-  openSource: z.boolean().optional(),
   updateAt: z.string().optional(),
   latestOnlineAt: z.string().optional(),
   features: z.array(z.string()).optional(),
   capabilities: z.array(z.string()).optional(),
+  supports: z.object({ inference: z.boolean().optional() }).optional(),
   serviceSites: z.array(z.string()).optional(),
   prices: z.array(priceSchema).optional(),
   multiPrices: z.array(priceGroupSchema).optional(),
@@ -102,19 +106,11 @@ function buildBody(pageNo: number) {
 }
 
 async function fetchPage(pageNo: number) {
-  const response = await fetch(endpoint, {
-    method: "POST",
-    body: buildBody(pageNo),
-    signal: AbortSignal.timeout(60_000),
+  const parsed = await fetchJson(endpoint, {
+    schema: responseSchema,
+    init: { method: "POST", body: buildBody(pageNo) },
+    label: `Alibaba Cloud API error (page ${pageNo})`,
   });
-
-  if (!response.ok) {
-    throw new Error(
-      `Alibaba Cloud API error (page ${pageNo}): ${response.status} ${response.statusText}`,
-    );
-  }
-
-  const parsed = responseSchema.parse(await response.json());
   const data = parsed.data.DataV2.data;
 
   if (!data.success || data.code !== "200" || !data.data) {
@@ -125,6 +121,63 @@ async function fetchPage(pageNo: number) {
 
   return data.data;
 }
+
+async function fetchOpenWeightIds() {
+  const documentation = await fetchText(pricingDocsUrl, {
+    label: "Alibaba Cloud pricing docs error",
+  }).catch(() => "");
+  const section = documentation
+    .split(/^## /m)
+    .find((part) => part.startsWith("Text generation - Qwen (open source)"));
+
+  return new Set(section?.split(/[\s<>|`]+/));
+}
+
+const priceTypes = {
+  input: [
+    "input_token",
+    "omni_input_token",
+    "omni_no_audio_input_token",
+    "text_input_token",
+    "audio_text_input_token",
+    "asr_input_token",
+    "tts_input_token",
+    "embedding_token",
+  ],
+  output: [
+    "output_token",
+    "omni_output_token",
+    "omni_no_audio_output_token",
+    "omni_text_output_token",
+    "purein_text_output_token",
+    "audio_text_output_token",
+    "translate_multi_text_output_token",
+    "asr_output_token",
+    "tts_output_token",
+  ],
+  reasoning: ["thinking_output_token"],
+  cache_read: [
+    "input_token_cache_read",
+    "thinking_input_token_cache_read",
+    "input_token_cache",
+    "omni_input_token_cache",
+  ],
+  cache_write: [
+    "input_token_cache_creation_5m",
+    "thinking_input_token_cache_creation_5m",
+  ],
+  input_audio: [
+    "omni_audio_input_token",
+    "audio_input_token",
+    "translate_audio_input_token",
+  ],
+  output_audio: [
+    "omni_audio_output_token",
+    "audio_output_token",
+    "multi_output_token",
+    "translate_multi_output_token",
+  ],
+} as const;
 
 function selectPriceGroup(model: z.infer<typeof modelSchema>) {
   const groups = model.multiPrices;
@@ -140,23 +193,34 @@ function selectPriceGroup(model: z.infer<typeof modelSchema>) {
   })[0];
 }
 
-function priceInUsd(value: string, cnyToUsd: Decimal) {
-  const trimmed = value.trim();
+function priceInUsd(
+  { price, discount }: z.infer<typeof priceSchema>,
+  cnyToUsd: Decimal,
+) {
+  const trimmed = price.trim();
 
   if (trimmed === "" || !Number.isFinite(Number(trimmed))) {
     return undefined;
   }
 
-  return nonNegativeNumber(new Decimal(trimmed).mul(cnyToUsd).toNumber());
+  return nonNegativeNumber(
+    new Decimal(trimmed)
+      .mul(discount ?? 1)
+      .mul(cnyToUsd)
+      .toNumber(),
+  );
 }
 
-function priceMap(model: z.infer<typeof modelSchema>, cnyToUsd: Decimal) {
+function priceLookup(model: z.infer<typeof modelSchema>, cnyToUsd: Decimal) {
   const entries = selectPriceGroup(model)?.prices ?? model.prices ?? [];
-  return new Map(
+  const prices = new Map(
     entries
-      .filter((entry) => entry.timeBand !== "offpeak")
-      .map((entry) => [entry.type, priceInUsd(entry.price, cnyToUsd)]),
+      .filter((entry) => entry.timeBand !== "peak")
+      .map((entry) => [entry.type, priceInUsd(entry, cnyToUsd)]),
   );
+
+  return (types: readonly string[]) =>
+    types.map((type) => prices.get(type)).find((price) => price !== undefined);
 }
 
 function modalityMap(values: string[] | undefined) {
@@ -167,9 +231,12 @@ export const alibabaCnProvider: ProviderDefinition = {
   name: "alibaba-cn",
   outputDirectory: "data/providers/alibaba-cn/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const cnyToUsd = await fetchCurrencyExchangeRate("cny", "usd");
+    const openWeightIds = await fetchOpenWeightIds();
+    progress?.tick(pricingDocsUrl, true);
+
     const firstPage = await fetchPage(1);
     const models = [...firstPage.list];
     const pageCount = Math.max(
@@ -186,24 +253,27 @@ export const alibabaCnProvider: ProviderDefinition = {
       progress?.beginPhase("details", pageCount - 1);
 
       for (let pageNo = 2; pageNo <= pageCount; pageNo += 1) {
-        try {
-          const page = await fetchPage(pageNo);
-          models.push(...page.list);
-          progress?.tick(
-            `${endpointHost} page ${pageNo}/${pageCount} (${page.list.length})`,
-            true,
-          );
-        } catch {
-          progress?.tick(
-            `${endpointHost} page ${pageNo}/${pageCount} (0)`,
-            false,
-          );
-        }
+        const page = await fetchPage(pageNo);
+        models.push(...page.list);
+        progress?.tick(
+          `${endpointHost} page ${pageNo}/${pageCount} (${page.list.length})`,
+          true,
+        );
       }
     }
 
-    return models.map((model) => {
-      const prices = priceMap(model, cnyToUsd);
+    if (models.length === 0 || models.length < firstPage.total) {
+      throw new Error(
+        `Alibaba Cloud API returned ${models.length} of ${firstPage.total} models`,
+      );
+    }
+
+    const callableModels = models.filter(
+      (model) => model.supports?.inference !== false,
+    );
+
+    return callableModels.map((model) => {
+      const price = priceLookup(model, cnyToUsd);
       const features = model.features ?? [];
       const capabilities = model.capabilities ?? [];
       const input = modalityMap(model.inferenceMetadata?.request_modality);
@@ -212,7 +282,7 @@ export const alibabaCnProvider: ProviderDefinition = {
       return compactObject({
         id: model.model,
         name: model.name,
-        open_weights: model.openSource,
+        open_weights: openWeightIds.has(model.model) || undefined,
         release_date: timestampFromDateInput(
           model.latestOnlineAt ?? model.updateAt,
           { rejectEpoch: true },
@@ -226,7 +296,8 @@ export const alibabaCnProvider: ProviderDefinition = {
             undefined,
           reasoning:
             hasAnyString(capabilities, "reasoning") ||
-            hasAnyString(features, "thinking")
+            hasAnyString(features, "thinking") ||
+            integerGreaterThanZero(model.modelInfo?.reasoningMaxOutputTokens)
               ? true
               : undefined,
           tool_call: hasAnyString(features, "function-calling") || undefined,
@@ -234,16 +305,13 @@ export const alibabaCnProvider: ProviderDefinition = {
             hasAnyString(features, "structured-outputs") || undefined,
         }),
         pricing: compactObject({
-          input: prices.get("input_token") ?? prices.get("omni_input_token"),
-          output: prices.get("output_token") ?? prices.get("omni_output_token"),
-          cache_read:
-            prices.get("input_token_cache_read") ??
-            prices.get("thinking_input_token_cache_read") ??
-            prices.get("input_token_cache") ??
-            prices.get("omni_input_token_cache"),
-          cache_write:
-            prices.get("input_token_cache_creation_5m") ??
-            prices.get("thinking_input_token_cache_creation_5m"),
+          input: price(priceTypes.input),
+          output: price(priceTypes.output),
+          reasoning: price(priceTypes.reasoning),
+          cache_read: price(priceTypes.cache_read),
+          cache_write: price(priceTypes.cache_write),
+          input_audio: price(priceTypes.input_audio),
+          output_audio: price(priceTypes.output_audio),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(

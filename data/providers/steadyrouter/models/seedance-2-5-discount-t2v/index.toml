@@ -1,2 +1,5 @@
 id = "seedance-2.5-discount-t2v"
 name = "seedance-2.5-discount-t2v"
+
+[modalities]
+output = [ "video" ]

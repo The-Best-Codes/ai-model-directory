@@ -4,4 +4,4 @@ release_date = "1793398686"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

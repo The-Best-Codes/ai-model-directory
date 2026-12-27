@@ -2,14 +2,16 @@ id = "gemini-4-hydrogen-elite:payg"
 name = "Gemini 4 Hydrogen Elite (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4744
-input = 1.8975
-output = 9.4874
+cache_read = 0.2942
+input = 1.1765
+output = 5.8821

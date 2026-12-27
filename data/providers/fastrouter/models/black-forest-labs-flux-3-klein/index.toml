@@ -4,14 +4,6 @@ release_date = "1792108800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
-
-[limit]
-context = 4096
-output = 4096
 
 [modalities]
 input = [ "text" ]

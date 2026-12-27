@@ -3,7 +3,3 @@ name = "Magistral Small"
 
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.5
-output = 1.5

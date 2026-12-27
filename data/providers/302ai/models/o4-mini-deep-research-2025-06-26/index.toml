@@ -1,11 +1,10 @@
 id = "o4-mini-deep-research-2025-06-26"
 last_updated = "1798096198"
 name = "o4-mini-deep-research-2025-06-26"
-release_date = "1751274668"
+release_date = "1751241600"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -14,10 +13,9 @@ context = 200000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.5
-cache_write = 0
 input = 2
 output = 8

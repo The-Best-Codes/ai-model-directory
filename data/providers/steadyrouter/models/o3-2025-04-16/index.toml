@@ -1,8 +1,17 @@
 id = "o3-2025-04-16"
 name = "o3-2025-04-16"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.1092418282
-cache_write = 0.546209141
-input = 0.4369673128
-output = 1.7478692512
+cache_read = 0.1
+cache_write = 0.5
+input = 0.4
+output = 1.6

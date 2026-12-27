@@ -5,8 +5,6 @@ release_date = "1721692800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
@@ -15,6 +13,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.32
-cache_write = 0
 input = 1.6
 output = 6.4

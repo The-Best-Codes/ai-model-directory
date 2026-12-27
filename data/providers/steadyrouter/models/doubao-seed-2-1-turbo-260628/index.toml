@@ -1,8 +1,17 @@
 id = "doubao-seed-2-1-turbo-260628"
 name = "doubao-seed-2-1-turbo-260628"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.147476791797
-cache_write = 0.921727926089
-input = 0.737383958986
-output = 3.68692273636
+cache_read = 0.135
+cache_write = 0.84375
+input = 0.675001
+output = 3.37501

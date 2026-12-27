@@ -3,5 +3,5 @@ name = "Veo 3.1 Reference to Video"
 release_date = "1759943226"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

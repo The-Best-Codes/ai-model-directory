@@ -1,0 +1,18 @@
+id = "sale/deepseek-v4.1-flash-1017"
+last_updated = "1793967188"
+name = "sale/deepseek-v4.1-flash-1017"
+release_date = "1793923200"
+
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0036
+input = 0.18
+output = 0.72

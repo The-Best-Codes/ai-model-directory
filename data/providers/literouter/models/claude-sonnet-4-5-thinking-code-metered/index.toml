@@ -2,13 +2,11 @@ id = "claude-sonnet-4.5-thinking-code:metered"
 name = "Claude Sonnet 4.5 Thinking Code (Metered)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 3
-output = 15

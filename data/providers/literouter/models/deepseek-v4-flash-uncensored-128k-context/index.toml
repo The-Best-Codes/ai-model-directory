@@ -2,13 +2,14 @@ id = "deepseek-v4-flash-uncensored:128k-context"
 name = "DeepSeek V4 Flash Uncensored (128K Context)"
 
 [features]
+attachment = false
 reasoning = true
 structured_output = true
 tool_call = true
 
-[modalities]
-output = [ "text" ]
+[limit]
+input = 128000
 
-[pricing]
-input = 0.09
-output = 0.18
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

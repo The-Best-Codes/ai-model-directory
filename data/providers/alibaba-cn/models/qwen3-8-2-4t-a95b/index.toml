@@ -1,10 +1,12 @@
 id = "qwen3.8-2.4t-a95b"
 last_updated = "1786509424"
 name = "Qwen3.8-2.4T-A95B"
+open_weights = true
 release_date = "1786509424"
 
 [features]
 attachment = false
+reasoning = true
 structured_output = true
 tool_call = true
 

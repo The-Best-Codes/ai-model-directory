@@ -2,14 +2,16 @@ id = "gemini-4-neon-xhigh:payg"
 name = "Gemini 4 Neon Xhigh (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0194
-input = 0.3871
-output = 1.9351
+cache_read = 0.031
+input = 0.6197
+output = 3.0983

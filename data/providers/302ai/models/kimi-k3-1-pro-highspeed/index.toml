@@ -1,14 +1,17 @@
 id = "kimi-k3.1-pro-highspeed"
 last_updated = "1797615126"
 name = "kimi-k3.1-pro-highspeed"
-release_date = "1797610384"
+release_date = "1792800000"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 4
+output = 20

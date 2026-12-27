@@ -1,8 +1,17 @@
 id = "gpt-5.1-2025-11-13"
 name = "gpt-5.1-2025-11-13"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.0120166011027
-cache_write = 0.150207513799
-input = 0.120166011039
-output = 0.961328088194
+cache_read = 0.011
+cache_write = 0.1375
+input = 0.11
+output = 0.88

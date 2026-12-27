@@ -2,4 +2,5 @@ id = "kling-o3-pro-text-to-video"
 name = "kling-o3-pro-text-to-video (Video)"
 
 [modalities]
+input = [ "text" ]
 output = [ "video" ]

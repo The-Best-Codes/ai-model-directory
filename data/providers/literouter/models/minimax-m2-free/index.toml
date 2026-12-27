@@ -3,6 +3,7 @@ name = "MiniMax M2 (Free)"
 
 [limit]
 context = 200000
+input = 15000
 
 [modalities]
 output = [ "text" ]

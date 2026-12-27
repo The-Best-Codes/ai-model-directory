@@ -1,7 +1,7 @@
 id = "gpt-6-sol"
 last_updated = "1790249871"
 name = "gpt-6-sol"
-release_date = "1790143037"
+release_date = "1790121600"
 
 [features]
 attachment = true
@@ -14,7 +14,7 @@ context = 922000
 
 [modalities]
 input = [ "image", "text", "video" ]
-output = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.2

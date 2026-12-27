@@ -3,5 +3,5 @@ name = "Meshy Rigging Multi-Animation"
 release_date = "1781300443"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

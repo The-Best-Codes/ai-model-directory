@@ -3,7 +3,3 @@ name = "DeepSeek Reasoner Stable (Metered, Full Context)"
 
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.4
-output = 1.7

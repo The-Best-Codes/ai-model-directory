@@ -5,6 +5,7 @@ release_date = "1783555200"
 
 [features]
 attachment = true
+reasoning = true
 temperature = true
 
 [limit]

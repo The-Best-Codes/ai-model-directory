@@ -1,11 +1,10 @@
 id = "gpt-4.1-nano"
 last_updated = "1798096198"
 name = "gpt-4.1-nano"
-release_date = "1744655646"
+release_date = "1744588800"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -14,10 +13,9 @@ context = 1047576
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.025
-cache_write = 0
 input = 0.1
 output = 0.4

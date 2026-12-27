@@ -1,11 +1,5 @@
 id = "grok-stt"
 name = "grok-stt"
 
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-
 [pricing]
 input = 0.875

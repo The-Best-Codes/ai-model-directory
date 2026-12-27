@@ -2,11 +2,16 @@ id = "deepseek-v4.1-flash-1214-unrestricted-thinking:free"
 name = "DeepSeek V4.1 Flash 1214 Unrestricted Thinking (Free)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
+[limit]
+input = 15000
+
 [modalities]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

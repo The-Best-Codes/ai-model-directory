@@ -1,8 +1,2 @@
 id = "gemini-helium-c"
 name = "gemini-helium-c"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

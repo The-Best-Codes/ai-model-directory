@@ -1,2 +1,5 @@
 id = "wan2.5-i2v-preview"
 name = "wan2.5-i2v-preview"
+
+[modalities]
+output = [ "video" ]

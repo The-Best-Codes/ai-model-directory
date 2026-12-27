@@ -1,0 +1,14 @@
+id = "gpt-image-1.5"
+last_updated = "1798096198"
+name = "gpt-image-1.5"
+
+[features]
+tool_call = false
+
+[modalities]
+output = [ "image" ]
+
+[pricing]
+cache_read = 1.25
+input = 5
+output = 32

@@ -1,21 +1,30 @@
 import { z } from "zod";
 
+import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import {
   integerGreaterThanZero,
   nonNegativeNumber,
+  timestampFromDateInput,
   timestampFromUnixSeconds,
 } from "../lib/model.ts";
-import { filterModalities } from "./helpers.ts";
+import type { ModelModality } from "../schema.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const pageSize = 20;
+const pageSize = 100;
+
+const outputModalityByTag = new Map<string, ModelModality>([
+  ["LLM", "text"],
+  ["Image Generation", "image"],
+  ["Image Generations", "image"],
+]);
 
 const priceInfoSchema = z.object({
-  input_price: z.number().nullable().optional(),
-  output_price: z.number().nullable().optional(),
-  cache_read_price: z.number().nullable().optional(),
-  cache_write_price: z.number().nullable().optional(),
+  platform_input_price: z.number().nullable().optional(),
+  platform_output_price: z.number().nullable().optional(),
+  platform_cache_read_price: z.number().nullable().optional(),
+  platform_cache_creation_price: z.number().nullable().optional(),
   suffix: z.string().nullable().optional(),
   context_length: z.number().nullable().optional(),
   file_support_type: z.union([z.number(), z.boolean()]).nullable().optional(),
@@ -26,10 +35,13 @@ const definitionSchema = z.object({ title: z.string().optional() });
 const productSchema = z.object({
   name: z.string(),
   alias_name: z.string().nullable().optional(),
-  created_on: z.number().nullable().optional(),
+  product_type: z.string(),
+  tag: z.string(),
+  created_time: z.string().nullable().optional(),
   modified_on: z.number().nullable().optional(),
-  definition: z.array(definitionSchema).optional(),
-  price_info: z.array(priceInfoSchema).optional(),
+  open_source_url: z.string().nullable().optional(),
+  definition: z.array(definitionSchema).nullable().optional(),
+  price_info: z.array(priceInfoSchema).nullable().optional(),
   model_capabilities: z
     .object({
       audio: z.boolean().optional(),
@@ -39,15 +51,15 @@ const productSchema = z.object({
       function_call: z.boolean().optional(),
     })
     .nullable()
-    .optional(),
+    .optional()
+    .catch(undefined),
 });
 
 const responseSchema = z.object({
   code: z.number(),
   data: z.object({
     total_count: z.number(),
-    returned_count: z.number(),
-    products: z.array(productSchema),
+    products: z.array(productSchema).min(1),
   }),
 });
 
@@ -73,22 +85,13 @@ async function fetch302Json(page: number) {
   const url = new URL("https://302.ai/api/cache/product-list");
   url.searchParams.set("lang", "en");
   url.searchParams.set("page", String(page));
-  url.searchParams.set("pageSize", String(pageSize));
+  url.searchParams.set("page_size", String(pageSize));
   url.searchParams.set("category", "api");
-  url.searchParams.set("tag", "LLM");
-  url.searchParams.set("type", "new");
 
-  const response = await fetch(url, {
-    signal: AbortSignal.timeout(60_000),
+  return fetchJson(url, {
+    schema: responseSchema,
+    label: `302.AI API error (page ${page})`,
   });
-
-  if (!response.ok) {
-    throw new Error(
-      `302AI API error (page ${page}): ${response.status} ${response.statusText}`,
-    );
-  }
-
-  return responseSchema.parse(await response.json());
 }
 
 export const ai302Provider: ProviderDefinition = {
@@ -99,13 +102,7 @@ export const ai302Provider: ProviderDefinition = {
 
     const firstPage = await fetch302Json(1);
     const products = [...firstPage.data.products];
-    const pageCount = Math.max(
-      1,
-      Math.ceil(
-        Math.max(firstPage.data.total_count, firstPage.data.products.length) /
-          pageSize,
-      ),
-    );
+    const pageCount = Math.ceil(firstPage.data.total_count / pageSize);
 
     progress?.tick(
       `302.ai page 1/${pageCount} (${firstPage.data.products.length})`,
@@ -116,20 +113,29 @@ export const ai302Provider: ProviderDefinition = {
       progress?.beginPhase("details", pageCount - 1);
 
       for (let page = 2; page <= pageCount; page += 1) {
-        try {
-          const response = await fetch302Json(page);
-          products.push(...response.data.products);
-          progress?.tick(
-            `302.ai page ${page}/${pageCount} (${response.data.products.length})`,
-            true,
-          );
-        } catch {
-          progress?.tick(`302.ai page ${page}/${pageCount} (0)`, false);
-        }
+        const response = await fetch302Json(page);
+        products.push(...response.data.products);
+        progress?.tick(
+          `302.ai page ${page}/${pageCount} (${response.data.products.length})`,
+          true,
+        );
       }
     }
 
-    return products.map((product) => {
+    const models = products.filter(
+      (product) =>
+        product.product_type === "api_model" &&
+        outputModalityByTag.has(product.tag),
+    );
+
+    if (
+      products.length < firstPage.data.total_count ||
+      !models.some((product) => product.tag === "LLM")
+    ) {
+      throw new Error("302.AI product list was incomplete");
+    }
+
+    return models.map((product) => {
       const pricingEntries = product.price_info ?? [];
       const maxContext = pricingEntries.reduce<number | undefined>(
         (current, entry) => {
@@ -148,10 +154,10 @@ export const ai302Provider: ProviderDefinition = {
       );
       const minPrice = (
         field:
-          | "input_price"
-          | "output_price"
-          | "cache_read_price"
-          | "cache_write_price",
+          | "platform_input_price"
+          | "platform_output_price"
+          | "platform_cache_read_price"
+          | "platform_cache_creation_price",
       ) =>
         tokenPricingEntries.reduce<number | undefined>((current, entry) => {
           const next = nonNegativeNumber(entry[field]);
@@ -162,53 +168,54 @@ export const ai302Provider: ProviderDefinition = {
 
           return current === undefined ? next : Math.min(current, next);
         }, undefined);
-      const inputModalities = filterModalities([
-        "text",
-        ...(product.model_capabilities?.audio ? ["audio"] : []),
-        ...(product.model_capabilities?.image ? ["image"] : []),
-        ...(product.model_capabilities?.video ? ["video"] : []),
-        ...pricingEntries.flatMap((entry) => [
-          ...fileSupportToModalities(entry.file_support_type),
-        ]),
-      ]);
-      const outputModalities = filterModalities([
-        "text",
-        ...(product.model_capabilities?.audio ? ["audio"] : []),
-        ...(product.model_capabilities?.image ? ["image"] : []),
-        ...(product.model_capabilities?.video ? ["video"] : []),
-      ]);
+      const capabilities = Object.values(
+        product.model_capabilities ?? {},
+      ).includes(true)
+        ? product.model_capabilities
+        : undefined;
+      const outputModality = outputModalityByTag.get(product.tag);
+      const inputModalities =
+        outputModality === "text"
+          ? filterModalities([
+              "text",
+              ...(capabilities?.audio ? ["audio"] : []),
+              ...(capabilities?.image ? ["image"] : []),
+              ...(capabilities?.video ? ["video"] : []),
+              ...pricingEntries.flatMap((entry) => [
+                ...fileSupportToModalities(entry.file_support_type),
+              ]),
+            ])
+          : undefined;
 
       return compactObject({
         id: product.alias_name?.trim() || product.name,
         name: product.name,
-        release_date: timestampFromUnixSeconds(product.created_on),
+        release_date: timestampFromDateInput(product.created_time),
         last_updated: timestampFromUnixSeconds(product.modified_on),
+        open_weights: product.open_source_url ? true : undefined,
         features: compactObject({
-          attachment:
-            inputModalities !== undefined
-              ? inputModalities.some((modality) => modality !== "text")
-              : undefined,
-          reasoning: product.model_capabilities?.thinking,
-          tool_call: product.model_capabilities?.function_call,
+          attachment: capabilities
+            ? hasAttachmentSupport(inputModalities)
+            : undefined,
+          reasoning: capabilities?.thinking || undefined,
+          tool_call: capabilities?.function_call,
           structured_output:
-            product.definition !== undefined
-              ? product.definition.some((entry) =>
-                  looksLikeStructuredOutput(entry.title),
-                )
-              : undefined,
+            product.definition?.some((entry) =>
+              looksLikeStructuredOutput(entry.title),
+            ) || undefined,
         }),
         pricing: compactObject({
-          input: minPrice("input_price"),
-          output: minPrice("output_price"),
-          cache_read: minPrice("cache_read_price"),
-          cache_write: minPrice("cache_write_price"),
+          input: minPrice("platform_input_price"),
+          output: minPrice("platform_output_price"),
+          cache_read: minPrice("platform_cache_read_price") || undefined,
+          cache_write: minPrice("platform_cache_creation_price") || undefined,
         }),
         limit: compactObject({
           context: maxContext,
         }),
         modalities: compactObject({
           input: inputModalities,
-          output: outputModalities,
+          output: outputModality ? [outputModality] : undefined,
         }),
       });
     });

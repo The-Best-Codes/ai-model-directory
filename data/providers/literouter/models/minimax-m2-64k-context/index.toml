@@ -3,11 +3,7 @@ name = "MiniMax M2 (64K Context)"
 
 [limit]
 context = 200000
+input = 64000
 
 [modalities]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.03
-input = 0.3
-output = 1.2

@@ -4,7 +4,7 @@ name = "Claude Sonnet 5.5 Thinking (Pay As You Go)"
 release_date = "1790553600"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = false
@@ -15,7 +15,7 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -3,5 +3,5 @@ name = "Hitem3D Hi3D Split"
 release_date = "1786050701"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

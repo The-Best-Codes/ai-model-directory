@@ -2,13 +2,14 @@ id = "deepseek-v4.1-flash-1214-unrestricted:64k-context"
 name = "DeepSeek V4.1 Flash 1214 Unrestricted (64K Context)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
-[modalities]
-output = [ "text" ]
+[limit]
+input = 64000
 
-[pricing]
-input = 0.09
-output = 0.18
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

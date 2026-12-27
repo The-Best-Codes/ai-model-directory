@@ -1,6 +1,9 @@
 id = "ministral-3-14b-instruct:free"
 name = "Ministral 3 14B Instruct (Free)"
 
+[limit]
+input = 15000
+
 [modalities]
 output = [ "text" ]
 

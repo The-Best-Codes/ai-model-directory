@@ -1,0 +1,11 @@
+id = "gemini-nano-banana-2.1"
+last_updated = "1797615125"
+name = "gemini-nano-banana-2.1"
+release_date = "1791244800"
+
+[features]
+reasoning = true
+tool_call = false
+
+[modalities]
+output = [ "image" ]

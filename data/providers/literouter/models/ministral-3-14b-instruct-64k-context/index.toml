@@ -1,9 +1,8 @@
 id = "ministral-3-14b-instruct:64k-context"
 name = "Ministral 3 14B Instruct (64K Context)"
 
+[limit]
+input = 64000
+
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.2
-output = 0.2

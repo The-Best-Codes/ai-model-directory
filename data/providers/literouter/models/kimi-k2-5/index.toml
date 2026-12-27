@@ -3,7 +3,7 @@ name = "Kimi K2.5"
 release_date = "1769472000"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = true
@@ -11,13 +11,7 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.15
-input = 0.65
-output = 3.41

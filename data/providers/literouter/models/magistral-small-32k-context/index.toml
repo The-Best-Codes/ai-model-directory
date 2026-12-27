@@ -1,9 +1,8 @@
 id = "magistral-small:32k-context"
 name = "Magistral Small (32K Context)"
 
+[limit]
+input = 32000
+
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.5
-output = 1.5
