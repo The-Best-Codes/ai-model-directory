@@ -1,155 +1,208 @@
-import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { fetchJson } from "../lib/http.ts";
-import { compactObject } from "../lib/object.ts";
+import { mapWithConcurrency } from "../lib/async.ts";
+import { fetchText } from "../lib/http.ts";
 import {
   integerGreaterThanZero,
-  timestampFromUnixSeconds,
+  timestampFromDateInput,
 } from "../lib/model.ts";
-import type { ModelModality } from "../schema.ts";
+import { compactObject } from "../lib/object.ts";
+import {
+  convertCurrencyAmount,
+  fetchCurrencyExchangeRate,
+} from "../lib/pricing.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
 import { hasAnyString } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const tokensPerMillion = new Decimal(1_000_000);
+const websiteUrl = "https://aki.io";
+const maxConcurrentRequests = 4;
 
-const apiModelSchema = z.object({
-  openai: z.object({ id: z.string() }),
-  title: z.string().nullish(),
-  categories: z.array(z.string()),
-  created: z.number().nullish(),
-  huggingface_rel_url: z.string().nullish(),
-  limits: z
-    .object({
-      max_context_length: z.number().nullish(),
-      max_completion_tokens: z.number().nullish(),
-    })
-    .nullish(),
-  pricing: z
-    .object({
-      in_token_unit: z.number().nullish(),
-      in_token_price: z.number().nullish(),
-      out_token_unit: z.number().nullish(),
-      out_token_price: z.number().nullish(),
-      cached_token_unit: z.number().nullish(),
-      cached_token_price: z.number().nullish(),
-    })
-    .nullish(),
-  capabilities: z.array(z.string()),
+const catalogRowSchema = z.object({
+  url: z.string().regex(/^\/models\/[a-z0-9/-]+$/),
+  "table-category": z.enum(["chat-llm", "image-gen", "embedding", "ocr"]),
+  "endpoint-count": z.string(),
+  created: z.string(),
+  context: z.coerce.number(),
+  features: z.string(),
+  "price-image-input": z.coerce.number(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const productSchema = z.object({
+  name: z.string().min(1),
+  offers: z
+    .array(
+      z.object({
+        name: z.string(),
+        description: z.string(),
+        price: z.coerce.number().nonnegative(),
+        priceCurrency: z.literal("EUR"),
+      }),
+    )
+    .min(1),
+});
 
-type ApiModel = z.infer<typeof apiModelSchema>;
+type CatalogRow = z.infer<typeof catalogRowSchema>;
+type Product = z.infer<typeof productSchema>;
 
-function pricePerMillion(
-  price: number | null | undefined,
-  unit: number | null | undefined,
-) {
-  if (
-    price === null ||
-    price === undefined ||
-    unit === null ||
-    unit === undefined ||
-    price < 0 ||
-    unit <= 0
-  ) {
-    return undefined;
+function parseCatalog(html: string): CatalogRow[] {
+  const rows = [...html.matchAll(/data-model-row\s([\s\S]*?)@click=/g)]
+    .map(([, attributes = ""]) =>
+      catalogRowSchema.parse(
+        Object.fromEntries(
+          [...attributes.matchAll(/data-([a-z0-9-]+)="([^"]*)"/g)].map(
+            ([, name, value]) => [name, value],
+          ),
+        ),
+      ),
+    )
+    .filter((row) => row["endpoint-count"] === "1");
+
+  if (rows.length === 0) {
+    throw new Error("AKI.IO models page: no models found");
   }
 
-  return new Decimal(price).mul(tokensPerMillion).div(unit).toNumber();
+  return [...new Map(rows.map((row) => [row.url, row])).values()];
 }
 
-function modalities(model: ApiModel) {
-  const imageInput = hasAnyString(model.capabilities, "image_input");
+function parseOutputLimits(html: string): Map<string, number> {
+  const limits = new Map<string, number>();
 
-  if (hasAnyString(model.categories, "image-gen")) {
-    return {
-      input: ["text", "image"] as ModelModality[],
-      output: ["image"] as ModelModality[],
-    };
+  for (const [, id, output] of html.matchAll(
+    />([a-z0-9.-]+-tl\d)<\/td>\s*<td[^>]*>\d+<\/td>\s*<td[^>]*>(\d+)<\/td>/g,
+  )) {
+    const value = Number(output);
+    limits.set(id!, value);
+    limits.set(`${Math.round(value / 1000)}K`, value);
   }
 
-  if (hasAnyString(model.categories, "ocr")) {
-    return {
-      input: ["image", "file"] as ModelModality[],
-      output: ["text"] as ModelModality[],
-    };
+  if (limits.size === 0) {
+    throw new Error("AKI.IO available models docs: no output limits found");
   }
 
-  if (hasAnyString(model.categories, "embedding")) {
-    return { input: imageInput ? ["text", "image"] : ["text"] } as {
-      input: ModelModality[];
-    };
+  return limits;
+}
+
+function parseModelPage(html: string, url: string) {
+  const id = html.match(/>Model ID<\/span>\s*<code[^>]*>([^<]+)<\/code>/)?.[1];
+  const product = html.match(
+    /<script type="application\/ld\+json">(.*?"SoftwareApplication".*?)<\/script>/,
+  )?.[1];
+
+  if (!id || !product) {
+    throw new Error(`AKI.IO model page: missing model details (${url})`);
   }
 
   return {
-    input: (imageInput ? ["text", "image"] : ["text"]) as ModelModality[],
-    output: ["text"] as ModelModality[],
+    id: id.trim(),
+    product: productSchema.parse(JSON.parse(product)),
+    outputLabel: html.match(
+      /<dt[^>]*>Max output<\/dt>\s*<dd[^>]*>([^<]*)<\/dd>/,
+    )?.[1],
+    openWeights: />Hugging Face<\/a>/.test(html) ? true : undefined,
   };
+}
+
+function tokenPrice(product: Product, name: string): number | undefined {
+  return product.offers.find(
+    (offer) =>
+      offer.name === name && offer.description.endsWith("per 1M tokens"),
+  )?.price;
+}
+
+function buildModalities(
+  row: CatalogRow,
+  vision: boolean,
+): ModelRecord["modalities"] {
+  const textAndImage: ModelModality[] = ["text", "image"];
+
+  switch (row["table-category"]) {
+    case "image-gen":
+      return { input: textAndImage, output: ["image"] };
+    case "ocr":
+      return { input: ["image", "file"], output: ["text"] };
+    case "embedding":
+      return { input: row["price-image-input"] > 0 ? textAndImage : ["text"] };
+    case "chat-llm":
+      return { input: vision ? textAndImage : ["text"], output: ["text"] };
+  }
 }
 
 export const akiIoProvider: ProviderDefinition = {
   name: "aki-io",
   outputDirectory: "data/providers/aki-io/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 3);
 
-    const response = await fetchJson("https://aki.io/api/models", {
-      schema: responseSchema,
-      label: "AKI.IO API error",
-    });
+    const rows = parseCatalog(
+      await fetchText(`${websiteUrl}/models/`, {
+        label: "AKI.IO models page error",
+      }),
+    );
 
-    progress?.tick(`aki.io/api/models (${response.data.length})`, true);
+    progress?.tick(`aki.io/models (${rows.length})`, true);
 
-    return response.data.map((model) => {
-      const chat = !hasAnyString(
-        model.categories,
-        "image-gen",
-        "ocr",
-        "embedding",
+    const outputLimits = parseOutputLimits(
+      await fetchText(`${websiteUrl}/docs/getting-started/available-models/`, {
+        label: "AKI.IO available models docs error",
+      }),
+    );
+
+    progress?.tick("aki.io/docs/getting-started/available-models", true);
+
+    const eurToUsd = await fetchCurrencyExchangeRate("eur", "usd");
+
+    progress?.tick(`eur->usd (${eurToUsd.toString()})`, true);
+    progress?.beginPhase("fetching model pages", rows.length);
+
+    return mapWithConcurrency(rows, maxConcurrentRequests, async (row) => {
+      const { id, product, outputLabel, openWeights } = parseModelPage(
+        await fetchText(`${websiteUrl}${row.url}`, {
+          label: `AKI.IO model page error (${row.url})`,
+        }),
+        row.url,
       );
-      const pricing = model.pricing;
+
+      progress?.tick(id, true);
+
+      const category = row["table-category"];
+      const features = row.features.split("|");
+      const vision = hasAnyString(features, "vision");
+      const price = (name: string) =>
+        convertCurrencyAmount(tokenPrice(product, name), eurToUsd);
 
       return compactObject({
-        id: model.openai.id,
-        name: model.title ?? model.openai.id,
-        release_date: timestampFromUnixSeconds(model.created),
-        open_weights: model.huggingface_rel_url ? true : undefined,
-        features: chat
-          ? {
-              attachment: hasAnyString(model.capabilities, "image_input"),
-              reasoning: hasAnyString(model.capabilities, "reasoning"),
-              tool_call: hasAnyString(model.capabilities, "tool_calls"),
-              structured_output: hasAnyString(
-                model.capabilities,
-                "structured_outputs",
-              ),
-            }
-          : undefined,
-        pricing: pricing
-          ? compactObject({
-              input: pricePerMillion(
-                pricing.in_token_price,
-                pricing.in_token_unit,
-              ),
-              output: chat
-                ? pricePerMillion(
-                    pricing.out_token_price,
-                    pricing.out_token_unit,
-                  )
-                : undefined,
-              cache_read: pricePerMillion(
-                pricing.cached_token_price,
-                pricing.cached_token_unit,
-              ),
-            })
-          : undefined,
-        limit: compactObject({
-          context: integerGreaterThanZero(model.limits?.max_context_length),
-          output: integerGreaterThanZero(model.limits?.max_completion_tokens),
+        id,
+        name: product.name,
+        release_date:
+          category === "chat-llm" || category === "ocr"
+            ? timestampFromDateInput(row.created, { rejectEpoch: true })
+            : undefined,
+        open_weights: openWeights,
+        features:
+          category === "chat-llm"
+            ? {
+                attachment: vision,
+                reasoning: hasAnyString(features, "reasoning"),
+                tool_call: hasAnyString(features, "tools"),
+                structured_output: hasAnyString(features, "json"),
+              }
+            : undefined,
+        pricing: compactObject({
+          input: price("Input price"),
+          output: price("Output price"),
+          cache_read: price("Cache read price"),
         }),
-        modalities: modalities(model),
+        limit: compactObject({
+          context:
+            category === "image-gen"
+              ? undefined
+              : integerGreaterThanZero(row.context),
+          output:
+            outputLimits.get(id) ??
+            (outputLabel ? outputLimits.get(outputLabel.trim()) : undefined),
+        }),
+        modalities: buildModalities(row, vision),
       });
     });
   },

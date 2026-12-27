@@ -1,6 +1,5 @@
 id = "mimo-v2.6-flash"
 name = "mimo-v2.6-flash"
-release_date = "1794182400"
 
 [pricing]
 input = 0.098
