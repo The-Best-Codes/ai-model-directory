@@ -1,99 +1,118 @@
 import * as cheerio from "cheerio";
+import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { parseScaledNumber } from "../lib/docs.ts";
 import { fetchJson, fetchText } from "../lib/http.ts";
+import { pricePerMillion } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
 import type { ModelRecord } from "../schema.ts";
-import {
-  filterModalities,
-  hasAttachmentSupport,
-  mergeModelLists,
-} from "./helpers.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const responseSchema = z.object({
-  data: z.array(z.object({ id: z.string() })),
+const placeholderOutputShare = new Decimal("0.9");
+
+const apiModelSchema = z.object({
+  id: z.string(),
+  context_length: z.number().nullish(),
+  max_output_tokens: z.number().nullish(),
+  architecture: z
+    .object({
+      input_modalities: z.array(z.string()).nullish(),
+      output_modalities: z.array(z.string()).nullish(),
+    })
+    .nullish(),
+  supported_parameters: z.array(z.string()).nullish(),
+  pricing: z.object({
+    prompt: z.string(),
+    completion: z.string(),
+    input_cache_read: z.string().nullish(),
+  }),
 });
 
-function parsePricingPage(html: string): ModelRecord[] {
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+type ApiModel = z.infer<typeof apiModelSchema>;
+
+function parseModelNames(html: string): Map<string, string> {
   const $ = cheerio.load(html);
+  const names = new Map(
+    $('a[href^="/models/"][aria-label^="View "]')
+      .toArray()
+      .map((link) => [
+        $(link).attr("href")!.replace("/models/", ""),
+        $(link).attr("aria-label")!.replace("View ", "").trim(),
+      ]),
+  );
 
-  return $(".ml-pricerow")
-    .toArray()
-    .flatMap((row) => {
-      const cells = $(row)
-        .children()
-        .map((_, cell) => $(cell))
-        .get();
-      const id = cells[0]
-        ?.find("span")
-        .filter((_, span) => $(span).children().length === 0)
-        .map((_, span) => $(span).text().trim())
-        .get()
-        .find((text) => text.includes("/"));
+  if (names.size === 0) {
+    throw new Error("Mixlayer models page listed no models");
+  }
 
-      if (!id) return [];
+  return names;
+}
 
-      const capabilities = cells[4]?.text().toLowerCase() ?? "";
-      const input = filterModalities(
-        capabilities.includes("vision") ? ["text", "image"] : ["text"],
-      );
+function outputLimit(model: ApiModel): number | undefined {
+  const { context_length: context, max_output_tokens: output } = model;
 
-      return [
-        compactObject({
-          id,
-          open_weights: true,
-          limit: compactObject({
-            context: parseScaledNumber(cells[1]?.text() ?? ""),
-          }),
-          modalities: compactObject({
-            input,
-            output: filterModalities(["text"]),
-          }),
-          features: compactObject({
-            attachment: hasAttachmentSupport(input),
-            temperature: true,
-          }),
-          pricing: compactObject({
-            input: parseScaledNumber(cells[2]?.text() ?? ""),
-            output: parseScaledNumber(cells[3]?.text() ?? ""),
-          }),
-        }),
-      ];
-    });
+  if (!context || !output) return undefined;
+
+  return placeholderOutputShare.mul(context).floor().lte(output)
+    ? undefined
+    : output;
+}
+
+function buildRecord(model: ApiModel, name: string | undefined): ModelRecord {
+  const input = filterModalities(model.architecture?.input_modalities);
+  const parameters = model.supported_parameters?.length
+    ? model.supported_parameters
+    : undefined;
+
+  return compactObject({
+    id: model.id,
+    name,
+    open_weights: true,
+    limit: compactObject({
+      context: model.context_length ?? undefined,
+      output: outputLimit(model),
+    }),
+    modalities: compactObject({
+      input,
+      output: filterModalities(model.architecture?.output_modalities),
+    }),
+    features: compactObject({
+      attachment: hasAttachmentSupport(input),
+      reasoning: parameters?.includes("reasoning"),
+      tool_call: parameters?.includes("tools"),
+      structured_output: parameters?.includes("structured_outputs"),
+      temperature: parameters?.includes("temperature"),
+    }),
+    pricing: compactObject({
+      input: pricePerMillion(model.pricing.prompt),
+      output: pricePerMillion(model.pricing.completion),
+      cache_read: pricePerMillion(model.pricing.input_cache_read),
+    }),
+  });
 }
 
 export const mixlayerProvider: ProviderDefinition = {
   name: "mixlayer",
   outputDirectory: "data/providers/mixlayer/models",
   async fetchModels(progress) {
-    const apiKey = process.env.MIXLAYER_API_KEY;
-
-    if (!apiKey) {
-      throw new Error("MIXLAYER_API_KEY is not set");
-    }
-
     progress?.beginPhase("fetching", 2);
-    const response = await fetchJson("https://models.mixlayer.ai/v1/models", {
+    const response = await fetchJson("https://mixlayer.ai/v1/models", {
       schema: responseSchema,
-      headers: { Authorization: `Bearer ${apiKey}` },
       label: "Mixlayer models API error",
     });
-    progress?.tick(
-      `models.mixlayer.ai/v1/models (${response.data.length})`,
-      true,
-    );
-    const pricing = parsePricingPage(
-      await fetchText("https://www.mixlayer.com/pricing", {
-        label: "Mixlayer pricing page error",
+    progress?.tick(`mixlayer.ai/v1/models (${response.data.length})`, true);
+    const names = parseModelNames(
+      await fetchText("https://www.mixlayer.com/models", {
+        label: "Mixlayer models page error",
       }),
     );
-    progress?.tick(`www.mixlayer.com/pricing (${pricing.length})`, true);
+    progress?.tick(`www.mixlayer.com/models (${names.size})`, true);
 
-    return mergeModelLists(
-      response.data.map((model) => ({ id: model.id })),
-      pricing,
+    return response.data.map((model) =>
+      buildRecord(model, names.get(model.id)),
     );
   },
 };

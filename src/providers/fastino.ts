@@ -1,49 +1,62 @@
-import { z } from "zod";
-
-import { fetchJson } from "../lib/http.ts";
+import { markdownTables, parseScaledNumber } from "../lib/docs.ts";
+import { fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
-import { filterModalities } from "./helpers.ts";
-import type { ModelModality } from "../schema.ts";
+import { integerGreaterThanZero } from "../lib/model.ts";
+import type { ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const capabilitiesSchema = z.object({
-  image_input: z.object({ supported: z.boolean() }),
-  pdf_input: z.object({ supported: z.boolean() }),
-  structured_outputs: z.object({ supported: z.boolean() }),
-  thinking: z.object({ supported: z.boolean() }),
-});
+const catalogUrl = "https://docs.fastino.ai/concepts/models.md";
+const fineTunedOnlyPattern = /^(.+) serve only your fine-tuned checkpoints/m;
 
-const apiModelSchema = z.object({
-  id: z.string(),
-  display_name: z.string(),
-  deprecated: z.boolean(),
-  max_input_tokens: z.number(),
-  max_tokens: z.number(),
-  capabilities: capabilitiesSchema,
-  input_price_per_million: z.number(),
-  output_price_per_million: z.number(),
-  cache_read_price_per_million: z.number(),
-  cache_write_price_per_million: z.number(),
-});
+function requiredNumber(
+  row: Map<string | undefined, string>,
+  column: string,
+): number {
+  const value = parseScaledNumber(row.get(column) ?? "");
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
-
-function buildModalities(model: z.infer<typeof apiModelSchema>) {
-  const input = ["text"] as ModelModality[];
-
-  if (model.capabilities.image_input.supported) {
-    input.push("image");
+  if (value === undefined) {
+    throw new Error(
+      `Fastino docs error: no "${column}" for ${row.get("Model ID")}`,
+    );
   }
 
-  if (model.capabilities.pdf_input.supported) {
-    input.push("file");
-  }
+  return value;
+}
 
-  return compactObject({
-    input: filterModalities(input),
-    output: filterModalities(["text"]),
-  });
+function parseCatalog(markdown: string): ModelRecord[] {
+  const section =
+    markdown
+      .split(/^## /m)
+      .find((part) => part.startsWith("Inference models")) ?? "";
+  const fineTunedOnly = new Set(
+    section.match(fineTunedOnlyPattern)?.[1]?.split(/, | and /),
+  );
+
+  return markdownTables(section)
+    .flatMap(([header, ...rows]) =>
+      rows.map(
+        (cells) =>
+          new Map(cells.map((cell, index) => [header?.[index], cell] as const)),
+      ),
+    )
+    .filter((row) => !fineTunedOnly.has(row.get("Model") ?? ""))
+    .map((row) => ({
+      id: row.get("Model ID") ?? "",
+      name: row.get("Model"),
+      pricing: {
+        input: requiredNumber(row, "Input / 1M tokens"),
+        output: requiredNumber(row, "Output / 1M tokens"),
+      },
+      limit: compactObject({
+        context: integerGreaterThanZero(
+          parseScaledNumber(row.get("Context Window") ?? ""),
+        ),
+        input: integerGreaterThanZero(
+          parseScaledNumber(row.get("SystemOne rendered-prompt limit") ?? ""),
+        ),
+      }),
+      modalities: { input: ["text"], output: ["text"] },
+    }));
 }
 
 export const fastinoProvider: ProviderDefinition = {
@@ -52,40 +65,19 @@ export const fastinoProvider: ProviderDefinition = {
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 
-    const response = await fetchJson("https://api.fastino.ai/v1/models", {
-      schema: responseSchema,
-      label: "Fastino API error",
-    });
+    const models = parseCatalog(
+      await fetchText(catalogUrl, { label: "Fastino docs error" }),
+    );
 
-    progress?.tick(`api.fastino.ai/v1/models (${response.data.length})`, true);
+    if (models.length === 0) {
+      throw new Error("Fastino docs error: no inference models found");
+    }
 
-    return response.data
-      .filter((model) => !model.deprecated)
-      .map((model) => {
-        const modalities = buildModalities(model);
+    progress?.tick(
+      `docs.fastino.ai/concepts/models.md (${models.length})`,
+      true,
+    );
 
-        return compactObject({
-          id: model.id,
-          name: model.display_name,
-          features: compactObject({
-            attachment:
-              model.capabilities.image_input.supported ||
-              model.capabilities.pdf_input.supported,
-            reasoning: model.capabilities.thinking.supported,
-            structured_output: model.capabilities.structured_outputs.supported,
-          }),
-          pricing: compactObject({
-            input: nonNegativeNumber(model.input_price_per_million),
-            output: nonNegativeNumber(model.output_price_per_million),
-            cache_read: nonNegativeNumber(model.cache_read_price_per_million),
-            cache_write: nonNegativeNumber(model.cache_write_price_per_million),
-          }),
-          limit: compactObject({
-            input: integerGreaterThanZero(model.max_input_tokens),
-            output: integerGreaterThanZero(model.max_tokens),
-          }),
-          modalities,
-        });
-      });
+    return models;
   },
 };

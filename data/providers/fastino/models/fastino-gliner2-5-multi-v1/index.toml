@@ -1,21 +1,13 @@
 id = "fastino/gliner2.5-multi-v1"
-name = "Gliner2.5 Multi V1"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
+name = "GLiNER 2.5 Multilingual"
 
 [limit]
-input = 4096
-output = 4096
+context = 4096
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03
-cache_write = 0.03
 input = 0.03
 output = 0

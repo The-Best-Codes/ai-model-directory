@@ -2,11 +2,7 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  pricePerMillion,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
 import {
   filterModalities,
   hasAnyString,
@@ -17,7 +13,6 @@ import type { ProviderDefinition } from "./types.ts";
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().nullish(),
-  created: z.number().nullish(),
   mode: z.string().nullish(),
   hugging_face_id: z.string().nullish(),
   context_length: z.number().nullish(),
@@ -33,7 +28,7 @@ const apiModelSchema = z.object({
   supported_sampling_parameters: z.array(z.string()).nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const wallyProvider: ProviderDefinition = {
   name: "wally",
@@ -52,26 +47,27 @@ export const wallyProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const features = model.supported_features;
+      const features = model.supported_features?.length
+        ? model.supported_features
+        : undefined;
+      const sampling = model.supported_sampling_parameters?.length
+        ? model.supported_sampling_parameters
+        : undefined;
 
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
         open_weights: model.hugging_face_id ? true : undefined,
         features:
           model.mode === "chat"
-            ? {
-                attachment:
-                  hasAttachmentSource(model.input_modalities) ?? false,
-                reasoning: hasAnyString(features, "reasoning"),
-                tool_call: hasAnyString(features, "tools"),
-                structured_output: hasAnyString(features, "structured_outputs"),
-                temperature: hasAnyString(
-                  model.supported_sampling_parameters,
-                  "temperature",
-                ),
-              }
+            ? compactObject({
+                attachment: hasAttachmentSource(model.input_modalities),
+                reasoning: features && hasAnyString(features, "reasoning"),
+                tool_call: features && hasAnyString(features, "tools"),
+                structured_output:
+                  features && hasAnyString(features, "structured_outputs"),
+                temperature: sampling && hasAnyString(sampling, "temperature"),
+              })
             : undefined,
         pricing: compactObject({
           input: pricePerMillion(model.pricing.prompt),

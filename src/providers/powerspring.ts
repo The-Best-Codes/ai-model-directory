@@ -29,7 +29,7 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function convertedPrice(value: string | null | undefined, rate: Decimal) {
   if (value === null || value === undefined || value.trim() === "") {
@@ -54,9 +54,7 @@ export const powerspringProvider: ProviderDefinition = {
       label: "Powerspring API error",
     });
 
-    const models = response.data.filter(
-      (model) => model.status === "available",
-    );
+    const models = response.data.filter((model) => model.status !== "paused");
 
     progress?.tick(`api.powerspring.eu/v1/models (${models.length})`, true);
 
@@ -71,11 +69,13 @@ export const powerspringProvider: ProviderDefinition = {
         return compactObject({
           id: model.id,
           name: model.name ?? model.id,
+          open_weights: true,
           features: compactObject({
             attachment: capabilities.images ?? undefined,
             reasoning: capabilities.reasoning ?? undefined,
             tool_call: capabilities.tools ?? undefined,
             structured_output: capabilities.json_schema ?? undefined,
+            temperature: true,
           }),
           pricing: compactObject({
             input: convertedPrice(model.pricing.input_per_million, rate),

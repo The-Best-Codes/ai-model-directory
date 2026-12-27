@@ -1,5 +1,5 @@
 name = "Wally"
-website = "https://runanywhere.ai"
+website = "https://runwally.com"
 apiBaseUrl = "https://inference.runanywhere.ai/v1"
 
 [aiSdk]

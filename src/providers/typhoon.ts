@@ -8,12 +8,14 @@ import { compactObject } from "../lib/object.ts";
 import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const responseSchema = z.array(
-  z.object({
-    id: z.string(),
-    display_name: z.string().optional(),
-  }),
-);
+const responseSchema = z
+  .array(
+    z.object({
+      id: z.string(),
+      display_name: z.string().optional(),
+    }),
+  )
+  .min(1);
 
 type ModelDetails = { context?: number; releaseDate?: string };
 
@@ -59,6 +61,10 @@ function parseModelTable(html: string): Map<string, ModelDetails> {
         });
       });
   });
+
+  if (details.size === 0) {
+    throw new Error("Typhoon model docs table was not found");
+  }
 
   return details;
 }

@@ -1,15 +1,18 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
-import { filterModalities } from "./helpers.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const listedStatuses = new Set([
   "MODEL_STATUS_ACTIVE",
   "MODEL_STATUS_DEPRECATED",
 ]);
+
+const placeholderOutputShare = new Decimal("0.9");
 
 const apiModelSchema = z.object({
   model: z.string(),
@@ -28,6 +31,19 @@ const apiModelSchema = z.object({
 
 const responseSchema = z.object({ modelPrices: z.array(apiModelSchema) });
 
+function outputLimit(
+  value: number | null | undefined,
+  context: number | undefined,
+) {
+  const output = integerGreaterThanZero(value);
+  const isPlaceholder =
+    output !== undefined &&
+    context !== undefined &&
+    placeholderOutputShare.mul(context).floor().lte(output);
+
+  return isPlaceholder ? undefined : output;
+}
+
 export const kimchiProvider: ProviderDefinition = {
   name: "kimchi",
   outputDirectory: "data/providers/kimchi/models",
@@ -43,6 +59,10 @@ export const kimchiProvider: ProviderDefinition = {
       listedStatuses.has(model.status),
     );
 
+    if (models.length === 0) {
+      throw new Error("Kimchi model prices API returned no available models");
+    }
+
     progress?.tick(
       `api.cast.ai/ai-optimizer/v1beta/model-prices (${models.length})`,
       true,
@@ -51,16 +71,17 @@ export const kimchiProvider: ProviderDefinition = {
     return models.map((model) => {
       const input = filterModalities(model.inputModalities);
       const chat = model.type === "chat";
+      const context = integerGreaterThanZero(model.contextWindow);
 
       return compactObject({
         id: model.model,
         name: model.displayName ?? model.model,
         features: chat
-          ? {
-              attachment: (input?.length ?? 0) > 1,
-              reasoning: model.reasoningSupported ?? false,
-              tool_call: model.toolCallSupported ?? false,
-            }
+          ? compactObject({
+              attachment: hasAttachmentSupport(input),
+              reasoning: model.reasoningSupported ?? undefined,
+              tool_call: model.toolCallSupported ?? undefined,
+            })
           : undefined,
         pricing: compactObject({
           input: pricePerMillion(model.inputPriceUsd),
@@ -68,11 +89,11 @@ export const kimchiProvider: ProviderDefinition = {
           cache_read: pricePerMillion(model.cachedInputPriceUsd),
         }),
         limit: compactObject({
-          context: integerGreaterThanZero(model.contextWindow),
-          output: integerGreaterThanZero(model.maxOutputTokens),
+          context,
+          output: outputLimit(model.maxOutputTokens, context),
         }),
         modalities: chat
-          ? { input: input ?? ["text" as const], output: ["text" as const] }
+          ? compactObject({ input, output: ["text" as const] })
           : undefined,
       });
     });

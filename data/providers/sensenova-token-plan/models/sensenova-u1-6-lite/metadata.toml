@@ -1,0 +1,8 @@
+[manual_data]
+name = "SenseNova U1.6 Lite"
+
+[manual_data.features]
+attachment = true
+
+[manual_data.modalities]
+input = ["image", "text"]

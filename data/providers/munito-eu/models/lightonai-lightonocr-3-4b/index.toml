@@ -1,3 +1,10 @@
 id = "lightonai/lightonocr-3-4b"
-name = "lightonai/lightonocr-3-4b"
-release_date = "1735689600"
+name = "LightOnOCR-3-4B"
+open_weights = true
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]

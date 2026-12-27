@@ -1,2 +1,6 @@
 id = "nodecode-image-v1"
 name = "Image v1 (image model)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

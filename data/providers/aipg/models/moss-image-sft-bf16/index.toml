@@ -1,0 +1,9 @@
+id = "MOSS Image SFT BF16"
+name = "MOSS Image SFT BF16"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -31,12 +31,13 @@ const apiModelSchema = z.object({
         output_modalities: z.array(z.string()).nullish(),
         tools: z.boolean().nullish(),
         structured_outputs: z.array(z.string()).nullish(),
+        supported_parameters: z.record(z.string(), z.unknown()).nullish(),
       }),
     }),
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function pricePerMillionTokens(nanoDollarsPerToken: string | null | undefined) {
   if (
@@ -76,12 +77,14 @@ export const isoquantProvider: ProviderDefinition = {
         name: details.name ?? model.id,
         open_weights: details.hugging_face_id ? true : undefined,
         features: compactObject({
-          attachment: hasAttachmentSource(chat.input_modalities) ?? false,
+          attachment: hasAttachmentSource(chat.input_modalities),
           reasoning: details.reasoning ? true : undefined,
           tool_call: chat.tools ?? undefined,
           structured_output: chat.structured_outputs
             ? chat.structured_outputs.includes("json_schema")
             : undefined,
+          temperature:
+            chat.supported_parameters?.temperature !== undefined || undefined,
         }),
         pricing: compactObject({
           input: pricePerMillionTokens(
