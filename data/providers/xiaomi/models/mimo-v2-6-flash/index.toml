@@ -1,6 +1,6 @@
-id = "xiaomi/mimo-v2-pro"
-name = "Xiaomi MiMo: MiMo-V2-Pro"
-release_date = "1773842400"
+id = "mimo-v2.6-flash"
+name = "Xiaomi MiMo: mimo-v2.6-flash"
+release_date = "1790006400"
 
 [features]
 attachment = true
@@ -14,10 +14,10 @@ context = 1048576
 output = 131072
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2
-input = 1
-output = 3
+cache_read = 0.0028
+input = 0.14
+output = 0.28

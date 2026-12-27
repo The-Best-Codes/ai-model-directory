@@ -1,0 +1,10 @@
+id = "mimo-v2.5-asr"
+name = "mimo-v2.5-asr"
+
+[limit]
+context = 8192
+output = 2048
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
