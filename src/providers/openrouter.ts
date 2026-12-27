@@ -182,6 +182,21 @@ function tokenPricing(
   });
 }
 
+function statedOutputLimit(
+  maxOutput: number | null | undefined,
+  context: number | undefined,
+): number | undefined {
+  const output = integerGreaterThanZero(maxOutput);
+  const placeholders =
+    context === undefined
+      ? []
+      : [context, new Decimal(context).mul(0.9).floor().toNumber()];
+
+  return output !== undefined && placeholders.includes(output)
+    ? undefined
+    : output;
+}
+
 export const openrouterProvider: ProviderDefinition = {
   name: "openrouter",
   outputDirectory: "data/providers/openrouter/models",
@@ -211,6 +226,9 @@ export const openrouterProvider: ProviderDefinition = {
         ),
       );
       const modalities = compactObject({ input, output });
+      const context =
+        integerGreaterThanZero(model.top_provider.context_length) ??
+        integerGreaterThanZero(model.context_length);
       const hasParameter = (...names: string[]) =>
         model.supported_parameters.length > 0
           ? hasAnyString(model.supported_parameters, ...names)
@@ -244,11 +262,12 @@ export const openrouterProvider: ProviderDefinition = {
         }),
         pricing: tokenPricing(model, modalities),
         limit: compactObject({
-          context:
-            integerGreaterThanZero(model.top_provider.context_length) ??
-            integerGreaterThanZero(model.context_length),
+          context,
           output: outputsText(model)
-            ? integerGreaterThanZero(model.top_provider.max_completion_tokens)
+            ? statedOutputLimit(
+                model.top_provider.max_completion_tokens,
+                context,
+              )
             : undefined,
         }),
         modalities,
