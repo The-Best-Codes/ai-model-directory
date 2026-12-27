@@ -1,10 +1,11 @@
 id = "Kimi-K2.6"
-last_updated = "1794561430"
 name = "Kimi-K2.6"
+open_weights = true
 release_date = "1776739720"
 
 [features]
 attachment = true
+temperature = true
 tool_call = true
 
 [modalities]
@@ -12,5 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.97270121
-output = 4.04045118
+cache_read = 0.1556321936
+input = 0.778160968
+output = 3.232360944

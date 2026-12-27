@@ -3,7 +3,6 @@ name = "Nano Banana Pro"
 
 [features]
 attachment = true
-reasoning = false
 
 [modalities]
 input = [ "image", "text" ]

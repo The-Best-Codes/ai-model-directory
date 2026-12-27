@@ -1,0 +1,8 @@
+id = "nvidia/Nemotron-3-Diarization"
+name = "nvidia/Nemotron-3-Diarization"
+open_weights = true
+release_date = "1790323939"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -3,7 +3,6 @@ name = "GPT 6 Luna"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 1000000

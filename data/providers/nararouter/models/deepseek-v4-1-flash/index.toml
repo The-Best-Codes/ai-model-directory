@@ -4,6 +4,8 @@ name = "Deepseek v4.1 Flash 1017"
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 1000000

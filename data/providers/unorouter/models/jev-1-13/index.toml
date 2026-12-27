@@ -1,5 +1,6 @@
 id = "jev-1.13"
-name = "jev-1.13"
+name = "TypeSafe: Jev 1.13"
+open_weights = false
 release_date = "1789689600"
 
 [features]

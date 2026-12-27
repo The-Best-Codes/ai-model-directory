@@ -3,7 +3,8 @@ name = "NVIDIA Nemotron 3.5 Decision 8B"
 release_date = "1797292800"
 
 [features]
-tool_call = true
+attachment = false
+tool_call = false
 
 [limit]
 context = 131072

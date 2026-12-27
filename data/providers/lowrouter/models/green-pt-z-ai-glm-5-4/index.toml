@@ -3,6 +3,7 @@ name = "green-pt/z-ai/glm-5.4"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,6 +11,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2141922
-input = 1.2851532
-output = 4.23029595
+cache_read = 0.2136
+input = 1.2814
+output = 4.2178

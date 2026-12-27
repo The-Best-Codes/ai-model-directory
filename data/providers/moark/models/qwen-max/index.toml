@@ -1,10 +1,10 @@
 id = "qwen-max"
-last_updated = "1794553883"
-name = "qwen-max"
+name = "Qwen-Max"
 release_date = "1778207029"
 
 [features]
 attachment = false
+temperature = true
 
 [limit]
 context = 32000
@@ -15,5 +15,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.359151216
-output = 1.436604864
+input = 0.2873209728
+output = 1.1492838912

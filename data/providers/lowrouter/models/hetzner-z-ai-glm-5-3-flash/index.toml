@@ -3,7 +3,7 @@ name = "hetzner/z-ai/glm-5.3-flash"
 
 [features]
 attachment = true
-tool_call = false
+reasoning = true
 
 [limit]
 context = 1048576
@@ -13,6 +13,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.026774025
-input = 0.1070961
-output = 0.4283844
+cache_read = 0.0267
+input = 0.1068
+output = 0.4271

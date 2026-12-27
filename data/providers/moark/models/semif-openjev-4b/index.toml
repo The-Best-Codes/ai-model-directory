@@ -1,10 +1,15 @@
 id = "SemIf-OpenJev-4B"
-last_updated = "1792582142"
 name = "SemIf-OpenJev-4B"
 release_date = "1790241376"
 
+[features]
+attachment = false
+
 [limit]
 context = 128000
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.014964634

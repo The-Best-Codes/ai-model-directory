@@ -1,0 +1,6 @@
+id = "vidu2-reference"
+name = "Vidu2-Reference"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

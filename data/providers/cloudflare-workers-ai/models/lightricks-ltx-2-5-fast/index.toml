@@ -1,6 +1,9 @@
 id = "lightricks/ltx-2-5-fast"
 name = "LTX-2.5 Fast"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

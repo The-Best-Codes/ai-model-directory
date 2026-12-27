@@ -3,6 +3,7 @@ name = "ovhcloud/openai/gpt-oss-120b"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,5 +14,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.08567688
-output = 0.4283844
+input = 0.0854
+output = 0.4271

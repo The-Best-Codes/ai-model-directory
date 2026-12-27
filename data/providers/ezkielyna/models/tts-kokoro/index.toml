@@ -1,6 +1,9 @@
 id = "tts-kokoro"
 name = "tts-kokoro"
 
-[pricing]
-input = 6.0407954796
-output = 6.0407954796
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

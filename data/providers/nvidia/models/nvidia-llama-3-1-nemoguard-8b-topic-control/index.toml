@@ -1,9 +1,12 @@
 id = "nvidia/llama-3.1-nemoguard-8b-topic-control"
-name = "Training, Testing, and Evaluation Datasets:"
+name = "llama-3.1-nemoguard-8b-topic-control"
 
 [features]
-structured_output = true
-tool_call = true
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 131072

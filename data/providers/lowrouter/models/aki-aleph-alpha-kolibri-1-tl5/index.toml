@@ -3,17 +3,17 @@ name = "aki/aleph-alpha/kolibri-1-tl5"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.080322075
-input = 0.16064415
-output = 0.58902855
+cache_read = 0.0801
+input = 0.1602
+output = 0.5873

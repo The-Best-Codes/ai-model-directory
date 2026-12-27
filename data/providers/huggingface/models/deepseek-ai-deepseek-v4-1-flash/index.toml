@@ -1,5 +1,6 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash"
 name = "deepseek-ai/DeepSeek-V4.1-Flash"
+open_weights = true
 release_date = "1789006678"
 
 [features]
@@ -11,13 +12,13 @@ tool_call = true
 
 [limit]
 context = 1048576
-output = 262144
+output = 393216
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.007
-input = 0.3
-output = 1.2
+cache_read = 0.008
+input = 0.12
+output = 0.64

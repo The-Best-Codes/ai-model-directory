@@ -1,5 +1,5 @@
 name = "NaraRouter"
-website = "https://bynara.id"
+website = "https://router.bynara.id"
 apiBaseUrl = "https://router.bynara.id/v1"
 
 [aiSdk]

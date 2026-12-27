@@ -1,13 +1,17 @@
 id = "nvidia/llama-3.1-nemotron-safety-guard-8b-v3"
-name = "llama-3.1-nemotron-safety-guard-8b-v3 Overview"
+name = "llama-3.1-nemotron-safety-guard-8b-v3"
 release_date = "1761609600"
 
 [features]
-structured_output = true
-tool_call = true
+attachment = false
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 8192
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]

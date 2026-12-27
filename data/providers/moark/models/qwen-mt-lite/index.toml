@@ -1,15 +1,15 @@
 id = "qwen-mt-lite"
-last_updated = "1794554399"
 name = "qwen-mt-lite"
 release_date = "1778404325"
 
 [features]
 attachment = false
+temperature = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.089787804
-output = 0.239434144
+input = 0.0718302432
+output = 0.1915473152

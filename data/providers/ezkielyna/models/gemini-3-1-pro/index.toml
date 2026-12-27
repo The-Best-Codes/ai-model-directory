@@ -1,6 +1,13 @@
 id = "gemini-3.1-pro"
 name = "gemini-3.1-pro"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
 cache_read = 0.172594236991
 input = 0.374913082842

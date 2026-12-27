@@ -1,0 +1,7 @@
+id = "ClarityAI/crystal"
+name = "ClarityAI/crystal"
+release_date = "1768828240"
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

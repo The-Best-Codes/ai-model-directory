@@ -1,0 +1,6 @@
+id = "viduq1-image"
+name = "ViduQ1-Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

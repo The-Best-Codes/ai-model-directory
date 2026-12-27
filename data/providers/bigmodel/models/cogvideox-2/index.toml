@@ -1,0 +1,6 @@
+id = "cogvideox-2"
+name = "CogVideoX-2"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

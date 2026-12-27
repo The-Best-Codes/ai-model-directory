@@ -1,11 +1,9 @@
 id = "Idol"
-last_updated = "1794554528"
 name = "Idol"
 release_date = "1794452358"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "image" ]

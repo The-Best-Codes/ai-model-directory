@@ -1,4 +1,5 @@
 id = "claude-haiku-4-5-20251001"
+knowledge_cutoff = "1740700800"
 name = "claude-haiku-4-5-20251001"
 release_date = "1760547638"
 

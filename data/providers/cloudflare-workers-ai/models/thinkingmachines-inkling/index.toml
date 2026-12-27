@@ -1,5 +1,6 @@
 id = "thinkingmachines/inkling"
 name = "Inkling"
+open_weights = true
 
 [features]
 reasoning = true

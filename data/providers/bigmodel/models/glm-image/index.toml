@@ -1,0 +1,8 @@
+id = "glm-image"
+name = "GLM-Image"
+open_weights = true
+release_date = "1768348800"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

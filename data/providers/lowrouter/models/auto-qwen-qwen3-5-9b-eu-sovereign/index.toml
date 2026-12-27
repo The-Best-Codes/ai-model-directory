@@ -3,6 +3,7 @@ name = "auto/qwen/qwen3.5-9b/eu-sovereign"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,6 +11,5 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1070961
-cache_write = 0.1070961
-input = 0.1070961
+input = 0.1068
+output = 0.2136

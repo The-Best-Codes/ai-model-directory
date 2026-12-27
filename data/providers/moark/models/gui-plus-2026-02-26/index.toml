@@ -1,10 +1,11 @@
 id = "gui-plus-2026-02-26"
-last_updated = "1794554252"
-name = "gui-plus-2026-02-26"
+name = "GUI-Plus-2026-02-26"
 release_date = "1777564800"
 
 [features]
 attachment = true
+reasoning = true
+temperature = true
 
 [limit]
 output = 32000

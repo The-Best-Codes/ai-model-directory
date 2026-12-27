@@ -1,10 +1,9 @@
 id = "@cf/cloudflare/clef"
 name = "clef"
+open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-tool_call = false
 
 [limit]
 context = 65536

@@ -1,10 +1,10 @@
 id = "mistralai/Voxtral-Mini-3B-2507"
 name = "mistralai/Voxtral-Mini-3B-2507"
+open_weights = true
 release_date = "1752886578"
 
-[features]
-attachment = false
-reasoning = false
+[limit]
+context = 32768
 
 [modalities]
 input = [ "audio" ]

@@ -1,5 +1,6 @@
 id = "meta-models/Muse-Glimmer-30B"
 name = "meta-models/Muse-Glimmer-30B"
+open_weights = true
 release_date = "1786297895"
 
 [features]

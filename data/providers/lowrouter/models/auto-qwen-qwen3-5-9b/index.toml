@@ -3,6 +3,7 @@ name = "auto/qwen/qwen3.5-9b"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -11,3 +12,7 @@ context = 262144
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.1068
+output = 0.2136

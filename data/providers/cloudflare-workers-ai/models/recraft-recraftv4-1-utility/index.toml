@@ -1,9 +1,6 @@
 id = "recraft/recraftv4-1-utility"
 name = "Recraft V4.1 Utility"
 
-[features]
-attachment = true
-
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "image" ]

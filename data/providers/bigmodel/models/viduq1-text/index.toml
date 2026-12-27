@@ -1,0 +1,6 @@
+id = "viduq1-text"
+name = "ViduQ1-Text"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

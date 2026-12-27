@@ -6,14 +6,11 @@ attachment = false
 
 [limit]
 context = 40960
-output = 40960
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.172927001709
-cache_write = 0.172927001709
-input = 0.172927001709
-output = 0.345854003418
+input = 0.17
+output = 0.34

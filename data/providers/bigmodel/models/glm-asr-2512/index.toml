@@ -1,0 +1,7 @@
+id = "glm-asr-2512"
+name = "GLM-ASR-2512"
+release_date = "1765324800"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

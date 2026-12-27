@@ -1,10 +1,10 @@
 id = "Atria-Dawn-Free"
-last_updated = "1792582142"
-name = "Atria-Dawn-Free"
+name = "Atria Dawn Free"
 release_date = "1777564800"
 
 [features]
 attachment = false
+temperature = true
 
 [limit]
 context = 512000

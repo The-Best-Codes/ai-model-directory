@@ -3,6 +3,7 @@ name = "google/google/gemini-helium"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,6 +11,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.076292048757
-input = 1.52582598169
-output = 7.62912883747
+cache_read = 0.075
+input = 1.5
+output = 7.5

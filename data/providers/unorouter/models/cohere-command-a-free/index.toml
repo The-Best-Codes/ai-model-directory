@@ -1,6 +1,7 @@
 id = "cohere-command-a:free"
 knowledge_cutoff = "1725062400"
 name = "cohere-command-a:free"
+open_weights = true
 release_date = "1741894342"
 
 [features]

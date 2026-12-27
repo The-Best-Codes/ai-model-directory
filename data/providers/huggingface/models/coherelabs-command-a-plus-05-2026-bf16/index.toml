@@ -1,5 +1,6 @@
 id = "CohereLabs/command-a-plus-05-2026-bf16"
 name = "CohereLabs/command-a-plus-05-2026-bf16"
+open_weights = true
 release_date = "1778502664"
 
 [features]

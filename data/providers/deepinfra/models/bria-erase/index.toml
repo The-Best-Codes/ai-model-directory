@@ -1,0 +1,7 @@
+id = "Bria/erase"
+name = "Bria/erase"
+release_date = "1756734096"
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

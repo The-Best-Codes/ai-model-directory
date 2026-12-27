@@ -1,15 +1,15 @@
 id = "tongyi-intent-detect-v3"
-last_updated = "1794554036"
 name = "tongyi-intent-detect-v3"
 release_date = "1778404325"
 
 [features]
 attachment = false
+temperature = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.059858536
-output = 0.14964634
+input = 0.0478868288
+output = 0.119717072

@@ -3,7 +3,6 @@ name = "Drex Max v2.5"
 
 [features]
 attachment = true
-reasoning = false
 
 [modalities]
 input = [ "image", "text" ]

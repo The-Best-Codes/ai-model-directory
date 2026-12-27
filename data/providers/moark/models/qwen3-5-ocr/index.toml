@@ -1,10 +1,10 @@
 id = "qwen3.5-ocr"
-last_updated = "1794554340"
-name = "qwen3.5-ocr"
+name = "Qwen3.5-OCR"
 release_date = "1777564800"
 
 [features]
 attachment = true
+temperature = true
 
 [modalities]
 input = [ "image", "text" ]

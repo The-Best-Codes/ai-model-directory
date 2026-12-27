@@ -2,7 +2,6 @@ id = "@cf/zai-org/glm-4.7-flash"
 name = "glm-4.7-flash"
 
 [features]
-attachment = false
 reasoning = true
 structured_output = true
 temperature = true

@@ -1,5 +1,6 @@
 id = "meta-llama/Llama-3.2-3B-Instruct"
 name = "meta-llama/Llama-3.2-3B-Instruct"
+open_weights = true
 release_date = "1726672760"
 
 [features]
@@ -11,7 +12,6 @@ tool_call = false
 
 [limit]
 context = 131072
-output = 117964
 
 [modalities]
 input = [ "text" ]

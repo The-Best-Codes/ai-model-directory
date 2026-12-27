@@ -1,0 +1,7 @@
+id = "PrunaAI/p-image-Edit"
+name = "PrunaAI/p-image-Edit"
+release_date = "1764592308"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

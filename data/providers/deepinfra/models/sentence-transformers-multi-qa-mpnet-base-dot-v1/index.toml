@@ -1,14 +1,10 @@
 id = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
 name = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
+open_weights = true
 release_date = "1677811849"
-
-[features]
-attachment = false
-reasoning = false
 
 [limit]
 context = 512
-output = 512
 
 [modalities]
 input = [ "text" ]

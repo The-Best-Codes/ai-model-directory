@@ -3,6 +3,7 @@ name = "vertex/google/gemini-4-carbon"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,5 +11,5 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 4.06886892751
-output = 20.3443435666
+input = 4
+output = 20

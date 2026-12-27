@@ -3,17 +3,17 @@ name = "evroc/qwen/qwen3.8-27b"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.16064415
-input = 0.80322075
-output = 3.212883
+cache_read = 0.1602
+input = 0.8009
+output = 3.2034

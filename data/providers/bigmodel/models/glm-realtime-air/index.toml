@@ -1,0 +1,5 @@
+id = "glm-realtime-air"
+name = "GLM-Realtime-Air"
+
+[modalities]
+input = [ "audio", "text", "video" ]

@@ -1,0 +1,7 @@
+id = "Bria/video_mask_by_prompt"
+name = "Bria/video_mask_by_prompt"
+release_date = "1769623885"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

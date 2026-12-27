@@ -1,14 +1,10 @@
 id = "shibing624/text2vec-base-chinese"
 name = "shibing624/text2vec-base-chinese"
+open_weights = true
 release_date = "1677606621"
-
-[features]
-attachment = false
-reasoning = false
 
 [limit]
 context = 512
-output = 512
 
 [modalities]
 input = [ "text" ]

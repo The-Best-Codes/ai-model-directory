@@ -3,12 +3,11 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { fetchCurrencyExchangeRate } from "../lib/pricing.ts";
 import type { ModelRecord } from "../schema.ts";
 import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const quotaPerMillionTokens = new Decimal(2);
+const usdPerModelRatio = new Decimal(2);
 const unsetModelRatio = 37.5;
 const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
 const expressionTermPattern = /^([a-z][a-z0-9_]*)\s*\*\s*(\d+(?:\.\d+)?)$/;
@@ -20,16 +19,13 @@ const apiModelSchema = z.object({
   completion_ratio: z.number(),
   cache_ratio: z.number().optional(),
   create_cache_ratio: z.number().optional(),
-  enable_groups: z.array(z.string()).optional(),
-  billing_expr: z.string().optional(),
+  standard_group_ratio: z.number().positive(),
+  billing_expr: z.string().nullish(),
 });
 
 const responseSchema = z.object({
-  data: z.array(apiModelSchema),
-  group_ratio: z.record(z.string(), z.number()),
+  pricing: z.array(apiModelSchema).min(1),
 });
-
-const statusSchema = z.object({ data: z.object({ price: z.number() }) });
 
 type Pricing = NonNullable<ModelRecord["pricing"]>;
 
@@ -40,30 +36,15 @@ const expressionKeys = new Map<string, keyof Pricing>([
   ["cc", "cache_write"],
 ]);
 
-const ignoredExpressionKeys = new Set(["cc1h", "img_o"]);
+const ignoredExpressionKeyPattern = /^(?:cc\d+h|img_o)$/;
 
 function normalizeKey(id: string): string {
   return id.split("/").at(-1)!.toLowerCase().replace(/[.:]/g, "-");
 }
 
-function groupMultiplier(
-  groups: readonly string[] | undefined,
-  ratios: Record<string, number>,
-): Decimal {
-  if (!groups || groups.length === 0 || groups.includes("default")) {
-    return new Decimal(ratios.default ?? 1);
-  }
-
-  const known = groups
-    .map((group) => ratios[group])
-    .filter((ratio): ratio is number => ratio !== undefined && ratio >= 0);
-
-  return known.length > 0 ? Decimal.min(...known) : new Decimal(1);
-}
-
 function expressionPricing(
   expression: string,
-  usdPerQuota: Decimal,
+  groupRatio: Decimal,
 ): Pricing | undefined {
   const body = expression.match(firstTierPattern)?.[1];
 
@@ -83,8 +64,8 @@ function expressionPricing(
     const key = expressionKeys.get(match[1]!);
 
     if (key) {
-      pricing[key] = new Decimal(match[2]!).mul(usdPerQuota).toNumber();
-    } else if (!ignoredExpressionKeys.has(match[1]!)) {
+      pricing[key] = groupRatio.mul(match[2]!).toNumber();
+    } else if (!ignoredExpressionKeyPattern.test(match[1]!)) {
       return undefined;
     }
   }
@@ -94,13 +75,13 @@ function expressionPricing(
 
 function ratioPricing(
   model: z.infer<typeof apiModelSchema>,
-  usdPerRatio: Decimal,
+  groupRatio: Decimal,
 ): Pricing | undefined {
   if (model.quota_type !== 0 || model.model_ratio === unsetModelRatio) {
     return undefined;
   }
 
-  const input = usdPerRatio.mul(model.model_ratio);
+  const input = usdPerModelRatio.mul(model.model_ratio).mul(groupRatio);
   const price = (multiplier: number | undefined) =>
     multiplier === undefined || multiplier <= 0
       ? undefined
@@ -118,30 +99,15 @@ export const teapotRouterProvider: ProviderDefinition = {
   name: "teapot-router",
   outputDirectory: "data/providers/teapot-router/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 3);
+    progress?.beginPhase("fetching", 2);
 
-    const response = await fetchJson(
-      "https://api.teapotrouter.com/api/pricing",
-      {
-        schema: responseSchema,
-        label: "Teapot Router pricing API error",
-      },
-    );
-
-    progress?.tick(
-      `api.teapotrouter.com/api/pricing (${response.data.length})`,
-      true,
-    );
-
-    const status = await fetchJson("https://api.teapotrouter.com/api/status", {
-      schema: statusSchema,
-      label: "Teapot Router status API error",
+    const response = await fetchJson("https://teapotrouter.com/api/pricing", {
+      schema: responseSchema,
+      label: "Teapot Router pricing API error",
     });
-    const toUsd = await fetchCurrencyExchangeRate("cny", "usd");
-    const usdPerQuota = new Decimal(status.data.price).mul(toUsd);
 
     progress?.tick(
-      `top-up rate (¥${status.data.price} per quota dollar)`,
+      `teapotrouter.com/api/pricing (${response.pricing.length})`,
       true,
     );
 
@@ -161,11 +127,9 @@ export const teapotRouterProvider: ProviderDefinition = {
       true,
     );
 
-    return response.data.map((model) => {
+    return response.pricing.map((model) => {
       const matched = openrouterByKey.get(normalizeKey(model.model_name));
-      const usdPerGroupQuota = usdPerQuota.mul(
-        groupMultiplier(model.enable_groups, response.group_ratio),
-      );
+      const groupRatio = new Decimal(model.standard_group_ratio);
 
       return compactObject({
         id: model.model_name,
@@ -175,8 +139,8 @@ export const teapotRouterProvider: ProviderDefinition = {
         open_weights: matched?.open_weights,
         features: matched?.features,
         pricing: model.billing_expr
-          ? expressionPricing(model.billing_expr, usdPerGroupQuota)
-          : ratioPricing(model, quotaPerMillionTokens.mul(usdPerGroupQuota)),
+          ? expressionPricing(model.billing_expr, groupRatio)
+          : ratioPricing(model, groupRatio),
         limit: matched?.limit,
         modalities: matched?.modalities,
       });

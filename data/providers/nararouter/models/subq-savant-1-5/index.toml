@@ -3,7 +3,6 @@ name = "Subq Savant 1.5"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 4000000

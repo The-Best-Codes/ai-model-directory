@@ -1,15 +1,15 @@
 id = "qwen-mt-flash"
-last_updated = "1794554067"
 name = "qwen-mt-flash"
 release_date = "1778404325"
 
 [features]
 attachment = false
+temperature = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.104752438
-output = 0.291810363
+input = 0.0838019504
+output = 0.2334482904

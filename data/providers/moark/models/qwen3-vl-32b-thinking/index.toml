@@ -1,10 +1,10 @@
 id = "Qwen3-VL-32B-Thinking"
-last_updated = "1794553743"
 name = "Qwen3-VL-32B-Thinking"
 release_date = "1781661600"
 
 [features]
 attachment = true
+temperature = true
 
 [modalities]
 input = [ "image", "text" ]

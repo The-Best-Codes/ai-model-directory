@@ -1,2 +1,5 @@
 id = "kling-3.0"
 name = "kling-3.0"
+
+[modalities]
+output = [ "video" ]

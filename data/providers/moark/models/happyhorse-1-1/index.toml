@@ -1,11 +1,10 @@
 id = "happyhorse-1.1"
-last_updated = "1792581847"
-name = "happyhorse-1.1"
+name = "HappyHorse-1.1"
 release_date = "1782116413"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

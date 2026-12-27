@@ -1,5 +1,6 @@
 id = "tencent/Hy4.1-flash"
 name = "tencent/Hy4.1-flash"
+open_weights = true
 release_date = "1797942467"
 
 [features]

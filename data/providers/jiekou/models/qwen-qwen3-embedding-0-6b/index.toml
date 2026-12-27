@@ -1,0 +1,15 @@
+id = "qwen/qwen3-embedding-0.6b"
+name = "qwen/qwen3-embedding-0.6b"
+release_date = "1757680563"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.07

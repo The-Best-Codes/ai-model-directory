@@ -1,10 +1,11 @@
 id = "qwen3-vl-plus"
-last_updated = "1794554323"
-name = "qwen3-vl-plus"
+name = "Qwen3-VL-Plus"
 release_date = "1777564800"
 
 [features]
 attachment = true
+reasoning = true
+temperature = true
 
 [limit]
 output = 32000

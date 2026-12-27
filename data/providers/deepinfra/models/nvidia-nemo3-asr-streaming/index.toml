@@ -1,0 +1,7 @@
+id = "nvidia/Nemo3-ASR-Streaming"
+name = "nvidia/Nemo3-ASR-Streaming"
+release_date = "1792577726"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

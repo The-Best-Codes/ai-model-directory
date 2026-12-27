@@ -1,6 +1,9 @@
 id = "runwayml/aleph-2"
 name = "RunwayML Aleph 2"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

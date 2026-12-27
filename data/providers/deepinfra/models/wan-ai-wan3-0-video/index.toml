@@ -1,0 +1,7 @@
+id = "Wan-AI/Wan3.0-Video"
+name = "Wan-AI/Wan3.0-Video"
+release_date = "1787580557"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

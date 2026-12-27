@@ -3,7 +3,6 @@ name = "Grok 4.7"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 500000

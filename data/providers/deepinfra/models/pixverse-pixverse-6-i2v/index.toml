@@ -1,0 +1,7 @@
+id = "Pixverse/Pixverse-6-I2V"
+name = "Pixverse/Pixverse-6-I2V"
+release_date = "1780063085"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

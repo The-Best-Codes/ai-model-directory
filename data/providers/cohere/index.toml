@@ -1,6 +1,6 @@
 name = "Cohere"
 website = "https://cohere.com"
-apiBaseUrl = "https://api.cohere.com/v1"
+apiBaseUrl = "https://api.cohere.com/v2"
 
 [aiSdk]
 npmPackage = "@ai-sdk/cohere"

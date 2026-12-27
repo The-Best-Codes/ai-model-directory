@@ -3,7 +3,12 @@ name = "Riva-Translate-4B-Instruct-v2"
 release_date = "1785110400"
 
 [features]
-tool_call = true
+attachment = false
+temperature = true
+tool_call = false
+
+[limit]
+output = 4096
 
 [modalities]
 input = [ "text" ]

@@ -3,6 +3,7 @@ name = "auto/google/gemini-4-carbon"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,6 +11,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_write = 4.06886892751
-input = 4.06886892751
-output = 20.3443424956
+cache_read = 0.2
+input = 4
+output = 20

@@ -3,6 +3,7 @@ name = "auto/deepseek/deepseek-v4-pro/us"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.101722017702
-cache_write = 1.32238301724
-input = 1.32238301724
-output = 2.64476496353
+cache_read = 0.1
+input = 1.3
+output = 2.6

@@ -3,7 +3,6 @@ name = "Claude Haiku 5.5"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 1000000

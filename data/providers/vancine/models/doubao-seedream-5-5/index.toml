@@ -1,5 +1,15 @@
 id = "Doubao-Seedream-5.5"
-name = "Doubao-Seedream-5.5"
+name = "ByteDance Seed: Seedream 5.5"
+open_weights = false
+release_date = "1794517601"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "image" ]

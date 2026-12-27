@@ -3,6 +3,7 @@ name = "auto/mistralai/mistral-large-4/europe"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07009439745
-cache_write = 0.7009439745
-input = 0.7009439745
-output = 2.1028319235
+cache_read = 0.0699
+input = 0.6989
+output = 2.0966

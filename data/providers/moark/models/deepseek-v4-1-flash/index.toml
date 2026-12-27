@@ -1,15 +1,20 @@
 id = "deepseek-v4.1-flash"
-last_updated = "1792582142"
-name = "deepseek-v4.1-flash"
+name = "DeepSeek-V4.1-Flash"
 release_date = "1789355970"
 
 [features]
 attachment = false
+temperature = true
+
+[limit]
+context = 1000000
+output = 384000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.14964634
-output = 0.59858536
+cache_read = 0.00239434144
+input = 0.119717072
+output = 0.478868288

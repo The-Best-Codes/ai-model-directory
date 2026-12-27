@@ -1,10 +1,10 @@
 id = "deepseek-v4.1-flash-1214"
-name = "deepseek-v4.1-flash-1214"
+name = "DeepSeek V4.1 Flash 1214"
 
 [limit]
 context = 1048576
 
 [pricing]
-cache_read = 0.0036
-input = 0.18
-output = 0.72
+cache_read = 0.0018
+input = 0.09
+output = 0.36

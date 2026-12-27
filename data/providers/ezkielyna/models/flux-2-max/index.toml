@@ -1,2 +1,18 @@
 id = "flux.2-max"
-name = "flux.2-max"
+name = "Black Forest Labs: FLUX.2 Max"
+open_weights = false
+release_date = "1765857570"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 46864
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

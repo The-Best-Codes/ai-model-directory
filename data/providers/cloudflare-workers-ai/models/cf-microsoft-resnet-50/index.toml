@@ -3,8 +3,6 @@ name = "resnet-50"
 
 [features]
 attachment = true
-reasoning = false
-tool_call = false
 
 [modalities]
 input = [ "image" ]

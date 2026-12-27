@@ -1,0 +1,3 @@
+[manual_data.features]
+structured_output = true
+tool_call = true

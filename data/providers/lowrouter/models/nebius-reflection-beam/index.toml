@@ -3,6 +3,7 @@ name = "nebius/reflection/beam"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,6 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.050861008851
-input = 0.254305044255
-output = 1.0172180351
+cache_read = 0.05
+input = 0.25
+output = 1

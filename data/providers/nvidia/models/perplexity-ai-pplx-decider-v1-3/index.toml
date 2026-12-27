@@ -1,9 +1,10 @@
 id = "perplexity-ai/pplx-decider-v1.3"
 name = "Perplexity Decider V1.3"
-release_date = "1796796000"
+release_date = "1796774400"
 
 [features]
-tool_call = true
+attachment = false
+tool_call = false
 
 [modalities]
 input = [ "text" ]

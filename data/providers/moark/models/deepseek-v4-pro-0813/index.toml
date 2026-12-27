@@ -1,16 +1,21 @@
 id = "DeepSeek-V4-Pro-0813"
-last_updated = "1792582142"
 name = "DeepSeek-V4-Pro-0813"
 release_date = "1786588814"
 
 [features]
 attachment = false
+temperature = true
 tool_call = true
+
+[limit]
+context = 1000000
+output = 384000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.67340853
-output = 2.02022559
+cache_read = 0.0359151216
+input = 1.077453648
+output = 3.232360944

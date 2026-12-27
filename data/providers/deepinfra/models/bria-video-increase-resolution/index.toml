@@ -1,0 +1,7 @@
+id = "Bria/video_increase_resolution"
+name = "Bria/video_increase_resolution"
+release_date = "1769623813"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

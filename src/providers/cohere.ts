@@ -1,12 +1,9 @@
 import { z } from "zod";
 import * as cheerio from "cheerio";
+import Decimal from "decimal.js";
 
 import { fetchJson, fetchText, withBearerToken } from "../lib/http.ts";
-import {
-  documentationTimestamp,
-  extractJsonArray,
-  parseScaledNumber,
-} from "../lib/docs.ts";
+import { extractJsonArray, parseScaledNumber } from "../lib/docs.ts";
 import { compactObject } from "../lib/object.ts";
 import {
   integerGreaterThanZero,
@@ -15,7 +12,6 @@ import {
 } from "../lib/model.ts";
 import { hasAnyString } from "./helpers.ts";
 import type { ModelModality, ModelRecord } from "../schema.ts";
-import { mapWithConcurrency } from "../lib/async.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
@@ -35,7 +31,18 @@ const responseSchema = z.object({
   next_page_token: z.string().nullish(),
 });
 
+const huggingFaceSchema = z.array(
+  z.object({ id: z.string(), tags: z.array(z.string()).default([]) }),
+);
+
 type DocInfo = Omit<ModelRecord, "id"> & { live?: boolean };
+
+const endpointInputs: Record<string, ModelModality[]> = {
+  "Audio Transcriptions": ["audio"],
+  Parse: ["image"],
+};
+
+const textOutputEndpoints = new Set(["Audio Transcriptions", "Chat", "Parse"]);
 
 export function parseModelTable(html: string): Map<string, DocInfo> {
   const $ = cheerio.load(html);
@@ -46,10 +53,7 @@ export function parseModelTable(html: string): Map<string, DocInfo> {
       .find("th, td")
       .toArray()
       .map((cell) => $(cell).text().trim());
-    if (
-      !headers.includes("Context Length") &&
-      !headers.includes("Maximum file size")
-    )
+    if (!headers.includes("Model Name") || !headers.includes("Endpoints"))
       return;
     for (const row of rows.slice(1)) {
       const cells = $(row)
@@ -72,9 +76,6 @@ export function parseModelTable(html: string): Map<string, DocInfo> {
         id,
         compactObject({
           live: field("Status") === "Live",
-          open_weights: /\bopen source\b/i.test(field("Description") ?? "")
-            ? true
-            : undefined,
           limit: compactObject({
             context: integerGreaterThanZero(
               parseScaledNumber(field("Context Length") ?? ""),
@@ -84,9 +85,11 @@ export function parseModelTable(html: string): Map<string, DocInfo> {
             ),
           }),
           modalities: compactObject({
-            input,
+            input: input ?? (endpoints ? endpointInputs[endpoints] : undefined),
             output:
-              endpoints === "Chat" ? (["text"] as ModelModality[]) : undefined,
+              endpoints && textOutputEndpoints.has(endpoints)
+                ? (["text"] as ModelModality[])
+                : undefined,
           }),
         }),
       );
@@ -150,52 +153,110 @@ export function parsePricingPage(
         result.set(model.modelName.toLowerCase(), compactObject(pricing));
     }
   }
+  if (result.size === 0) throw new Error("Cohere pricing page had no prices");
+  const legacyPrices = $("body")
+    .text()
+    .matchAll(
+      /(Command R\+? \d{2}-\d{4}|Aya Expanse) (?:pricing is|models \([^)]*\) on the API are charged at) \$([\d.]+)\/1M tokens for input and \$([\d.]+)\/1M tokens for output/g,
+    );
+  for (const [, name, input, output] of legacyPrices) {
+    if (name)
+      result.set(name.toLowerCase(), {
+        input: nonNegativeNumber(Number(input)),
+        output: nonNegativeNumber(Number(output)),
+      });
+  }
   return result;
 }
 
-export function parseModelDocs(markdown: string): Omit<ModelRecord, "id"> {
-  return compactObject({
-    release_date: documentationTimestamp(
-      markdown.match(/\*\*Release Date\*\*:\s*([^\n]+)/i)?.[1],
-    ),
-    open_weights:
-      /\*\*Open Source Deployment\*\*:[^\n]+available[^\n]+Hugging Face/i.test(
-        markdown,
-      )
-        ? true
-        : undefined,
-  });
+function pricingFor(
+  id: string,
+  pricing: Map<string, ModelRecord["pricing"]>,
+): ModelRecord["pricing"] {
+  const date = id.match(/-(\d{2}-\d{4})$/)?.[1];
+  const label = id
+    .replace(/-\d{2}-\d{4}$/, "")
+    .replace(/^c4ai-(aya-.+)-\d+b$/, "$1")
+    .replace(/-v(\d+)\.0\b/, "-$1")
+    .replace(/-plus$/, "+")
+    .replaceAll("-", " ");
+  return pricing.get(`${label} ${date}`) ?? pricing.get(label);
 }
 
-async function fetchDocumentation(): Promise<Map<string, DocInfo>> {
+export function parseReleaseDates(rss: string): Map<string, string> {
+  const $ = cheerio.load(rss, { xml: true });
+  const result = new Map<string, string>();
+  $("item").each((_, item) => {
+    if (/deprecat|retire/i.test($(item).find("title").text())) return;
+    const date = timestampFromDateInput($(item).find("pubDate").text());
+    const content = cheerio.load($(item).find("content\\:encoded").text());
+    for (const code of content("code").toArray()) {
+      const id = content(code).text().trim();
+      const known = result.get(id);
+      if (date && (!known || Number(date) < Number(known)))
+        result.set(id, date);
+    }
+  });
+  return result;
+}
+
+function weightsKey(id: string): string {
+  return id
+    .toLowerCase()
+    .replace(/^c4ai-/, "")
+    .replace(/-(?:w4a\d+|fp8|bf16)$/, "");
+}
+
+async function fetchReleaseDates(): Promise<Map<string, string>> {
   try {
-    const [html, prices] = await Promise.all([
-      fetchText("https://docs.cohere.com/docs/models", {
-        label: "Cohere model docs error",
+    return parseReleaseDates(
+      await fetchText("https://docs.cohere.com/changelog.rss", {
+        label: "Cohere changelog error",
       }),
-      fetchText("https://cohere.com/pricing", {
-        label: "Cohere pricing error",
-      }).catch(() => ""),
-    ]);
-    const models = parseModelTable(html);
-    const pricing = parsePricingPage(prices);
-    const current = [...models].filter(([, details]) => details.live);
-    await mapWithConcurrency(current, 4, async ([id, details]) => {
-      const family = id.replace(/-\d{2}-\d{4}$/, "");
-      const label = family.replace(/-plus\b/, "+").replaceAll("-", " ");
-      details.pricing = pricing.get(label);
-      try {
-        const markdown = await fetchText(
-          `https://docs.cohere.com/docs/${family}.md`,
-          { label: "Cohere model page error" },
-        );
-        Object.assign(details, parseModelDocs(markdown));
-      } catch {}
-    });
-    return models;
+    );
   } catch {
     return new Map();
   }
+}
+
+async function fetchOpenWeights(): Promise<Set<string>> {
+  try {
+    const repositories = await fetchJson(
+      "https://huggingface.co/api/models?author=CohereLabs&limit=1000",
+      { schema: huggingFaceSchema, label: "Hugging Face API error" },
+    );
+    return new Set(
+      repositories
+        .filter(({ tags }) => tags.some((tag) => tag.startsWith("license:")))
+        .map(({ id }) => weightsKey(id.replace("CohereLabs/", ""))),
+    );
+  } catch {
+    return new Set();
+  }
+}
+
+async function fetchDocumentation() {
+  const [html, prices, releaseDates, openWeights] = await Promise.all([
+    fetchText("https://docs.cohere.com/docs/models", {
+      label: "Cohere model docs error",
+    }),
+    fetchText("https://cohere.com/pricing", { label: "Cohere pricing error" }),
+    fetchReleaseDates(),
+    fetchOpenWeights(),
+  ]);
+  const models = parseModelTable(html);
+  const pricing = parsePricingPage(prices);
+  if (models.size === 0) throw new Error("Cohere model docs had no models");
+  return { models, pricing, releaseDates, openWeights };
+}
+
+function contextLimit(
+  api: number | undefined,
+  documented: number | undefined,
+): number | undefined {
+  if (!api || !documented) return api ?? documented;
+  const upperBound = new Decimal(documented).div(1000).mul(1024);
+  return api >= documented && upperBound.gte(api) ? api : documented;
 }
 
 function inferModalities(
@@ -259,12 +320,20 @@ export const cohereProvider: ProviderDefinition = {
         throw new Error("Cohere API repeated a page token");
       if (pageToken) seen.add(pageToken);
     } while (pageToken);
+    if (models.length === 0) throw new Error("Cohere API returned no models");
+
     const documentation = await fetchDocumentation();
+    const listed = new Set(models.map((model) => model.name));
+    for (const [name, details] of documentation.models) {
+      if (details.live && !listed.has(name))
+        models.push({ name, endpoints: [] });
+    }
 
     progress?.tick(`api.cohere.com/v1/models (${models.length})`, true);
 
     return models.map((model) => {
-      const details = documentation.get(model.name);
+      const details = documentation.models.get(model.name);
+      const features = model.features?.length ? model.features : undefined;
       const modalities = {
         ...inferModalities(model.endpoints, model.features),
         ...details?.modalities,
@@ -276,28 +345,20 @@ export const cohereProvider: ProviderDefinition = {
       return compactObject({
         id: model.name,
         name: model.name,
-        release_date: details?.release_date,
-        open_weights: details?.open_weights,
-        pricing: details?.pricing,
+        release_date: documentation.releaseDates.get(model.name),
+        open_weights: documentation.openWeights.has(weightsKey(model.name))
+          ? true
+          : undefined,
+        pricing: pricingFor(model.name, documentation.pricing),
         features: compactObject({
           attachment: hasAttachments,
-          reasoning:
-            model.features != null
-              ? hasAnyString(model.features, "reasoning")
-              : undefined,
-          tool_call:
-            model.features != null
-              ? hasAnyString(
-                  model.features,
-                  "tools",
-                  "strict_tools",
-                  "tool_choice",
-                )
-              : undefined,
-          structured_output:
-            model.features != null
-              ? hasAnyString(model.features, "json_mode", "json_schema")
-              : undefined,
+          reasoning: features ? hasAnyString(features, "reasoning") : undefined,
+          tool_call: features
+            ? hasAnyString(features, "tools", "strict_tools", "tool_choice")
+            : undefined,
+          structured_output: features
+            ? hasAnyString(features, "json_mode", "json_schema")
+            : undefined,
           temperature:
             model.sampling_defaults?.temperature === undefined
               ? undefined
@@ -305,9 +366,10 @@ export const cohereProvider: ProviderDefinition = {
         }),
         limit: compactObject({
           ...details?.limit,
-          context:
-            integerGreaterThanZero(model.context_length) ??
+          context: contextLimit(
+            integerGreaterThanZero(model.context_length),
             details?.limit?.context,
+          ),
         }),
         modalities: compactObject(modalities),
       });

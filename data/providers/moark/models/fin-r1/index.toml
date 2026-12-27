@@ -1,11 +1,12 @@
 id = "Fin-R1"
-last_updated = "1792581847"
 name = "Fin-R1"
+open_weights = true
 release_date = "1742553762"
 
 [features]
 attachment = false
 reasoning = true
+temperature = true
 
 [limit]
 context = 32000

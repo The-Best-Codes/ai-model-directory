@@ -1,16 +1,17 @@
 id = "google/gemma-3-12b-it"
 name = "google/gemma-3-12b-it"
+open_weights = true
 release_date = "1743184674"
 
 [features]
 attachment = true
 reasoning = false
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]
 context = 131072
-output = 131072
 
 [modalities]
 input = [ "image", "text" ]

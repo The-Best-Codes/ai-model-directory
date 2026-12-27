@@ -1,6 +1,6 @@
 id = "bge-reranker-v2-m3"
-last_updated = "1792581847"
 name = "bge-reranker-v2-m3"
+open_weights = true
 release_date = "1723546823"
 
 [features]

@@ -1,10 +1,15 @@
 id = "laya-multilingual"
-last_updated = "1792582142"
 name = "laya-multilingual"
 release_date = "1778207029"
 
+[features]
+attachment = false
+
 [limit]
 context = 8000
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
 input = 0.0014964634

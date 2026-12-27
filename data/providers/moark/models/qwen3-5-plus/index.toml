@@ -1,15 +1,17 @@
 id = "Qwen3.5-Plus"
-last_updated = "1792581847"
 name = "Qwen3.5-Plus"
 release_date = "1781661600"
 
 [features]
 attachment = false
+temperature = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.119717072
-output = 0.718302432
+cache_read = 0.00957736576
+cache_write = 0.119717072
+input = 0.0957736576
+output = 0.5746419456

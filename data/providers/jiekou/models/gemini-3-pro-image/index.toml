@@ -4,9 +4,6 @@ release_date = "1782980268"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
@@ -14,4 +11,5 @@ output = [ "image", "text" ]
 
 [pricing]
 input = 2
+input_audio = 2
 output = 12

@@ -1,6 +1,9 @@
 id = "minimax/h3-highspeed"
 name = "MiniMax H3 Highspeed"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

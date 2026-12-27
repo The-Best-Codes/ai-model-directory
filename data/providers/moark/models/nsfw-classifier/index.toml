@@ -1,6 +1,6 @@
 id = "nsfw-classifier"
-last_updated = "1792581847"
 name = "nsfw-classifier"
+open_weights = true
 release_date = "1736507123"
 
 [features]
@@ -8,4 +8,3 @@ attachment = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "text" ]

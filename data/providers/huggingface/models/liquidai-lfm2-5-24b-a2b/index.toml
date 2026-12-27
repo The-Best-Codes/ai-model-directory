@@ -1,5 +1,6 @@
 id = "LiquidAI/LFM2.5-24B-A2B"
 name = "LiquidAI/LFM2.5-24B-A2B"
+open_weights = true
 release_date = "1791783346"
 
 [features]

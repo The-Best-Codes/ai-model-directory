@@ -1,18 +1,18 @@
 id = "Qwen3-Omni-30B-A3B-Instruct"
-last_updated = "1796029972"
 name = "Qwen3-Omni-30B-A3B-Instruct"
 release_date = "1796028405"
 
 [features]
 attachment = false
+temperature = true
 
 [limit]
 context = 8000
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
+output = [ "audio", "text" ]
 
 [pricing]
-input = 0.104752438
-output = 0.419009752
+input = 0.0838019504
+output = 0.3352078016
