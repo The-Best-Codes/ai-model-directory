@@ -1,6 +1,6 @@
 id = "gpt-oss-safeguard-20b"
 name = "gpt-oss-safeguard-20b"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06997823
-input = 0.06997823
-output = 0.1999378
+cache_read = 0.07014917
+input = 0.07014917
+output = 0.2004262

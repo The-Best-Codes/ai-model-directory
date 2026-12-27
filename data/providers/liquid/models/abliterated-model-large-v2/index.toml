@@ -1,6 +1,6 @@
 id = "abliterated-model-large-v2"
 name = "abliterated-model-large-v2"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3005634
-input = 3.005634
-output = 5.00939
+cache_read = 0.2992512
+input = 2.992512
+output = 4.98752

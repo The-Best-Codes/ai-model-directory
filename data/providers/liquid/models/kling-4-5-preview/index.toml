@@ -1,6 +1,6 @@
 id = "kling-4-5-preview"
 name = "kling-4-5-preview"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [limit]
 context = 1024

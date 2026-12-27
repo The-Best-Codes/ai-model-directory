@@ -1,6 +1,6 @@
 id = "gpt-oss-120b"
 name = "gpt-oss-120b"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = false

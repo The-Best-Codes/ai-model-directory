@@ -1,6 +1,6 @@
 id = "playground-v2.5"
 name = "playground-v2.5"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [limit]
 context = 32001

@@ -1,6 +1,6 @@
 id = "deepseek-tng-r1t2-chimera"
 name = "deepseek-tng-r1t2-chimera"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.001146
-input = 1.001146
-output = 2.62800825
+cache_read = 1.00216
+input = 1.00216
+output = 2.63067

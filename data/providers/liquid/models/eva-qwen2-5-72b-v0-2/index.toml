@@ -1,6 +1,6 @@
 id = "eva-qwen2.5-72b-v0.2"
 name = "eva-qwen2.5-72b-v0.2"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.399019002
-input = 0.798038004
-output = 0.798038004
+cache_read = 0.399075731
+input = 0.798151462
+output = 0.798151462

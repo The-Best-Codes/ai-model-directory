@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3.5-lightning-30b-a3b"
-knowledge_cutoff = "1756684800"
+knowledge_cutoff = "1756702800"
 name = "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4"
 release_date = "1786406400"
 

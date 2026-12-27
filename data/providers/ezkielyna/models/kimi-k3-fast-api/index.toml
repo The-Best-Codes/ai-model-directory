@@ -2,6 +2,6 @@ id = "kimi-k3-fast-api"
 name = "kimi-k3-fast-api"
 
 [pricing]
-cache_read = 1.05462749533
-input = 10.5462749533
-output = 52.7313747663
+cache_read = 1.05433455389
+input = 10.5433455389
+output = 52.7167276943

@@ -1,6 +1,6 @@
 id = "openai/gpt-6.1-sol"
 name = "OpenAI: GPT-6.1 Sol"
-release_date = "1798303086"
+release_date = "1798374581"
 
 [features]
 attachment = true

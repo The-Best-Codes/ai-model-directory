@@ -5,7 +5,7 @@ name = "eleven_realtime_v1_max"
 attachment = true
 reasoning = false
 structured_output = false
-tool_call = false
+tool_call = true
 
 [modalities]
 input = [ "audio" ]

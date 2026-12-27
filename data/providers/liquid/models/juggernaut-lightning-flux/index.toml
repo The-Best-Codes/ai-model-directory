@@ -1,6 +1,6 @@
 id = "juggernaut-lightning-flux"
 name = "juggernaut-lightning-flux"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [limit]
 context = 32001

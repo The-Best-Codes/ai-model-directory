@@ -1,0 +1,5 @@
+id = "deepseek-v4-pro-qwen3.5-9b-uncensored-heretic"
+name = "deepseek-v4-pro-qwen3.5-9b-uncensored-heretic"
+
+[features]
+tool_call = true

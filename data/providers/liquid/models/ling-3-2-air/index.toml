@@ -1,6 +1,6 @@
 id = "ling-3.2-air"
 name = "ling-3.2-air"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0526493
-input = 0.526493003
-output = 1.052986005
+cache_read = 0.05274367
+input = 0.5274367
+output = 1.0548734

@@ -1,6 +1,6 @@
 id = "deepseek-v4-pro"
 name = "deepseek-v4-pro"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = false

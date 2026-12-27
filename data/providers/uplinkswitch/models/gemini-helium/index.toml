@@ -1,0 +1,5 @@
+id = "gemini-helium"
+name = "gemini-helium"
+
+[features]
+tool_call = true

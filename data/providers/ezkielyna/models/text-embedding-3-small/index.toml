@@ -2,6 +2,6 @@ id = "text-embedding-3-small"
 name = "text-embedding-3-small"
 
 [pricing]
-cache_read = 0.0483809489481
-input = 0.0484779047576
-output = 0.0484779047576
+cache_read = 0.0483675102837
+input = 0.048464439162
+output = 0.048464439162

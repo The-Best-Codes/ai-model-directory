@@ -1,6 +1,6 @@
 id = "gpt-5.4"
 name = "gpt-5.4"
-release_date = "1798347679"
+release_date = "1798383685"
 
 [features]
 attachment = true

@@ -1,6 +1,6 @@
 id = "nemochonk-nano-95b-a7b-preview"
 name = "nemochonk-nano-95b-a7b-preview"
-release_date = "1798347762"
+release_date = "1798383765"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05256825
-input = 0.05256825
-output = 0.150195
+cache_read = 0.052405763
+input = 0.052405763
+output = 0.14973075

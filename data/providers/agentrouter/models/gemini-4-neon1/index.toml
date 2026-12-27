@@ -1,0 +1,6 @@
+id = "gemini-4-neon1"
+name = "gemini-4-neon1"
+
+[pricing]
+input = 1
+output = 1
