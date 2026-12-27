@@ -12,7 +12,6 @@ import { aigatewayProvider } from "./aigateway.ts";
 import { aigrowProvider } from "./aigrow.ts";
 import { aihubmixProvider } from "./aihubmix.ts";
 import { aimlapiProvider } from "./aimlapi.ts";
-import { ainetcafeProvider } from "./ainetcafe.ts";
 import { aionProvider } from "./aion.ts";
 import { aipgProvider } from "./aipg.ts";
 import { akiIoProvider } from "./aki-io.ts";
@@ -256,7 +255,6 @@ export const providers: ProviderDefinition[] = [
   aigrowProvider,
   aihubmixProvider,
   aimlapiProvider,
-  ainetcafeProvider,
   aionProvider,
   aipgProvider,
   akiIoProvider,
