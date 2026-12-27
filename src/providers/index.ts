@@ -4,7 +4,6 @@ import { abacusProvider } from "./abacus.ts";
 import { abliteratedllmProvider } from "./abliteratedllm.ts";
 import { aboveProvider } from "./above.ts";
 import { adzukiProvider } from "./adzuki.ts";
-import { agentrouterProvider } from "./agentrouter.ts";
 import { agnesProvider } from "./agnes.ts";
 import { aiRouterProvider } from "./ai-router.ts";
 import { aiandProvider } from "./aiand.ts";
@@ -247,7 +246,6 @@ export const providers: ProviderDefinition[] = [
   abliteratedllmProvider,
   aboveProvider,
   adzukiProvider,
-  agentrouterProvider,
   agnesProvider,
   aiRouterProvider,
   aiandProvider,
