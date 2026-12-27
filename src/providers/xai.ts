@@ -28,10 +28,12 @@ const apiModelSchema = z.object({
   cached_prompt_text_token_price: z.number().optional(),
   completion_text_token_price: z.number().optional(),
   aliases: z.array(z.string()).optional(),
-  capabilities: z.object({ reasoning_effort: z.array(z.string()) }).nullish(),
+  capabilities: z
+    .object({ reasoning_effort: z.array(z.string()).nullish() })
+    .nullish(),
 });
 
-const responseSchema = z.object({ models: z.array(apiModelSchema).min(1) });
+const responseSchema = z.object({ models: z.array(apiModelSchema) });
 
 const apiBaseUrl = "https://api.grok.com/v1";
 const docsUrl = "https://docs.grok.com/developers/models";
@@ -247,6 +249,10 @@ export const xaiProvider: ProviderDefinition = {
     ]);
     const apiModels = responses.flat();
 
+    if (responses[0]?.length === 0) {
+      throw new Error("xAI API returned no language models");
+    }
+
     progress?.beginPhase("scraping", apiModels.length);
     const records = await mapWithConcurrency(apiModels, 4, async (model) => {
       const detail =
@@ -274,7 +280,7 @@ export const xaiProvider: ProviderDefinition = {
           reasoning:
             docs.features?.reasoning ??
             detail?.features?.reasoning ??
-            (model.capabilities
+            (model.capabilities?.reasoning_effort
               ? model.capabilities.reasoning_effort.some(
                   (effort) => effort !== "none",
                 )
