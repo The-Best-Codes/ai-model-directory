@@ -7,7 +7,11 @@ import {
   nonNegativeNumber,
   timestampFromUnixSeconds,
 } from "../lib/model.ts";
-import { filterModalities, hasAnyString } from "./helpers.ts";
+import {
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSupport,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const modelsUrl = "https://droprouter.com/v1/models";
@@ -66,6 +70,7 @@ export const droprouterProvider: ProviderDefinition = {
         name: model.name ?? model.id,
         release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
+          attachment: hasAttachmentSupport(inputModalities),
           tool_call: model.capabilities?.tools ?? undefined,
           reasoning: hasAnyString(parameters, "reasoning_effort") || undefined,
         }),
