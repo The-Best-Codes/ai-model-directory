@@ -1,6 +1,6 @@
 id = "Qwen/Qwen3.6-35B-A3B-FP8"
 name = "Qwen 3.6 35B A3B FP8"
-release_date = "1778743164"
+open_weights = true
 
 [features]
 attachment = false

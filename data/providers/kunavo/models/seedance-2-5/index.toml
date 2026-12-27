@@ -1,0 +1,10 @@
+id = "seedance-2-5"
+name = "Seedance 2.5"
+release_date = "1785456000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

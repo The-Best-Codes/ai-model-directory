@@ -1,0 +1,15 @@
+id = "google/gemini-3.8-flash-tts"
+name = "google/gemini-3.8-flash-tts"
+release_date = "1793145600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 1.15
+output = 20.7
+output_audio = 20.7

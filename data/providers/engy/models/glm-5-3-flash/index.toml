@@ -1,11 +1,14 @@
 id = "glm-5.3-flash"
 name = "glm-5.3-flash"
+open_weights = true
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 327680
+output = 32768
 
 [modalities]
 input = [ "image", "text" ]

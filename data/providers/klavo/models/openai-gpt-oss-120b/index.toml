@@ -3,10 +3,11 @@ name = "gpt-oss-120b"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 131072
-output = 117964
 
 [modalities]
 input = [ "text" ]
@@ -14,6 +15,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.048779784
-cache_write = 0.158534298
 input = 0.158534298
 output = 0.6097473

@@ -1,9 +1,24 @@
 id = "claude-fable-5.2"
 name = "Claude Fable 5.2"
+open_weights = false
+release_date = "1794182400"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = true
 
 [limit]
 context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
+cache_read = 0.2
+cache_write = 6.4
 input = 3.2
 output = 16

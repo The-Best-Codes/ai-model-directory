@@ -1,11 +1,13 @@
 id = "qwen4-35b-a3b"
 name = "qwen4-35b-a3b"
+open_weights = true
 
 [features]
 attachment = true
 
 [limit]
 context = 1048576
+output = 131072
 
 [modalities]
 input = [ "image", "text" ]

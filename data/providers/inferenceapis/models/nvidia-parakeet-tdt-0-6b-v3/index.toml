@@ -1,5 +1,5 @@
 id = "nvidia/parakeet-tdt-0.6b-v3"
-name = "nvidia/parakeet-tdt-0.6b-v3"
+name = "Parakeet TDT 0.6B v3"
 
 [modalities]
 input = [ "audio" ]

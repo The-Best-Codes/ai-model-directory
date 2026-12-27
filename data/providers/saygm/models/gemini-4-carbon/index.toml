@@ -5,11 +5,16 @@ name = "Gemini 4 Carbon"
 attachment = true
 tool_call = true
 
+[limit]
+context = 1048576
+output = 65536
+
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1545
-input = 3.09
-output = 15.45
+cache_read = 0.103
+input = 2.06
+input_audio = 2.06
+output = 10.3

@@ -1,8 +1,9 @@
 id = "deepseek-v4.1-flash:free"
-name = "DeepSeek V4.1 Flash"
+name = "DeepSeek V4.1 Flash (Free)"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

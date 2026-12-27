@@ -1,5 +1,6 @@
 id = "convaiinnovations/laya"
 name = "Laya"
+open_weights = true
 
 [features]
 attachment = false

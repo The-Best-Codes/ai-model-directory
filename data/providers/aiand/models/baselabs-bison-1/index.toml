@@ -1,0 +1,10 @@
+id = "baselabs/bison-1"
+name = "baselabs/bison-1"
+release_date = "1797813886"
+
+[limit]
+context = 131072
+
+[pricing]
+input = 0.1
+output = 0

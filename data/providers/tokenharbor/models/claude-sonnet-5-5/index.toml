@@ -3,6 +3,7 @@ name = "Claude Sonnet 5.5"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

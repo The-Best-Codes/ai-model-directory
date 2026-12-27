@@ -1,0 +1,15 @@
+id = "clef-2"
+name = "Clef 2"
+open_weights = true
+
+[features]
+attachment = true
+
+[limit]
+context = 16000
+
+[modalities]
+input = [ "image", "text", "video" ]
+
+[pricing]
+input = 0.06

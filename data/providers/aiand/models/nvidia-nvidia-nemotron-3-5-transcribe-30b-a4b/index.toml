@@ -1,5 +1,6 @@
 id = "nvidia/nvidia-nemotron-3.5-transcribe-30b-a4b"
 name = "nvidia/nvidia-nemotron-3.5-transcribe-30b-a4b"
+open_weights = true
 release_date = "1795155475"
 
 [features]

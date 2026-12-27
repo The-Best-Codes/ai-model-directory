@@ -1,5 +1,6 @@
 id = "boundless/deepseek-v4.1-flash-1214-abliterated"
 name = "DeepSeek V4.1 Flash 1214 Abliterated"
+open_weights = true
 
 [features]
 attachment = true

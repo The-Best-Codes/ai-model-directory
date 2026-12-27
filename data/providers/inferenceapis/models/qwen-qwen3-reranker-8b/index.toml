@@ -1,5 +1,5 @@
 id = "Qwen/Qwen3-Reranker-8B"
-name = "Qwen/Qwen3-Reranker-8B"
+name = "Qwen3 Reranker 8B"
 
 [limit]
 context = 32768

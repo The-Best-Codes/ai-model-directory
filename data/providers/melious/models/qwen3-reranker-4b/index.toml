@@ -1,2 +1,15 @@
 id = "qwen3-reranker-4b"
-name = "qwen3-reranker-4b"
+name = "Qwen Qwen3 Reranker 4B"
+open_weights = true
+release_date = "1748908800"
+
+[features]
+attachment = false
+reasoning = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.16064415

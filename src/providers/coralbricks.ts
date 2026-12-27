@@ -1,9 +1,11 @@
 import { z } from "zod";
 
+import { parseScaledNumber } from "../lib/docs.ts";
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import { filterModalities, hasAttachmentSource } from "./helpers.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const priceSchema = z.string().nullish();
@@ -32,7 +34,52 @@ const apiModelSchema = z.object({
   lifecycle: z.object({ status: z.string() }).nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const catalogModelSchema = z.object({
+  slug: z.string(),
+  name: z.string(),
+  type: z.string(),
+  contextWindow: z.string().nullish(),
+  inputPerM: z.number().nullish(),
+  unit: z.string().nullish(),
+  docsUrl: z.string().nullish(),
+  products: z.object({ tokenApi: z.boolean() }),
+});
+
+const catalogSchema = z.object({ models: z.array(catalogModelSchema).min(1) });
+
+type CatalogModel = z.infer<typeof catalogModelSchema>;
+
+const modalitiesByCatalogType: Record<
+  string,
+  { input: ModelModality[]; output?: ModelModality[] } | undefined
+> = {
+  speech: { input: ["text"], output: ["audio"] },
+  transcription: { input: ["audio"], output: ["text"] },
+  decision: { input: ["text"] },
+};
+
+function openWeights(model: CatalogModel | undefined) {
+  return model?.docsUrl?.startsWith("https://huggingface.co/")
+    ? true
+    : undefined;
+}
+
+function buildCatalogRecord(model: CatalogModel): ModelRecord {
+  return compactObject({
+    id: model.slug,
+    name: model.name,
+    open_weights: openWeights(model),
+    pricing: model.unit
+      ? undefined
+      : compactObject({ input: nonNegativeNumber(model.inputPerM) }),
+    limit: compactObject({
+      context: parseScaledNumber(model.contextWindow ?? ""),
+    }),
+    modalities: modalitiesByCatalogType[model.type],
+  });
+}
 
 function price(value: string | null | undefined) {
   return value === null || value === undefined
@@ -44,7 +91,7 @@ export const coralbricksProvider: ProviderDefinition = {
   name: "coralbricks",
   outputDirectory: "data/providers/coralbricks/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson(
       "https://inference.coralbricks.ai/v1/models",
@@ -60,14 +107,30 @@ export const coralbricksProvider: ProviderDefinition = {
       true,
     );
 
-    return models.map((model) => {
+    const catalog = await fetchJson(
+      "https://www.coralbricks.ai/api/public/models",
+      { schema: catalogSchema, label: "CoralBricks public catalog error" },
+    );
+
+    progress?.tick(
+      `www.coralbricks.ai/api/public/models (${catalog.models.length})`,
+      true,
+    );
+
+    const catalogById = new Map(
+      catalog.models.map((model) => [`coralbricks/${model.slug}`, model]),
+    );
+    const listedIds = new Set(response.data.map((model) => model.id));
+
+    const listedModels = models.map((model) => {
       const cacheWrite = price(model.pricing.cache_write);
 
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
+        open_weights: openWeights(catalogById.get(model.id)),
         features: compactObject({
-          attachment: hasAttachmentSource(model.input_modalities) ?? false,
+          attachment: hasAttachmentSource(model.input_modalities),
           reasoning: model.capabilities.reasoning ?? undefined,
           tool_call: model.capabilities.tools ?? undefined,
           structured_output: model.capabilities.structured_output ?? undefined,
@@ -88,5 +151,16 @@ export const coralbricksProvider: ProviderDefinition = {
         }),
       });
     });
+
+    const catalogOnlyModels = [...catalogById]
+      .filter(
+        ([id, model]) =>
+          !listedIds.has(id) &&
+          model.products.tokenApi &&
+          modalitiesByCatalogType[model.type] !== undefined,
+      )
+      .map(([, model]) => buildCatalogRecord(model));
+
+    return [...listedModels, ...catalogOnlyModels];
   },
 };

@@ -1,0 +1,6 @@
+id = "openai/text-embedding-3-small"
+name = "openai/text-embedding-3-small"
+open_weights = false
+
+[modalities]
+input = [ "text" ]

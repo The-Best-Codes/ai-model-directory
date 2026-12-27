@@ -5,11 +5,16 @@ name = "Gemini 4 Neon"
 attachment = true
 tool_call = true
 
+[limit]
+context = 1048576
+output = 65536
+
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.115875
-input = 2.3175
-output = 11.5875
+cache_read = 0.07725
+input = 1.545
+input_audio = 1.545
+output = 7.725

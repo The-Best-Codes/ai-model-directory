@@ -1,5 +1,5 @@
 id = "qwen3.5-9b"
-name = "qwen3.5-9b"
+name = "Qwen3.5 9B"
 release_date = "1769904000"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 262144
 
 [pricing]
+cache_read = 0.09
 input = 0.1
 output = 0.15

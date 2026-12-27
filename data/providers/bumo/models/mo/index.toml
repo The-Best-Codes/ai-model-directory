@@ -1,6 +1,5 @@
 id = "mo"
 name = "mo"
-release_date = "1798383685"
 
 [features]
 attachment = true

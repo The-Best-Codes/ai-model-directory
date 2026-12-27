@@ -1,6 +1,10 @@
 id = "photomaker"
 name = "Photomaker V2"
+open_weights = true
+
+[limit]
+context = 77
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

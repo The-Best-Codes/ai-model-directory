@@ -41,7 +41,7 @@ const apiModelSchema = z.object({
   supported_parameters: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const theGridAiProvider: ProviderDefinition = {
   name: "the-grid-ai",
@@ -74,7 +74,7 @@ export const theGridAiProvider: ProviderDefinition = {
             : undefined,
           tool_call: model.tool_call,
           structured_output: model.structured_output,
-          temperature: parameters
+          temperature: hasAnyString(parameters, "max_tokens")
             ? hasAnyString(parameters, "temperature")
             : undefined,
         }),

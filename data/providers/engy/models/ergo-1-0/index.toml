@@ -1,11 +1,13 @@
 id = "ergo-1.0"
 name = "ergo-1.0"
+open_weights = true
 
 [features]
 attachment = false
 
 [limit]
 context = 1048576
+output = 131072
 
 [modalities]
 input = [ "text" ]

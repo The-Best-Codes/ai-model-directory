@@ -1,5 +1,6 @@
 id = "coralbricks/qwen4-35b-a3b-abliterated-fast"
 name = "Qwen4 35B A3B Abliterated Fast"
+open_weights = true
 
 [features]
 attachment = true

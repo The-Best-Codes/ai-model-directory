@@ -21,6 +21,7 @@ const tierSchema = z.object({
 const apiModelSchema = z.object({
   id: z.string(),
   display_name: z.string().optional(),
+  kind: z.string().nullish(),
   context_window_tokens: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
   currency: z.string().optional(),
@@ -43,7 +44,7 @@ const apiModelSchema = z.object({
   pricing: z.object({ tiers: z.array(tierSchema).optional() }).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 const microsPerUnit = new Decimal(1_000_000);
 
@@ -76,6 +77,7 @@ export const crossmodelProvider: ProviderDefinition = {
       const baseTier = model.pricing?.tiers?.find(
         (tier) => tier.threshold === 0,
       );
+      const isDecisionModel = model.kind === "decision";
       const usd = model.currency?.toUpperCase() === "USD";
 
       return compactObject({
@@ -94,8 +96,12 @@ export const crossmodelProvider: ProviderDefinition = {
             ? compactObject({
                 input: fromMicros(baseTier.input_micro_per_1m),
                 output: fromMicros(baseTier.output_micro_per_1m),
-                cache_read: fromMicros(baseTier.cache_read_micro_per_1m),
-                cache_write: fromMicros(baseTier.cache_creation_micro_per_1m),
+                cache_read: isDecisionModel
+                  ? undefined
+                  : fromMicros(baseTier.cache_read_micro_per_1m),
+                cache_write: isDecisionModel
+                  ? undefined
+                  : fromMicros(baseTier.cache_creation_micro_per_1m),
               })
             : undefined,
         limit: compactObject({
@@ -104,7 +110,9 @@ export const crossmodelProvider: ProviderDefinition = {
         }),
         modalities: compactObject({
           input: filterModalities(model.modalities?.input),
-          output: filterModalities(model.modalities?.output),
+          output: isDecisionModel
+            ? undefined
+            : filterModalities(model.modalities?.output),
         }),
       });
     });

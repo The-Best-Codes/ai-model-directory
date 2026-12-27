@@ -1,5 +1,5 @@
 id = "canopylabs/orpheus-3b-0.1-ft"
-name = "canopylabs/orpheus-3b-0.1-ft"
+name = "Orpheus 3B"
 
 [modalities]
 input = [ "text" ]

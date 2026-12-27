@@ -1,11 +1,14 @@
 id = "deepseek-v4-flash-0731"
 name = "deepseek-v4-flash-0731"
+open_weights = true
 
 [features]
 attachment = false
+reasoning = true
 
 [limit]
 context = 1048576
+output = 128000
 
 [modalities]
 input = [ "text" ]

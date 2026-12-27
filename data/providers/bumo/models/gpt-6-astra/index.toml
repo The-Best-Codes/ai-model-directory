@@ -1,6 +1,5 @@
 id = "gpt-6-astra"
 name = "gpt-6-astra"
-release_date = "1798383685"
 
 [features]
 attachment = true
@@ -16,5 +15,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 1.06
+cache_write = 13.25
 input = 10.6
 output = 53

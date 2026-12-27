@@ -1,2 +1,15 @@
 id = "BAAI/bge-reranker-v2-m3"
 name = "BAAI/bge-reranker-v2-m3"
+open_weights = true
+
+[features]
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0116054398

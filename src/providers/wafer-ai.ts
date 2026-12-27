@@ -1,7 +1,8 @@
 import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { fetchJson } from "../lib/http.ts";
+import { markdownTables } from "../lib/docs.ts";
+import { fetchJson, fetchText } from "../lib/http.ts";
 import { integerGreaterThanZero } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
 import type { ModelModality } from "../schema.ts";
@@ -10,7 +11,9 @@ import type { ProviderDefinition } from "./types.ts";
 const waferPricingSchema = z.object({
   currency: z.string(),
   input_cents_per_million: z.number(),
+  input_microcents_per_million: z.number().optional(),
   output_cents_per_million: z.number(),
+  output_microcents_per_million: z.number().optional(),
   cache_read_cents_per_million: z.number(),
   cache_read_microcents_per_million: z.number().optional(),
 });
@@ -43,21 +46,51 @@ const apiModelSchema = z.object({
   wafer: waferInfoSchema,
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
-function centsToDollars(cents: number): number {
-  return new Decimal(cents).div(100).toNumber();
+function dollarsPerMillion(
+  cents: number,
+  exactMicrocents: number | undefined,
+): number {
+  return exactMicrocents === undefined
+    ? new Decimal(cents).div(100).toNumber()
+    : new Decimal(exactMicrocents).div(100_000_000).toNumber();
 }
 
-function microcentsToDollars(microcents: number): number {
-  return new Decimal(microcents).div(100_000_000).toNumber();
+function parseOpenWeightIds(text: string): Set<string> {
+  const table = markdownTables(text).find(
+    ([header]) => header?.[0] === "Model ID" && header[2] === "Open weights",
+  );
+  const ids = (table ?? [])
+    .slice(1)
+    .flatMap(([id, , weights]) => (id && weights?.includes("/") ? [id] : []));
+
+  if (ids.length === 0) {
+    throw new Error("Wafer open weights table was not found");
+  }
+
+  return new Set(ids);
+}
+
+function inputModalities(vision: boolean, description: string) {
+  const input: ModelModality[] = ["text"];
+
+  if (vision) {
+    input.push("image");
+
+    if (/\bvideo input\b/i.test(description)) {
+      input.push("video");
+    }
+  }
+
+  return input;
 }
 
 export const waferAiProvider: ProviderDefinition = {
   name: "wafer-ai",
   outputDirectory: "data/providers/wafer-ai/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson("https://pass.wafer.ai/v1/models", {
       schema: responseSchema,
@@ -66,6 +99,14 @@ export const waferAiProvider: ProviderDefinition = {
 
     progress?.tick(`pass.wafer.ai/v1/models (${response.data.length})`, true);
 
+    const documentation = await fetchText(
+      "https://docs.wafer.ai/serverless.md",
+      { label: "Wafer docs error" },
+    );
+    const openWeightIds = parseOpenWeightIds(documentation);
+
+    progress?.tick(`docs.wafer.ai/serverless.md (${openWeightIds.size})`, true);
+
     return response.data.map((model) => {
       const wafer = model.wafer;
       const caps = wafer.capabilities;
@@ -73,30 +114,34 @@ export const waferAiProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: wafer.display_name,
+        open_weights: openWeightIds.has(model.id) || undefined,
         features: compactObject({
-          attachment: caps.vision || undefined,
-          tool_call: caps.tools || undefined,
-          reasoning: caps.reasoning || undefined,
-          structured_output: caps.chat_completions?.json_schema || undefined,
+          attachment: caps.vision,
+          tool_call: caps.tools,
+          reasoning: caps.reasoning,
+          structured_output: caps.chat_completions?.json_schema,
+          temperature: true,
         }),
         pricing: compactObject({
-          input: centsToDollars(wafer.pricing.input_cents_per_million),
-          output: centsToDollars(wafer.pricing.output_cents_per_million),
-          cache_read:
-            wafer.pricing.cache_read_microcents_per_million !== undefined
-              ? microcentsToDollars(
-                  wafer.pricing.cache_read_microcents_per_million,
-                )
-              : centsToDollars(wafer.pricing.cache_read_cents_per_million),
+          input: dollarsPerMillion(
+            wafer.pricing.input_cents_per_million,
+            wafer.pricing.input_microcents_per_million,
+          ),
+          output: dollarsPerMillion(
+            wafer.pricing.output_cents_per_million,
+            wafer.pricing.output_microcents_per_million,
+          ),
+          cache_read: dollarsPerMillion(
+            wafer.pricing.cache_read_cents_per_million,
+            wafer.pricing.cache_read_microcents_per_million,
+          ),
         }),
         limit: compactObject({
           context: wafer.context_length,
           output: integerGreaterThanZero(wafer.max_output_tokens),
         }),
         modalities: compactObject({
-          input: caps.vision
-            ? (["text", "image"] as ModelModality[])
-            : (["text"] as ModelModality[]),
+          input: inputModalities(caps.vision, wafer.description),
           output: ["text"] as ModelModality[],
         }),
       });

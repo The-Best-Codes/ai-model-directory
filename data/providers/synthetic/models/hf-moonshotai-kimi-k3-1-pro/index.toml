@@ -1,5 +1,6 @@
 id = "hf:moonshotai/Kimi-K3.1-Pro"
-name = "moonshotai/Kimi-K3.1-Pro"
+name = "Kimi K3.1 Pro"
+open_weights = true
 release_date = "1793750400"
 
 [features]

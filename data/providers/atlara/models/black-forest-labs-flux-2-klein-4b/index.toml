@@ -1,0 +1,6 @@
+id = "black-forest-labs/flux.2-klein-4b"
+name = "black-forest-labs/flux.2-klein-4b"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

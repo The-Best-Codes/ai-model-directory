@@ -1,5 +1,5 @@
 id = "hexgrad/Kokoro-82M"
-name = "hexgrad/Kokoro-82M"
+name = "Kokoro 82M"
 
 [modalities]
 input = [ "text" ]

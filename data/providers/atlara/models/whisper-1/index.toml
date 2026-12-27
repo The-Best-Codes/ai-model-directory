@@ -1,0 +1,6 @@
+id = "whisper-1"
+name = "whisper-1"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

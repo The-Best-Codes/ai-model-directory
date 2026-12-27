@@ -1,5 +1,5 @@
 id = "Qwen/Qwen3.7-Max"
-name = "Qwen/Qwen3.7-Max"
+name = "Qwen3.7 Max"
 
 [features]
 attachment = false

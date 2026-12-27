@@ -1,6 +1,6 @@
 id = "kosmik/deepseek-v4.1-flash-uncensored"
 name = "DeepSeek V4.1 Flash Uncensored"
-release_date = "1794513971"
+open_weights = true
 
 [features]
 attachment = false

@@ -1,5 +1,5 @@
 id = "minimax-m3.1-flash"
-name = "minimax-m3.1-flash"
+name = "MiniMax M3.1 Flash"
 release_date = "1792368000"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 1000000
 
 [pricing]
+cache_read = 0.015
 input = 0.15
 output = 0.59

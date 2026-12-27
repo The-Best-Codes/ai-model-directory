@@ -1,5 +1,5 @@
 id = "qwen3-235b-a22b-2507"
-name = "qwen3-235b-a22b-2507"
+name = "Qwen3 235B A22B 2507"
 release_date = "1753056000"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 131072
 
 [pricing]
+cache_read = 0.029
 input = 0.08
 output = 0.48

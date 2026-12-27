@@ -1,5 +1,6 @@
 id = "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214"
-name = "deepseek-ai/DeepSeek-V4.1-Flash-1214"
+name = "DeepSeek V4.1 Flash 12/14"
+open_weights = true
 release_date = "1797206400"
 
 [features]

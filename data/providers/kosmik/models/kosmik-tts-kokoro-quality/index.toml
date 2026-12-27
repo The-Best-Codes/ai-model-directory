@@ -1,6 +1,5 @@
 id = "kosmik/tts-kokoro-quality"
 name = "Kosmik: Kokoro TTS Quality"
-release_date = "1750000000"
 
 [features]
 attachment = false

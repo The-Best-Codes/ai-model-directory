@@ -1,5 +1,10 @@
 id = "google/gemma-4-31B-it"
 name = "google/gemma-4-31B-it"
+open_weights = true
+
+[features]
+attachment = false
+tool_call = true
 
 [limit]
 context = 100000

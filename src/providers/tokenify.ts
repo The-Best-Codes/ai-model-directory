@@ -3,8 +3,18 @@ import { z } from "zod";
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
-import { filterModalities, hasAnyString } from "./helpers.ts";
+import {
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSupport,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
+
+const pricingSchema = z.object({
+  prompt: z.string().nullish(),
+  completion: z.string().nullish(),
+  input_cache_read: z.string().nullish(),
+});
 
 const apiModelSchema = z.object({
   id: z.string(),
@@ -12,16 +22,12 @@ const apiModelSchema = z.object({
   kind: z.string(),
   context_length: z.number().nullish(),
   max_completion_tokens: z.number().nullish(),
-  pricing: z.object({
-    prompt: z.string().nullish(),
-    completion: z.string().nullish(),
-    input_cache_read: z.string().nullish(),
-  }),
+  pricing: pricingSchema,
+  pricing_offpeak: pricingSchema.nullish(),
   capabilities: z.object({
     reasoning: z.boolean().nullish(),
     structured_outputs: z.boolean().nullish(),
     tools: z.boolean().nullish(),
-    vision: z.boolean().nullish(),
   }),
   supported_parameters: z.array(z.string()).nullish(),
   architecture: z.object({
@@ -30,7 +36,7 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const tokenifyProvider: ProviderDefinition = {
   name: "tokenify",
@@ -51,13 +57,15 @@ export const tokenifyProvider: ProviderDefinition = {
     return response.data.map((model) => {
       const chat = model.kind === "chat";
       const capabilities = model.capabilities;
+      const pricing = model.pricing_offpeak ?? model.pricing;
+      const input = filterModalities(model.architecture.input_modalities);
 
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
         features: chat
           ? compactObject({
-              attachment: capabilities.vision ?? undefined,
+              attachment: hasAttachmentSupport(input),
               reasoning: capabilities.reasoning ?? undefined,
               tool_call: capabilities.tools ?? undefined,
               structured_output: capabilities.structured_outputs ?? undefined,
@@ -69,17 +77,19 @@ export const tokenifyProvider: ProviderDefinition = {
           : undefined,
         pricing: chat
           ? compactObject({
-              input: pricePerMillion(model.pricing.prompt),
-              output: pricePerMillion(model.pricing.completion),
-              cache_read: pricePerMillion(model.pricing.input_cache_read),
+              input: pricePerMillion(pricing.prompt),
+              output: pricePerMillion(pricing.completion),
+              cache_read: pricePerMillion(pricing.input_cache_read),
             })
           : undefined,
-        limit: compactObject({
-          context: integerGreaterThanZero(model.context_length),
-          output: integerGreaterThanZero(model.max_completion_tokens),
-        }),
+        limit: chat
+          ? compactObject({
+              context: integerGreaterThanZero(model.context_length),
+              output: integerGreaterThanZero(model.max_completion_tokens),
+            })
+          : undefined,
         modalities: compactObject({
-          input: filterModalities(model.architecture.input_modalities),
+          input,
           output: filterModalities(model.architecture.output_modalities),
         }),
       });

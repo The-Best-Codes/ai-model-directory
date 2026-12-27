@@ -1,2 +1,19 @@
 id = "bge-m3"
-name = "bge-m3"
+name = "BGE M3"
+open_weights = true
+release_date = "1706313600"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01070961
