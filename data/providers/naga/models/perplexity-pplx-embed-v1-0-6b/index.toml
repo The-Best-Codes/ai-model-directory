@@ -1,0 +1,19 @@
+id = "perplexity/pplx-embed-v1-0.6b"
+name = "Embed V1 0.6B"
+open_weights = true
+release_date = "1773624868"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.002

@@ -1,0 +1,23 @@
+id = "cohere/tiny-aya-earth"
+name = "Tiny Aya Earth"
+open_weights = true
+release_date = "1770940800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 8000
+output = 8000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

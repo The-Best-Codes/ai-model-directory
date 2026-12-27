@@ -1,0 +1,10 @@
+id = "tencent/hy3-preview"
+name = "Hy3 preview"
+release_date = "1776878150"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

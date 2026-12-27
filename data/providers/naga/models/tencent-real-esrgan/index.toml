@@ -1,0 +1,13 @@
+id = "tencent/real-esrgan"
+name = "Real-ESRGAN"
+release_date = "1655856000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

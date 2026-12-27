@@ -1,0 +1,13 @@
+id = "black-forest-labs/flux-1-canny-pro"
+name = "FLUX.1 Canny [pro]"
+release_date = "1732147200"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

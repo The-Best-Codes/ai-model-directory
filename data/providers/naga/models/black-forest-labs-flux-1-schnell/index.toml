@@ -1,0 +1,14 @@
+id = "black-forest-labs/flux-1-schnell"
+name = "Flux 1 Schnell"
+open_weights = true
+release_date = "1732492800"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

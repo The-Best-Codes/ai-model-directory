@@ -1,0 +1,13 @@
+id = "topazlabs/topaz-sharpen"
+name = "Topaz Sharpen"
+release_date = "1786406400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

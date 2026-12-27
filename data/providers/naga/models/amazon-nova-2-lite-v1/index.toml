@@ -1,0 +1,23 @@
+id = "amazon/nova-2-lite-v1"
+name = "Nova 2 Lite"
+release_date = "1764696672"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.38115
+input = 0.38115
+output = 3.17625

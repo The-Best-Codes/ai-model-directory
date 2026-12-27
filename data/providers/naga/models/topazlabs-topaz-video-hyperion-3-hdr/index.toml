@@ -1,0 +1,13 @@
+id = "topazlabs/topaz-video-hyperion-3-hdr"
+name = "Topaz Video Hyperion 3 HDR"
+release_date = "1796860800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

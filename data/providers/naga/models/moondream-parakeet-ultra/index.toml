@@ -1,0 +1,14 @@
+id = "moondream/parakeet-ultra"
+name = "Parakeet Ultra"
+open_weights = true
+release_date = "1793729150"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

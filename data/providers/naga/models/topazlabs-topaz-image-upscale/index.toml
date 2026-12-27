@@ -1,0 +1,13 @@
+id = "topazlabs/topaz-image-upscale"
+name = "Topaz Image Upscale"
+release_date = "1745452800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

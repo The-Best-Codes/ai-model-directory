@@ -1,0 +1,13 @@
+id = "veed/veed-subtitles"
+name = "VEED Subtitles"
+release_date = "1779062400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

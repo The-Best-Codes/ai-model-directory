@@ -1,0 +1,13 @@
+id = "prunaai/p-image-ideogram"
+name = "P-Image-Ideogram"
+release_date = "1784937600"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

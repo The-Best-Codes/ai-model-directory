@@ -1,0 +1,13 @@
+id = "ideogram/ideogram-v3-character"
+name = "Ideogram 3.0 Character"
+release_date = "1754582236"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

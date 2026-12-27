@@ -1,0 +1,13 @@
+id = "clarityai/clarity-pro-upscaler"
+name = "Clarity Pro Upscaler"
+release_date = "1777507200"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

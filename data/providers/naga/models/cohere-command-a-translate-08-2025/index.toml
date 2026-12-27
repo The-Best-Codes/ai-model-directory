@@ -1,0 +1,23 @@
+id = "cohere/command-a-translate-08-2025"
+name = "Command A Translate"
+open_weights = true
+release_date = "1756252800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 16000
+output = 8000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.25
+output = 5

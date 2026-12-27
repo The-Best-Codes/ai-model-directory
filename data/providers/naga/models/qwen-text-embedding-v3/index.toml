@@ -1,0 +1,18 @@
+id = "qwen/text-embedding-v3"
+name = "Text Embedding V3"
+release_date = "1720742400"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.035

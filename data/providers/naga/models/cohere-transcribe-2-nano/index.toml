@@ -1,0 +1,13 @@
+id = "cohere/transcribe-2-nano"
+name = "Transcribe 2 Nano"
+release_date = "1796708108"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
