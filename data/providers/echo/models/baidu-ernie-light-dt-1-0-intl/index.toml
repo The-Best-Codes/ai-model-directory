@@ -1,0 +1,21 @@
+id = "baidu/ernie-light-dt-1.0-intl"
+name = "Baidu: ERNIE-Light-DT-1.0"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1024000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.113
+input = 1.13
+output = 3.94

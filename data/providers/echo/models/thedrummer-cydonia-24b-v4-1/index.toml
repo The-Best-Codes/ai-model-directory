@@ -1,0 +1,22 @@
+id = "thedrummer/cydonia-24b-v4.1"
+knowledge_cutoff = "1714435200"
+name = "TheDrummer: Cydonia 24B V4.1"
+open_weights = true
+release_date = "1758931200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 0.3
+output = 0.5

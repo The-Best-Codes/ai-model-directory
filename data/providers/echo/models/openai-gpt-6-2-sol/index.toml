@@ -1,0 +1,25 @@
+id = "openai/gpt-6.2-sol"
+knowledge_cutoff = "1780272000"
+name = "OpenAI: GPT-6.2 Sol"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 2.5
+input = 2
+output = 10

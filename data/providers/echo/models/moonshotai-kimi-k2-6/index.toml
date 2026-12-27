@@ -1,0 +1,23 @@
+id = "moonshotai/kimi-k2.6"
+knowledge_cutoff = "1735689600"
+name = "MoonshotAI: Kimi K2.6"
+open_weights = true
+release_date = "1776729600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 0.65
+output = 3.41

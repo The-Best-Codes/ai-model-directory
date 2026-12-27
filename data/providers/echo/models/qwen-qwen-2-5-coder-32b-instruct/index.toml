@@ -1,0 +1,21 @@
+id = "qwen/qwen-2.5-coder-32b-instruct"
+knowledge_cutoff = "1719705600"
+name = "Qwen2.5 Coder 32B Instruct"
+open_weights = true
+release_date = "1731283200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.66
+output = 1

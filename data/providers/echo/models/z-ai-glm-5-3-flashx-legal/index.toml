@@ -1,0 +1,21 @@
+id = "z-ai/glm-5.3-flashx-legal"
+name = "Z.ai: GLM 5.3 FlashX Legal"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 0.37
+output = 1.25

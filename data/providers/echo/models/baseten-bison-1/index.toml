@@ -1,0 +1,15 @@
+id = "baseten/bison-1"
+name = "Baseten: Bison 1"
+
+[features]
+attachment = false
+
+[limit]
+context = 135168
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

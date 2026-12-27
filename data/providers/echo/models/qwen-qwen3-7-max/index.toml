@@ -1,0 +1,24 @@
+id = "qwen/qwen3.7-max"
+name = "Qwen: Qwen3.7 Max"
+open_weights = false
+release_date = "1779321600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.295
+cache_write = 1.84375
+input = 1.475
+output = 4.425

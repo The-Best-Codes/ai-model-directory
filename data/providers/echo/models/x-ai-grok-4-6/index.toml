@@ -1,0 +1,23 @@
+id = "x-ai/grok-4.6"
+knowledge_cutoff = "1769904000"
+name = "SpaceXSI: Grok 4.6"
+open_weights = false
+release_date = "1786492800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 500000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+input = 2
+output = 6

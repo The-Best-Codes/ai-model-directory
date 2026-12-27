@@ -1,0 +1,22 @@
+id = "minimax/minimax-m2.5"
+name = "MiniMax: MiniMax M2.5"
+open_weights = true
+release_date = "1770854400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.06
+input = 0.3
+output = 1.2

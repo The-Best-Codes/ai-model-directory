@@ -1,0 +1,23 @@
+id = "qwen/qwen3.5-plus-20260420"
+name = "Qwen: Qwen3.5 Plus 2026-04-20"
+open_weights = false
+release_date = "1777248000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_write = 0.375
+input = 0.3
+output = 1.8

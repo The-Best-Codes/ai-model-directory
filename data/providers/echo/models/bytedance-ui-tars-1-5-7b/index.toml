@@ -1,0 +1,23 @@
+id = "bytedance/ui-tars-1.5-7b"
+knowledge_cutoff = "1738281600"
+name = "ByteDance: UI-TARS 7B "
+open_weights = true
+release_date = "1753142400"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 2048
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 0.1
+output = 0.2

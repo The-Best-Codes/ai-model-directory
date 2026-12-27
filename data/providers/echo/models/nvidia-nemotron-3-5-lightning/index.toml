@@ -1,0 +1,22 @@
+id = "nvidia/nemotron-3.5-lightning"
+name = "NVIDIA: Nemotron 3.5 Lightning"
+open_weights = true
+release_date = "1786406400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005
+input = 0.025
+output = 0.1

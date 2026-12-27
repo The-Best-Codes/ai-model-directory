@@ -1,0 +1,22 @@
+id = "qwen/qwen-2.5-72b-instruct"
+knowledge_cutoff = "1719705600"
+name = "Qwen2.5 72B Instruct"
+open_weights = true
+release_date = "1726704000"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.36
+output = 0.4

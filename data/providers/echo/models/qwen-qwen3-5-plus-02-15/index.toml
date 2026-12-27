@@ -1,0 +1,23 @@
+id = "qwen/qwen3.5-plus-02-15"
+knowledge_cutoff = "1743465600"
+name = "Qwen: Qwen3.5 Plus 2026-02-15"
+open_weights = false
+release_date = "1771200000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.26
+output = 1.56

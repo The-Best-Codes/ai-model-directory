@@ -1,0 +1,23 @@
+id = "qwen/qwen3-14b"
+knowledge_cutoff = "1743379200"
+name = "Qwen: Qwen3 14B"
+open_weights = true
+release_date = "1745798400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 40960
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.12
+output = 0.24

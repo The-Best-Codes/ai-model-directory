@@ -1,0 +1,22 @@
+id = "z-ai/glm-4.7-flash"
+knowledge_cutoff = "1743465600"
+name = "Z.ai: GLM 4.7 Flash"
+open_weights = true
+release_date = "1768780800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.0605
+output = 0.4

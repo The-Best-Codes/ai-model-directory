@@ -1,0 +1,20 @@
+id = "ricursiveai/ripple-65b-preview"
+name = "Ricursive: Ripple 65B Preview"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.2
+output = 0.6

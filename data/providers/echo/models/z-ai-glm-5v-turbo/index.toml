@@ -1,0 +1,23 @@
+id = "z-ai/glm-5v-turbo"
+name = "Z.ai: GLM 5V Turbo"
+open_weights = false
+release_date = "1775001600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 202752
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.24
+input = 1.2
+output = 4

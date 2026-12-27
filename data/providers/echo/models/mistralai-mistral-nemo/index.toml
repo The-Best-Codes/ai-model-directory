@@ -1,0 +1,22 @@
+id = "mistralai/mistral-nemo"
+knowledge_cutoff = "1719792000"
+name = "Mistral: Mistral Nemo"
+open_weights = true
+release_date = "1719792000"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.029
+output = 0.03

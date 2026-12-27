@@ -1,0 +1,25 @@
+id = "qwen/qwen3.7-plus"
+knowledge_cutoff = "1743465600"
+name = "Qwen: Qwen3.7 Plus"
+open_weights = false
+release_date = "1780358400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.064
+cache_write = 0.4
+input = 0.32
+output = 1.28
