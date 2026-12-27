@@ -1,8 +1,0 @@
-id = "nemotron-3.5-rerank-8b"
-name = "Nemotron 3.5 Rerank 8B"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

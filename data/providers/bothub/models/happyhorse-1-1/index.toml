@@ -1,9 +1,0 @@
-id = "happyhorse-1.1"
-name = "HappyHorse 1.1"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "video" ]

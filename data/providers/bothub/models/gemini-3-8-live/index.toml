@@ -1,9 +1,0 @@
-id = "gemini-3.8-live"
-name = "Gemini 3.8 Live"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

@@ -1,9 +1,0 @@
-id = "gen4.5"
-name = "Gen 4.5"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "video" ]

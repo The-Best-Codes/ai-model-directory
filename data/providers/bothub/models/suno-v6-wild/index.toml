@@ -1,9 +1,0 @@
-id = "suno-v6-wild"
-name = "Suno V6 Wild"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

@@ -32,7 +32,6 @@ import { bazaarlinkProvider } from "./bazaarlink.ts";
 import { beeProvider } from "./bee.ts";
 import { bergetProvider } from "./berget.ts";
 import { bigmodelProvider } from "./bigmodel.ts";
-import { bothubProvider } from "./bothub.ts";
 import { boundlessProvider } from "./boundless.ts";
 import { bumoProvider } from "./bumo.ts";
 import { cerebrasProvider } from "./cerebras.ts";
@@ -101,7 +100,6 @@ import { iteracomputeProvider } from "./iteracompute.ts";
 import { jalapenoProvider } from "./jalapeno.ts";
 import { jiekouProvider } from "./jiekou.ts";
 import { joingonkaProvider } from "./joingonka.ts";
-import { jzstokenProvider } from "./jzstoken.ts";
 import { kelnProvider } from "./keln.ts";
 import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
@@ -274,7 +272,6 @@ export const providers: ProviderDefinition[] = [
   beeProvider,
   bergetProvider,
   bigmodelProvider,
-  bothubProvider,
   boundlessProvider,
   bumoProvider,
   cerebrasProvider,
@@ -343,7 +340,6 @@ export const providers: ProviderDefinition[] = [
   jalapenoProvider,
   jiekouProvider,
   joingonkaProvider,
-  jzstokenProvider,
   kelnProvider,
   kenariProvider,
   kiloProvider,
