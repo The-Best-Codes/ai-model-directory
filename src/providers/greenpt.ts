@@ -23,6 +23,16 @@ const modelSchema = z.object({
   }),
 });
 
+const retiredOrRedirectedIds = new Set([
+  "deepseek-v4.1-flash",
+  "deepseek-v4-flash-0731",
+  "glm-5.2",
+  "kimi-k2.6",
+  "kimi-k2.7-code",
+  "kimi-k3",
+  "minimax-m2.5",
+]);
+
 export const greenptProvider: ProviderDefinition = {
   name: "greenpt",
   outputDirectory: "data/providers/greenpt/models",
@@ -34,7 +44,11 @@ export const greenptProvider: ProviderDefinition = {
     });
     const models = data
       .filter((entry) => entry.type === "LLM")
-      .map((entry) => modelSchema.parse(entry));
+      .map((entry) => modelSchema.parse(entry))
+      .filter(
+        ({ id }) =>
+          !retiredOrRedirectedIds.has(id) && !id.startsWith("glm-5.2-"),
+      );
     progress?.tick(`api.greenpt.ai/v1/pricing (${models.length})`, true);
 
     const eurToUsd = await fetchCurrencyExchangeRate("eur", "usd");

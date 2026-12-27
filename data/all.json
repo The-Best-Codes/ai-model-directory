@@ -283472,18 +283472,6 @@
       ]
     },
     "models": {
-      "deepseek-v4.1-flash": {
-        "id": "deepseek-v4.1-flash",
-        "name": "deepseek-v4.1-flash",
-        "pricing": {
-          "input": 0.3861151812,
-          "output": 1.5551861465,
-          "cache_read": 0.0429016868
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
       "deepseek-v4.1-flash-1017": {
         "id": "deepseek-v4.1-flash-1017",
         "name": "deepseek-v4.1-flash-1017",
@@ -283537,18 +283525,6 @@
           "output": 262144
         }
       },
-      "deepseek-v4-flash-0731": {
-        "id": "deepseek-v4-flash-0731",
-        "name": "deepseek-v4-flash-0731",
-        "pricing": {
-          "input": 0.3861151812,
-          "output": 1.5551861465,
-          "cache_read": 0.0429016868
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
       "gemma4": {
         "id": "gemma4",
         "name": "gemma4",
@@ -283559,126 +283535,6 @@
         "limit": {
           "context": 256000,
           "output": 32000
-        }
-      },
-      "glm-5.2": {
-        "id": "glm-5.2",
-        "name": "glm-5.2",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-caveman": {
-        "id": "glm-5.2-caveman",
-        "name": "glm-5.2-caveman",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-caveman-lite": {
-        "id": "glm-5.2-caveman-lite",
-        "name": "glm-5.2-caveman-lite",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-caveman-ultra": {
-        "id": "glm-5.2-caveman-ultra",
-        "name": "glm-5.2-caveman-ultra",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-honey": {
-        "id": "glm-5.2-honey",
-        "name": "glm-5.2-honey",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-honey-lite": {
-        "id": "glm-5.2-honey-lite",
-        "name": "glm-5.2-honey-lite",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-honey-ultra": {
-        "id": "glm-5.2-honey-ultra",
-        "name": "glm-5.2-honey-ultra",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-ponytail": {
-        "id": "glm-5.2-ponytail",
-        "name": "glm-5.2-ponytail",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-ponytail-lite": {
-        "id": "glm-5.2-ponytail-lite",
-        "name": "glm-5.2-ponytail-lite",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
-        }
-      },
-      "glm-5.2-ponytail-ultra": {
-        "id": "glm-5.2-ponytail-ultra",
-        "name": "glm-5.2-ponytail-ultra",
-        "pricing": {
-          "input": 1.179796387,
-          "output": 4.719185548,
-          "cache_read": 0.29494909675
-        },
-        "limit": {
-          "context": 1000000
         }
       },
       "glm-5.3": {
@@ -283819,45 +283675,6 @@
           "output": 32000
         }
       },
-      "kimi-k2.6": {
-        "id": "kimi-k2.6",
-        "name": "kimi-k2.6",
-        "pricing": {
-          "input": 2.3166910872,
-          "output": 11.583455436,
-          "cache_read": 0.2574101208
-        },
-        "limit": {
-          "context": 1000000,
-          "output": 64000
-        }
-      },
-      "kimi-k2.7-code": {
-        "id": "kimi-k2.7-code",
-        "name": "kimi-k2.7-code",
-        "pricing": {
-          "input": 2.3166910872,
-          "output": 11.583455436,
-          "cache_read": 0.2574101208
-        },
-        "limit": {
-          "context": 1000000,
-          "output": 64000
-        }
-      },
-      "kimi-k3": {
-        "id": "kimi-k3",
-        "name": "kimi-k3",
-        "pricing": {
-          "input": 2.3166910872,
-          "output": 11.583455436,
-          "cache_read": 0.2574101208
-        },
-        "limit": {
-          "context": 1000000,
-          "output": 64000
-        }
-      },
       "kimi-k3.1-pro": {
         "id": "kimi-k3.1-pro",
         "name": "kimi-k3.1-pro",
@@ -283894,19 +283711,6 @@
         "limit": {
           "context": 128000,
           "output": 16000
-        }
-      },
-      "minimax-m2.5": {
-        "id": "minimax-m2.5",
-        "name": "minimax-m2.5",
-        "pricing": {
-          "input": 0.4719185548,
-          "output": 2.359592774,
-          "cache_read": 0.1179796387
-        },
-        "limit": {
-          "context": 1000000,
-          "output": 64000
         }
       },
       "minimax-m3": {
