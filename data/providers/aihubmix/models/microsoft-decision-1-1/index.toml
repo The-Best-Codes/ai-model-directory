@@ -1,11 +1,9 @@
 id = "microsoft-decision-1.1"
-name = "microsoft-decision-1.1"
+name = "Microsoft Decision 1.1"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 32768

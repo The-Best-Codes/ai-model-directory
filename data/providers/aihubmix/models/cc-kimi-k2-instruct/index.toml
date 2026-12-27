@@ -1,14 +1,14 @@
 id = "cc-kimi-k2-instruct"
-name = "cc-kimi-k2-instruct"
+name = "CC Kimi K2 Instruct"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.1

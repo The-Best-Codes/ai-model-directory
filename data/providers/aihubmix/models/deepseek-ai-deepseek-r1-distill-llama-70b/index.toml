@@ -1,10 +1,8 @@
 id = "deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
-name = "deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+name = "DeepSeek R1 Distill Llama 70B"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.6

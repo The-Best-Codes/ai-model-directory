@@ -1,6 +1,6 @@
 name = "ToAPIs"
 website = "https://toapis.com"
-apiBaseUrl = "https://toapis.com/v1"
+apiBaseUrl = "https://api.toapis.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"

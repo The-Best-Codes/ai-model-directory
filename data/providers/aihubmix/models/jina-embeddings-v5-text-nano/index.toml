@@ -1,11 +1,8 @@
 id = "jina-embeddings-v5-text-nano"
-name = "jina-embeddings-v5-text-nano"
+name = "Jina Embeddings V5 Text Nano"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

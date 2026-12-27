@@ -1,0 +1,24 @@
+id = "openai/gpt-image-2.5-sunburst:batch"
+name = "OpenAI: GPT Image 2.5 Sunburst (batch)"
+open_weights = false
+release_date = "1788916368"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 400000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 1
+cache_write = 4
+input = 4
+output = 15

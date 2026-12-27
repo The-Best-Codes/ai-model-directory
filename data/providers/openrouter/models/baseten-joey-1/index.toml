@@ -1,0 +1,17 @@
+id = "baseten/joey-1"
+name = "Baseten: Joey 1"
+open_weights = true
+release_date = "1793301887"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.01
+output = 0

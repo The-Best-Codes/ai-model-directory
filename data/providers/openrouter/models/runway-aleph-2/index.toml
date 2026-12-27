@@ -1,0 +1,11 @@
+id = "runway/aleph-2"
+name = "Runway: Aleph 2.0"
+open_weights = false
+release_date = "1785339484"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

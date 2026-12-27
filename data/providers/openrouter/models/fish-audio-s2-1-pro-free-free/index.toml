@@ -1,0 +1,15 @@
+id = "fish-audio/s2.1-pro-free:free"
+name = "Fish Audio: S2.1 Pro Free (free)"
+open_weights = false
+release_date = "1785353733"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

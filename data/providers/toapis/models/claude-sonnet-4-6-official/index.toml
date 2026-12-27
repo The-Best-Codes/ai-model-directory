@@ -1,8 +1,25 @@
 id = "claude-sonnet-4-6-official"
 name = "Claude Sonnet 4.6 Official"
+open_weights = false
+release_date = "1771342990"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.314257314
-cache_write = 3.928216425
-input = 3.14257314
-output = 15.7128657
+cache_read = 0.3
+cache_write = 3.75
+input = 3
+output = 15

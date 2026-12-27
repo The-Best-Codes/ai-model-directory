@@ -1,11 +1,8 @@
 id = "text-embedding-v1"
-name = "text-embedding-v1"
+name = "Text Embedding V1"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

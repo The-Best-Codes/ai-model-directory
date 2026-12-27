@@ -1,17 +1,16 @@
 id = "AiHubmix-Phi-4-mini-reasoning"
-name = "AiHubmix-Phi-4-mini-reasoning"
+name = "Aihubmix Phi 4 Mini (reasoning)"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 128000
+output = 4000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.12

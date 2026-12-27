@@ -1,0 +1,5 @@
+id = "bytedance/seedream-5"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

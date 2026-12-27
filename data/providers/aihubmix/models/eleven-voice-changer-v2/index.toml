@@ -1,11 +1,9 @@
 id = "eleven_voice_changer_v2"
-name = "eleven_voice_changer_v2"
+name = "Voice Changer v2"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio" ]
+output = [ "audio" ]

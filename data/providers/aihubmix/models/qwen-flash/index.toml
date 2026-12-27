@@ -1,11 +1,13 @@
 id = "qwen-flash"
-name = "qwen-flash"
+last_updated = "1753660800"
+name = "Qwen Flash"
+release_date = "1753660800"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
+cache_read = 0.0020546
+cache_write = 0.0256825
 input = 0.020546
 output = 0.20546

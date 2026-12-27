@@ -17,7 +17,3 @@ output = 65536
 [modalities]
 input = [ "audio", "text" ]
 output = [ "audio", "text" ]
-
-[pricing]
-input = 0
-output = 0

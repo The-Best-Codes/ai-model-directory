@@ -1,0 +1,5 @@
+id = "pplx-decider-flash-v1.2"
+
+[pricing]
+input = 0.01
+output = 0

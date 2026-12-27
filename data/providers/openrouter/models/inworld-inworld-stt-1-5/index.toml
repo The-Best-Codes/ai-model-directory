@@ -1,0 +1,11 @@
+id = "inworld/inworld-stt-1.5"
+name = "Inworld: STT-1.5"
+open_weights = false
+release_date = "1797906588"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

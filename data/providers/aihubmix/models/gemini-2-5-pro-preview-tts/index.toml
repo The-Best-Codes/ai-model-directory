@@ -1,11 +1,16 @@
 id = "gemini-2.5-pro-preview-tts"
-name = "gemini-2.5-pro-preview-tts"
+last_updated = "1746057600"
+name = "Gemini 2.5 Pro Preview Tts"
+release_date = "1746057600"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 1
+output = 1
+output_audio = 20

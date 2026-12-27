@@ -1,5 +1,5 @@
 id = "inclusionAI/Ring-flash-2.0"
-name = "inclusionAI/Ring-flash-2.0"
+name = "Ring Flash 2.0"
 
 [features]
 attachment = false
@@ -9,6 +9,7 @@ tool_call = true
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.136

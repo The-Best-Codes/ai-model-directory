@@ -1,0 +1,17 @@
+id = "cohere/rerank-5-fast"
+name = "Cohere: Rerank 5 Fast"
+open_weights = false
+release_date = "1793738329"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

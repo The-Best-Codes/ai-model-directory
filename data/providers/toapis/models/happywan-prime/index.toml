@@ -1,2 +1,15 @@
 id = "happywan-prime"
 name = "HappyWan Prime 优速版视频生成"
+open_weights = false
+release_date = "1796669672"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

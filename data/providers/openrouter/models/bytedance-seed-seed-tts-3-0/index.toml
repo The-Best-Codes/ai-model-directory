@@ -1,0 +1,11 @@
+id = "bytedance-seed/seed-tts-3-0"
+name = "ByteDance Seed: Seed-TTS 3.0"
+open_weights = false
+release_date = "1795635744"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,14 +1,12 @@
 id = "ahm-Phi-3-5-vision-instruct"
-name = "ahm-Phi-3-5-vision-instruct"
+name = "Ahm Phi 3.5 Vision Instruct"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.4

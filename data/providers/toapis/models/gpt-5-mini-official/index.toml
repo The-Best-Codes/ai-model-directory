@@ -1,7 +1,25 @@
 id = "gpt-5-mini-official"
+knowledge_cutoff = "1717113600"
 name = "gpt-5-mini-official"
+open_weights = false
+release_date = "1754587407"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 400000
+output = 360000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.0209504876
-input = 0.209504876
-output = 1.676039008
+cache_read = 0.02
+input = 0.2
+output = 1.6

@@ -1,5 +1,8 @@
 id = "step-3.7-flash"
-name = "step-3.7-flash"
+last_updated = "1780012800"
+name = "Step 3.7 Flash"
+open_weights = true
+release_date = "1780012800"
 
 [features]
 attachment = true
@@ -12,6 +15,7 @@ context = 256000
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.044

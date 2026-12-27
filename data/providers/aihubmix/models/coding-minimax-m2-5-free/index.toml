@@ -1,5 +1,8 @@
 id = "coding-minimax-m2.5-free"
-name = "coding-minimax-m2.5-free"
+last_updated = "1770854400"
+name = "Coding MiniMax M2.5 (free)"
+open_weights = true
+release_date = "1770854400"
 
 [features]
 attachment = false
@@ -12,6 +15,7 @@ context = 204800
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0

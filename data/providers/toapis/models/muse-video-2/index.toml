@@ -1,2 +1,15 @@
 id = "muse-video-2"
 name = "Muse Video 2"
+open_weights = false
+release_date = "1797460658"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

@@ -1,10 +1,8 @@
 id = "azure-deepseek-v3.2"
-name = "azure-deepseek-v3.2"
+name = "Azure Deepseek V3.2"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.58

@@ -1,9 +1,16 @@
 id = "mistral-medium-3.5-128b"
 name = "mistral-medium-3.5-128b"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 180000
+output = 16000
 
 [modalities]
 input = [ "image", "text" ]

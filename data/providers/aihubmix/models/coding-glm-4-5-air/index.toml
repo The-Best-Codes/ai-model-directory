@@ -1,14 +1,14 @@
 id = "coding-glm-4.5-air"
-name = "coding-glm-4.5-air"
+last_updated = "1753660800"
+name = "Coding GLM 4.5 Air"
+release_date = "1753660800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.014

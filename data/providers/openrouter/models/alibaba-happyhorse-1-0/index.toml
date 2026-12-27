@@ -1,0 +1,15 @@
+id = "alibaba/happyhorse-1.0"
+name = "Alibaba: HappyHorse 1.0"
+open_weights = false
+release_date = "1782260324"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

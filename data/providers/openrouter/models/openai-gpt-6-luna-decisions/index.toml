@@ -1,0 +1,19 @@
+id = "openai/gpt-6-luna-decisions"
+name = "OpenAI: GPT-6 Luna Decisions"
+open_weights = false
+release_date = "1791321558"
+
+[features]
+attachment = true
+
+[limit]
+context = 1050000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0
+cache_write = 0
+input = 0.1
+output = 0

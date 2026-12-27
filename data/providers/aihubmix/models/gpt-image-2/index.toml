@@ -1,11 +1,17 @@
 id = "gpt-image-2"
-name = "gpt-image-2"
+last_updated = "1776729600"
+name = "GPT Image 2"
+open_weights = false
+release_date = "1776729600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 1.25
+input = 5
+output = 10

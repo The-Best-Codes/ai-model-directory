@@ -1,11 +1,12 @@
 id = "Doubao-1.5-pro-32k"
-name = "Doubao-1.5-pro-32k"
+last_updated = "1732060800"
+name = "Doubao 1.5 Pro 32K"
+release_date = "1732060800"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-input = 0.134
-output = 0.335
+cache_read = 0.021918
+input = 0.10959
+output = 0.273975

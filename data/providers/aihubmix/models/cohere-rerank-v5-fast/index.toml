@@ -1,11 +1,10 @@
 id = "cohere-rerank-v5-fast"
-name = "cohere-rerank-v5-fast"
+last_updated = "1790812800"
+name = "Cohere Rerank V5 Fast"
+release_date = "1790812800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

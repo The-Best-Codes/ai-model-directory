@@ -1,0 +1,17 @@
+id = "scaledown/classify-1"
+name = "ScaleDown: Classify-1"
+open_weights = false
+release_date = "1791893334"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+
+[pricing]
+input = 0.04
+output = 0

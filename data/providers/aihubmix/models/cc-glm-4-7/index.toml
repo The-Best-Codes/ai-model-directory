@@ -1,11 +1,9 @@
 id = "cc-glm-4.7"
-name = "cc-glm-4.7"
+name = "CC GLM 4.7"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.06
-output = 0.21999996
+output = 0.22

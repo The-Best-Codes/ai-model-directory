@@ -1,0 +1,14 @@
+id = "mistralai/voxtral-mini-tts-3-0"
+name = "Mistral: Voxtral TTS 3"
+open_weights = false
+release_date = "1792512813"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

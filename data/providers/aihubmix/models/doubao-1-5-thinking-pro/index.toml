@@ -1,11 +1,11 @@
 id = "Doubao-1.5-thinking-pro"
-name = "Doubao-1.5-thinking-pro"
+last_updated = "1754352000"
+name = "Doubao 1.5 Thinking Pro"
+release_date = "1754352000"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-input = 0.62
-output = 2.48
+input = 0.547946
+output = 2.191784

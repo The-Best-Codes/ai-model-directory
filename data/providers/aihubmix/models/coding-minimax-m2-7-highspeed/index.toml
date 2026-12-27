@@ -1,5 +1,8 @@
 id = "coding-minimax-m2.7-highspeed"
-name = "coding-minimax-m2.7-highspeed"
+last_updated = "1773792000"
+name = "Coding MiniMax M2.7 Highspeed"
+open_weights = true
+release_date = "1773792000"
 
 [features]
 attachment = false
@@ -12,6 +15,7 @@ context = 204800
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.2

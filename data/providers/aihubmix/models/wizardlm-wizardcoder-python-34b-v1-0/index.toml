@@ -1,10 +1,8 @@
 id = "WizardLM/WizardCoder-Python-34B-V1.0"
-name = "WizardLM/WizardCoder-Python-34B-V1.0"
+name = "Wizardcoder Python 34B V1.0"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.9

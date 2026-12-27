@@ -1,10 +1,8 @@
 id = "nvidia-llama-3.3-nemotron-super-49b-v1.5"
-name = "nvidia-llama-3.3-nemotron-super-49b-v1.5"
+name = "Nvidia Llama 3.3 Nemotron Super 49B V1.5"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.11

@@ -1,10 +1,8 @@
 id = "deepseek-ai/Janus-Pro-7B"
-name = "deepseek-ai/Janus-Pro-7B"
+name = "Janus Pro 7B"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "image", "text" ]
 
 [pricing]
 input = 2

@@ -1,11 +1,9 @@
 id = "wan2.6-i2v"
-name = "wan2.6-i2v"
+name = "Wan2.6 I2v"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "video" ]

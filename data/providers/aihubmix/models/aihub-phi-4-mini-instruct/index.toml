@@ -1,17 +1,16 @@
 id = "aihub-Phi-4-mini-instruct"
-name = "aihub-Phi-4-mini-instruct"
+name = "Aihub Phi 4 Mini Instruct"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 128000
+output = 4000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.12

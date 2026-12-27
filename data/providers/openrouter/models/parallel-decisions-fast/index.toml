@@ -1,0 +1,13 @@
+id = "parallel/decisions-fast"
+name = "Parallel: Decisions Fast"
+open_weights = false
+release_date = "1793940659"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]

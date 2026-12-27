@@ -1,11 +1,8 @@
 id = "jina-reranker-v3"
-name = "jina-reranker-v3"
+name = "Jina Reranker V3"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 131072

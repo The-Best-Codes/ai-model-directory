@@ -1,14 +1,21 @@
 id = "gemini-3-pro-image"
-name = "gemini-3-pro-image"
+last_updated = "1779926400"
+name = "Gemini 3 Pro Image"
+open_weights = false
+release_date = "1779926400"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-tool_call = false
 
 [limit]
 context = 65536
+output = 32768
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 2
+output = 12

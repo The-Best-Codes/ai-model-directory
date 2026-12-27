@@ -1,13 +1,12 @@
 id = "deepinfra-gemma-4-26b-a4b-it"
-name = "deepinfra-gemma-4-26b-a4b-it"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Deepinfra Gemma 4 26B A4B It"
 
 [limit]
 context = 262100
+output = 131100
+
+[modalities]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.011

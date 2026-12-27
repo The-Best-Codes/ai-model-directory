@@ -1,10 +1,8 @@
 id = "google/gemma-2-27b-it"
-name = "google/gemma-2-27b-it"
+name = "Gemma 2 27B It"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.8

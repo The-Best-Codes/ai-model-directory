@@ -1,11 +1,10 @@
 id = "doubao-embedding-text-240715"
-name = "doubao-embedding-text-240715"
+last_updated = "1721001600"
+name = "Doubao Embedding Text 240715"
+release_date = "1721001600"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

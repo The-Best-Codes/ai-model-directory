@@ -1,0 +1,13 @@
+id = "cohere/rerank-4-fast"
+name = "Cohere: Rerank 4 Fast"
+open_weights = false
+release_date = "1775442269"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]

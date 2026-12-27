@@ -1,0 +1,14 @@
+id = "sourceful/riverflow-v2-pro"
+name = "Sourceful: Riverflow V2 Pro"
+open_weights = false
+release_date = "1770051427"
+
+[features]
+attachment = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

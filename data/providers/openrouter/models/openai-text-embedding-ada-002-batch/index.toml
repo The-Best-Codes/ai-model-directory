@@ -1,0 +1,17 @@
+id = "openai/text-embedding-ada-002:batch"
+name = "OpenAI: Text Embedding Ada 002 (batch)"
+open_weights = false
+release_date = "1761865798"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05
+output = 0

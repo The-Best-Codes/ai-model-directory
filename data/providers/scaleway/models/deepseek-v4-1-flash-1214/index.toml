@@ -1,9 +1,16 @@
 id = "deepseek-v4.1-flash-1214"
 name = "deepseek-v4.1-flash-1214"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 256000
+output = 32000
 
 [modalities]
 input = [ "image", "text" ]

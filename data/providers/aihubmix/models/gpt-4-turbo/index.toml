@@ -1,10 +1,10 @@
 id = "gpt-4-turbo"
-name = "gpt-4-turbo"
+last_updated = "1699228800"
+name = "GPT 4 Turbo"
+release_date = "1699228800"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 10

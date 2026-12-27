@@ -1,10 +1,10 @@
 id = "nvidia-nemotron-nano-9b-v2"
-name = "nvidia-nemotron-nano-9b-v2"
+last_updated = "1755475200"
+name = "Nvidia Nemotron Nano 9B V2"
+release_date = "1755475200"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.044

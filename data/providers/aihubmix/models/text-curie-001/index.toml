@@ -1,10 +1,8 @@
 id = "text-curie-001"
-name = "text-curie-001"
+name = "Text Curie 001"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 2

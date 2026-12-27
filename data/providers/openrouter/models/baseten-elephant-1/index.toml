@@ -1,0 +1,17 @@
+id = "baseten/elephant-1"
+name = "Baseten: Elephant 1"
+open_weights = true
+release_date = "1792622577"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.035
+output = 0

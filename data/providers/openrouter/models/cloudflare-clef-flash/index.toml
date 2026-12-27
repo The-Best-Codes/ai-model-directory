@@ -1,0 +1,17 @@
+id = "cloudflare/clef-flash"
+name = "Cloudflare: Clef Flash"
+open_weights = true
+release_date = "1790870973"
+
+[features]
+attachment = true
+
+[limit]
+context = 24576
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.038
+output = 0

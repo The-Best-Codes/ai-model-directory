@@ -1,0 +1,11 @@
+id = "deepgram/flux-tts"
+name = "Deepgram: Flux TTS"
+open_weights = false
+release_date = "1786574888"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,12 +1,9 @@
 id = "Pro/THUDM/GLM-4.1V-9B-Thinking"
-name = "Pro/THUDM/GLM-4.1V-9B-Thinking"
+name = "Thudm/glm 4.1 Vision 9B Thinking"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.04
 output = 0.16

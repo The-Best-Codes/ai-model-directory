@@ -1,2 +1,14 @@
 id = "deepseek-ocr-2"
 name = "deepseek-ocr-2"
+
+[features]
+attachment = true
+
+[limit]
+context = 8000
+input = 4000
+output = 4000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

@@ -1,10 +1,8 @@
 id = "bai-qwen3-vl-235b-a22b-instruct"
-name = "bai-qwen3-vl-235b-a22b-instruct"
+name = "Bai Qwen3 VL 235B A22B Instruct"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.274

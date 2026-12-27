@@ -1,5 +1,9 @@
 id = "perplexity/hydra-1-flash"
 
+[limit]
+context = 1048576
+output = 128000
+
 [pricing]
 cache_read = 0.03
 input = 0.15

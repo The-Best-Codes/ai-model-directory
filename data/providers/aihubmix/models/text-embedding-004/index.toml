@@ -1,10 +1,5 @@
 id = "text-embedding-004"
-name = "text-embedding-004"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Text Embedding 004"
 
 [pricing]
 input = 0.02

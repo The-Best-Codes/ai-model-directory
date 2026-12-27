@@ -1,9 +1,10 @@
 id = "ernie-5.5-flash-preview"
-name = "ernie-5.5-flash-preview"
+last_updated = "1794268800"
+name = "ERNIE 5.5 Flash Preview"
+release_date = "1794268800"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -12,8 +13,9 @@ context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.0294
-input = 0.294
-output = 1.176
+cache_read = 0.02942
+input = 0.2942
+output = 1.1768

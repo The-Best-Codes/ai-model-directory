@@ -1,2 +1,5 @@
 id = "seedance-2.6-flash-ext"
 name = "Seedance 2.6 Flash Ext"
+
+[modalities]
+output = [ "video" ]

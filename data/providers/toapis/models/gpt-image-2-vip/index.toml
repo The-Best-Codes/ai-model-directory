@@ -1,2 +1,5 @@
 id = "gpt-image-2-vip"
 name = "gpt-image-2-vip"
+
+[modalities]
+output = [ "image" ]

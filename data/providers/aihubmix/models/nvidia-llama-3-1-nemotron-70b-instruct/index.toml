@@ -1,10 +1,8 @@
 id = "nvidia-llama-3.1-nemotron-70b-instruct"
-name = "nvidia-llama-3.1-nemotron-70b-instruct"
+name = "Nvidia Llama 3.1 Nemotron 70B Instruct"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 1.32

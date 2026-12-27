@@ -1,5 +1,7 @@
 id = "muse-wonder"
-name = "muse-wonder"
+last_updated = "1788393600"
+name = "Muse Wonder"
+release_date = "1788393600"
 
 [features]
 attachment = true
@@ -12,6 +14,7 @@ context = 1048576
 
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.22

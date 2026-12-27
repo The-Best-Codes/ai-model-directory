@@ -1,0 +1,5 @@
+[manual_data.limit]
+context = 262144
+
+[manual_data.modalities]
+input = ["text", "image"]

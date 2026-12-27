@@ -1,14 +1,14 @@
 id = "coding-minimax-m3.1-flash"
-name = "coding-minimax-m3.1-flash"
+last_updated = "1795305600"
+name = "Coding MiniMax M3.1 Flash"
+release_date = "1795305600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0033

@@ -1,0 +1,18 @@
+id = "google/gemini-2.5-flash-tts"
+name = "Google: Gemini 2.5 Flash TTS"
+open_weights = false
+release_date = "1795135869"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0.5
+output = 10

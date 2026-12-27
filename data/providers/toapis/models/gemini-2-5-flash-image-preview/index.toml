@@ -1,2 +1,5 @@
 id = "gemini-2.5-flash-image-preview"
-name = "Nano Banana"
+name = "gemini-2.5-flash-image-preview"
+
+[modalities]
+output = [ "image" ]

@@ -1,14 +1,22 @@
 id = "gemini-3.1-flash-image"
-name = "gemini-3.1-flash-image"
+last_updated = "1779926400"
+name = "Gemini 3.1 Flash Image"
+open_weights = false
+release_date = "1779926400"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-tool_call = false
 
 [limit]
 context = 131072
+output = 32768
 
 [modalities]
 input = [ "file", "image", "text", "video" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.5
+output = 3
