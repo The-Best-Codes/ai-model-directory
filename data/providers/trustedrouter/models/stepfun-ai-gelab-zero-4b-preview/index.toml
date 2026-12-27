@@ -1,6 +1,6 @@
 id = "stepfun-ai/gelab-zero-4b-preview"
 name = "stepfun-ai/GELab-Zero-4B-preview"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = true

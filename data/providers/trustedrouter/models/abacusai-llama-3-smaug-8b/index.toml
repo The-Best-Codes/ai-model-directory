@@ -1,6 +1,6 @@
 id = "abacusai/llama-3-smaug-8b"
 name = "abacusai/Llama-3-Smaug-8B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "nousresearch/nous-hermes-2-mistral-7b-dpo"
 name = "NousResearch/Nous-Hermes-2-Mistral-7B-DPO"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

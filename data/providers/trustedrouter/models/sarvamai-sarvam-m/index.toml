@@ -1,6 +1,6 @@
 id = "sarvamai/sarvam-m"
 name = "sarvamai/sarvam-m"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

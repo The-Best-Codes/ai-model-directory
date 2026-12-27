@@ -1,6 +1,6 @@
 id = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
 name = "multi-qa-mpnet-base-dot-v1"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

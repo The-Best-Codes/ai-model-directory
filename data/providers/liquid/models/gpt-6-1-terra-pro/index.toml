@@ -1,6 +1,6 @@
 id = "gpt-6.1-terra-pro"
 name = "gpt-6.1-terra-pro"
-release_date = "1798262212"
+release_date = "1798347762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0500703
-input = 1.001406
-output = 5.00703
+cache_read = 0.0499756
+input = 0.999512
+output = 4.99756

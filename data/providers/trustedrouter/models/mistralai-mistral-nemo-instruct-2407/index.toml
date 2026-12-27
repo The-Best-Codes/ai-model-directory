@@ -1,6 +1,6 @@
 id = "mistralai/mistral-nemo-instruct-2407"
 name = "mistralai/Mistral-Nemo-Instruct-2407"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false
@@ -11,12 +11,13 @@ tool_call = true
 
 [limit]
 context = 131072
+output = 65536
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.014797
-input = 0.029593
-output = 0.030068
+cache_read = 0.015003
+input = 0.030005
+output = 0.030384

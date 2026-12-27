@@ -1,6 +1,6 @@
 id = "qwen/qwen3.7-flash"
 name = "Qwen3.7 Flash"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = true

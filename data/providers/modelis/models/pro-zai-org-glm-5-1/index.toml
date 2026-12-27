@@ -11,13 +11,13 @@ temperature = true
 tool_call = true
 
 [limit]
-context = 200000
-output = 128000
+context = 202752
+output = 65535
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.82955941968
-output = 5.75004389042
+input = 1.82368715185
+output = 5.73158819154

@@ -1,0 +1,17 @@
+id = "qwen/qwen3-coder-next:tee"
+name = "Qwen3 Coder Next (TEE)"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.06435
+input = 0.143
+output = 1.04

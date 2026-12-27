@@ -1,0 +1,17 @@
+id = "nace/drex"
+name = "Drex"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.007
+input = 0.035
+output = 0

@@ -1,6 +1,6 @@
 id = "qwen/qwen-3-7-plus"
 name = "Qwen 3.7 Plus"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = true

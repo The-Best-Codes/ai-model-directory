@@ -1,6 +1,6 @@
 id = "c4ai-command-a-03-2025"
 name = "c4ai-command-a-03-2025"
-release_date = "1798262212"
+release_date = "1798347762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 2.5057175
-input = 2.5057175
-output = 10.02287
+cache_read = 2.49415
+input = 2.49415
+output = 9.9766

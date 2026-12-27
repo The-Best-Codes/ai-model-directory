@@ -1,6 +1,6 @@
 id = "qwen4-35b-a3b"
 name = "qwen4-35b-a3b"
-release_date = "1796774400"
+release_date = "1797292800"
 
 [limit]
-context = 1048576
+context = 500000

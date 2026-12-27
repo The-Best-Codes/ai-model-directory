@@ -9,7 +9,7 @@ tool_call = true
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.1755
-cache_write = 0.43875
-input = 0.351
-output = 2.223
+cache_read = 0.195
+cache_write = 0.4875
+input = 0.39
+output = 2.47

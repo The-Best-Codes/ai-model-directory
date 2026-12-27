@@ -1,6 +1,6 @@
 id = "aisingapore/llama-sea-lion-v3.5-8b-r"
 name = "aisingapore/Llama-SEA-LION-v3.5-8B-R"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,0 +1,19 @@
+id = "nemotron-3-ultra-550b-a55b"
+name = "Nemotron 3 Ultra 550B A55B"
+
+[features]
+attachment = false
+reasoning = true
+
+[limit]
+context = 262144
+output = 65000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12
+input = 0.6
+output = 2.4

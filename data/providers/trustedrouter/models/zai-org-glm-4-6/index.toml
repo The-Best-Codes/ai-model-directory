@@ -1,6 +1,6 @@
 id = "zai-org/glm-4.6"
 name = "GLM 4.6"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

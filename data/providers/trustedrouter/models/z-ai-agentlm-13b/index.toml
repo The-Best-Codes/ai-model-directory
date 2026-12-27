@@ -1,6 +1,6 @@
 id = "z-ai/agentlm-13b"
 name = "zai-org/agentlm-13b"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

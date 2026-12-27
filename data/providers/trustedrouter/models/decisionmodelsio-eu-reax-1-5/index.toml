@@ -1,0 +1,16 @@
+id = "decisionmodelsio-eu/reax-1.5"
+name = "Decision Models reax-1.5 (EU)"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 28672
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.043255
+output = 0

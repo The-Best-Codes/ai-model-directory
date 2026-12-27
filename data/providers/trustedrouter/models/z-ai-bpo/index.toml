@@ -1,6 +1,6 @@
 id = "z-ai/bpo"
 name = "zai-org/BPO"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

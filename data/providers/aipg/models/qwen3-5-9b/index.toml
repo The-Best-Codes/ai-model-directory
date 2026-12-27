@@ -1,0 +1,13 @@
+id = "qwen3.5:9b"
+name = "qwen3.5:9b"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.075
+output = 0.3

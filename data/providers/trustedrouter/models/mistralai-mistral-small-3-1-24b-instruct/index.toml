@@ -1,6 +1,6 @@
 id = "mistralai/mistral-small-3.1-24b-instruct"
 name = "@cf/mistralai/mistral-small-3.1-24b-instruct"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

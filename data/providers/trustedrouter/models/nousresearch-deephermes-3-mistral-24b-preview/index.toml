@@ -1,6 +1,6 @@
 id = "nousresearch/deephermes-3-mistral-24b-preview"
 name = "NousResearch/DeepHermes-3-Mistral-24B-Preview"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

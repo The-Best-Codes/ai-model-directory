@@ -1,6 +1,6 @@
 id = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 name = "Venice: Uncensored"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = true

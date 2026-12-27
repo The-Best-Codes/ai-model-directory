@@ -1,6 +1,6 @@
 id = "mistralai/mistral-medium-3.5-128b"
 name = "mistral-medium-3.5-128b"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

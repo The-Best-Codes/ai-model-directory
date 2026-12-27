@@ -1,6 +1,6 @@
 id = "qwen/qwen-4-max"
 name = "Qwen 4 Max"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = true

@@ -3,10 +3,10 @@ name = "DeepSeek V3 0324"
 
 [features]
 attachment = false
-tool_call = true
+tool_call = false
 
 [limit]
-context = 163840
+context = 131072
 
 [modalities]
 input = [ "text" ]

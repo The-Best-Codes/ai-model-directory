@@ -1,0 +1,18 @@
+id = "vllm-sr/decision-large"
+name = "d3 (Decision Large)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.26
+cache_write = 0.65
+input = 0.52
+output = 0

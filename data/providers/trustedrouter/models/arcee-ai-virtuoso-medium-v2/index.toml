@@ -1,6 +1,6 @@
 id = "arcee-ai/virtuoso-medium-v2"
 name = "arcee-ai/Virtuoso-Medium-v2"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "z-ai/webrl-llama-3.1-8b"
 name = "zai-org/webrl-llama-3.1-8b"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

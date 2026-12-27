@@ -1,6 +1,6 @@
 id = "openai/whisper-large-v3-turbo"
 name = "Whisper Large V3 Turbo"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = true

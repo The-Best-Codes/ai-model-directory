@@ -1,6 +1,6 @@
 id = "arcee-ai/arcee-vylinh"
 name = "arcee-ai/Arcee-VyLinh"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "baai/bge-base-en-v1.5"
 name = "bge-base-en-v1.5"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

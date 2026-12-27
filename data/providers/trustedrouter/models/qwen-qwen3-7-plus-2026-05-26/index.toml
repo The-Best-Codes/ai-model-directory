@@ -1,6 +1,6 @@
 id = "qwen/qwen3.7-plus-2026-05-26"
 name = "Qwen3.7 Plus 2026 05 26"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = false

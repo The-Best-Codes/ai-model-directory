@@ -1,6 +1,6 @@
 id = "stepfun-ai/stepfun-prover-preview-32b"
 name = "stepfun-ai/StepFun-Prover-Preview-32B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

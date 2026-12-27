@@ -1,6 +1,6 @@
 id = "microsoft/frogboss-32b-2510"
 name = "microsoft/FrogBoss-32B-2510"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

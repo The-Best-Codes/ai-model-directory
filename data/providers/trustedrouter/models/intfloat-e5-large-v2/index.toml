@@ -1,6 +1,6 @@
 id = "intfloat/e5-large-v2"
 name = "e5-large-v2"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "baai/bge-en-icl"
 name = "bge-en-icl"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

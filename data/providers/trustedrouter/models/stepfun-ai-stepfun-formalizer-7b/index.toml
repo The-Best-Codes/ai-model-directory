@@ -1,6 +1,6 @@
 id = "stepfun-ai/stepfun-formalizer-7b"
 name = "stepfun-ai/StepFun-Formalizer-7B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

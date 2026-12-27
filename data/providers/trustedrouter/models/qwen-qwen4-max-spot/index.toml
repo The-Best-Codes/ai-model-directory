@@ -1,6 +1,6 @@
 id = "qwen/qwen4-max-spot"
 name = "Qwen4 Max Spot on Fireworks"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = true

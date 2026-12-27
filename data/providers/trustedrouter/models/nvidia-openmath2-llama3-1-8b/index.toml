@@ -1,6 +1,6 @@
 id = "nvidia/openmath2-llama3.1-8b"
 name = "nvidia/OpenMath2-Llama3.1-8B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

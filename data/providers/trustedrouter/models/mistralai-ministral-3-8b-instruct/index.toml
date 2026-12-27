@@ -1,6 +1,6 @@
 id = "mistralai/ministral-3-8b-instruct"
 name = "ministral-3-8b-instruct"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "mistralai/voxtral-small-24b-2507"
 name = "Voxtral-Small-24B-2507"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = true

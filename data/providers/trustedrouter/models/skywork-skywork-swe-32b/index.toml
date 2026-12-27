@@ -1,6 +1,6 @@
 id = "skywork/skywork-swe-32b"
 name = "Skywork/Skywork-SWE-32B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

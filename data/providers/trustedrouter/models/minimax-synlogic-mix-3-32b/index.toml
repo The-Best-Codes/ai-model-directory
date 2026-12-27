@@ -1,6 +1,6 @@
 id = "minimax/synlogic-mix-3-32b"
 name = "MiniMaxAI/SynLogic-Mix-3-32B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

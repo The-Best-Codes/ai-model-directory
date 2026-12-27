@@ -1,6 +1,6 @@
 id = "arcee-ai/arcee-maestro-7b-preview"
 name = "arcee-ai/Arcee-Maestro-7B-Preview"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

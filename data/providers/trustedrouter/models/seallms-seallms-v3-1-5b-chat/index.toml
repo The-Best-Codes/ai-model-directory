@@ -1,6 +1,6 @@
 id = "seallms/seallms-v3-1.5b-chat"
 name = "SeaLLMs/SeaLLMs-v3-1.5B-Chat"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

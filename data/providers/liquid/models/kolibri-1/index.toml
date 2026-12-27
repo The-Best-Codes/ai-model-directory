@@ -1,6 +1,6 @@
 id = "kolibri-1"
 name = "kolibri-1"
-release_date = "1798262212"
+release_date = "1798347762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.098603175
-input = 0.167835192
-output = 0.587423172
+cache_read = 0.098588963
+input = 0.167811
+output = 0.5873385

@@ -1,5 +1,5 @@
 id = "thinkingmachines/inkling-small"
-name = "Thinking Machines: Inkling Small"
+name = "Thinking Machines Inkling Small 256K"
 open_weights = true
 
 [features]
@@ -10,8 +10,7 @@ temperature = false
 tool_call = false
 
 [limit]
-context = 524288
-output = 262144
+context = 262144
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,6 +1,6 @@
 id = "granite-4.2-8b"
 name = "granite-4.2-8b"
-release_date = "1798262212"
+release_date = "1798347762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0150087
-input = 0.0600348
-output = 0.150087
+cache_read = 0.015011235
+input = 0.06004494
+output = 0.15011235

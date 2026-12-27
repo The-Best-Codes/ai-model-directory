@@ -1,6 +1,6 @@
 id = "allenai/tulu-2-13b"
 name = "allenai/tulu-2-13b"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

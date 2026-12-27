@@ -1,0 +1,18 @@
+id = "mistralai/ministral-14b-instruct-2512"
+name = "Ministral 3 14B"
+
+[features]
+attachment = true
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.026
+cache_write = 0.325
+input = 0.26
+output = 0.26

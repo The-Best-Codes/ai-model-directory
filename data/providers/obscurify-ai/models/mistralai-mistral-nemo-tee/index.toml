@@ -1,0 +1,17 @@
+id = "mistralai/mistral-nemo:tee"
+name = "Mistral Nemo (TEE)"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0195
+input = 0.039
+output = 0.039

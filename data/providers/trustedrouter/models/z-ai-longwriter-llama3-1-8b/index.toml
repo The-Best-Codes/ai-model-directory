@@ -1,6 +1,6 @@
 id = "z-ai/longwriter-llama3.1-8b"
 name = "zai-org/LongWriter-llama3.1-8b"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

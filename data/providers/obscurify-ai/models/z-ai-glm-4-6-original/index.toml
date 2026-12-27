@@ -1,0 +1,18 @@
+id = "z-ai/glm-4.6-original"
+name = "GLM 4.6 Original"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.143
+cache_write = 0.89375
+input = 0.715
+output = 2.86

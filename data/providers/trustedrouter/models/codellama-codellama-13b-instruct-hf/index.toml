@@ -1,6 +1,6 @@
 id = "codellama/codellama-13b-instruct-hf"
 name = "codellama/CodeLlama-13b-Instruct-hf"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

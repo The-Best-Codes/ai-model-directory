@@ -1,6 +1,6 @@
 id = "ms3.2-the-omega-directive-24b-unslop-v2.0"
 name = "ms3.2-the-omega-directive-24b-unslop-v2.0"
-release_date = "1798262212"
+release_date = "1798347762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.250204
-input = 0.500408
-output = 0.500408
+cache_read = 0.249692
+input = 0.499384
+output = 0.499384

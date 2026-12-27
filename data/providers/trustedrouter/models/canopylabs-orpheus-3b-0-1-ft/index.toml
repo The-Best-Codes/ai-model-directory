@@ -1,6 +1,6 @@
 id = "canopylabs/orpheus-3b-0.1-ft"
 name = "orpheus-3b-0.1-ft"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

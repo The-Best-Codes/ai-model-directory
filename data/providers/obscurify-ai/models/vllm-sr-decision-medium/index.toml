@@ -1,0 +1,18 @@
+id = "vllm-sr/decision-medium"
+name = "d3 Flash (Decision Medium)"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.039
+cache_write = 0.0975
+input = 0.078
+output = 0

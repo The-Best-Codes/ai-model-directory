@@ -1,6 +1,6 @@
 id = "arcee-ai/llama-3.1-supernova-lite"
 name = "arcee-ai/Llama-3.1-SuperNova-Lite"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "minimax/minimax-m2.7"
 name = "MiniMaxAI/MiniMax-M2.7"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

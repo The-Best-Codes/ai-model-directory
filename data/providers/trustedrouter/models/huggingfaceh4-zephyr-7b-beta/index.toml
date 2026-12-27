@@ -1,6 +1,6 @@
 id = "huggingfaceh4/zephyr-7b-beta"
 name = "HuggingFaceH4/zephyr-7b-beta"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

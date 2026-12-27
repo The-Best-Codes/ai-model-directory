@@ -1,0 +1,23 @@
+id = "liquid/lfm2.5-24b-a2b"
+name = "lfm2.5-24b-a2b"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.026375
+input = 0.05275
+output = 0.7385

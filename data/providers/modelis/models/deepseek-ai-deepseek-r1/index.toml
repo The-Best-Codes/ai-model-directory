@@ -2,5 +2,5 @@ id = "deepseek-ai/DeepSeek-R1"
 name = "deepseek-ai/DeepSeek-R1"
 
 [pricing]
-input = 0.86708977236
-output = 3.09672441301
+input = 0.86430670704
+output = 3.08678497352

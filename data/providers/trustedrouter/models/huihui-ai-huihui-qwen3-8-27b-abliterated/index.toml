@@ -1,6 +1,6 @@
 id = "huihui-ai/huihui-qwen3.8-27b-abliterated"
 name = "huihui-ai/Huihui-Qwen3.8-27B-Abliterated/Uncensored"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = true

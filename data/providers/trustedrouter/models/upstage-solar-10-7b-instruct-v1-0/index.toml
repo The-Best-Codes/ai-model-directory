@@ -1,6 +1,6 @@
 id = "upstage/solar-10.7b-instruct-v1.0"
 name = "upstage/SOLAR-10.7B-Instruct-v1.0"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

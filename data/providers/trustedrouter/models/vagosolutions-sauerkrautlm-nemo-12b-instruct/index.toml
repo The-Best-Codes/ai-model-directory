@@ -1,6 +1,6 @@
 id = "vagosolutions/sauerkrautlm-nemo-12b-instruct"
 name = "VAGOsolutions/SauerkrautLM-Nemo-12b-Instruct"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

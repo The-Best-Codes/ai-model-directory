@@ -1,6 +1,6 @@
 id = "qwen/qwen-image-2.1-pro"
 name = "Qwen Image 2.1 Pro"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = false

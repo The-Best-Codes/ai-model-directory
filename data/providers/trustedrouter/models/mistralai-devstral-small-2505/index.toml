@@ -1,6 +1,6 @@
 id = "mistralai/devstral-small-2505"
 name = "mistralai/Devstral-Small-2505"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

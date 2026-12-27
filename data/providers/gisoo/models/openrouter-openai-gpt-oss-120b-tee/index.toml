@@ -1,0 +1,22 @@
+id = "openrouter/openai/gpt-oss-120b:tee"
+name = "OpenAI: gpt-oss-120b (TEE)"
+release_date = "1798344618"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.048188
+input = 0.137678
+output = 0.55071

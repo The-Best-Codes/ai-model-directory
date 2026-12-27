@@ -1,6 +1,6 @@
 id = "sentence-transformers/all-mpnet-base-v2"
 name = "all-mpnet-base-v2"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

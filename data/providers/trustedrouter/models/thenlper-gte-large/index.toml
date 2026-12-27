@@ -1,6 +1,6 @@
 id = "thenlper/gte-large"
 name = "gte-large"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

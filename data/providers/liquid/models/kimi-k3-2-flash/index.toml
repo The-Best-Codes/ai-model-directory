@@ -1,6 +1,6 @@
 id = "kimi-k3.2-flash"
 name = "kimi-k3.2-flash"
-release_date = "1798262212"
+release_date = "1798347762"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.005995212
-input = 0.2997606
-output = 1.1990424
+cache_read = 0.006005466
+input = 0.3002733
+output = 1.2010932

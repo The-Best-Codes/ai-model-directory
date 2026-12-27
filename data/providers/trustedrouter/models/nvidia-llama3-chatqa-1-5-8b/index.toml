@@ -1,6 +1,6 @@
 id = "nvidia/llama3-chatqa-1.5-8b"
 name = "nvidia/Llama3-ChatQA-1.5-8B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

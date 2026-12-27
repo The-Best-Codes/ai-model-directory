@@ -1,6 +1,6 @@
 id = "deepcogito/cogito-v1-preview-llama-3b"
 name = "deepcogito/cogito-v1-preview-llama-3B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

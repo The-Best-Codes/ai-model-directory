@@ -1,0 +1,17 @@
+id = "openai/gpt-oss-120b:tee"
+name = "gpt-oss-120b (TEE)"
+
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0546
+input = 0.156
+output = 0.65

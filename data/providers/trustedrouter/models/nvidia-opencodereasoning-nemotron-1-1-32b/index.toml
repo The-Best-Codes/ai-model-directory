@@ -1,6 +1,6 @@
 id = "nvidia/opencodereasoning-nemotron-1.1-32b"
 name = "nvidia/OpenCodeReasoning-Nemotron-1.1-32B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

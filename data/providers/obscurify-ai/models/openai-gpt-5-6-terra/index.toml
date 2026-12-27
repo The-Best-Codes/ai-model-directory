@@ -1,5 +1,5 @@
 id = "openai/gpt-5.6-terra"
-name = "GPT 5.6 Terra"
+name = "GPT-5.6 Terra"
 
 [features]
 attachment = true
@@ -12,7 +12,7 @@ context = 1050000
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.234
-cache_write = 2.925
-input = 2.34
-output = 14.04
+cache_read = 0.26
+cache_write = 3.25
+input = 2.6
+output = 15.6

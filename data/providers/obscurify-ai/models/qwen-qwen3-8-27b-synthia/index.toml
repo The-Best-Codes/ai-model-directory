@@ -1,0 +1,18 @@
+id = "qwen/qwen3.8-27b-synthia"
+name = "Qwen 3.8 27B Synthia"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.065
+cache_write = 0.1625
+input = 0.13
+output = 0.78

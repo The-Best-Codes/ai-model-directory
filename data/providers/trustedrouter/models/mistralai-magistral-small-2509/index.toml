@@ -1,6 +1,6 @@
 id = "mistralai/magistral-small-2509"
 name = "magistral-small-2509"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

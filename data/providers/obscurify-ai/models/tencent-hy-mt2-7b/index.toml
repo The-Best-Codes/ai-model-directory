@@ -1,0 +1,16 @@
+id = "tencent/hy-mt2-7b"
+name = "Hy-MT2-7B"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0962
+output = 0.3835

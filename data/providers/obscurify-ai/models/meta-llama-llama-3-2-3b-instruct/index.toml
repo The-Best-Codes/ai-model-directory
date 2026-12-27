@@ -1,5 +1,5 @@
 id = "meta-llama/llama-3.2-3b-instruct"
-name = "Llama 3.2 3b Instruct"
+name = "Llama 3.2 3B Instruct"
 
 [features]
 attachment = false
@@ -12,7 +12,5 @@ context = 131072
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.02925
-cache_write = 0.073125
-input = 0.0585
-output = 0.3861
+input = 0.065
+output = 0.429

@@ -1,6 +1,6 @@
 id = "thedrummer/unslopnemo-12b"
 name = "TheDrummer: UnslopNemo 12B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,0 +1,19 @@
+id = "tencent/hy4.1-flash"
+name = "Hunyuan 4.1 Flash"
+release_date = "1798070400"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.07
+output = 0.281

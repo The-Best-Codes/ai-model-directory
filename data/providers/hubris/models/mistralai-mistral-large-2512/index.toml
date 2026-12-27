@@ -1,6 +1,6 @@
 id = "mistralai/mistral-large-2512"
 name = "Mistral: Mistral Large 3 2512"
-release_date = "1797275438"
+release_date = "1798333224"
 
 [features]
 attachment = true
@@ -18,6 +18,5 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0766956919143
 input = 0.767200011668
 output = 2.30160003501

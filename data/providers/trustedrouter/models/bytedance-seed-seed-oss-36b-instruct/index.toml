@@ -1,6 +1,6 @@
 id = "bytedance-seed/seed-oss-36b-instruct"
 name = "ByteDance-Seed/Seed-OSS-36B-Instruct"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

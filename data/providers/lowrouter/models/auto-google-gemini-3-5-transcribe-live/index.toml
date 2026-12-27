@@ -8,7 +8,7 @@ attachment = false
 input = [ "text" ]
 
 [pricing]
-cache_read = 3.55804605242
-cache_write = 3.55804605242
-input = 3.55804605242
-output = 21.3482763145
+cache_read = 3.56025990996
+cache_write = 3.56025990996
+input = 3.56025990996
+output = 21.3615594598

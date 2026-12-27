@@ -1,18 +1,17 @@
 id = "mistralai/ministral-8b-2512"
-name = "Ministral 8B"
+name = "Ministral 3 8B 2512"
 
 [features]
-attachment = false
-tool_call = false
+attachment = true
+tool_call = true
 
 [limit]
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.01755
-cache_write = 0.219375
-input = 0.1755
-output = 0.1755
+cache_read = 0.0195
+input = 0.195
+output = 0.195

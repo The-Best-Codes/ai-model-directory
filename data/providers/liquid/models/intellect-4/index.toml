@@ -1,6 +1,6 @@
 id = "intellect-4"
 name = "intellect-4"
-release_date = "1798262212"
+release_date = "1798347762"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0999769
-input = 0.0999769
-output = 0.3999076
+cache_read = 0.0998978
+input = 0.0998978
+output = 0.3995912

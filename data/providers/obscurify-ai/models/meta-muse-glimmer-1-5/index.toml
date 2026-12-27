@@ -1,5 +1,5 @@
 id = "meta/muse-glimmer-1.5"
-name = "Meta Muse Glimmer 1.5"
+name = "Muse Glimmer 1.5"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.0468
-cache_write = 0.43875
-input = 0.351
-output = 1.404
+cache_read = 0.052
+input = 0.39
+output = 1.56

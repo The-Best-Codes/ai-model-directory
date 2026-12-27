@@ -1,0 +1,19 @@
+id = "qwen/qwen3.8-omni-flash-realtime"
+name = "Qwen3.8 Omni Flash Realtime"
+release_date = "1798281770"
+
+[features]
+attachment = true
+
+[limit]
+context = 196608
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input = 0.23
+input_audio = 0.93
+output = 0.7
+output_audio = 1.87

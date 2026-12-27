@@ -1,6 +1,6 @@
 id = "unbabel/tower-plus-2b"
 name = "Unbabel/Tower-Plus-2B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

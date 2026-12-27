@@ -5,6 +5,9 @@ open_weights = true
 attachment = true
 temperature = true
 
+[limit]
+context = 1000000
+
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]

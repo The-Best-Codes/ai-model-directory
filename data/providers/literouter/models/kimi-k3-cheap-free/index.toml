@@ -1,0 +1,23 @@
+id = "kimi-k3-cheap:free"
+knowledge_cutoff = "1764547200"
+name = "Kimi K3 Cheap (Free)"
+release_date = "1784160000"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 943718
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

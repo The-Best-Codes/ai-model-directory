@@ -1,6 +1,6 @@
 id = "microsoft/nextcoder-7b"
 name = "microsoft/NextCoder-7B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

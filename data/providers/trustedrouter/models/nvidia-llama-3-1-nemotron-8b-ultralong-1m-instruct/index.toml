@@ -1,6 +1,6 @@
 id = "nvidia/llama-3.1-nemotron-8b-ultralong-1m-instruct"
 name = "nvidia/Llama-3.1-Nemotron-8B-UltraLong-1M-Instruct"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

@@ -1,6 +1,6 @@
 id = "nvidia/openmath-nemotron-1.5b"
 name = "nvidia/OpenMath-Nemotron-1.5B"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

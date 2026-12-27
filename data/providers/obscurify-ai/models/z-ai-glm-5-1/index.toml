@@ -12,6 +12,5 @@ context = 204800
 input = [ "text" ]
 
 [pricing]
-cache_read = 0.23322
-input = 1.2558
-output = 3.9468
+input = 1.6151707
+output = 5.0991629

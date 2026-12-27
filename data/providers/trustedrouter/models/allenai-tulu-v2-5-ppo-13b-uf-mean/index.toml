@@ -1,6 +1,6 @@
 id = "allenai/tulu-v2.5-ppo-13b-uf-mean"
 name = "allenai/tulu-v2.5-ppo-13b-uf-mean"
-open_weights = false
+open_weights = true
 
 [features]
 attachment = false

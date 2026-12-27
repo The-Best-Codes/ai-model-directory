@@ -1,5 +1,5 @@
 id = "amazon-ergo-1.0"
-knowledge_cutoff = "1777593600"
+knowledge_cutoff = "1780272000"
 last_updated = "1796083200"
 name = "Amazon Ergo 1.0"
 open_weights = true
