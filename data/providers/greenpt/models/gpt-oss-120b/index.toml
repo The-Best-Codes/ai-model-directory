@@ -1,0 +1,10 @@
+id = "gpt-oss-120b"
+name = "gpt-oss-120b"
+
+[limit]
+context = 128000
+output = 32000
+
+[pricing]
+input = 0.214508434
+output = 0.750779519

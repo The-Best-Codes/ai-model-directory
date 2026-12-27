@@ -1,0 +1,10 @@
+id = "qwen3.5-397b-a17b"
+name = "qwen3.5-397b-a17b"
+
+[limit]
+context = 250000
+output = 16000
+
+[pricing]
+input = 0.750779519
+output = 4.6655584395

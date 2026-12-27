@@ -1,0 +1,11 @@
+id = "minimax-m3"
+name = "minimax-m3"
+
+[limit]
+context = 1000000
+output = 64000
+
+[pricing]
+cache_read = 0.1179796387
+input = 0.4719185548
+output = 2.359592774

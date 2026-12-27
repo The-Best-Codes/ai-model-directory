@@ -1,0 +1,11 @@
+id = "kimi-k2.7-code"
+name = "kimi-k2.7-code"
+
+[limit]
+context = 1000000
+output = 64000
+
+[pricing]
+cache_read = 0.2574101208
+input = 2.3166910872
+output = 11.583455436

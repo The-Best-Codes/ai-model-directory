@@ -1,0 +1,10 @@
+id = "glm-5.2-ponytail-lite"
+name = "glm-5.2-ponytail-lite"
+
+[limit]
+context = 1000000
+
+[pricing]
+cache_read = 0.29494909675
+input = 1.179796387
+output = 4.719185548

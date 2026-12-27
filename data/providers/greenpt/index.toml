@@ -1,0 +1,7 @@
+name = "GreenPT"
+website = "https://www.greenpt.com/api"
+apiBaseUrl = "https://api.greenpt.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["GREENPT_API_KEY"]
