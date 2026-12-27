@@ -1,6 +1,5 @@
 id = "openrouter/stepfun/step-5"
 name = "StepFun: Step 5"
-release_date = "1796098212"
 
 [features]
 attachment = true

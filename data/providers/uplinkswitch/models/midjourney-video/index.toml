@@ -1,0 +1,6 @@
+id = "midjourney-video"
+name = "Midjourney Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

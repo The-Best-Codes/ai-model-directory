@@ -1,0 +1,6 @@
+id = "magi-2"
+name = "MAGI-2"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

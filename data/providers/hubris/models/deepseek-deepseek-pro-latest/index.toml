@@ -1,6 +1,5 @@
 id = "~deepseek/deepseek-pro-latest"
 name = "DeepSeek: DeepSeek Pro Latest"
-release_date = "1798378396"
 
 [features]
 attachment = false

@@ -1,6 +1,5 @@
 id = "tencent/hy4"
 name = "Tencent: Hy4"
-release_date = "1798103842"
 
 [features]
 attachment = true

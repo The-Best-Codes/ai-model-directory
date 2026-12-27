@@ -1,0 +1,5 @@
+id = "suno-cover-art"
+name = "Suno Cover Art"
+
+[modalities]
+output = [ "image" ]

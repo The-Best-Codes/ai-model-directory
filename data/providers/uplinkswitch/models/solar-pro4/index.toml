@@ -1,5 +1,18 @@
 id = "solar-pro4"
-name = "solar-pro4"
+name = "Solar Pro 4"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1268
+input = 1.2696
+output = 5.0808

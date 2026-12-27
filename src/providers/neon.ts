@@ -13,6 +13,7 @@ import type { ProviderDefinition } from "./types.ts";
 const modelSchema = z.object({
   id: z.string(),
   name: z.string(),
+  released: z.boolean().optional(),
   attachment: z.boolean().optional(),
   reasoning: z.boolean().optional(),
   tool_call: z.boolean().optional(),
@@ -59,6 +60,15 @@ function normalizeModalities(values: readonly string[] | undefined) {
   );
 }
 
+function plausibleOutputLimit(limit: z.infer<typeof modelSchema>["limit"]) {
+  const output = integerGreaterThanZero(limit?.output);
+  const context = integerGreaterThanZero(limit?.context);
+
+  return output !== undefined && context !== undefined && output >= context
+    ? undefined
+    : output;
+}
+
 export const neonProvider: ProviderDefinition = {
   name: "neon",
   outputDirectory: "data/providers/neon/models",
@@ -69,7 +79,13 @@ export const neonProvider: ProviderDefinition = {
       schema: responseSchema,
       label: "Neon models error",
     });
-    const models = Object.values(response.neon.models);
+    const models = Object.values(response.neon.models).filter(
+      (model) => model.released !== false,
+    );
+
+    if (models.length === 0) {
+      throw new Error("Neon models error: no released models found.");
+    }
 
     progress?.tick(`neon.com/models.json (${models.length})`, true);
 
@@ -99,7 +115,7 @@ export const neonProvider: ProviderDefinition = {
         limit: compactObject({
           context: integerGreaterThanZero(model.limit?.context),
           input: integerGreaterThanZero(model.limit?.input),
-          output: integerGreaterThanZero(model.limit?.output),
+          output: plausibleOutputLimit(model.limit),
         }),
         modalities: compactObject({
           input: normalizeModalities(model.modalities?.input),

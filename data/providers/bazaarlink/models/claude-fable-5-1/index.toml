@@ -1,9 +1,11 @@
 id = "claude-fable-5.1"
 name = "Claude Fable 5.1"
+release_date = "1788285838"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000

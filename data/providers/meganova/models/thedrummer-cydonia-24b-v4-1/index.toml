@@ -1,11 +1,9 @@
 id = "TheDrummer/Cydonia-24B-v4.1"
 name = "Cydonia-24B-v4.1"
-release_date = "1765571302"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = false
 
@@ -19,4 +17,3 @@ output = [ "text" ]
 [pricing]
 input = 0.3
 output = 0.5
-reasoning = 0

@@ -1,7 +1,6 @@
 id = "xiaomi/mimo-v2.6-flash-uncensored"
 name = "MiMo V2.6 Flash Uncensored"
 open_weights = true
-release_date = "1795305600"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "cohere/command-a"
 name = "Command A"
+release_date = "1741894342"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 256000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 3.25

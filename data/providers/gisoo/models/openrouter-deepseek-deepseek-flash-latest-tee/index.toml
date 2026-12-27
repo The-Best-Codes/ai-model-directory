@@ -1,6 +1,5 @@
 id = "openrouter/~deepseek/deepseek-flash-latest:tee"
 name = "DeepSeek: DeepSeek Flash Latest (TEE)"
-release_date = "1796271011"
 
 [features]
 attachment = true

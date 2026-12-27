@@ -1,5 +1,5 @@
 id = "grok-stt"
-name = "grok-stt"
+name = "Grok STT"
 release_date = "1776384000"
 
 [modalities]

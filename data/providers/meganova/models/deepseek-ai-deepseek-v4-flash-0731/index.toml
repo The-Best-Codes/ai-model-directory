@@ -1,11 +1,10 @@
 id = "deepseek-ai/DeepSeek-V4-Flash-0731"
 name = "DeepSeek-V4-Flash-0731"
+open_weights = true
 release_date = "1785780192"
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +19,3 @@ output = [ "text" ]
 cache_read = 0.018
 input = 0.09
 output = 0.18
-reasoning = 0

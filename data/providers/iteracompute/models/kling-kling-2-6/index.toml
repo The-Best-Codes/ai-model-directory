@@ -1,2 +1,6 @@
 id = "kling/kling-2.6"
-name = "kling/kling-2.6"
+name = "Kling 2.6"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

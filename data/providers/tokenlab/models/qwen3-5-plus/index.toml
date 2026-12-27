@@ -1,10 +1,9 @@
 id = "qwen3.5-plus"
-name = "qwen3.5-plus"
+name = "Qwen3.5-Plus"
 release_date = "1771113600"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = false
 tool_call = false
 

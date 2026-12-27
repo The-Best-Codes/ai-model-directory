@@ -1,7 +1,6 @@
 id = "ByteDance/Seedream-4.5"
 name = "Seedream 4.5"
-release_date = "1772550919"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

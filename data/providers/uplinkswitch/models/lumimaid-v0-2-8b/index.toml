@@ -1,5 +1,17 @@
 id = "lumimaid-v0.2-8b"
-name = "lumimaid-v0.2-8b"
+name = "Lumimaid V0.2 8B"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1
+output = 1.6

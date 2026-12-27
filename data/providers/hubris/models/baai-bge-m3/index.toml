@@ -1,0 +1,15 @@
+id = "baai/bge-m3"
+name = "BAAI: bge-m3"
+
+[features]
+attachment = false
+
+[limit]
+context = 8194
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0154363753932
+output = 0

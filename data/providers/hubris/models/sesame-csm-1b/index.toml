@@ -1,0 +1,12 @@
+id = "sesame/csm-1b"
+name = "Sesame: CSM 1B"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

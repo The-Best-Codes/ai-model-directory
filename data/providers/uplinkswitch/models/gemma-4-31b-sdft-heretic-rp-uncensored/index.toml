@@ -1,5 +1,15 @@
 id = "gemma-4-31b-sdft-heretic-rp-uncensored"
-name = "gemma-4-31b-sdft-heretic-rp-uncensored"
+name = "Uplink Uncensored Gemma 4 31B SDFT Heretic RP"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 1.224
+output = 1.224

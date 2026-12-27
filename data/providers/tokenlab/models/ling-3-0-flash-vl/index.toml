@@ -1,10 +1,9 @@
 id = "ling-3.0-flash-vl"
-name = "ling-3.0-flash-vl"
+name = "Ling 3.0 Flash VL"
 release_date = "1788912000"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 tool_call = true
 

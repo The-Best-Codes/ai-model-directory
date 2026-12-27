@@ -1,0 +1,15 @@
+id = "nace-ai/drex-max-v2"
+name = "Nace.AI: Drex Max v2"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0921320673075
+output = 0

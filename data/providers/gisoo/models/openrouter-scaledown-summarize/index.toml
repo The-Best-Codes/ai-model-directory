@@ -1,6 +1,5 @@
 id = "openrouter/scaledown/summarize"
 name = "ScaleDown: Summarize"
-release_date = "1791951014"
 
 [features]
 attachment = true

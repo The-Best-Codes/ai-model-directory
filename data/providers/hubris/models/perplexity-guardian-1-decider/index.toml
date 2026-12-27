@@ -1,0 +1,15 @@
+id = "perplexity/guardian-1-decider"
+name = "Perplexity: Guardian 1 Decider"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0307512045235
+output = 0

@@ -1,5 +1,6 @@
 id = "qwen/qwen3.5-27b"
 name = "Qwen3.5-27B"
+release_date = "1772053810"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.338

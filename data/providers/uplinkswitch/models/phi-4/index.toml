@@ -1,2 +1,17 @@
 id = "phi-4"
-name = "phi-4"
+name = "Phi-4"
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.35
+input = 0.35
+output = 0.7

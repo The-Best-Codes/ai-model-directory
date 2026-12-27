@@ -1,4 +1,5 @@
 import * as cheerio from "cheerio";
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { mapWithConcurrency } from "../lib/async.ts";
@@ -16,6 +17,8 @@ import {
 import type { ProviderDefinition } from "./types.ts";
 
 const modelPagePattern = /^https:\/\/anyapi\.ai\/ai-models\/[a-z0-9-]+$/;
+
+const placeholderOutputShare = new Decimal("0.9");
 
 const responseSchema = z.object({
   data: z.array(
@@ -106,8 +109,8 @@ function parseModelPage(html: string): ModelRecord | undefined {
       .text()
       .replace(/\s*\|\s*AnyAPI\.ai\s*$/, "")
       .trim(),
-    knowledge_cutoff: documentationTimestamp(
-      valueOf("Knowledge cutoff").text().trim() || undefined,
+    release_date: documentationTimestamp(
+      valueOf("Released").text().trim() || undefined,
     ),
     limit: compactObject({
       context: integerGreaterThanZero(
@@ -125,6 +128,23 @@ function parseModelPage(html: string): ModelRecord | undefined {
       attachment: hasAttachmentSupport(input),
       reasoning:
         reasoning === "yes" ? true : reasoning === "no" ? false : undefined,
+    }),
+  });
+}
+
+function refineModel(model: ModelRecord): ModelRecord {
+  const { context, output } = model.limit ?? {};
+  const placeholderOutput =
+    context !== undefined &&
+    output !== undefined &&
+    placeholderOutputShare.mul(context).floor().lte(output);
+
+  return compactObject({
+    ...model,
+    pricing: model.id.endsWith(":free") ? { input: 0, output: 0 } : undefined,
+    limit: compactObject({
+      context,
+      output: placeholderOutput ? undefined : output,
     }),
   });
 }
@@ -159,17 +179,12 @@ export const anyapiProvider: ProviderDefinition = {
     progress?.tick(`anyapi.ai/sitemap.xml (${pages.length})`, true);
     progress?.beginPhase("scraping", pages.length);
 
-    const models = await mapWithConcurrency(pages, 8, async (url) => {
-      try {
-        const model = parseModelPage(
-          await fetchText(url, { label: "AnyAPI model page error" }),
-        );
-        progress?.tick(url, model !== undefined);
-        return model;
-      } catch {
-        progress?.tick(url, false);
-        return undefined;
-      }
+    const models = await mapWithConcurrency(pages, 6, async (url) => {
+      const model = parseModelPage(
+        await fetchText(url, { label: `AnyAPI model page error (${url})` }),
+      );
+      progress?.tick(url, model !== undefined);
+      return model;
     });
 
     const unique = new Map<string, ModelRecord>();
@@ -178,8 +193,12 @@ export const anyapiProvider: ProviderDefinition = {
       if (model && !unique.has(model.id)) unique.set(model.id, model);
     }
 
+    if (unique.size === 0) {
+      throw new Error("AnyAPI model pages contained no models");
+    }
+
     return mergeModelLists(response.data.map(parseApiModel), [
       ...unique.values(),
-    ]);
+    ]).map(refineModel);
   },
 };

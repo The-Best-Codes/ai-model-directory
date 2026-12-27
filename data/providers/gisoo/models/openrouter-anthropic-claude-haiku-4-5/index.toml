@@ -1,6 +1,5 @@
 id = "openrouter/anthropic/claude-haiku-4.5"
 name = "Anthropic: Claude Haiku 4.5"
-release_date = "1788039865"
 
 [features]
 attachment = true

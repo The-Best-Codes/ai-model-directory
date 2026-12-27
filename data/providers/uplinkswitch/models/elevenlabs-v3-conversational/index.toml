@@ -1,0 +1,6 @@
+id = "elevenlabs-v3-conversational"
+name = "Eleven v3 Conversational (text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

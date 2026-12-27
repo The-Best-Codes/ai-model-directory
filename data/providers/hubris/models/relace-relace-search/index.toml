@@ -1,6 +1,5 @@
 id = "relace/relace-search"
 name = "Relace: Relace Search"
-release_date = "1797275438"
 
 [features]
 attachment = false

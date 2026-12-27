@@ -1,5 +1,18 @@
 id = "ernie-5.5-flash-preview"
-name = "ernie-5.5-flash-preview"
+name = "ERNIE 5.5 Flash Preview"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 1024000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1184
+input = 1.18496
+output = 4.78216

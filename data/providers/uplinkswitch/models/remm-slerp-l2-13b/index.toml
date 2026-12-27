@@ -1,2 +1,16 @@
 id = "remm-slerp-l2-13b"
-name = "remm-slerp-l2-13b"
+name = "ReMM SLERP L2 13B"
+
+[features]
+attachment = false
+
+[limit]
+context = 6144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.4
+output = 2.6

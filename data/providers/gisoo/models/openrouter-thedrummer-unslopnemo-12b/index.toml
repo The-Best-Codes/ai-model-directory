@@ -1,6 +1,5 @@
 id = "openrouter/thedrummer/unslopnemo-12b"
 name = "TheDrummer: UnslopNemo 12B"
-release_date = "1788039866"
 
 [features]
 attachment = false

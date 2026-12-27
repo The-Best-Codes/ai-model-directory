@@ -18,17 +18,34 @@ const unitPriceSchema = z
   })
   .nullish();
 
+const conditionSchema = z
+  .object({
+    date_gte: z.number().optional(),
+    description: z.string().optional(),
+    schedule: z
+      .object({
+        utc_hours: z.array(z.tuple([z.number(), z.number()])),
+        weekdays: z.array(z.number()).optional(),
+      })
+      .optional(),
+  })
+  .catchall(z.unknown());
+
 const pricingEntrySchema = z.object({
-  condition: z.record(z.string(), z.unknown()).nullish(),
+  condition: conditionSchema.nullish(),
   tokens: z
     .object({
       input: unitPriceSchema,
       output: unitPriceSchema,
+      reasoning: unitPriceSchema,
       cache: z
         .object({
           read: unitPriceSchema,
           write: z
-            .object({ ephemeral_5m_input_tokens: unitPriceSchema })
+            .object({
+              cache_write_tokens: unitPriceSchema,
+              ephemeral_5m_input_tokens: unitPriceSchema,
+            })
             .nullish(),
         })
         .nullish(),
@@ -44,6 +61,7 @@ const providerSchema = z.object({
   max_output_tokens: z.number().nullish(),
   supports: z
     .object({
+      endpoint: z.object({ chat: z.boolean().nullish() }).nullish(),
       temperature: z.boolean().nullish(),
       tools: z.object({ function_calling: z.boolean().nullish() }).nullish(),
     })
@@ -66,10 +84,64 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 type ApiModel = z.infer<typeof apiModelSchema>;
+type PricingEntry = z.infer<typeof pricingEntrySchema>;
 type UnitPrice = z.infer<typeof unitPriceSchema>;
+
+const standardConditionKeys = new Set(["date_gte", "description", "schedule"]);
+const hoursPerWeek = 24 * 7;
+const outputPlaceholderShare = 0.9;
+
+function coversMostOfWeek(
+  schedule: NonNullable<z.infer<typeof conditionSchema>["schedule"]>,
+) {
+  const hoursPerDay = schedule.utc_hours.reduce(
+    (total, [start, end]) => total + end - start,
+    0,
+  );
+
+  return hoursPerDay * (schedule.weekdays?.length ?? 7) > hoursPerWeek / 2;
+}
+
+function isStandardPrice({ condition }: PricingEntry) {
+  return (
+    !condition ||
+    (Object.keys(condition).every((key) => standardConditionKeys.has(key)) &&
+      (condition.date_gte ?? 0) <= Date.now() &&
+      (!condition.schedule || coversMostOfWeek(condition.schedule)))
+  );
+}
+
+function standardPricePriority({ condition }: PricingEntry) {
+  if (condition?.schedule) {
+    return 2;
+  }
+
+  return condition?.description ? 0 : 1;
+}
+
+function standardTokens(pricing: readonly PricingEntry[] | undefined) {
+  return pricing
+    ?.filter(isStandardPrice)
+    .sort(
+      (a, b) =>
+        (b.condition?.date_gte ?? 0) - (a.condition?.date_gte ?? 0) ||
+        standardPricePriority(b) - standardPricePriority(a),
+    )[0]?.tokens;
+}
+
+function outputLimit(
+  output: number | null | undefined,
+  context: number | null | undefined,
+) {
+  return output &&
+    context &&
+    new Decimal(output).gte(new Decimal(context).mul(outputPlaceholderShare))
+    ? undefined
+    : integerGreaterThanZero(output);
+}
 
 function perMillion(value: UnitPrice) {
   const usd = value?.price.USD;
@@ -107,10 +179,9 @@ export const concentrateProvider: ProviderDefinition = {
 
     return response.data.map((model) => {
       const provider = primaryProvider(model);
-      const tokens = provider?.pricing.find(
-        (entry) =>
-          !entry.condition || Object.keys(entry.condition).length === 0,
-      )?.tokens;
+      const tokens = standardTokens(provider?.pricing);
+      const generatesText = provider?.supports?.endpoint?.chat !== false;
+      const context = provider?.context_window ?? model.max_input_tokens;
       const capabilities = model.capabilities;
       const input: ModelModality[] = [
         "text",
@@ -132,22 +203,26 @@ export const concentrateProvider: ProviderDefinition = {
         pricing: tokens
           ? compactObject({
               input: perMillion(tokens.input),
-              output: perMillion(tokens.output),
+              output: generatesText ? perMillion(tokens.output) : undefined,
+              reasoning: perMillion(tokens.reasoning),
               cache_read: perMillion(tokens.cache?.read),
               cache_write: perMillion(
-                tokens.cache?.write?.ephemeral_5m_input_tokens,
+                tokens.cache?.write?.ephemeral_5m_input_tokens ??
+                  tokens.cache?.write?.cache_write_tokens,
               ),
             })
           : undefined,
         limit: compactObject({
-          context: integerGreaterThanZero(
-            provider?.context_window ?? model.max_input_tokens,
-          ),
-          output: integerGreaterThanZero(
+          context: integerGreaterThanZero(context),
+          output: outputLimit(
             provider?.max_output_tokens ?? model.max_tokens,
+            context,
           ),
         }),
-        modalities: { input, output: ["text" as const] },
+        modalities: compactObject({
+          input,
+          output: generatesText ? ["text" as const] : undefined,
+        }),
       });
     });
   },

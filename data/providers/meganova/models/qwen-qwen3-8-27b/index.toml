@@ -1,11 +1,10 @@
 id = "Qwen/Qwen3.8-27B"
 name = "Qwen3.8-27B"
+open_weights = true
 release_date = "1787686810"
 
 [features]
 attachment = true
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +19,3 @@ output = [ "text" ]
 cache_read = 0.035
 input = 0.35
 output = 2.55
-reasoning = 0

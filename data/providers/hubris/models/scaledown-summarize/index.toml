@@ -1,6 +1,5 @@
 id = "scaledown/summarize"
 name = "ScaleDown: Summarize"
-release_date = "1797275438"
 
 [features]
 attachment = true

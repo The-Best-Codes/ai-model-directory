@@ -1,5 +1,6 @@
 id = "xiaomi/mimo-v2.6-pro"
 name = "MiMo V2.6 Pro"
+release_date = "1789948800"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.00468

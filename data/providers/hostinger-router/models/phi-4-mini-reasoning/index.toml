@@ -1,6 +1,5 @@
 id = "phi-4-mini-reasoning"
 name = "Phi 4 Mini Reasoning"
-release_date = "1789567102"
 
 [features]
 attachment = false

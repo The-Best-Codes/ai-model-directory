@@ -1,6 +1,5 @@
 id = "qwen/qwen3.5-9b"
 name = "Qwen: Qwen3.5-9B"
-release_date = "1797897244"
 
 [features]
 attachment = true

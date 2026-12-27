@@ -1,5 +1,6 @@
 id = "bytedance/doubao-seed-2-0-pro-260215"
 name = "Doubao Seed 2.0 Pro"
+release_date = "1771027200"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 256000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.5083

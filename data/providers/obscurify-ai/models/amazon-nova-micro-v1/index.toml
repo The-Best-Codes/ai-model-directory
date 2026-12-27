@@ -1,5 +1,6 @@
 id = "amazon/nova-micro-v1"
 name = "Nova Micro 1.0"
+release_date = "1733437237"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0455

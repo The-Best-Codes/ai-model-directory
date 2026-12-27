@@ -1,6 +1,5 @@
 id = "ideogram-remix-v3-turbo"
-name = "ideogram-remix-v3-turbo"
-release_date = "1798007944"
+name = "Ideogram Remix V3 Turbo"
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,3 +1,6 @@
 id = "tts-1"
 name = "TTS-1"
-release_date = "1788039471"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

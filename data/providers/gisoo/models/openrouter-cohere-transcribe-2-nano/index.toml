@@ -1,3 +1,6 @@
 id = "openrouter/cohere/transcribe-2-nano"
 name = "Cohere: Transcribe 2 Nano"
-release_date = "1796789415"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

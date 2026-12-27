@@ -1,5 +1,5 @@
 id = "qwen3.7-text-embedding"
-name = "qwen3.7-text-embedding"
+name = "Qwen3.7 Text Embedding"
 release_date = "1784073600"
 
 [limit]

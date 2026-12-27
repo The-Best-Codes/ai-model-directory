@@ -1,6 +1,5 @@
 id = "inclusionai/ling-3.2-flash"
 name = "inclusionAI: Ling 3.2 Flash"
-release_date = "1797275438"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text" ]

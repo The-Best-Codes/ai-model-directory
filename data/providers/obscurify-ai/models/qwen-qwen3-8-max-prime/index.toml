@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-max-prime"
 name = "Qwen3.8 Max Prime"
+release_date = "1790191228"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.65

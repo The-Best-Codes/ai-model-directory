@@ -1,11 +1,10 @@
 id = "deepseek/deepseek-r1-0528"
 name = "DeepSeek R1 0528"
 open_weights = true
-release_date = "1794355200"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true

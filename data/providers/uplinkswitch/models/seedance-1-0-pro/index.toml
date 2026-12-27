@@ -1,0 +1,6 @@
+id = "seedance-1.0-pro"
+name = "Seedance 1.0 Pro"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

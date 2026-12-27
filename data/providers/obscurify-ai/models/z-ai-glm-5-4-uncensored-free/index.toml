@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.4-uncensored:free"
 name = "GLM 5.4 Uncensored (Free)"
+release_date = "1798243200"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0

@@ -1,0 +1,5 @@
+id = "suno-extend-audio"
+name = "Suno Extend Uploaded Audio"
+
+[modalities]
+input = [ "audio", "text" ]

@@ -1,5 +1,17 @@
 id = "anubis-70b-v1.2"
-name = "anubis-70b-v1.2"
+name = "Anubis 70B V1.2"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.6
+output = 3.6

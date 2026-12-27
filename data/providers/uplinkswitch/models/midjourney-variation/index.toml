@@ -1,0 +1,5 @@
+id = "midjourney-variation"
+name = "Midjourney Variation"
+
+[modalities]
+output = [ "image" ]

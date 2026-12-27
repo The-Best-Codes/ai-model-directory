@@ -1,6 +1,5 @@
 id = "x-ai/grok-4.6"
 name = "SpaceXSI: Grok 4.6"
-release_date = "1797275438"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 500000
-output = 450000
 
 [modalities]
 input = [ "file", "image", "text" ]

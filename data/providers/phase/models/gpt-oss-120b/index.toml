@@ -3,7 +3,7 @@ name = "GPT-OSS 120B"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

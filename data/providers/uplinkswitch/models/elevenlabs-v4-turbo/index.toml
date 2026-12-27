@@ -1,0 +1,6 @@
+id = "elevenlabs-v4-turbo"
+name = "Eleven v4 Turbo (text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

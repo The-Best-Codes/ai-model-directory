@@ -1,5 +1,5 @@
 id = "qwen3.7-text-embedding-flash"
-name = "qwen3.7-text-embedding-flash"
+name = "Qwen3.7 Text Embedding Flash"
 release_date = "1788220800"
 
 [limit]

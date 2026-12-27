@@ -1,9 +1,9 @@
 id = "solar-pro-4-contributor"
 name = "Solar Pro 4 Contributor"
+release_date = "1795478400"
 
 [features]
 attachment = false
-reasoning = false
 tool_call = true
 
 [limit]

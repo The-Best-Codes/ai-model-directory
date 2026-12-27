@@ -1,0 +1,6 @@
+id = "grok-imagine-video"
+name = "Grok Imagine Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

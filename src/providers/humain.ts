@@ -3,7 +3,7 @@ import { z } from "zod";
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero } from "../lib/model.ts";
-import type { ModelModality } from "../schema.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const chatInterfaces = new Set([
@@ -14,13 +14,20 @@ const chatInterfaces = new Set([
 
 const modalitiesByInterface: Record<
   string,
-  { input: ModelModality[]; output: ModelModality[] }
+  { input: ModelModality[]; output?: ModelModality[] } | undefined
 > = {
   image_generations: { input: ["text"], output: ["image"] },
   video_generations: { input: ["text"], output: ["video"] },
   audio_transcriptions: { input: ["audio"], output: ["text"] },
   audio_speech: { input: ["text"], output: ["audio"] },
+  embeddings: { input: ["text"] },
+  rerank: { input: ["text"] },
 };
+
+const interfacesWithoutTokenLimits = new Set([
+  "image_generations",
+  "audio_speech",
+]);
 
 const apiModelSchema = z.object({
   id: z.string(),
@@ -33,7 +40,23 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+type ApiNode = z.infer<typeof apiModelSchema>["node"];
+
+function buildLimit(node: ApiNode): ModelRecord["limit"] {
+  if (interfacesWithoutTokenLimits.has(node.api_interface)) {
+    return undefined;
+  }
+
+  const context = integerGreaterThanZero(node.max_context_tokens);
+  const output = integerGreaterThanZero(node.max_output_tokens);
+
+  return compactObject({
+    context,
+    output: output === context ? undefined : output,
+  });
+}
 
 export const humainProvider: ProviderDefinition = {
   name: "humain",
@@ -59,15 +82,12 @@ export const humainProvider: ProviderDefinition = {
         id: model.id,
         name: model.id,
         features: chat
-          ? {
-              reasoning: node.is_reasoning ?? false,
-              tool_call: node.supports_function_calling ?? false,
-            }
+          ? compactObject({
+              reasoning: node.is_reasoning || undefined,
+              tool_call: node.supports_function_calling ?? undefined,
+            })
           : undefined,
-        limit: compactObject({
-          context: integerGreaterThanZero(node.max_context_tokens),
-          output: integerGreaterThanZero(node.max_output_tokens),
-        }),
+        limit: buildLimit(node),
         modalities: chat
           ? { output: ["text" as const] }
           : modalitiesByInterface[node.api_interface],

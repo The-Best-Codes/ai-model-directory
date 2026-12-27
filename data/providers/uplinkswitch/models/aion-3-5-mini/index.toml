@@ -1,5 +1,17 @@
 id = "aion-3.5-mini"
-name = "aion-3.5-mini"
+name = "Aion 3.5 Mini"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.5
+output = 7

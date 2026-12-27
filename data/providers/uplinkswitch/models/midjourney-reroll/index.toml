@@ -1,0 +1,5 @@
+id = "midjourney-reroll"
+name = "Midjourney Reroll"
+
+[modalities]
+output = [ "image" ]

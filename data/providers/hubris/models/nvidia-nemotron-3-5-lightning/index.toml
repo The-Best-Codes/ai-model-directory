@@ -1,6 +1,5 @@
 id = "nvidia/nemotron-3.5-lightning"
 name = "NVIDIA: Nemotron 3.5 Lightning"
-release_date = "1797813669"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "text" ]

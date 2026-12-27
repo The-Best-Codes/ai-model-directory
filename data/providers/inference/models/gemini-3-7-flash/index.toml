@@ -1,9 +1,12 @@
 id = "gemini-3.7-flash"
-name = "gemini-3.7-flash"
+name = "Gemini 3.7 Flash"
+release_date = "1787184000"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = false
 tool_call = true
 
 [limit]

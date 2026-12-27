@@ -1,5 +1,6 @@
 id = "lightonai/lightonocr-2-1b"
 name = "LightOnOCR 2"
+release_date = "1788998400"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 32768
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.23205

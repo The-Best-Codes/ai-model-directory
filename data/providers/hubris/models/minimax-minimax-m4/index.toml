@@ -1,6 +1,5 @@
 id = "minimax/minimax-m4"
 name = "MiniMax: MiniMax M4"
-release_date = "1798378396"
 
 [features]
 attachment = true

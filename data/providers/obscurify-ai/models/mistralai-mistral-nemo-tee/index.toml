@@ -1,5 +1,6 @@
 id = "mistralai/mistral-nemo:tee"
 name = "Mistral Nemo (TEE)"
+release_date = "1721347200"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0195

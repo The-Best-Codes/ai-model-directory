@@ -1,8 +1,10 @@
 id = "z-ai/glm-4.7-original:thinking"
 name = "GLM 4.7 Original Thinking"
+release_date = "1766361600"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -10,6 +12,7 @@ context = 200000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.104104

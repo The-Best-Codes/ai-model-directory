@@ -1,6 +1,5 @@
 id = "deepseek-v4.1-flash-1214-ultra-fast"
 name = "DeepSeek V4.1 Flash 1214 Ultra-fast"
-release_date = "1797339200"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 1048576
-output = 1048576
 
 [modalities]
 input = [ "image", "text" ]

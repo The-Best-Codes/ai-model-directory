@@ -1,12 +1,6 @@
 id = "tongyi-intent-detect-v3"
-name = "tongyi-intent-detect-v3"
+name = "Tongyi Intent Detect v3"
 release_date = "1733961600"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 8192

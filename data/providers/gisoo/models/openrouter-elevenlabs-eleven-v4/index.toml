@@ -1,3 +1,6 @@
 id = "openrouter/elevenlabs/eleven-v4"
 name = "ElevenLabs: Eleven v4"
-release_date = "1791480341"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

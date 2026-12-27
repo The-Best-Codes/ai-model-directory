@@ -1,2 +1,17 @@
 id = "deepseek-r1t2-chimera"
-name = "deepseek-r1t2-chimera"
+name = "DeepSeek R1T2 Chimera"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0848
+input = 4.232
+output = 11.109

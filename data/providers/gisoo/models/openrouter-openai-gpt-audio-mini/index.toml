@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-audio-mini"
 name = "OpenAI: GPT Audio Mini"
-release_date = "1788039865"
 
 [features]
 attachment = true

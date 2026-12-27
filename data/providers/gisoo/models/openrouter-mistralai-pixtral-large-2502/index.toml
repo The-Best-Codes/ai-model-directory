@@ -1,6 +1,5 @@
 id = "openrouter/mistralai/pixtral-large-2502"
 name = "Mistral: Pixtral Large 2502"
-release_date = "1795147809"
 
 [features]
 attachment = true

@@ -1,6 +1,5 @@
 id = "openrouter/meta/muse-spark-open"
 name = "Meta: Muse Spark Open"
-release_date = "1792123812"
 
 [features]
 attachment = true

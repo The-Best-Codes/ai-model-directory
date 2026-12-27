@@ -1,0 +1,6 @@
+id = "ideogram-vector-1.0-text-to-vector"
+name = "Ideogram Vector 1.0 Text to Vector"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

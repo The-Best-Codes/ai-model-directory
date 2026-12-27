@@ -4,5 +4,4 @@ id = "gemini-3.1-pro-preview"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

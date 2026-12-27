@@ -1,6 +1,5 @@
 id = "nova-pro-eu"
 name = "Nova Pro (EU)"
-release_date = "1789567102"
 
 [features]
 attachment = true

@@ -1,6 +1,5 @@
 id = "qwen3-vl-plus"
 name = "Qwen3 VL Plus"
-release_date = "1792140117"
 
 [features]
 attachment = true

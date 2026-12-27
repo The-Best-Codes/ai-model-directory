@@ -1,16 +1,12 @@
 id = "cohere/rerank-4-pro"
 name = "Rerank 4 Pro"
+release_date = "1775446247"
 
 [features]
 attachment = false
 
 [limit]
 context = 32768
-output = 29491
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

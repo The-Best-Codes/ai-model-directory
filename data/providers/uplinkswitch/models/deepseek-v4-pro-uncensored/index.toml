@@ -1,5 +1,16 @@
 id = "deepseek-v4-pro-uncensored"
-name = "deepseek-v4-pro-uncensored"
+name = "DeepSeek V4 Pro Uncensored"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.194
+input = 0.97
+output = 1.94

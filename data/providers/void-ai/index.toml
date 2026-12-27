@@ -1,7 +1,7 @@
-name = "Void AI"
+name = "VoidAI"
 website = "https://voidai.app"
 apiBaseUrl = "https://api.voidai.app/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["VOID_API_KEY"]
+defaultApiKeyEnv = ["VOIDAI_API_KEY"]

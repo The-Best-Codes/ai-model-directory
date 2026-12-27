@@ -1,10 +1,9 @@
 id = "gemini-3.5-flash-lite"
-name = "gemini-3.5-flash-lite"
+name = "Gemini 3.5 Flash-Lite"
 release_date = "1784592000"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 

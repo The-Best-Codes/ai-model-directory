@@ -1,6 +1,5 @@
 id = "codestral"
 name = "Codestral"
-release_date = "1797848794"
 
 [features]
 attachment = false

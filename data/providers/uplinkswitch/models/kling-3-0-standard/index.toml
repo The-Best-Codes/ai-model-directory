@@ -1,0 +1,6 @@
+id = "kling-3.0-standard"
+name = "Kling 3.0 Standard"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

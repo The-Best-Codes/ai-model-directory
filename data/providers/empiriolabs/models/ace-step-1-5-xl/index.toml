@@ -1,5 +1,6 @@
 id = "ace-step-1-5-xl"
 name = "ACE-Step 1.5 XL"
+open_weights = true
 release_date = "1775088000"
 
 [features]

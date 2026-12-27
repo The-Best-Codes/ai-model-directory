@@ -1,2 +1,6 @@
 id = "minimax/MiniMax-Hailuo-2.3"
-name = "minimax/MiniMax-Hailuo-2.3"
+name = "MiniMax Hailuo 2.3"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

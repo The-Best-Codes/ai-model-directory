@@ -1,5 +1,10 @@
 id = "google-tts-standard"
 name = "Google TTS Standard"
+release_date = "1522108800"
 
-[limit]
-input = 4096
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

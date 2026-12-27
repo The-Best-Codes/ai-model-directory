@@ -7,4 +7,4 @@ attachment = true
 
 [modalities]
 input = [ "image" ]
-output = [ "image" ]
+output = [ "file" ]

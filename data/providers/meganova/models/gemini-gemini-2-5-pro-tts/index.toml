@@ -4,16 +4,12 @@ release_date = "1773352969"
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
-temperature = true
 tool_call = false
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
+output = [ "audio" ]
 
 [pricing]
 input = 0.8
 output = 16
-reasoning = 0

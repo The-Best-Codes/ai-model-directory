@@ -1,6 +1,5 @@
 id = "openrouter/deepseek/deepseek-v4-pro-0813"
 name = "DeepSeek: DeepSeek V4 Pro 0813"
-release_date = "1788039863"
 
 [features]
 attachment = false

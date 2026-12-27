@@ -1,11 +1,8 @@
 id = "openai/gpt-4o-mini"
 name = "GPT-4o-mini"
-release_date = "1765571302"
 
 [features]
 attachment = true
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +17,3 @@ output = [ "text" ]
 cache_read = 0.06
 input = 0.12
 output = 0.48
-reasoning = 0

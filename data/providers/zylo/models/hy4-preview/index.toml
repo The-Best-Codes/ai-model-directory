@@ -3,7 +3,6 @@ name = "Hy4 Preview"
 
 [features]
 attachment = false
-reasoning = false
 tool_call = true
 
 [limit]

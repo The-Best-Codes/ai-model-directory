@@ -4,5 +4,4 @@ id = "gpt-oss-20b"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

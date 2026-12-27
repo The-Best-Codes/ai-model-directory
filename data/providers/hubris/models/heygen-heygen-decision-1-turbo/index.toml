@@ -1,0 +1,15 @@
+id = "heygen/heygen-decision-1-turbo"
+name = "HeyGen: HeyGen Decision 1 Turbo"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+input = 0.138198100961
+output = 0

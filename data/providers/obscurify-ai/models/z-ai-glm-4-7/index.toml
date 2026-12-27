@@ -1,5 +1,6 @@
 id = "z-ai/glm-4.7"
 name = "GLM 4.7"
+release_date = "1766378014"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 202752
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.104

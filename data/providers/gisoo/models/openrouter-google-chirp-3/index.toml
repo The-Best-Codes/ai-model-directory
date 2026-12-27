@@ -1,3 +1,6 @@
 id = "openrouter/google/chirp-3"
 name = "Google: Chirp 3"
-release_date = "1791480342"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

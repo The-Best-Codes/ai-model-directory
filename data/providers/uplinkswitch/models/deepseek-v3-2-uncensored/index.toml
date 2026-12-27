@@ -1,5 +1,16 @@
 id = "deepseek-v3.2-uncensored"
-name = "deepseek-v3.2-uncensored"
+name = "DeepSeek V3.2 (Uncensored)"
 
 [features]
 tool_call = true
+
+[limit]
+context = 163840
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.64
+input = 1
+output = 1.56

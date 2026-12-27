@@ -1,6 +1,5 @@
 id = "meta/muse-spark-open"
 name = "Meta: Muse Spark Open"
-release_date = "1798366794"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 1048576
-output = 943718
 
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]

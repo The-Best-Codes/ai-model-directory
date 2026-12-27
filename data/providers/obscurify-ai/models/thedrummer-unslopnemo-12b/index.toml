@@ -1,5 +1,6 @@
 id = "thedrummer/unslopnemo-12b"
 name = "UnslopNemo 12B"
+release_date = "1731103448"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1024000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.52

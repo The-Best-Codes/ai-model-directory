@@ -1,6 +1,5 @@
 id = "openrouter/minimax/minimax-m3"
 name = "MiniMax: MiniMax M3"
-release_date = "1788039864"
 
 [features]
 attachment = true

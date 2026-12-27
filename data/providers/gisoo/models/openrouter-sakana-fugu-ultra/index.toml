@@ -1,6 +1,5 @@
 id = "openrouter/sakana/fugu-ultra"
 name = "Sakana: Fugu Ultra"
-release_date = "1788039864"
 
 [features]
 attachment = true

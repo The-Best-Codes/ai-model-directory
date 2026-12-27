@@ -3,7 +3,6 @@ name = "Poolside Laguna XS 2.1"
 
 [features]
 attachment = false
-reasoning = false
 tool_call = true
 
 [limit]

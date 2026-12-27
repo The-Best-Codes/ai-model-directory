@@ -1,0 +1,6 @@
+id = "gpt-image-2.5-fixed"
+name = "GPT Image 2.5 Fixed"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

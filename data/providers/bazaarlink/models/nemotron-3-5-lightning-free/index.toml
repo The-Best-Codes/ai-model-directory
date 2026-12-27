@@ -3,6 +3,7 @@ name = "Nemotron 3.5 Lightning Free"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 1000000

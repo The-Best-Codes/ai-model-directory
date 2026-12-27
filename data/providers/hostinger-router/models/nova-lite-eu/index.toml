@@ -1,6 +1,5 @@
 id = "nova-lite-eu"
 name = "Nova Lite (EU)"
-release_date = "1789567102"
 
 [features]
 attachment = false

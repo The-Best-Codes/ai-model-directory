@@ -1,0 +1,10 @@
+id = "recraft/v4.1/flash/v2/text-to-image"
+name = "Recraft V4.1 Flash V2"
+release_date = "1795478400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

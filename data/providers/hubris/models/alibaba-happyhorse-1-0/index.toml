@@ -1,0 +1,9 @@
+id = "alibaba/happyhorse-1.0"
+name = "Alibaba: HappyHorse 1.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

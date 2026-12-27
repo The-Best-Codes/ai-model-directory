@@ -1,5 +1,6 @@
 id = "mistralai/mistral-small-4-119b-2603"
 name = "Mistral Small 4 119B"
+release_date = "1773619200"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.26

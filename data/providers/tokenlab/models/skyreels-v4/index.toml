@@ -1,7 +1,6 @@
 id = "skyreels-v4"
-name = "skyreels-v4"
-release_date = "1798007944"
+name = "SkyReels V4"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

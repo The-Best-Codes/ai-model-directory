@@ -1,0 +1,6 @@
+id = "wan-2.7-reference-to-video"
+name = "Wan 2.7 Reference to Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

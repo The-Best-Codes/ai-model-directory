@@ -1,5 +1,6 @@
 id = "perplexity/pplx-decider-flash-v1.2"
 name = "Decider Flash V1.2"
+release_date = "1792183496"
 
 [features]
 attachment = true

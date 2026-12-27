@@ -7,3 +7,7 @@ attachment = true
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]
+
+[pricing]
+input = 5
+output = 30

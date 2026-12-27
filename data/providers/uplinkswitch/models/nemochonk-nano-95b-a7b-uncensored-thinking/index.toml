@@ -1,5 +1,19 @@
 id = "nemochonk-nano-95b-a7b-uncensored-thinking"
-name = "nemochonk-nano-95b-a7b-uncensored-thinking"
+name = "NemoChonk Nano 95B A7B Uncensored Thinking"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.75
+input = 0.75
+output = 3

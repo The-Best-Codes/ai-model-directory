@@ -1,5 +1,6 @@
 id = "qwen/qwen4-35b-a3b:tee"
 name = "Qwen4 35B A3B (TEE)"
+release_date = "1796350868"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.001885

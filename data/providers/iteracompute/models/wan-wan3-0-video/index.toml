@@ -1,2 +1,6 @@
 id = "wan/wan3.0-video"
-name = "wan/wan3.0-video"
+name = "Wan 3.0"
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

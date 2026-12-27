@@ -1,6 +1,5 @@
 id = "elevenlabs/elevenlabs-turbo-v2.5"
 name = "ElevenLabs Turbo v2.5"
-release_date = "1776384000"
 
 [modalities]
 input = [ "text" ]

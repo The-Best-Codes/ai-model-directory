@@ -1,5 +1,6 @@
 id = "heabsy/qwen4-35b-a3b-unc-fast"
 name = "Qwen4 35B A3B Uncensored Fast"
+release_date = "1796601600"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.02353

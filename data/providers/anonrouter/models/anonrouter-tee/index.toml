@@ -3,8 +3,6 @@ name = "TEE Router"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [limit]

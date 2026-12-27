@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen3-vl-30b-a3b-instruct:tee"
 name = "Qwen: Qwen3 VL 30B A3B Instruct (TEE)"
-release_date = "1798344618"
 
 [features]
 attachment = true

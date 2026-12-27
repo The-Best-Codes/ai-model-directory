@@ -1,7 +1,9 @@
 id = "openrouter/sesame/csm-1b"
 name = "Sesame: CSM 1B"
-release_date = "1791480342"
 
 [limit]
 context = 4096
-output = 3686
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

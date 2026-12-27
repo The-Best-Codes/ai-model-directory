@@ -1,6 +1,5 @@
 id = "recursive/flint-v1.1:free"
 name = "Recursive: Flint 1.1 (free)"
-release_date = "1797275438"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "text" ]

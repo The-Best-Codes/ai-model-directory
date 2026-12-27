@@ -1,5 +1,16 @@
 id = "gpt-6-luna-uncensored"
-name = "gpt-6-luna-uncensored"
+name = "Uplink Uncensored GPT-6 Luna"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0125
+input = 0.0625
+output = 0.2

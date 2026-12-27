@@ -1,6 +1,5 @@
 id = "openrouter/moonshotai/kimi-k3.1-pro:tee"
 name = "MoonshotAI: Kimi K3.1 Pro (TEE)"
-release_date = "1797912621"
 
 [features]
 attachment = true

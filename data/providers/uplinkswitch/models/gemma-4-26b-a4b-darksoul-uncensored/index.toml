@@ -1,2 +1,13 @@
 id = "gemma-4-26b-a4b-darksoul-uncensored"
-name = "gemma-4-26b-a4b-darksoul-uncensored"
+name = "Gemma 4 26B-A4B DarkSoul (Uncensored)"
+
+[limit]
+context = 131072
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.242004
+input = 0.484008
+output = 1.520034

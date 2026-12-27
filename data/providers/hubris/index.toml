@@ -1,6 +1,6 @@
 name = "Hubris"
 website = "https://hubris.pro"
-apiBaseUrl = "https://api.hubris.pw/v1"
+apiBaseUrl = "https://api.hubris.pro/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"

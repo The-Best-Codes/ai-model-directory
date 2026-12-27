@@ -1,6 +1,5 @@
 id = "openrouter/anthropic/claude-sonnet-5"
 name = "Anthropic: Claude Sonnet 5"
-release_date = "1788039864"
 
 [features]
 attachment = true

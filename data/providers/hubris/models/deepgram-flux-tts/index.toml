@@ -1,0 +1,9 @@
+id = "deepgram/flux-tts"
+name = "Deepgram: Flux TTS"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

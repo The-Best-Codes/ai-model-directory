@@ -1,0 +1,6 @@
+id = "vision-pro-image-uncensored"
+name = "Vision Pro Image Uncensored"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

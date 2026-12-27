@@ -1,0 +1,15 @@
+id = "perplexity/pplx-embed-v2-context-9b"
+name = "Perplexity: Embed V2 Context 9B"
+
+[features]
+attachment = true
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.184142588352
+output = 0

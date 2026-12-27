@@ -1,6 +1,5 @@
 id = "~openai/gpt-astra-latest"
 name = "OpenAI: GPT Astra Latest"
-release_date = "1797464008"
 
 [features]
 attachment = true

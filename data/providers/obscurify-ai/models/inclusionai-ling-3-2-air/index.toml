@@ -1,5 +1,6 @@
 id = "inclusionai/ling-3.2-air"
 name = "Ling 3.2 Air"
+release_date = "1795589560"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.065

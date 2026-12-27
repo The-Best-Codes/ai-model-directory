@@ -1,5 +1,5 @@
 id = "qwen-image-layered"
-name = "qwen-image-layered"
+name = "Qwen-Image-Layered"
 release_date = "1766102400"
 
 [modalities]

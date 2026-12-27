@@ -1,0 +1,8 @@
+id = "bge-reranker-base"
+name = "BGE Reranker Base"
+
+[limit]
+context = 512
+
+[pricing]
+input = 0.007775

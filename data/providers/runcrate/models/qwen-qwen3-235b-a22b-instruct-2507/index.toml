@@ -1,6 +1,5 @@
 id = "Qwen/Qwen3-235B-A22B-Instruct-2507"
 name = "Qwen3 235B A22B 2507"
-release_date = "1778591192"
 
 [features]
 attachment = false
@@ -18,7 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0945
-cache_write = 0.0945
 input = 0.0945
 output = 0.5775

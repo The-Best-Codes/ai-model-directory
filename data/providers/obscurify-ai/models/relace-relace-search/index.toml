@@ -1,5 +1,6 @@
 id = "relace/relace-search"
 name = "Relace Search"
+release_date = "1765213560"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 256000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.3

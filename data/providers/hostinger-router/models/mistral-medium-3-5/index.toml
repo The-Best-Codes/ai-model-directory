@@ -1,6 +1,5 @@
 id = "mistral-medium-3.5"
 name = "Mistral Medium 3.5"
-release_date = "1797848761"
 
 [features]
 attachment = true

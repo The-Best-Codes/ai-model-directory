@@ -1,10 +1,8 @@
 id = "qwen-max"
-name = "qwen-max"
-release_date = "1798007944"
+name = "Qwen Max"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = false
 tool_call = false
 

@@ -1,6 +1,5 @@
 id = "meta-llama/Llama-3.3-70B-Instruct-Turbo"
 name = "Llama 3.3 70B"
-release_date = "1778591192"
 
 [features]
 attachment = false
@@ -18,7 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.105
-cache_write = 0.105
 input = 0.105
 output = 0.336

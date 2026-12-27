@@ -1,5 +1,6 @@
 id = "perplexity/sonar-reasoning-pro"
 name = "Sonar Reasoning Pro"
+release_date = "1741313308"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 2.6

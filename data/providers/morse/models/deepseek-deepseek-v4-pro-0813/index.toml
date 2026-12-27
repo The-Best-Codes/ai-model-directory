@@ -1,7 +1,6 @@
 id = "deepseek/deepseek-v4-pro-0813"
 name = "DeepSeek V4 Pro"
 open_weights = true
-release_date = "1793664000"
 
 [features]
 attachment = false

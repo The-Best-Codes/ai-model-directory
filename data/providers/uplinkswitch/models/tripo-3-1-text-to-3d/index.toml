@@ -1,0 +1,5 @@
+id = "tripo-3.1-text-to-3d"
+name = "Tripo H3.1 Text to 3D"
+
+[modalities]
+input = [ "text" ]

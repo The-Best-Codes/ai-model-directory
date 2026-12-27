@@ -1,0 +1,9 @@
+id = "inworld/inworld-stt-1.5"
+name = "Inworld: STT-1.5"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

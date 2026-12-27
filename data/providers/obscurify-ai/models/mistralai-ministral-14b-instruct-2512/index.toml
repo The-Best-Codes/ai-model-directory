@@ -1,5 +1,6 @@
 id = "mistralai/ministral-14b-instruct-2512"
 name = "Ministral 3 14B"
+release_date = "1764633600"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.026

@@ -1,2 +1,13 @@
 id = "gemma-4-26b-a4b-it-cybersecurity-uncensored"
-name = "gemma-4-26b-a4b-it-cybersecurity-uncensored"
+name = "Gemma 4 26B A4B Cybersecurity (Uncensored)"
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.24
+input = 0.48
+output = 1.52

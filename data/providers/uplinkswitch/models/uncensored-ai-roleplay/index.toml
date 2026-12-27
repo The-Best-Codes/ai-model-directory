@@ -1,5 +1,18 @@
 id = "uncensored-ai-roleplay"
-name = "uncensored-ai-roleplay"
+name = "Uncensored AI Roleplay"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.599998
+output = 2.34

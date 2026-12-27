@@ -1,0 +1,9 @@
+id = "microsoft/mai-voice-2-flash"
+name = "Microsoft AI: MAI-Voice-2-Flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,5 +1,17 @@
 id = "skyfall-36b-v2"
-name = "skyfall-36b-v2"
+name = "Skyfall 36B v2"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.2
+output = 3.2

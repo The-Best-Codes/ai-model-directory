@@ -1,5 +1,6 @@
 id = "baidu/ernie-light-dt-1.0-intl"
 name = "ERNIE-Light-DT-1.0"
+release_date = "1794331260"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1024000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.1469

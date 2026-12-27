@@ -1,16 +1,9 @@
 id = "qwen-mt-lite"
-name = "qwen-mt-lite"
+name = "Qwen-MT Lite"
 release_date = "1763510400"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 8192
-output = 8192
 
 [modalities]
 input = [ "text" ]

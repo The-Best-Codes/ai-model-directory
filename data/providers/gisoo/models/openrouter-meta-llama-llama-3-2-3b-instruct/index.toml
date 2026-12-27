@@ -1,6 +1,5 @@
 id = "openrouter/meta-llama/llama-3.2-3b-instruct"
 name = "Meta: Llama 3.2 3B Instruct"
-release_date = "1788039866"
 
 [features]
 attachment = false
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 131072
-output = 117964
 
 [modalities]
 input = [ "text" ]

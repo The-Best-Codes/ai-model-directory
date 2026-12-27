@@ -1,0 +1,6 @@
+id = "seed-audio-1.5-video-translation"
+name = "Seed Audio 1.5 Video Translation"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

@@ -1,9 +1,8 @@
 id = "seedance-2.0-fast"
-name = "seedance-2.0-fast"
-release_date = "1798007944"
+name = "Seedance 2.0 Fast"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]
 
 [pricing]

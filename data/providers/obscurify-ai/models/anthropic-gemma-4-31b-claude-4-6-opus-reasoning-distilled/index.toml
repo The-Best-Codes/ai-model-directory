@@ -1,5 +1,6 @@
 id = "anthropic/gemma-4-31b-claude-4.6-opus-reasoning-distilled"
 name = "Gemma 4 31B Claude 4.6 Opus Reasoning Distilled"
+release_date = "1777593600"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.03978

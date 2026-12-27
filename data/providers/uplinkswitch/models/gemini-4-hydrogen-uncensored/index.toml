@@ -1,5 +1,16 @@
 id = "gemini-4-hydrogen-uncensored"
-name = "gemini-4-hydrogen-uncensored"
+name = "Uplink Uncensored Gemini 4 Hydrogen"
 
 [features]
 tool_call = true
+
+[limit]
+context = 1048576
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.051352
+input = 0.918649
+output = 4.593238

@@ -1,5 +1,6 @@
 id = "jcartu/deepseek-v4.1-flash-1017-abliterated-lossless-csf"
 name = "DeepSeek V4.1 Flash 1017 Abliterated CSF (jcartu)"
+release_date = "1794960000"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0273

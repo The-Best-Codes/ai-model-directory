@@ -1,5 +1,17 @@
 id = "nova-2-lite-v1"
-name = "nova-2-lite-v1"
+name = "Nova 2 Lite"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.2696
+output = 10.58

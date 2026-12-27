@@ -1,11 +1,8 @@
 id = "gemini/gemini-2.5-pro"
 name = "Gemini-2.5-Pro"
-release_date = "1765571302"
 
 [features]
 attachment = true
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +17,3 @@ output = [ "text" ]
 cache_read = 0.125
 input = 1
 output = 8
-reasoning = 0

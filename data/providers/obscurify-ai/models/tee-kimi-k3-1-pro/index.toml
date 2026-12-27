@@ -1,5 +1,6 @@
 id = "tee/kimi-k3.1-pro"
 name = "Kimi K3.1 Pro TEE"
+release_date = "1794182400"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.26

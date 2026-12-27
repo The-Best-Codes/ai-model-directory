@@ -1,5 +1,17 @@
 id = "muse-glimmer-1.5-30b-uncensored-thinking"
-name = "muse-glimmer-1.5-30b-uncensored-thinking"
+name = "Muse Glimmer 1.5 30B Uncensored Thinking"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.75
+output = 3

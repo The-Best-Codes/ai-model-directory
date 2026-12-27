@@ -1,12 +1,6 @@
 id = "qwen3.5-27b"
-name = "qwen3.5-27b"
+name = "Qwen3.5-27B"
 release_date = "1771804800"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 260096

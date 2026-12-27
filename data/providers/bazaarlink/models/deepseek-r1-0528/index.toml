@@ -1,9 +1,11 @@
 id = "deepseek-r1-0528"
 name = "DeepSeek R1 0528"
+release_date = "1748455170"
 
 [features]
 attachment = false
 reasoning = true
+tool_call = true
 
 [limit]
 context = 163840

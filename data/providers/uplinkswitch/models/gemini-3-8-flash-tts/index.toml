@@ -1,0 +1,6 @@
+id = "gemini-3.8-flash-tts"
+name = "Gemini 3.8 Flash TTS (WAV)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

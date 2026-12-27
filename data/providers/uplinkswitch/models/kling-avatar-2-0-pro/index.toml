@@ -1,0 +1,6 @@
+id = "kling-avatar-2.0-pro"
+name = "Kling Avatar 2.0 Pro"
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

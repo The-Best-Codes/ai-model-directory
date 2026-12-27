@@ -1,3 +1,6 @@
 id = "openrouter/elevenlabs/scribe-v2-medical"
 name = "ElevenLabs: Scribe v2 Medical"
-release_date = "1791480341"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

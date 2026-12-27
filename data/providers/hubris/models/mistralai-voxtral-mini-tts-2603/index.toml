@@ -1,0 +1,12 @@
+id = "mistralai/voxtral-mini-tts-2603"
+name = "Mistral: Voxtral Mini TTS"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

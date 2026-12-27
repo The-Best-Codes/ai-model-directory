@@ -1,7 +1,6 @@
 id = "google/gemma-4-26b-a4b-uncensored"
 name = "Gemma 4 26B A4B Uncensored"
 open_weights = true
-release_date = "1795651200"
 
 [features]
 attachment = true

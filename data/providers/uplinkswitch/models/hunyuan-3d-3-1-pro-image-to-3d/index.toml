@@ -1,0 +1,5 @@
+id = "hunyuan-3d-3.1-pro-image-to-3d"
+name = "Hunyuan 3D 3.1 Pro Image to 3D"
+
+[modalities]
+input = [ "image" ]

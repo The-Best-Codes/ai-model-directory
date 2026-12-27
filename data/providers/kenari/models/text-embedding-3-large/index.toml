@@ -1,0 +1,14 @@
+id = "text-embedding-3-large"
+name = "Text Embedding 3 Large"
+
+[features]
+attachment = false
+
+[limit]
+context = 8191
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.122118507

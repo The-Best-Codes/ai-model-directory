@@ -1,6 +1,5 @@
 id = "inclusionai/ling-3.1-flash"
 name = "inclusionAI: Ling 3.1 Flash"
-release_date = "1797323844"
 
 [features]
 attachment = false

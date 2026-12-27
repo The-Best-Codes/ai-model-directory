@@ -1,0 +1,5 @@
+id = "image-upscaler"
+name = "Image Upscaler"
+
+[modalities]
+input = [ "image" ]

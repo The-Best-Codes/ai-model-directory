@@ -1,10 +1,8 @@
 id = "grok-4.20-reasoning"
 name = "Grok 4.20 Reasoning"
-release_date = "1789567098"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

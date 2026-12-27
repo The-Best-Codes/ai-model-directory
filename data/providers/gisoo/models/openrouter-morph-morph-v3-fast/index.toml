@@ -1,6 +1,5 @@
 id = "openrouter/morph/morph-v3-fast"
 name = "Morph: Morph V3 Fast"
-release_date = "1788039865"
 
 [features]
 attachment = false

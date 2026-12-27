@@ -1,6 +1,5 @@
 id = "openrouter/meta-llama/llama-4-maverick"
 name = "Meta: Llama 4 Maverick"
-release_date = "1788039866"
 
 [features]
 attachment = true

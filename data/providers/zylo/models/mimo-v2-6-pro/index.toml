@@ -1,9 +1,9 @@
 id = "mimo-v2.6-pro"
 name = "MiMo V2.6 Pro"
+release_date = "1789948800"
 
 [features]
 attachment = true
-reasoning = false
 tool_call = true
 
 [limit]

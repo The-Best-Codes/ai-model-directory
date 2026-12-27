@@ -1,2 +1,13 @@
 id = "gpt-6-luna-pro"
-name = "gpt-6-luna-pro"
+name = "GPT-6 Luna Pro"
+
+[limit]
+context = 272000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.012
+input = 0.12
+output = 0.6

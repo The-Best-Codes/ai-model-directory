@@ -1,6 +1,5 @@
 id = "openrouter/~anthropic/claude-opus-latest"
 name = "Anthropic: Claude Opus Latest"
-release_date = "1788039864"
 
 [features]
 attachment = true

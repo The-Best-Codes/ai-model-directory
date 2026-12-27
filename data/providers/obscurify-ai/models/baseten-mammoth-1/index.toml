@@ -1,5 +1,6 @@
 id = "baseten/mammoth-1"
 name = "Mammoth 1"
+release_date = "1792622578"
 
 [features]
 attachment = true

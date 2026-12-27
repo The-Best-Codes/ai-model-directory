@@ -1,5 +1,6 @@
 id = "x-ai/grok-latest"
 name = "Grok Latest"
+release_date = "1777766400"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 500000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.65

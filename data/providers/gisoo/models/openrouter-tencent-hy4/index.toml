@@ -1,6 +1,5 @@
 id = "openrouter/tencent/hy4"
 name = "Tencent: Hy4"
-release_date = "1793851812"
 
 [features]
 attachment = true

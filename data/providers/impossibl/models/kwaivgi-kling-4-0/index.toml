@@ -6,12 +6,6 @@ release_date = "1792022400"
 attachment = true
 tool_call = false
 
-[limit]
-context = 5000
-
 [modalities]
 input = [ "image", "text" ]
-
-[pricing]
-input = 0
-output = 10
+output = [ "video" ]

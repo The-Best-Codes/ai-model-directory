@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-27b-queen"
 name = "Qwen 3.8 27B Queen"
+release_date = "1788912000"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.234

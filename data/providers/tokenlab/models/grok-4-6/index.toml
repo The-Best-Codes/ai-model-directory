@@ -1,10 +1,9 @@
 id = "grok-4.6"
-name = "grok-4.6"
+name = "Grok 4.6"
 release_date = "1786492800"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 

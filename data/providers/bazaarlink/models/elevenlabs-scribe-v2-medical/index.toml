@@ -1,12 +1,10 @@
 id = "elevenlabs/scribe-v2-medical"
 name = "Scribe v2 Medical"
+release_date = "1791385619"
 
 [features]
 attachment = true
 
 [modalities]
 input = [ "audio" ]
-
-[pricing]
-input = 61.1111111111
-output = 0
+output = [ "text" ]

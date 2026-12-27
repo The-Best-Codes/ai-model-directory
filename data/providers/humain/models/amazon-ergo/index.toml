@@ -2,7 +2,6 @@ id = "amazon-ergo"
 name = "amazon-ergo"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

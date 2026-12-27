@@ -1,5 +1,14 @@
 id = "jev-latest"
 name = "Jev (latest)"
 
+[features]
+attachment = false
+
 [limit]
-input = 32768
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.045

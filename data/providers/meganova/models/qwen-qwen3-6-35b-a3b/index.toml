@@ -1,11 +1,10 @@
 id = "Qwen/Qwen3.6-35B-A3B"
 name = "Qwen3.6-35B-A3B"
+open_weights = true
 release_date = "1782836460"
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -19,4 +18,3 @@ output = [ "text" ]
 [pricing]
 input = 0.12
 output = 0.76
-reasoning = 0

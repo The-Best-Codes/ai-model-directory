@@ -1,5 +1,6 @@
 id = "perplexity/sonar-deep-research"
 name = "Sonar Deep Research"
+release_date = "1741311246"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 2.6

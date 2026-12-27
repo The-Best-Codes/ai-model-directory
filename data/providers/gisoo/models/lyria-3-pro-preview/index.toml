@@ -1,3 +1,6 @@
 id = "lyria-3-pro-preview"
 name = "Lyria 3 Pro"
-release_date = "1790799871"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio" ]

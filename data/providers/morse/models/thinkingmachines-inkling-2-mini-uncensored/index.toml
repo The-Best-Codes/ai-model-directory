@@ -1,7 +1,6 @@
 id = "thinkingmachines/inkling-2-mini-uncensored"
 name = "Inkling 2 Mini Uncensored"
 open_weights = true
-release_date = "1796294797"
 
 [features]
 attachment = false

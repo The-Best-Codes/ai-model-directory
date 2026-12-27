@@ -1,6 +1,5 @@
 id = "perplexity/sonar"
 name = "Perplexity: Sonar"
-release_date = "1797275438"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = false
 
 [limit]
 context = 127072
-output = 114364
 
 [modalities]
 input = [ "image", "text" ]

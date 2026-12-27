@@ -1,2 +1,5 @@
 id = "qwen3-embedding-8b"
 name = "qwen3-embedding-8b"
+
+[modalities]
+input = [ "text" ]

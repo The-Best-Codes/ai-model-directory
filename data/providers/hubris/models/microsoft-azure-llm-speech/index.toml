@@ -1,0 +1,9 @@
+id = "microsoft/azure-llm-speech"
+name = "Microsoft: Azure LLM Speech"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

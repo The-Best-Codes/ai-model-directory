@@ -1,5 +1,6 @@
 id = "openai/gpt-4o-2024-08-06"
 name = "GPT-4o (2024-08-06)"
+release_date = "1722902400"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 1.625

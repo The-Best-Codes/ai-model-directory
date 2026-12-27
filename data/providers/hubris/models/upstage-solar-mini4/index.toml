@@ -1,6 +1,5 @@
 id = "upstage/solar-mini4"
 name = "Upstage: Solar Mini 4"
-release_date = "1796270997"
 
 [features]
 attachment = false

@@ -1,0 +1,6 @@
+id = "midjourney"
+name = "Midjourney"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

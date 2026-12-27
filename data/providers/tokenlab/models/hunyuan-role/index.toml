@@ -1,12 +1,5 @@
 id = "hunyuan-role"
-name = "hunyuan-role"
-release_date = "1798007944"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Hunyuan Role"
 
 [limit]
 context = 28672

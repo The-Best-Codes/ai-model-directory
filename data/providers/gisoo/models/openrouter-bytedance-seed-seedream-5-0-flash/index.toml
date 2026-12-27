@@ -1,7 +1,6 @@
 id = "openrouter/bytedance-seed/seedream-5-0-flash"
 name = "ByteDance Seed: Seedream 5.0 Flash"
-release_date = "1791480341"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

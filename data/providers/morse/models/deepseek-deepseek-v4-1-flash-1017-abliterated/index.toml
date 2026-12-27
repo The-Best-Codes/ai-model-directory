@@ -1,7 +1,6 @@
 id = "deepseek/deepseek-v4.1-flash-1017-abliterated"
 name = "DeepSeek V4.1 Flash 1017 Uncensored"
 open_weights = true
-release_date = "1793750400"
 
 [features]
 attachment = true

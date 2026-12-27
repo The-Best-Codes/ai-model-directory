@@ -1,0 +1,10 @@
+id = "blackforestlabs/flux-3/klein/text-to-image"
+name = "FLUX.3 Image Klein"
+release_date = "1792022400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

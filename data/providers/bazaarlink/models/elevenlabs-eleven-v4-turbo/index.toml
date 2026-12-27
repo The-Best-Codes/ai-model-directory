@@ -1,12 +1,10 @@
 id = "elevenlabs/eleven-v4-turbo"
 name = "Eleven v4 Turbo"
+release_date = "1791386280"
 
 [features]
 attachment = false
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 40
-output = 0
+output = [ "audio" ]

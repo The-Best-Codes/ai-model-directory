@@ -1,11 +1,9 @@
 id = "Steelskull/L3.3-MS-Nevoria-70b"
 name = "L3.3-MS-Nevoria-70B"
-release_date = "1765571302"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = false
 
@@ -19,4 +17,3 @@ output = [ "text" ]
 [pricing]
 input = 0
 output = 0
-reasoning = 0

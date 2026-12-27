@@ -1,0 +1,6 @@
+id = "recraft-v4.1-pro"
+name = "Recraft V4.1 Pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

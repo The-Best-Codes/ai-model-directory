@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen3-coder"
 name = "Qwen: Qwen3 Coder 480B A35B"
-release_date = "1788039865"
 
 [features]
 attachment = false

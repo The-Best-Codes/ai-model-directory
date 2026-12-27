@@ -1,5 +1,6 @@
 id = "perplexity/guardian-1-decider"
 name = "Guardian 1 Decider"
+release_date = "1797448030"
 
 [features]
 attachment = true

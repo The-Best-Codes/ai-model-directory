@@ -1,5 +1,6 @@
 id = "tencent/hy-mt2-7b"
 name = "Hy-MT2-7B"
+release_date = "1787148797"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 8192
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0962

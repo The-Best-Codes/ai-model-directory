@@ -1,2 +1,13 @@
 id = "deepseek-v3.1-terminus"
-name = "deepseek-v3.1-terminus"
+name = "DeepSeek V3.1 Terminus"
+
+[limit]
+context = 163840
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.516527
+input = 1.080011
+output = 4.000064

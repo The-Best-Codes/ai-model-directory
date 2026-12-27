@@ -1,5 +1,6 @@
 id = "mistralai/mistral-5-flash"
 name = "Mistral 5 Flash"
+release_date = "1797522689"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.01625
