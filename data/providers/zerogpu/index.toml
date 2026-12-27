@@ -1,6 +1,6 @@
-name = "ZeroGPU"
-website = "https://zerogpu.ai"
-apiBaseUrl = "https://api.zerogpu.ai/v1"
+name = "Herogpu"
+website = "https://herogpu.com"
+apiBaseUrl = "https://api.herogpu.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"

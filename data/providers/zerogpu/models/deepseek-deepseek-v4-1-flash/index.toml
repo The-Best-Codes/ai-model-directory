@@ -1,12 +1,10 @@
 id = "deepseek/deepseek-v4.1-flash"
 name = "deepseek-v4.1-flash"
 open_weights = true
-release_date = "1789566857"
 
 [features]
-attachment = false
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = true
 

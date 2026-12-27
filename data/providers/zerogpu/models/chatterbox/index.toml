@@ -1,7 +1,6 @@
 id = "chatterbox"
 name = "Chatterbox"
 open_weights = true
-release_date = "1794255930"
 
 [modalities]
 input = [ "text" ]

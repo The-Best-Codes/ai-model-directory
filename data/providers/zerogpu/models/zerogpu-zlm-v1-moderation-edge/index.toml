@@ -1,14 +1,6 @@
 id = "zerogpu/zlm-v1-moderation-edge"
 name = "Moderation"
 open_weights = true
-release_date = "1786028266"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 800
