@@ -1,6 +1,5 @@
 id = "coding-router:high"
 name = "coding-router:high"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11005687
-input = 1.1005687
-output = 2.2011374
+cache_read = 0.11003652
+input = 1.1003652
+output = 2.2007304

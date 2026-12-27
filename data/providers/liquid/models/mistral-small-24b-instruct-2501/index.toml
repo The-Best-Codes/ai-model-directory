@@ -1,6 +1,5 @@
 id = "mistral-small-24b-instruct-2501"
 name = "mistral-small-24b-instruct-2501"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 32768
 input = 32768
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.057625664
-input = 0.115251329
-output = 0.345753986
+cache_read = 0.05773923
+input = 0.11547846
+output = 0.34643538

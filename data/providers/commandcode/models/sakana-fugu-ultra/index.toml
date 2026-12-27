@@ -1,5 +1,18 @@
 id = "sakana/fugu-ultra"
 name = "Fugu Ultra"
 
+[features]
+attachment = true
+reasoning = true
+
 [limit]
 context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+input = 5
+output = 30

@@ -1,6 +1,5 @@
 id = "codestral-2508"
 name = "codestral-2508"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 256000
 input = 256000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14965905
-input = 0.2993181
-output = 0.8979543
+cache_read = 0.1499094
+input = 0.2998188
+output = 0.8994564

@@ -1,6 +1,5 @@
 id = "qwen3.5-flash"
 name = "qwen3.5-flash"
-release_date = "1798383765"
 
 [features]
 attachment = true

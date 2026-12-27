@@ -1,6 +1,5 @@
 id = "glimpse"
 name = "glimpse"
-release_date = "1798383765"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.063106533
-input = 0.63106533
-output = 3.15532665
+cache_read = 0.06302073
+input = 0.63020727
+output = 3.15103635

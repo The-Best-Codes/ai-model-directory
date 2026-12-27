@@ -1,6 +1,5 @@
 id = "deepseek-v4.1-flash-1017-uncensored"
 name = "deepseek-v4.1-flash-1017-uncensored"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01000928
-input = 0.313790928
-output = 1.255163712
+cache_read = 0.01000834
+input = 0.3137613
+output = 1.25504521

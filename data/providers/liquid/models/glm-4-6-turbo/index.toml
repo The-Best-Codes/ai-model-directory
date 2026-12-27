@@ -1,6 +1,5 @@
 id = "glm-4.6-turbo"
 name = "glm-4.6-turbo"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 204800
 input = 204800
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.10985502
-input = 0.5492751
-output = 2.1971004
+cache_read = 0.10996964
+input = 0.5498482
+output = 2.1993928

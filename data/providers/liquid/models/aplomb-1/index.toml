@@ -1,6 +1,5 @@
 id = "aplomb-1"
 name = "aplomb-1"
-release_date = "1798383765"
 
 [features]
 attachment = true
@@ -10,7 +9,6 @@ tool_call = false
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]

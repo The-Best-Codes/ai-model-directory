@@ -1,5 +1,18 @@
 id = "subquadratic/subq-savant-1.5"
 name = "SubQ Savant 1.5"
 
+[features]
+attachment = true
+reasoning = true
+
 [limit]
 context = 4194304
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.1
+output = 0.5

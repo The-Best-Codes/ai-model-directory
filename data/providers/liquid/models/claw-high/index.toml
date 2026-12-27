@@ -1,6 +1,5 @@
 id = "claw-high"
 name = "claw-high"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2004574
-input = 0.6013722
-output = 1.1025157
+cache_read = 0.199867
+input = 0.599601
+output = 1.0992685

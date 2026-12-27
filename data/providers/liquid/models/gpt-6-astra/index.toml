@@ -1,6 +1,5 @@
 id = "gpt-6-astra"
 name = "gpt-6-astra"
-release_date = "1798383765"
 
 [features]
 attachment = false

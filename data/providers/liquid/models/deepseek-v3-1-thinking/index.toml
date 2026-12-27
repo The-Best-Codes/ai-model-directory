@@ -1,6 +1,5 @@
 id = "deepseek-v3.1:thinking"
 name = "deepseek-v3.1:thinking"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12980812
-input = 0.249631
-output = 0.9485978
+cache_read = 0.12995697
+input = 0.24991725
+output = 0.94968555

@@ -1,6 +1,5 @@
 id = "coding-router:max"
 name = "coding-router:max"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.5001695
-input = 5.001695
-output = 30.01017
+cache_read = 0.49981
+input = 4.9981
+output = 29.9886

@@ -1,5 +1,6 @@
 id = "obsidian/Qwen3.8-27B"
 name = "Qwen3.8 27B"
+release_date = "1786766400"
 
 [features]
 attachment = true

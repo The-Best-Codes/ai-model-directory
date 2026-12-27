@@ -1,11 +1,9 @@
 id = "grok-imagine-video-1-5"
 name = "grok-imagine-video-1-5"
-release_date = "1798383765"
 
 [limit]
 context = 1024
 input = 1024
-output = 1024
 
 [modalities]
 input = [ "text" ]

@@ -1,6 +1,5 @@
 id = "command-a-reasoning-08-2025"
 name = "command-a-reasoning-08-2025"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 256000
 input = 256000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.25174
-input = 2.50348
-output = 10.01392
+cache_read = 1.25072563
+input = 2.50145125
+output = 10.005805

@@ -1,6 +1,5 @@
 id = "doubao-seed-character"
 name = "doubao-seed-character"
-release_date = "1798383765"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 32000
 input = 32000
-output = 32000
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02994501
-input = 0.14972505
-output = 0.36932179
+cache_read = 0.02998101
+input = 0.14990505
+output = 0.36976579

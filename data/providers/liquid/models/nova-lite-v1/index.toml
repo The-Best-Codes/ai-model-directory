@@ -1,6 +1,5 @@
 id = "nova-lite-v1"
 name = "nova-lite-v1"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 300000
 input = 300000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.029816343
-input = 0.059632685
-output = 0.23853074
+cache_read = 0.02978261
+input = 0.05956521
+output = 0.23826085

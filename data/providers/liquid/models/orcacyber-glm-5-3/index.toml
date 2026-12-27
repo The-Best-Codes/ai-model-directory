@@ -1,6 +1,5 @@
 id = "orcacyber-glm-5.3"
 name = "orcacyber-glm-5.3"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 999488
 input = 999488
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3004422
-input = 3.004422
-output = 5.00737
+cache_read = 0.29991795
+input = 2.9991795
+output = 4.9986325

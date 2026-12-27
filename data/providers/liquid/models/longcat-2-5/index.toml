@@ -1,6 +1,5 @@
 id = "longcat-2.5"
 name = "longcat-2.5"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.015786178
-input = 0.789308888
-output = 3.104614958
+cache_read = 0.01574976
+input = 0.78748819
+output = 3.09745354

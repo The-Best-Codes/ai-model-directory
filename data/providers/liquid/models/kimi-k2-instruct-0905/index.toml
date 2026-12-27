@@ -1,6 +1,5 @@
 id = "kimi-k2-instruct-0905"
 name = "kimi-k2-instruct-0905"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.598626
-input = 0.598626
-output = 2.494275
+cache_read = 0.6002508
+input = 0.6002508
+output = 2.501045

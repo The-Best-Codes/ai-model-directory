@@ -1,6 +1,5 @@
 id = "command-a-plus-05-2026-bf16"
 name = "command-a-plus-05-2026-bf16"
-release_date = "1798383765"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 192000
 input = 192000
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.299532
-input = 0.299532
-output = 1.49766
+cache_read = 0.30002985
+input = 0.30002985
+output = 1.50014925

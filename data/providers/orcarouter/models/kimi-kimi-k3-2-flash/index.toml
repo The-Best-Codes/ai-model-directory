@@ -1,5 +1,6 @@
 id = "kimi/kimi-k3.2-flash"
 name = "MoonshotAI: Kimi K3.2 Flash"
+release_date = "1797897600"
 
 [features]
 attachment = true

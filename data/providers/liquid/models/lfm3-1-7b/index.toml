@@ -1,6 +1,5 @@
 id = "lfm3-1.7b"
 name = "lfm3-1.7b"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0800956
-input = 0.0800956
-output = 0.200239
+cache_read = 0.0800538
+input = 0.0800538
+output = 0.2001345

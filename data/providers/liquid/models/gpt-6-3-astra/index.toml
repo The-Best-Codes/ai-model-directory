@@ -1,6 +1,5 @@
 id = "gpt-6.3-astra"
 name = "gpt-6.3-astra"
-release_date = "1798383765"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 272000
 input = 272000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3998172
-input = 7.996344
-output = 39.98172
+cache_read = 0.3998188
+input = 7.996376
+output = 39.98188

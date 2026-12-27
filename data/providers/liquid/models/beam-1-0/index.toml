@@ -1,6 +1,5 @@
 id = "beam-1.0"
 name = "beam-1.0"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0499828
-input = 0.499828
-output = 1.499484
+cache_read = 0.04999765
+input = 0.4999765
+output = 1.4999295

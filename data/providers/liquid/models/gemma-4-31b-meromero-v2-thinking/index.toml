@@ -1,6 +1,5 @@
 id = "gemma-4-31b-meromero-v2:thinking"
 name = "gemma-4-31b-meromero-v2:thinking"
-release_date = "1798383765"
 
 [features]
 attachment = true
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0499157
-input = 0.0998314
-output = 0.4492413
+cache_read = 0.04995668
+input = 0.09991335
+output = 0.44961008

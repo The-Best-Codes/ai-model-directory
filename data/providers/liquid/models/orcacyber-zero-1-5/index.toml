@@ -1,6 +1,5 @@
 id = "orcacyber-zero-1.5"
 name = "orcacyber-zero-1.5"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 999488
 input = 999488
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.74953275
-input = 2.998131
-output = 7.4953275
+cache_read = 0.74982638
+input = 2.9993055
+output = 7.49826375

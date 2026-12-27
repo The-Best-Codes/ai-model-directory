@@ -1,6 +1,5 @@
 id = "nova-micro-1-0"
 name = "nova-micro-1-0"
-release_date = "1798383765"
 
 [features]
 attachment = false

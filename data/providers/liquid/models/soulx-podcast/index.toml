@@ -1,11 +1,9 @@
 id = "soulx-podcast"
 name = "soulx-podcast"
-release_date = "1798383765"
 
 [limit]
 context = 8192
 input = 8192
-output = 8192
 
 [modalities]
 input = [ "text" ]

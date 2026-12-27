@@ -1,6 +1,5 @@
 id = "gemini-3.5-flash"
 name = "gemini-3.5-flash"
-release_date = "1798383765"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15019335
-input = 1.5019335
-output = 9.011601
+cache_read = 0.1499286
+input = 1.499286
+output = 8.995716

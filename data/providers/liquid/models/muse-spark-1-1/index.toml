@@ -1,6 +1,5 @@
 id = "muse-spark-1.1"
 name = "muse-spark-1.1"
-release_date = "1798383765"
 
 [features]
 attachment = true

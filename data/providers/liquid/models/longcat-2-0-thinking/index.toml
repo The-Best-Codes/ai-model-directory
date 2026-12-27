@@ -1,6 +1,5 @@
 id = "longcat-2.0:thinking"
 name = "longcat-2.0:thinking"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01499895
-input = 0.7499475
-output = 2.99979
+cache_read = 0.01500275
+input = 0.75013763
+output = 3.0005505

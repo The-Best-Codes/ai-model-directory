@@ -1,5 +1,6 @@
 id = "obsidian/gemma-4-26B-A4B"
 name = "Gemma 4 26B A4B"
+release_date = "1783004896"
 
 [features]
 attachment = true

@@ -1,6 +1,5 @@
 id = "hemmingway-1"
 name = "hemmingway-1"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.71977248
-input = 0.71977248
-output = 2.6991468
+cache_read = 0.71971596
+input = 0.71971596
+output = 2.69893485

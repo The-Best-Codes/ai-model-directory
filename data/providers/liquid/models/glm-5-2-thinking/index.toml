@@ -1,6 +1,5 @@
 id = "glm-5.2:thinking"
 name = "glm-5.2:thinking"
-release_date = "1798383765"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1001504
-input = 0.53079712
-output = 1.79269216
+cache_read = 0.0999423
+input = 0.52969419
+output = 1.78896717
