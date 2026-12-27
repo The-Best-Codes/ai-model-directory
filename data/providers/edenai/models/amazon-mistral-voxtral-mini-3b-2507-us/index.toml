@@ -1,11 +1,11 @@
 id = "amazon/mistral.voxtral-mini-3b-2507@us"
 name = "amazon/mistral.voxtral-mini-3b-2507@us"
-release_date = "1767692616"
 
 [features]
 attachment = true
 reasoning = false
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]

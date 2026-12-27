@@ -1,5 +1,6 @@
 id = "aion-labs/aion-3.5-mini"
 name = "AionLabs: Aion 3.5 Mini"
+open_weights = false
 release_date = "1790170962"
 
 [features]

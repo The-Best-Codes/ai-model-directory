@@ -1,0 +1,10 @@
+id = "vertex/google/gemini-3.1-flash-image"
+name = "vertex/google/gemini-3.1-flash-image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0.5
+output = 60

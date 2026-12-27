@@ -5,9 +5,9 @@ name = "microsoft/mai-image-2.7-flash"
 attachment = true
 
 [modalities]
-input = [ "image" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]
 input = 1.75
-output = 1.75
+output = 10

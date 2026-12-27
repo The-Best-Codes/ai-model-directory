@@ -1,0 +1,9 @@
+id = "flux-2-turbo"
+name = "FLUX.2 [turbo]"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

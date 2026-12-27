@@ -1,0 +1,9 @@
+id = "midjourney/text-to-image"
+name = "Midjourney"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

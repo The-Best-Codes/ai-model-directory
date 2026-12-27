@@ -1,6 +1,5 @@
 id = "openai/o1"
 name = "OpenAI o1"
-release_date = "1704067200"
 
 [features]
 attachment = false

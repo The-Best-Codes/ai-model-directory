@@ -1,6 +1,5 @@
 id = "alibaba/wan2.2-i2v-flash"
 name = "Wan2.2-I2V-Flash"
-open_weights = true
 release_date = "1755216000"
 
 [features]

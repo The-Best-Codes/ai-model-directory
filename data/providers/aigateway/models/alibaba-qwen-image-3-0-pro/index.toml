@@ -1,6 +1,6 @@
 id = "alibaba/qwen-image-3.0-pro"
 name = "Qwen Image 3.0 Pro"
-open_weights = true
+release_date = "1786406400"
 
 [features]
 attachment = false

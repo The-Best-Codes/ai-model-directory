@@ -1,0 +1,5 @@
+id = "minimax/S2V-01"
+name = "minimax/S2V-01"
+
+[modalities]
+output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "longcat-avatar-1.5/multi"
+name = "LongCat Avatar 1.5 Multi"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image" ]
+output = [ "video" ]

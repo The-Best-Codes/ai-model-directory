@@ -4,7 +4,6 @@ open_weights = true
 release_date = "1786755162"
 
 [features]
-attachment = false
 reasoning = true
 tool_call = true
 

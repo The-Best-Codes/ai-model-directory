@@ -1,6 +1,5 @@
 id = "zai-org/glm-5.2-fast-preview"
 name = "GLM-5.2-Fast-Preview"
-open_weights = true
 release_date = "1783641600"
 
 [features]

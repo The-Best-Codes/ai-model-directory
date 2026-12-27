@@ -1,10 +1,12 @@
 id = "bedrock/kimi-k2.5@us-east-1"
 name = "bedrock/kimi-k2.5@us-east-1"
+open_weights = true
 release_date = "1769487076"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

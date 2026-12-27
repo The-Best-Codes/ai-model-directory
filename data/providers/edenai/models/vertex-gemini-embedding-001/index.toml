@@ -1,0 +1,20 @@
+id = "vertex/gemini-embedding-001"
+name = "vertex/gemini-embedding-001"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 20000
+input = 2048
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.15
+input_audio = 0
+output = 0

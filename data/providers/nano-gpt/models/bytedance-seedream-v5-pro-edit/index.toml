@@ -1,0 +1,9 @@
+id = "bytedance/seedream/v5/pro/edit"
+name = "Seedream 5.0 Pro Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

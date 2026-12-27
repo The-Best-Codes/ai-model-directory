@@ -1,0 +1,9 @@
+id = "dreamshaper-v1"
+name = "DreamShaper v1"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

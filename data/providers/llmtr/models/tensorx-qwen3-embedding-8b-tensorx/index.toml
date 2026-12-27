@@ -1,9 +1,8 @@
 id = "tensorx/qwen3-embedding-8b-tensorx"
 name = "Qwen3 Embedding 8B"
-release_date = "1791577994"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 40960

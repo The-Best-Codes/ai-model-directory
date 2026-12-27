@@ -1,0 +1,9 @@
+id = "luma/agent/uni-1/v1/max"
+name = "Luma UNI-1 Max"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -2,7 +2,6 @@ id = "ionos/meta-llama/Llama-3.3-70B-Instruct"
 knowledge_cutoff = "1703980800"
 name = "ionos/meta-llama/Llama-3.3-70B-Instruct"
 open_weights = true
-release_date = "1786647205"
 
 [features]
 attachment = false

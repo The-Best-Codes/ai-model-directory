@@ -1,13 +1,6 @@
 id = "typesafe/jev"
 name = "Jev"
-open_weights = true
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]
+release_date = "1789603200"
 
 [pricing]
 input = 0.042

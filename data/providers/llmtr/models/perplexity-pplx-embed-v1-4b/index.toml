@@ -1,9 +1,8 @@
 id = "perplexity/pplx-embed-v1-4b"
 name = "PPLX Embed v1 4B"
-release_date = "1776880304"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 32768

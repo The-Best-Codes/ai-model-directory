@@ -5,8 +5,6 @@ release_date = "1748252162"
 [features]
 attachment = true
 reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 32000
@@ -17,5 +15,5 @@ input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.153147423
-output = 0.210979317
+input = 0.153
+output = 0.211

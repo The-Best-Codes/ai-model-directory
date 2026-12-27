@@ -1,0 +1,9 @@
+id = "runwayml-gen4-image"
+name = "Runway Gen-4 Image"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

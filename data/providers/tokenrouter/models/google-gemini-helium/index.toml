@@ -1,11 +1,7 @@
 id = "google/gemini-helium"
 name = "google/gemini-helium"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

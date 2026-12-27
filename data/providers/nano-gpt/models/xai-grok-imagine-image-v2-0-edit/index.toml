@@ -1,0 +1,9 @@
+id = "xai/grok-imagine-image/v2.0/edit"
+name = "Grok Imagine Image 2.0 Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

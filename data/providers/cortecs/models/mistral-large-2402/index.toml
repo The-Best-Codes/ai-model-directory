@@ -17,5 +17,5 @@ input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 4.118916006
-output = 12.452063547
+input = 4.113
+output = 12.435

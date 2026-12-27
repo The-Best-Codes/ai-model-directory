@@ -1,6 +1,5 @@
 id = "infomaniak/mistralai/Mistral-Small-4-119B-2603"
 name = "infomaniak/mistralai/Mistral-Small-4-119B-2603"
-release_date = "1792029544"
 
 [features]
 attachment = true

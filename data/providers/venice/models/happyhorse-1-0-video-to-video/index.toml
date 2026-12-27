@@ -1,0 +1,10 @@
+id = "happyhorse-1-0-video-to-video"
+name = "HappyHorse 1.0 Edit"
+release_date = "1777248000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

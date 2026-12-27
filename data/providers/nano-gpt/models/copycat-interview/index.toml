@@ -1,0 +1,9 @@
+id = "copycat/interview"
+name = "Copycat Interview"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "topaz-image-upscale"
+name = "Topaz Image Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

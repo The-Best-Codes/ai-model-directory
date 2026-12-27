@@ -1,0 +1,6 @@
+id = "deepinfra/Qwen/Qwen3-TTS-VoiceDesign"
+name = "deepinfra/Qwen/Qwen3-TTS-VoiceDesign"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

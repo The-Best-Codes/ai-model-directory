@@ -1,0 +1,9 @@
+id = "hunyuan-video-image-to-video"
+name = "Hunyuan Image to Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

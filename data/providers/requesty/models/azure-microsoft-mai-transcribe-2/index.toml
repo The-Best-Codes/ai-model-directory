@@ -1,0 +1,6 @@
+id = "azure/microsoft/mai-transcribe-2"
+name = "azure/microsoft/mai-transcribe-2"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,9 @@
+id = "grok-imagine-video-reference-to-video"
+name = "Grok Imagine Reference to Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

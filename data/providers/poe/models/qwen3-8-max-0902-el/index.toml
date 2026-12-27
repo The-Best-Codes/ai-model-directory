@@ -1,11 +1,9 @@
 id = "qwen3.8-max-0902-el"
 name = "Qwen3.8-Max-0902-EL"
-release_date = "1788393203"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

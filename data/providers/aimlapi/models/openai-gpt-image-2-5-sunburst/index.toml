@@ -2,6 +2,14 @@ id = "openai/gpt-image-2.5-sunburst"
 name = "GPT Image 2.5 Sunburst"
 release_date = "1788912000"
 
+[features]
+attachment = true
+
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]
+
+[pricing]
+cache_read = 0.875
+input = 3.5
+output = 21

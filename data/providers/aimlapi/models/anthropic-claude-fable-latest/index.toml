@@ -2,10 +2,23 @@ id = "anthropic/claude-fable-latest"
 name = "Claude Fable Latest"
 release_date = "1780963200"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1000000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 1.058
+cache_write = 13.225
+input = 10.58
+output = 52.9
+reasoning = 52.9

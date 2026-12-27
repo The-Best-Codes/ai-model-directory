@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3.8-27B-TEE"
 name = "Qwen/Qwen3.8-27B-TEE"
+open_weights = true
 
 [features]
 attachment = true

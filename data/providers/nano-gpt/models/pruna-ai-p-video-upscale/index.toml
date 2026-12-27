@@ -1,0 +1,9 @@
+id = "pruna-ai/p-video/upscale"
+name = "P-Video Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

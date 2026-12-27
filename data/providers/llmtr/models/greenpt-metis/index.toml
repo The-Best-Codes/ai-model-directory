@@ -1,6 +1,5 @@
 id = "greenpt/metis"
 name = "Metis"
-release_date = "1792045870"
 
 [features]
 attachment = false

@@ -1,0 +1,9 @@
+id = "miusmius-xl"
+name = "Flux Artfusion"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

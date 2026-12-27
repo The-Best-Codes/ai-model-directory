@@ -1,0 +1,10 @@
+id = "gemini-omni-flash-1-1-reference-to-video"
+name = "Gemini Omni Flash 1.1 R2V"
+release_date = "1787788800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "z-image-turbo-image-to-image"
+name = "Z Image Turbo Image-to-Image"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

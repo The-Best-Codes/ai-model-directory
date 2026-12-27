@@ -1,7 +1,6 @@
 id = "kling/v4/long-image"
 name = "Kling Image V4 Long Image"
-open_weights = true
-release_date = "1795132800"
+release_date = "1794960000"
 
 [features]
 attachment = false

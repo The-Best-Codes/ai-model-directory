@@ -1,0 +1,6 @@
+id = "deepinfra/ResembleAI/chatterbox-multilingual"
+name = "deepinfra/ResembleAI/chatterbox-multilingual"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

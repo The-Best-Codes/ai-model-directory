@@ -2,6 +2,9 @@ id = "alibaba/happy-wan"
 name = "Happy Wan"
 release_date = "1796515200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

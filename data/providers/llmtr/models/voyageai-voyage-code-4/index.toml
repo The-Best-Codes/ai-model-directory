@@ -1,9 +1,8 @@
 id = "voyageai/voyage-code-4"
 name = "Voyage Code 4"
-release_date = "1786947977"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 32000

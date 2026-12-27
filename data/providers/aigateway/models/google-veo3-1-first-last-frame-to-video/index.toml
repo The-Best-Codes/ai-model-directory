@@ -1,7 +1,6 @@
 id = "google/veo3.1-first-last-frame-to-video"
 name = "Veo3.1 First Last Frame To Video"
-open_weights = true
-release_date = "1794873600"
+release_date = "1760486400"
 
 [features]
 attachment = true

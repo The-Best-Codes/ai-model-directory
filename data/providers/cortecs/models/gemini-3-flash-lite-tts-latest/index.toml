@@ -1,0 +1,14 @@
+id = "gemini-3-flash-lite-tts:latest"
+name = "gemini-3-flash-lite-tts:latest"
+release_date = "1793808000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0.488
+output = 5.855

@@ -1,6 +1,7 @@
 id = "leonardo/phoenix-1.0"
 name = "phoenix-1.0"
 open_weights = false
+release_date = "1756080000"
 
 [features]
 attachment = false

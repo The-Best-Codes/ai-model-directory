@@ -1,7 +1,6 @@
 id = "arkanecloud/zai-org/GLM-5.3"
 name = "arkanecloud/zai-org/GLM-5.3"
 open_weights = true
-release_date = "1792768060"
 
 [features]
 attachment = false

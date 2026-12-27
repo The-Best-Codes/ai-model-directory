@@ -1,0 +1,19 @@
+id = "cohere/embed-english-light-v3.0"
+name = "cohere/embed-english-light-v3.0"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1024
+input = 1024
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

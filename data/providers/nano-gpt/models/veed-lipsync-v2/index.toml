@@ -1,0 +1,9 @@
+id = "veed/lipsync-v2"
+name = "VEED Lipsync V2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "video" ]

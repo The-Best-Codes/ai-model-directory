@@ -1,6 +1,6 @@
 id = "black-forest-labs/flux-3-video"
 name = "FLUX 3 Video"
-open_weights = true
+release_date = "1785801600"
 
 [features]
 attachment = false

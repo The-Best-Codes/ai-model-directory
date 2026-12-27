@@ -1,7 +1,7 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash-1214"
 name = "DeepSeek-V4.1-Flash-1214"
 open_weights = true
-release_date = "1792403735"
+release_date = "1797089936"
 
 [features]
 attachment = true
@@ -9,3 +9,7 @@ attachment = true
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

@@ -1,0 +1,6 @@
+id = "vertex/veo-3.1-lite"
+name = "vertex/veo-3.1-lite"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]

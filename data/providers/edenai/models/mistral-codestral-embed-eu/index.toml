@@ -1,0 +1,19 @@
+id = "mistral/codestral-embed@eu"
+name = "mistral/codestral-embed@eu"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+input = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.0165
+input = 0.165

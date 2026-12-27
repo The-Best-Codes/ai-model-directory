@@ -1,0 +1,9 @@
+id = "topaz/video/deblur"
+name = "Topaz Themis Video Deblur"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

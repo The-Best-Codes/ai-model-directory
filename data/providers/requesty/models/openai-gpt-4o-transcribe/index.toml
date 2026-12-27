@@ -1,0 +1,10 @@
+id = "openai/gpt-4o-transcribe"
+name = "openai/gpt-4o-transcribe"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.5
+output = 10

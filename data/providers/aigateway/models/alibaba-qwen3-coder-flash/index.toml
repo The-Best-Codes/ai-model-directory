@@ -1,6 +1,5 @@
 id = "alibaba/qwen3-coder-flash"
 name = "Qwen3-Coder-Flash"
-open_weights = true
 release_date = "1753747200"
 
 [features]

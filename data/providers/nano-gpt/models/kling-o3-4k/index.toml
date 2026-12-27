@@ -1,0 +1,9 @@
+id = "kling-o3-4k"
+name = "Kling O3 4K"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,5 @@
+id = "xai/grok-imagine-video-1.5-lite"
+name = "xai/grok-imagine-video-1.5-lite"
+
+[modalities]
+output = [ "video" ]

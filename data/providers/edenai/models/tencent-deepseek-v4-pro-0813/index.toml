@@ -1,6 +1,5 @@
 id = "tencent/deepseek-v4-pro-0813"
 name = "tencent/deepseek-v4-pro-0813"
-release_date = "1790867221"
 
 [features]
 attachment = false

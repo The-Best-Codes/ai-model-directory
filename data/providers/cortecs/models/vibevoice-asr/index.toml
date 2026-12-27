@@ -1,0 +1,10 @@
+id = "vibevoice-asr"
+name = "vibevoice-asr"
+release_date = "1795592282"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

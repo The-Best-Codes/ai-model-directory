@@ -1,0 +1,9 @@
+id = "minimax-hailuo-23-pro"
+name = "MiniMax Hailuo 2.3 Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

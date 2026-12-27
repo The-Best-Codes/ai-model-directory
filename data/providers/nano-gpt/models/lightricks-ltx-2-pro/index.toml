@@ -1,0 +1,9 @@
+id = "lightricks-ltx-2-pro"
+name = "Lightricks LTX-2 Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,0 +1,11 @@
+id = "nvidia/parakeet-tdt-0.6b-v3"
+name = "Parakeet ASR"
+open_weights = true
+release_date = "1760136444"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

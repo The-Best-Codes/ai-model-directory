@@ -9,8 +9,8 @@ structured_output = false
 tool_call = false
 
 [modalities]
-input = [ "audio", "image", "text", "video" ]
-output = [ "audio", "image", "text", "video" ]
+input = [ "image", "text" ]
+output = [ "image" ]
 
 [pricing]
 input = 0

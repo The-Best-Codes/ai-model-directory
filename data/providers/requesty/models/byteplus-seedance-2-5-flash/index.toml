@@ -1,0 +1,9 @@
+id = "byteplus/seedance-2.5-flash"
+name = "byteplus/seedance-2.5-flash"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]
+
+[pricing]
+output = 7

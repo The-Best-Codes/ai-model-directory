@@ -1,0 +1,10 @@
+id = "sonilo-v1-1-music"
+name = "Sonilo V1.1 Music"
+release_date = "1784592000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

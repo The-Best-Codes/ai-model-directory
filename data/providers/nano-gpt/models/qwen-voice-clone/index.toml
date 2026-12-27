@@ -1,0 +1,9 @@
+id = "qwen-voice-clone"
+name = "Qwen Voice Clone (1.7B)"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

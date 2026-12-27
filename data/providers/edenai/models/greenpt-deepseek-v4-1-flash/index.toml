@@ -1,7 +1,6 @@
 id = "greenpt/deepseek-v4.1-flash"
 name = "greenpt/deepseek-v4.1-flash"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = true

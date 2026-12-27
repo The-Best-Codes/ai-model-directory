@@ -1,5 +1,6 @@
 id = "zai-org-glm-4.6"
 name = "GLM 4.6"
+open_weights = true
 release_date = "1711929600"
 
 [features]

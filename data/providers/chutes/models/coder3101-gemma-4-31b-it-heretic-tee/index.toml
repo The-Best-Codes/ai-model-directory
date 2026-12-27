@@ -1,5 +1,6 @@
 id = "coder3101/gemma-4-31B-it-heretic-TEE"
 name = "coder3101/gemma-4-31B-it-heretic-TEE"
+open_weights = true
 
 [features]
 attachment = true

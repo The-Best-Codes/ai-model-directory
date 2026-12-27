@@ -1,0 +1,9 @@
+id = "hidream-o1-image-dev"
+name = "HiDream O1 Image Dev"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

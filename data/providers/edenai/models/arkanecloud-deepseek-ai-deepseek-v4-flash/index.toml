@@ -1,7 +1,6 @@
 id = "arkanecloud/deepseek-ai/DeepSeek-V4-Flash"
 name = "arkanecloud/deepseek-ai/DeepSeek-V4-Flash"
 open_weights = true
-release_date = "1792768060"
 
 [features]
 attachment = false

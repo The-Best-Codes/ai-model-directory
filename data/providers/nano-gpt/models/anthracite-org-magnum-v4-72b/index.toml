@@ -1,12 +1,12 @@
 id = "anthracite-org/magnum-v4-72b"
 name = "Magnum v4 72B"
 open_weights = true
-release_date = "1704067200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]
@@ -14,7 +14,7 @@ context = 16384
 output = 8192
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]

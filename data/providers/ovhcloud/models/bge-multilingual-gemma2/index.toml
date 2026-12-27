@@ -1,11 +1,11 @@
 id = "bge-multilingual-gemma2"
 name = "bge-multilingual-gemma2"
-release_date = "1742774400"
+open_weights = true
+release_date = "1719619200"
 
 [features]
 attachment = false
 reasoning = false
-structured_output = false
 tool_call = false
 
 [limit]
@@ -15,7 +15,5 @@ context = 8192
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.01
 output = 0

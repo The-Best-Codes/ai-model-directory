@@ -1,0 +1,9 @@
+id = "gemini-transcribe-1"
+name = "Gemini Transcribe 1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "text" ]

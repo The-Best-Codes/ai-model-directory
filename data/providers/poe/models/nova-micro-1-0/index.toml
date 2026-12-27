@@ -1,11 +1,8 @@
 id = "nova-micro-1.0"
 name = "Nova-Micro-1.0"
-release_date = "1733714662"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
 tool_call = true
 
 [modalities]

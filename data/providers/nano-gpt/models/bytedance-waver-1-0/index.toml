@@ -1,0 +1,9 @@
+id = "bytedance-waver-1.0"
+name = "Bytedance Waver 1.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

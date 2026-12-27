@@ -1,5 +1,6 @@
 id = "thinkingmachines/Inkling-2-Mini-TEE"
 name = "thinkingmachines/Inkling-2-Mini-TEE"
+open_weights = true
 
 [features]
 attachment = true

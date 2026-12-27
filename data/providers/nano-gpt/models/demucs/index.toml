@@ -1,0 +1,9 @@
+id = "demucs"
+name = "Demucs Stem Separation"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio" ]

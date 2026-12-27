@@ -1,10 +1,12 @@
 id = "bedrock/claude-opus-4-8@ap-northeast-3"
 name = "bedrock/claude-opus-4-8@ap-northeast-3"
+open_weights = false
 release_date = "1779905091"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

@@ -1,7 +1,6 @@
 id = "tensorx/z-ai/glm-5.2"
 name = "tensorx/z-ai/glm-5.2"
 open_weights = true
-release_date = "1787003349"
 
 [features]
 attachment = false

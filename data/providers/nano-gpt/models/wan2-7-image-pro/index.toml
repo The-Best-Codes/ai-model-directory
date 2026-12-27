@@ -1,0 +1,9 @@
+id = "wan2.7-image-pro"
+name = "WAN 2.7 Image Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

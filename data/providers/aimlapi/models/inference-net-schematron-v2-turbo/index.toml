@@ -2,6 +2,9 @@ id = "inference-net/schematron-v2-turbo"
 name = "Schematron V2 Turbo"
 release_date = "1789171200"
 
+[features]
+structured_output = true
+
 [limit]
 context = 128000
 output = 8192
@@ -9,3 +12,7 @@ output = 8192
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.03174
+output = 0.1587

@@ -1,7 +1,6 @@
 id = "greenpt/minimax-m2.5"
 name = "greenpt/minimax-m2.5"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = true

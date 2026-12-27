@@ -1,0 +1,6 @@
+id = "mistral/voxtral-mini-tts-3-0"
+name = "mistral/voxtral-mini-tts-3-0"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

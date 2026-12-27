@@ -1,0 +1,9 @@
+id = "marigold-v2"
+name = "Marigold V2 Depth"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

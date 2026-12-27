@@ -1,9 +1,11 @@
 id = "qwen/qwen-vl-ocr-2025-11-20"
 name = "Qwen-Vl-Ocr-2025-11-20"
-release_date = "1776880301"
 
 [features]
 attachment = true
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 256000

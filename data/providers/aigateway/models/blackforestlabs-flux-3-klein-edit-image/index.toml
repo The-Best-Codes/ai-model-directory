@@ -1,7 +1,5 @@
 id = "blackforestlabs/flux-3/klein/edit-image"
 name = "FLUX.3 Klein Image Editing"
-open_weights = true
-release_date = "1795046400"
 
 [features]
 attachment = true

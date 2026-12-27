@@ -1,6 +1,6 @@
 id = "openai/whisper"
 name = "whisper"
-open_weights = true
+release_date = "1695600000"
 
 [features]
 attachment = true

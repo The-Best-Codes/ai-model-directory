@@ -1,0 +1,9 @@
+id = "custom-civitai"
+name = "Custom CivitAI"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

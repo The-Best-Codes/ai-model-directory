@@ -1,5 +1,6 @@
 id = "~deepseek/deepseek-pro-latest"
 name = "DeepSeek: DeepSeek Pro Latest"
+open_weights = false
 release_date = "1789399174"
 
 [features]

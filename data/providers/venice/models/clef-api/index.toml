@@ -1,0 +1,16 @@
+id = "clef-api"
+name = "Clef (System One)"
+release_date = "1791244800"
+
+[features]
+attachment = true
+
+[limit]
+input = 32768
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.05
+output = 0.05

@@ -1,6 +1,5 @@
 id = "greenpt/green-l-raw"
 name = "greenpt/green-l-raw"
-release_date = "1791649789"
 
 [features]
 attachment = false

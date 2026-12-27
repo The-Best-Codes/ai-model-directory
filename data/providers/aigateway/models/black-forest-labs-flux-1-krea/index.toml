@@ -1,7 +1,5 @@
 id = "black-forest-labs/flux-1-krea"
 name = "FLUX.1 Krea [dev]"
-open_weights = true
-release_date = "1776729600"
 
 [features]
 attachment = false

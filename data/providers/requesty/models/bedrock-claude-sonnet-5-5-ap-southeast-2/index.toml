@@ -1,10 +1,12 @@
 id = "bedrock/claude-sonnet-5-5@ap-southeast-2"
 name = "bedrock/claude-sonnet-5-5@ap-southeast-2"
+open_weights = false
 release_date = "1790553600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

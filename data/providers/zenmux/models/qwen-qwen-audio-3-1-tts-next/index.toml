@@ -8,6 +8,7 @@ reasoning = false
 
 [modalities]
 input = [ "audio", "text" ]
+output = [ "audio" ]
 
 [pricing]
 input = 0.93

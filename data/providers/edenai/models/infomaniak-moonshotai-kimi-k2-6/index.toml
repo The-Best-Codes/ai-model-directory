@@ -1,7 +1,6 @@
 id = "infomaniak/moonshotai/Kimi-K2.6"
 name = "infomaniak/moonshotai/Kimi-K2.6"
 open_weights = true
-release_date = "1792029544"
 
 [features]
 attachment = true

@@ -1,10 +1,12 @@
 id = "azure/gpt-5.6-sol@polandcentral"
 name = "azure/gpt-5.6-sol@polandcentral"
+open_weights = false
 release_date = "1783590850"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

@@ -2,6 +2,9 @@ id = "gemini-3-pro-image-preview/edit"
 name = "Gemini 3 Pro Image Edit"
 release_date = "1781136000"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

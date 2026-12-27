@@ -1,0 +1,9 @@
+id = "microsoft/mai-transcribe-1.5"
+name = "MAI-Transcribe 1.5"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "text" ]

@@ -1,0 +1,9 @@
+id = "krea-v2/turbo-lora"
+name = "Krea 2 Turbo LoRA"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,7 +1,5 @@
 id = "pixverse/pixverse-v3.5-effects"
 name = "PixVerse V3.5 Effects"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

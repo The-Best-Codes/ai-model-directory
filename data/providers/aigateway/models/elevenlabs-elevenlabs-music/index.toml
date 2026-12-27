@@ -1,7 +1,5 @@
 id = "elevenlabs/elevenlabs-music"
 name = "Elevenlabs Music"
-open_weights = true
-release_date = "1794096000"
 
 [features]
 attachment = false

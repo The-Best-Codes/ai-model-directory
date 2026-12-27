@@ -11,10 +11,9 @@ tool_call = false
 
 [limit]
 context = 65536
-output = 58982
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]

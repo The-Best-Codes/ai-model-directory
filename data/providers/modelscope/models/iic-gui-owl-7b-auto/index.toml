@@ -1,2 +1,11 @@
 id = "iic/GUI-Owl-7B:auto"
-name = "iic/GUI-Owl-7B:auto"
+name = "GUI-Owl-7B:auto"
+open_weights = true
+release_date = "1755744050"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

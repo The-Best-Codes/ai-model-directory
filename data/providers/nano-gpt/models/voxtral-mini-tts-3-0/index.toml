@@ -1,0 +1,9 @@
+id = "voxtral-mini-tts-3-0"
+name = "Voxtral TTS 3"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

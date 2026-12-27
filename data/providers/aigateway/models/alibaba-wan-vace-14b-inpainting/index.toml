@@ -1,7 +1,5 @@
 id = "alibaba/wan-vace-14b-inpainting"
 name = "Wan Vace 14b (Inpainting)"
-open_weights = true
-release_date = "1793750400"
 
 [features]
 attachment = true

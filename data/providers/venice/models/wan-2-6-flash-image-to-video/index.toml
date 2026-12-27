@@ -1,0 +1,10 @@
+id = "wan-2.6-flash-image-to-video"
+name = "Wan 2.6 Flash"
+release_date = "1768824000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

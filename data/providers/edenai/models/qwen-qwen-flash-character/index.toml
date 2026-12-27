@@ -1,6 +1,5 @@
 id = "qwen/qwen-flash-character"
 name = "qwen/qwen-flash-character"
-release_date = "1785412138"
 
 [features]
 attachment = false

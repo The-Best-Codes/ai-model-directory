@@ -1,0 +1,10 @@
+id = "pixverse-c1-reference-to-video"
+name = "PixVerse C1 R2V"
+release_date = "1775865600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -4,9 +4,13 @@ name = "TypeSafe: Jev"
 [features]
 attachment = false
 
+[limit]
+context = 32000
+input = 32000
+
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.042
+input = 0.021
 output = 0

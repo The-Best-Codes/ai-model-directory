@@ -1,0 +1,9 @@
+id = "infinitetalk"
+name = "InfiniteTalk"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image" ]
+output = [ "video" ]

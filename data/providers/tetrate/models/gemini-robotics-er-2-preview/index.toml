@@ -1,10 +1,11 @@
 id = "gemini-robotics-er-2-preview"
-name = "gemini-robotics-er-2-preview"
-release_date = "1788139520"
+name = "Gemini Robotics ER 2 Preview"
+release_date = "1785369600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
@@ -12,7 +13,8 @@ context = 131072
 output = 65536
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.1

@@ -1,10 +1,9 @@
 id = "taan/music-v1"
 name = "Taan Music v1"
-release_date = "1795674503"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "audio", "text" ]
+input = [ "text" ]
 output = [ "audio" ]

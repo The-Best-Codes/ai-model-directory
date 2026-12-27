@@ -1,11 +1,13 @@
 id = "Qwen3Guard-Gen-0.6B"
 name = "Qwen3Guard-Gen-0.6B"
-release_date = "1768953600"
+open_weights = true
+release_date = "1758585600"
 
 [features]
 attachment = false
 reasoning = false
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]
@@ -17,7 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.01
 output = 0

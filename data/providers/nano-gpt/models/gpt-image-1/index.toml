@@ -1,0 +1,9 @@
+id = "gpt-image-1"
+name = "GPT 4o Image"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

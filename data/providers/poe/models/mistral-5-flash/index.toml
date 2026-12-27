@@ -1,11 +1,9 @@
 id = "mistral-5-flash"
 name = "Mistral-5-Flash"
-release_date = "1797634147"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

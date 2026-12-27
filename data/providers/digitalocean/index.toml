@@ -4,4 +4,4 @@ apiBaseUrl = "https://inference.do-ai.run/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["DIGITALOCEAN_ACCESS_TOKEN"]
+defaultApiKeyEnv = ["MODEL_ACCESS_KEY"]

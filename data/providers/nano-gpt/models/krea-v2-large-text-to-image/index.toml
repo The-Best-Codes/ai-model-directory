@@ -1,0 +1,9 @@
+id = "krea-v2-large/text-to-image"
+name = "Krea 2 Large"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

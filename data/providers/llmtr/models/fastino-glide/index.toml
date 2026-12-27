@@ -1,6 +1,5 @@
 id = "fastino/glide"
 name = "GLiDE"
-release_date = "1791009286"
 
 [features]
 attachment = false

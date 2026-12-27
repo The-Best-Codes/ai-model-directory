@@ -1,0 +1,19 @@
+id = "openai/text-embedding-3-small"
+name = "openai/text-embedding-3-small"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 8192
+input = 8191
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

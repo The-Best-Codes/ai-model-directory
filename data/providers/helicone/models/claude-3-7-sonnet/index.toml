@@ -1,10 +1,8 @@
 id = "claude-3.7-sonnet"
-knowledge_cutoff = "1739923200"
 name = "Anthropic: Claude 3.7 Sonnet"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 temperature = true
 tool_call = true

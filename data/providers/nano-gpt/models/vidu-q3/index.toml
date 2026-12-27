@@ -1,0 +1,9 @@
+id = "vidu-q3"
+name = "Vidu Q3"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

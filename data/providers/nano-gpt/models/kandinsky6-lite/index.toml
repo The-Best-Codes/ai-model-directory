@@ -1,0 +1,9 @@
+id = "kandinsky6-lite"
+name = "Kandinsky 6 Lite"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

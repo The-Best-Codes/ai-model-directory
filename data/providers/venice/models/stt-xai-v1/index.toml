@@ -1,0 +1,10 @@
+id = "stt-xai-v1"
+name = "xAI Speech to Text v1"
+release_date = "1776470400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

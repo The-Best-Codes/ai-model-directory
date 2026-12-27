@@ -1,6 +1,5 @@
 id = "azure/gpt-5.1-codex"
 name = "azure/gpt-5.1-codex"
-release_date = "1784832896"
 
 [features]
 attachment = true

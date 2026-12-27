@@ -1,6 +1,7 @@
 id = "openai/gpt-4o-2024-08-06"
 knowledge_cutoff = "1698710400"
 name = "OpenAI: GPT-4o (2024-08-06)"
+open_weights = false
 release_date = "1722902400"
 
 [features]

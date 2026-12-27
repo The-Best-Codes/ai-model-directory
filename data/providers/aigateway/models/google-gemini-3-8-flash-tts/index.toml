@@ -1,11 +1,12 @@
 id = "google/gemini-3.8-flash-tts"
 name = "Gemini 3.8 Flash TTS"
 open_weights = false
+release_date = "1791244800"
 
 [features]
-attachment = true
+attachment = false
 tool_call = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "audio" ]

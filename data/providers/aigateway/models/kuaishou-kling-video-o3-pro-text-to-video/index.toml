@@ -1,7 +1,5 @@
 id = "kuaishou/kling-video-o3-pro-text-to-video"
 name = "Kling O3 Text to Video [Pro]"
-open_weights = true
-release_date = "1797638400"
 
 [features]
 attachment = false

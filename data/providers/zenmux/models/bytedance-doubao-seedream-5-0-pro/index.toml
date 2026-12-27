@@ -1,0 +1,11 @@
+id = "bytedance/doubao-seedream-5.0-pro"
+name = "ByteDance: Doubao-Seedream-5.0-pro"
+release_date = "1783555200"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

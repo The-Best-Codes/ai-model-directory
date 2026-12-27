@@ -1,6 +1,5 @@
 id = "subq/savant-1.4"
 name = "Savant 1.4"
-release_date = "1796655333"
 
 [features]
 attachment = true

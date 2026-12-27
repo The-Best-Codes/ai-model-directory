@@ -1,7 +1,6 @@
 id = "ionos/Qwen/Qwen3-Coder-Next"
 name = "ionos/Qwen/Qwen3-Coder-Next"
 open_weights = true
-release_date = "1786647205"
 
 [features]
 attachment = false

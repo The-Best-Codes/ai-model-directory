@@ -1,0 +1,10 @@
+id = "flux-3-image-to-video"
+name = "Flux 3"
+release_date = "1785801600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

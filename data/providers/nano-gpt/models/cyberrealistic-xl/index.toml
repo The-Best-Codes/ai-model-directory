@@ -1,0 +1,9 @@
+id = "cyberrealistic-xl"
+name = "CyberRealistic XL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

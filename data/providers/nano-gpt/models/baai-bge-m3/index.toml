@@ -1,0 +1,8 @@
+id = "BAAI/bge-m3"
+name = "BGE M3"
+
+[limit]
+context = 8192
+
+[pricing]
+input = 0.01

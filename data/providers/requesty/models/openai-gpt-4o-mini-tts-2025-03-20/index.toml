@@ -1,0 +1,9 @@
+id = "openai/gpt-4o-mini-tts-2025-03-20"
+name = "openai/gpt-4o-mini-tts-2025-03-20"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+output = 12

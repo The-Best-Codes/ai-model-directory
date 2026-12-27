@@ -1,0 +1,10 @@
+id = "flux-3-text-to-video"
+name = "Flux 3"
+release_date = "1785801600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

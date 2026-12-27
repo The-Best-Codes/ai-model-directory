@@ -1,10 +1,8 @@
 id = "grok-code-fast-1"
-knowledge_cutoff = "1724544000"
 name = "xAI Grok Code Fast 1"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

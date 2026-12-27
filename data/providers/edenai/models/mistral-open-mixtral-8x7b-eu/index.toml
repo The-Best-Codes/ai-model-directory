@@ -1,6 +1,5 @@
 id = "mistral/open-mixtral-8x7b@eu"
 name = "mistral/open-mixtral-8x7b@eu"
-release_date = "1777389105"
 
 [features]
 attachment = false

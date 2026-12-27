@@ -1,0 +1,9 @@
+id = "gpt-image-2.6-flare"
+name = "GPT Image 2.6 Flare"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,7 +1,6 @@
 id = "arkanecloud/MiniMaxAI/MiniMax-M3"
 name = "arkanecloud/MiniMaxAI/MiniMax-M3"
 open_weights = true
-release_date = "1792768060"
 
 [features]
 attachment = true

@@ -2,10 +2,22 @@ id = "moonshotai/kimi-k2.5"
 name = "Kimi K2.5"
 release_date = "1770336000"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 262144
 output = 131000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.23276
+input = 0.6348
+output = 3.703
+reasoning = 3.703

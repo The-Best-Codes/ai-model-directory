@@ -1,0 +1,10 @@
+id = "qwen-image-3"
+name = "Qwen Image 3"
+release_date = "1785888000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

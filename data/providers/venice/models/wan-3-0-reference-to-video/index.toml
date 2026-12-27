@@ -1,0 +1,10 @@
+id = "wan-3-0-reference-to-video"
+name = "Wan 3.0 Reference"
+release_date = "1785542400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

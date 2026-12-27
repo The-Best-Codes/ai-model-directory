@@ -1,0 +1,9 @@
+id = "ltx-2.3-spicy/image-to-video-lora"
+name = "LTX-2.3 Spicy LoRA Image-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

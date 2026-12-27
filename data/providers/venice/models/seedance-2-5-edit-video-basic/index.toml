@@ -1,0 +1,10 @@
+id = "seedance-2-5-edit-video-basic"
+name = "Seedance 2.5 Edit"
+release_date = "1786060800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

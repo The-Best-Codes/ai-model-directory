@@ -4,7 +4,6 @@ name = "OpenAI GPT-5 Chat Latest"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = false
 tool_call = true

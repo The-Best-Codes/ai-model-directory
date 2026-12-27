@@ -1,6 +1,5 @@
 id = "alibaba/qwen3.8-flash"
 name = "Qwen3.8-Flash"
-open_weights = true
 release_date = "1796688000"
 
 [features]

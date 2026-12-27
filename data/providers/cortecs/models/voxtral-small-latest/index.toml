@@ -6,17 +6,16 @@ release_date = "1770025993"
 attachment = true
 reasoning = false
 structured_output = true
-tool_call = false
+tool_call = true
 
 [limit]
 context = 32000
-output = 32000
 
 [modalities]
 input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.011780571
-input = 0.11780571
-output = 0.35341713
+cache_read = 0.012
+input = 0.118
+output = 0.353

@@ -1,7 +1,6 @@
 id = "greenpt/kimi-k2.6"
 name = "greenpt/kimi-k2.6"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = true

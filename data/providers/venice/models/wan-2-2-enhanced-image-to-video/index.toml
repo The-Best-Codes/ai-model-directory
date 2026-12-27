@@ -1,0 +1,10 @@
+id = "wan-2-2-enhanced-image-to-video"
+name = "Wan 2.2 Enhanced"
+release_date = "1786665600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

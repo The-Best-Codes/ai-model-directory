@@ -1,0 +1,10 @@
+id = "trellis-2-4b"
+name = "TRELLIS.2 4B (beta)"
+open_weights = true
+release_date = "1797970359"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]

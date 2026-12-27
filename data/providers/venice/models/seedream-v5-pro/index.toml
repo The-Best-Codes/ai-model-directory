@@ -1,0 +1,10 @@
+id = "seedream-v5-pro"
+name = "Seedream V5 Pro"
+release_date = "1783468800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,10 @@
+id = "runway-gen4-turbo"
+name = "Runway Gen-4 Turbo"
+release_date = "1769040000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

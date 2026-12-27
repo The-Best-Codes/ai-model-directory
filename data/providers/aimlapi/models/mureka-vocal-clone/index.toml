@@ -1,3 +1,10 @@
 id = "mureka/vocal-clone"
 name = "Mureka Vocal Clone"
 release_date = "1794268800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

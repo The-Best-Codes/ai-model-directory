@@ -1,0 +1,10 @@
+id = "ideogram-v4-5-edit"
+name = "Ideogram V4.5"
+release_date = "1790726400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

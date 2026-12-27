@@ -1,7 +1,6 @@
 id = "google/veo3.1-lite-image-to-video"
 name = "Veo3.1 Lite Image to Video"
-open_weights = true
-release_date = "1794873600"
+release_date = "1774915200"
 
 [features]
 attachment = true

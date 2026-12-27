@@ -1,5 +1,6 @@
 id = "llama-3.3-70b"
 name = "Llama 3.3 70B"
+open_weights = true
 release_date = "1743897600"
 
 [features]

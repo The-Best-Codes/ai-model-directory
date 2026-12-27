@@ -1,0 +1,22 @@
+id = "nebius/Qwen/Qwen3-Embedding-8B"
+name = "nebius/Qwen/Qwen3-Embedding-8B"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 40960
+input = 40960
+output = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.01
+output = 0

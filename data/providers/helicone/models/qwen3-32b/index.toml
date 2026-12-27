@@ -1,5 +1,4 @@
 id = "qwen3-32b"
-knowledge_cutoff = "1745798400"
 name = "Qwen3 32B"
 
 [features]

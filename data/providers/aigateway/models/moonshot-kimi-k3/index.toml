@@ -1,6 +1,6 @@
 id = "moonshot/kimi-k3"
 name = "Kimi K3"
-open_weights = true
+release_date = "1784160000"
 
 [features]
 attachment = true

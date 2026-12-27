@@ -1,6 +1,6 @@
 id = "black-forest-labs/flux-1-kontext-max"
 name = "FLUX.1 Kontext [max]"
-open_weights = true
+release_date = "1787097600"
 
 [features]
 attachment = false

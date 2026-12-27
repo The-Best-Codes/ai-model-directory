@@ -1,0 +1,10 @@
+id = "vertex/google/gemini-nano-banana-3"
+name = "vertex/google/gemini-nano-banana-3"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 1.5
+output = 30

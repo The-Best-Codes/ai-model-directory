@@ -1,0 +1,9 @@
+id = "kling-v2-5-turbo"
+name = "Kling-V2-5-Turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

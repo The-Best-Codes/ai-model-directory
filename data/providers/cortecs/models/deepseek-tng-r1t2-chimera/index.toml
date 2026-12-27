@@ -10,13 +10,12 @@ tool_call = true
 
 [limit]
 context = 65536
-output = 65536
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2141922
-input = 1.070961
-output = 3.212883
+cache_read = 0.214
+input = 1.069
+output = 3.208

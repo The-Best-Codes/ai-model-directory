@@ -1,0 +1,5 @@
+id = "pruna/p-video-avatar"
+name = "pruna/p-video-avatar"
+
+[modalities]
+output = [ "video" ]

@@ -1,7 +1,7 @@
 id = "stepfun-ai/Step-5-Preview"
 name = "Step-5-Preview"
 open_weights = true
-release_date = "1791998546"
+release_date = "1789871708"
 
 [features]
 attachment = false

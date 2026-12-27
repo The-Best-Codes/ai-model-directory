@@ -1,6 +1,7 @@
 id = "openai/gpt-5.6-sol:batch"
 knowledge_cutoff = "1771200000"
 name = "OpenAI: GPT-5.6 Sol (batch)"
+open_weights = false
 release_date = "1783590850"
 
 [features]

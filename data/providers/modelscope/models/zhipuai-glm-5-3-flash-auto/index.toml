@@ -1,2 +1,11 @@
 id = "ZhipuAI/GLM-5.3-Flash:auto"
-name = "ZhipuAI/GLM-5.3-Flash:auto"
+name = "GLM-5.3-Flash:auto"
+open_weights = true
+release_date = "1787742411"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

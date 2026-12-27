@@ -4,9 +4,6 @@ name = "Jev"
 [features]
 attachment = false
 reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32000

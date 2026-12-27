@@ -1,6 +1,7 @@
 id = "qwen/qwen3-coder-flash"
 knowledge_cutoff = "1751241600"
 name = "Qwen: Qwen3 Coder Flash"
+open_weights = false
 release_date = "1758115536"
 
 [features]

@@ -1,0 +1,9 @@
+id = "openimaginglab/flashvsr-plus"
+name = "FlashVSR Plus"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

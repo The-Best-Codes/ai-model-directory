@@ -1,7 +1,6 @@
 id = "greenpt/glm-5.3"
 name = "greenpt/glm-5.3"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = false

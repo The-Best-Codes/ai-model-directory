@@ -1,0 +1,10 @@
+id = "kling-v4-flash-image-to-video"
+name = "Kling 4.0 Flash"
+release_date = "1793836800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

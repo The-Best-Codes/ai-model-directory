@@ -1,0 +1,9 @@
+id = "qwen-image-2.1/edit-lora"
+name = "Qwen Image 2.1 Edit LoRA"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

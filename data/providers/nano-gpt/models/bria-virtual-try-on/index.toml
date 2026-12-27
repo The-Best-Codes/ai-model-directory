@@ -1,0 +1,9 @@
+id = "bria/virtual-try-on"
+name = "Bria Virtual Try-On"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

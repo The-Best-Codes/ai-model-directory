@@ -1,6 +1,5 @@
 id = "alibaba/qwen-vl-ocr"
 name = "QwenVL-OCR"
-open_weights = true
 release_date = "1763596800"
 
 [features]

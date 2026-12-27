@@ -1,2 +1,11 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash:auto"
-name = "deepseek-ai/DeepSeek-V4.1-Flash:auto"
+name = "DeepSeek-V4.1-Flash:auto"
+open_weights = true
+release_date = "1789011254"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

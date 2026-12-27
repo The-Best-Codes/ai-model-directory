@@ -2,10 +2,22 @@ id = "openai/gpt-5.1-codex-mini"
 name = "GPT-5.1 Codex Mini"
 release_date = "1763078400"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 400000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.03174
+input = 0.2645
+output = 2.116
+reasoning = 2.116

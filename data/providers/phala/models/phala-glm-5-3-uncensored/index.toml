@@ -1,7 +1,6 @@
 id = "phala/glm-5.3-uncensored"
 name = "Phala: GLM 5.3 Uncensored"
 open_weights = true
-release_date = "1795614802"
 
 [features]
 attachment = false

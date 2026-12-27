@@ -1,5 +1,9 @@
 id = "ibm/granite-embedding-278m-multilingual"
 name = "granite-embedding-278m-multilingual"
+release_date = "1736899200"
 
 [limit]
 context = 512
+
+[pricing]
+input = 0.106

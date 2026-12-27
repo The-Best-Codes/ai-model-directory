@@ -1,6 +1,5 @@
 id = "deepinfra/microsoft/WizardLM-2-8x22B"
 name = "deepinfra/microsoft/WizardLM-2-8x22B"
-release_date = "1780377273"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = true
 [limit]
 context = 65536
 input = 65536
-output = 65536
 
 [modalities]
 input = [ "text" ]

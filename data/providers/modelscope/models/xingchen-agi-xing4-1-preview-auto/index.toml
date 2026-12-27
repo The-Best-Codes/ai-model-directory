@@ -1,3 +1,11 @@
 id = "XingChen-AGI/Xing4.1-Preview:auto"
-name = "XingChen-AGI/Xing4.1-Preview:auto"
-release_date = "1796037559"
+name = "Xing4.1-Preview:auto"
+open_weights = true
+release_date = "1795335624"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

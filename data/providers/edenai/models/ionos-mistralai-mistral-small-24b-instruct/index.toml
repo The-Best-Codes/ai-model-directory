@@ -1,6 +1,5 @@
 id = "ionos/mistralai/Mistral-Small-24B-Instruct"
 name = "ionos/mistralai/Mistral-Small-24B-Instruct"
-release_date = "1786647205"
 
 [features]
 attachment = true

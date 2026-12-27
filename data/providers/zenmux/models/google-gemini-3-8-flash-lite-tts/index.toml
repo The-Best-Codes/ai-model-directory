@@ -8,10 +8,11 @@ reasoning = false
 
 [limit]
 context = 8192
-output = 8192
 
 [modalities]
 input = [ "text" ]
+output = [ "audio" ]
 
 [pricing]
 input = 0.5
+output_audio = 6

@@ -1,7 +1,5 @@
 id = "heygen/heygen-voice"
 name = "HeyGen Voice"
-open_weights = true
-release_date = "1796688000"
 
 [features]
 attachment = false

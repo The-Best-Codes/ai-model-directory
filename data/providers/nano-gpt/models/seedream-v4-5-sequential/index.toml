@@ -1,0 +1,9 @@
+id = "seedream-v4.5-sequential"
+name = "Seedream 4.5 Sequential"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

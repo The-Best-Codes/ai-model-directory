@@ -1,0 +1,16 @@
+id = "text-embedding-bge-m3"
+name = "BGE-M3"
+open_weights = true
+release_date = "1741924661"
+
+[features]
+attachment = false
+
+[limit]
+input = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.15

@@ -1,0 +1,20 @@
+id = "google/gemini-3-pro-image"
+name = "Google: Nano Banana Pro (Gemini 3 Pro Image)"
+release_date = "1781049600"
+
+[features]
+attachment = true
+reasoning = false
+
+[limit]
+context = 65536
+output = 8192
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 2
+output = 12

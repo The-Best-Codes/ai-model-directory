@@ -1,7 +1,6 @@
 id = "phala/deepseek-v4.1-flash-1017-uncensored"
 name = "Phala: DeepSeek V4.1 Flash 1017 Uncensored"
 open_weights = true
-release_date = "1794968202"
 
 [features]
 attachment = true

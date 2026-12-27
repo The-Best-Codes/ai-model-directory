@@ -1,0 +1,9 @@
+id = "comfy-org/tatami/image-to-material"
+name = "Tatami Image-to-Material"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

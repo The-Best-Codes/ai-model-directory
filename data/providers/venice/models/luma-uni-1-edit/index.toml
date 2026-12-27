@@ -1,0 +1,10 @@
+id = "luma-uni-1-edit"
+name = "Luma Uni-1"
+release_date = "1781654400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

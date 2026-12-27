@@ -1,9 +1,11 @@
 id = "tencent/hy-mt2-pro"
 name = "Tencent: Hy-MT2 Pro"
-release_date = "1787424878"
 
 [features]
 attachment = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 8192

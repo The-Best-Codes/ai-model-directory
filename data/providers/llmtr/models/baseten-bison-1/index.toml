@@ -1,6 +1,5 @@
 id = "baseten/bison-1"
 name = "Bison-1"
-release_date = "1795540689"
 
 [features]
 attachment = true

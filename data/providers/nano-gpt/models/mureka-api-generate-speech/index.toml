@@ -1,0 +1,9 @@
+id = "mureka/api/generate/speech"
+name = "Mureka Speech"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

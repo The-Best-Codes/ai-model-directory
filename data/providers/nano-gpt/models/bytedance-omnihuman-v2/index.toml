@@ -1,0 +1,9 @@
+id = "bytedance/omnihuman/v2"
+name = "ByteDance OmniHuman v2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image" ]
+output = [ "video" ]

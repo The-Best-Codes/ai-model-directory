@@ -1,12 +1,12 @@
 id = "holo3-35b-a3b"
 name = "Holo3-35B-A3B"
 open_weights = true
-release_date = "1704067200"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]

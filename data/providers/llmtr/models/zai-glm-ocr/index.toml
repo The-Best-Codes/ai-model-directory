@@ -1,15 +1,17 @@
 id = "zai/glm-ocr"
 name = "GLM-OCR"
-release_date = "1776880303"
 
 [features]
 attachment = true
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 32000
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

@@ -1,0 +1,9 @@
+id = "topaz-denoise-max"
+name = "Topaz Denoise Max"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

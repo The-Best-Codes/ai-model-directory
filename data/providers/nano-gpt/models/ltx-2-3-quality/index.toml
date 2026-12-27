@@ -1,0 +1,9 @@
+id = "ltx-2.3-quality"
+name = "LTX-2.3 Quality"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

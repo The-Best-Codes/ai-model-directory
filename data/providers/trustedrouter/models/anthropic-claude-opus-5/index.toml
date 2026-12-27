@@ -6,7 +6,6 @@ open_weights = false
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

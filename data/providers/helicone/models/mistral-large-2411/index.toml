@@ -1,10 +1,8 @@
 id = "mistral-large-2411"
-knowledge_cutoff = "1721779200"
 name = "Mistral-Large"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

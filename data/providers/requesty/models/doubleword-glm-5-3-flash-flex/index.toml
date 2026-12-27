@@ -1,10 +1,12 @@
 id = "doubleword/glm-5.3-flash:flex"
 name = "doubleword/glm-5.3-flash:flex"
+open_weights = true
 release_date = "1787752741"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 tool_call = false
 
 [limit]

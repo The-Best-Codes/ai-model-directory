@@ -2,6 +2,10 @@ id = "alibaba/qwen-plus"
 name = "Qwen Plus"
 release_date = "1757376000"
 
+[features]
+structured_output = true
+tool_call = true
+
 [limit]
 context = 131000
 output = 16384
@@ -9,3 +13,8 @@ output = 16384
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.056
+input = 0.28
+output = 0.84

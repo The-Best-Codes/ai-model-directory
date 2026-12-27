@@ -7,7 +7,6 @@ attachment = true
 
 [limit]
 context = 10240
-output = 10240
 
 [modalities]
 input = [ "image", "text" ]

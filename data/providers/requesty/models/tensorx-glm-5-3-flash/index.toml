@@ -1,15 +1,16 @@
 id = "tensorx/glm-5.3-flash"
 name = "tensorx/glm-5.3-flash"
+open_weights = true
 release_date = "1787761346"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 tool_call = false
 
 [limit]
 context = 1048576
-output = 1048576
 
 [modalities]
 input = [ "image", "text" ]

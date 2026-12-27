@@ -1,10 +1,12 @@
 id = "moondream/moondream3.1-9b-a2b"
 name = "Moondream 3.1"
-release_date = "1792144188"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 32000

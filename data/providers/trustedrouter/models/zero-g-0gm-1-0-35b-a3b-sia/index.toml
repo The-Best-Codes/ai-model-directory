@@ -5,9 +5,7 @@ open_weights = false
 [features]
 attachment = false
 reasoning = true
-structured_output = false
 temperature = true
-tool_call = false
 
 [limit]
 context = 32768

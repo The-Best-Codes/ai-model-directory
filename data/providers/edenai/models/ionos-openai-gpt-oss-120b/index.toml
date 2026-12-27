@@ -2,7 +2,6 @@ id = "ionos/openai/gpt-oss-120b"
 knowledge_cutoff = "1719705600"
 name = "ionos/openai/gpt-oss-120b"
 open_weights = true
-release_date = "1786647205"
 
 [features]
 attachment = false

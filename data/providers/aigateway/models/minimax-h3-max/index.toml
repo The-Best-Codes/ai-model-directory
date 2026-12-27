@@ -1,6 +1,6 @@
 id = "minimax/h3-max"
 name = "MiniMax H3 Max"
-open_weights = true
+release_date = "1789516800"
 
 [features]
 attachment = false

@@ -1,12 +1,8 @@
 id = "nano-banana-pro"
 name = "Nano-Banana-Pro"
-release_date = "1763518946"
 
 [features]
 attachment = true
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 65536

@@ -1,6 +1,5 @@
 id = "fastino/gliner2.5-multi-v1"
 name = "GLiNER 2.5 Multilingual"
-release_date = "1790332071"
 
 [features]
 attachment = false

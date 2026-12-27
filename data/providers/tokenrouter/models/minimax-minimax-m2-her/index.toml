@@ -1,11 +1,7 @@
 id = "minimax/minimax-m2-her"
 name = "minimax/minimax-m2-her"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

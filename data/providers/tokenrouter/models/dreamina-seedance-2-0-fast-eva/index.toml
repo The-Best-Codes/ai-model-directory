@@ -1,13 +1,8 @@
 id = "dreamina-seedance-2-0-fast-eva"
 name = "dreamina-seedance-2-0-fast-eva"
 
-[features]
-attachment = true
-
 [modalities]
-input = [ "video" ]
 output = [ "video" ]
 
 [pricing]
-input = 5.6
 output = 5.6

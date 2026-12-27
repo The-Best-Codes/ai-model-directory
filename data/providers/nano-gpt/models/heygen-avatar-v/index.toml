@@ -1,0 +1,9 @@
+id = "heygen/avatar-v"
+name = "HeyGen Avatar V"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "video" ]

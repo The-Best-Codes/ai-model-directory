@@ -1,9 +1,8 @@
 id = "greenpt/green-embedding"
 name = "Green Embedding"
-release_date = "1788950360"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 32000

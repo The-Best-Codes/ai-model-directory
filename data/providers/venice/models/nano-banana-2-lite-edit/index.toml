@@ -1,0 +1,10 @@
+id = "nano-banana-2-lite-edit"
+name = "Nano Banana 2 Lite"
+release_date = "1782777600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

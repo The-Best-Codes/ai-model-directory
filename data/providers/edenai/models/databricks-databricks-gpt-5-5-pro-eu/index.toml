@@ -1,7 +1,6 @@
 id = "databricks/databricks-gpt-5-5-pro@eu"
 knowledge_cutoff = "1764547200"
 name = "databricks/databricks-gpt-5-5-pro@eu"
-release_date = "1785417770"
 
 [features]
 attachment = true

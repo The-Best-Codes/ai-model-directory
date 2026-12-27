@@ -2,7 +2,6 @@ id = "greenference/qwen3-14b"
 knowledge_cutoff = "1743379200"
 name = "greenference/qwen3-14b"
 open_weights = true
-release_date = "1790948154"
 
 [features]
 attachment = false

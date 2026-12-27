@@ -11,3 +11,6 @@ context = 65536
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+input = 0.06

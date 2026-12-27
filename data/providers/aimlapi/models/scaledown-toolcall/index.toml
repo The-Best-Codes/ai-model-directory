@@ -2,6 +2,9 @@ id = "scaledown/toolcall"
 name = "Toolcall"
 release_date = "1791849600"
 
+[features]
+tool_call = true
+
 [limit]
 context = 1000000
 

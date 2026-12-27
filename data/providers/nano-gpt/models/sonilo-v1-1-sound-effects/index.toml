@@ -1,0 +1,9 @@
+id = "sonilo/v1.1/sound-effects"
+name = "Sonilo Sound Effects 1.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio", "video" ]

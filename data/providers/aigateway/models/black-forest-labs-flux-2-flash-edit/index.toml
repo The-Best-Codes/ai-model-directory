@@ -1,7 +1,5 @@
 id = "black-forest-labs/flux-2-flash-edit"
 name = "FLUX 2 Flash Edit"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

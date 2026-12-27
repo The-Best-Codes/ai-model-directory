@@ -1,0 +1,10 @@
+id = "topaz-video-deblur"
+name = "Topaz Video Deblur"
+release_date = "1795564800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

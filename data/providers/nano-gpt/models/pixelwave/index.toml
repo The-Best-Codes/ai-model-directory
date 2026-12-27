@@ -1,0 +1,9 @@
+id = "pixelwave"
+name = "PixelWave"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

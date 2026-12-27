@@ -1,0 +1,9 @@
+id = "tts-1"
+name = "OpenAI TTS"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

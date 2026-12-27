@@ -1,5 +1,6 @@
 id = "e2ee-deepseek-v4-1-flash-1017"
 name = "DeepSeek V4.1 Flash 1017"
+open_weights = true
 release_date = "1783382400"
 
 [features]

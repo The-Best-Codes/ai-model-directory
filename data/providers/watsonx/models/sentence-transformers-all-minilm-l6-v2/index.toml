@@ -1,5 +1,9 @@
 id = "sentence-transformers/all-minilm-l6-v2"
 name = "all-minilm-l6-v2"
+release_date = "1729036800"
 
 [limit]
 context = 512
+
+[pricing]
+input = 0.106

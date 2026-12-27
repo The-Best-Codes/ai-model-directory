@@ -1,11 +1,9 @@
 id = "claude-sonnet-4.5"
 name = "Claude-Sonnet-4.5"
-release_date = "1758868894"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

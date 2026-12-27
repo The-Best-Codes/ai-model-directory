@@ -1,7 +1,5 @@
 id = "alibaba/qwen-image-2512"
 name = "Qwen Image 2512"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = false

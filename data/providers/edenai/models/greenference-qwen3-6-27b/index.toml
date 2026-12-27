@@ -1,7 +1,6 @@
 id = "greenference/qwen3.6-27b"
 name = "greenference/qwen3.6-27b"
 open_weights = true
-release_date = "1790948154"
 
 [features]
 attachment = false

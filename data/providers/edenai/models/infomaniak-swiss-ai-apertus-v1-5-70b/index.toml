@@ -1,6 +1,5 @@
 id = "infomaniak/swiss-ai/Apertus-v1.5-70B"
 name = "infomaniak/swiss-ai/Apertus-v1.5-70B"
-release_date = "1792029544"
 
 [features]
 attachment = true

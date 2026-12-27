@@ -1,12 +1,8 @@
 id = "python"
 name = "Python"
-release_date = "1724756919"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 131000

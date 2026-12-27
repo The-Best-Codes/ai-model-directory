@@ -1,0 +1,10 @@
+id = "mistral-ocr-3:latest"
+name = "mistral-ocr-3:latest"
+release_date = "1787215993"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]

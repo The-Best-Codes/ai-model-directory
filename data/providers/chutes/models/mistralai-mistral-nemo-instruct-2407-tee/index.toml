@@ -1,5 +1,6 @@
 id = "mistralai/Mistral-Nemo-Instruct-2407-TEE"
 name = "mistralai/Mistral-Nemo-Instruct-2407-TEE"
+open_weights = true
 
 [features]
 attachment = false

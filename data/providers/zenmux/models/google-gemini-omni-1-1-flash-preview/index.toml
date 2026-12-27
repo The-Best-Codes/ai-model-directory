@@ -1,0 +1,19 @@
+id = "google/gemini-omni-1.1-flash-preview"
+name = "Google: Gemini Omni 1.1 Flash Preview"
+release_date = "1788134400"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 131072
+output = 57920
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text", "video" ]
+
+[pricing]
+input = 1.5
+output = 9

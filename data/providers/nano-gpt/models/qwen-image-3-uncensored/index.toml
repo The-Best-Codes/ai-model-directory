@@ -1,0 +1,9 @@
+id = "qwen-image-3-uncensored"
+name = "Qwen Image 3 Uncensored"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

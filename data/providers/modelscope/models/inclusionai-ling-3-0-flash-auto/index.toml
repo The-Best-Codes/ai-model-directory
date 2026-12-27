@@ -1,2 +1,11 @@
 id = "inclusionAI/Ling-3.0-flash:auto"
-name = "inclusionAI/Ling-3.0-flash:auto"
+name = "Ling-3.0-flash:auto"
+open_weights = true
+release_date = "1785836175"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

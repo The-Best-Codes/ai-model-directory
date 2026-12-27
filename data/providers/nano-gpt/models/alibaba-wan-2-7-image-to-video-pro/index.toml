@@ -1,0 +1,9 @@
+id = "alibaba/wan-2.7/image-to-video-pro"
+name = "Wan 2.7 Image-to-Video Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

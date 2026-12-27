@@ -1,6 +1,5 @@
 id = "tencent/glm-5.3-flashx"
 name = "tencent/glm-5.3-flashx"
-release_date = "1790867221"
 
 [features]
 attachment = true

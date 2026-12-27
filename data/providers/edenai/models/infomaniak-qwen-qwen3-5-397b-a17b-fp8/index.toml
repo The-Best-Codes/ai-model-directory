@@ -1,7 +1,6 @@
 id = "infomaniak/Qwen/Qwen3.5-397B-A17B-FP8"
 name = "infomaniak/Qwen/Qwen3.5-397B-A17B-FP8"
 open_weights = true
-release_date = "1792029544"
 
 [features]
 attachment = true

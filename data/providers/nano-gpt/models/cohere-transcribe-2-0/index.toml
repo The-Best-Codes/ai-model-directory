@@ -1,0 +1,9 @@
+id = "cohere-transcribe-2.0"
+name = "Cohere Transcribe 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

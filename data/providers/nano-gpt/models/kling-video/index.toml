@@ -1,0 +1,9 @@
+id = "kling-video"
+name = "Kling 1.5 Pro"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

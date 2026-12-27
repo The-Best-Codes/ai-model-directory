@@ -1,7 +1,5 @@
 id = "tencent/hunyuan3d-v2"
 name = "Hunyuan3d V2"
-open_weights = true
-release_date = "1795478400"
 
 [features]
 attachment = true

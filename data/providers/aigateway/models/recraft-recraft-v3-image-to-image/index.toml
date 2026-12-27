@@ -1,7 +1,5 @@
 id = "recraft/recraft-v3-image-to-image"
 name = "Recraft V3 (Image To Image)"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

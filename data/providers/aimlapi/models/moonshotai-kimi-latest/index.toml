@@ -2,10 +2,21 @@ id = "moonshotai/kimi-latest"
 name = "Kimi Latest"
 release_date = "1777248000"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.14812
+input = 2.6979
+output = 13.4895
+reasoning = 13.4895

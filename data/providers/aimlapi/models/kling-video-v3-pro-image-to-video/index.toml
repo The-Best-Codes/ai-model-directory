@@ -2,6 +2,9 @@ id = "kling-video/v3/pro/image-to-video"
 name = "Kling 3.0 Pro Image to Video"
 release_date = "1770249600"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

@@ -1,0 +1,6 @@
+id = "deepinfra/openai/whisper-large-v3"
+name = "deepinfra/openai/whisper-large-v3"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,9 @@
+id = "mureka/api/generate/song"
+name = "Mureka 9.5 Song"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

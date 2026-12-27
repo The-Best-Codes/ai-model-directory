@@ -2,6 +2,9 @@ id = "mureka/stem"
 name = "Mureka Stem Separation"
 release_date = "1794268800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
 output = [ "audio" ]

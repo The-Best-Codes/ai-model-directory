@@ -1,13 +1,12 @@
 id = "typesafe/jev-1.14.0"
 name = "Jev 1.14"
-open_weights = true
+release_date = "1792108800"
 
 [features]
 attachment = false
 
 [limit]
 context = 32000
-output = 32000
 
 [modalities]
 input = [ "text" ]

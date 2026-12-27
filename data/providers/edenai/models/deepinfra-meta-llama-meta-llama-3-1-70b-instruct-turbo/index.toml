@@ -1,6 +1,5 @@
 id = "deepinfra/meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
 name = "deepinfra/meta-llama/Meta-Llama-3.1-70B-Instruct-Turbo"
-release_date = "1767692616"
 
 [features]
 attachment = false

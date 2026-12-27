@@ -2,6 +2,9 @@ id = "mureka/transcribe"
 name = "Mureka Transcribe"
 release_date = "1783555200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
-output = [ "audio" ]
+input = [ "audio" ]
+output = [ "file" ]

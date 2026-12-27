@@ -1,19 +1,17 @@
 id = "deepinfra/google/embeddinggemma-2"
-name = "deepinfra/google/embeddinggemma-2"
-release_date = "1793065678"
+name = "google/embeddinggemma-2"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [limit]
 context = 8192
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 
 [pricing]
-cache_read = 0
 input = 0.02
-output = 0

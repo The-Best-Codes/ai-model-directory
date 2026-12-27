@@ -1,0 +1,9 @@
+id = "infinite-illustrious"
+name = "Prefect Pony XL V4.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

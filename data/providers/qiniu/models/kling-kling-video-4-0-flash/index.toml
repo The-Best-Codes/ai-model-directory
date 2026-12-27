@@ -1,0 +1,9 @@
+id = "kling/kling-video-4.0-flash"
+name = "Kling-Video-4.0-Flash"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -5,14 +5,9 @@ release_date = "1773624868"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32000
-output = 28800
 
 [modalities]
 input = [ "text" ]

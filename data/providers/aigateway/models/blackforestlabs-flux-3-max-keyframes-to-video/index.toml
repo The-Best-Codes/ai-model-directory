@@ -1,7 +1,5 @@
 id = "blackforestlabs/flux-3-max/keyframes-to-video"
 name = "FLUX 3 Max Keyframes to Video"
-open_weights = true
-release_date = "1796774400"
 
 [features]
 attachment = true

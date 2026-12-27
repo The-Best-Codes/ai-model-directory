@@ -4,14 +4,9 @@ open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 4096
-output = 3686
 
 [modalities]
 input = [ "text" ]

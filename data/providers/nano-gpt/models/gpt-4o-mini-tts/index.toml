@@ -1,0 +1,9 @@
+id = "gpt-4o-mini-tts"
+name = "GPT-4o Mini TTS"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

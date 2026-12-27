@@ -1,6 +1,5 @@
 id = "arkanecloud/ministral-8b"
 name = "arkanecloud/ministral-8b"
-release_date = "1792768060"
 
 [features]
 attachment = true

@@ -1,6 +1,6 @@
 id = "elevenlabs/scribe-v3"
 name = "Scribe v3"
-open_weights = true
+release_date = "1794960000"
 
 [features]
 attachment = true

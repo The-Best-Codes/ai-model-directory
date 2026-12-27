@@ -1,7 +1,6 @@
 id = "phala/qwen3.8-27b-uncensored"
 name = "Phala: Qwen3.8 27B Uncensored"
 open_weights = true
-release_date = "1789549583"
 
 [features]
 attachment = true

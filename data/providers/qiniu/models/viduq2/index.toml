@@ -1,0 +1,9 @@
+id = "viduq2"
+name = "Viduq2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

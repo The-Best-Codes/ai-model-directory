@@ -1,5 +1,4 @@
 id = "claude-4.5-sonnet"
-knowledge_cutoff = "1759104000"
 name = "Anthropic: Claude Sonnet 4.5"
 
 [features]

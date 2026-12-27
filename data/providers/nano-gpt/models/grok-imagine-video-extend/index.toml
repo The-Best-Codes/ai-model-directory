@@ -1,0 +1,9 @@
+id = "grok-imagine-video-extend"
+name = "Grok Imagine Extend Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

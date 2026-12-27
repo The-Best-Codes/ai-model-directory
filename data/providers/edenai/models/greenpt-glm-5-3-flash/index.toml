@@ -1,7 +1,6 @@
 id = "greenpt/glm-5.3-flash"
 name = "greenpt/glm-5.3-flash"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = true

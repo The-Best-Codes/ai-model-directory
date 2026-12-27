@@ -1,6 +1,5 @@
 id = "greenpt/glm-5.2-honey"
 name = "greenpt/glm-5.2-honey"
-release_date = "1791839241"
 
 [features]
 attachment = false

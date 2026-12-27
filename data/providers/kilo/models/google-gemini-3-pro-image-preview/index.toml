@@ -14,7 +14,7 @@ context = 65536
 output = 32768
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]

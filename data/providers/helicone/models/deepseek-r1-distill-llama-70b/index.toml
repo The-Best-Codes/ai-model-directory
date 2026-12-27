@@ -1,5 +1,4 @@
 id = "deepseek-r1-distill-llama-70b"
-knowledge_cutoff = "1737331200"
 name = "DeepSeek R1 Distill Llama 70B"
 
 [features]

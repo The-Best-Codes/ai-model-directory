@@ -1,6 +1,5 @@
 id = "qwen/qwen-mt-plus"
 name = "qwen/qwen-mt-plus"
-release_date = "1785412138"
 
 [features]
 attachment = false

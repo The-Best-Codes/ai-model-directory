@@ -1,0 +1,9 @@
+id = "pixverse/motion-control/mimic"
+name = "PixVerse Motion Control Mimic"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

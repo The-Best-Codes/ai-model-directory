@@ -1,0 +1,9 @@
+id = "mureka-ai/mureka-o2/generate-song"
+name = "Mureka O2 Generate Song"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -2,6 +2,9 @@ id = "kling-video/v1/pro/ai-avatar"
 name = "Kling Avatar Professional"
 release_date = "1763942400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

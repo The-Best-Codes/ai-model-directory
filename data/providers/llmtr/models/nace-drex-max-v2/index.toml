@@ -1,6 +1,5 @@
 id = "nace/drex-max-v2"
 name = "Drex Max v2"
-release_date = "1798126520"
 
 [features]
 attachment = true

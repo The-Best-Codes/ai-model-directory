@@ -1,7 +1,6 @@
 id = "greenpt/qwen3.6-35b-a3b"
 name = "greenpt/qwen3.6-35b-a3b"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = true

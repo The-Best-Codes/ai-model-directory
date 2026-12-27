@@ -1,11 +1,11 @@
 id = "gemma4-31b"
 name = "Gemma 4 31B"
 open_weights = true
-release_date = "1775088000"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

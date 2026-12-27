@@ -1,0 +1,9 @@
+id = "topaz/video/upscale-creative"
+name = "Topaz Astra Video Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

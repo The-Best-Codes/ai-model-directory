@@ -1,0 +1,9 @@
+id = "topaz-transparent-upscale"
+name = "Topaz Transparent Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

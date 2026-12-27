@@ -1,0 +1,9 @@
+id = "depth-pro-2/image"
+name = "Depth Pro 2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

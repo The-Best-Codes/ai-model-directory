@@ -2,16 +2,15 @@ id = "seed-2-0-mini-260428"
 name = "seed-2-0-mini-260428"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04
-cache_write = 0.00833
-input = 0.2
-input_audio = 3
-output = 0.8
-output_audio = 0.04
+cache_read = 0.02
+cache_write = 0.008333
+input = 0.1
+input_audio = 1.5
+output = 0.4

@@ -1,7 +1,5 @@
 id = "alibaba/qwen-mt-flash"
 name = "Qwen-MT-Flash"
-open_weights = true
-release_date = "1762819200"
 
 [features]
 attachment = false

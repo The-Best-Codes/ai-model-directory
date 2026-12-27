@@ -1,0 +1,9 @@
+id = "bytedance/seedance-2.0-mini/image-to-video-spicy"
+name = "Seedance 2.0 Mini Spicy Image-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

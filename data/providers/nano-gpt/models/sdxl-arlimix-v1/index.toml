@@ -1,0 +1,9 @@
+id = "SDXL-ArliMix-v1"
+name = "SDXL ArliMix V1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

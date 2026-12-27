@@ -1,5 +1,6 @@
 id = "Amazon-FMR/Ergo-TEE"
 name = "Amazon-FMR/Ergo-TEE"
+open_weights = true
 
 [features]
 attachment = false

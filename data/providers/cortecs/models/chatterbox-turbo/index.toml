@@ -1,0 +1,10 @@
+id = "chatterbox-turbo"
+name = "chatterbox-turbo"
+release_date = "1780572962"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

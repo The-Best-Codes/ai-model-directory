@@ -1,0 +1,10 @@
+id = "seedance-2-0-image-to-video-basic"
+name = "Seedance 2.0"
+release_date = "1774915200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

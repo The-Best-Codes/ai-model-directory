@@ -1,0 +1,9 @@
+id = "pruna-ai/p-image/text-to-image-lora"
+name = "P-Image LoRA"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

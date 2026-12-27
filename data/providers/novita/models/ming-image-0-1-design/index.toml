@@ -3,14 +3,14 @@ name = "ming image 0.1 design"
 release_date = "1789699451"
 
 [features]
-attachment = true
+attachment = false
 reasoning = false
 structured_output = false
 tool_call = false
 
 [modalities]
-input = [ "audio", "image", "text", "video" ]
-output = [ "audio", "image", "text", "video" ]
+input = [ "text" ]
+output = [ "image" ]
 
 [pricing]
 input = 0

@@ -1,0 +1,9 @@
+id = "mureka-ai/describe-song"
+name = "Mureka Describe Song"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

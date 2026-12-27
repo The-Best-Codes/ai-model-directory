@@ -1,6 +1,7 @@
 id = "google/nano-banana-2-lite"
 name = "Nano Banana 2 Lite"
 open_weights = false
+release_date = "1782864000"
 
 [features]
 attachment = false

@@ -1,6 +1,5 @@
 id = "greenpt/glm-5.2-ponytail-ultra"
 name = "greenpt/glm-5.2-ponytail-ultra"
-release_date = "1791839241"
 
 [features]
 attachment = false

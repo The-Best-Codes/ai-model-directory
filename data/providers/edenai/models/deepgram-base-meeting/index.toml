@@ -1,0 +1,12 @@
+id = "deepgram/base-meeting"
+name = "deepgram/base-meeting"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

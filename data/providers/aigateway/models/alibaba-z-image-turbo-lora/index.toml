@@ -1,7 +1,5 @@
 id = "alibaba/z-image-turbo-lora"
 name = "Z Image Turbo Lora"
-open_weights = true
-release_date = "1777334400"
 
 [features]
 attachment = false

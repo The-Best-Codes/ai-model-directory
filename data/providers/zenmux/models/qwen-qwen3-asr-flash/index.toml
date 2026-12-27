@@ -12,3 +12,4 @@ output = 65536
 
 [modalities]
 input = [ "audio" ]
+output = [ "text" ]

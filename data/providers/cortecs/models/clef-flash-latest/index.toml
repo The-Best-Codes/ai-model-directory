@@ -1,0 +1,15 @@
+id = "clef-flash:latest"
+name = "clef-flash:latest"
+release_date = "1791539311"
+
+[features]
+attachment = false
+
+[limit]
+context = 66000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.035

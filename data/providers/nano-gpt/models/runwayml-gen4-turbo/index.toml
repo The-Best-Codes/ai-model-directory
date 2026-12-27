@@ -1,0 +1,9 @@
+id = "runwayml/gen4-turbo"
+name = "Runway Gen-4 Turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

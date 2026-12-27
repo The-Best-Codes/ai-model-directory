@@ -1,12 +1,5 @@
 id = "bytedance-seed/seedream-5.0-lite"
 name = "bytedance-seed/seedream-5.0-lite"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "image" ]
-
-[pricing]
-output = 0.07

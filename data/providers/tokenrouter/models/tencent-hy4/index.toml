@@ -1,11 +1,7 @@
 id = "tencent/hy4"
 name = "tencent/hy4"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

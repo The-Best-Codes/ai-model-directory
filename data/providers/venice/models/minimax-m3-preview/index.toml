@@ -1,5 +1,6 @@
 id = "minimax-m3-preview"
 name = "MiniMax M3 Preview"
+open_weights = true
 release_date = "1781222400"
 
 [features]

@@ -1,7 +1,5 @@
 id = "kuaishou/kling-video-o3-standard-image-to-video"
 name = "Kling O3 Image to Video [Pro] (Standard)"
-open_weights = true
-release_date = "1797638400"
 
 [features]
 attachment = true

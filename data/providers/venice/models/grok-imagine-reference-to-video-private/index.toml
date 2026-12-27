@@ -1,0 +1,10 @@
+id = "grok-imagine-reference-to-video-private"
+name = "Grok Imagine R2V"
+release_date = "1776211200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

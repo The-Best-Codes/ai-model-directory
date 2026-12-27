@@ -1,13 +1,10 @@
 id = "qwen/qwen3-reranker-0.6b"
 name = "Qwen3 Reranker 0.6B"
-release_date = "1794009600"
+open_weights = true
 
 [features]
 attachment = false
 reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32768

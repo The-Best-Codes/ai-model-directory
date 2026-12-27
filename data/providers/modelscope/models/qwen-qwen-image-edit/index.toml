@@ -1,7 +1,7 @@
 id = "Qwen/Qwen-Image-Edit"
 name = "Qwen-Image-Edit"
 open_weights = true
-release_date = "1760111983"
+release_date = "1755417492"
 
 [features]
 attachment = true

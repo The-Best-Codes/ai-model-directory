@@ -1,11 +1,12 @@
 id = "parallel/parallel"
 name = "Parallel"
-release_date = "1794019665"
 
 [features]
 attachment = false
 reasoning = true
 structured_output = true
+temperature = true
+tool_call = false
 
 [limit]
 context = 20000
@@ -13,7 +14,3 @@ context = 20000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

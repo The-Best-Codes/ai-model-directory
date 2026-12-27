@@ -1,0 +1,9 @@
+id = "bernini-r-video"
+name = "Bernini R Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -2,6 +2,9 @@ id = "klingai/video-v2-6-motion-control"
 name = "Kling 2.6 Motion Control"
 release_date = "1781049600"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "text", "video" ]
 output = [ "video" ]

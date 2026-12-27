@@ -1,0 +1,10 @@
+id = "alibaba/wan-3.0-prime"
+name = "Wan3.0-Video-Prime"
+release_date = "1787184000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "video" ]

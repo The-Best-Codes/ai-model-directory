@@ -1,0 +1,10 @@
+id = "kling-o3-pro-reference-to-video"
+name = "Kling O3 Pro R2V"
+release_date = "1773014400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "zai-org/glm-5.3-prime"
 name = "GLM-5.3-Prime"
-open_weights = true
 release_date = "1789948800"
 
 [features]

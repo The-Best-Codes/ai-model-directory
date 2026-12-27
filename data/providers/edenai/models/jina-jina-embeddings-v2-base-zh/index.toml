@@ -1,0 +1,17 @@
+id = "jina/jina-embeddings-v2-base-zh"
+name = "jina/jina-embeddings-v2-base-zh"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05

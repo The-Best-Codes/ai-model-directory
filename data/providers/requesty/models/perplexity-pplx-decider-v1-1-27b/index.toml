@@ -1,0 +1,9 @@
+id = "perplexity/pplx-decider-v1.1-27b"
+name = "perplexity/pplx-decider-v1.1-27b"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

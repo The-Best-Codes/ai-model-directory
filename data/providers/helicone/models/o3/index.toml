@@ -1,10 +1,8 @@
 id = "o3"
-knowledge_cutoff = "1717200000"
 name = "OpenAI o3"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = false
 tool_call = true

@@ -1,0 +1,9 @@
+id = "kandinsky/video-sr-2.0"
+name = "Kandinsky Video SR 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

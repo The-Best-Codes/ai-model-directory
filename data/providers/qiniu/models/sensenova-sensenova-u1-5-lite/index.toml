@@ -1,0 +1,10 @@
+id = "sensenova/sensenova-u1.5-lite"
+name = "SenseNova-U1.5-Lite"
+release_date = "1787270400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

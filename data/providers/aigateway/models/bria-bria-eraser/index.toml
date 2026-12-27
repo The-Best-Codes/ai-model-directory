@@ -1,7 +1,5 @@
 id = "bria/bria-eraser"
 name = "Bria Eraser"
-open_weights = true
-release_date = "1794960000"
 
 [features]
 attachment = true

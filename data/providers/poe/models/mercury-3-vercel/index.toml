@@ -1,11 +1,9 @@
 id = "mercury-3-vercel"
 name = "Mercury-3-Vercel"
-release_date = "1792703963"
 
 [features]
 attachment = false
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]
