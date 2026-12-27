@@ -1,9 +1,6 @@
 id = "Doubao-Seedance-2-5-260628"
 name = "Doubao-Seedance-2-5-260628"
-release_date = "1791965337"
-
-[limit]
-context = 1048576
+release_date = "1782604800"
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]

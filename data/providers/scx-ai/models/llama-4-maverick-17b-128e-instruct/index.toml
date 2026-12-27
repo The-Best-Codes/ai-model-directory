@@ -1,7 +1,6 @@
 id = "Llama-4-Maverick-17B-128E-Instruct"
 name = "Llama-4-Maverick-17B-128E-Instruct"
 open_weights = true
-release_date = "1712000000"
 
 [features]
 attachment = true

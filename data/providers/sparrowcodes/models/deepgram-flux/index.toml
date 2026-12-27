@@ -1,0 +1,6 @@
+id = "deepgram/flux"
+name = "Deepgram Flux"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

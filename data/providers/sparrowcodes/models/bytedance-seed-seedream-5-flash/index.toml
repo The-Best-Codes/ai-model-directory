@@ -1,0 +1,6 @@
+id = "bytedance-seed/seedream-5-flash"
+name = "Seedream 5.0 Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

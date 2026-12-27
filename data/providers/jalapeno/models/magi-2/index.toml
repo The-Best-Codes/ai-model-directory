@@ -1,9 +1,6 @@
 id = "MAGI-2"
 name = "MAGI-2"
-release_date = "1797846889"
-
-[limit]
-context = 1
+release_date = "1795564800"
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
