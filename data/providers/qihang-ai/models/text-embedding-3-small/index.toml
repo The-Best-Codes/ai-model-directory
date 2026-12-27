@@ -1,7 +1,0 @@
-id = "text-embedding-3-small"
-name = "text-embedding-3-small"
-release_date = "1706140800"
-
-[pricing]
-input = 0.0060001132
-output = 0.0060001132

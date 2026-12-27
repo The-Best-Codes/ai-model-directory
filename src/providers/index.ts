@@ -66,6 +66,7 @@ import { electronhubProvider } from "./electronhub.ts";
 import { empiriolabsProvider } from "./empiriolabs.ts";
 import { engyProvider } from "./engy.ts";
 import { entrimProvider } from "./entrim.ts";
+import { evensailProvider } from "./evensail.ts";
 import { ezkielynaProvider } from "./ezkielyna.ts";
 import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
@@ -166,7 +167,6 @@ import { poeProvider } from "./poe.ts";
 import { powerspringProvider } from "./powerspring.ts";
 import { primeProvider } from "./prime.ts";
 import { proxystacksProvider } from "./proxystacks.ts";
-import { qihangAiProvider } from "./qihang-ai.ts";
 import { qiniuProvider } from "./qiniu.ts";
 import { quiverProvider } from "./quiver.ts";
 import { raylineProvider } from "./rayline.ts";
@@ -310,6 +310,7 @@ export const providers: ProviderDefinition[] = [
   empiriolabsProvider,
   engyProvider,
   entrimProvider,
+  evensailProvider,
   ezkielynaProvider,
   fastinoProvider,
   fastrouterProvider,
@@ -410,7 +411,6 @@ export const providers: ProviderDefinition[] = [
   powerspringProvider,
   primeProvider,
   proxystacksProvider,
-  qihangAiProvider,
   qiniuProvider,
   quiverProvider,
   raylineProvider,
