@@ -1,5 +1,5 @@
 id = "cohere/rerank-5-fast"
-name = "rerank-5-fast"
+name = "Rerank 5 Fast"
 open_weights = false
 
 [features]

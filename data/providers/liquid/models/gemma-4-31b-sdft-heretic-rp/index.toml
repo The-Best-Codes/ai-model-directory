@@ -1,6 +1,6 @@
 id = "gemma-4-31b-sdft-heretic-rp"
 name = "gemma-4-31b-sdft-heretic-rp"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.153120105
-input = 0.30624021
-output = 0.30624021
+cache_read = 0.153027234
+input = 0.306054468
+output = 0.306054468

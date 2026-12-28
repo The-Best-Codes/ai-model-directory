@@ -1,5 +1,5 @@
 id = "sarvamai/sarvam-m"
-name = "sarvamai/sarvam-m"
+name = "Sarvam M"
 open_weights = true
 
 [features]

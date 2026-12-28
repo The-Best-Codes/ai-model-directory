@@ -1,5 +1,5 @@
 id = "reflection/beam-1.0"
-name = "Beam"
+name = "Beam 1.0"
 open_weights = true
 
 [features]

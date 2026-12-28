@@ -1,5 +1,5 @@
 id = "decision-models/baseten-elephant-9b-latest"
-name = "elephant-1"
+name = "Elephant 1"
 open_weights = false
 
 [features]

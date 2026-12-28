@@ -1,0 +1,5 @@
+id = "qwen-3.6-plus-uncensored"
+name = "qwen-3.6-plus-uncensored"
+
+[features]
+tool_call = true

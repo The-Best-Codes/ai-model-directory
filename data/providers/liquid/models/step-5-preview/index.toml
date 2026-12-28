@@ -1,6 +1,6 @@
 id = "step-5-preview"
 name = "step-5-preview"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0500693
-input = 1.001386
-output = 2.7037422
+cache_read = 0.0501035
+input = 1.00207
+output = 2.705589

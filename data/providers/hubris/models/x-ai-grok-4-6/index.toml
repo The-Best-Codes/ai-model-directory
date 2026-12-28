@@ -1,6 +1,6 @@
 id = "x-ai/grok-4.6"
 name = "SpaceXSI: Grok 4.6"
-release_date = "1797275438"
+release_date = "1798416127"
 
 [features]
 attachment = true

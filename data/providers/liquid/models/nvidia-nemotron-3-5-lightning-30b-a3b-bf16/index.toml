@@ -1,6 +1,6 @@
 id = "nvidia-nemotron-3.5-lightning-30b-a3b-bf16"
 name = "nvidia-nemotron-3.5-lightning-30b-a3b-bf16"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.025057575
-input = 0.025057575
-output = 0.1002303
+cache_read = 0.025044675
+input = 0.025044675
+output = 0.1001787

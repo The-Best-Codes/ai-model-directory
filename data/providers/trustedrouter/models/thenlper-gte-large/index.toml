@@ -1,5 +1,5 @@
 id = "thenlper/gte-large"
-name = "gte-large"
+name = "GTE Large"
 open_weights = true
 
 [features]
@@ -14,7 +14,6 @@ context = 512
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
 input = 0.01055

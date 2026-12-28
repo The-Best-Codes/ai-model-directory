@@ -1,5 +1,5 @@
 id = "inworld-ai/realtime-tts-2"
-name = "realtime-tts-2"
+name = "Realtime TTS 2"
 open_weights = false
 
 [features]

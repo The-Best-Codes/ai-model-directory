@@ -1,5 +1,5 @@
 id = "google/gemma-4-31b-it-turbo"
-name = "google/gemma-4-31B-it-turbo"
+name = "Gemma 4 31B IT Turbo"
 open_weights = true
 
 [features]

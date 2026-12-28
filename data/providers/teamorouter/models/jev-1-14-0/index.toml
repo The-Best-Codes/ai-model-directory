@@ -5,5 +5,5 @@ name = "Jev 1.14.0"
 context = 64000
 
 [pricing]
-input = 0.084
+input = 0.084042
 output = 0

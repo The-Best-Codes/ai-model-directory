@@ -1,6 +1,6 @@
 id = "nex-agi/nex-ic"
 name = "Nex AGI: Nex-IC"
-release_date = "1797615301"
+release_date = "1798423412"
 
 [features]
 attachment = true

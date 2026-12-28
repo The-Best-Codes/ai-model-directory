@@ -1,0 +1,21 @@
+id = "tencent/kling-video-v4.5-preview"
+name = "Kling Video 4.5 Preview"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+output = 123750
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

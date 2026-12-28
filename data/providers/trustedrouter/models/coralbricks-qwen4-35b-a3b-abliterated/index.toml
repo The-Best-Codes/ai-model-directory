@@ -1,5 +1,5 @@
 id = "coralbricks/qwen4-35b-a3b-abliterated"
-name = "qwen4-35b-a3b-Abliterated/Uncensored"
+name = "Qwen4 35B A3B Abliterated/Uncensored (Coral Bricks)"
 open_weights = true
 
 [features]

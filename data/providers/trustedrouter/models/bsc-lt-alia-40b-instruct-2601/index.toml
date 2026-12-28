@@ -1,5 +1,5 @@
 id = "bsc-lt/alia-40b-instruct-2601"
-name = "alia-salamandra:40b"
+name = "Alia Salamandra 40B Instruct 2601"
 open_weights = false
 
 [features]

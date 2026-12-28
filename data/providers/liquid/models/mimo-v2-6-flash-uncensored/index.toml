@@ -1,6 +1,6 @@
 id = "mimo-v2.6-flash-uncensored"
 name = "mimo-v2.6-flash-uncensored"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.199386684
-input = 0.499716
-output = 1.499148
+cache_read = 0.199141898
+input = 0.4991025
+output = 1.4973075

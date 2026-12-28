@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1214-ultra-chat"
-name = "DeepSeek-V4.1-Flash-ultra-chat"
+name = "DeepSeek V4.1 Flash 1214 Ultra Chat"
 open_weights = true
 
 [features]

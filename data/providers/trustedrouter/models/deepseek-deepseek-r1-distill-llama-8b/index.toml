@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-r1-distill-llama-8b"
-name = "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+name = "DeepSeek R1 Distill Llama 8B"
 open_weights = true
 
 [features]

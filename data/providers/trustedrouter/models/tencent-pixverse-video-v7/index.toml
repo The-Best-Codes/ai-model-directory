@@ -1,0 +1,21 @@
+id = "tencent/pixverse-video-v7"
+name = "PixVerse V7"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+output = 66669
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

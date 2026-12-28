@@ -1,5 +1,5 @@
 id = "nvidia/acemath-7b-instruct"
-name = "nvidia/AceMath-7B-Instruct"
+name = "AceMath 7B Instruct"
 open_weights = true
 
 [features]

@@ -1,5 +1,5 @@
 id = "voyage/voyage-large-2-instruct"
-name = "voyage-large-2-instruct"
+name = "Voyage Large 2 Instruct"
 open_weights = false
 
 [features]

@@ -1,5 +1,5 @@
 id = "baai/bge-base-en-v1.5"
-name = "bge-base-en-v1.5"
+name = "BGE Base EN v1.5"
 open_weights = true
 
 [features]
@@ -14,7 +14,6 @@ context = 512
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
 input = 0.01

@@ -1,5 +1,5 @@
 id = "allenai/tulu-2-13b"
-name = "allenai/tulu-2-13b"
+name = "Tulu 2 13B"
 open_weights = true
 
 [features]

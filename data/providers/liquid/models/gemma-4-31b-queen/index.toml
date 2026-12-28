@@ -1,6 +1,6 @@
 id = "gemma-4-31b-queen"
 name = "gemma-4-31b-queen"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.152776314
-input = 0.305552628
-output = 0.305552628
+cache_read = 0.152850519
+input = 0.305701038
+output = 0.305701038

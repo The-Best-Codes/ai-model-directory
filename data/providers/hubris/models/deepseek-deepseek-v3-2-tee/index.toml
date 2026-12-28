@@ -1,6 +1,6 @@
 id = "deepseek/deepseek-v3.2:tee"
 name = "DeepSeek: DeepSeek V3.2 (TEE)"
-release_date = "1798336941"
+release_date = "1798348047"
 
 [features]
 attachment = false
@@ -18,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.199457417482
-input = 0.399036381227
-output = 0.6444382861
+cache_read = 0.457500133701
+input = 2.17883830944
+output = 7.21158287267

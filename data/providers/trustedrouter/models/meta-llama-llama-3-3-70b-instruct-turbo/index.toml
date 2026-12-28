@@ -1,5 +1,5 @@
 id = "meta-llama/llama-3.3-70b-instruct-turbo"
-name = "meta-llama/Llama-3.3-70B-Instruct-Turbo"
+name = "Llama 3.3 70B Instruct Turbo"
 open_weights = true
 
 [features]

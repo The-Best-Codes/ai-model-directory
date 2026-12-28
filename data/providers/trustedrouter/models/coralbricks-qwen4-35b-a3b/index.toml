@@ -1,5 +1,5 @@
 id = "coralbricks/qwen4-35b-a3b"
-name = "qwen4-35b-a3b"
+name = "Qwen4 35B A3B (Coral Bricks)"
 open_weights = true
 
 [features]

@@ -1,6 +1,6 @@
 id = "nemotron-3.5-super-vl"
 name = "nemotron-3.5-super-vl"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02002062
-input = 0.15015465
-output = 0.5005155
+cache_read = 0.01995558
+input = 0.14966685
+output = 0.46895613

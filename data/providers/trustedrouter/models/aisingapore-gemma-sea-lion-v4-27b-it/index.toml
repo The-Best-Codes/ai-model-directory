@@ -1,5 +1,5 @@
 id = "aisingapore/gemma-sea-lion-v4-27b-it"
-name = "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
+name = "Gemma Sea Lion v4 27B IT"
 open_weights = false
 
 [features]

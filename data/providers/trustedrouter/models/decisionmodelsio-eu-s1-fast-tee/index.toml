@@ -1,0 +1,16 @@
+id = "decisionmodelsio-eu/s1-fast-tee"
+name = "Decision Models s1-fast-tee (EU)"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 16192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.053805
+output = 0

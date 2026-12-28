@@ -2,7 +2,7 @@ id = "kimi-k3.1-pro-abliterated"
 name = "kimi-k3.1-pro-abliterated"
 
 [pricing]
-cache_read = 0.25
-cache_write = 3
-input = 3
-output = 5.25
+cache_read = 0.14
+cache_write = 1.4
+input = 1.4
+output = 2.8

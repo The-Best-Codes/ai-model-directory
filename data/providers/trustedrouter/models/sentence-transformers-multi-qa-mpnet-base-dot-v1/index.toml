@@ -1,5 +1,5 @@
 id = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
-name = "multi-qa-mpnet-base-dot-v1"
+name = "Multi QA MPNet Base Dot v1"
 open_weights = true
 
 [features]
@@ -14,7 +14,6 @@ context = 512
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
 input = 0.01

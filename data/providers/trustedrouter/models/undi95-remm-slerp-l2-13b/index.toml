@@ -1,5 +1,5 @@
 id = "undi95/remm-slerp-l2-13b"
-name = "ReMM-SLerp"
+name = "ReMM SLerp L2 13B"
 open_weights = false
 
 [features]

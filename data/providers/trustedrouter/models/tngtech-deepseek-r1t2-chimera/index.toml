@@ -1,5 +1,5 @@
 id = "tngtech/deepseek-r1t2-chimera"
-name = "tngtech/DeepSeek-TNG-R1T2-Chimera"
+name = "DeepSeek TNG R1T2 Chimera"
 open_weights = true
 
 [features]

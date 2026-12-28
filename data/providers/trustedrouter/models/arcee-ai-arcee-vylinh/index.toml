@@ -1,5 +1,5 @@
 id = "arcee-ai/arcee-vylinh"
-name = "arcee-ai/Arcee-VyLinh"
+name = "Arcee VyLinh"
 open_weights = true
 
 [features]

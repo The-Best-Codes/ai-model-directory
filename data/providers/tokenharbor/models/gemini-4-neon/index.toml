@@ -5,7 +5,7 @@ name = "Gemini 4 Neon"
 attachment = true
 
 [limit]
-context = 1000000
+context = 1048576
 output = 128000
 
 [modalities]

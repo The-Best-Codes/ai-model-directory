@@ -1,5 +1,5 @@
 id = "moonshotai/kimi-k2-thinking"
-name = "kimi-k2-thinking"
+name = "Kimi K2 Thinking"
 open_weights = true
 
 [features]

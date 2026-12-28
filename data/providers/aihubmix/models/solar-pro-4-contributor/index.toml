@@ -3,9 +3,9 @@ name = "solar-pro-4-contributor"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+reasoning = true
+structured_output = true
+tool_call = true
 
 [modalities]
 input = [ "text" ]

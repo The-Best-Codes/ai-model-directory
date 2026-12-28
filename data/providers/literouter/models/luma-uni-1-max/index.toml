@@ -1,0 +1,5 @@
+id = "luma-uni-1-max"
+name = "luma-uni-1-max (Image)"
+
+[modalities]
+output = [ "image" ]

@@ -1,5 +1,5 @@
 id = "microsoft/nextcoder-7b"
-name = "microsoft/NextCoder-7B"
+name = "NextCoder 7B"
 open_weights = true
 
 [features]

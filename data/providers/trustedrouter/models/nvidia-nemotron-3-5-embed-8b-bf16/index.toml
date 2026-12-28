@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3.5-embed-8b-bf16"
-name = "Nemotron-3.5-Embed-8B-BF16"
+name = "Nemotron 3.5 Embed 8B BF16"
 open_weights = true
 
 [features]

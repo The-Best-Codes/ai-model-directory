@@ -1,6 +1,6 @@
 id = "MiniMax-H3-Lite"
 name = "MiniMax-H3-Lite"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [limit]
 context = 20000

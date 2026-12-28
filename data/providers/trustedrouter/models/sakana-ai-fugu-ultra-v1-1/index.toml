@@ -1,5 +1,5 @@
 id = "sakana-ai/fugu-ultra-v1.1"
-name = "fugu-ultra-v1.1"
+name = "Fugu Ultra v1.1"
 open_weights = false
 
 [features]

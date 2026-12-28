@@ -1,0 +1,5 @@
+id = "anubis-70b-v1.2"
+name = "anubis-70b-v1.2"
+
+[features]
+tool_call = true

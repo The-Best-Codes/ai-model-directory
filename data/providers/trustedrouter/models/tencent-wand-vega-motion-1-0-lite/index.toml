@@ -1,0 +1,21 @@
+id = "tencent/wand-vega-motion-1.0-lite"
+name = "WAND Vega Motion 1.0 Lite"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+output = 500000
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

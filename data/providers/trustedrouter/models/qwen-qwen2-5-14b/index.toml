@@ -1,5 +1,5 @@
 id = "qwen/qwen2.5-14b"
-name = "Qwen/Qwen2.5-14B"
+name = "Qwen2.5 14B"
 open_weights = true
 
 [features]

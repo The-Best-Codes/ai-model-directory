@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-name = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+name = "Nemotron 3 Nano Omni 30B A3B Reasoning"
 open_weights = true
 
 [features]

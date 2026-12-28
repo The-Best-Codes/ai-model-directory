@@ -1,5 +1,5 @@
 id = "liquid/lfm3-1.7b"
-name = "lfm3-1.7b"
+name = "LFM3 1.7B"
 open_weights = false
 
 [features]

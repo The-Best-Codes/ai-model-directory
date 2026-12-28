@@ -1,5 +1,5 @@
 id = "mistralai/codestral-embed"
-name = "codestral-embed"
+name = "Codestral Embed"
 open_weights = false
 
 [features]

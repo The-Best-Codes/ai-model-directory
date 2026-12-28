@@ -1,0 +1,20 @@
+id = "tencent/kinfra-vl-embedding-8b"
+name = "Kinfra VL Embedding 8B"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.08862
+output = 0

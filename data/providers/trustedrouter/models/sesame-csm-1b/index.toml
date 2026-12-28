@@ -1,5 +1,5 @@
 id = "sesame/csm-1b"
-name = "csm-1b"
+name = "CSM 1B"
 open_weights = true
 
 [features]

@@ -1,0 +1,5 @@
+id = "tts-qwen3-0-6b"
+name = "tts-qwen3-0-6b (Text to speech)"
+
+[modalities]
+output = [ "audio" ]
