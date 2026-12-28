@@ -1,5 +1,5 @@
 id = "allenai/tulu-v2.5-dpo-13b-uf-mean"
-name = "allenai/tulu-v2.5-dpo-13b-uf-mean"
+name = "Tulu V2.5 DPO 13B UF Mean"
 open_weights = true
 
 [features]

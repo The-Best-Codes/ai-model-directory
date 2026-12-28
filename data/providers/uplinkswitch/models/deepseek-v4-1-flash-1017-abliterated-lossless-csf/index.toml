@@ -1,0 +1,5 @@
+id = "deepseek-v4.1-flash-1017-abliterated-lossless-csf"
+name = "deepseek-v4.1-flash-1017-abliterated-lossless-csf"
+
+[features]
+tool_call = true

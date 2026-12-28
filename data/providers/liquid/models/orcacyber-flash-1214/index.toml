@@ -1,6 +1,6 @@
 id = "orcacyber-flash-1214"
 name = "orcacyber-flash-1214"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2998176
-input = 1.5990272
-output = 3.1980544
+cache_read = 0.3004731
+input = 1.6025232
+output = 3.2050464

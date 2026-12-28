@@ -1,5 +1,5 @@
 id = "ibm-granite/granite-4.0-h-micro"
-name = "@cf/ibm-granite/granite-4.0-h-micro"
+name = "Granite 4.0 H Micro"
 open_weights = true
 
 [features]

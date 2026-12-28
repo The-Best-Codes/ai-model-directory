@@ -1,0 +1,5 @@
+id = "qwen3.5-27b-bluestar-v3-derestricted"
+name = "qwen3.5-27b-bluestar-v3-derestricted"
+
+[features]
+tool_call = true

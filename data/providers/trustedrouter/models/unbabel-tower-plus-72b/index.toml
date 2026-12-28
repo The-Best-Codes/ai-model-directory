@@ -1,5 +1,5 @@
 id = "unbabel/tower-plus-72b"
-name = "Unbabel/Tower-Plus-72B"
+name = "Tower Plus 72B"
 open_weights = true
 
 [features]

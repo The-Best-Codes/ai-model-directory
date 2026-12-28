@@ -1,0 +1,12 @@
+id = "gemini-3.5-flash-lite"
+name = "Gemini 3.5 Flash Lite"
+release_date = "1784592000"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.3
+output = 2.49999999999

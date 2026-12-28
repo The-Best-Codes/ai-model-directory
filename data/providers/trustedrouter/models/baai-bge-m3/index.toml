@@ -1,5 +1,5 @@
 id = "baai/bge-m3"
-name = "bge-m3"
+name = "BGE M3"
 open_weights = true
 
 [features]
@@ -14,7 +14,6 @@ context = 8192
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
 input = 0.01055

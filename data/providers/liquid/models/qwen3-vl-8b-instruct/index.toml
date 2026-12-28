@@ -1,6 +1,6 @@
 id = "qwen3-vl-8b-instruct"
 name = "qwen3-vl-8b-instruct"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -8,8 +8,8 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 262144
-input = 262144
+context = 32768
+input = 32768
 output = 32768
 
 [modalities]
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24970875
-input = 0.24970875
-output = 0.74912625
+cache_read = 0.12027
+input = 0.2505625
+output = 0.7516875

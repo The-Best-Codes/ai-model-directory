@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash-ultra-chat"
-name = "GLM-5.3-Flash-ultra-chat"
+name = "GLM 5.3 Flash Ultra Chat"
 open_weights = true
 
 [features]

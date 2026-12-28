@@ -1,5 +1,5 @@
 id = "z-ai/bpo"
-name = "zai-org/BPO"
+name = "BPO"
 open_weights = true
 
 [features]

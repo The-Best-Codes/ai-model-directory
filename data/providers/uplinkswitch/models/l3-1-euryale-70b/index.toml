@@ -1,0 +1,5 @@
+id = "l3.1-euryale-70b"
+name = "l3.1-euryale-70b"
+
+[features]
+tool_call = true

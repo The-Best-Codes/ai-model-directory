@@ -1,5 +1,5 @@
 id = "resembleai/chatterbox-turbo"
-name = "chatterbox-turbo"
+name = "Chatterbox Turbo"
 open_weights = false
 
 [features]

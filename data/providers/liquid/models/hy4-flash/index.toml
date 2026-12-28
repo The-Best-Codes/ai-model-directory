@@ -1,6 +1,6 @@
 id = "hy4-flash"
 name = "hy4-flash"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.034972035
-input = 0.034972035
-output = 0.140387741
+cache_read = 0.0350728
+input = 0.0350728
+output = 0.14079224

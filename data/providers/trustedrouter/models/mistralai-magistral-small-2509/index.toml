@@ -1,5 +1,5 @@
 id = "mistralai/magistral-small-2509"
-name = "magistral-small-2509"
+name = "Magistral Small 2509"
 open_weights = true
 
 [features]

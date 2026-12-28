@@ -1,0 +1,21 @@
+id = "tencent/wand-vega-video-1.8-flash"
+name = "WAND Vega 1.8 flash"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+output = 112500
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

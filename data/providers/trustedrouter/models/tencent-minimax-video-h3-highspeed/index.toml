@@ -1,0 +1,21 @@
+id = "tencent/minimax-video-h3-highspeed"
+name = "MiniMax H3 Highspeed"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+output = 100000
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

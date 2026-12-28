@@ -1,5 +1,5 @@
 id = "sentence-transformers/paraphrase-minilm-l6-v2"
-name = "paraphrase-MiniLM-L6-v2"
+name = "Paraphrase MiniLM L6 v2"
 open_weights = true
 
 [features]
@@ -14,7 +14,6 @@ context = 512
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
 input = 0.01

@@ -1,5 +1,5 @@
 id = "cohere/command-r7b-12-2024"
-name = "command-r7b-12-2024"
+name = "Command R7B (12-2024)"
 open_weights = false
 
 [features]

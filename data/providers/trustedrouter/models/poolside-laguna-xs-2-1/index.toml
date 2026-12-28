@@ -1,5 +1,5 @@
 id = "poolside/laguna-xs-2.1"
-name = "poolside/laguna-xs-2.1"
+name = "Laguna XS 2.1"
 open_weights = false
 
 [features]

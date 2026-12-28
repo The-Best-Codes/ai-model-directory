@@ -1,0 +1,5 @@
+id = "lumimaid-v0.2-8b"
+name = "lumimaid-v0.2-8b"
+
+[features]
+tool_call = true

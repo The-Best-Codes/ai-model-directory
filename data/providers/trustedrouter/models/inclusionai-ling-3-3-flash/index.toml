@@ -1,5 +1,5 @@
 id = "inclusionai/ling-3.3-flash"
-name = "inclusionAI/Ling-3.3-flash"
+name = "Ling 3.3 Flash"
 open_weights = false
 
 [features]

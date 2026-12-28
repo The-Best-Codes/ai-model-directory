@@ -1,6 +1,6 @@
 id = "deepseek-v4-pro-20260423"
 name = "deepseek-v4-pro-20260423"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1000652
-input = 1.3008476
-output = 2.6016952
+cache_read = 0.1000154
+input = 1.3002002
+output = 2.6004004

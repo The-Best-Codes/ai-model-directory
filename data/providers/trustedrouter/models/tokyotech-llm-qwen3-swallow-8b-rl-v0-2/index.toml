@@ -1,5 +1,5 @@
 id = "tokyotech-llm/qwen3-swallow-8b-rl-v0.2"
-name = "tokyotech-llm/Qwen3-Swallow-8B-RL-v0.2"
+name = "Qwen3 Swallow 8B RL v0.2"
 open_weights = true
 
 [features]

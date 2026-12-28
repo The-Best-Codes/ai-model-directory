@@ -1,5 +1,5 @@
 id = "qwen/qwen3-embedding-0.6b"
-name = "Qwen3-Embedding-0.6B"
+name = "Qwen3 Embedding 0.6B"
 open_weights = true
 
 [features]
@@ -14,7 +14,6 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
 input = 0.01055

@@ -1,6 +1,6 @@
 id = "aion-rp-llama-3.1-8b"
 name = "aion-rp-llama-3.1-8b"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3994908
-input = 0.7989816
-output = 1.5979632
+cache_read = 0.3999768
+input = 0.7999536
+output = 1.5999072

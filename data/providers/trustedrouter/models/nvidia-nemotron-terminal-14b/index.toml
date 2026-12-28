@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-terminal-14b"
-name = "nvidia/Nemotron-Terminal-14B"
+name = "Nemotron Terminal 14B"
 open_weights = true
 
 [features]

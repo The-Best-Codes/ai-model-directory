@@ -1,5 +1,5 @@
 id = "mistralai/mistral-small-3.1-24b-instruct-2503"
-name = "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+name = "Mistral Small 3.1 24B Instruct 2503"
 open_weights = true
 
 [features]

@@ -1,5 +1,5 @@
 id = "sentence-transformers/clip-vit-b-32"
-name = "clip-ViT-B-32"
+name = "CLIP ViT B 32"
 open_weights = true
 
 [features]

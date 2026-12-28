@@ -2,6 +2,6 @@ id = "qwen3.8-max"
 name = "qwen3.8-max"
 
 [pricing]
-cache_read = 0.196840633285
-input = 1.57472089088
-output = 4.72416058496
+cache_read = 0.197533767385
+input = 1.58026594899
+output = 4.74079575191

@@ -1,5 +1,5 @@
 id = "z-ai/agentlm-7b"
-name = "zai-org/agentlm-7b"
+name = "AgentLM 7B"
 open_weights = true
 
 [features]

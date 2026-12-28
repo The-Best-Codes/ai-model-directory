@@ -1,6 +1,6 @@
 id = "tongyi-embedding-vision-flash"
 name = "tongyi-embedding-vision-flash"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [limit]
 context = 1024

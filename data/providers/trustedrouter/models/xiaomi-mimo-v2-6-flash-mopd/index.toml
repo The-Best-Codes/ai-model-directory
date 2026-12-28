@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-flash-mopd"
-name = "XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+name = "MiMo V2.6 Flash MOPD"
 open_weights = true
 
 [features]

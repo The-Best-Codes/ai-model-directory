@@ -1,5 +1,5 @@
 id = "deepcogito/cogito-v1-preview-llama-3b"
-name = "deepcogito/cogito-v1-preview-llama-3B"
+name = "Cogito V1 Preview Llama 3B"
 open_weights = true
 
 [features]

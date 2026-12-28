@@ -1,9 +1,0 @@
-id = "nano-banana-flash"
-name = "nano-banana-flash"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

@@ -1,6 +1,6 @@
 id = "muse-spark-open-816b-a42b:baseten"
 name = "muse-spark-open-816b-a42b:baseten"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.25164125
-input = 1.25164125
-output = 4.25558025
+cache_read = 1.251685
+input = 1.251685
+output = 4.255729

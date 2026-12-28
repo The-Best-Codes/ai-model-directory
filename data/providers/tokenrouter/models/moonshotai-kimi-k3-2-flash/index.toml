@@ -1,0 +1,15 @@
+id = "moonshotai/kimi-k3.2-flash"
+name = "moonshotai/kimi-k3.2-flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.006
+cache_write = 0.3
+input = 0.3
+output = 1.2

@@ -1,5 +1,5 @@
 id = "huggingfaceh4/zephyr-7b-beta"
-name = "HuggingFaceH4/zephyr-7b-beta"
+name = "Zephyr 7B Beta"
 open_weights = true
 
 [features]

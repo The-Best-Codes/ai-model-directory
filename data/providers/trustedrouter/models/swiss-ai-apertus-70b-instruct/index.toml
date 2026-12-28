@@ -1,5 +1,5 @@
 id = "swiss-ai/apertus-70b-instruct"
-name = "apertus-70b"
+name = "Apertus 70B Instruct"
 open_weights = false
 
 [features]

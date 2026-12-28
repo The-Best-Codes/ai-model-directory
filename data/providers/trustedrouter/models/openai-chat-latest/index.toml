@@ -1,5 +1,5 @@
 id = "openai/chat-latest"
-name = "chat-latest"
+name = "Chat Latest"
 open_weights = false
 
 [features]

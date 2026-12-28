@@ -1,0 +1,5 @@
+id = "kling-v4-flash-text-to-video"
+name = "kling-v4-flash-text-to-video (Video)"
+
+[modalities]
+output = [ "video" ]

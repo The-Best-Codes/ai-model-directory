@@ -1,0 +1,23 @@
+id = "particle-ai/particle-1"
+name = "Particle 1"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03165
+input = 0.07385
+output = 0.5275

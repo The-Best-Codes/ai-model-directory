@@ -1,0 +1,21 @@
+id = "tencent/kling-image-v4-long"
+name = "Kling Image V4 Long"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+output = 343125
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 1.688

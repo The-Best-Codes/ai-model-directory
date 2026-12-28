@@ -1,5 +1,5 @@
 id = "coralbricks/amazon-ergo-1.0-value"
-name = "amazon-ergo-1.0-value"
+name = "Amazon Ergo 1.0 Value (Coral Bricks)"
 open_weights = true
 
 [features]

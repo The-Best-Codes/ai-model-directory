@@ -1,5 +1,5 @@
 id = "minimax/synlogic-32b"
-name = "MiniMaxAI/SynLogic-32B"
+name = "SynLogic 32B"
 open_weights = true
 
 [features]

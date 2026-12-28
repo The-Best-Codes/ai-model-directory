@@ -1,5 +1,5 @@
 id = "decision-models/baseten-mammoth-27b-latest"
-name = "mammoth-1"
+name = "Mammoth 1"
 open_weights = false
 
 [features]

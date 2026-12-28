@@ -1,0 +1,17 @@
+id = "qwen-image-2.1-turbo-tl1"
+name = "Qwen Image 2.1 Turbo TL1"
+open_weights = true
+release_date = "1765440000"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

@@ -1,5 +1,5 @@
 id = "hexgrad/kokoro-82m"
-name = "Kokoro-82M"
+name = "Kokoro 82M"
 open_weights = true
 
 [features]

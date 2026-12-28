@@ -3,7 +3,7 @@ name = "R1 0528"
 
 [features]
 attachment = false
-tool_call = false
+tool_call = true
 
 [limit]
 context = 163840

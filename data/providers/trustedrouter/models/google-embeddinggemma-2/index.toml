@@ -1,5 +1,5 @@
 id = "google/embeddinggemma-2"
-name = "embeddinggemma-2"
+name = "EmbeddingGemma 2"
 open_weights = false
 
 [features]

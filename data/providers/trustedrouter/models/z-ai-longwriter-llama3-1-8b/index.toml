@@ -1,5 +1,5 @@
 id = "z-ai/longwriter-llama3.1-8b"
-name = "zai-org/LongWriter-llama3.1-8b"
+name = "LongWriter Llama3.1 8B"
 open_weights = true
 
 [features]

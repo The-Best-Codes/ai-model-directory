@@ -1,6 +1,6 @@
 id = "perplexity-sonar"
 name = "perplexity-sonar"
-release_date = "1798347762"
+release_date = "1798436092"
 
 [features]
 attachment = true

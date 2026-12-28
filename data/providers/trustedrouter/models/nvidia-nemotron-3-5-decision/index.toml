@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3.5-decision"
-name = "nvidia/nemotron-3.5-decision"
+name = "Nemotron 3.5 Decision"
 open_weights = true
 
 [features]

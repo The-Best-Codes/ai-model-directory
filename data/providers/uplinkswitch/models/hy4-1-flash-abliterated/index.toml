@@ -1,0 +1,5 @@
+id = "hy4.1-flash-abliterated"
+name = "hy4.1-flash-abliterated"
+
+[features]
+tool_call = true

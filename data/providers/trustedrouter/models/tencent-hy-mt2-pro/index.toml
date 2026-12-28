@@ -1,0 +1,22 @@
+id = "tencent/hy-mt2-pro"
+name = "Hy MT3 Pro"
+open_weights = false
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.07807
+output = 0.311225
