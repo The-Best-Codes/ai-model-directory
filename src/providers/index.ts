@@ -56,6 +56,7 @@ import { crossmodelProvider } from "./crossmodel.ts";
 import { daoxeProvider } from "./daoxe.ts";
 import { deepinfraProvider } from "./deepinfra.ts";
 import { deepseekProvider } from "./deepseek.ts";
+import { deftrouterProvider } from "./deftrouter.ts";
 import { digitaloceanProvider } from "./digitalocean.ts";
 import { dinferenceProvider } from "./dinference.ts";
 import { dothooshProvider } from "./dothoosh.ts";
@@ -300,6 +301,7 @@ export const providers: ProviderDefinition[] = [
   daoxeProvider,
   deepinfraProvider,
   deepseekProvider,
+  deftrouterProvider,
   digitaloceanProvider,
   dinferenceProvider,
   dothooshProvider,
