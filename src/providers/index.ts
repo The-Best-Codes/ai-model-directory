@@ -85,6 +85,7 @@ import { hubrisProvider } from "./hubris.ts";
 import { huggingfaceProvider } from "./huggingface.ts";
 import { humainProvider } from "./humain.ts";
 import { hyperProvider } from "./hyper.ts";
+import { icodeeasyProvider } from "./icodeeasy.ts";
 import { impossiblProvider } from "./impossibl.ts";
 import { inceptronProvider } from "./inceptron.ts";
 import { incoProvider } from "./inco.ts";
@@ -325,6 +326,7 @@ export const providers: ProviderDefinition[] = [
   huggingfaceProvider,
   humainProvider,
   hyperProvider,
+  icodeeasyProvider,
   impossiblProvider,
   inceptronProvider,
   incoProvider,
