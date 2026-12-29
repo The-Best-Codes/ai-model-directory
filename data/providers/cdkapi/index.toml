@@ -1,0 +1,7 @@
+name = "CDKAPI"
+website = "https://www.cdkapi.com"
+apiBaseUrl = "https://api.cdk.rest/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["CDKAPI_API_KEY"]

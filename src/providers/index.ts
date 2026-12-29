@@ -37,6 +37,7 @@ import { bigmodelProvider } from "./bigmodel.ts";
 import { bothubProvider } from "./bothub.ts";
 import { boundlessProvider } from "./boundless.ts";
 import { bumoProvider } from "./bumo.ts";
+import { cdkapiProvider } from "./cdkapi.ts";
 import { cerebrasProvider } from "./cerebras.ts";
 import { cheapaimodelProvider } from "./cheapaimodel.ts";
 import { cheapestTokenProvider } from "./cheapest-token.ts";
@@ -281,6 +282,7 @@ export const providers: ProviderDefinition[] = [
   bothubProvider,
   boundlessProvider,
   bumoProvider,
+  cdkapiProvider,
   cerebrasProvider,
   cheapaimodelProvider,
   cheapestTokenProvider,
