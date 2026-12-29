@@ -174,6 +174,35 @@
           ]
         }
       },
+      "claude-opus-4-6": {
+        "id": "claude-opus-4-6",
+        "name": "claude-opus-4-6",
+        "release_date": "1770336000",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 5,
+          "output": 25,
+          "cache_read": 0.5,
+          "cache_write": 6.25
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "claude-opus-4-7": {
         "id": "claude-opus-4-7",
         "name": "claude-opus-4-7",
@@ -506,7 +535,7 @@
         "id": "deepseek-ai/DeepSeek-OCR",
         "name": "deepseek-ai/DeepSeek-OCR",
         "release_date": "1762128000",
-        "last_updated": "1762197672",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "tool_call": false
@@ -529,7 +558,7 @@
         "id": "deepseek-ai/DeepSeek-R1",
         "name": "deepseek-ai/DeepSeek-R1",
         "release_date": "1737331200",
-        "last_updated": "1762164487",
+        "last_updated": "1798515777",
         "pricing": {
           "input": 0.55,
           "output": 2.19,
@@ -551,7 +580,7 @@
         "id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
         "name": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
         "release_date": "1748390400",
-        "last_updated": "1767960500",
+        "last_updated": "1798515777",
         "pricing": {
           "input": 0,
           "output": 0
@@ -569,7 +598,7 @@
         "id": "deepseek/deepseek-ocr-2",
         "name": "deepseek/deepseek-ocr-2",
         "release_date": "1770163200",
-        "last_updated": "1770199382",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "tool_call": false
@@ -1048,8 +1077,13 @@
           "tool_call": false
         },
         "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
           "output": [
-            "image"
+            "image",
+            "text"
           ]
         }
       },
@@ -1063,15 +1097,20 @@
           "tool_call": false
         },
         "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
           "output": [
-            "image"
+            "image",
+            "text"
           ]
         }
       },
       "glm-4.1v-thinking-flash": {
         "id": "glm-4.1v-thinking-flash",
         "name": "glm-4.1v-thinking-flash",
-        "release_date": "1744588800",
+        "release_date": "1751328000",
         "last_updated": "1790231474",
         "features": {
           "attachment": true,
@@ -1095,7 +1134,7 @@
       "glm-4.1v-thinking-flashx": {
         "id": "glm-4.1v-thinking-flashx",
         "name": "glm-4.1v-thinking-flashx",
-        "release_date": "1744588800",
+        "release_date": "1751328000",
         "last_updated": "1790231483",
         "features": {
           "attachment": true,
@@ -1384,8 +1423,12 @@
           "tool_call": true
         },
         "pricing": {
-          "input": 1.4,
-          "output": 4.4
+          "input": 1.142857,
+          "output": 4,
+          "cache_read": 0.285714
+        },
+        "limit": {
+          "context": 1000000
         },
         "modalities": {
           "input": [
@@ -1978,8 +2021,7 @@
             "text"
           ],
           "output": [
-            "image",
-            "text"
+            "image"
           ]
         }
       },
@@ -2621,8 +2663,7 @@
         },
         "pricing": {
           "input": 30,
-          "output": 180,
-          "cache_read": 3
+          "output": 180
         },
         "limit": {
           "context": 1050000
@@ -3204,7 +3245,7 @@
         },
         "pricing": {
           "input": 5,
-          "output": 32,
+          "output": 10,
           "cache_read": 1.25
         },
         "modalities": {
@@ -3240,7 +3281,8 @@
         },
         "pricing": {
           "input": 5,
-          "output": 30
+          "output": 30,
+          "cache_read": 1.25
         },
         "modalities": {
           "output": [
@@ -3257,7 +3299,8 @@
         },
         "pricing": {
           "input": 5,
-          "output": 30
+          "output": 30,
+          "cache_read": 1.25
         },
         "modalities": {
           "output": [
@@ -3274,7 +3317,8 @@
         },
         "pricing": {
           "input": 5,
-          "output": 30
+          "output": 30,
+          "cache_read": 1.25
         },
         "modalities": {
           "output": [
@@ -3291,7 +3335,8 @@
         },
         "pricing": {
           "input": 5,
-          "output": 30
+          "output": 30,
+          "cache_read": 1.25
         },
         "modalities": {
           "output": [
@@ -3308,7 +3353,8 @@
         },
         "pricing": {
           "input": 5,
-          "output": 30
+          "output": 30,
+          "cache_read": 1.25
         },
         "modalities": {
           "output": [
@@ -3330,6 +3376,34 @@
         "modalities": {
           "output": [
             "image"
+          ]
+        }
+      },
+      "grok-4.7": {
+        "id": "grok-4.7",
+        "name": "grok-4.7",
+        "release_date": "1790121600",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 2,
+          "output": 6,
+          "cache_read": 0.5
+        },
+        "limit": {
+          "context": 500000
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
           ]
         }
       },
@@ -3374,6 +3448,93 @@
         "modalities": {
           "input": [
             "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.5": {
+        "id": "kimi-k2.5",
+        "name": "kimi-k2.5",
+        "release_date": "1769472000",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.6,
+          "output": 3,
+          "cache_read": 0.1
+        },
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.6": {
+        "id": "kimi-k2.6",
+        "name": "kimi-k2.6",
+        "release_date": "1776729600",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.95,
+          "output": 4,
+          "cache_read": 0.16
+        },
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "video"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "kimi-k2.7-code": {
+        "id": "kimi-k2.7-code",
+        "name": "kimi-k2.7-code",
+        "release_date": "1781308800",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.95,
+          "output": 4,
+          "cache_read": 0.19
+        },
+        "limit": {
+          "context": 262144
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text",
+            "video"
           ],
           "output": [
             "text"
@@ -3451,8 +3612,13 @@
           "tool_call": true
         },
         "pricing": {
-          "input": 4,
-          "output": 20
+          "input": 3.714286,
+          "output": 19.428571,
+          "cache_read": 0.185714,
+          "cache_write": 3.714286
+        },
+        "limit": {
+          "context": 1048576
         },
         "modalities": {
           "input": [
@@ -3553,6 +3719,60 @@
           ]
         }
       },
+      "MiniMax-M2.5": {
+        "id": "MiniMax-M2.5",
+        "name": "MiniMax-M2.5",
+        "release_date": "1770940800",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": false,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2,
+          "cache_read": 0.03,
+          "cache_write": 0.375
+        },
+        "limit": {
+          "context": 1000000
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "MiniMax-M2.7": {
+        "id": "MiniMax-M2.7",
+        "name": "MiniMax-M2.7",
+        "release_date": "1773878400",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": false,
+          "reasoning": true,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.3,
+          "output": 1.2
+        },
+        "limit": {
+          "context": 131072
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "MiniMax-M3": {
         "id": "MiniMax-M3",
         "name": "MiniMax-M3",
@@ -3624,8 +3844,9 @@
           "tool_call": true
         },
         "pricing": {
-          "input": 0.8,
-          "output": 3.1
+          "input": 0.714286,
+          "output": 2.857143,
+          "cache_read": 0.042857
         },
         "modalities": {
           "input": [
@@ -3847,42 +4068,6 @@
         "pricing": {
           "input": 1.25,
           "output": 4.25
-        },
-        "modalities": {
-          "input": [
-            "audio",
-            "image",
-            "text",
-            "video"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "muse-spark-1.3-contributor": {
-        "id": "muse-spark-1.3-contributor",
-        "name": "muse-spark-1.3-contributor",
-        "release_date": "1788307200",
-        "last_updated": "1797616007",
-        "modalities": {
-          "input": [
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "muse-wonder-full-1.0": {
-        "id": "muse-wonder-full-1.0",
-        "name": "muse-wonder-full-1.0",
-        "release_date": "1791763200",
-        "last_updated": "1797615176",
-        "features": {
-          "attachment": true,
-          "reasoning": true,
-          "tool_call": true
         },
         "modalities": {
           "input": [
@@ -4307,7 +4492,7 @@
         "id": "Pro/deepseek-ai/DeepSeek-R1",
         "name": "Pro/deepseek-ai/DeepSeek-R1",
         "release_date": "1738886400",
-        "last_updated": "1762164572",
+        "last_updated": "1798515777",
         "pricing": {
           "input": 0.55,
           "output": 2.19,
@@ -4377,6 +4562,28 @@
         "pricing": {
           "input": 0.022,
           "output": 0.22
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-long": {
+        "id": "qwen-long",
+        "name": "qwen-long",
+        "release_date": "1735689600",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": false,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.072,
+          "output": 0.286
         },
         "modalities": {
           "input": [
@@ -4469,6 +4676,28 @@
         "name": "qwen-plus",
         "release_date": "1721692800",
         "last_updated": "1766743561",
+        "features": {
+          "attachment": false,
+          "tool_call": true
+        },
+        "pricing": {
+          "input": 0.12,
+          "output": 1.2
+        },
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
+      "qwen-plus-latest": {
+        "id": "qwen-plus-latest",
+        "name": "qwen-plus-latest",
+        "release_date": "1721692800",
+        "last_updated": "1798539200",
         "features": {
           "attachment": false,
           "tool_call": true
@@ -4990,8 +5219,10 @@
           "tool_call": true
         },
         "pricing": {
-          "input": 0.15,
-          "output": 0.47
+          "input": 0.114286,
+          "output": 0.385714,
+          "cache_read": 0.014286,
+          "cache_write": 0.014286
         },
         "modalities": {
           "input": [
@@ -5049,6 +5280,31 @@
           ]
         }
       },
+      "qwen3-vl-plus": {
+        "id": "qwen3-vl-plus",
+        "name": "qwen3-vl-plus",
+        "release_date": "1758672000",
+        "last_updated": "1798539200",
+        "features": {
+          "attachment": true,
+          "tool_call": false
+        },
+        "pricing": {
+          "input": 0.142857,
+          "output": 1.428571,
+          "cache_read": 0.014286,
+          "cache_write": 0.178571
+        },
+        "modalities": {
+          "input": [
+            "image",
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        }
+      },
       "qwen4-max": {
         "id": "qwen4-max",
         "name": "qwen4-max",
@@ -5080,7 +5336,7 @@
         "id": "sale/claude-fable-5-1",
         "name": "sale/claude-fable-5-1",
         "release_date": "1790208000",
-        "last_updated": "1790260274",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5109,7 +5365,7 @@
         "id": "sale/claude-fable-5-2",
         "name": "sale/claude-fable-5-2",
         "release_date": "1794355200",
-        "last_updated": "1794390057",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5138,7 +5394,7 @@
         "id": "sale/claude-haiku-5-5",
         "name": "sale/claude-haiku-5-5",
         "release_date": "1791504000",
-        "last_updated": "1791625182",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5167,7 +5423,7 @@
         "id": "sale/claude-opus-5-5",
         "name": "sale/claude-opus-5-5",
         "release_date": "1790208000",
-        "last_updated": "1790663235",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5196,7 +5452,7 @@
         "id": "sale/claude-opus-5-6",
         "name": "sale/claude-opus-5-6",
         "release_date": "1797897600",
-        "last_updated": "1797942727",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5225,7 +5481,7 @@
         "id": "sale/claude-sonnet-5-5",
         "name": "sale/claude-sonnet-5-5",
         "release_date": "1790640000",
-        "last_updated": "1790663274",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5254,7 +5510,7 @@
         "id": "sale/claude-sonnet-5-6",
         "name": "sale/claude-sonnet-5-6",
         "release_date": "1797897600",
-        "last_updated": "1797942747",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5283,7 +5539,7 @@
         "id": "sale/deepseek-v4.1-flash-1017",
         "name": "sale/deepseek-v4.1-flash-1017",
         "release_date": "1793923200",
-        "last_updated": "1793967188",
+        "last_updated": "1798515777",
         "features": {
           "attachment": false,
           "reasoning": true,
@@ -5307,7 +5563,7 @@
         "id": "sale/glm-5.3",
         "name": "sale/glm-5.3",
         "release_date": "1789862400",
-        "last_updated": "1790242159",
+        "last_updated": "1798515777",
         "features": {
           "attachment": false,
           "reasoning": true,
@@ -5334,7 +5590,7 @@
         "id": "sale/kimi-k3",
         "name": "sale/kimi-k3",
         "release_date": "1790035200",
-        "last_updated": "1790242235",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5364,7 +5620,7 @@
         "id": "sale/kimi-k3.1-pro",
         "name": "sale/kimi-k3.1-pro",
         "release_date": "1793664000",
-        "last_updated": "1793693837",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "reasoning": true,
@@ -5394,7 +5650,7 @@
         "id": "sophnet/GLM-5",
         "name": "sophnet/GLM-5",
         "release_date": "1771113600",
-        "last_updated": "1771122424",
+        "last_updated": "1798515777",
         "features": {
           "attachment": false,
           "reasoning": true,
@@ -5487,7 +5743,7 @@
         "id": "THUDM/GLM-4-32B-0414",
         "name": "THUDM/GLM-4-32B-0414",
         "release_date": "1744675200",
-        "last_updated": "1762164632",
+        "last_updated": "1798515777",
         "pricing": {
           "input": 0.07,
           "output": 0.07
@@ -5505,7 +5761,7 @@
         "id": "THUDM/GLM-4-9B-0414",
         "name": "THUDM/GLM-4-9B-0414",
         "release_date": "1744675200",
-        "last_updated": "1762164622",
+        "last_updated": "1798515777",
         "pricing": {
           "input": 0,
           "output": 0
@@ -5523,7 +5779,7 @@
         "id": "THUDM/GLM-Z1-9B-0414",
         "name": "THUDM/GLM-Z1-9B-0414",
         "release_date": "1744675200",
-        "last_updated": "1762496451",
+        "last_updated": "1798515777",
         "pricing": {
           "input": 0,
           "output": 0
@@ -5595,7 +5851,7 @@
         "id": "zai-org/autoglm-phone-9b-multilingual",
         "name": "zai-org/autoglm-phone-9b-multilingual",
         "release_date": "1765411200",
-        "last_updated": "1767955513",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "tool_call": false
@@ -5618,7 +5874,7 @@
         "id": "zai-org/glm-4.6v",
         "name": "zai-org/glm-4.6v",
         "release_date": "1765238400",
-        "last_updated": "1767955776",
+        "last_updated": "1798515777",
         "features": {
           "attachment": true,
           "tool_call": true
@@ -5642,7 +5898,7 @@
         "id": "zai-org/glm-4.7",
         "name": "zai-org/glm-4.7",
         "release_date": "1766448000",
-        "last_updated": "1767955264",
+        "last_updated": "1798515777",
         "features": {
           "attachment": false,
           "tool_call": true
@@ -5668,7 +5924,7 @@
         "id": "zai-org/glm-4.7-flash",
         "name": "zai-org/glm-4.7-flash",
         "release_date": "1769126400",
-        "last_updated": "1769161995",
+        "last_updated": "1798515777",
         "features": {
           "attachment": false,
           "reasoning": true,
