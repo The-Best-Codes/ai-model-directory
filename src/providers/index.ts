@@ -70,6 +70,7 @@ import { ezkielynaProvider } from "./ezkielyna.ts";
 import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
 import { fireworksAiProvider } from "./fireworks-ai.ts";
+import { flatkeyProvider } from "./flatkey.ts";
 import { fortytwoProvider } from "./fortytwo.ts";
 import { freemodelProvider } from "./freemodel.ts";
 import { friendliProvider } from "./friendli.ts";
@@ -314,6 +315,7 @@ export const providers: ProviderDefinition[] = [
   fastinoProvider,
   fastrouterProvider,
   fireworksAiProvider,
+  flatkeyProvider,
   fortytwoProvider,
   freemodelProvider,
   friendliProvider,

@@ -1,0 +1,7 @@
+name = "Flatkey"
+website = "https://flatkey.ai"
+apiBaseUrl = "https://router.flatkey.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["FLATKEY_API_KEY"]
