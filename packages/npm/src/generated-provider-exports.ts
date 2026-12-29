@@ -89,7 +89,6 @@ export const huggingface = modelDirectory["huggingface"]!;
 export const humain = modelDirectory["humain"]!;
 export const hyper = modelDirectory["hyper"]!;
 export const impossibl = modelDirectory["impossibl"]!;
-export const inception = modelDirectory["inception"]!;
 export const inceptron = modelDirectory["inceptron"]!;
 export const inco = modelDirectory["inco"]!;
 export const infer = modelDirectory["infer"]!;
