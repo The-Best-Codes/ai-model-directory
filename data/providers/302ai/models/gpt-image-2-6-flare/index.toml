@@ -9,5 +9,6 @@ tool_call = false
 output = [ "image" ]
 
 [pricing]
+cache_read = 1.25
 input = 5
 output = 30

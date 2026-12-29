@@ -8,10 +8,14 @@ attachment = true
 reasoning = true
 tool_call = true
 
+[limit]
+context = 1000000
+
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.4
-output = 4.4
+cache_read = 0.285714
+input = 1.142857
+output = 4

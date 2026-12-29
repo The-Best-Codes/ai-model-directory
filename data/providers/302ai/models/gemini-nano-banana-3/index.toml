@@ -8,4 +8,5 @@ reasoning = true
 tool_call = false
 
 [modalities]
-output = [ "image" ]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
