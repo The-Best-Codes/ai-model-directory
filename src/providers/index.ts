@@ -21,6 +21,7 @@ import { ambientProvider } from "./ambient.ts";
 import { anonrouterProvider } from "./anonrouter.ts";
 import { antLingProvider } from "./ant-ling.ts";
 import { anthropicProvider } from "./anthropic.ts";
+import { antirefusalProvider } from "./antirefusal.ts";
 import { anyapiProvider } from "./anyapi.ts";
 import { apiAirforceProvider } from "./api-airforce.ts";
 import { apikoProvider } from "./apiko.ts";
@@ -259,6 +260,7 @@ export const providers: ProviderDefinition[] = [
   anonrouterProvider,
   antLingProvider,
   anthropicProvider,
+  antirefusalProvider,
   anyapiProvider,
   apiAirforceProvider,
   apikoProvider,
