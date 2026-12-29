@@ -1,0 +1,9 @@
+id = "mureka-ai/vocal-clone"
+name = "Mureka Vocal Clone"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio" ]

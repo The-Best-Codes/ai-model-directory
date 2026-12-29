@@ -1,0 +1,9 @@
+id = "kotoba-technologies/kotoba-tts/v2/tts/ws"
+name = "Kotoba TTS v2"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

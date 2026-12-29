@@ -1,7 +1,6 @@
 id = "tensorx/moonshotai/kimi-k3"
 name = "tensorx/moonshotai/kimi-k3"
 open_weights = true
-release_date = "1787003349"
 
 [features]
 attachment = true

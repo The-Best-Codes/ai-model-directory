@@ -1,0 +1,9 @@
+id = "nvidia/nemotron-asr-multilingual/asr"
+name = "NVIDIA Nemotron ASR Multilingual"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,2 +1,5 @@
 id = "qwen3.6-flash"
 name = "qwen3.6-flash"
+
+[limit]
+context = 1000000

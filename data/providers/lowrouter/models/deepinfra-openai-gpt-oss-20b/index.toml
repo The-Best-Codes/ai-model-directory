@@ -3,6 +3,7 @@ name = "deepinfra/openai/gpt-oss-20b"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,6 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.015252260067
-input = 0.0305045201339
-output = 0.142351578864
+cache_read = 0.015
+input = 0.03
+output = 0.14

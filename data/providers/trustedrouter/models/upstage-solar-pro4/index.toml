@@ -1,12 +1,9 @@
 id = "upstage/solar-pro4"
-name = "Solar Pro4"
+name = "solar-pro4"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [modalities]

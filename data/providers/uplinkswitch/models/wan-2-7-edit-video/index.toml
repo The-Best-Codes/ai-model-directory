@@ -1,0 +1,6 @@
+id = "wan-2.7-edit-video"
+name = "Wan 2.7 Edit Video"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

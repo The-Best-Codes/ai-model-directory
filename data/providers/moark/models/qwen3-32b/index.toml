@@ -1,18 +1,20 @@
 id = "Qwen3-32B"
-last_updated = "1792581847"
 name = "Qwen3-32B"
+open_weights = true
 release_date = "1745895473"
 
 [features]
 attachment = false
+temperature = true
 
 [limit]
-context = 32000
+context = 131072
+output = 16384
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.14959434
-output = 0.59837736
+input = 0.119717072
+output = 0.478868288

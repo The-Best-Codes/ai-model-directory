@@ -1,10 +1,12 @@
 id = "coding/gemini-2.5-flash@europe-west8"
 name = "coding/gemini-2.5-flash@europe-west8"
+open_weights = false
 release_date = "1750172488"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 tool_call = true
 
 [limit]

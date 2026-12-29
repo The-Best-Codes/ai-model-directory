@@ -1,3 +1,6 @@
 id = "openrouter/assemblyai/assemblyai-tts-1-1"
 name = "AssemblyAI: TTS 1.1"
-release_date = "1796703015"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

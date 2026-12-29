@@ -1,6 +1,5 @@
 id = "deepseek-v4.1-flash-1214-abliterated:thinking"
 name = "deepseek-v4.1-flash-1214-abliterated:thinking"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01998034
-input = 0.2997051
-output = 1.1988204
+cache_read = 0.02000303
+input = 0.30004545
+output = 1.2001818

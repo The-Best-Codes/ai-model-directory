@@ -1,3 +1,6 @@
 id = "rerank-v4.0-pro"
-name = "rerank-v4.0-pro"
+name = "Cohere Rerank 4 Pro"
 release_date = "1765411200"
+
+[modalities]
+input = [ "text" ]

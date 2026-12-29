@@ -1,0 +1,16 @@
+id = "openai/gpt-4o-transcribe"
+name = "OpenAI: GPT-4o Transcribe"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.83600005834
+output = 15.3436355946

@@ -14,21 +14,68 @@ import {
 import type { ProviderDefinition } from "./types.ts";
 
 type ModelSpecs = {
+  name?: string;
   input?: ModelModality[];
   output?: ModelModality[];
   context?: number;
   maxOutput?: number;
   reasoning?: boolean;
+  toolCall?: boolean;
+  structuredOutput?: boolean;
 };
 
 const docsBaseUrl = "https://docs.z.ai";
 
+const openWeightsUrl =
+  "https://huggingface.co/api/models?author=zai-org&filter=safetensors&limit=1000";
+
+const unlistedGuides = [
+  "llm/glm-5.1",
+  "llm/glm-5",
+  "llm/glm-5-turbo",
+  "llm/glm-4.7",
+  "llm/glm-4.6",
+  "llm/glm-4.5",
+  "llm/glm-4-32b-0414-128k",
+  "vlm/glm-4.6v",
+  "vlm/glm-4.5v",
+  "vlm/glm-ocr",
+  "image/glm-image",
+  "image/cogview-4",
+  "video/cogvideox-3",
+  "audio/glm-asr-2512",
+];
+
+const modelIdsByName = new Map([["cogview-4", "cogView-4-250304"]]);
+
+const sectionModalities: Record<
+  string,
+  { input: ModelModality[]; output: ModelModality[] }
+> = {
+  "vision models": { input: ["text", "image"], output: ["text"] },
+  "image generation models": { input: ["text"], output: ["image"] },
+  "video generation models": { input: ["text", "image"], output: ["video"] },
+  "audio models": { input: ["audio"], output: ["text"] },
+};
+
+const inputModalityPatterns: [ModelModality, RegExp][] = [
+  ["text", /\btext\b/i],
+  ["image", /\bimages?\b/i],
+  ["audio", /\baudio\b/i],
+  ["video", /\bvideos?\b/i],
+  ["file", /\b(?:files?|pdf)\b/i],
+];
+
 const responseSchema = z.object({
-  data: z.array(z.object({ id: z.string(), created: z.number().optional() })),
+  data: z
+    .array(z.object({ id: z.string(), created: z.number().optional() }))
+    .min(1),
 });
 
+const openWeightsSchema = z.array(z.object({ id: z.string() }));
+
 function unquoteMarkdown(text: string): string {
-  return text.replace(/^>[ \t]?/gm, "");
+  return text.replace(/^(?:>[ \t]?)+/gm, "");
 }
 
 function parsePricingPage(text: string): ModelRecord[] {
@@ -36,8 +83,10 @@ function parsePricingPage(text: string): ModelRecord[] {
 
   for (const section of unquoteMarkdown(text).split(/^\s*#{2,3} /m)) {
     const heading = section.split("\n")[0]?.trim().toLowerCase() ?? "";
-    const input: ModelModality[] =
-      heading === "vision models" ? ["text", "image"] : ["text"];
+    const modalities = sectionModalities[heading] ?? {
+      input: ["text"],
+      output: ["text"],
+    };
 
     for (const [header, ...body] of markdownTables(section)) {
       if (!header) continue;
@@ -51,9 +100,7 @@ function parsePricingPage(text: string): ModelRecord[] {
         output: column("output"),
       };
 
-      if (columns.model < 0 || columns.input < 0 || columns.output < 0) {
-        continue;
-      }
+      if (columns.model < 0) continue;
 
       for (const cells of body) {
         const name = cells[columns.model];
@@ -61,9 +108,9 @@ function parsePricingPage(text: string): ModelRecord[] {
         if (!name) continue;
 
         models.push({
-          id: name.toLowerCase(),
+          id: modelIdsByName.get(name.toLowerCase()) ?? name.toLowerCase(),
           name,
-          modalities: { input, output: ["text"] },
+          modalities,
           pricing: compactObject({
             input: parseScaledNumber(cells[columns.input] ?? ""),
             output: parseScaledNumber(cells[columns.output] ?? ""),
@@ -72,6 +119,10 @@ function parsePricingPage(text: string): ModelRecord[] {
         });
       }
     }
+  }
+
+  if (!models.some((model) => model.pricing?.input !== undefined)) {
+    throw new Error("Z.ai pricing docs contained no token prices");
   }
 
   return models;
@@ -93,20 +144,27 @@ function cardTitle(title: string): string {
     .replace(/^(input|output) modalit.*$/, "$1 modality");
 }
 
-function parseModelSpecs(page: string): ModelSpecs {
-  const text = unquoteMarkdown(page);
+function parseInputModalities(
+  value: string | undefined,
+): ModelModality[] | undefined {
+  const modalities = inputModalityPatterns
+    .filter(([, pattern]) => pattern.test(value ?? ""))
+    .map(([modality]) => modality);
+
+  return modalities.length > 0 ? modalities : undefined;
+}
+
+function parseModelSpecs(text: string): ModelSpecs {
   const cards = new Map(
     [
       ...text.matchAll(/<Card title="([^"]+)"[^>]*>\s*([^<]*?)\s*<\/Card>/g),
       ...text.matchAll(/^\[card\] ([^\n]+)\n\s*\n([^\n]+)$/gm),
     ].map((match) => [cardTitle(match[1] ?? ""), match[2]?.trim() ?? ""]),
   );
-  const modalities = (title: string) =>
-    filterModalities(cards.get(title)?.split("/"));
 
   return {
-    input: modalities("input modality"),
-    output: modalities("output modality"),
+    input: parseInputModalities(cards.get("input modality")),
+    output: filterModalities(cards.get("output modality")?.split("/")),
     context: parseScaledNumber(
       cards.get("context length") ??
         text.match(/([\d.]+[KM])-token context window/)?.[1] ??
@@ -117,40 +175,108 @@ function parseModelSpecs(page: string): ModelSpecs {
         text.match(/maximum output length of ([\d.]+[KM]) tokens/)?.[1] ??
         "",
     ),
-    reasoning: /thinking\.type|capabilities\/thinking-mode/.test(text)
-      ? true
-      : undefined,
   };
+}
+
+function parseGuide(page: string): Map<string, ModelSpecs> {
+  const text = unquoteMarkdown(page);
+  const mentions = (pattern: RegExp) => (pattern.test(text) ? true : undefined);
+  const features = {
+    reasoning: mentions(
+      /thinking\.type|capabilities\/thinking-mode|"thinking": \{/,
+    ),
+    toolCall: mentions(
+      /^(?:\[card\]|\*) \[?Function Call|native Function Calling/m,
+    ),
+    structuredOutput: mentions(/^(?:\[card\]|\*) \[?Structured Output/m),
+  };
+  const pageSpecs = { ...parseModelSpecs(text), ...features };
+  const codes = text.match(/^\* \*\*Model Code\*\*[：:](.*)$/m)?.[1] ?? "";
+  const names = [
+    ...[...codes.matchAll(/`([^`]+)`/g)].map((match) => match[1] ?? ""),
+    ...[...text.matchAll(/^### (GLM-\S+)$/gm)].map((match) => match[1] ?? ""),
+    ...modelNamesFromTitle(text.match(/^# (.+)$/m)?.[1] ?? ""),
+  ];
+
+  return new Map([
+    ...names.map((name): [string, ModelSpecs] => [
+      name.toLowerCase(),
+      { ...pageSpecs, name },
+    ]),
+    ...text
+      .split(/^\[tab\] (?=GLM-\S+$)/m)
+      .slice(1)
+      .map((tab): [string, ModelSpecs] => {
+        const name = tab.split("\n")[0]?.trim() ?? "";
+
+        return [
+          name.toLowerCase(),
+          { ...parseModelSpecs(tab), ...features, name },
+        ];
+      }),
+  ]);
 }
 
 async function fetchModelSpecs(): Promise<Map<string, ModelSpecs>> {
   const index = await fetchText(`${docsBaseUrl}/llms.txt`, {
     label: "Z.ai docs index error",
   });
-  const pages = [
-    ...index.matchAll(
-      /\[([^\]]+)\]\((https:\/\/docs\.z\.ai\/guides\/(?:llm|vlm)\/[^)]+\.md)\)/g,
-    ),
-  ];
-  const specs = new Map<string, ModelSpecs>();
-
-  await mapWithConcurrency(pages, 4, async ([, title, url]) => {
-    if (!title || !url) return;
-
+  const urls = new Set([
+    ...[
+      ...index.matchAll(
+        /\((https:\/\/docs\.z\.ai\/guides\/(?:llm|vlm|image|video|audio)\/[^)]+\.md)\)/g,
+      ),
+    ].map((match) => match[1] ?? ""),
+    ...unlistedGuides.map((guide) => `${docsBaseUrl}/guides/${guide}.md`),
+  ]);
+  const guides = await mapWithConcurrency([...urls], 4, async (url) => {
     try {
-      const pageSpecs = parseModelSpecs(
+      return parseGuide(
         await fetchText(url, { label: "Z.ai model docs error" }),
       );
-
-      for (const name of modelNamesFromTitle(title)) {
-        specs.set(name.toLowerCase(), pageSpecs);
+    } catch (error) {
+      if (error instanceof Error && error.message.includes(": 404 ")) {
+        return new Map<string, ModelSpecs>();
       }
-    } catch {
-      return;
+
+      throw error;
     }
   });
 
-  return specs;
+  return new Map(guides.flatMap((guide) => [...guide]));
+}
+
+async function fetchMaxOutputs(): Promise<Map<string, number | undefined>> {
+  const tables = markdownTables(
+    await fetchText(`${docsBaseUrl}/guides/overview/concept-param.md`, {
+      label: "Z.ai parameter docs error",
+    }).catch(() => ""),
+  );
+  const table = tables.find(([header]) => header?.[0] === "Model Code");
+  const column = table?.[0]?.indexOf("Maximum max_tokens") ?? -1;
+
+  return new Map(
+    column < 0
+      ? []
+      : table
+          ?.slice(1)
+          .map((row) => [row[0] ?? "", parseScaledNumber(row[column] ?? "")]),
+  );
+}
+
+async function fetchOpenWeights(): Promise<Set<string>> {
+  try {
+    const models = await fetchJson(openWeightsUrl, {
+      schema: openWeightsSchema,
+      label: "Z.ai Hugging Face models error",
+    });
+
+    return new Set(
+      models.map((model) => model.id.replace(/^zai-org\//, "").toLowerCase()),
+    );
+  } catch {
+    return new Set();
+  }
 }
 
 export const zaiProvider: ProviderDefinition = {
@@ -163,7 +289,7 @@ export const zaiProvider: ProviderDefinition = {
       throw new Error("ZAI_API_KEY is not set");
     }
 
-    progress?.beginPhase("fetching", 3);
+    progress?.beginPhase("fetching", 5);
     const response = await fetchJson("https://api.z.ai/api/paas/v4/models", {
       schema: responseSchema,
       headers: { Authorization: `Bearer ${apiKey}` },
@@ -185,24 +311,39 @@ export const zaiProvider: ProviderDefinition = {
     const specs = await fetchModelSpecs();
     progress?.tick(`docs.z.ai model guides (${specs.size})`, true);
 
-    const documented = models.map((model) => {
-      const spec = specs.get(model.id);
+    const maxOutputs = await fetchMaxOutputs();
+    progress?.tick(
+      `docs.z.ai/guides/overview/concept-param (${maxOutputs.size})`,
+      true,
+    );
+    const openWeights = await fetchOpenWeights();
+    progress?.tick(`huggingface.co/zai-org (${openWeights.size})`, true);
+
+    const pricedIds = new Set(models.map((model) => model.id));
+    const unpriced: ModelRecord[] = response.data
+      .filter((model) => !pricedIds.has(model.id))
+      .map((model) => ({ id: model.id, name: specs.get(model.id)?.name }));
+
+    const documented = [...models, ...unpriced].map((model) => {
+      const spec = specs.get(model.name?.toLowerCase() ?? model.id);
       const input = spec?.input ?? model.modalities?.input;
+      const output = spec?.output ?? model.modalities?.output;
+      const generatesText = input?.includes("text") && output?.includes("text");
 
       return compactObject({
         ...model,
+        open_weights: openWeights.has(model.id) ? true : undefined,
         limit: compactObject({
           context: spec?.context,
-          output: spec?.maxOutput,
+          output: maxOutputs.get(model.id) ?? spec?.maxOutput,
         }),
-        modalities: compactObject({
-          input,
-          output: spec?.output ?? model.modalities?.output,
-        }),
+        modalities: compactObject({ input, output }),
         features: compactObject({
           attachment: hasAttachmentSupport(input),
           reasoning: spec?.reasoning,
-          temperature: true,
+          tool_call: spec?.toolCall,
+          structured_output: spec?.structuredOutput,
+          temperature: generatesText ? true : undefined,
         }),
       });
     });

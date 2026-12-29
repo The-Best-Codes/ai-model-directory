@@ -1,11 +1,9 @@
 id = "veo-3.0-generate-preview"
-name = "veo-3.0-generate-preview"
+name = "Veo 3.0 Generate Preview"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "video" ]

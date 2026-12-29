@@ -6,12 +6,11 @@ attachment = false
 
 [limit]
 context = 131072
-output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.2243136504
-output = 0.3952192888
+input = 0.2242
+output = 0.3951

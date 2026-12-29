@@ -1,6 +1,5 @@
 id = "openrouter/~google/gemini-helium-latest"
 name = "Google: Gemini Helium Latest"
-release_date = "1797653419"
 
 [features]
 attachment = true

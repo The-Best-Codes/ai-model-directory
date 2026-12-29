@@ -1,0 +1,9 @@
+id = "video-music-remover"
+name = "Video Music Remover"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

@@ -22,6 +22,7 @@ const apiModelSchema = z.object({
   id: z.string(),
   created: z.number().nullish(),
   display_name: z.string().nullish(),
+  hugging_face_id: z.string().nullish(),
   serving: z.string().optional(),
   pricing: z
     .object({
@@ -51,9 +52,16 @@ const apiModelSchema = z.object({
     .nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 const vendorPrefixPattern = /^[^:]+:\s*/;
+
+function statedOutputLimit(
+  maxOutput: number | null | undefined,
+  context: number | null | undefined,
+): number | undefined {
+  return maxOutput === context ? undefined : integerGreaterThanZero(maxOutput);
+}
 
 export const primeProvider: ProviderDefinition = {
   name: "prime",
@@ -86,17 +94,22 @@ export const primeProvider: ProviderDefinition = {
 
     return response.data.map((model) => {
       const specs = model.specs;
-      const parameters = model.supported_parameters;
+      const outputModalities = specs?.modalities?.output;
+      const isTranscription = hasAnyString(outputModalities, "transcription");
+      const parameters = model.supported_parameters?.length
+        ? model.supported_parameters
+        : undefined;
       const supportedFeatures = model.supported_features;
-      const openrouterModel = specs ? undefined : openrouterById.get(model.id);
+      const openrouterModel = openrouterById.get(model.id);
 
       const record: ModelRecord = compactObject({
         id: model.id,
         name: model.display_name ?? undefined,
         release_date:
-          model.serving === "hosted"
+          model.serving === "hosted" && hasAnyString(outputModalities, "text")
             ? timestampFromUnixSeconds(model.created)
             : undefined,
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: hasAttachmentSource(specs?.modalities?.input),
           reasoning:
@@ -118,21 +131,30 @@ export const primeProvider: ProviderDefinition = {
             ? hasAnyString(parameters, "temperature")
             : undefined,
         }),
-        pricing: compactObject({
-          input: nonNegativeNumber(model.pricing?.input_usd_per_mtok),
-          output: nonNegativeNumber(model.pricing?.output_usd_per_mtok),
-          cache_read: nonNegativeNumber(model.pricing?.cache_read_usd_per_mtok),
-          cache_write: nonNegativeNumber(
-            model.pricing?.cache_write_usd_per_mtok,
-          ),
-        }),
+        pricing: isTranscription
+          ? undefined
+          : compactObject({
+              input: nonNegativeNumber(model.pricing?.input_usd_per_mtok),
+              output: nonNegativeNumber(model.pricing?.output_usd_per_mtok),
+              cache_read: nonNegativeNumber(
+                model.pricing?.cache_read_usd_per_mtok,
+              ),
+              cache_write: nonNegativeNumber(
+                model.pricing?.cache_write_usd_per_mtok,
+              ),
+            }),
         limit: compactObject({
           context: integerGreaterThanZero(specs?.context_window),
-          output: integerGreaterThanZero(specs?.max_output_tokens),
+          output: statedOutputLimit(
+            specs?.max_output_tokens,
+            specs?.context_window,
+          ),
         }),
         modalities: compactObject({
           input: filterModalities(specs?.modalities?.input),
-          output: filterModalities(specs?.modalities?.output),
+          output: filterModalities(
+            isTranscription ? ["text"] : outputModalities,
+          ),
         }),
       });
       const merged = mergeModelSources({
@@ -143,7 +165,16 @@ export const primeProvider: ProviderDefinition = {
                 ...openrouterModel,
                 name: openrouterModel.name?.replace(vendorPrefixPattern, ""),
               },
-              ["pricing", "release_date"],
+              specs
+                ? [
+                    "name",
+                    "release_date",
+                    "features",
+                    "pricing",
+                    "limit",
+                    "modalities",
+                  ]
+                : ["pricing", "release_date"],
             )
           : null,
       });

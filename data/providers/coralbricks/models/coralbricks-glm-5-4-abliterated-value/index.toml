@@ -1,5 +1,6 @@
 id = "coralbricks/glm-5.4-abliterated-value"
 name = "GLM 5.4 Abliterated Value"
+open_weights = true
 
 [features]
 attachment = true

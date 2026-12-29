@@ -1,6 +1,5 @@
 id = "claude-opus-5"
 name = "claude-opus-5"
-release_date = "1794182400"
 
 [pricing]
 input = 7.321774

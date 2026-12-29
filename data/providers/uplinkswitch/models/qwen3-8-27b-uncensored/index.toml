@@ -1,5 +1,18 @@
 id = "qwen3.8-27b-uncensored"
-name = "qwen3.8-27b-uncensored"
+name = "Uplink Uncensored Qwen3.8 27B"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.65
+input = 1.25
+output = 3.75

@@ -1,18 +1,22 @@
 id = "GLM-5.3-Flash"
-last_updated = "1792582142"
 name = "GLM-5.3-Flash"
+open_weights = true
 release_date = "1788251397"
 
 [features]
 attachment = false
+temperature = true
+tool_call = true
 
 [limit]
-output = 128000
+context = 1000000
+output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.119675472
-output = 0.418864152
+cache_read = 0.02753492656
+input = 0.0957736576
+output = 0.3352078016

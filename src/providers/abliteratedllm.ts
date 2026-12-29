@@ -2,11 +2,7 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  nonNegativeNumber,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import { filterModalities, hasAttachmentSource } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
@@ -15,7 +11,7 @@ const priceSchema = z.string().nullish();
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().nullish(),
-  created: z.number().nullish(),
+  variant: z.string().nullish(),
   context_length: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
   pricing: z.object({
@@ -32,7 +28,7 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function price(value: string | null | undefined) {
   return value === null || value === undefined
@@ -60,9 +56,9 @@ export const abliteratedllmProvider: ProviderDefinition = {
       compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
+        open_weights: model.variant === "abliterated" || undefined,
         features: compactObject({
-          attachment: hasAttachmentSource(model.input_modalities) ?? false,
+          attachment: hasAttachmentSource(model.input_modalities),
           reasoning: model.capabilities.reasoning ?? undefined,
           tool_call: model.capabilities.tools ?? undefined,
           structured_output: model.capabilities.structured_outputs ?? undefined,

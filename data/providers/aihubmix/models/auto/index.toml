@@ -1,5 +1,7 @@
 id = "auto"
-name = "auto"
+last_updated = "1704067200"
+name = "Auto"
+release_date = "1704067200"
 
 [features]
 attachment = true
@@ -12,3 +14,4 @@ context = 1000000
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]

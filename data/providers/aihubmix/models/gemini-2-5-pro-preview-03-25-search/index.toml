@@ -1,5 +1,7 @@
 id = "gemini-2.5-pro-preview-03-25-search"
-name = "gemini-2.5-pro-preview-03-25-search"
+last_updated = "1742860800"
+name = "Gemini 2.5 Pro Preview 03-25 Search"
+release_date = "1742860800"
 
 [features]
 attachment = true
@@ -9,6 +11,7 @@ tool_call = true
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.125

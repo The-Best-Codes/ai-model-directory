@@ -1,0 +1,8 @@
+id = "moondream/parakeet-ultra"
+name = "moondream/parakeet-ultra"
+open_weights = true
+release_date = "1790036595"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

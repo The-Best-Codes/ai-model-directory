@@ -1,6 +1,5 @@
 id = "infomaniak/Qwen/Qwen3.5-122B-A10B-FP8"
 name = "infomaniak/Qwen/Qwen3.5-122B-A10B-FP8"
-release_date = "1792029544"
 
 [features]
 attachment = true

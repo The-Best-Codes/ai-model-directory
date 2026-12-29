@@ -2,6 +2,9 @@ id = "minimax/h3-lite"
 name = "MiniMax H3 Lite"
 release_date = "1792800000"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

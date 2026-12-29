@@ -4,5 +4,4 @@ id = "deepseek-v4-pro"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

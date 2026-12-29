@@ -3,6 +3,9 @@ name = "Inkling Small 256K"
 
 [features]
 attachment = true
+structured_output = false
+temperature = true
+tool_call = true
 
 [limit]
 context = 262144

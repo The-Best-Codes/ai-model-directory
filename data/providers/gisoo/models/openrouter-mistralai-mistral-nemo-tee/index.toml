@@ -1,6 +1,5 @@
 id = "openrouter/mistralai/mistral-nemo:tee"
 name = "Mistral: Mistral Nemo (TEE)"
-release_date = "1798344618"
 
 [features]
 attachment = false

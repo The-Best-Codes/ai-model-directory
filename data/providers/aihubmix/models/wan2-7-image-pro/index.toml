@@ -1,11 +1,12 @@
 id = "wan2.7-image-pro"
-name = "wan2.7-image-pro"
+last_updated = "1780012800"
+name = "Wan2.7 Image Pro"
+open_weights = false
+release_date = "1780012800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,5 +1,19 @@
 id = "ministral-8b-2512"
-name = "ministral-8b-2512"
+name = "Ministral 3 8B 2512"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0636
+input = 1.2696
+output = 1.2696

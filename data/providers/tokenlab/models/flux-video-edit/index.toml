@@ -1,7 +1,7 @@
 id = "flux-video-edit"
-name = "flux-video-edit"
+name = "FLUX Video Edit"
 release_date = "1788998400"
 
 [modalities]
-input = [ "text" ]
+input = [ "text", "video" ]
 output = [ "video" ]

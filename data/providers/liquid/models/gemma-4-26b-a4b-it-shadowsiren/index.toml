@@ -1,6 +1,5 @@
 id = "gemma-4-26b-a4b-it-shadowsiren"
 name = "gemma-4-26b-a4b-it-shadowsiren"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0598704
-input = 0.1197408
-output = 0.3791792
+cache_read = 0.06004059
+input = 0.12008118
+output = 0.38025707

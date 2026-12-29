@@ -1,0 +1,6 @@
+id = "flux-3-text-to-video"
+name = "FLUX 3 Text to Video"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

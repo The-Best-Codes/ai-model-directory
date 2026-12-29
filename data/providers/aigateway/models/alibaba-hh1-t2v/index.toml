@@ -1,6 +1,6 @@
 id = "alibaba/hh1-t2v"
 name = "HappyHorse 1.0 T2V"
-open_weights = true
+release_date = "1776816000"
 
 [features]
 attachment = false

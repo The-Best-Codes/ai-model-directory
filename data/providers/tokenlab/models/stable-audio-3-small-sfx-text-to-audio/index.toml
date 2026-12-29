@@ -1,3 +1,7 @@
 id = "stable-audio-3-small-sfx-text-to-audio"
-name = "stable-audio-3-small-sfx-text-to-audio"
+name = "Stable Audio 3 Small SFX"
 release_date = "1779235200"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

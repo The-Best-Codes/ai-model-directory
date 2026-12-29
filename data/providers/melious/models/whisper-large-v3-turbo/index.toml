@@ -1,2 +1,12 @@
 id = "whisper-large-v3-turbo"
-name = "whisper-large-v3-turbo"
+name = "Whisper Large V3 Turbo"
+open_weights = true
+release_date = "1727740800"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

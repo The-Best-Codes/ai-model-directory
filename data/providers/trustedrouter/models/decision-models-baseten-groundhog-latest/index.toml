@@ -1,5 +1,5 @@
 id = "decision-models/baseten-groundhog-latest"
-name = "Groundhog 1"
+name = "groundhog-1"
 open_weights = false
 
 [features]

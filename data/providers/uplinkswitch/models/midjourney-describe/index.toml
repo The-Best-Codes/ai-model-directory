@@ -1,0 +1,5 @@
+id = "midjourney-describe"
+name = "Midjourney Describe"
+
+[modalities]
+input = [ "image" ]

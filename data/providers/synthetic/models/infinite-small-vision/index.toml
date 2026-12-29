@@ -1,5 +1,6 @@
 id = "infinite:small:vision"
-name = "infinite:small:vision"
+name = "DeepSeek V4.1 Flash 12/14"
+open_weights = true
 release_date = "1797206400"
 
 [features]
@@ -16,9 +17,3 @@ output = 65536
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0
-cache_write = 0
-input = 0
-output = 0

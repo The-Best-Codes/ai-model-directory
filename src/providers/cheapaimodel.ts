@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -29,11 +30,11 @@ const apiModelSchema = z.object({
   inputModalities: z.array(z.string()).nullish(),
   outputModalities: z.array(z.string()).nullish(),
   openWeights: z.object({ weightsUrl: z.string() }).nullish(),
-  timeOfDay: z.object({ peak: pricingSchema }).nullish(),
 });
 
-const responseSchema = z.object({ models: z.array(apiModelSchema) });
+const responseSchema = z.object({ models: z.array(apiModelSchema).min(1) });
 
+type ApiModel = z.infer<typeof apiModelSchema>;
 type Pricing = z.infer<typeof pricingSchema>;
 
 function tokenPricing(pricing: Pricing) {
@@ -48,6 +49,20 @@ function tokenPricing(pricing: Pricing) {
     output: nonNegativeNumber(pricing.outputUsdPerMillion),
     cache_read: nonNegativeNumber(pricing.cacheReadUsdPerMillion),
     cache_write: cacheWrite === 0 ? undefined : cacheWrite,
+  });
+}
+
+function buildLimit(model: ApiModel) {
+  const context = integerGreaterThanZero(model.contextLength);
+  const output = integerGreaterThanZero(model.maxOutputTokens);
+  const isPlaceholderOutput =
+    context !== undefined &&
+    output !== undefined &&
+    new Decimal(context).mul(0.9).floor().lte(output);
+
+  return compactObject({
+    context,
+    output: isPlaceholderOutput ? undefined : output,
   });
 }
 
@@ -77,14 +92,11 @@ export const cheapaimodelProvider: ProviderDefinition = {
           model.openWeights !== undefined
             ? model.openWeights !== null
             : undefined,
-        features: {
-          attachment: hasAttachmentSource(model.inputModalities) ?? false,
-        },
-        pricing: tokenPricing(model.timeOfDay?.peak ?? model.pricing),
-        limit: compactObject({
-          context: integerGreaterThanZero(model.contextLength),
-          output: integerGreaterThanZero(model.maxOutputTokens),
+        features: compactObject({
+          attachment: hasAttachmentSource(model.inputModalities),
         }),
+        pricing: tokenPricing(model.pricing),
+        limit: buildLimit(model),
         modalities: compactObject({
           input: filterModalities(model.inputModalities),
           output: filterModalities(model.outputModalities),

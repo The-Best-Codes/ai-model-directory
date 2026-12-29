@@ -1,11 +1,9 @@
 id = "scribe_v3_live"
-name = "scribe_v3_live"
+name = "Scribe v3 Live"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio" ]
+output = [ "text" ]

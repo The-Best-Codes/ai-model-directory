@@ -1,6 +1,5 @@
 id = "solar-pro-4-contributor:thinking"
 name = "solar-pro-4-contributor:thinking"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 524288
 input = 524288
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.018018612
-input = 0.09009306
-output = 0.36037224
+cache_read = 0.0180101
+input = 0.09005049
+output = 0.36020196

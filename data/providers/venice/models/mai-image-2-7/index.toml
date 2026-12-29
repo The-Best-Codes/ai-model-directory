@@ -1,0 +1,10 @@
+id = "mai-image-2-7"
+name = "MAI Image 2.7"
+release_date = "1794873600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

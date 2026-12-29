@@ -3,6 +3,7 @@ name = "mistral/mistralai/mistral-large-4"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -11,3 +12,8 @@ context = 1000000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0635
+input = 0.6353
+output = 1.906

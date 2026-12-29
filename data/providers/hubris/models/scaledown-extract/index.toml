@@ -1,6 +1,5 @@
 id = "scaledown/extract"
 name = "ScaleDown: Extract"
-release_date = "1797275438"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = false
 
 [limit]
 context = 1000000
-output = 900000
 
 [modalities]
 input = [ "file", "image", "text" ]

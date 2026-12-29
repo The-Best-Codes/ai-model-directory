@@ -1,3 +1,6 @@
 id = "openrouter/elevenlabs/eleven-v3-conversational"
 name = "ElevenLabs: Eleven v3 Conversational"
-release_date = "1791480341"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

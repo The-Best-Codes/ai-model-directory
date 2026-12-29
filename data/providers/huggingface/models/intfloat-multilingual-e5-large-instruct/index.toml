@@ -1,0 +1,7 @@
+id = "intfloat/multilingual-e5-large-instruct"
+name = "intfloat/multilingual-e5-large-instruct"
+open_weights = true
+release_date = "1707397172"
+
+[modalities]
+input = [ "text" ]

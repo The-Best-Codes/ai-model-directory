@@ -1,14 +1,12 @@
 id = "aihubmix-Cohere-command-r"
-name = "aihubmix-Cohere-command-r"
+name = "Aihubmix Cohere Command R"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.64

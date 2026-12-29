@@ -1,0 +1,10 @@
+id = "cohere/transcribe-2"
+name = "Cohere: Transcribe 2"
+release_date = "1796708106"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

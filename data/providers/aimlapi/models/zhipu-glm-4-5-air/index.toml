@@ -2,6 +2,11 @@ id = "zhipu/glm-4.5-air"
 name = "GLM 4.5 Air"
 release_date = "1757376000"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 128000
 output = 98000
@@ -9,3 +14,8 @@ output = 98000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.2
+output = 1.1

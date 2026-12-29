@@ -1,11 +1,16 @@
 id = "gpt-image-1.5"
-name = "gpt-image-1.5"
+last_updated = "1764028800"
+name = "GPT Image 1.5"
+open_weights = false
+release_date = "1764028800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 5
+output = 10

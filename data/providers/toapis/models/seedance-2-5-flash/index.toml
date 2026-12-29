@@ -1,6 +1,15 @@
 id = "seedance-2-5-flash"
 name = "seedance-2-5-flash"
+open_weights = false
+release_date = "1794874901"
 
-[pricing]
-input = 7.33012266
-output = 7.33012266
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

@@ -1,5 +1,6 @@
 id = "obliteratus-kimi-k3-1-pro"
 name = "Obliteratus Kimi K3.1 Pro"
+open_weights = true
 release_date = "1796774400"
 
 [features]

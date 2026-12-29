@@ -1,0 +1,8 @@
+id = "nvidia/parakeet-tdt-0.6b-v3"
+name = "nvidia/parakeet-tdt-0.6b-v3"
+open_weights = true
+release_date = "1754314449"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

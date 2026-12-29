@@ -3,4 +3,4 @@ name = "MAI Transcribe 2.5"
 
 [modalities]
 input = [ "audio", "text" ]
-output = [ "audio" ]
+output = [ "text" ]

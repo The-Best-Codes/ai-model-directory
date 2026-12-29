@@ -1,11 +1,11 @@
 id = "fortytwo/laser-blue"
 name = "Laser Blue"
-release_date = "1798209882"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]

@@ -1,0 +1,13 @@
+id = "topazlabs/topaz-dust-scratch-v2"
+name = "Topaz Dust-Scratch V2"
+release_date = "1770336000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

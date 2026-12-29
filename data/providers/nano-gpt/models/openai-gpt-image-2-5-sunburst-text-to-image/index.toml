@@ -1,0 +1,9 @@
+id = "openai/gpt-image-2.5/sunburst/text-to-image"
+name = "GPT Image 2.5 Sunburst"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,5 +1,6 @@
 id = "hf:Amazon-FMR/Ergo"
-name = "Amazon-FMR/Ergo"
+name = "Amazon Ergo"
+open_weights = true
 release_date = "1796083200"
 
 [features]

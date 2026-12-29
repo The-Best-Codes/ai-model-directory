@@ -6,13 +6,12 @@ release_date = "1741313308"
 [features]
 attachment = true
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = true
 tool_call = false
 
 [limit]
 context = 128000
-output = 115200
 
 [modalities]
 input = [ "image", "text" ]

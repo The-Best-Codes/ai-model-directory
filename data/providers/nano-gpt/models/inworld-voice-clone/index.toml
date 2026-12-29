@@ -1,0 +1,9 @@
+id = "inworld-voice-clone"
+name = "Inworld Voice Clone"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

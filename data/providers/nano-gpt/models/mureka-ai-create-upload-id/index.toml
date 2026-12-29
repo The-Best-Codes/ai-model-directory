@@ -1,0 +1,9 @@
+id = "mureka-ai/create-upload-id"
+name = "Mureka Upload Media"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "video" ]
+output = [ "text" ]

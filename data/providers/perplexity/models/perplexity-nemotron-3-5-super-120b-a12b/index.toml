@@ -1,5 +1,15 @@
 id = "perplexity/nemotron-3.5-super-120b-a12b"
 
+[features]
+reasoning = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+
 [pricing]
 cache_read = 0.04
 input = 0.2

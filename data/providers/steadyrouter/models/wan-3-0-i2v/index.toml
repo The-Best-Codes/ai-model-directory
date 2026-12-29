@@ -1,2 +1,5 @@
 id = "wan-3.0-i2v"
 name = "wan-3.0-i2v"
+
+[modalities]
+output = [ "video" ]

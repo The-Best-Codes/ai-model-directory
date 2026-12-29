@@ -11,6 +11,8 @@ import type { ProviderDefinition } from "./types.ts";
 const quotaPerMillionTokens = new Decimal(2);
 const unsetModelRatio = 37.5;
 const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
+const variantSuffixPattern = /-(?:20\d{6}|[24]k)$/;
+const cacheWriteFreeModelPattern = /^gpt-/;
 const expressionTermPattern = /^([a-z][a-z0-9_]*)\s*\*\s*(\d+(?:\.\d+)?)$/;
 
 const apiModelSchema = z.object({
@@ -21,11 +23,12 @@ const apiModelSchema = z.object({
   cache_ratio: z.number().optional(),
   create_cache_ratio: z.number().optional(),
   enable_groups: z.array(z.string()).optional(),
+  supported_endpoint_types: z.array(z.string()).optional(),
   billing_expr: z.string().optional(),
 });
 
 const responseSchema = z.object({
-  data: z.array(apiModelSchema),
+  data: z.array(apiModelSchema).min(1),
   group_ratio: z.record(z.string(), z.number()),
 });
 
@@ -42,8 +45,19 @@ const expressionKeys = new Map<string, keyof Pricing>([
 
 const ignoredExpressionKeys = new Set(["cc1h", "img_o"]);
 
+const servedVersions = new Map([
+  ["deepseek-flash", "deepseek-v4-1-flash-1214"],
+  ["deepseek-v4-pro", "deepseek-v4-pro-0813"],
+]);
+
 function normalizeKey(id: string): string {
   return id.split("/").at(-1)!.toLowerCase().replace(/[.:]/g, "-");
+}
+
+function openrouterKey(modelName: string): string {
+  const key = normalizeKey(modelName).replace(variantSuffixPattern, "");
+
+  return servedVersions.get(key) ?? key;
 }
 
 function groupMultiplier(
@@ -114,6 +128,19 @@ function ratioPricing(
   });
 }
 
+function modelPricing(
+  model: z.infer<typeof apiModelSchema>,
+  usdPerGroupQuota: Decimal,
+): Pricing | undefined {
+  const pricing = model.billing_expr
+    ? expressionPricing(model.billing_expr, usdPerGroupQuota)
+    : ratioPricing(model, quotaPerMillionTokens.mul(usdPerGroupQuota));
+
+  return pricing && cacheWriteFreeModelPattern.test(model.model_name)
+    ? compactObject({ ...pricing, cache_write: undefined })
+    : pricing;
+}
+
 export const xxapiProvider: ProviderDefinition = {
   name: "xxapi",
   outputDirectory: "data/providers/xxapi/models",
@@ -156,7 +183,7 @@ export const xxapiProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const matched = openrouterByKey.get(normalizeKey(model.model_name));
+      const matched = openrouterByKey.get(openrouterKey(model.model_name));
       const usdPerGroupQuota = usdPerQuota.mul(
         groupMultiplier(model.enable_groups, response.group_ratio),
       );
@@ -168,11 +195,13 @@ export const xxapiProvider: ProviderDefinition = {
         release_date: matched?.release_date,
         open_weights: matched?.open_weights,
         features: matched?.features,
-        pricing: model.billing_expr
-          ? expressionPricing(model.billing_expr, usdPerGroupQuota)
-          : ratioPricing(model, quotaPerMillionTokens.mul(usdPerGroupQuota)),
+        pricing: modelPricing(model, usdPerGroupQuota),
         limit: matched?.limit,
-        modalities: matched?.modalities,
+        modalities:
+          matched?.modalities ??
+          (model.supported_endpoint_types?.includes("image-generation")
+            ? { output: ["image" as const] }
+            : undefined),
       });
     });
   },

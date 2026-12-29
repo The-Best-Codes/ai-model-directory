@@ -1,7 +1,7 @@
 id = "happywan"
-name = "happywan"
+name = "HappyWan"
 release_date = "1796688000"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

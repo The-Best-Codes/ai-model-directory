@@ -1,10 +1,8 @@
 id = "meta/llama3-8B-chat"
-name = "meta/llama3-8B-chat"
+name = "Llama3 8B Chat"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.3

@@ -1,0 +1,16 @@
+id = "baai/bge-reranker-v2-m3"
+name = "baai/bge-reranker-v2-m3"
+release_date = "1750832380"
+
+[features]
+attachment = false
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01
+output = 0.01

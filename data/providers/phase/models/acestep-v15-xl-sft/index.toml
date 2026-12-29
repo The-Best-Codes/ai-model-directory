@@ -1,2 +1,6 @@
 id = "acestep-v15-xl-sft"
 name = "Acestep V15 Xl Sft"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

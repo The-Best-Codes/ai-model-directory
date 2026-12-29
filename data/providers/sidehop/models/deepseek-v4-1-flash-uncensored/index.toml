@@ -1,6 +1,5 @@
 id = "deepseek-v4.1-flash-uncensored"
-name = "deepseek-v4.1-flash-uncensored"
-release_date = "1788998400"
+name = "DeepSeek V4.1 Flash Uncensored"
 
 [features]
 structured_output = true
@@ -11,5 +10,6 @@ tool_call = true
 context = 1048576
 
 [pricing]
+cache_read = 0.015
 input = 0.12
 output = 0.51

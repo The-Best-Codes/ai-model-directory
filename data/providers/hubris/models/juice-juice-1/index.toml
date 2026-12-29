@@ -1,17 +1,11 @@
 id = "juice/juice-1"
 name = "MagicPath: Juice 1"
-release_date = "1798047997"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32000
-output = 28800
 
 [modalities]
 input = [ "image", "text" ]

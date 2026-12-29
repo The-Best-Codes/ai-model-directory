@@ -1,7 +1,17 @@
 id = "gemini-embedding-2-preview"
-name = "gemini-embedding-2-preview"
+name = "Google: Gemini Embedding 2 Preview"
+open_weights = false
+release_date = "1776436465"
+
+[features]
+attachment = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 
 [pricing]
-cache_read = 0.0361536991221
-input = 0.361536991221
-output = 0.361536991221
+cache_read = 0.036193279411
+input = 0.36193279411

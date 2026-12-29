@@ -1,0 +1,9 @@
+id = "longcat-image-edit"
+name = "Longcat Image Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,9 +1,0 @@
-id = "alibaba/happywan-prime"
-name = "Happywan Prime"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "video" ]

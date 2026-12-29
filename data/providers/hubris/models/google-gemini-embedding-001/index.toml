@@ -1,0 +1,15 @@
+id = "google/gemini-embedding-001"
+name = "Google: Gemini Embedding 001"
+
+[features]
+attachment = false
+
+[limit]
+context = 20000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.230208622006
+output = 0

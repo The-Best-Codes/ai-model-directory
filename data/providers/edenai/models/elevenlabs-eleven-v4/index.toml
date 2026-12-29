@@ -1,0 +1,12 @@
+id = "elevenlabs/eleven_v4"
+name = "elevenlabs/eleven_v4"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

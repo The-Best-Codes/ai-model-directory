@@ -1,0 +1,12 @@
+id = "mistral/voxtral-mini-latest"
+name = "mistral/voxtral-mini-latest"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

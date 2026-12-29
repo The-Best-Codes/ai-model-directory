@@ -1,7 +1,6 @@
 id = "qwen/qwen3-14b"
 name = "Qwen3 14B"
 open_weights = true
-release_date = "1794355200"
 
 [features]
 attachment = false

@@ -2,5 +2,5 @@ id = "tripo3d/tripo/smart-segment"
 name = "Tripo Smart Segment"
 
 [modalities]
-input = [ "image", "text" ]
-output = [ "image" ]
+input = [ "file", "image", "text" ]
+output = [ "file" ]

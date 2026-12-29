@@ -1,6 +1,5 @@
 id = "gpt-5.6-sol"
 name = "gpt-5.6-sol"
-release_date = "1798526136"
 
 [features]
 attachment = true
@@ -16,5 +15,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.424
+cache_write = 5.3
 input = 4.24
 output = 21.2

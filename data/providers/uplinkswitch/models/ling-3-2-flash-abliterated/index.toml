@@ -1,2 +1,17 @@
 id = "ling-3.2-flash-abliterated"
-name = "ling-3.2-flash-abliterated"
+name = "Ling 3.2 Flash Abliterated"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.113216
+input = 1.13216
+output = 3.86496

@@ -1,16 +1,14 @@
 id = "eleven_realtime_v1_mini"
-name = "eleven_realtime_v1_mini"
+name = "Eleven Realtime v1 Mini"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "audio" ]
+output = [ "audio", "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.22
 output = 6.6

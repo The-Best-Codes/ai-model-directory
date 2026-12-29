@@ -1,2 +1,5 @@
 id = "doubao-seedream-4-5-251128"
 name = "doubao-seedream-4-5-251128"
+
+[modalities]
+output = [ "image" ]

@@ -1,6 +1,5 @@
 id = "openrouter/liquid/lfm-2.5-24b-a2b"
 name = "LiquidAI: LFM2.5-24B-A2B"
-release_date = "1791951014"
 
 [features]
 attachment = false

@@ -7,5 +7,4 @@ tool_call = true
 context = 262144
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

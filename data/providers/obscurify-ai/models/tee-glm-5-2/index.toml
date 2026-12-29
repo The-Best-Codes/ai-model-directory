@@ -1,5 +1,6 @@
 id = "tee/glm-5.2"
 name = "GLM 5.2 TEE"
+release_date = "1781568000"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.286

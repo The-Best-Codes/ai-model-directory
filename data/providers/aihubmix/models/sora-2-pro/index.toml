@@ -1,7 +1,7 @@
 id = "sora-2-pro"
-name = "sora-2-pro"
+last_updated = "1759708800"
+name = "Sora 2 Pro"
+release_date = "1759708800"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "video" ]

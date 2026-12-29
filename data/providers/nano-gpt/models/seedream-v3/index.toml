@@ -1,0 +1,9 @@
+id = "seedream-v3"
+name = "SeeDream 3.0"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

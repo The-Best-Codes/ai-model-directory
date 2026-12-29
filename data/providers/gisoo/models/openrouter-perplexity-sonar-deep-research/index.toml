@@ -1,16 +1,14 @@
 id = "openrouter/perplexity/sonar-deep-research"
 name = "Perplexity: Sonar Deep Research"
-release_date = "1788039866"
 
 [features]
 attachment = false
 reasoning = true
-structured_output = true
+structured_output = false
 tool_call = false
 
 [limit]
 context = 128000
-output = 115200
 
 [modalities]
 input = [ "text" ]

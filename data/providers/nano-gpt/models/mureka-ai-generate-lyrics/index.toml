@@ -1,0 +1,9 @@
+id = "mureka-ai/generate-lyrics"
+name = "Mureka Generate Lyrics"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

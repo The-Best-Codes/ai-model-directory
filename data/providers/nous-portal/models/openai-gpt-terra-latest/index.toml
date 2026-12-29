@@ -1,5 +1,6 @@
 id = "~openai/gpt-terra-latest"
 name = "OpenAI: GPT Terra Latest"
+open_weights = false
 release_date = "1789130925"
 
 [features]

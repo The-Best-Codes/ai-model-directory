@@ -1,12 +1,12 @@
 id = "joey-1"
 name = "Joey 1"
+release_date = "1793301887"
 
 [features]
 attachment = true
 
 [limit]
 context = 16384
-output = 14745
 
 [modalities]
 input = [ "image", "text" ]

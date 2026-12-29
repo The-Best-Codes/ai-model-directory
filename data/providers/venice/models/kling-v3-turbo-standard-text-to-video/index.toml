@@ -1,0 +1,10 @@
+id = "kling-v3-turbo-standard-text-to-video"
+name = "Kling V3 Turbo Standard"
+release_date = "1781654400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

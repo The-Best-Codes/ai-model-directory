@@ -1,0 +1,11 @@
+id = "ovi-image-to-video"
+name = "Ovi"
+open_weights = true
+release_date = "1758825748"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,8 +1,10 @@
 id = "qwen3-coder"
 name = "Qwen3 Coder"
+release_date = "1753230546"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 262144

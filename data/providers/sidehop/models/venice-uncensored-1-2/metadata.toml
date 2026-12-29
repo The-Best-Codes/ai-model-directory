@@ -1,0 +1,6 @@
+[manual_data.features]
+attachment = true
+
+[manual_data.modalities]
+input = ["image", "text"]
+output = ["text"]

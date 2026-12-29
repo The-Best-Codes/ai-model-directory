@@ -1,0 +1,6 @@
+id = "kling-2.6-motion-control"
+name = "Kling 2.6 Motion Control"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

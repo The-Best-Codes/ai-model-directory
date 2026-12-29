@@ -1,0 +1,11 @@
+id = "fish-audio/s3-pro"
+name = "Fish Audio: S3 Pro"
+open_weights = false
+release_date = "1796082674"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

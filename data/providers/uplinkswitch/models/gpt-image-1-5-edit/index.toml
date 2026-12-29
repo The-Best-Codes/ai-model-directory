@@ -1,0 +1,6 @@
+id = "gpt-image-1.5-edit"
+name = "GPT Image 1.5 Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

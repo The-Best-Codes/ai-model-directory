@@ -3,5 +3,5 @@ name = "Seedance 2.5 Reference to Video"
 release_date = "1782864000"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

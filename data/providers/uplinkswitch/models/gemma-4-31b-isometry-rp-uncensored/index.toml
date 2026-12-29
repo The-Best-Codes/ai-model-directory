@@ -1,6 +1,16 @@
 id = "gemma-4-31b-isometry-rp-uncensored"
-name = "gemma-4-31b-isometry-rp-uncensored"
+name = "Gemma 4 31B Isometry RP (Uncensored)"
 
 [features]
 reasoning = true
 tool_call = true
+
+[limit]
+context = 120000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 1.071
+output = 1.071

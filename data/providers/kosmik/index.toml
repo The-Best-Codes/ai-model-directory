@@ -4,4 +4,4 @@ apiBaseUrl = "https://api.koscompute.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["KOSMIK_API_KEY"]
+defaultApiKeyEnv = ["KOSCOMPUTE_API_KEY"]

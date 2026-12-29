@@ -1,0 +1,9 @@
+id = "meshy/meshy-v7.1"
+name = "Meshy: Meshy 7.1"
+release_date = "1796292610"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]

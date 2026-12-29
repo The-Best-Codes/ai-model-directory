@@ -1,0 +1,11 @@
+id = "heygen/heygen-voice-1"
+name = "HeyGen: HeyGen Voice"
+open_weights = false
+release_date = "1791929559"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

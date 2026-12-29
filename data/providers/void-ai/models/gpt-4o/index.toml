@@ -4,5 +4,4 @@ id = "gpt-4o"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

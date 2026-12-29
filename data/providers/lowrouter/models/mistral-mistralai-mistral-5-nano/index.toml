@@ -3,6 +3,7 @@ name = "mistral/mistralai/mistral-5-nano"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -12,3 +13,8 @@ output = 256000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0113
+input = 0.0953
+output = 0.2723

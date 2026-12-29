@@ -1,9 +1,8 @@
 id = "deepseek-flash-cheap:32k-context"
 name = "DeepSeek Flash Cheap (32K Context)"
 
+[limit]
+input = 32000
+
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.0498
-output = 0.1992

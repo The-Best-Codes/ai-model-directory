@@ -1,0 +1,13 @@
+id = "nvidia/Nemotron-3-Embed-8B"
+name = "nvidia/Nemotron-3-Embed-8B"
+open_weights = true
+release_date = "1784212625"
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.035

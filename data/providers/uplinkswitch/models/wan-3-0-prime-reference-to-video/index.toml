@@ -1,0 +1,6 @@
+id = "wan-3.0-prime-reference-to-video"
+name = "Wan 3.0 Prime Reference to Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

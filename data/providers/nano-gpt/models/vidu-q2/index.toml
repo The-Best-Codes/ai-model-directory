@@ -1,0 +1,9 @@
+id = "vidu-q2"
+name = "Vidu Q2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

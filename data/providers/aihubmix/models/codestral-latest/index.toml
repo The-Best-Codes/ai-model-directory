@@ -1,10 +1,10 @@
 id = "codestral-latest"
-name = "codestral-latest"
+last_updated = "1716940800"
+name = "Codestral"
+release_date = "1716940800"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.4

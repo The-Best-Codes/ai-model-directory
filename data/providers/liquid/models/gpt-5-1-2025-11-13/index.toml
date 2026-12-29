@@ -1,6 +1,5 @@
 id = "gpt-5.1-2025-11-13"
 name = "gpt-5.1-2025-11-13"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 400000
 input = 400000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.124954375
-input = 1.24954375
-output = 9.99635
+cache_read = 0.12502488
+input = 1.25024875
+output = 10.00199

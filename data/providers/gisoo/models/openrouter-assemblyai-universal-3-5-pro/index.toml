@@ -1,3 +1,6 @@
 id = "openrouter/assemblyai/universal-3-5-pro"
 name = "AssemblyAI: Universal-3.5 Pro"
-release_date = "1791480341"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

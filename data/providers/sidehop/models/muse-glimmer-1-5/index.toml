@@ -1,5 +1,5 @@
 id = "muse-glimmer-1.5"
-name = "muse-glimmer-1.5"
+name = "Muse Glimmer 1.5"
 release_date = "1786320000"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 1048576
 
 [pricing]
+cache_read = 0.029
 input = 0.21
 output = 0.81

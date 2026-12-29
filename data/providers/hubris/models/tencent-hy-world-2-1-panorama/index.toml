@@ -1,0 +1,12 @@
+id = "tencent/hy-world-2.1-panorama"
+name = "Tencent: HY-World 2.1 Panorama"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

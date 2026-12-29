@@ -1,0 +1,10 @@
+id = "depth-anything-video"
+name = "Depth Anything Video"
+release_date = "1795392000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

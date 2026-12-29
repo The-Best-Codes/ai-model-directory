@@ -1,6 +1,5 @@
 id = "alibaba/wan-v2.7-image-to-video"
 name = "Wan2.7-I2V"
-open_weights = true
 release_date = "1775174400"
 
 [features]

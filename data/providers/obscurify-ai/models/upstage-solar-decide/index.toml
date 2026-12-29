@@ -1,5 +1,6 @@
 id = "upstage/solar-decide"
 name = "Solar Decide"
+release_date = "1790592657"
 
 [features]
 attachment = false

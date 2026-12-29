@@ -1,6 +1,5 @@
 id = "tensorx/moonshotai/kimi-k2.6"
 name = "tensorx/moonshotai/kimi-k2.6"
-release_date = "1787003349"
 
 [features]
 attachment = true

@@ -2,7 +2,6 @@ id = "gpt-5.5-pro"
 name = "gpt-5.5-pro"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

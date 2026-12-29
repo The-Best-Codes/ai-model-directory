@@ -1,17 +1,17 @@
 id = "moonshotai/Kimi-K2.6"
 name = "Moonshot AI: Kimi K2.6"
+open_weights = true
 release_date = "1776643200"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "image", "text", "video" ]

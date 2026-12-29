@@ -1,5 +1,6 @@
 id = "syn:small:vision"
 name = "syn:small:vision"
+open_weights = true
 release_date = "1795132800"
 
 [features]

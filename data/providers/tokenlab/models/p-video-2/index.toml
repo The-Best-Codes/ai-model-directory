@@ -1,7 +1,6 @@
 id = "p-video-2"
-name = "p-video-2"
-release_date = "1798007944"
+name = "P-Video-2"
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "video" ]

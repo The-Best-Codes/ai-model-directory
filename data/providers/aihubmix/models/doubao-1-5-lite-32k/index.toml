@@ -1,11 +1,10 @@
 id = "Doubao-1.5-lite-32k"
-name = "Doubao-1.5-lite-32k"
+name = "Doubao 1.5 Lite 32K"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-input = 0.05
-output = 0.1
+cache_read = 0.0082192
+input = 0.041096
+output = 0.082192

@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-chat-latest"
 name = "OpenAI: GPT Chat Latest"
-release_date = "1788039864"
 
 [features]
 attachment = true

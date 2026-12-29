@@ -1,0 +1,10 @@
+id = "wan-3-0-pro-image-to-video"
+name = "Wan 3.0 Pro"
+release_date = "1788825600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

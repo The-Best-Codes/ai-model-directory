@@ -1,0 +1,9 @@
+id = "bytedance-seedance-2-0-video-edit-turbo"
+name = "Seedance 2.0 Video Edit Turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

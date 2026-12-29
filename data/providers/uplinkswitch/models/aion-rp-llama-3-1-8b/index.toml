@@ -1,2 +1,17 @@
 id = "aion-rp-llama-3.1-8b"
-name = "aion-rp-llama-3.1-8b"
+name = "Aion RP Llama 3.1 8B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 3.2
+input = 3.2
+output = 6.400016

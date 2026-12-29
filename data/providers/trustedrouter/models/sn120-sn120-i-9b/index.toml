@@ -1,17 +1,15 @@
 id = "sn120/sn120-i-9b"
-name = "SN120 I 9B"
+name = "sn120/SN120-I-9B"
 open_weights = false
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "image", "text" ]

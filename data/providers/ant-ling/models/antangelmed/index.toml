@@ -1,0 +1,9 @@
+id = "AntAngelMed"
+
+[features]
+attachment = false
+temperature = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

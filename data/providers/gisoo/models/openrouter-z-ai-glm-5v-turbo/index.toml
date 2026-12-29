@@ -1,6 +1,5 @@
 id = "openrouter/z-ai/glm-5v-turbo"
 name = "Z.ai: GLM 5V Turbo"
-release_date = "1788039864"
 
 [features]
 attachment = true

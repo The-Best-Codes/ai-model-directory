@@ -1,13 +1,9 @@
 id = "qwen/qwen3.5-35b-a3b-fp8-dottxt"
-name = "Qwen3.5 35B A3B FP8 Dottxt"
+name = "Qwen3.5-35B-A3B-FP8-dottxt"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

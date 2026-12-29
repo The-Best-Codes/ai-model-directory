@@ -2,7 +2,6 @@ id = "kimi-k3"
 name = "kimi-k3"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

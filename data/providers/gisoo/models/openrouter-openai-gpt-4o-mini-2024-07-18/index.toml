@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-4o-mini-2024-07-18"
 name = "OpenAI: GPT-4o-mini (2024-07-18)"
-release_date = "1788039866"
 
 [features]
 attachment = true

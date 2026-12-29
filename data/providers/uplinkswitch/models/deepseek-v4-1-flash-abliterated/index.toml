@@ -1,5 +1,16 @@
 id = "deepseek-v4.1-flash-abliterated"
-name = "deepseek-v4.1-flash-abliterated"
+name = "DeepSeek V4.1 Flash Abliterated"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1455
+input = 0.84875
+output = 1.6975

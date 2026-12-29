@@ -1,10 +1,8 @@
 id = "moonshot-v1-32k"
-name = "moonshot-v1-32k"
+name = "Moonshot V1 32K"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 4

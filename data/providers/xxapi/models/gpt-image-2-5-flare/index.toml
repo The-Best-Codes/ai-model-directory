@@ -1,2 +1,18 @@
 id = "gpt-image-2.5-flare"
-name = "gpt-image-2.5-flare"
+name = "OpenAI: GPT Image 2.5 Flare"
+open_weights = false
+release_date = "1788916350"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 400000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

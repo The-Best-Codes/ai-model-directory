@@ -1,6 +1,5 @@
 id = "qwen-4-35b-eu"
 name = "Qwen 4 35B (EU)"
-release_date = "1797322147"
 
 [features]
 attachment = true

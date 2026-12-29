@@ -1,5 +1,6 @@
 id = "Qwen/Qwen2.5-Coder-32B-Instruct"
 name = "Qwen/Qwen2.5-Coder-32B-Instruct"
+open_weights = true
 release_date = "1730879390"
 
 [features]
@@ -11,7 +12,6 @@ tool_call = false
 
 [limit]
 context = 32768
-output = 29491
 
 [modalities]
 input = [ "text" ]

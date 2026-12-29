@@ -1,15 +1,19 @@
 id = "gpt-oss-20b"
 name = "gpt-oss-20b"
+open_weights = true
 
 [features]
 attachment = false
 tool_call = true
+
+[limit]
+context = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0342475
-input = 0.068495
-output = 0.29355
+cache_read = 0.026312895
+input = 0.05262579
+output = 0.2255391

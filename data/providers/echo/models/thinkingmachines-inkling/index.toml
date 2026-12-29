@@ -1,0 +1,23 @@
+id = "thinkingmachines/inkling"
+name = "Thinking Machines: Inkling"
+open_weights = true
+release_date = "1784073600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.27
+input = 1.2
+output = 5

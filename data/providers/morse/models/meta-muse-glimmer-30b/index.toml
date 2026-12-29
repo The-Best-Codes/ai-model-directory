@@ -1,7 +1,6 @@
 id = "meta/muse-glimmer-30b"
 name = "Muse Glimmer 30B"
 open_weights = true
-release_date = "1794268800"
 
 [features]
 attachment = true

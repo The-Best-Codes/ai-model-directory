@@ -1,5 +1,6 @@
 id = "google/gemma-4-31B-turbo-TEE"
 name = "google/gemma-4-31B-turbo-TEE"
+open_weights = true
 
 [features]
 attachment = true

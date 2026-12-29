@@ -1,10 +1,12 @@
 id = "doubleword/deepseek-v4.1-flash-1017:flex"
 name = "doubleword/deepseek-v4.1-flash-1017:flex"
+open_weights = true
 release_date = "1792225624"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

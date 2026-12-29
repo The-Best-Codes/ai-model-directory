@@ -1,0 +1,6 @@
+id = "deepinfra/Qwen/Qwen3-ASR-1.7B"
+name = "deepinfra/Qwen/Qwen3-ASR-1.7B"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

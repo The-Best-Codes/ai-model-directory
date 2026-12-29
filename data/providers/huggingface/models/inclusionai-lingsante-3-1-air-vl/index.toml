@@ -1,5 +1,6 @@
 id = "inclusionAI/LingSante-3.1-air-VL"
 name = "inclusionAI/LingSante-3.1-air-VL"
+open_weights = true
 release_date = "1795062666"
 
 [features]

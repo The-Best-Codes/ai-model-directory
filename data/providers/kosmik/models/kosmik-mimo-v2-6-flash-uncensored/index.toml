@@ -1,6 +1,6 @@
 id = "kosmik/mimo-v2.6-flash-uncensored"
 name = "MiMo-V2.6 Flash RL Uncensored (Heretic)"
-release_date = "1791503000"
+open_weights = true
 
 [features]
 attachment = false

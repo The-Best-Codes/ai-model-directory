@@ -1,20 +1,17 @@
 id = "mistral-small-latest"
 last_updated = "1766472314"
 name = "mistral-small-latest"
-release_date = "1742315020"
+release_date = "1742256000"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.01
-cache_write = 0
 input = 0.1
 output = 0.3

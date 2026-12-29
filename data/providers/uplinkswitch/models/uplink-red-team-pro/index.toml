@@ -1,5 +1,13 @@
 id = "uplink-red-team-pro"
-name = "uplink-red-team-pro"
+name = "Uplink Red Team (Pro)"
 
 [features]
 tool_call = true
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.41225
+input = 1.455
+output = 5.82

@@ -2,10 +2,22 @@ id = "meta/muse-ember"
 name = "Muse Ember"
 release_date = "1794182400"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1048576
-output = 943718
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.004232
+cache_write = 0.13225
+input = 0.1058
+output = 0.529
+reasoning = 0.529

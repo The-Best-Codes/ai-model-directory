@@ -5,12 +5,16 @@ release_date = "1759276800"
 
 [features]
 structured_output = true
+temperature = true
 tool_call = true
+
+[limit]
+context = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.320448072
-output = 0.320448072
+input = 0.3212883
+output = 0.3212883

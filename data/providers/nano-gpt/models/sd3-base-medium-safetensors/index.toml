@@ -1,0 +1,9 @@
+id = "sd3_base_medium.safetensors"
+name = "Stable Diffusion 3 Medium"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

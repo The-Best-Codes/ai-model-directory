@@ -1,6 +1,5 @@
 id = "openrouter/mistralai/mistral-5-flash"
 name = "Mistral: Mistral 5 Flash"
-release_date = "1797567027"
 
 [features]
 attachment = true

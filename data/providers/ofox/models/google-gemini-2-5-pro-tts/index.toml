@@ -1,11 +1,9 @@
 id = "google/gemini-2.5-pro-tts"
 name = "Gemini 2.5 Pro TTS"
-release_date = "1791446044"
 
 [features]
 attachment = false
 reasoning = false
-structured_output = true
 tool_call = false
 
 [modalities]
@@ -15,3 +13,4 @@ output = [ "audio" ]
 [pricing]
 input = 1
 output = 20
+output_audio = 20

@@ -1,5 +1,6 @@
 id = "kimi/kimi-k3"
 name = "MoonshotAI: Kimi K3"
+release_date = "1784119448"
 
 [features]
 attachment = true

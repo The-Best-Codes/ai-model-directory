@@ -1,10 +1,12 @@
 id = "elorian/glimpse"
 name = "Glimpse"
-release_date = "1792234461"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 220000

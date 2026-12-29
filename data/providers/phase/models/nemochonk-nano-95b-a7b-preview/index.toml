@@ -3,7 +3,6 @@ name = "NemoChonk Nano 95B A7B Preview"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 

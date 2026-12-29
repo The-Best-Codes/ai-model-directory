@@ -1,13 +1,9 @@
 id = "liquid/lfm3-vl-2b"
-name = "LFM3 VL 2B"
+name = "lfm3-vl-2b"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 128000

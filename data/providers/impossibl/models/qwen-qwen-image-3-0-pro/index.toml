@@ -3,16 +3,9 @@ name = "Qwen Image 3.0 Pro"
 release_date = "1784505600"
 
 [features]
-attachment = false
+attachment = true
 tool_call = false
 
-[limit]
-context = 5000
-
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
-
-[pricing]
-input = 0
-output = 10

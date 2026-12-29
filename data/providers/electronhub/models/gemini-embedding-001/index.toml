@@ -4,8 +4,12 @@ name = "Google: Gemini Embedding 001"
 [features]
 attachment = false
 
+[limit]
+context = 2048
+input = 2048
+
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.15
+input = 0.075

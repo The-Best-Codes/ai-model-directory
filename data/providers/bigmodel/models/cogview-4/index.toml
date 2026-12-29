@@ -1,0 +1,6 @@
+id = "cogview-4"
+name = "CogView-4"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

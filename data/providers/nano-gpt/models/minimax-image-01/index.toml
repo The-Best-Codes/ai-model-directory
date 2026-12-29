@@ -1,0 +1,9 @@
+id = "minimax-image-01"
+name = "MiniMax Image-01"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

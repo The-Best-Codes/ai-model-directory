@@ -1,11 +1,9 @@
 id = "assistant"
 name = "Assistant"
-release_date = "1694610718"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

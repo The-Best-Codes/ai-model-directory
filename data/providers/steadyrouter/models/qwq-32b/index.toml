@@ -1,8 +1,13 @@
 id = "qwq-32b"
 name = "qwq-32b"
 
+[features]
+reasoning = true
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
 [pricing]
-cache_read = 2.184077364
-cache_write = 2.730096705
-input = 2.184077364
-output = 6.552232092
+input = 2
+output = 6

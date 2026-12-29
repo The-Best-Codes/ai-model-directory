@@ -12,11 +12,11 @@ input = 922000
 output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "audio", "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.379508766
-cache_write = 7.59017532
-input = 7.59017532
-output = 37.9508766
+cache_read = 0.379924244
+cache_write = 7.59848488
+input = 7.59848488
+output = 37.9924244

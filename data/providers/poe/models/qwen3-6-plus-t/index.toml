@@ -1,12 +1,8 @@
 id = "qwen3.6-plus-t"
 name = "Qwen3.6-Plus-T"
-release_date = "1777585065"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 1000000

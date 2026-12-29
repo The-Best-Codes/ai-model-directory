@@ -4,3 +4,9 @@ release_date = "1741910400"
 
 [limit]
 context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.173

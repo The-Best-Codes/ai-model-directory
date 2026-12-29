@@ -1,17 +1,16 @@
 id = "qianfan-ocr"
-name = "qianfan-ocr"
+name = "Qianfan Ocr"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 32000
+output = 28000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.062

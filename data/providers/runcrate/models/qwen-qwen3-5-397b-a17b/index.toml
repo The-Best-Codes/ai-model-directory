@@ -1,6 +1,5 @@
 id = "Qwen/Qwen3.5-397B-A17B"
 name = "Qwen3.5 397B A17B"
-release_date = "1778591192"
 
 [features]
 attachment = true
@@ -19,6 +18,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.231
-cache_write = 0.4725
 input = 0.4725
 output = 3.15

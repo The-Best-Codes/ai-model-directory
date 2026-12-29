@@ -1,12 +1,9 @@
 id = "nvidia/nemotron-cascade-8b"
-name = "Nemotron Cascade 8B"
+name = "nvidia/Nemotron-Cascade-8B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

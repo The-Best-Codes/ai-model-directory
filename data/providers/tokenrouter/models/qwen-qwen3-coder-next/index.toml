@@ -1,11 +1,7 @@
 id = "qwen/qwen3-coder-next"
 name = "qwen/qwen3-coder-next"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

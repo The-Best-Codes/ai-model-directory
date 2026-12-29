@@ -1,0 +1,9 @@
+id = "hunyuan-image-3-instruct"
+name = "Hunyuan Image 3 Instruct"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

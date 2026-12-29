@@ -3,6 +3,7 @@ name = "regolo/openai/gpt-oss-20b"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,5 +11,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.106816024
-output = 0.213632048
+input = 0.1068
+output = 0.2136

@@ -3,11 +3,8 @@ name = "Kling v3.0 Motion Control"
 release_date = "1772582400"
 
 [features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

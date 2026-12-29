@@ -1,9 +1,9 @@
 id = "solar-mini-4.5"
 name = "Solar Mini 4.5 (Preview)"
+release_date = "1795478400"
 
 [features]
 attachment = false
-reasoning = false
 tool_call = true
 
 [limit]

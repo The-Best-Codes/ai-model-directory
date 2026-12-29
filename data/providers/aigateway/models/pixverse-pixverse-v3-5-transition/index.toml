@@ -1,7 +1,5 @@
 id = "pixverse/pixverse-v3.5-transition"
 name = "PixVerse V3.5 Transition"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

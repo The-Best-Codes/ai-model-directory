@@ -1,5 +1,6 @@
 id = "thinkingmachines/inkling-2-small:tee"
 name = "Inkling 2 Small (TEE)"
+release_date = "1794261847"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 524288
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.039

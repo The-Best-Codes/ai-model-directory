@@ -1,5 +1,6 @@
 id = "sao10k/l3-lunaris-8b"
 name = "Llama 3 8B Lunaris"
+release_date = "1723507200"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 8192
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.052

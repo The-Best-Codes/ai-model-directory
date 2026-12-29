@@ -1,10 +1,8 @@
 id = "gpt-5-2025-08-07"
-knowledge_cutoff = "1754524800"
 name = "OpenAI GPT-5"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = false
 tool_call = true

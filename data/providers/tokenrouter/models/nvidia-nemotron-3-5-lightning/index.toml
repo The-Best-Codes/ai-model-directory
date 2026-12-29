@@ -1,11 +1,7 @@
 id = "nvidia/nemotron-3.5-lightning"
 name = "nvidia/nemotron-3.5-lightning"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

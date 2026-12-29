@@ -32,6 +32,7 @@ const responseSchema = z.object({
 export const apikoProvider: ProviderDefinition = {
   name: "apiko",
   outputDirectory: "data/providers/apiko/models",
+  paused: true,
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 

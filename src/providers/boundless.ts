@@ -15,6 +15,7 @@ const apiModelSchema = z.object({
   inputPerMillionTokens: z.number().nullish(),
   outputPerMillionTokens: z.number().nullish(),
   cachedInputPerMillionTokens: z.number().nullish(),
+  dataRetention: z.string().nullish(),
   supports: z.array(z.string()),
 });
 
@@ -48,6 +49,10 @@ export const boundlessProvider: ProviderDefinition = {
 
     const models = response.data.filter((model) => model.serving);
 
+    if (models.length === 0) {
+      throw new Error("Boundless catalog API returned no serving models");
+    }
+
     progress?.tick(
       `inference.boundless.network/api/catalog (${models.length})`,
       true,
@@ -59,11 +64,15 @@ export const boundlessProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        features: {
+        open_weights: model.dataRetention === "zdr" ? true : undefined,
+        features: compactObject({
           attachment: input.length > 1,
           reasoning: hasAnyString(model.supports, "reasoning"),
           tool_call: hasAnyString(model.supports, "tool-use"),
-        },
+          structured_output: hasAnyString(model.supports, "structured output")
+            ? true
+            : undefined,
+        }),
         pricing: compactObject({
           input: nonNegativeNumber(model.inputPerMillionTokens),
           output: nonNegativeNumber(model.outputPerMillionTokens),

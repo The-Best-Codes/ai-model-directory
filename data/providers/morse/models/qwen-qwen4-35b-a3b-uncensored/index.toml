@@ -1,7 +1,6 @@
 id = "qwen/qwen4-35b-a3b-uncensored"
 name = "Qwen4 35B A3B Uncensored"
 open_weights = true
-release_date = "1796601600"
 
 [features]
 attachment = true

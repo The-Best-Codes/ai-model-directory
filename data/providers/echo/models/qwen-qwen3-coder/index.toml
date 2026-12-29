@@ -1,0 +1,23 @@
+id = "qwen/qwen3-coder"
+knowledge_cutoff = "1751241600"
+name = "Qwen: Qwen3 Coder 480B A35B"
+open_weights = true
+release_date = "1753228800"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 0.3
+output = 1

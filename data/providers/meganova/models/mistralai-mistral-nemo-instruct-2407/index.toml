@@ -1,11 +1,9 @@
 id = "mistralai/Mistral-Nemo-Instruct-2407"
 name = "Mistral-Nemo-Instruct-2407"
-release_date = "1770695854"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -19,4 +17,3 @@ output = [ "text" ]
 [pricing]
 input = 0.02
 output = 0.04
-reasoning = 0

@@ -1,0 +1,11 @@
+id = "elevenlabs/eleven-turbo-v2"
+name = "ElevenLabs: Eleven Turbo v2"
+open_weights = false
+release_date = "1791386238"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

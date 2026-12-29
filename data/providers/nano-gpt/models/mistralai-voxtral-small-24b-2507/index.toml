@@ -1,0 +1,12 @@
+id = "mistralai/voxtral-small-24b-2507"
+name = "Voxtral Small 24B"
+
+[features]
+attachment = true
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

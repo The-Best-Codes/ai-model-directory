@@ -1,6 +1,5 @@
 id = "saanora/clara-1"
 name = "Clara"
-release_date = "1796187126"
 
 [features]
 attachment = false

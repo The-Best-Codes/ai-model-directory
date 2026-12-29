@@ -1,0 +1,10 @@
+id = "runway-gen4-5"
+name = "Runway Gen-4.5"
+release_date = "1775952000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

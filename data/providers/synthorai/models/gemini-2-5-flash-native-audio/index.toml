@@ -1,2 +1,22 @@
 id = "gemini-2.5-flash-native-audio"
+knowledge_cutoff = "1735689600"
 name = "gemini-2.5-flash-native-audio"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 8192
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input = 0.5
+input_audio = 3
+output = 2
+output_audio = 12

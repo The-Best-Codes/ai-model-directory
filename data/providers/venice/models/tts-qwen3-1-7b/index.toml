@@ -1,0 +1,11 @@
+id = "tts-qwen3-1-7b"
+name = "Qwen 3 TTS 1.7B"
+open_weights = true
+release_date = "1773100800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,2 +1,6 @@
 id = "modelis-auto:standard"
 name = "modelis-auto:standard"
+
+[pricing]
+input = 3.6225
+output = 18.1125

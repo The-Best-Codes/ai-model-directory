@@ -1,12 +1,9 @@
 id = "deepinfra-llama-4-scout-17b-16e-instruct"
-name = "deepinfra-llama-4-scout-17b-16e-instruct"
+name = "Deepinfra Llama 4 Scout 17B 16e Instruct"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.099
 output = 0.33

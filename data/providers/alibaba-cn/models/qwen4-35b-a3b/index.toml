@@ -1,6 +1,7 @@
 id = "qwen4-35b-a3b"
 last_updated = "1796349600"
 name = "Qwen4-35B-A3B"
+open_weights = true
 release_date = "1796349600"
 
 [features]
@@ -19,7 +20,7 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0029918868
-cache_write = 0.07479717
-input = 0.059837736
-output = 0.359026416
+cache_read = 0.0029929268
+cache_write = 0.07482317
+input = 0.059858536
+output = 0.359151216

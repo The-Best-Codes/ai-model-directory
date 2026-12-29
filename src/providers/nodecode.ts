@@ -3,6 +3,7 @@ import { z } from "zod";
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
+import type { ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
@@ -19,7 +20,12 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const modalitiesByKind: Record<string, ModelRecord["modalities"]> = {
+  chat: { input: ["text"], output: ["text"] },
+  image: { input: ["text"], output: ["image"] },
+};
 
 export const nodecodeProvider: ProviderDefinition = {
   name: "nodecode",
@@ -47,10 +53,7 @@ export const nodecodeProvider: ProviderDefinition = {
           context: integerGreaterThanZero(model.context_length),
           output: integerGreaterThanZero(model.max_output_tokens),
         }),
-        modalities:
-          model.kind === "chat"
-            ? { input: ["text" as const], output: ["text" as const] }
-            : undefined,
+        modalities: modalitiesByKind[model.kind],
       }),
     );
   },

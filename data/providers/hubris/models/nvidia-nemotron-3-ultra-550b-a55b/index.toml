@@ -1,6 +1,5 @@
 id = "nvidia/nemotron-3-ultra-550b-a55b"
 name = "NVIDIA: Nemotron 3 Ultra"
-release_date = "1798404564"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "text" ]

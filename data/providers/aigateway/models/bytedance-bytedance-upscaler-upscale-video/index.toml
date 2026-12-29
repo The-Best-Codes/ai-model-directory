@@ -1,7 +1,5 @@
 id = "bytedance/bytedance-upscaler-upscale-video"
 name = "Bytedance Upscaler Upscale Video"
-open_weights = true
-release_date = "1797379200"
 
 [features]
 attachment = true

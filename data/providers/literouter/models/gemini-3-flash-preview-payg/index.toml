@@ -15,10 +15,10 @@ context = 1048576
 output = 65536
 
 [modalities]
-input = [ "audio", "file", "image", "text", "video" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0309
-input = 0.0553
-output = 0.3012
+cache_read = 0.0036
+input = 0.0455
+output = 0.251

@@ -1,3 +1,11 @@
 id = "x-ai/grok-voice-think-fast-2.0"
 name = "Grok Voice Think Fast 2.0"
 release_date = "1785283200"
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]

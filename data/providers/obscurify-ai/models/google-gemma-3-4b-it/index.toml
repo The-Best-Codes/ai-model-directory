@@ -1,5 +1,6 @@
 id = "google/gemma-3-4b-it"
 name = "Gemma 3 4B"
+release_date = "1741905510"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.065

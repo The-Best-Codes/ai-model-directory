@@ -1,0 +1,21 @@
+id = "thinkingmachines/inkling-2-mini:tee"
+name = "Thinking Machines: Inkling 2 Mini (TEE)"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02838
+input = 0.06
+output = 0.24

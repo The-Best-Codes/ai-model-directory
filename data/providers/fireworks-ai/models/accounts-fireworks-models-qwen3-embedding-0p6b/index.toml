@@ -1,6 +1,5 @@
 id = "accounts/fireworks/models/qwen3-embedding-0p6b"
 name = "Qwen3 Embedding 0.6B"
-open_weights = true
 
 [features]
 tool_call = false
@@ -10,6 +9,3 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 0.016

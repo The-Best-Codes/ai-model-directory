@@ -1,0 +1,9 @@
+id = "ai-video-editor/video-captioner"
+name = "AI Video Captioner"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

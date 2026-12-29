@@ -1,10 +1,8 @@
 id = "sonar-pro"
-knowledge_cutoff = "1737936000"
 name = "Perplexity Sonar Pro"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = false

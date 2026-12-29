@@ -1,17 +1,12 @@
 id = "z-ai/agentlm-7b"
-name = "AgentLM 7B"
+name = "zai-org/agentlm-7b"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
 input = [ "text" ]

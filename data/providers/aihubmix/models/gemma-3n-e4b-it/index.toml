@@ -1,12 +1,11 @@
 id = "gemma-3n-e4b-it"
-name = "gemma-3n-e4b-it"
+last_updated = "1747699200"
+name = "Gemma 3n E4B It"
+release_date = "1747699200"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.2
 output = 0.2

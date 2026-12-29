@@ -1,11 +1,10 @@
 id = "MiniMax-H3"
-last_updated = "1792582142"
 name = "MiniMax-H3"
 release_date = "1789626774"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

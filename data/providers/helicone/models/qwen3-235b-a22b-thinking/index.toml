@@ -1,5 +1,4 @@
 id = "qwen3-235b-a22b-thinking"
-knowledge_cutoff = "1753401600"
 name = "Qwen3 235B A22B Thinking"
 
 [features]

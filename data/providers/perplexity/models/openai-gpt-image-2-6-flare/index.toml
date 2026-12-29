@@ -1,0 +1,10 @@
+id = "openai/gpt-image-2.6-flare"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 1.25
+input = 5
+output = 30

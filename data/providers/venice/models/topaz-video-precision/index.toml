@@ -1,0 +1,10 @@
+id = "topaz-video-precision"
+name = "Topaz Video Precision"
+release_date = "1795564800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

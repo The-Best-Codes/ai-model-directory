@@ -1,13 +1,11 @@
 id = "openrouter/openai/gpt-image-2.6-flare"
 name = "OpenAI: GPT Image 2.6 Flare"
-release_date = "1793851812"
 
 [limit]
 context = 400000
-output = 360000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

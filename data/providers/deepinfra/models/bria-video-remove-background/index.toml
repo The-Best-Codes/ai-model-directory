@@ -1,0 +1,7 @@
+id = "Bria/video_remove_background"
+name = "Bria/video_remove_background"
+release_date = "1769623848"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

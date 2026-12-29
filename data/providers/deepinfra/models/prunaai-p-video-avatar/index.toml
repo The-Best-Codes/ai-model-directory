@@ -1,0 +1,7 @@
+id = "PrunaAI/p-video-avatar"
+name = "PrunaAI/p-video-avatar"
+release_date = "1777520125"
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

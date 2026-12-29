@@ -1,6 +1,5 @@
 id = "shisa-v2-llama3.3-70b"
 name = "shisa-v2-llama3.3-70b"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24999725
-input = 0.4999945
-output = 0.4999945
+cache_read = 0.24970138
+input = 0.49940275
+output = 0.49940275

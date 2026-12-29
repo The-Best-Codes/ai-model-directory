@@ -1,86 +1,166 @@
 import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { fetchJson, withBearerToken } from "../lib/http.ts";
+import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { integerGreaterThanZero } from "../lib/model.ts";
 import {
-  allModalities,
-  hasAttachmentSource,
+  integerGreaterThanZero,
+  nonNegativeNumber,
+  timestampFromDateInput,
+} from "../lib/model.ts";
+import {
+  filterModalities,
+  hasAttachmentSupport,
   parseCommaSet,
 } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const priceBase = new Decimal(2);
-const pageSize = 100;
+const modelsUrl = "https://aihubmix.com/api/v1/models";
+const smartRouterId = "auto";
 
-const apiModelSchema = z.object({
-  id: z.string(),
+const timeRangesSchema = z.object({ ranges: z.array(z.string()) });
+
+const promotionSchema = z.object({
+  off_percent: z.number(),
+  absolute: z.object({ start: z.string(), end: z.string() }).optional(),
+  daily: timeRangesSchema.optional(),
 });
 
-const apiResponseSchema = z.object({ data: z.array(apiModelSchema) });
+const pricingLineSchema = z.object({
+  billable: z.string(),
+  unit: z.string(),
+  cost_usd: z.number(),
+  tier: z
+    .object({
+      default: z.boolean().optional(),
+      time_condition: timeRangesSchema.partial().optional(),
+    })
+    .optional(),
+});
 
-const paginationModelSchema = z.object({
-  model: z.string(),
+const modelSchema = z.object({
+  model_id: z.string(),
+  model_name: z.string().optional(),
   features: z.string().optional(),
-  modalities: z.string().optional(),
-  context_window: z.number().optional(),
-  model_ratio: z.number().optional(),
-  completion_ratio: z.number().optional(),
-  cache_ratio: z.number().optional(),
-  display_input: z.string().optional(),
-  display_output: z.string().optional(),
-  img_price_config: z.string().optional(),
+  input_modalities: z.string().optional(),
+  output_modalities: z.string().optional(),
+  max_output: z.number().optional(),
+  context_length: z.number().optional(),
+  release_date: z.string().optional(),
+  last_updated: z.string().optional(),
+  open_weights: z.boolean().optional(),
+  reasoning: z.boolean().optional(),
+  tool_call: z.boolean().optional(),
+  pricing: z
+    .object({
+      input: z.number().optional(),
+      output: z.number().optional(),
+      cache_read: z.number().optional(),
+      cache_write: z.number().optional(),
+    })
+    .optional(),
+  pricing_source: z.string().optional(),
+  pricing_lines: z.array(pricingLineSchema).optional(),
+  promotion: promotionSchema.nullish(),
 });
 
-const paginationResponseSchema = z.object({
-  data: z.array(paginationModelSchema),
-  total: z.number(),
-});
+const responseSchema = z.object({ data: z.array(modelSchema).min(1) });
 
-const modalityMap = new Map<string, (typeof allModalities)[number]>([
-  ["text", "text"],
-  ["image", "image"],
-  ["audio", "audio"],
-  ["video", "video"],
-  ["file", "file"],
-  ["pdf", "file"],
-]);
+type AihubmixModel = z.infer<typeof modelSchema>;
+
+const textTokenBillables = [
+  "prompt_tokens",
+  "input_text_tokens",
+  "completion_tokens",
+  "output_text_tokens",
+];
 
 function parseModalities(value: string | undefined) {
-  if (!value) {
-    return undefined;
-  }
-
-  const result = new Set<(typeof allModalities)[number]>();
-
-  for (const entry of value.split(",")) {
-    const mapped = modalityMap.get(entry.trim().toLowerCase());
-
-    if (mapped) {
-      result.add(mapped);
-    }
-  }
-
-  return result.size > 0
-    ? allModalities.filter((entry) => result.has(entry))
-    : undefined;
+  return filterModalities(
+    [...parseCommaSet(value)].map((entry) =>
+      entry === "pdf" || entry === "document" ? "file" : entry,
+    ),
+  );
 }
 
-function priceFromRatio(
-  ratio: number | undefined,
-  multiplier: number | undefined,
-): number | undefined {
-  if (
-    ratio === undefined ||
-    multiplier === undefined ||
-    ratio < 0 ||
-    multiplier < 0
-  ) {
+function parseDate(value: string | undefined) {
+  return timestampFromDateInput(value?.replace(/-(\d)(?=-|$)/g, "-0$1"));
+}
+
+function minutesPerDay(ranges: readonly string[] = []): number {
+  return ranges.reduce((total, range) => {
+    const [start = 0, end = 0] = range.split("-").map((clock) => {
+      const [hours = 0, minutes = 0] = clock.split(":").map(Number);
+      return hours * 60 + minutes;
+    });
+
+    return total + (end > start ? end - start : end - start + 24 * 60);
+  }, 0);
+}
+
+function promotionMultiplier(promotion: AihubmixModel["promotion"]): Decimal {
+  const now = Date.now();
+  const isActive =
+    minutesPerDay(promotion?.daily?.ranges) >= 24 * 60 - 1 ||
+    (promotion?.absolute !== undefined &&
+      Date.parse(promotion.absolute.start) <= now &&
+      now < Date.parse(promotion.absolute.end));
+
+  return new Decimal(100)
+    .minus(isActive ? (promotion?.off_percent ?? 0) : 0)
+    .div(100);
+}
+
+function parsePricing(model: AihubmixModel) {
+  const tokenLines = (model.pricing_lines ?? []).filter(
+    (line) => line.unit === "million_tokens",
+  );
+  const outputModalities = parseModalities(model.output_modalities);
+  const isTokenPriced =
+    model.pricing_source === "legacy_ratio"
+      ? model.model_id !== smartRouterId &&
+        !(
+          outputModalities?.includes("video") &&
+          !outputModalities.includes("text")
+        )
+      : tokenLines.some((line) => textTokenBillables.includes(line.billable));
+
+  if (!model.pricing || !isTokenPriced) {
     return undefined;
   }
 
-  return new Decimal(ratio).mul(multiplier).mul(priceBase).toNumber();
+  const linePrice = (billable: string) => {
+    const lines = tokenLines.filter((line) => line.billable === billable);
+    const line =
+      lines.find(
+        (entry) => minutesPerDay(entry.tier?.time_condition?.ranges) > 12 * 60,
+      ) ?? lines.find((entry) => entry.tier?.default);
+
+    return nonNegativeNumber(line?.cost_usd);
+  };
+
+  const input =
+    linePrice("prompt_tokens") ?? nonNegativeNumber(model.pricing.input);
+  const output =
+    linePrice("completion_tokens") ?? nonNegativeNumber(model.pricing.output);
+
+  const multiplier = promotionMultiplier(model.promotion);
+  const discounted = (price: number | undefined) =>
+    price === undefined ? undefined : multiplier.mul(price).toNumber();
+
+  return compactObject({
+    input: discounted(input),
+    output: output === 0 && input !== 0 ? undefined : discounted(output),
+    cache_read: discounted(
+      linePrice("cached_tokens") ?? nonNegativeNumber(model.pricing.cache_read),
+    ),
+    cache_write: discounted(
+      linePrice("cache_write_tokens") ??
+        nonNegativeNumber(model.pricing.cache_write),
+    ),
+    input_audio: discounted(linePrice("input_audio_tokens")),
+    output_audio: discounted(linePrice("output_audio_tokens")),
+  });
 }
 
 export const aihubmixProvider: ProviderDefinition = {
@@ -89,124 +169,45 @@ export const aihubmixProvider: ProviderDefinition = {
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 
-    const basicResponse = await fetchJson("https://aihubmix.com/v1/models", {
-      schema: apiResponseSchema,
-      headers: withBearerToken(process.env.AIHUBMIX_API_KEY),
+    const response = await fetchJson(modelsUrl, {
+      schema: responseSchema,
       label: "AIHubMix API error",
     });
 
     progress?.tick(
-      `aihubmix.com/v1/models (${basicResponse.data.length})`,
+      `aihubmix.com/api/v1/models (${response.data.length})`,
       true,
     );
 
-    const firstPage = await fetchJson(
-      `https://aihubmix.com/call/mdl_info_pagination?p=0&num=${pageSize}&sort_by=&sort_order=desc`,
-      {
-        schema: paginationResponseSchema,
-        label: "AIHubMix pagination error",
-      },
-    );
-
-    const byId = new Map(firstPage.data.map((entry) => [entry.model, entry]));
-    const pageCount = Math.max(
-      1,
-      Math.ceil(Math.max(firstPage.total, firstPage.data.length) / pageSize),
-    );
-
-    progress?.beginPhase("details", pageCount);
-    progress?.tick(`page 1/${pageCount} (${firstPage.data.length})`, true);
-
-    for (let page = 1; page < pageCount; page += 1) {
-      try {
-        const response = await fetchJson(
-          `https://aihubmix.com/call/mdl_info_pagination?p=${page}&num=${pageSize}&sort_by=&sort_order=desc`,
-          {
-            schema: paginationResponseSchema,
-            label: `AIHubMix pagination error (page ${page + 1})`,
-          },
-        );
-
-        for (const model of response.data) {
-          byId.set(model.model, model);
-        }
-
-        progress?.tick(
-          `page ${page + 1}/${pageCount} (${response.data.length})`,
-          true,
-        );
-      } catch {
-        progress?.tick(`page ${page + 1}/${pageCount} (0)`, false);
-      }
-    }
-
-    const seen = new Set<string>();
-    const merged = [] as Array<{
-      id: string;
-      details: z.infer<typeof paginationModelSchema> | undefined;
-    }>;
-
-    for (const model of basicResponse.data) {
-      seen.add(model.id);
-      merged.push({ id: model.id, details: byId.get(model.id) });
-    }
-
-    for (const [id, details] of byId) {
-      if (!seen.has(id)) {
-        merged.push({ id, details });
-      }
-    }
-
-    return merged.map(({ id, details }) => {
-      const featureSet = parseCommaSet(details?.features);
-      const input = parseModalities(details?.modalities);
-      const featuresProvided = details?.features !== undefined;
-      const hasNonTokenPricing =
-        (details?.display_input?.length ?? 0) > 0 ||
-        (details?.display_output?.length ?? 0) > 0 ||
-        (details?.img_price_config?.length ?? 0) > 0;
+    return response.data.map((model) => {
+      const input = parseModalities(model.input_modalities);
+      const context = integerGreaterThanZero(model.context_length);
+      const maxOutput = integerGreaterThanZero(model.max_output);
 
       return compactObject({
-        id,
-        name: id,
+        id: model.model_id,
+        name: model.model_name?.trim() || model.model_id,
+        release_date: parseDate(model.release_date),
+        last_updated: parseDate(model.last_updated),
+        open_weights: model.open_weights,
         features: compactObject({
-          attachment: hasAttachmentSource(
-            details?.modalities
-              ?.split(",")
-              .map((entry) => entry.trim())
-              .filter((entry) => entry.length > 0),
-          ),
-          reasoning: featuresProvided ? featureSet.has("thinking") : undefined,
-          tool_call: featuresProvided
-            ? featureSet.has("tools") || featureSet.has("function_calling")
-            : undefined,
-          structured_output: featuresProvided
-            ? featureSet.has("structured_outputs")
+          attachment: hasAttachmentSupport(input),
+          reasoning: model.reasoning,
+          tool_call: model.tool_call,
+          structured_output: parseCommaSet(model.features).has(
+            "structured_outputs",
+          )
+            ? true
             : undefined,
         }),
-        pricing: compactObject({
-          input: hasNonTokenPricing
-            ? undefined
-            : priceFromRatio(details?.model_ratio, 1),
-          output:
-            hasNonTokenPricing ||
-            details?.completion_ratio === undefined ||
-            details.completion_ratio <= 0
-              ? undefined
-              : priceFromRatio(details.model_ratio, details.completion_ratio),
-          cache_read:
-            hasNonTokenPricing ||
-            details?.cache_ratio === undefined ||
-            details.cache_ratio < 0 ||
-            details.cache_ratio === 1
-              ? undefined
-              : priceFromRatio(details.model_ratio, details.cache_ratio),
-        }),
+        pricing: parsePricing(model),
         limit: compactObject({
-          context: integerGreaterThanZero(details?.context_window),
+          context,
+          output: maxOutput === context ? undefined : maxOutput,
         }),
         modalities: compactObject({
           input,
+          output: parseModalities(model.output_modalities),
         }),
       });
     });

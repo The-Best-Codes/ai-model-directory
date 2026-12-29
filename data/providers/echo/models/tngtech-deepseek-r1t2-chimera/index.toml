@@ -1,0 +1,22 @@
+id = "tngtech/deepseek-r1t2-chimera"
+knowledge_cutoff = "1722384000"
+name = "TNG: DeepSeek R1T2 Chimera"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 1
+output = 2.625

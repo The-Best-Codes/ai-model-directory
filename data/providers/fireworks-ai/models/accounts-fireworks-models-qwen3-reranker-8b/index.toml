@@ -1,6 +1,5 @@
 id = "accounts/fireworks/models/qwen3-reranker-8b"
 name = "Qwen3 Reranker 8B"
-open_weights = true
 
 [features]
 tool_call = false

@@ -1,3 +1,6 @@
 id = "openrouter/elevenlabs/eleven-turbo-v2"
 name = "ElevenLabs: Eleven Turbo v2"
-release_date = "1791480341"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

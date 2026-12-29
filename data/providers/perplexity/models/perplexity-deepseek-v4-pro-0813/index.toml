@@ -1,1 +1,10 @@
 id = "perplexity/deepseek-v4-pro-0813"
+
+[limit]
+context = 1048576
+output = 131072
+
+[pricing]
+cache_read = 0.044
+input = 1.32
+output = 3.96

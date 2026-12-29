@@ -1,15 +1,17 @@
 id = "deepseek/deepseek-chat-v3-0324"
 name = "DeepSeek V3 0324"
+release_date = "1742824755"
 
 [features]
 attachment = false
-tool_call = true
+tool_call = false
 
 [limit]
-context = 163840
+context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.01742

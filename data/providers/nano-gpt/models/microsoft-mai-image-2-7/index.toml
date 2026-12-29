@@ -1,0 +1,9 @@
+id = "microsoft/mai-image-2.7"
+name = "MAI-Image-2.7"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

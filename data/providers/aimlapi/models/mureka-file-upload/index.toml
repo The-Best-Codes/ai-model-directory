@@ -1,3 +1,10 @@
 id = "mureka/file-upload"
 name = "Mureka File Upload"
 release_date = "1794268800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

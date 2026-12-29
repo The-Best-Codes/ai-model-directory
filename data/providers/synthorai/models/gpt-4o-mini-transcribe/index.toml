@@ -1,5 +1,20 @@
 id = "gpt-4o-mini-transcribe"
+knowledge_cutoff = "1717200000"
 name = "GPT-4o Mini Transcribe"
+release_date = "1742428800"
+
+[features]
+attachment = true
 
 [limit]
-input = 16000
+context = 16000
+output = 2000
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.25
+input_audio = 3
+output = 5

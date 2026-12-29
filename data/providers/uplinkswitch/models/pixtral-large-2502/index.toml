@@ -1,2 +1,16 @@
 id = "pixtral-large-2502"
-name = "pixtral-large-2502"
+name = "Pixtral Large (2502)"
+
+[features]
+attachment = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 8.464
+output = 25.392

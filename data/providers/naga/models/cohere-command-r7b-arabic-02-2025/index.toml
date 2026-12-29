@@ -1,0 +1,22 @@
+id = "cohere/command-r7b-arabic-02-2025"
+name = "Command R7B Arabic"
+open_weights = true
+release_date = "1740614400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.01875
+output = 0.075

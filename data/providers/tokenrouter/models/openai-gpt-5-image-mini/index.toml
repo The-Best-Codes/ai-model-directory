@@ -1,11 +1,7 @@
 id = "openai/gpt-5-image-mini"
 name = "openai/gpt-5-image-mini"
 
-[features]
-attachment = true
-
 [modalities]
-input = [ "image" ]
 output = [ "image" ]
 
 [pricing]

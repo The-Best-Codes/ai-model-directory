@@ -3,12 +3,12 @@ name = "infomaniak/z-ai/glm-5.3-flash"
 
 [features]
 attachment = false
-tool_call = false
+reasoning = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.106816024
-output = 0.427264096
+input = 0.1068
+output = 0.4271

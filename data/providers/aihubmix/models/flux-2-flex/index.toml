@@ -1,11 +1,11 @@
 id = "flux-2-flex"
-name = "flux-2-flex"
+last_updated = "1764028800"
+name = "Flux 2 Flex"
+release_date = "1764028800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

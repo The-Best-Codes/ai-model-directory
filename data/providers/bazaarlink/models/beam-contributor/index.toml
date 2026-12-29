@@ -1,5 +1,6 @@
 id = "beam-contributor"
 name = "Beam Contributor"
+release_date = "1796083200"
 
 [features]
 attachment = false

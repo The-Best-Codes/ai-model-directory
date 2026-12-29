@@ -4,6 +4,8 @@ name = "GLM 5.3 Flash"
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 1000000
@@ -13,6 +15,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0101779678482
-input = 0.0301779111325
-output = 0.0985813474934
+cache_read = 0.0101950185932
+input = 0.0302284669876
+output = 0.0987464969067

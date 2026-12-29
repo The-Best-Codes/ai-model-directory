@@ -1,2 +1,14 @@
 id = "MiniMax-M2.5"
-name = "MiniMax-M2.5"
+name = "MiniMax M2.5"
+
+[features]
+attachment = false
+reasoning = true
+
+[limit]
+context = 196608
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

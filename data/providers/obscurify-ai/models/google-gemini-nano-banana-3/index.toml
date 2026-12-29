@@ -1,5 +1,6 @@
 id = "google/gemini-nano-banana-3"
 name = "Nano Banana 3"
+release_date = "1796749366"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image", "text" ]
 
 [pricing]
 input = 1.95

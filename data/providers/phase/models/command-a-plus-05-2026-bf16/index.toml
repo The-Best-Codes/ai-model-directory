@@ -3,7 +3,6 @@ name = "Command A Plus 05 2026 Bf16"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 

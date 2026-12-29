@@ -1,9 +1,0 @@
-id = "alibaba/wan2.7-t2v"
-name = "Wan2.7 T2v"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "video" ]

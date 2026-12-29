@@ -1,9 +1,8 @@
 id = "deepseek-flash-thinking:64k-context"
 name = "DeepSeek Flash Thinking (64K Context)"
 
+[limit]
+input = 64000
+
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.44
-output = 1.32

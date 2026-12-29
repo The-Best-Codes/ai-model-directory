@@ -1,2 +1,16 @@
 id = "stheno-3.4-8b"
-name = "stheno-3.4-8b"
+name = "Stheno 3.4 8B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1
+output = 1.6

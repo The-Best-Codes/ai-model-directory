@@ -1,0 +1,6 @@
+id = "aura-1"
+name = "Deepgram Aura-1 (text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,10 @@
+id = "topaz-video-upscale"
+name = "Topaz Video Upscale"
+release_date = "1775174400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

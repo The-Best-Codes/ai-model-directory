@@ -1,5 +1,6 @@
 id = "respan/span-02"
 name = "Span-02"
+release_date = "1792108973"
 
 [features]
 attachment = true

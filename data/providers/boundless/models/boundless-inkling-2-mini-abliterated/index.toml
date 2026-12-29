@@ -1,5 +1,6 @@
 id = "boundless/inkling-2-mini-abliterated"
 name = "Inkling 2 Mini Abliterated"
+open_weights = true
 
 [features]
 attachment = false

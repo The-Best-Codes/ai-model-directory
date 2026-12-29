@@ -1,5 +1,5 @@
 id = "anthropic/claude-haiku-5-5"
-name = "anthropic/claude-haiku-5-5"
+name = "Claude Haiku 5.5"
 
 [features]
 attachment = true

@@ -1,6 +1,8 @@
 id = "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
 name = "DeepSeek R1 Distill Llama 8B"
 
+[limit]
+context = 131072
+
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

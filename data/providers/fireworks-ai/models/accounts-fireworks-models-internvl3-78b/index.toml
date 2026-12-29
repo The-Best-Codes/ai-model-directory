@@ -1,6 +1,5 @@
 id = "accounts/fireworks/models/internvl3-78b"
 name = "InternVL3 78B"
-open_weights = true
 
 [features]
 attachment = true
@@ -12,8 +11,3 @@ context = 16384
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.45
-input = 0.9
-output = 0.9

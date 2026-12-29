@@ -1,10 +1,8 @@
 id = "minimax-m2.1-highspeed"
-name = "minimax-m2.1-highspeed"
-release_date = "1798007944"
+name = "MiniMax-M2.1-highspeed"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 

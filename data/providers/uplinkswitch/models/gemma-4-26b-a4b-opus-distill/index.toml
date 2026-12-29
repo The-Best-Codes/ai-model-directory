@@ -1,2 +1,18 @@
 id = "gemma-4-26b-a4b-opus-distill"
-name = "gemma-4-26b-a4b-opus-distill"
+name = "Gemma 4 26B-A4B Opus Distill"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.21
+input = 0.42
+output = 1.330002

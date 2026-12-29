@@ -3,15 +3,9 @@ name = "Wan 3.0 Prime"
 release_date = "1787184000"
 
 [features]
-attachment = false
+attachment = true
 tool_call = false
 
-[limit]
-context = 5000
-
 [modalities]
-input = [ "text" ]
-
-[pricing]
-input = 0
-output = 10
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -19,7 +19,7 @@ import type {
 export const experimental_defaultModelDirectoryDataUrl =
   "https://raw.githubusercontent.com/The-Best-Codes/ai-model-directory/main/data/all.min.json";
 
-const defaultMaxBytes = 10 * 1024 * 1024;
+const defaultMaxBytes = 32 * 1024 * 1024;
 const defaultTimeoutMs = 30_000;
 const maximumRedirects = 5;
 const dangerousKeys = new Set(["__proto__", "constructor", "prototype"]);

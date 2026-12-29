@@ -1,0 +1,9 @@
+id = "anima/text-to-image"
+name = "Anima"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

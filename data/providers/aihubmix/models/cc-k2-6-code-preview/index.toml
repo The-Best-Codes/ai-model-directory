@@ -1,9 +1,9 @@
 id = "cc-k2.6-code-preview"
-name = "cc-k2.6-code-preview"
+name = "CC K2.6 Code Preview"
+open_weights = true
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -12,6 +12,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.02

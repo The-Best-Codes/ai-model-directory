@@ -1,2 +1,6 @@
 id = "wan/happywan"
-name = "wan/happywan"
+name = "HappyWan"
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

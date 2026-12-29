@@ -1,6 +1,7 @@
 id = "bytedance/seedance-2.0-mini"
 name = "Seedance 2.0 Mini"
 open_weights = false
+release_date = "1782432000"
 
 [features]
 attachment = false

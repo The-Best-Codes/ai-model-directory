@@ -5,5 +5,5 @@ name = "Recraft Creative Upscale"
 attachment = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image" ]
 output = [ "image" ]

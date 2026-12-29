@@ -1,0 +1,6 @@
+id = "omnihuman-2.0"
+name = "OmniHuman 2.0"
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

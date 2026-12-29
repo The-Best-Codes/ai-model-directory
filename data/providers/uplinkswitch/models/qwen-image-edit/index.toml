@@ -1,0 +1,6 @@
+id = "qwen-image-edit"
+name = "Qwen-Image Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

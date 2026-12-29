@@ -3,41 +3,78 @@ import { z } from "zod";
 import { mapWithConcurrency } from "../lib/async.ts";
 import { parseScaledNumber } from "../lib/docs.ts";
 import { fetchJson, fetchText } from "../lib/http.ts";
+import { timestampFromDateInput } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
+import type { ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const responseSchema = z.object({
-  data: z.array(z.object({ id: z.string() })),
+  data: z
+    .array(z.object({ id: z.string(), mode: z.string().nullish() }))
+    .min(1),
 });
 
-type DocPage = { title: string; url: string };
+const hubModelSchema = z.object({
+  id: z.string(),
+  private: z.boolean(),
+  createdAt: z.string(),
+  pipeline_tag: z.string().optional(),
+  tags: z.array(z.string()),
+});
 
-function parseDocPages(index: string): DocPage[] {
-  return [
-    ...index.matchAll(
-      /\[([^\]]+)\]\((https:\/\/docs\.sea-lion\.ai\/models\/[^)]+\.md)\)/g,
+type HubModel = z.infer<typeof hubModelSchema>;
+
+const hubRepositoryAliases: Record<string, string | undefined> = {
+  "aisingapore/SEA-Guard": "aisingapore/Gemma-SEA-Guard-12B-2602",
+};
+
+async function fetchHubModels(
+  repositories: readonly string[],
+): Promise<Map<string, HubModel>> {
+  const authors = new Set(
+    repositories.flatMap((id) => (id.includes("/") ? [id.split("/")[0]!] : [])),
+  );
+  const models = await mapWithConcurrency([...authors], 4, (author) =>
+    fetchJson(
+      `https://huggingface.co/api/models?author=${encodeURIComponent(author)}&limit=1000`,
+      {
+        schema: z.array(hubModelSchema),
+        label: `Hugging Face models error (${author})`,
+      },
     ),
-  ].flatMap(([, title, url]) => (title && url ? [{ title, url }] : []));
-}
-
-function docPageFor(id: string, pages: readonly DocPage[]) {
-  const name = id.slice(id.indexOf("/") + 1).toLowerCase();
-
-  return pages
-    .filter((page) => name.startsWith(page.title.toLowerCase()))
-    .sort((a, b) => b.title.length - a.title.length)[0];
-}
-
-function parseContext(text: string): number | undefined {
-  const line =
-    text.match(/\*\*Context length:?\*\*:?([^\n]*)/i)?.[1] ??
-    text.match(/\*\*context length of ([^*]+)\*\*/i)?.[1] ??
-    text.match(/(\d[\d,.]*\s*[KM]?)-token context window/i)?.[1];
-  const values = (line?.match(/\d[\d,.]*\s*[KM]?\b/gi) ?? []).flatMap(
-    (value) => parseScaledNumber(value.replace(/\s+/g, "")) ?? [],
   );
 
-  return values.length > 0 ? Math.max(...values) : undefined;
+  return new Map(
+    models
+      .flat()
+      .filter((model) => !model.private)
+      .map((model) => [model.id, model]),
+  );
+}
+
+function parseContext(card: string): number | undefined {
+  const value = card.match(
+    /^[*-] (?:\*\*)?Context length:(?:\*\*)?\s*(\d[\d,.]*[KM]?)\b/im,
+  )?.[1];
+
+  return value ? parseScaledNumber(value) : undefined;
+}
+
+function buildModalities(
+  mode: string | null | undefined,
+  hubModel: HubModel | undefined,
+): ModelRecord["modalities"] {
+  if (mode === "embedding") {
+    return { input: ["text"] };
+  }
+
+  if (hubModel?.tags.includes("image-text-to-text")) {
+    return { input: ["text", "image"], output: ["text"] };
+  }
+
+  return hubModel?.pipeline_tag === "text-generation"
+    ? { input: ["text"], output: ["text"] }
+    : undefined;
 }
 
 export const seaLionProvider: ProviderDefinition = {
@@ -50,7 +87,7 @@ export const seaLionProvider: ProviderDefinition = {
       throw new Error("SEA_LION_API_KEY is not set");
     }
 
-    progress?.beginPhase("fetching", 2);
+    progress?.beginPhase("fetching", 3);
     const response = await fetchJson("https://api.sea-lion.ai/v1/models", {
       schema: responseSchema,
       headers: { Authorization: `Bearer ${apiKey}` },
@@ -60,35 +97,58 @@ export const seaLionProvider: ProviderDefinition = {
       `https://api.sea-lion.ai/v1/models (${response.data.length})`,
       true,
     );
-    const pages = parseDocPages(
-      await fetchText("https://docs.sea-lion.ai/llms.txt", {
-        label: "SEA-LION docs index error",
+    const isFree = /\bour free APIs\b/i.test(
+      await fetchText("https://docs.sea-lion.ai/overview/readme/faq.md", {
+        label: "SEA-LION FAQ error",
       }),
     );
-    progress?.tick(`docs.sea-lion.ai/llms.txt (${pages.length})`, true);
+    progress?.tick("docs.sea-lion.ai/overview/readme/faq.md", isFree);
+    const hubModels = await fetchHubModels(
+      response.data.map(({ id }) => hubRepositoryAliases[id] ?? id),
+    );
+    progress?.tick(`huggingface.co/api/models (${hubModels.size})`, true);
     progress?.beginPhase("scraping", response.data.length);
 
-    return mapWithConcurrency(response.data, 4, async (model) => {
-      const page = docPageFor(model.id, pages);
-      let context: number | undefined;
+    const models = await mapWithConcurrency(
+      response.data,
+      4,
+      async ({ id, mode }) => {
+        const hubModel = hubModels.get(hubRepositoryAliases[id] ?? id);
+        const card = hubModel
+          ? await fetchText(
+              `https://huggingface.co/${hubModel.id}/raw/main/README.md`,
+              { label: `SEA-LION model card error (${id})` },
+            )
+          : "";
+        const context = parseContext(card);
+        const modalities = buildModalities(mode, hubModel);
 
-      if (page) {
-        try {
-          context = parseContext(
-            await fetchText(page.url, { label: "SEA-LION model docs error" }),
-          );
-        } catch {
-          context = undefined;
-        }
-      }
+        progress?.tick(id, context !== undefined);
 
-      progress?.tick(model.id, context !== undefined);
+        return compactObject({
+          id,
+          name: id.slice(id.indexOf("/") + 1),
+          release_date:
+            hubModel?.id === id
+              ? timestampFromDateInput(hubModel.createdAt)
+              : undefined,
+          open_weights: hubModel?.tags.includes("safetensors") || undefined,
+          features: compactObject({
+            attachment: modalities?.input?.includes("image") || undefined,
+            reasoning: card.includes("enable_thinking") || undefined,
+            tool_call: /\btools=tools\b/i.test(card) || undefined,
+          }),
+          pricing: isFree ? { input: 0, output: 0 } : undefined,
+          limit: compactObject({ context }),
+          modalities,
+        });
+      },
+    );
 
-      return compactObject({
-        id: model.id,
-        name: model.id.slice(model.id.indexOf("/") + 1),
-        limit: compactObject({ context }),
-      });
-    });
+    if (models.every((model) => model.limit.context === undefined)) {
+      throw new Error("SEA-LION model cards contained no context lengths");
+    }
+
+    return models;
   },
 };

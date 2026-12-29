@@ -1,6 +1,6 @@
 id = "meta/muse-ember"
 name = "meta/muse-ember"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = true

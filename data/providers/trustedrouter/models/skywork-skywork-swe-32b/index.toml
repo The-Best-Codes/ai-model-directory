@@ -1,12 +1,9 @@
 id = "skywork/skywork-swe-32b"
-name = "Skywork SWE 32B"
+name = "Skywork/Skywork-SWE-32B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

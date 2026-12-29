@@ -1,5 +1,18 @@
 id = "doubao-seedance-2.0-mini"
-name = "doubao-seedance-2.0-mini"
+name = "ByteDance: Seedance 2.0 Mini"
+open_weights = false
+release_date = "1786552600"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]
 
 [pricing]
 input = 4.2

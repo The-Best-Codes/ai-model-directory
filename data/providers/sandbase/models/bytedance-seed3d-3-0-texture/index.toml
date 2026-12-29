@@ -3,5 +3,5 @@ name = "Seed3D 3.0 Texture"
 release_date = "1797399104"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

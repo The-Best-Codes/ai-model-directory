@@ -1,20 +1,12 @@
 id = "qwen-mt-plus"
 last_updated = "1767089566"
 name = "qwen-mt-plus"
-release_date = "1753439582"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+release_date = "1753142400"
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.2572
 output = 0.772

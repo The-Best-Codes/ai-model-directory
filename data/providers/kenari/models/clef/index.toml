@@ -1,0 +1,11 @@
+id = "clef"
+name = "Clef"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.162824676

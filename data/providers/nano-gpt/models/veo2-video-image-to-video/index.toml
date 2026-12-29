@@ -1,0 +1,9 @@
+id = "veo2-video-image-to-video"
+name = "Veo 2 Image-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

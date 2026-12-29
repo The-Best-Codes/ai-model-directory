@@ -1,0 +1,10 @@
+id = "tts-minimax-speech-02-hd-studio"
+name = "MiniMax Speech-02 HD"
+release_date = "1776384000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,5 +1,6 @@
 id = "aion-labs/aion-rp-llama-3.1-8b"
 name = "Aion-RP 1.0 (8B)"
+release_date = "1738696718"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.04

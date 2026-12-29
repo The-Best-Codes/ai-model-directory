@@ -1,12 +1,9 @@
 id = "minimax/synlogic-7b"
-name = "SynLogic 7B"
+name = "MiniMaxAI/SynLogic-7B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

@@ -1,5 +1,13 @@
 id = "sarvam-prism"
 name = "Sarvam Prism"
+open_weights = true
+release_date = "1793618915"
 
 [limit]
 context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.043075972

@@ -1,6 +1,6 @@
 id = "black-forest-labs/flux-1-schnell"
 name = "flux-1-schnell"
-open_weights = true
+release_date = "1724889600"
 
 [features]
 attachment = false

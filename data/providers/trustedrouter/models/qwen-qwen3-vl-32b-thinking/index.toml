@@ -1,13 +1,9 @@
 id = "qwen/qwen3-vl-32b-thinking"
-name = "Qwen3 VL 32B Thinking"
+name = "Qwen/Qwen3-VL-32B-Thinking"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 262144

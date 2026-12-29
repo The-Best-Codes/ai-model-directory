@@ -1,7 +1,5 @@
 id = "tencent/hunyuan3d-v2-multi-view-turbo"
 name = "Hunyuan3d V2 Multi View Turbo"
-open_weights = true
-release_date = "1795478400"
 
 [features]
 attachment = true

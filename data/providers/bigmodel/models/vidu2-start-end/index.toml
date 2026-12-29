@@ -1,0 +1,6 @@
+id = "vidu2-start-end"
+name = "Vidu2-Start-End"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

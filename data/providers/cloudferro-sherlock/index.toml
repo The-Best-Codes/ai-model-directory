@@ -4,4 +4,4 @@ apiBaseUrl = "https://api-sherlock.cloudferro.com/openai/v1/"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["CLOUDFERRO_SHERLOCK_API_KEY"]
+defaultApiKeyEnv = ["SHERLOCK_API_KEY"]

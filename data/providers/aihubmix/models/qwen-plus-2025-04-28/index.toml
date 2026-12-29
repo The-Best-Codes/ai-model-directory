@@ -1,12 +1,11 @@
 id = "qwen-plus-2025-04-28"
-name = "qwen-plus-2025-04-28"
+name = "Qwen Plus 2025 04-28"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.02252
+cache_write = 0.14075
 input = 0.1126
 output = 1.126

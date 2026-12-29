@@ -1,5 +1,7 @@
 id = "kimi-k3.1-pro"
-name = "kimi-k3.1-pro"
+last_updated = "1792800000"
+name = "Kimi K3.1 Pro"
+release_date = "1792800000"
 
 [features]
 attachment = true
@@ -12,6 +14,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.2

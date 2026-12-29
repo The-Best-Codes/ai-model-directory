@@ -1,0 +1,6 @@
+id = "wan-2.7-image-pro"
+name = "Wan 2.7 Image Pro"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

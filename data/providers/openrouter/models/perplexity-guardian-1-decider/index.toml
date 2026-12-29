@@ -1,0 +1,17 @@
+id = "perplexity/guardian-1-decider"
+name = "Perplexity: Guardian 1 Decider"
+open_weights = false
+release_date = "1797448030"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.02
+output = 0

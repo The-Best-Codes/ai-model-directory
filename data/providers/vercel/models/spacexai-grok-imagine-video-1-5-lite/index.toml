@@ -3,8 +3,8 @@ name = "Grok Imagine Video 1.5 Lite"
 release_date = "1790812800"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "video" ]

@@ -1,5 +1,6 @@
 id = "doubao-seed-2-1-turbo"
-name = "doubao-seed-2-1-turbo"
+name = "Doubao Seed 2.1 Turbo"
+open_weights = false
 
 [features]
 attachment = true
@@ -11,7 +12,8 @@ tool_call = true
 context = 256000
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.09295

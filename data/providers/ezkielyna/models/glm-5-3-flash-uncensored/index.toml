@@ -1,7 +1,19 @@
 id = "glm-5.3-flash-uncensored"
 name = "glm-5.3-flash-uncensored"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.12309746334
-input = 0.351707038114
-output = 1.40682815245
+cache_read = 0.123232227784
+input = 0.352092079382
+output = 1.40836831753

@@ -3,11 +3,12 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
+import { integerGreaterThanZero } from "../lib/model.ts";
 import {
-  integerGreaterThanZero,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
-import { filterModalities, hasAttachmentSource } from "./helpers.ts";
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSource,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const excludedNamespaces = ["abliteration/", "sao10k/"];
@@ -19,6 +20,7 @@ const tierSchema = z.object({
     .object({
       prompt_micros_per_mtok: z.number().nullish(),
       cached_prompt_micros_per_mtok: z.number().nullish(),
+      cache_write_prompt_micros_per_mtok: z.number().nullish(),
       completion_micros_per_mtok: z.number().nullish(),
     })
     .nullish(),
@@ -28,15 +30,15 @@ const apiModelSchema = z.object({
   id: z.string(),
   type: z.string().nullish(),
   label: z.string().nullish(),
-  created: z.number().nullish(),
   open_weights: z.boolean().nullish(),
   input_modalities: z.array(z.string()).nullish(),
   reasoning_efforts: z.array(z.string()).nullish(),
+  always_reasons: z.boolean().nullish(),
   supported_parameters: z.array(z.string()).nullish(),
   tiers: z.array(tierSchema).nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function dollarsPerMillion(
   micros: number | null | undefined,
@@ -76,25 +78,33 @@ export const morseProvider: ProviderDefinition = {
       .map((model) => {
         const tier = model.tiers?.[0];
         const inputModalities = model.input_modalities ?? ["text"];
-        const parameters = model.supported_parameters ?? [];
+        const parameters = model.supported_parameters ?? undefined;
 
         return compactObject({
           id: model.id,
           name: model.label ?? model.id,
           open_weights: model.open_weights ?? undefined,
-          release_date: timestampFromUnixSeconds(model.created),
           features: compactObject({
             attachment: hasAttachmentSource(inputModalities),
-            reasoning: (model.reasoning_efforts?.length ?? 0) > 0,
-            structured_output: parameters.includes("response_format"),
-            temperature: parameters.includes("temperature"),
-            tool_call: parameters.includes("tools"),
+            reasoning:
+              model.always_reasons ??
+              (model.reasoning_efforts
+                ? model.reasoning_efforts.length > 0
+                : undefined),
+            structured_output:
+              parameters &&
+              hasAnyString(parameters, "structured_outputs", "response_format"),
+            temperature: parameters?.includes("temperature"),
+            tool_call: parameters?.includes("tools"),
           }),
           pricing: compactObject({
             input: dollarsPerMillion(tier?.price?.prompt_micros_per_mtok),
             output: dollarsPerMillion(tier?.price?.completion_micros_per_mtok),
             cache_read: dollarsPerMillion(
               tier?.price?.cached_prompt_micros_per_mtok,
+            ),
+            cache_write: dollarsPerMillion(
+              tier?.price?.cache_write_prompt_micros_per_mtok,
             ),
           }),
           limit: compactObject({

@@ -1,14 +1,26 @@
 id = "claude-opus-4-1-20250805"
-name = "claude-opus-4-1-20250805"
+knowledge_cutoff = "1738281600"
+name = "Anthropic: Claude Opus 4.1"
+open_weights = false
+release_date = "1754411591"
 
 [features]
 attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 200000
+output = 32000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 1.8579617028
-cache_write = 23.224521285
-input = 18.579617028
-output = 92.89808514
+cache_read = 1.725
+cache_write = 21.5625
+input = 17.25
+output = 86.25

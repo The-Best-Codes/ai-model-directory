@@ -1,10 +1,8 @@
 id = "Qwen/Qwen3-8B"
-name = "Qwen/Qwen3-8B"
+name = "Qwen3 8B"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.2

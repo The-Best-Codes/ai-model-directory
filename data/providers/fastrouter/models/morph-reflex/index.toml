@@ -1,0 +1,17 @@
+id = "morph/reflex"
+name = "Morph: Reflex"
+release_date = "1793664000"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+output = 4096
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.002
+input = 0.042

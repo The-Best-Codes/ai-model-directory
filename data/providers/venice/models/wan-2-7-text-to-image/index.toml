@@ -1,0 +1,10 @@
+id = "wan-2-7-text-to-image"
+name = "Wan 2.7"
+release_date = "1775001600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

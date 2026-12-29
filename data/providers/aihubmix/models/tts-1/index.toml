@@ -1,15 +1,12 @@
 id = "tts-1"
-name = "tts-1"
+last_updated = "1699228800"
+name = "Tts 1"
+open_weights = false
+release_date = "1699228800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 15
-output = 15
+output = [ "audio" ]

@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson, withBearerToken } from "../lib/http.ts";
@@ -9,6 +10,8 @@ import {
   hasAttachmentSource,
 } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
+
+const placeholderOutputShare = new Decimal("0.9");
 
 const apiModelSchema = z.object({
   id: z.string(),
@@ -30,7 +33,20 @@ const apiModelSchema = z.object({
   supported_features: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+type ApiModel = z.infer<typeof apiModelSchema>;
+
+function outputLimit(model: ApiModel): number | undefined {
+  const context = integerGreaterThanZero(model.context_length);
+  const output = integerGreaterThanZero(model.max_output_length);
+
+  return context !== undefined &&
+    output !== undefined &&
+    placeholderOutputShare.mul(context).floor().lte(output)
+    ? undefined
+    : output;
+}
 
 export const inceptronProvider: ProviderDefinition = {
   name: "inceptron",
@@ -84,11 +100,12 @@ export const inceptronProvider: ProviderDefinition = {
           input: pricePerMillion(model.pricing?.prompt),
           output: pricePerMillion(model.pricing?.completion),
           cache_read: pricePerMillion(model.pricing?.input_cache_reads),
-          cache_write: pricePerMillion(model.pricing?.input_cache_writes),
+          cache_write:
+            pricePerMillion(model.pricing?.input_cache_writes) || undefined,
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
-          output: integerGreaterThanZero(model.max_output_length),
+          output: outputLimit(model),
         }),
         modalities: compactObject({ input, output }),
       });

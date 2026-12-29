@@ -1,0 +1,6 @@
+id = "heygen-avatar-6"
+name = "HeyGen Avatar 6"
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

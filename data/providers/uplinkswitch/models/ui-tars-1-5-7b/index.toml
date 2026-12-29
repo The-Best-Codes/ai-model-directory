@@ -1,2 +1,17 @@
 id = "ui-tars-1.5-7b"
-name = "ui-tars-1.5-7b"
+name = "UI-TARS 1.5 7B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+input = 0.5
+output = 1

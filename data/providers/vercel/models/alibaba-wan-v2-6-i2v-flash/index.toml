@@ -3,8 +3,8 @@ name = "Wan v2.6 Image-to-Video Flash"
 release_date = "1765843200"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "video" ]

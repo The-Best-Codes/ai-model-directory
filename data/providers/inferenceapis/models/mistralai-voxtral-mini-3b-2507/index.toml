@@ -1,5 +1,5 @@
 id = "mistralai/Voxtral-Mini-3B-2507"
-name = "mistralai/Voxtral-Mini-3B-2507"
+name = "Voxtral Mini 3B"
 
 [modalities]
 input = [ "audio" ]

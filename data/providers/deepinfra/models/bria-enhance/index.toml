@@ -1,0 +1,7 @@
+id = "Bria/enhance"
+name = "Bria/enhance"
+release_date = "1756734114"
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

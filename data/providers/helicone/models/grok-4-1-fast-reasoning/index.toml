@@ -1,5 +1,4 @@
 id = "grok-4-1-fast-reasoning"
-knowledge_cutoff = "1763337600"
 name = "xAI Grok 4.1 Fast Reasoning"
 
 [features]
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 2000000
-output = 2000000
 
 [modalities]
 input = [ "image", "text" ]

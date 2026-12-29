@@ -3,4 +3,4 @@ name = "Hunyuan 3D 3.6 Image to 3D"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

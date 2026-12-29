@@ -1,11 +1,7 @@
 id = "upstage/solar-pro4"
 name = "upstage/solar-pro4"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

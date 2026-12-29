@@ -1,10 +1,12 @@
 id = "GLM-5.4"
 name = "GLM-5.4"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]

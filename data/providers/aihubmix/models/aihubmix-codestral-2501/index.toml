@@ -1,10 +1,8 @@
 id = "aihubmix-Codestral-2501"
-name = "aihubmix-Codestral-2501"
+name = "Aihubmix Codestral 2501"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.4

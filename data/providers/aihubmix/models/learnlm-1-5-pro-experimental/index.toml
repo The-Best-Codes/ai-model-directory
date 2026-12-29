@@ -1,10 +1,8 @@
 id = "learnlm-1.5-pro-experimental"
-name = "learnlm-1.5-pro-experimental"
+name = "Learnlm 1.5 Pro Experimental"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 1.25

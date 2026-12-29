@@ -1,13 +1,9 @@
 id = "shibing624/text2vec-base-chinese"
-name = "Text2Vec Base Chinese"
+name = "text2vec-base-chinese"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 512

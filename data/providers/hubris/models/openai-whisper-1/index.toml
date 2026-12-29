@@ -1,0 +1,9 @@
+id = "openai/whisper-1"
+name = "OpenAI: Whisper 1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

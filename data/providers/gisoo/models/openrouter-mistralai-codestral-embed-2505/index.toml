@@ -1,6 +1,5 @@
 id = "openrouter/mistralai/codestral-embed-2505"
 name = "Mistral: Codestral Embed 2505"
-release_date = "1791480343"
 
 [limit]
 context = 8192

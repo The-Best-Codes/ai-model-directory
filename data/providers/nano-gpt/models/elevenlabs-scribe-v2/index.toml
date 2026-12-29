@@ -1,0 +1,9 @@
+id = "Elevenlabs-Scribe-V2"
+name = "ElevenLabs Scribe V2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

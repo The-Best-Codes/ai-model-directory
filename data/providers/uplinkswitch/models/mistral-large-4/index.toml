@@ -1,5 +1,18 @@
 id = "mistral-large-4"
-name = "mistral-large-4"
+name = "Mistral Large 4"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.56
+input = 5.44
+output = 16.72

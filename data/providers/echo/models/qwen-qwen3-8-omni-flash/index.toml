@@ -1,0 +1,21 @@
+id = "qwen/qwen3.8-omni-flash"
+name = "Qwen: Qwen3.8 Omni Flash"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.016
+input = 0.15
+output = 0.47

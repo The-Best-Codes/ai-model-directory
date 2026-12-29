@@ -1,2 +1,17 @@
 id = "mistral-small-24b-instruct-2501"
-name = "mistral-small-24b-instruct-2501"
+name = "Mistral Small 24B Instruct 2501"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.25
+input = 0.25
+output = 0.4

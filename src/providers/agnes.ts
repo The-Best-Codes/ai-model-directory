@@ -3,6 +3,7 @@ import { z } from "zod";
 
 import { mapWithConcurrency } from "../lib/async.ts";
 import {
+  documentationTimestamp,
   markdownTables,
   parseScaledNumber,
   plainMarkdown,
@@ -13,99 +14,182 @@ import type { ModelModality, ModelRecord } from "../schema.ts";
 import { hasAttachmentSupport, mergeModelLists } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-type Category = "text" | "image" | "video";
-type PricedModel = {
-  id: string;
-  category: Category;
-  pricing: NonNullable<ModelRecord["pricing"]>;
-};
+type Category = "text" | "decision" | "image" | "video";
+type Pricing = NonNullable<ModelRecord["pricing"]>;
+type DocsPage = { category: Category; url: string };
 
-const docsBaseUrl = "https://wiki.agnes-ai.com/en/docs";
+const docsBaseUrl = "https://wiki.agnes-ai.com";
 
 const responseSchema = z.object({
-  data: z.array(z.object({ id: z.string() })),
+  data: z.array(z.object({ id: z.string() })).min(1),
 });
 
-const categoryHeadings: Record<string, Category> = {
-  "text models": "text",
-  "image models": "image",
-  "video models": "video",
+const indexHeadings: Record<string, Category> = {
+  text: "text",
+  "decision models": "decision",
+  image: "image",
+  video: "video",
 };
 
-const pricingKeys: Record<string, keyof NonNullable<ModelRecord["pricing"]>> = {
+const tokenPricedHeadings = new Set(["text models", "decision models"]);
+
+const pricingKeys: Record<string, keyof Pricing> = {
   "cached input": "cache_read",
   "input tokens": "input",
   "prefill input": "input",
   "output tokens": "output",
+  output: "output",
 };
 
-function parsePricingPage(text: string): PricedModel[] {
-  const models: PricedModel[] = [];
+const mediaParameters: [ModelModality, RegExp][] = [
+  ["image", /^(images?|first_frame)$/],
+  ["audio", /^audios?$/],
+  ["video", /^videos?$/],
+];
+
+function sectionHeading(section: string) {
+  return section.split("\n")[0]?.trim().toLowerCase() ?? "";
+}
+
+function parseDocsIndex(text: string): DocsPage[] {
+  const pages = text.split(/^#{2,4} /m).flatMap((section) => {
+    const category = indexHeadings[sectionHeading(section)];
+
+    return category
+      ? [...section.matchAll(/^- \[[^\]]+\]\((https:[^)\s]+\.md)\)/gm)].map(
+          (match) => ({ category, url: match[1]! }),
+        )
+      : [];
+  });
+
+  if (!pages.some((page) => page.category === "text")) {
+    throw new Error("Agnes docs index lists no text models");
+  }
+
+  return pages;
+}
+
+function parsePricingPage(text: string) {
+  const prices = new Map<string, Pricing>();
+  const comingSoon = new Set<string>();
 
   for (const section of text.split(/^## /m)) {
-    const heading = section.split("\n")[0]?.trim().toLowerCase() ?? "";
-    const category = categoryHeadings[heading];
-
-    if (!category) continue;
-
     const $ = cheerio.load(section);
-    let current: PricedModel | undefined;
+    const tokenPriced = tokenPricedHeadings.has(sectionHeading(section));
 
-    $("tbody tr").each((_, row) => {
-      const cells = $(row).children("td");
-      const nameCell = cells.filter((_, cell) => $(cell).is("[rowspan]"));
-      const firstCode = plainMarkdown(cells.first().text());
+    $("table").each((_, table) => {
+      const columns = $(table).find("thead th").length;
+      let current: Pricing | undefined;
 
-      if (nameCell.length > 0 || cells.length === 4) {
-        const comingSoon = /coming soon/i.test(cells.first().text());
-        current = comingSoon
-          ? undefined
-          : { id: firstCode, category, pricing: {} };
-        if (current) models.push(current);
-      }
+      $(table)
+        .find("tbody tr")
+        .each((_, row) => {
+          const cells = $(row).children("td");
+          const startsModel = cells.length === columns;
 
-      if (!current || category !== "text") return;
+          if (startsModel) {
+            const label = plainMarkdown(cells.first().text());
+            const id = label.split(/\s/)[0] ?? "";
+            current = undefined;
 
-      const item = cells.eq(-3).text().trim().toLowerCase();
-      const key = pricingKeys[item];
-      const price = parseScaledNumber(cells.last().text());
+            if (/coming soon/i.test(label)) {
+              comingSoon.add(id);
+            } else if (tokenPriced) {
+              current = {};
+              prices.set(id, current);
+            }
+          }
 
-      if (key && price !== undefined) current.pricing[key] = price;
+          const item = cells
+            .eq(startsModel ? 1 : 0)
+            .text()
+            .trim()
+            .toLowerCase();
+          const key = pricingKeys[item];
+          const price = parseScaledNumber(cells.last().text());
+
+          if (current && key && price !== undefined) current[key] = price;
+        });
     });
   }
 
-  return models;
+  if (![...prices.values()].some((price) => price.input !== undefined)) {
+    throw new Error("Agnes pricing docs contain no token prices");
+  }
+
+  return { prices, comingSoon };
 }
 
-function parseModelDocs(text: string) {
+function parseInput(
+  category: Category,
+  text: string,
+  rows: string[][],
+): ModelModality[] {
+  if (category === "text") {
+    return [
+      "text",
+      ...(/image_url/.test(text) ? (["image"] as const) : []),
+      ...(/video_url/.test(text) ? (["video"] as const) : []),
+    ];
+  }
+
+  return [
+    "text",
+    ...mediaParameters
+      .filter(([, pattern]) =>
+        rows.some(
+          (row) =>
+            pattern.test(row[0] ?? "") &&
+            !/not supported/i.test(row.at(-1) ?? ""),
+        ),
+      )
+      .map(([modality]) => modality),
+  ];
+}
+
+function parseModelDocs(
+  { category, url }: DocsPage,
+  text: string,
+  prices: ReadonlyMap<string, Pricing>,
+): ModelRecord {
+  const id = text.match(/`(agnes-[a-z0-9.-]+)`/)?.[1];
+
+  if (!id) {
+    throw new Error(`Agnes model docs contain no model id: ${url}`);
+  }
+
   const rows = markdownTables(text).flat();
   const valueOf = (pattern: RegExp) =>
     rows.find((row) => pattern.test(row[0] ?? ""))?.[1];
-  const context = valueOf(/^context (window|length)/i);
-  const output = valueOf(/^max(imum)? output/i);
+  const chat = category === "text";
+  const input = parseInput(category, text, rows);
+  const weights = valueOf(/^model weights/i);
 
-  return {
+  return compactObject({
+    id,
     name: text.match(/^# (.+)$/m)?.[1]?.trim(),
-    context: context ? parseScaledNumber(context) : undefined,
-    output: output ? parseScaledNumber(output) : undefined,
-    vision: /image_url/.test(text),
-    video: /video_url/.test(text),
-    tools: /`tools`/.test(text),
-    reasoning: /thinking/i.test(text),
-    temperature: /`temperature`/.test(text),
-  };
-}
-
-async function fetchModelDocs(id: string) {
-  try {
-    return parseModelDocs(
-      await fetchText(`${docsBaseUrl}/${id.replaceAll(".", "")}.md`, {
-        label: "Agnes model docs error",
-      }),
-    );
-  } catch {
-    return undefined;
-  }
+    release_date: documentationTimestamp(valueOf(/^release date/i)),
+    open_weights: /not open source/i.test(weights ?? "") ? false : undefined,
+    limit: chat
+      ? compactObject({
+          context: parseScaledNumber(
+            valueOf(/^context (window|length)/i) ?? "",
+          ),
+          output: parseScaledNumber(valueOf(/^max(imum)? output/i) ?? ""),
+        })
+      : undefined,
+    modalities: compactObject({
+      input,
+      output: category === "decision" ? undefined : [category],
+    }),
+    features: compactObject({
+      attachment: hasAttachmentSupport(input),
+      reasoning: (chat && /thinking/i.test(text)) || undefined,
+      tool_call: (chat && /`tools`/.test(text)) || undefined,
+      temperature: (chat && /`temperature`/.test(text)) || undefined,
+    }),
+    pricing: prices.get(id),
+  });
 }
 
 export const agnesProvider: ProviderDefinition = {
@@ -118,7 +202,7 @@ export const agnesProvider: ProviderDefinition = {
       throw new Error("AGNES_API_KEY is not set");
     }
 
-    progress?.beginPhase("fetching", 2);
+    progress?.beginPhase("fetching", 3);
     const response = await fetchJson("https://apihub.agnes-ai.com/v1/models", {
       schema: responseSchema,
       headers: { Authorization: `Bearer ${apiKey}` },
@@ -128,47 +212,34 @@ export const agnesProvider: ProviderDefinition = {
       `apihub.agnes-ai.com/v1/models (${response.data.length})`,
       true,
     );
-    const models = parsePricingPage(
-      await fetchText(`${docsBaseUrl}/pricing.md`, {
+    const pages = parseDocsIndex(
+      await fetchText(`${docsBaseUrl}/llms.txt`, {
+        label: "Agnes docs index error",
+      }),
+    );
+    progress?.tick(`wiki.agnes-ai.com/llms.txt (${pages.length})`, true);
+    const { prices, comingSoon } = parsePricingPage(
+      await fetchText(`${docsBaseUrl}/en/docs/pricing.md`, {
         label: "Agnes pricing docs error",
       }),
     );
-    progress?.tick(
-      `wiki.agnes-ai.com/en/docs/pricing (${models.length})`,
-      true,
-    );
-    progress?.beginPhase("scraping", models.length);
+    progress?.tick(`wiki.agnes-ai.com/en/docs/pricing (${prices.size})`, true);
+    progress?.beginPhase("scraping", pages.length);
 
-    const documented = await mapWithConcurrency(models, 4, async (model) => {
-      const docs = await fetchModelDocs(model.id);
-      progress?.tick(model.id, docs !== undefined);
-      const text = model.category === "text";
-      const input: ModelModality[] = [
-        "text",
-        ...(!text || docs?.vision ? (["image"] as const) : []),
-        ...(text && docs?.video ? (["video"] as const) : []),
-      ];
+    const documented = await mapWithConcurrency(pages, 4, async (page) => {
+      const model = parseModelDocs(
+        page,
+        await fetchText(page.url, { label: "Agnes model docs error" }),
+        prices,
+      );
+      progress?.tick(model.id, true);
 
-      return compactObject({
-        id: model.id,
-        name: docs?.name,
-        limit: text
-          ? compactObject({ context: docs?.context, output: docs?.output })
-          : undefined,
-        modalities: { input, output: [model.category] },
-        features: compactObject({
-          attachment: hasAttachmentSupport(input),
-          reasoning: text ? docs?.reasoning : undefined,
-          tool_call: text ? docs?.tools : undefined,
-          temperature: text ? docs?.temperature : undefined,
-        }),
-        pricing: text ? compactObject(model.pricing) : undefined,
-      });
+      return model;
     });
 
     return mergeModelLists(
       response.data.map((model) => ({ id: model.id })),
-      documented,
+      documented.filter((model) => !comingSoon.has(model.id)),
     );
   },
 };

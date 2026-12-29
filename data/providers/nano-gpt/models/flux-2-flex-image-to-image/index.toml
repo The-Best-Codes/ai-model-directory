@@ -1,0 +1,9 @@
+id = "flux-2-flex-image-to-image"
+name = "FLUX.2 [flex] Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

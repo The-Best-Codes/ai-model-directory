@@ -1,11 +1,9 @@
 id = "whisper-large-v3-turbo"
 name = "whisper-large-v3-turbo"
-release_date = "1798526172"
 
 [limit]
 context = 8192
 input = 8192
-output = 8192
 
 [modalities]
 input = [ "audio" ]

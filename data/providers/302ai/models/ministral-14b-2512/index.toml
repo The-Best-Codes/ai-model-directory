@@ -1,20 +1,18 @@
 id = "ministral-14b-2512"
 last_updated = "1766214956"
 name = "ministral-14b-2512"
-release_date = "1765942514"
+open_weights = true
+release_date = "1765929600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.02
-cache_write = 0
 input = 0.2
 output = 0.2

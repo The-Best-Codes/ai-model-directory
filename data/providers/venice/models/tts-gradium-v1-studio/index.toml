@@ -1,0 +1,10 @@
+id = "tts-gradium-v1-studio"
+name = "Gradium TTS"
+release_date = "1780617600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

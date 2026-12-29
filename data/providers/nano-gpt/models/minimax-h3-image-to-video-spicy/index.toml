@@ -1,0 +1,9 @@
+id = "minimax-h3/image-to-video-spicy"
+name = "MiniMax H3 Spicy Image-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

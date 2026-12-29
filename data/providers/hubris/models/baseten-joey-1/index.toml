@@ -1,0 +1,15 @@
+id = "baseten/joey-1"
+name = "Baseten: Joey 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0154363753932
+output = 0

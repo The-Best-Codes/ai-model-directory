@@ -1,6 +1,5 @@
 id = "laser-blue"
 name = "laser-blue"
-release_date = "1798526172"
 
 [features]
 attachment = true

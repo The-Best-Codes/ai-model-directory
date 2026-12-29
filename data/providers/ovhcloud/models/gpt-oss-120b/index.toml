@@ -1,6 +1,8 @@
 id = "gpt-oss-120b"
+knowledge_cutoff = "1719705600"
 name = "gpt-oss-120b"
-release_date = "1754956800"
+open_weights = true
+release_date = "1754352000"
 
 [features]
 attachment = false
@@ -17,7 +19,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.09
 output = 0.47

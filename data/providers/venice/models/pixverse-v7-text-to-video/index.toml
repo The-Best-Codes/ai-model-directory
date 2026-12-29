@@ -1,0 +1,10 @@
+id = "pixverse-v7-text-to-video"
+name = "PixVerse V7"
+release_date = "1797292800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

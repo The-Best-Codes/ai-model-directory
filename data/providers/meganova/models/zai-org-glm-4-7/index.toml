@@ -1,11 +1,9 @@
 id = "zai-org/GLM-4.7"
 name = "GLM-4.7"
-release_date = "1770695854"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +18,3 @@ output = [ "text" ]
 cache_read = 0.08
 input = 0.4
 output = 1.75
-reasoning = 0

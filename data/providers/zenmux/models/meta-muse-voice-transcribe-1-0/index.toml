@@ -8,3 +8,4 @@ reasoning = false
 
 [modalities]
 input = [ "audio" ]
+output = [ "text" ]

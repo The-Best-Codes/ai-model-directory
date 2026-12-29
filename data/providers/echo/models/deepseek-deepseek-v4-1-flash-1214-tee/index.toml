@@ -1,0 +1,21 @@
+id = "deepseek/deepseek-v4.1-flash-1214:tee"
+name = "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.077
+input = 0.55
+output = 1.4

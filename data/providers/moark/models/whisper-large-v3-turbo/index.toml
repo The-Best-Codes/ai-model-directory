@@ -1,6 +1,6 @@
 id = "whisper-large-v3-turbo"
-last_updated = "1792581847"
 name = "whisper-large-v3-turbo"
+open_weights = true
 release_date = "1735033506"
 
 [features]

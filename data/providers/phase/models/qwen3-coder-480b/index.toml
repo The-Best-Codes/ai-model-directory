@@ -3,7 +3,6 @@ name = "Qwen3 Coder 480B"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 

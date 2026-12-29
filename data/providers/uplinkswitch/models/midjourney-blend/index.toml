@@ -1,0 +1,6 @@
+id = "midjourney-blend"
+name = "Midjourney Blend"
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

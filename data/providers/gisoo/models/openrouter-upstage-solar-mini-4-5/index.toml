@@ -1,6 +1,5 @@
 id = "openrouter/upstage/solar-mini-4-5"
 name = "Upstage: Solar Mini 4.5"
-release_date = "1795579817"
 
 [features]
 attachment = false

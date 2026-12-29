@@ -1,6 +1,5 @@
 id = "google/gemini-helium"
 name = "Gemini Helium"
-release_date = "1797986789"
 
 [features]
 attachment = true

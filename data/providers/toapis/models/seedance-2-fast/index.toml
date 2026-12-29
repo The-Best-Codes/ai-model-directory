@@ -1,6 +1,5 @@
 id = "seedance-2-fast"
 name = "Seedance 2 Fast"
 
-[pricing]
-input = 4.33711943744
-output = 4.33711943744
+[modalities]
+output = [ "video" ]

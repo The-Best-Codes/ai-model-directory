@@ -1,0 +1,7 @@
+id = "Lightricks/LTX-Upscale"
+name = "Lightricks/LTX-Upscale"
+release_date = "1794090939"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

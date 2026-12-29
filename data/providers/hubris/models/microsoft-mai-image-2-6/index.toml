@@ -1,0 +1,19 @@
+id = "microsoft/mai-image-2.6"
+name = "Microsoft AI: MAI-Image-2.6"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 7.67187857042

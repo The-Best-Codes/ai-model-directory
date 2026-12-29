@@ -1,0 +1,9 @@
+id = "vertex/google/gemini-embedding-2@eu"
+name = "vertex/google/gemini-embedding-2@eu"
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+
+[pricing]
+input = 0.22
+input_audio = 7.15

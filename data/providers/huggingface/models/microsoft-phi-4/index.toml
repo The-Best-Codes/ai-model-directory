@@ -1,5 +1,6 @@
 id = "microsoft/phi-4"
 name = "microsoft/phi-4"
+open_weights = true
 release_date = "1733917649"
 
 [features]
@@ -11,7 +12,6 @@ tool_call = false
 
 [limit]
 context = 16384
-output = 14745
 
 [modalities]
 input = [ "text" ]

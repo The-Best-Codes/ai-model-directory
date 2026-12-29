@@ -1,0 +1,9 @@
+id = "2dn-pony-v2"
+name = "2DN Pony v2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,9 @@
+id = "microsoft/mai-image-2.5/edit"
+name = "MAI-Image-2.5 Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,10 @@
+id = "happywan-video-to-video"
+name = "HappyWan Edit"
+release_date = "1796601600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

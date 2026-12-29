@@ -1,6 +1,5 @@
 id = "deepseek-ai/DeepSeek-R1-0528"
 name = "DeepSeek R1 0528"
-release_date = "1776015681"
 
 [features]
 attachment = false
@@ -19,6 +18,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.3675
-cache_write = 0.525
 input = 0.525
 output = 2.2575

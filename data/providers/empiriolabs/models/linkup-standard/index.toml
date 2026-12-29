@@ -3,7 +3,6 @@ name = "Linkup Standard"
 
 [features]
 attachment = false
-reasoning = true
 
 [modalities]
 input = [ "text" ]

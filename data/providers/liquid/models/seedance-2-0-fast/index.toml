@@ -1,12 +1,10 @@
 id = "seedance-2-0-fast"
 name = "seedance-2-0-fast"
-release_date = "1798526172"
 
 [limit]
 context = 37888
 input = 37888
-output = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

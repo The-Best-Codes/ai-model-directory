@@ -1,10 +1,8 @@
 id = "deepseek-ai/DeepSeek-Prover-V2-671B"
-name = "deepseek-ai/DeepSeek-Prover-V2-671B"
+name = "DeepSeek Prover V2 671B"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.1

@@ -1,12 +1,14 @@
 id = "GLM-5.2"
-last_updated = "1792581847"
 name = "GLM-5.2"
+open_weights = true
 release_date = "1781663758"
 
 [features]
 attachment = false
+temperature = true
 
 [limit]
+context = 1000000
 output = 128000
 
 [modalities]
@@ -14,5 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.19675472
-output = 4.18864152
+cache_read = 0.239434144
+input = 0.957736576
+output = 3.352078016

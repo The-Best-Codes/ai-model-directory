@@ -2,6 +2,11 @@ id = "zhipu/glm-5-1"
 name = "GLM 5.1"
 release_date = "1775606400"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 200000
 output = 128000
@@ -9,3 +14,9 @@ output = 128000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.26
+input = 1.4
+output = 4.4
+reasoning = 4.4

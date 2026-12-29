@@ -1,20 +1,12 @@
 id = "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
 last_updated = "1798515777"
 name = "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
-release_date = "1767957853"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+release_date = "1748390400"
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0
 output = 0

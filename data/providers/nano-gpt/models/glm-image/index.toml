@@ -1,0 +1,9 @@
+id = "glm-image"
+name = "Z.AI GLM Image"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

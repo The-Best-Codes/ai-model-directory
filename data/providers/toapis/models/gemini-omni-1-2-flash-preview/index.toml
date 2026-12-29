@@ -1,2 +1,5 @@
 id = "gemini-omni-1.2-flash-preview"
 name = "Gemini Omni 1.2 Flash Preview"
+
+[modalities]
+output = [ "video" ]

@@ -1,5 +1,6 @@
 id = "openai/gpt-6-luna-decisions"
 name = "GPT-6 Luna Decisions"
+release_date = "1791321558"
 
 [features]
 attachment = true

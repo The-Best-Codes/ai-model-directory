@@ -1,12 +1,9 @@
 id = "qwen/qwen1.5-1.8b"
-name = "Qwen1.5 1.8B"
+name = "Qwen/Qwen1.5-1.8B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

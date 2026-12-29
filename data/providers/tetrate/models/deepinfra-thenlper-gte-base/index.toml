@@ -1,11 +1,8 @@
 id = "deepinfra/thenlper/gte-base"
-name = "deepinfra/thenlper/gte-base"
-release_date = "1759326332"
+name = "thenlper/gte-base"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
 
 [limit]
 context = 512
@@ -14,6 +11,4 @@ context = 512
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.005
-output = 0

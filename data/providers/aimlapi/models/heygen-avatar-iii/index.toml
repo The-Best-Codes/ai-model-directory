@@ -2,6 +2,9 @@ id = "heygen/avatar-iii"
 name = "HeyGen Avatar III"
 release_date = "1793664000"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

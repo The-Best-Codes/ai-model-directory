@@ -1,0 +1,9 @@
+id = "bytedance-seedance-2-0-mini-video-extend"
+name = "Seedance 2.0 Mini Video Extend"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

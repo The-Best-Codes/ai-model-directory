@@ -1,5 +1,9 @@
 id = "perplexity/glm-5.3"
 
+[limit]
+context = 1000000
+output = 131072
+
 [pricing]
 cache_read = 0.26
 input = 1.4

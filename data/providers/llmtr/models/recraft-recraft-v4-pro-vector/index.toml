@@ -1,10 +1,9 @@
 id = "recraft/recraft-v4-pro-vector"
 name = "Recraft V4 Pro Vector"
-release_date = "1778321935"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "image" ]

@@ -1,0 +1,9 @@
+id = "clarity-ai-crystal-upscaler"
+name = "Clarity AI Crystal Upscaler"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

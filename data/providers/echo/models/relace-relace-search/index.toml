@@ -1,0 +1,21 @@
+id = "relace/relace-search"
+name = "Relace: Relace Search"
+open_weights = false
+release_date = "1765152000"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 256000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1
+output = 3

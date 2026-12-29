@@ -1,10 +1,12 @@
 id = "sail/deepseek-v4-flash-0731"
 name = "sail/deepseek-v4-flash-0731"
+open_weights = true
 release_date = "1785456000"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = false
 tool_call = true
 
 [limit]

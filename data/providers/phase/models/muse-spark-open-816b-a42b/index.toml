@@ -3,7 +3,7 @@ name = "Muse Spark Open 816B A42B"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

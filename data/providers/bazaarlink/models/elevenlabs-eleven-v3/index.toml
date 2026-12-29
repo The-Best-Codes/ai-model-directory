@@ -1,12 +1,10 @@
 id = "elevenlabs/eleven-v3"
 name = "Eleven v3"
+release_date = "1791386272"
 
 [features]
 attachment = false
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 80
-output = 0
+output = [ "audio" ]

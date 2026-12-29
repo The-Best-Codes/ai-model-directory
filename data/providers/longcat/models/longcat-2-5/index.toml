@@ -1,7 +1,23 @@
 id = "LongCat-2.5"
 name = "LongCat-2.5"
+open_weights = true
+release_date = "1793577600"
+
+[features]
+attachment = true
+reasoning = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.0059837736
-input = 0.29918868
-output = 1.19675472
+cache_read = 0.0059858536
+input = 0.29929268
+output = 1.19717072

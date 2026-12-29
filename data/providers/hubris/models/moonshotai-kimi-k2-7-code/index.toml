@@ -1,6 +1,5 @@
 id = "moonshotai/kimi-k2.7-code"
 name = "MoonshotAI: Kimi K2.7 Code"
-release_date = "1797874723"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text" ]

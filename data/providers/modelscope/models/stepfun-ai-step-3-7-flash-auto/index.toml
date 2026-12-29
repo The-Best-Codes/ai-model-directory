@@ -1,2 +1,11 @@
 id = "stepfun-ai/Step-3.7-Flash:auto"
-name = "stepfun-ai/Step-3.7-Flash:auto"
+name = "Step-3.7-Flash:auto"
+open_weights = true
+release_date = "1779885812"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

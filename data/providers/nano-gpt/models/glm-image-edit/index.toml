@@ -1,0 +1,9 @@
+id = "glm-image-edit"
+name = "GLM Image Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,9 @@
+id = "pruna-ai/p-video-2/image-to-video"
+name = "P-Video 2 Image-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

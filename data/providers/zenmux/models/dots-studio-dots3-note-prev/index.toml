@@ -8,7 +8,6 @@ reasoning = true
 
 [limit]
 context = 393100
-output = 393100
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]

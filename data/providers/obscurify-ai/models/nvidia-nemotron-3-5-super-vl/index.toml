@@ -1,5 +1,6 @@
 id = "nvidia/nemotron-3.5-super-vl"
 name = "Nemotron 3.5 Super VL"
+release_date = "1792076662"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.104

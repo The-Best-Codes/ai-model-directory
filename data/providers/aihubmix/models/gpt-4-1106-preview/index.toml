@@ -1,10 +1,8 @@
 id = "gpt-4-1106-preview"
-name = "gpt-4-1106-preview"
+name = "GPT 4 1106 Preview"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 10

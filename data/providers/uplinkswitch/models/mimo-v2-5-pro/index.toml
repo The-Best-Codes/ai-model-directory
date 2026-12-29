@@ -1,2 +1,19 @@
 id = "mimo-v2.5-pro"
-name = "mimo-v2.5-pro"
+name = "MiMo-V2.5-Pro"
+release_date = "1776902400"
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00216
+input = 0.261
+output = 0.522

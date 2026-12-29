@@ -2,10 +2,20 @@ id = "nousresearch/hermes-4-405b"
 name = "Hermes 4 405B"
 release_date = "1759363200"
 
+[features]
+attachment = true
+structured_output = true
+
 [limit]
 context = 131072
 output = 16000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 1.058
+input = 1.058
+output = 3.174
+reasoning = 3.174

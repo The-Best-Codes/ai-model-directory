@@ -1,5 +1,6 @@
 id = "cohere/command-r-plus-08-2024"
 name = "Command R+ (08-2024)"
+release_date = "1724976000"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 3.25

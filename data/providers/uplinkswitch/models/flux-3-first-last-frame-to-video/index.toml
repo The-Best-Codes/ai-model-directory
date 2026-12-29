@@ -1,0 +1,6 @@
+id = "flux-3-first-last-frame-to-video"
+name = "FLUX 3 First and Last Frame"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

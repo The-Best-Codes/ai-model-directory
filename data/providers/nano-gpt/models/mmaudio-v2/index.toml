@@ -1,0 +1,9 @@
+id = "mmaudio-v2"
+name = "MMAudio V2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

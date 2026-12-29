@@ -1,8 +1,11 @@
 id = "qwen3-14b"
-name = "qwen3-14b"
+name = "Qwen 3 14B"
+open_weights = true
+release_date = "1745798400"
 
 [features]
 attachment = false
+temperature = true
 tool_call = false
 
 [limit]

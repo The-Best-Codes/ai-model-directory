@@ -1,0 +1,15 @@
+id = "qwen-3-vl-reranker-8b:latest"
+name = "qwen-3-vl-reranker-8b:latest"
+release_date = "1792496162"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.043

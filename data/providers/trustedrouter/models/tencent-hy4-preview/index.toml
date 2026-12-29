@@ -1,13 +1,9 @@
 id = "tencent/hy4-preview"
-name = "Hy4 Preview"
+name = "tencent/hy4-preview"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 262144

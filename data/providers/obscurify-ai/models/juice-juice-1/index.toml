@@ -1,5 +1,6 @@
 id = "juice/juice-1"
 name = "Juice 1"
+release_date = "1797368414"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 32000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 5.2

@@ -1,6 +1,5 @@
 id = "gemini-4-carbon"
 name = "gemini-4-carbon"
-release_date = "1794528000"
 
 [pricing]
 input = 2.882354

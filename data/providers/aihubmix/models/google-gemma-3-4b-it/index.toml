@@ -1,12 +1,9 @@
 id = "google-gemma-3-4b-it"
-name = "google-gemma-3-4b-it"
+name = "Google Gemma 3 4B It"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.2
 output = 0.2

@@ -1,0 +1,9 @@
+id = "minimax-video"
+name = "MiniMax T2V-01"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

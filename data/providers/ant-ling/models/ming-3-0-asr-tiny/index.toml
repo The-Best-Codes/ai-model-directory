@@ -1,0 +1,10 @@
+id = "Ming-3.0-asr-tiny"
+open_weights = true
+
+[features]
+attachment = true
+temperature = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

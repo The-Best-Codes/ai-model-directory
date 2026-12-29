@@ -1,0 +1,23 @@
+id = "z-ai/glm-5"
+name = "Z.ai: GLM 5"
+open_weights = true
+release_date = "1770854400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 198000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12
+input = 0.6
+output = 1.92

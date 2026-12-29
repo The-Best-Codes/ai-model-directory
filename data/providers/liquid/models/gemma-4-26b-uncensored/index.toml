@@ -1,6 +1,5 @@
 id = "gemma-4-26b-uncensored"
 name = "gemma-4-26b-uncensored"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.19029108
-input = 0.19029108
-output = 0.88134816
+cache_read = 0.19008256
+input = 0.19008256
+output = 0.88038236

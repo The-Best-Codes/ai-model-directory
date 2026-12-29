@@ -1,20 +1,18 @@
 id = "mistral-large-2512"
 last_updated = "1766215307"
 name = "mistral-large-2512"
-release_date = "1765940483"
+open_weights = true
+release_date = "1765929600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.05
-cache_write = 0
 input = 0.5
 output = 1.5

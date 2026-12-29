@@ -2,6 +2,7 @@ id = "claude-sonnet-4.6-thinking-code:payg"
 name = "Claude Sonnet 4.6 Thinking Code (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,9 +11,10 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2564
-input = 1.0254
-output = 5.1266
+cache_read = 0.2572
+input = 1.0287
+output = 5.1434

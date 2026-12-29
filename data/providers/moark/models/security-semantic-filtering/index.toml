@@ -1,5 +1,4 @@
 id = "Security-semantic-filtering"
-last_updated = "1792581847"
 name = "Security-semantic-filtering"
 release_date = "1736840792"
 
@@ -11,4 +10,3 @@ context = 32000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "text" ]

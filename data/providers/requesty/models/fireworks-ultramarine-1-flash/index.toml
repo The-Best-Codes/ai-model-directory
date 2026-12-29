@@ -1,10 +1,12 @@
 id = "fireworks/ultramarine-1-flash"
 name = "fireworks/ultramarine-1-flash"
+open_weights = false
 release_date = "1793059200"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 tool_call = false
 
 [limit]

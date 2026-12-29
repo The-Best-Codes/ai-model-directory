@@ -1,5 +1,6 @@
 id = "google/gemma-4-26B-A4B-it-TEE"
 name = "google/gemma-4-26B-A4B-it-TEE"
+open_weights = true
 
 [features]
 attachment = true

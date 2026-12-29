@@ -1,5 +1,6 @@
 id = "meta/muse-spark-1.1"
 name = "Muse Spark 1.1"
+release_date = "1784215741"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.195

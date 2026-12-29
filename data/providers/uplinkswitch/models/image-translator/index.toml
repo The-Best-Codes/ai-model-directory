@@ -1,0 +1,6 @@
+id = "image-translator"
+name = "Image Translator"
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

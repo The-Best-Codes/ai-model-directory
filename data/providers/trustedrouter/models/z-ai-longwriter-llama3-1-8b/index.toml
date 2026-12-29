@@ -1,12 +1,9 @@
 id = "z-ai/longwriter-llama3.1-8b"
-name = "LongWriter Llama3.1 8B"
+name = "zai-org/LongWriter-llama3.1-8b"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

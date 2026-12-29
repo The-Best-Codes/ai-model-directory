@@ -2,6 +2,7 @@ id = "claude-opus-5-thinking-stable:payg"
 name = "Claude Opus 5 Thinking Stable (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,9 +11,10 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.7661
-input = 3.0644
-output = 15.3216
+cache_read = 0.757
+input = 3.0279
+output = 15.1393

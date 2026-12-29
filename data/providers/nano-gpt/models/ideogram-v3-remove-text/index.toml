@@ -1,0 +1,9 @@
+id = "ideogram-v3-remove-text"
+name = "Ideogram V3 Remove Text"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

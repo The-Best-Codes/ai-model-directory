@@ -1,0 +1,11 @@
+id = "sapiens-ai/agnes-image-2.1-flash"
+name = "Sapiens AI: Agnes Image 2.1 Flash"
+release_date = "1786492800"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

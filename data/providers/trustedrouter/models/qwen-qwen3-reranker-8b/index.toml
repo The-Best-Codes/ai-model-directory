@@ -1,5 +1,5 @@
 id = "qwen/qwen3-reranker-8b"
-name = "Qwen3 Reranker 8B"
+name = "Qwen3-Reranker-8B"
 open_weights = true
 
 [features]

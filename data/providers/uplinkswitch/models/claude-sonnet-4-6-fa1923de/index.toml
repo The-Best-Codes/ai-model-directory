@@ -1,5 +1,13 @@
 id = "claude-sonnet-4.6"
-name = "claude-sonnet-4.6"
+name = "Claude Sonnet 4.6"
 
 [features]
 tool_call = true
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.012
+input = 0.12
+output = 0.6

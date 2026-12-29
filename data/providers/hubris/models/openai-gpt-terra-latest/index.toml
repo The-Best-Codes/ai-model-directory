@@ -1,6 +1,5 @@
 id = "~openai/gpt-terra-latest"
 name = "OpenAI: GPT Terra Latest"
-release_date = "1798378396"
 
 [features]
 attachment = true

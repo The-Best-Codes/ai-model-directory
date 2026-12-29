@@ -1,0 +1,9 @@
+id = "copycat/talking"
+name = "Copycat Talking"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

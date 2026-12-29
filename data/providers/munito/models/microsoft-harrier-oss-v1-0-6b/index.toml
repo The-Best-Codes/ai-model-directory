@@ -1,3 +1,13 @@
 id = "microsoft/harrier-oss-v1-0.6b"
-name = "microsoft/harrier-oss-v1-0.6b"
+name = "Harrier OSS v1 0.6B"
+open_weights = true
 release_date = "1774828800"
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01

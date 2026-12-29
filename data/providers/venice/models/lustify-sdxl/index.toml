@@ -1,0 +1,10 @@
+id = "lustify-sdxl"
+name = "Lustify SDXL"
+release_date = "1738704152"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

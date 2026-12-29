@@ -1,0 +1,22 @@
+id = "deepseek/deepseek-chat"
+knowledge_cutoff = "1756684800"
+name = "DeepSeek: DeepSeek V3"
+open_weights = true
+release_date = "1764547200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 16000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2574
+output = 1.0287

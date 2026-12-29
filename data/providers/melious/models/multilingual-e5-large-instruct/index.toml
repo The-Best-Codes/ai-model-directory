@@ -1,2 +1,17 @@
 id = "multilingual-e5-large-instruct"
-name = "multilingual-e5-large-instruct"
+name = "Multilingual E5 Large Instruct"
+open_weights = true
+release_date = "1707350400"
+
+[features]
+attachment = false
+reasoning = false
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.03212883

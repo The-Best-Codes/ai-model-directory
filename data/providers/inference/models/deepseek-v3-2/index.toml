@@ -1,8 +1,11 @@
 id = "deepseek-v3.2"
-name = "deepseek-v3.2"
+name = "DeepSeek V3.2"
+open_weights = true
+release_date = "1764547200"
 
 [features]
 attachment = false
+temperature = true
 tool_call = false
 
 [limit]

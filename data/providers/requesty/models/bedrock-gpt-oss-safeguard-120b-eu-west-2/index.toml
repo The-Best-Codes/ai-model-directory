@@ -1,10 +1,12 @@
 id = "bedrock/gpt-oss-safeguard-120b@eu-west-2"
 name = "bedrock/gpt-oss-safeguard-120b@eu-west-2"
+open_weights = true
 release_date = "1761696000"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = false
 tool_call = false
 
 [limit]

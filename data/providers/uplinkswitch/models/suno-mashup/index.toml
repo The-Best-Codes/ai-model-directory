@@ -1,0 +1,5 @@
+id = "suno-mashup"
+name = "Suno Mashup"
+
+[modalities]
+input = [ "audio", "text" ]

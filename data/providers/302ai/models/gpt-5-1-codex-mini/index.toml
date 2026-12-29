@@ -1,11 +1,10 @@
 id = "gpt-5.1-codex-mini"
 last_updated = "1798096198"
 name = "gpt-5.1-codex-mini"
-release_date = "1763113034"
+release_date = "1763078400"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -14,10 +13,9 @@ context = 400000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.025
-cache_write = 0
 input = 0.25
 output = 2

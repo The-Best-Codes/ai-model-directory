@@ -3,6 +3,7 @@ name = "GPT-6 Astra"
 
 [features]
 attachment = true
+tool_call = true
 
 [limit]
 context = 1000000

@@ -1,0 +1,11 @@
+id = "qwen/qwen-audio-3.0-tts-flash"
+name = "Qwen: Qwen-Audio-3.0-TTS Flash"
+open_weights = false
+release_date = "1784817207"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,6 +1,5 @@
 id = "ovhcloud/qwen3-vl-30b-a3b"
 name = "ovhcloud/qwen3-vl-30b-a3b"
-release_date = "1795583523"
 
 [features]
 attachment = true

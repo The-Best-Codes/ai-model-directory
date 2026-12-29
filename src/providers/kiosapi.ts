@@ -15,7 +15,6 @@ const apiModelSchema = z.object({
   model_name: z.string(),
   quota_type: z.number(),
   model_ratio: z.number(),
-  model_price: z.number(),
   completion_ratio: z.number(),
   cache_ratio: z.number().optional(),
   create_cache_ratio: z.number().optional(),
@@ -26,12 +25,13 @@ const apiModelSchema = z.object({
 });
 
 const responseSchema = z.object({
-  success: z.boolean(),
-  data: z.array(apiModelSchema),
+  success: z.literal(true),
+  data: z.array(apiModelSchema).min(1),
   group_ratio: z.record(z.string(), z.number()),
 });
 
 const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
+const offPeakTierPattern = /tier\(\s*"off_peak"\s*,([^)]*)\)/;
 const expressionTermPattern = /^(p|c|cr|cc)\s*\*\s*(\d+(?:\.\d+)?)$/;
 const ignoredExpressionTermPattern = /^cc\d+h\s*\*\s*\d+(?:\.\d+)?$/;
 const expressionKeys = new Map<string, keyof Pricing>([
@@ -72,7 +72,8 @@ function expressionPricing(
   expression: string,
   group: Decimal,
 ): Pricing | undefined {
-  const body = expression.match(firstTierPattern)?.[1];
+  const body = (expression.match(offPeakTierPattern) ??
+    expression.match(firstTierPattern))?.[1];
 
   if (!body) {
     return undefined;
@@ -134,10 +135,10 @@ function contextFromTags(
   return undefined;
 }
 
-function fallbackDetails(tags: readonly string[] | undefined) {
+function fallbackDetails(tags: readonly string[]) {
   const set = new Set<ModelModality>(["text"]);
 
-  for (const tag of tags ?? []) {
+  for (const tag of tags) {
     const modality = modalityByTag.get(tag);
 
     if (modality) {
@@ -149,12 +150,12 @@ function fallbackDetails(tags: readonly string[] | undefined) {
 
   return compactObject({
     attachment:
-      tags?.includes("files") || tags?.includes("vision") ? true : undefined,
+      tags.includes("files") || tags.includes("vision") ? true : undefined,
     context: contextFromTags(tags),
-    input: input.length > 0 ? input : undefined,
-    open_weights: tags?.includes("open weights") ? true : undefined,
-    reasoning: tags?.includes("reasoning") ? true : undefined,
-    tool_call: tags?.includes("tools") ? true : undefined,
+    input,
+    open_weights: tags.includes("open weights") ? true : undefined,
+    reasoning: tags.includes("reasoning") ? true : undefined,
+    tool_call: tags.includes("tools") ? true : undefined,
   });
 }
 
@@ -193,7 +194,7 @@ export const kiosapiProvider: ProviderDefinition = {
         .map((tag) => tag.trim().toLowerCase())
         .filter((tag) => tag.length > 0);
       const matched = openrouterByKey.get(normalizeKey(model.model_name));
-      const fallback = fallbackDetails(tags);
+      const fallback = tags?.length ? fallbackDetails(tags) : undefined;
       const hasNonTokenPricing = model.quota_type !== 0;
       const group = groupMultiplier(model.enable_groups, response.group_ratio);
 
@@ -202,12 +203,11 @@ export const kiosapiProvider: ProviderDefinition = {
         name: matched?.name ?? model.model_name,
         knowledge_cutoff: matched?.knowledge_cutoff,
         release_date: matched?.release_date,
-        open_weights: matched?.open_weights ?? fallback.open_weights,
+        open_weights: matched?.open_weights ?? fallback?.open_weights,
         features: compactObject({
-          attachment:
-            matched?.features?.attachment ?? fallback.attachment ?? false,
-          reasoning: matched?.features?.reasoning ?? fallback.reasoning,
-          tool_call: matched?.features?.tool_call ?? fallback.tool_call,
+          attachment: matched?.features?.attachment ?? fallback?.attachment,
+          reasoning: matched?.features?.reasoning ?? fallback?.reasoning,
+          tool_call: matched?.features?.tool_call ?? fallback?.tool_call,
           structured_output: matched?.features?.structured_output,
           temperature: matched?.features?.temperature,
         }),
@@ -217,9 +217,8 @@ export const kiosapiProvider: ProviderDefinition = {
               input: hasNonTokenPricing
                 ? undefined
                 : priceFromRatio(model.model_ratio, 1, group),
-              output: hasNonTokenPricing
-                ? priceFromRatio(model.model_price, 1, group)
-                : model.completion_ratio <= 0
+              output:
+                hasNonTokenPricing || model.completion_ratio <= 0
                   ? undefined
                   : priceFromRatio(
                       model.model_ratio,
@@ -245,11 +244,11 @@ export const kiosapiProvider: ProviderDefinition = {
                     ),
             }),
         limit: compactObject({
-          context: matched?.limit?.context ?? fallback.context,
+          context: matched?.limit?.context ?? fallback?.context,
           output: matched?.limit?.output,
         }),
         modalities: compactObject({
-          input: matched?.modalities?.input ?? fallback.input,
+          input: matched?.modalities?.input ?? fallback?.input,
           output: matched?.modalities?.output,
         }),
       });

@@ -1,0 +1,13 @@
+id = "nvidia/Nemotron-3-Embed-1B-NVFP4"
+name = "nvidia/Nemotron-3-Embed-1B-NVFP4"
+open_weights = true
+release_date = "1784188077"
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01

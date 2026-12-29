@@ -1,0 +1,5 @@
+id = "midjourney-zoom"
+name = "Midjourney Zoom"
+
+[modalities]
+output = [ "image" ]

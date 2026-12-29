@@ -1,0 +1,6 @@
+id = "kling-4.0-long-image"
+name = "Kling 4.0 Long Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

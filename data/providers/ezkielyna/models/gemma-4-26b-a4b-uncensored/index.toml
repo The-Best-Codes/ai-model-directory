@@ -1,6 +1,17 @@
 id = "gemma-4-26b-a4b-uncensored"
 name = "gemma-4-26b-a4b-uncensored"
 
+[features]
+attachment = false
+tool_call = true
+
+[limit]
+context = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 0.471528798647
-output = 2.19817295353
+input = 0.472045018192
+output = 2.20057946581

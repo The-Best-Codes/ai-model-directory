@@ -1,6 +1,6 @@
 name = "Qiniu"
 website = "https://www.qiniu.com"
-apiBaseUrl = "https://www.qiniu.com/ai"
+apiBaseUrl = "https://api.qnaigc.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"

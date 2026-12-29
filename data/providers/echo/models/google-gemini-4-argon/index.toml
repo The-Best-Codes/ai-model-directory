@@ -1,0 +1,20 @@
+id = "google/gemini-4-argon"
+name = "Google: Gemini 4 Argon"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 4
+output = 20

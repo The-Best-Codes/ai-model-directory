@@ -1,0 +1,11 @@
+id = "inworld/inworld-tts-2-flash"
+name = "Inworld: TTS-2 Flash"
+open_weights = false
+release_date = "1797906119"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

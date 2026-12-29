@@ -3,11 +3,6 @@ name = "Recraft V4.1 Flash (Free)"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
-
-[limit]
-context = 128000
 
 [modalities]
 input = [ "text" ]

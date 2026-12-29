@@ -1,5 +1,5 @@
 id = "glm-5.3"
-name = "glm-5.3"
+name = "GLM-5.3"
 release_date = "1786665600"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 1048576
 
 [pricing]
+cache_read = 0.094
 input = 0.47
 output = 1.57

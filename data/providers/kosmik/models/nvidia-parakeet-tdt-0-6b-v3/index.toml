@@ -1,10 +1,9 @@
 id = "nvidia/parakeet-tdt-0.6b-v3"
 name = "NVIDIA: Parakeet TDT 0.6B v3"
-release_date = "1791936000"
+open_weights = true
 
 [features]
 attachment = true
-temperature = false
 
 [modalities]
 input = [ "audio" ]

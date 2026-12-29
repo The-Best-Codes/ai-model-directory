@@ -1,6 +1,6 @@
 name = "Moark"
 website = "https://moark.com"
-apiBaseUrl = "https://moark.com/v1"
+apiBaseUrl = "https://api.moark.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"

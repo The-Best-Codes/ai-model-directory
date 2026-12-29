@@ -1,7 +1,24 @@
 id = "aion-labs-aion-3-0-mini"
-name = "aion-labs-aion-3-0-mini"
+name = "AionLabs: Aion-3.0-Mini"
+open_weights = false
+release_date = "1783443096"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.280801606189
-input = 1.09218827767
-output = 2.18437655534
+cache_read = 0.281109021723
+input = 1.09338398181
+output = 2.18676796362

@@ -1,5 +1,6 @@
 id = "scaledown/classify-1"
 name = "Classify-1"
+release_date = "1791893334"
 
 [features]
 attachment = true

@@ -1,12 +1,11 @@
 id = "dealignai/deepseek-v4.1-flash-1214-uncensored"
-name = "DeepSeek V4.1 Flash 1214 Uncensored (DealignAI)"
+name = "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED"
 open_weights = false
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

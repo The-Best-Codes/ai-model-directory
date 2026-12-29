@@ -1,0 +1,9 @@
+id = "gpt-4o-mini-transcribe-2025-12-15"
+name = "GPT-4o Mini Transcribe (2025-12-15)"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "text" ]

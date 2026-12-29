@@ -1,7 +1,0 @@
-id = "veed/subtitles"
-name = "Subtitles"
-release_date = "1779094989"
-
-[modalities]
-input = [ "text", "video" ]
-output = [ "video" ]

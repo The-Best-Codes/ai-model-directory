@@ -1,0 +1,10 @@
+id = "sao10k/l3.1-euryale-70b"
+name = "Llama 3.1 Euryale 70B v2.2"
+release_date = "1724803200"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

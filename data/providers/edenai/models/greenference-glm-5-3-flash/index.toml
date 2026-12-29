@@ -1,7 +1,6 @@
 id = "greenference/glm-5.3-flash"
 name = "greenference/glm-5.3-flash"
 open_weights = true
-release_date = "1790948154"
 
 [features]
 attachment = true

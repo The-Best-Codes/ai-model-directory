@@ -3,5 +3,5 @@ name = "Vidu Q3 Reference to Video Mix"
 release_date = "1775665393"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

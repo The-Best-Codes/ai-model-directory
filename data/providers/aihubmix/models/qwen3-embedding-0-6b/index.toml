@@ -1,11 +1,10 @@
 id = "qwen3-embedding-0.6b"
-name = "qwen3-embedding-0.6b"
+last_updated = "1748908800"
+name = "Qwen3 Embedding 0.6b"
+release_date = "1748908800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

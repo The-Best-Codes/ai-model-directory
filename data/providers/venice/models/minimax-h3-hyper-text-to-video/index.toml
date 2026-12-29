@@ -1,0 +1,10 @@
+id = "minimax-h3-hyper-text-to-video"
+name = "MiniMax H3 Hyper"
+release_date = "1791417600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

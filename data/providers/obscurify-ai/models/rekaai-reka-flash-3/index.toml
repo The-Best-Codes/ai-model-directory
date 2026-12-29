@@ -1,5 +1,6 @@
 id = "rekaai/reka-flash-3"
 name = "Reka Flash 3"
+release_date = "1741812813"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 65536
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.13

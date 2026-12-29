@@ -1,11 +1,7 @@
 id = "meta/muse-ember-1.1"
 name = "meta/muse-ember-1.1"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

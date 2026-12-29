@@ -1,0 +1,9 @@
+id = "longcat-image"
+name = "Longcat Image"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

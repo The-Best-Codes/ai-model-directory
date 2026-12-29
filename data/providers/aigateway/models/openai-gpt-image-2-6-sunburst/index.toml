@@ -1,6 +1,7 @@
 id = "openai/gpt-image-2.6-sunburst"
 name = "GPT Image 2.6 Sunburst"
 open_weights = false
+release_date = "1794528000"
 
 [features]
 attachment = false

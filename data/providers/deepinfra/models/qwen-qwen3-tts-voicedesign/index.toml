@@ -1,10 +1,7 @@
 id = "Qwen/Qwen3-TTS-VoiceDesign"
 name = "Qwen/Qwen3-TTS-VoiceDesign"
+open_weights = true
 release_date = "1772838434"
-
-[features]
-attachment = false
-reasoning = false
 
 [modalities]
 input = [ "text" ]

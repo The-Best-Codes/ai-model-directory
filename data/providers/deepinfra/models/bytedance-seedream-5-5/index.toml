@@ -1,0 +1,7 @@
+id = "ByteDance/Seedream-5.5"
+name = "ByteDance/Seedream-5.5"
+release_date = "1795785327"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

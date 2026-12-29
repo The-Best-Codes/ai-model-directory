@@ -1,0 +1,5 @@
+id = "bytedance/seedance-2-5"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

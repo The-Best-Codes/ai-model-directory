@@ -1,6 +1,5 @@
 id = "tensorx/clef-flash-tensorx"
 name = "Clef Flash"
-release_date = "1797692594"
 
 [features]
 attachment = false

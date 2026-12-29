@@ -1,0 +1,9 @@
+id = "elevenlabs/eleven-flash-v2.5"
+name = "ElevenLabs: Eleven Flash v2.5"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,6 +1,9 @@
 id = "tts-inworld-1.5-max"
 name = "tts-inworld-1.5-max"
 
-[pricing]
-input = 21.550676355
-output = 21.550676355
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

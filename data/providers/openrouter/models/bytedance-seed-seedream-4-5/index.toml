@@ -1,0 +1,18 @@
+id = "bytedance-seed/seedream-4.5"
+name = "ByteDance Seed: Seedream 4.5"
+open_weights = false
+release_date = "1766519506"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

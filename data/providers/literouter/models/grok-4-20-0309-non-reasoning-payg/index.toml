@@ -1,0 +1,22 @@
+id = "grok-4.20-0309-non-reasoning:payg"
+name = "Grok 4.20 0309 Non Reasoning (Pay As You Go)"
+release_date = "1775001600"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 2000000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0376
+input = 0.1501
+output = 0.3953

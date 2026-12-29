@@ -1,6 +1,5 @@
 id = "claude-haiku-4.5-eu"
 name = "Claude Haiku 4.5 (EU)"
-release_date = "1789567086"
 
 [features]
 attachment = true

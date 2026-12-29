@@ -1,2 +1,11 @@
 id = "MiniMax/MiniMax-M2.7:auto"
-name = "MiniMax/MiniMax-M2.7:auto"
+name = "MiniMax-M2.7:auto"
+open_weights = true
+release_date = "1775788005"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

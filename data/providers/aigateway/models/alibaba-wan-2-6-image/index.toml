@@ -1,6 +1,5 @@
 id = "alibaba/wan-2.6-image"
 name = "Wan 2.6 Image"
-open_weights = true
 
 [features]
 attachment = false

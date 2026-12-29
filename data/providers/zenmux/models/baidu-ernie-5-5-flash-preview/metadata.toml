@@ -1,0 +1,4 @@
+[manual_data.pricing]
+input = 0.3
+output = 1.2
+cache_read = 0.03

@@ -1,0 +1,9 @@
+id = "fun-asr-flash-2026-06-15"
+name = "Alibaba Fun-ASR Flash"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "text" ]

@@ -1,0 +1,10 @@
+id = "nvr-tts:latest"
+name = "nvr-tts:latest"
+release_date = "1780562162"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

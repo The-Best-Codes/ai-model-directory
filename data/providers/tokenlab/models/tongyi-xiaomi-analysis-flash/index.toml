@@ -1,12 +1,6 @@
 id = "tongyi-xiaomi-analysis-flash"
-name = "tongyi-xiaomi-analysis-flash"
+name = "Tongyi Xiaomi Conversation Analysis Flash"
 release_date = "1767916800"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 28672

@@ -1,0 +1,9 @@
+id = "veed/dubbing"
+name = "VEED Dubbing"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

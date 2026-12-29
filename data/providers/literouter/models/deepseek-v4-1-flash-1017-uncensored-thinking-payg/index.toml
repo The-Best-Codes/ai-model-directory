@@ -2,14 +2,16 @@ id = "deepseek-v4.1-flash-1017-uncensored-thinking:payg"
 name = "DeepSeek V4.1 Flash 1017 Uncensored Thinking (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0416
-input = 0.1663
-output = 0.6117
+cache_read = 0.0341
+input = 0.1361
+output = 0.5442

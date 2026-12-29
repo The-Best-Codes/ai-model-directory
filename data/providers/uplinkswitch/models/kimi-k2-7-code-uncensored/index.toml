@@ -1,5 +1,16 @@
 id = "kimi-k2.7-code-uncensored"
-name = "kimi-k2.7-code-uncensored"
+name = "Uplink Uncensored Kimi K2.7 Code"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.27
+input = 0.95
+output = 4.5

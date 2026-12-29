@@ -1,13 +1,9 @@
 id = "intfloat/e5-base-v2"
-name = "E5 Base v2"
+name = "e5-base-v2"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 512

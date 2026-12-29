@@ -1,6 +1,5 @@
 id = "gemini-helium"
 name = "gemini-helium"
-release_date = "1798526136"
 
 [features]
 attachment = true

@@ -1,7 +1,6 @@
 id = "nvidia/nemotron-3-super-120b-a12b"
 name = "Nemotron 3 Super"
 open_weights = true
-release_date = "1794355200"
 
 [features]
 attachment = false

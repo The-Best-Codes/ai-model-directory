@@ -1,0 +1,11 @@
+id = "speechify/simba-3.5"
+name = "Speechify: Simba 3.5"
+open_weights = false
+release_date = "1794421740"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

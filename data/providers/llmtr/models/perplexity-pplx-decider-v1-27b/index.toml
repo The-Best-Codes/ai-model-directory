@@ -1,6 +1,5 @@
 id = "perplexity/pplx-decider-v1-27b"
 name = "PPLX Decider v1 27B"
-release_date = "1791438037"
 
 [features]
 attachment = true

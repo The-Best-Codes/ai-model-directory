@@ -1,0 +1,9 @@
+id = "bytedance/seedream/v5/flash/layerize"
+name = "Seedream 5.0 Flash Layerize"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

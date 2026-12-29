@@ -1,6 +1,5 @@
 id = "qwen/qwen3-vl-8b-instruct"
 name = "Qwen: Qwen3 VL 8B Instruct"
-release_date = "1798412264"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text" ]

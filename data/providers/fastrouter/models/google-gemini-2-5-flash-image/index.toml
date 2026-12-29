@@ -4,10 +4,6 @@ release_date = "1759870431"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = true
-temperature = true
-tool_call = false
 
 [limit]
 context = 32768
@@ -18,5 +14,5 @@ input = [ "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]
-input = 0
-output = 0
+input = 0.3
+output = 2.5

@@ -1,12 +1,6 @@
 id = "allam-2-7b"
-name = "allam-2-7b"
+name = "ALLaM 2 7B Instruct"
 release_date = "1725926400"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 32768

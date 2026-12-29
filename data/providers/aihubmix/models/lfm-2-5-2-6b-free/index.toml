@@ -1,9 +1,12 @@
 id = "lfm-2.5-2.6b-free"
-name = "lfm-2.5-2.6b-free"
+last_updated = "1786492800"
+name = "Lfm 2.5 2.6b (free)"
+open_weights = true
+release_date = "1786492800"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -12,7 +15,8 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

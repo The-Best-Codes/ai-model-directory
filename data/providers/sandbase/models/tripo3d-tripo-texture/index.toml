@@ -2,5 +2,5 @@ id = "tripo3d/tripo/texture"
 name = "Tripo Texture"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

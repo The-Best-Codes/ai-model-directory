@@ -1,2 +1,19 @@
 id = "mimo-v2.5"
-name = "mimo-v2.5"
+name = "MiMo-V2.5"
+release_date = "1776902400"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+output = 131072
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.011802
+input = 0.175
+output = 0.35

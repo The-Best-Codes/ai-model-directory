@@ -1,3 +1,11 @@
 id = "OpenGVLab/InternVL3_5-241B-A28B:auto"
-name = "OpenGVLab/InternVL3_5-241B-A28B:auto"
-release_date = "1759136265"
+name = "InternVL3_5-241B-A28B:auto"
+open_weights = true
+release_date = "1756137074"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

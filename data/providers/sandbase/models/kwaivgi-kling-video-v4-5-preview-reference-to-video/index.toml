@@ -3,5 +3,5 @@ name = "Kling 4.5 Preview Reference to Video"
 release_date = "1797292800"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

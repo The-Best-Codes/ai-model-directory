@@ -1,0 +1,15 @@
+id = "langchain/raven-1"
+name = "LangChain: raven-1"
+
+[features]
+attachment = false
+
+[limit]
+context = 5000000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.00388948041404
+output = 0

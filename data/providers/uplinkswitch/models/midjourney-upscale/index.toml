@@ -1,0 +1,5 @@
+id = "midjourney-upscale"
+name = "Midjourney Upscale"
+
+[modalities]
+output = [ "image" ]

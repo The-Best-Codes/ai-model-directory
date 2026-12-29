@@ -3,6 +3,7 @@ name = "auto/openai/gpt-6.2-astra"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,7 +11,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.406719101944
-cache_write = 10.1679657988
-input = 8.13437349359
-output = 40.6718631953
+cache_read = 0.4
+cache_write = 10
+input = 8
+output = 40

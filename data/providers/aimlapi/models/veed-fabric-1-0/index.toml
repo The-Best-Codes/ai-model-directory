@@ -2,6 +2,9 @@ id = "veed/fabric-1.0"
 name = "VEED Fabric-1.0"
 release_date = "1763942400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

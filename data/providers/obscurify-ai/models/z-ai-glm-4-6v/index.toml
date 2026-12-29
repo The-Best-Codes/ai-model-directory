@@ -1,5 +1,6 @@
 id = "z-ai/glm-4.6v"
 name = "GLM 4.6V"
+release_date = "1765207462"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.065

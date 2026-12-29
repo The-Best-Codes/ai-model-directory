@@ -1,15 +1,9 @@
 id = "tts-1-hd-1106"
-name = "tts-1-hd-1106"
+name = "Tts 1 Hd 1106"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio" ]
-
-[pricing]
-input = 30
-output = 30
+output = [ "audio" ]

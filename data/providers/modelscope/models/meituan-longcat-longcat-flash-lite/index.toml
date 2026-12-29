@@ -1,7 +1,7 @@
 id = "meituan-longcat/LongCat-Flash-Lite"
 name = "LongCat-Flash-Lite"
 open_weights = true
-release_date = "1770396434"
+release_date = "1769624536"
 
 [features]
 attachment = false
@@ -9,3 +9,7 @@ attachment = false
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

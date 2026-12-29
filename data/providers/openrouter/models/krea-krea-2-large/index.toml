@@ -1,0 +1,14 @@
+id = "krea/krea-2-large"
+name = "Krea: Krea 2 Large"
+open_weights = false
+release_date = "1784574931"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,2 +1,10 @@
 id = "fun-asr"
 name = "Fun-ASR (recording file)"
+release_date = "1755820800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

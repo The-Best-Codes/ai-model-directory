@@ -1,0 +1,16 @@
+id = "openai/gpt-6-luna-decisions"
+name = "openai/gpt-6-luna-decisions"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

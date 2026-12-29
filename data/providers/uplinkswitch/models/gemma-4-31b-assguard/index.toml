@@ -1,5 +1,18 @@
 id = "gemma-4-31b-assguard"
-name = "gemma-4-31b-assguard"
+name = "Gemma 4 31B AssGuard"
 
 [features]
+attachment = true
 reasoning = true
+temperature = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.071
+output = 1.071

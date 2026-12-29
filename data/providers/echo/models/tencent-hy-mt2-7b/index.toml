@@ -1,0 +1,21 @@
+id = "tencent/hy-mt2-7b"
+name = "Tencent: Hy-MT2-7B"
+open_weights = true
+release_date = "1787097600"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 8192
+output = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.074
+output = 0.295

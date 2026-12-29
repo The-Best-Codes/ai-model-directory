@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.3-flash"
 name = "Z.ai: GLM 5.3 Flash"
+release_date = "1787752741"
 
 [features]
 attachment = true
@@ -19,4 +20,4 @@ output = [ "text" ]
 [pricing]
 cache_read = 0.03
 input = 0.15
-output = 0.4999999995
+output = 0.5

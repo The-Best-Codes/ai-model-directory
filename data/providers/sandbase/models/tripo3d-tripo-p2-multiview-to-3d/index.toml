@@ -3,4 +3,4 @@ name = "Tripo P2 Multiview to 3D"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

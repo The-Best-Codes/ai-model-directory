@@ -1,0 +1,10 @@
+id = "wan-2-7-video-to-video"
+name = "Wan 2.7 Edit"
+release_date = "1775088000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

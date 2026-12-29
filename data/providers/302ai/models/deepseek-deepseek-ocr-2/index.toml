@@ -1,20 +1,16 @@
 id = "deepseek/deepseek-ocr-2"
 last_updated = "1798515777"
 name = "deepseek/deepseek-ocr-2"
-release_date = "1770197132"
+release_date = "1770163200"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.031
 output = 0.031

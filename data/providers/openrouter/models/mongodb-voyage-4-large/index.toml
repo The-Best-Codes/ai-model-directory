@@ -1,0 +1,17 @@
+id = "mongodb/voyage-4-large"
+name = "VoyageAI by MongoDB: voyage-4-large"
+open_weights = false
+release_date = "1785188624"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.12
+output = 0

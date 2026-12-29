@@ -1,9 +1,11 @@
 id = "qwen/qwen3.5-flash-2026-02-23"
 name = "Qwen3.5-Flash-2026-02-23"
-release_date = "1776880302"
 
 [features]
 attachment = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 256000

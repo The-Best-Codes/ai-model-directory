@@ -3,7 +3,6 @@ name = "Qwen 3.6 35B A3B"
 
 [features]
 attachment = true
-reasoning = false
 tool_call = true
 
 [limit]

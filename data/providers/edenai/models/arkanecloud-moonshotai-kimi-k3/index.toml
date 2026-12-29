@@ -1,7 +1,6 @@
 id = "arkanecloud/moonshotai/Kimi-K3"
 name = "arkanecloud/moonshotai/Kimi-K3"
 open_weights = true
-release_date = "1792768060"
 
 [features]
 attachment = true

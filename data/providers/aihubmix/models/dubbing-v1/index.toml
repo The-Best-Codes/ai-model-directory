@@ -1,11 +1,9 @@
 id = "dubbing_v1"
-name = "dubbing_v1"
+name = "Dubbing v1"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio", "video" ]
+output = [ "audio" ]

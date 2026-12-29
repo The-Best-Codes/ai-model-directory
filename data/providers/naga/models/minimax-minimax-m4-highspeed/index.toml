@@ -1,0 +1,24 @@
+id = "minimax/minimax-m4-highspeed"
+name = "MiniMax M4 Highspeed"
+release_date = "1797997733"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+output = 256000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0658756004452
+cache_write = 0.0823445005565
+input = 0.0658756004452
+output = 0.255267951725

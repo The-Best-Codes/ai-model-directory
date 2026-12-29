@@ -1,2 +1,13 @@
 id = "gemma-4-26b-a4b-opus-distill-uncensored"
-name = "gemma-4-26b-a4b-opus-distill-uncensored"
+name = "Gemma 4 26B-A4B Opus Distill (Uncensored)"
+
+[limit]
+context = 131072
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.21
+input = 0.42
+output = 1.330002

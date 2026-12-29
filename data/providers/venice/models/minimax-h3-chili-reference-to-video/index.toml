@@ -1,0 +1,10 @@
+id = "minimax-h3-chili-reference-to-video"
+name = "MiniMax H3 Chili R2V"
+release_date = "1793750400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

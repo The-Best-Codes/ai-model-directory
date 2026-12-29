@@ -1,0 +1,6 @@
+id = "deepgram/aura"
+name = "Deepgram Aura"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,8 +1,13 @@
 id = "thinkingmachines/Inkling-NVFP4"
 name = "Inkling NVFP4"
+open_weights = true
 
 [features]
 attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
 
 [modalities]
 input = [ "audio", "image", "text" ]

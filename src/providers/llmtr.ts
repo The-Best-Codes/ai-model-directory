@@ -1,152 +1,200 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
+import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
+import type { ModelRecord } from "../schema.ts";
 import {
-  integerGreaterThanZero,
-  nonNegativeNumber,
-  timestampFromDateInput,
-} from "../lib/model.ts";
-import { filterModalities, hasAttachmentSource } from "./helpers.ts";
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSupport,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const pricingRowSchema = z.object({
-  operation: z.string(),
-  metric: z.string(),
-  unit: z.string(),
-  priceUsd: z.string(),
-});
-
 const apiModelSchema = z.object({
-  canonicalId: z.string(),
-  name: z.string(),
-  slug: z.string(),
-  contextWindow: z.number().nullish(),
-  maxOutputTokens: z.number().nullish(),
-  createdAt: z.string(),
-  supportedOperations: z.array(z.string()),
-  modalities: z.array(z.string()),
-  capabilities: z.array(z.string()),
-  isActive: z.boolean(),
-  isRetired: z.boolean(),
-  isRetiring: z.boolean(),
-  primaryPricingRows: z.array(pricingRowSchema),
-});
-
-const responseSchema = z.object({
-  data: z.object({
-    models: z.array(apiModelSchema),
+  id: z.string(),
+  context_length: z.number().nullish(),
+  supported_parameters: z.array(z.string()),
+  pricing: z.object({
+    prompt: z.string().optional(),
+    completion: z.string().optional(),
+    input_cache_read: z.string().optional(),
+    input_cache_write: z.string().optional(),
+    internal_reasoning: z.string().optional(),
+    audio: z.string().optional(),
+    request: z.string().optional(),
   }),
 });
+
+const catalogModelSchema = z.object({
+  canonicalId: z.string(),
+  name: z.string(),
+  maxOutputTokens: z.number().nullish(),
+  modalities: z.array(z.string()),
+  capabilities: z.array(z.string()),
+  isClosed: z.boolean(),
+  primaryPricingRows: z.array(
+    z.object({ metric: z.string(), unit: z.string(), priceUsd: z.string() }),
+  ),
+});
+
+const apiResponseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+const catalogResponseSchema = z.object({
+  data: z.object({ models: z.array(catalogModelSchema).min(1) }),
+});
+
+type ApiModel = z.infer<typeof apiModelSchema>;
+type CatalogModel = z.infer<typeof catalogModelSchema>;
+
+function capabilityModalities(
+  capabilities: readonly string[],
+  direction: "input" | "output",
+): string[] {
+  const suffix = `_${direction}`;
+
+  return capabilities
+    .filter((capability) => capability.endsWith(suffix))
+    .map((capability) => capability.slice(0, -suffix.length))
+    .map((modality) => (modality === "document" ? "file" : modality));
+}
+
+function modelModalities(
+  details: CatalogModel,
+): NonNullable<ModelRecord["modalities"]> {
+  const outputs = capabilityModalities(details.capabilities, "output");
+
+  return compactObject({
+    input: filterModalities([
+      ...capabilityModalities(details.capabilities, "input"),
+      ...details.modalities.filter((modality) => !outputs.includes(modality)),
+      ...details.primaryPricingRows
+        .filter(({ metric }) => metric.startsWith("INPUT_"))
+        .map(({ metric }) => metric.slice("INPUT_".length)),
+    ]),
+    output: filterModalities(outputs),
+  });
+}
+
+function pricePerMillionTokens(
+  details: CatalogModel,
+  metric: string,
+): number | undefined {
+  const row = details.primaryPricingRows.find(
+    (entry) => entry.metric === metric && entry.unit === "PER_1M_TOKENS",
+  );
+
+  return row && new Decimal(row.priceUsd).toNumber();
+}
+
+function isPositivePrice(value: string | undefined): boolean {
+  return value !== undefined && new Decimal(value).gt(0);
+}
+
+function tokenPricing(
+  { pricing }: ApiModel,
+  details: CatalogModel,
+): ModelRecord["pricing"] {
+  const isBilledPerRequestOnly =
+    isPositivePrice(pricing.request) &&
+    !isPositivePrice(pricing.prompt) &&
+    !isPositivePrice(pricing.completion);
+
+  if (
+    isBilledPerRequestOnly ||
+    details.capabilities.includes("customer_api_key_required")
+  ) {
+    return undefined;
+  }
+
+  return compactObject({
+    input: pricePerMillion(pricing.prompt),
+    output:
+      pricePerMillion(pricing.completion) ??
+      pricePerMillionTokens(details, "OUTPUT_IMAGE"),
+    reasoning: pricePerMillion(pricing.internal_reasoning),
+    cache_read: pricePerMillion(pricing.input_cache_read),
+    cache_write: pricePerMillion(pricing.input_cache_write),
+    input_audio: pricePerMillion(pricing.audio),
+    output_audio: pricePerMillionTokens(details, "OUTPUT_AUDIO"),
+  });
+}
 
 export const llmtrProvider: ProviderDefinition = {
   name: "llmtr",
   outputDirectory: "data/providers/llmtr/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
-    const response = await fetchJson(
+    const response = await fetchJson("https://llmtr.com/v1/models", {
+      schema: apiResponseSchema,
+      label: "LLMTR API error",
+    });
+
+    progress?.tick(`llmtr.com/v1/models (${response.data.length})`, true);
+
+    const catalog = await fetchJson(
       "https://llmtr.com/api/models/catalog?sort=newest&locale=en",
-      { schema: responseSchema, label: "LLMTR API error" },
+      { schema: catalogResponseSchema, label: "LLMTR catalog API error" },
+    );
+    const detailsById = new Map(
+      catalog.data.models.map((details) => [details.canonicalId, details]),
     );
 
-    const models = response.data.models.filter(
-      (model) => model.isActive && !model.isRetired,
+    progress?.tick(
+      `llmtr.com/api/models/catalog (${catalog.data.models.length})`,
+      true,
     );
 
-    progress?.tick(`llmtr.com/api/models/catalog (${models.length})`, true);
+    return response.data.flatMap((model) => {
+      const details = detailsById.get(model.id);
 
-    return models.map((model) => {
-      const input = filterModalities(model.modalities);
-      const featureSet = new Set(
-        model.capabilities.map((c) => c.toLowerCase()),
-      );
+      if (!details) {
+        throw new Error(`LLMTR catalog is missing ${model.id}`);
+      }
 
-      const inputPrice = findPrice(model.primaryPricingRows, "INPUT_TEXT");
-      const outputPrice = findPrice(model.primaryPricingRows, "OUTPUT_TEXT");
-      const cacheReadPrice = findPrice(model.primaryPricingRows, "CACHE_READ");
-      const cacheWritePrice = findPrice(
-        model.primaryPricingRows,
-        "CACHE_WRITE",
+      if (details.isClosed) {
+        return [];
+      }
+
+      const modalities = modelModalities(details);
+      const isReasoningModel = details.capabilities.some(
+        (capability) =>
+          capability === "thinking" || capability.startsWith("reasoning_"),
       );
-      const inputAudioPrice = findPrice(
-        model.primaryPricingRows,
-        "INPUT_AUDIO",
-      );
-      const outputAudioPrice = findPrice(
-        model.primaryPricingRows,
-        "OUTPUT_AUDIO",
-      );
-      const reasoningPrice = findPrice(
-        model.primaryPricingRows,
-        "REASONING_TOKENS",
-      );
+      const hasParameter = (...names: string[]) =>
+        model.supported_parameters.length > 0
+          ? hasAnyString(model.supported_parameters, ...names)
+          : undefined;
 
       return compactObject({
-        id: model.canonicalId,
-        name: model.name,
-        release_date: timestampFromDateInput(model.createdAt),
+        id: model.id,
+        name: details.name,
         features: compactObject({
-          attachment: hasAttachmentSource(model.modalities),
-          reasoning:
-            featureSet.has("thinking") ||
-            [...featureSet].some((capability) =>
-              capability.startsWith("reasoning_"),
-            ) ||
-            undefined,
-          tool_call: featureSet.has("function_calling") || undefined,
+          attachment: hasAttachmentSupport(modalities.input),
+          reasoning: isReasoningModel || undefined,
+          tool_call: hasParameter("tools"),
           structured_output:
-            featureSet.has("structured_outputs") ||
-            featureSet.has("json_mode") ||
-            undefined,
-          temperature: featureSet.has("temperature_unsupported")
-            ? false
-            : undefined,
+            hasParameter("structured_outputs", "response_format") ??
+            (hasAnyString(
+              details.capabilities,
+              "structured_outputs",
+              "json_mode",
+            ) ||
+              undefined),
+          temperature:
+            hasParameter("temperature") ??
+            (details.capabilities.includes("temperature_unsupported")
+              ? false
+              : undefined),
         }),
-        pricing: compactObject({
-          input: inputPrice,
-          output: outputPrice,
-          cache_read: cacheReadPrice,
-          cache_write: cacheWritePrice,
-          input_audio: inputAudioPrice,
-          output_audio: outputAudioPrice,
-          reasoning: reasoningPrice,
-        }),
+        pricing: tokenPricing(model, details),
         limit: compactObject({
-          context: integerGreaterThanZero(model.contextWindow),
-          output: integerGreaterThanZero(model.maxOutputTokens),
+          context: integerGreaterThanZero(model.context_length),
+          output: integerGreaterThanZero(details.maxOutputTokens),
         }),
-        modalities: compactObject({
-          input,
-          output: filterModalities(
-            [...featureSet]
-              .filter((capability) => capability.endsWith("_output"))
-              .map((capability) => capability.replace(/_output$/, "")),
-          ),
-        }),
+        modalities,
       });
     });
   },
 };
-
-const operationPriority = ["CHAT_COMPLETIONS", "RESPONSES"];
-
-function operationRank(operation: string): number {
-  const index = operationPriority.indexOf(operation);
-  return index === -1 ? operationPriority.length : index;
-}
-
-function findPrice(
-  rows: z.infer<typeof pricingRowSchema>[],
-  metric: string,
-): number | undefined {
-  const row = rows
-    .filter((r) => r.metric === metric && r.unit === "PER_1M_TOKENS")
-    .sort((a, b) => operationRank(a.operation) - operationRank(b.operation))[0];
-
-  if (!row) {
-    return undefined;
-  }
-
-  return nonNegativeNumber(Number(row.priceUsd));
-}

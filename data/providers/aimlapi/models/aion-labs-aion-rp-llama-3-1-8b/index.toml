@@ -2,10 +2,18 @@ id = "aion-labs/aion-rp-llama-3.1-8b"
 name = "Aion-RP 1.0 (8B)"
 release_date = "1738627200"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+
 [limit]
 context = 32768
-output = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.8464
+output = 1.6928

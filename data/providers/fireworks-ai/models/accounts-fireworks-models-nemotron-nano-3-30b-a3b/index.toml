@@ -8,8 +8,3 @@ tool_call = true
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.25
-input = 0.5
-output = 0.5

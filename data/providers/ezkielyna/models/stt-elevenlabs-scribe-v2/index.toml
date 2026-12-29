@@ -1,6 +1,9 @@
 id = "stt-elevenlabs-scribe-v2"
 name = "stt-elevenlabs-scribe-v2"
 
-[pricing]
-input = 17.2750221662
-output = 17.2750221662
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,9 @@
+id = "aniflatmix-anime-sfwnsfw"
+name = "RealVisXL V4.0 Lightning"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

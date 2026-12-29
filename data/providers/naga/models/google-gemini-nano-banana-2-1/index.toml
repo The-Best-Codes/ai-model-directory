@@ -1,0 +1,23 @@
+id = "google/gemini-nano-banana-2.1"
+name = "Nano Banana 2.1"
+release_date = "1791300825"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 0.75
+output = 3.75

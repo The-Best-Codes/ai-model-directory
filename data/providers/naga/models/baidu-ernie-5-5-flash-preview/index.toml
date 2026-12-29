@@ -1,0 +1,23 @@
+id = "baidu/ernie-5.5-flash-preview"
+name = "ERNIE-5.5-Flash-Preview"
+open_weights = true
+release_date = "1794333533"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1024000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03234
+input = 0.3234
+output = 1.30515

@@ -1,14 +1,14 @@
 id = "claude-3-haiku-20240307"
-name = "claude-3-haiku-20240307"
+last_updated = "1709769600"
+name = "Claude 3 Haiku 20240307"
+release_date = "1709769600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.275

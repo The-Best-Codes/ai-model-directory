@@ -1,0 +1,11 @@
+id = "clip-vit-b-32"
+name = "CLIP ViT B32"
+
+[limit]
+context = 77
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

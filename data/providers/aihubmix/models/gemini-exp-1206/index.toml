@@ -1,10 +1,10 @@
 id = "gemini-exp-1206"
-name = "gemini-exp-1206"
+last_updated = "1733443200"
+name = "Gemini"
+release_date = "1733443200"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 1.25

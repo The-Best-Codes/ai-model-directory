@@ -3,5 +3,5 @@ name = "PixVerse V7 Reference to Video"
 release_date = "1797299801"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

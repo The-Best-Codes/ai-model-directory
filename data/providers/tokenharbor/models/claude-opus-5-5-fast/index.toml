@@ -1,0 +1,18 @@
+id = "claude-opus-5.5-fast"
+name = "Claude Opus 5.5 Fast"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 8
+output = 40

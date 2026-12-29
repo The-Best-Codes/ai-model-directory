@@ -1,5 +1,5 @@
 id = "gemini-3.1-flash-image"
-name = "gemini-3.1-flash-image"
+name = "Gemini 3.1 Flash Image"
 
 [features]
 attachment = true
@@ -7,9 +7,9 @@ tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.38625
-input = 0.38625
-output = 2.3175
+cache_read = 0.2575
+input = 0.2575
+output = 1.545

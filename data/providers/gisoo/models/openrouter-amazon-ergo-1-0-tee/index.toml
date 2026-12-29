@@ -1,6 +1,5 @@
 id = "openrouter/amazon/ergo-1.0:tee"
 name = "Amazon Ergo (TEE)"
-release_date = "1796789415"
 
 [features]
 attachment = false
@@ -17,6 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.083219
-input = 2.4476
-output = 7.725238
+cache_read = 0.043561
+input = 1.300288
+output = 4.053838

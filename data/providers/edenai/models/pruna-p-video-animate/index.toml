@@ -1,0 +1,5 @@
+id = "pruna/p-video-animate"
+name = "pruna/p-video-animate"
+
+[modalities]
+output = [ "video" ]

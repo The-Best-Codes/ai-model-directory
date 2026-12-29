@@ -1,6 +1,5 @@
 id = "openrouter/google/gemini-3.1-flash-lite-image"
 name = "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)"
-release_date = "1788039864"
 
 [features]
 attachment = true
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 65536
-output = 58982
 
 [modalities]
 input = [ "image", "text" ]

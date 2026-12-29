@@ -2,10 +2,22 @@ id = "aion-labs/aion-2.0"
 name = "Aion-2.0"
 release_date = "1771804800"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 131072
 output = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.2116
+input = 0.8464
+output = 1.6928
+reasoning = 1.6928

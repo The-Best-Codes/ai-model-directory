@@ -1,7 +1,6 @@
 id = "ionos/Qwen/Qwen3-Coder-Next"
 name = "ionos/Qwen/Qwen3-Coder-Next"
 open_weights = true
-release_date = "1786647205"
 
 [features]
 attachment = false
@@ -17,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.16015494457
-output = 0.854159704375
+input = 0.160425062245
+output = 0.855600331973

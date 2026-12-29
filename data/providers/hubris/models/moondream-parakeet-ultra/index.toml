@@ -1,0 +1,9 @@
+id = "moondream/parakeet-ultra"
+name = "Moondream: Parakeet Ultra"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

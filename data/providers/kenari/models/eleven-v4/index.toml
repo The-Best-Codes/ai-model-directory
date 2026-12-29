@@ -1,9 +1,0 @@
-id = "eleven-v4"
-name = "Eleven v4"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

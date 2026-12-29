@@ -1,12 +1,9 @@
 id = "tencent/hy3-preview"
-name = "Hy3 Preview"
+name = "tencent/hy3-preview"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]
@@ -15,8 +12,3 @@ context = 262144
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.0633
-input = 0.1899
-output = 0.633

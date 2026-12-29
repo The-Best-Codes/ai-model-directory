@@ -1,5 +1,6 @@
 id = "meta/muse-spark-open"
 name = "meta/muse-spark-open"
+open_weights = true
 release_date = "1793337365"
 
 [features]

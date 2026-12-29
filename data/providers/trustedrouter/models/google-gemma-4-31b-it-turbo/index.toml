@@ -1,12 +1,11 @@
 id = "google/gemma-4-31b-it-turbo"
-name = "Gemma 4 31B IT Turbo"
+name = "google/gemma-4-31B-it-turbo"
 open_weights = true
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

@@ -1,5 +1,6 @@
 id = "boundless/qwen4-35b-a3b-uncensored"
 name = "Qwen4-35B-A3B Uncensored"
+open_weights = true
 
 [features]
 attachment = false

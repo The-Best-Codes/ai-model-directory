@@ -21,8 +21,6 @@ const pricingSchema = z
 
 const apiModelSchema = z.object({
   id: z.string(),
-  created: z.number().optional(),
-  description: z.string().optional(),
   architecture: z
     .object({
       input_modalities: z.array(z.string()).optional(),
@@ -60,21 +58,59 @@ const apiModelSchema = z.object({
     .optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+type ApiModel = z.infer<typeof apiModelSchema>;
 
-function timestampFromUnixMilliseconds(
-  value: number | null | undefined,
-): string | undefined {
-  if (
-    value === null ||
-    value === undefined ||
-    !Number.isFinite(value) ||
-    value < 0
-  ) {
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const minimumTokenContext = 3_000;
+
+const reasoningParameters = [
+  "enable_reasoning",
+  "enable_thinking",
+  "reasoning_effort",
+  "reasoning_enabled",
+  "show_reasoning",
+  "thinking_budget",
+  "thinking_display",
+  "thinking_level",
+];
+
+function contextLength(model: ApiModel) {
+  const context = integerGreaterThanZero(
+    model.context_window?.context_length ?? model.context_length,
+  );
+
+  return context !== undefined && context >= minimumTokenContext
+    ? context
+    : undefined;
+}
+
+function buildModalities(model: ApiModel) {
+  const input = filterModalities(model.architecture?.input_modalities);
+  const output = filterModalities(model.architecture?.output_modalities);
+  const isUnclassified =
+    !model.pricing &&
+    contextLength(model) === undefined &&
+    input?.join() === "text" &&
+    output?.join() === "text";
+
+  return isUnclassified ? {} : { input, output };
+}
+
+function buildPricing(pricing: ApiModel["pricing"]) {
+  const input = pricePerMillion(pricing?.prompt);
+  const output = pricePerMillion(pricing?.completion);
+
+  if (input === undefined || output === undefined) {
     return undefined;
   }
 
-  return String(Math.trunc(value / 1000));
+  return compactObject({
+    input,
+    output,
+    cache_read: pricePerMillion(pricing?.input_cache_read),
+    cache_write: pricePerMillion(pricing?.input_cache_write),
+  });
 }
 
 export const poeProvider: ProviderDefinition = {
@@ -91,44 +127,28 @@ export const poeProvider: ProviderDefinition = {
     progress?.tick(`api.poe.com/v1/models (${response.data.length})`, true);
 
     return response.data.map((model) => {
-      const input = filterModalities(model.architecture?.input_modalities);
-      const output = filterModalities(model.architecture?.output_modalities);
-      const parameterNames =
-        model.parameters?.map((parameter) => parameter.name) ?? [];
-      const context =
-        model.context_window?.context_length ??
-        model.context_length ??
-        undefined;
-      const outputLimit = model.context_window?.max_output_tokens ?? undefined;
+      const { input, output } = buildModalities(model);
+      const parameterNames = model.parameters?.map(({ name }) => name);
 
       return compactObject({
         id: model.id,
         name: model.metadata?.display_name?.trim() || model.id,
-        release_date: timestampFromUnixMilliseconds(model.created),
         features: compactObject({
           attachment: hasAttachmentSupport(input),
           reasoning:
-            model.reasoning?.required === true ||
-            model.reasoning?.supports_reasoning_effort === true ||
-            hasAnyString(
-              parameterNames,
-              "enable_thinking",
-              "enable_reasoning",
-              "thinking_budget",
-              "reasoning_effort",
-            ),
-          tool_call: hasAnyString(model.supported_features, "tools"),
-          temperature: hasAnyString(parameterNames, "temperature"),
+            Boolean(model.reasoning) ||
+            hasAnyString(parameterNames, ...reasoningParameters) ||
+            undefined,
+          tool_call:
+            hasAnyString(model.supported_features, "tools") || undefined,
+          temperature: hasAnyString(parameterNames, "temperature") || undefined,
         }),
-        pricing: compactObject({
-          input: pricePerMillion(model.pricing?.prompt),
-          output: pricePerMillion(model.pricing?.completion),
-          cache_read: pricePerMillion(model.pricing?.input_cache_read),
-          cache_write: pricePerMillion(model.pricing?.input_cache_write),
-        }),
+        pricing: buildPricing(model.pricing),
         limit: compactObject({
-          context: integerGreaterThanZero(context),
-          output: integerGreaterThanZero(outputLimit),
+          context: contextLength(model),
+          output: integerGreaterThanZero(
+            model.context_window?.max_output_tokens,
+          ),
         }),
         modalities: compactObject({ input, output }),
       });

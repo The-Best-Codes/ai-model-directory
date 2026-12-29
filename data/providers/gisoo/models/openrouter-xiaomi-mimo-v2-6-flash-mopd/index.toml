@@ -1,6 +1,5 @@
 id = "openrouter/xiaomi/mimo-v2.6-flash-mopd"
 name = "Xiaomi: MiMo-V2.6-Flash-MOPD"
-release_date = "1795579817"
 
 [features]
 attachment = true

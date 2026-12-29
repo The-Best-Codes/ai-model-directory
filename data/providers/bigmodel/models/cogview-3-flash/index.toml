@@ -1,0 +1,6 @@
+id = "cogview-3-flash"
+name = "CogView-3-Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

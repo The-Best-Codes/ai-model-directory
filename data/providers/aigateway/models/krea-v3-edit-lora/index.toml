@@ -1,7 +1,5 @@
 id = "krea/v3/edit/lora"
 name = "Krea 3 Edit LoRA"
-open_weights = true
-release_date = "1796860800"
 
 [features]
 attachment = true

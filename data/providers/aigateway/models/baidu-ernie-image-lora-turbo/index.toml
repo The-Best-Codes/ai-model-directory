@@ -1,7 +1,5 @@
 id = "baidu/ernie-image-lora-turbo"
 name = "Ernie Image Lora Turbo"
-open_weights = true
-release_date = "1794614400"
 
 [features]
 attachment = false

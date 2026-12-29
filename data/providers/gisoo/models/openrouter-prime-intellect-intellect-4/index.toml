@@ -1,6 +1,5 @@
 id = "openrouter/prime-intellect/intellect-4"
 name = "Prime Intellect: INTELLECT-4"
-release_date = "1797653419"
 
 [features]
 attachment = false

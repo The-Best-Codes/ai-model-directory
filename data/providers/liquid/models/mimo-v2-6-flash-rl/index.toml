@@ -1,6 +1,5 @@
 id = "mimo-v2.6-flash-rl"
 name = "mimo-v2.6-flash-rl"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -8,15 +7,14 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 1000000
-input = 1000000
-output = 32768
+context = 524288
+input = 524288
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.13993714
-input = 0.13993714
-output = 0.27987428
+cache_read = 0.12597612
+input = 0.12597612
+output = 0.25195225

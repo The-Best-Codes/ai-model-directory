@@ -1,5 +1,9 @@
 id = "glm-5.3-abliterated"
-name = "glm-5.3-abliterated"
+name = "GLM 5.3 Abliterated"
+
+[limit]
+context = 1048576
+output = 131072
 
 [pricing]
 cache_read = 0.15

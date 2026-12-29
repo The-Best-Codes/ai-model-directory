@@ -1,0 +1,16 @@
+id = "google/gemini-3.8-flash-tts"
+name = "Google: Gemini 3.8 Flash TTS"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0.767200011668
+output = 13.8092355712

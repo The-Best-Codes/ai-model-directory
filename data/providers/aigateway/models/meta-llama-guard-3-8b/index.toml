@@ -1,13 +1,12 @@
 id = "meta/llama-guard-3-8b"
 name = "llama-guard-3-8b"
-open_weights = true
+release_date = "1737504000"
 
 [features]
 attachment = false
 
 [limit]
 context = 131072
-output = 256
 
 [modalities]
 input = [ "text" ]

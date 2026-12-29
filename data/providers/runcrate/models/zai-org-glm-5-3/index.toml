@@ -1,6 +1,5 @@
 id = "zai-org/GLM-5.3"
 name = "GLM 5.3"
-release_date = "1791228381"
 
 [features]
 attachment = false
@@ -11,14 +10,12 @@ tool_call = true
 
 [limit]
 context = 1048576
-output = 1048576
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.08437485
-cache_write = 0.590625
-input = 0.590625
-output = 2.625
+cache_read = 0.042187425
+input = 0.2953125
+output = 1.3125

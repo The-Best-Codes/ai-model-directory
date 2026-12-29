@@ -1,0 +1,5 @@
+id = "suno-music-video"
+name = "Suno Music Video"
+
+[modalities]
+output = [ "video" ]

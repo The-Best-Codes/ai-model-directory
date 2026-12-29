@@ -1,6 +1,6 @@
 id = "Florence-2-large"
-last_updated = "1792581847"
 name = "Florence-2-large"
+open_weights = true
 release_date = "1737545859"
 
 [features]
@@ -8,4 +8,4 @@ attachment = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]

@@ -1,6 +1,5 @@
 id = "openrouter/anthropic/claude-fable-5.1"
 name = "Anthropic: Claude Fable 5.1"
-release_date = "1788322203"
 
 [features]
 attachment = true

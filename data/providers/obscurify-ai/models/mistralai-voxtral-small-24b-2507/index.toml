@@ -1,5 +1,6 @@
 id = "mistralai/voxtral-small-24b-2507"
 name = "Voxtral Small 24B 2507"
+release_date = "1761835144"
 
 [features]
 attachment = false
@@ -10,8 +11,10 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.013
 input = 0.13
+input_audio = 130
 output = 0.39

@@ -1,16 +1,9 @@
 id = "qwen-mt-flash"
-name = "qwen-mt-flash"
+name = "Qwen-MT Flash"
 release_date = "1762387200"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 8192
-output = 8192
 
 [modalities]
 input = [ "text" ]

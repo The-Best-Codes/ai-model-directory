@@ -1,2 +1,5 @@
 id = "grok-video-1.5"
 name = "Grok Video 1.5"
+
+[modalities]
+output = [ "video" ]

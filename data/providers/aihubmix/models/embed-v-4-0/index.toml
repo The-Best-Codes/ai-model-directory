@@ -1,11 +1,8 @@
 id = "embed-v-4-0"
-name = "embed-v-4-0"
+name = "Embed V 4.0"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 128000

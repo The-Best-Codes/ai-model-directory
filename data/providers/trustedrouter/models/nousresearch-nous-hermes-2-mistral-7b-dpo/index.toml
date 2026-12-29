@@ -1,17 +1,13 @@
 id = "nousresearch/nous-hermes-2-mistral-7b-dpo"
-name = "Nous Hermes 2 Mistral 7B DPO"
+name = "NousResearch/Nous-Hermes-2-Mistral-7B-DPO"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
 input = [ "text" ]

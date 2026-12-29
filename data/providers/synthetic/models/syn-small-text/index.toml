@@ -1,5 +1,6 @@
 id = "syn:small:text"
 name = "syn:small:text"
+open_weights = true
 release_date = "1768780800"
 
 [features]

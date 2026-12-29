@@ -1,5 +1,0 @@
-id = "qwen3.8-flash-next"
-name = "qwen3.8-flash-next"
-
-[features]
-tool_call = true

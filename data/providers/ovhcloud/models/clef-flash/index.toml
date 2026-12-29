@@ -1,11 +1,11 @@
 id = "clef-flash"
 name = "clef-flash"
-release_date = "1794873600"
+open_weights = true
+release_date = "1790812800"
 
 [features]
 attachment = false
 reasoning = false
-structured_output = false
 tool_call = false
 
 [limit]
@@ -15,7 +15,5 @@ context = 16384
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.04
 output = 0

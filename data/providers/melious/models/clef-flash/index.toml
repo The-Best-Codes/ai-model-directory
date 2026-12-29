@@ -1,2 +1,18 @@
 id = "clef-flash"
-name = "clef-flash"
+name = "Clef Flash"
+open_weights = true
+release_date = "1790812800"
+
+[features]
+attachment = false
+reasoning = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.03212883

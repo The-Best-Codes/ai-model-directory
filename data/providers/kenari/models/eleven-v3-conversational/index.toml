@@ -1,9 +1,0 @@
-id = "eleven-v3-conversational"
-name = "Eleven v3 Conversational"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

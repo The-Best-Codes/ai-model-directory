@@ -1,9 +1,8 @@
 id = "voyageai/voyage-law-2"
 name = "Voyage Law 2"
-release_date = "1785304535"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 16000

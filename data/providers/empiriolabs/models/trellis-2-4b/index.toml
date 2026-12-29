@@ -1,9 +1,10 @@
 id = "trellis-2-4b"
 name = "TRELLIS.2 4B"
+open_weights = true
 
 [features]
 attachment = true
 
 [modalities]
 input = [ "image" ]
-output = [ "image" ]
+output = [ "file" ]

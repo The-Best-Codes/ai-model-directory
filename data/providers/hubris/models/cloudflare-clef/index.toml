@@ -1,0 +1,15 @@
+id = "cloudflare/clef"
+name = "Cloudflare: Clef"
+
+[features]
+attachment = true
+
+[limit]
+context = 65537
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.368285176704
+output = 0

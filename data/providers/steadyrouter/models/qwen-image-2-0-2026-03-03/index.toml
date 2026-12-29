@@ -1,2 +1,5 @@
 id = "qwen-image-2.0-2026-03-03"
 name = "qwen-image-2.0-2026-03-03"
+
+[modalities]
+output = [ "image" ]

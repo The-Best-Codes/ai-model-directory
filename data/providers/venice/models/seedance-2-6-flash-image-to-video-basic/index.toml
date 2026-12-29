@@ -1,0 +1,10 @@
+id = "seedance-2-6-flash-image-to-video-basic"
+name = "Seedance 2.6 Flash"
+release_date = "1797465600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

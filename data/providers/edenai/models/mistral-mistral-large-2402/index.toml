@@ -1,6 +1,5 @@
 id = "mistral/mistral-large-2402"
 name = "mistral/mistral-large-2402"
-release_date = "1777389105"
 
 [features]
 attachment = false

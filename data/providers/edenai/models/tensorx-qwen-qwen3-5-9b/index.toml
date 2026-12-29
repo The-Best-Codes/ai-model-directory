@@ -1,6 +1,5 @@
 id = "tensorx/qwen/qwen3.5-9b"
 name = "tensorx/qwen/qwen3.5-9b"
-release_date = "1787003349"
 
 [features]
 attachment = true

@@ -2,6 +2,9 @@ id = "tencent/hy-mt2-30b-a3b"
 name = "Hy-MT2-30B-A3B"
 release_date = "1787184000"
 
+[features]
+structured_output = true
+
 [limit]
 context = 8192
 output = 4096
@@ -9,3 +12,7 @@ output = 4096
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.074
+output = 0.295

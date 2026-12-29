@@ -1,0 +1,13 @@
+id = "black-forest-labs/flux-3-image"
+name = "Flux 3 Image"
+release_date = "1790885807"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

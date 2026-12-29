@@ -1,5 +1,5 @@
 id = "venice-uncensored-role-play"
-name = "venice-uncensored-role-play"
+name = "Venice Role Play Uncensored"
 
 [features]
 structured_output = true

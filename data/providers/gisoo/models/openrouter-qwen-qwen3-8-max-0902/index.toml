@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen3.8-max-0902"
 name = "Qwen: Qwen3.8 Max (0902)"
-release_date = "1788667802"
 
 [features]
 attachment = true

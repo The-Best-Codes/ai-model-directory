@@ -1,5 +1,6 @@
 id = "e2ee-kimi-k3-1-pro-p"
 name = "Kimi K3.1 Pro"
+open_weights = true
 release_date = "1794873600"
 
 [features]

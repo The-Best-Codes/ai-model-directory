@@ -1,2 +1,6 @@
 id = "qwen/qwen-audio-3.0-tts-flash"
-name = "qwen/qwen-audio-3.0-tts-flash"
+name = "Qwen-Audio-3.0-TTS-Flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

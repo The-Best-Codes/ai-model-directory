@@ -1,6 +1,5 @@
 id = "phala/gemma-4-26b-a4b-uncensored"
 name = "Phala: Gemma-4 26B-A4B Uncensored (Heretic)"
-release_date = "1779562961"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "image", "text" ]

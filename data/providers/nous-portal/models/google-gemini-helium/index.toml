@@ -1,5 +1,6 @@
 id = "google/gemini-helium"
 name = "Google: Gemini Helium"
+open_weights = false
 release_date = "1797612338"
 
 [features]

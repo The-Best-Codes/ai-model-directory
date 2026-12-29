@@ -10,10 +10,5 @@ tool_call = false
 context = 36864
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.05
-input = 0.1
-output = 0.1

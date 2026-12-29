@@ -4,9 +4,14 @@ import { z } from "zod";
 import { mapWithConcurrency } from "../lib/async.ts";
 import { fetchJson, fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { documentationTimestamp } from "../lib/docs.ts";
+import {
+  documentationTimestamp,
+  markdownTables,
+  parseScaledNumber,
+} from "../lib/docs.ts";
 import { timestampFromUnixSeconds } from "../lib/model.ts";
-import type { ModelModality, ModelRecord } from "../schema.ts";
+import type { ModelRecord } from "../schema.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
@@ -16,241 +21,181 @@ const apiModelSchema = z.object({
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
 
-const modalityMap = new Map<string, ModelModality>([
-  ["text", "text"],
-  ["image", "image"],
-  ["audio", "audio"],
-  ["video", "video"],
-  ["file", "file"],
-]);
+type Pricing = NonNullable<ModelRecord["pricing"]>;
 
-function parseCount(value: string): number | undefined {
-  const parsed = Number(value.replace(/[,_\s]/g, ""));
-  return Number.isFinite(parsed) && parsed >= 0 ? parsed : undefined;
-}
+const docsBaseUrl = "https://developers.openai.com/api/docs";
+const alternateTierPattern = /^(?:Fast|Ultrafast|Batch|Flex)\s*$/m;
+const snapshotSuffixPattern = /-(?:\d{4}-\d{2}-\d{2}|\d{4})$/;
+
+const textPriceColumns: Record<string, keyof Pricing> = {
+  input: "input",
+  output: "output",
+  "cached input": "cache_read",
+  "30m write": "cache_write",
+  "audio input": "input_audio",
+  "text input": "input",
+  "text output": "output",
+};
+
+const audioPriceColumns: Record<string, keyof Pricing> = {
+  input: "input_audio",
+  output: "output_audio",
+};
 
 function parsePrice(value: string): number | undefined {
-  const parsed = Number(value.replace(/[$,\s]/g, ""));
-  return Number.isFinite(parsed) && parsed >= 0 ? parsed : undefined;
+  return /^(?:\$[\d,.]+|free)$/i.test(value)
+    ? parseScaledNumber(value)
+    : undefined;
+}
+
+export function parsePricing(markdown: string): Map<string, Pricing> {
+  const pricing = new Map<string, Pricing>();
+
+  for (const section of markdown.split(/^\s*(?=<a id=)/m)) {
+    const standard = section.split(alternateTierPattern)[0] ?? "";
+
+    for (const [header = [], ...rows] of markdownTables(standard)) {
+      const columns = header.map((cell) =>
+        cell.toLowerCase().replace(/^short context /, ""),
+      );
+      const modelColumn = columns.indexOf("model");
+      const modalityColumn = columns.indexOf("modality");
+
+      if (modelColumn < 0 || columns.includes("training")) continue;
+
+      for (const row of rows) {
+        const model = row[modelColumn] ?? "";
+        const id = model.split(" ")[0];
+        const modality = row[modalityColumn]?.toLowerCase() ?? "text";
+
+        if (!id || model.includes("(long context)") || modality === "image") {
+          continue;
+        }
+
+        const keys =
+          modality === "audio" ? audioPriceColumns : textPriceColumns;
+        const prices = pricing.get(id) ?? {};
+
+        for (const [index, column] of columns.entries()) {
+          const key = keys[column];
+          const value = parsePrice(row[index] ?? "");
+          if (key && value !== undefined) prices[key] = value;
+        }
+
+        if (Object.keys(prices).length > 0) pricing.set(id, prices);
+      }
+    }
+  }
+
+  return pricing;
 }
 
 export function parseDetails(
-  html: string,
+  markdown: string,
 ): Omit<ModelRecord, "id"> | undefined {
-  const $ = cheerio.load(html);
-  const title = $("title").text().trim();
-  const name = title.match(/^(.*?)\s+Model\s*\|\s*OpenAI/i)?.[1]?.trim();
+  const name = markdown.match(/^# (.+)$/m)?.[1]?.trim();
+  const details = markdown.match(
+    /^## Model details\s*$([\s\S]*?)(?=^## |(?![\s\S]))/m,
+  )?.[1];
 
-  if (!name) {
+  if (!name || !details) {
     return undefined;
   }
 
-  const input = new Set<ModelModality>();
-  const output = new Set<ModelModality>();
-  const features: NonNullable<ModelRecord["features"]> = {};
-  const pricing: NonNullable<ModelRecord["pricing"]> = {};
-  const limit: NonNullable<ModelRecord["limit"]> = {};
-  const result: Omit<ModelRecord, "id"> = { name };
-  const description =
-    $("meta[name='description']").attr("content") ?? $("main p").first().text();
-  if (/\bopen[- ]weights?\b/i.test(description)) result.open_weights = true;
-
-  $("div").each((_, element) => {
-    const text = $(element).text().trim();
-
-    if (text.length === 0 || text.length > 80) {
-      return;
-    }
-
-    const context = text.match(/^([\d,_\s]+)\s+context window$/i);
-
-    if (context?.[1]) {
-      limit.context = parseCount(context[1]);
-      return;
-    }
-
-    const maxOutput = text.match(/^([\d,_\s]+)\s+max output tokens$/i);
-
-    if (maxOutput?.[1]) {
-      limit.output = parseCount(maxOutput[1]);
-      return;
-    }
-
-    const cutoff = text.match(/^(.+?)\s+knowledge cutoff$/i);
-
-    if (cutoff?.[1]) {
-      result.knowledge_cutoff = documentationTimestamp(cutoff[1]);
-      return;
-    }
-
-    if (/^Reasoning token support$/i.test(text)) {
-      features.reasoning = true;
-    }
-  });
-
-  $("div.flex.w-\\[200px\\]").each((_, element) => {
-    const label = $(element).text().trim();
-    const content = $(element).next();
-
-    if (label === "Features") {
-      content.find("div.text-sm.font-semibold").each((_, node) => {
-        const key = $(node).text().trim().toLowerCase();
-        const status =
-          $(node).next().text().trim().toLowerCase() === "supported";
-
-        if (key === "function calling") {
-          const text = $(node).next().text().trim().toLowerCase();
-          if (text === "supported" || text === "not supported")
-            features.tool_call = status;
-        }
-
-        if (key === "structured outputs") {
-          const text = $(node).next().text().trim().toLowerCase();
-          if (text === "supported" || text === "not supported")
-            features.structured_output = status;
-        }
-      });
-    }
-
-    if (label === "Modalities") {
-      content.find("div.text-sm.font-semibold").each((_, node) => {
-        const key = $(node).text().trim().toLowerCase();
-        const status = $(node).next().text().trim().toLowerCase();
-        const mapped = modalityMap.get(key);
-
-        if (!mapped) {
-          return;
-        }
-
-        if (status.includes("input")) {
-          input.add(mapped);
-        }
-
-        if (status.includes("output")) {
-          output.add(mapped);
-        }
-      });
-    }
-
-    if (label === "Pricing") {
-      content.find("div.text-2xl.font-semibold").each((_, node) => {
-        const value = parsePrice($(node).text().trim());
-        const key = $(node).prev().text().trim().toLowerCase();
-        const section = $(node).parent().parent().prev().text().toLowerCase();
-
-        if (value === undefined || !/per 1m tokens/.test(section)) {
-          return;
-        }
-
-        if (section.includes("audio tokens")) {
-          if (key === "input") pricing.input_audio = value;
-          if (key === "output") pricing.output_audio = value;
-          return;
-        }
-
-        if (!section.includes("text tokens")) return;
-
-        if (key === "input") {
-          pricing.input = value;
-        }
-
-        if (key === "output") {
-          pricing.output = value;
-        }
-
-        if (key === "cached input") {
-          pricing.cache_read = value;
-        }
-
-        if (key === "cache writes") pricing.cache_write = value;
-      });
-    }
-  });
-
-  if (input.size > 0 || output.size > 0) {
-    features.attachment =
-      input.has("image") ||
-      input.has("audio") ||
-      input.has("video") ||
-      input.has("file");
-    result.modalities = compactObject({
-      input:
-        input.size > 0
-          ? ["text", "image", "audio", "video", "file"].filter(
-              (entry): entry is ModelModality =>
-                input.has(entry as ModelModality),
-            )
-          : undefined,
-      output:
-        output.size > 0
-          ? ["text", "image", "audio", "video", "file"].filter(
-              (entry): entry is ModelModality =>
-                output.has(entry as ModelModality),
-            )
-          : undefined,
-    });
-  }
-
-  $("div.text-sm.font-semibold").each((_, node) => {
-    const key = $(node).text().trim().toLowerCase();
-
-    if (key === "file") {
-      const status = $(node).next().text().trim().toLowerCase();
-
-      if (status.includes("input")) {
-        features.attachment = true;
-      }
-    }
-  });
+  const introduction = markdown.slice(0, markdown.indexOf("\nModel ID:"));
+  const tagline = introduction.match(/^> .*$/gm)?.at(-1) ?? "";
+  const modalities = (direction: string) =>
+    filterModalities(
+      details
+        .match(new RegExp(`^- ${direction} modalities: (.+)$`, "m"))?.[1]
+        ?.split(","),
+    );
+  const count = (pattern: RegExp) =>
+    parseScaledNumber(details.match(pattern)?.[1] ?? "");
+  const input = modalities("Input");
 
   return compactObject({
-    ...result,
-    features: compactObject(features),
-    pricing: compactObject(pricing),
-    limit: compactObject(limit),
+    name,
+    knowledge_cutoff: documentationTimestamp(
+      details.match(/^- (.+) knowledge cutoff$/m)?.[1],
+    ),
+    open_weights: /\bopen[- ]weights?\b/i.test(tagline) ? true : undefined,
+    features: compactObject({
+      attachment: hasAttachmentSupport(input),
+      reasoning: /^- Reasoning token support$/m.test(details)
+        ? true
+        : undefined,
+    }),
+    limit: compactObject({
+      context: count(/^- ([\d,]+) context window$/m),
+      input: count(/^- Maximum input tokens: ([\d,]+)$/m),
+      output: count(/^- ([\d,]+) max output tokens$/m),
+    }),
+    modalities: compactObject({ input, output: modalities("Output") }),
   });
 }
 
-const snapshotSuffixPattern = /-(?:\d{4}-\d{2}-\d{2}|\d{4})$/;
+export function parseFeatures(
+  html: string,
+): NonNullable<ModelRecord["features"]> {
+  const $ = cheerio.load(html);
+  const support = (label: string) => {
+    const statuses = $("div")
+      .filter((_, element) => $(element).text().trim() === label)
+      .map((_, element) => $(element).next().text().trim().toLowerCase())
+      .get();
 
-async function fetchModelDocs(id: string): Promise<string | undefined> {
+    if (statuses.includes("supported")) return true;
+    return statuses.includes("not supported") ? false : undefined;
+  };
+
+  return compactObject({
+    tool_call: support("Function calling"),
+    structured_output: support("Structured outputs"),
+  });
+}
+
+async function fetchModelPage(path: string): Promise<string | undefined> {
+  const label = "OpenAI model docs error";
+
   try {
-    return await fetchText(
-      `https://developers.openai.com/api/docs/models/${encodeURIComponent(id)}`,
-      {
-        init: { redirect: "follow" },
-        label: "OpenAI model docs error",
-      },
-    );
-  } catch {
-    return undefined;
+    return await fetchText(`${docsBaseUrl}/models/${path}`, { label });
+  } catch (error) {
+    if (error instanceof Error && error.message.startsWith(`${label}: 404`)) {
+      return undefined;
+    }
+
+    throw error;
   }
 }
 
 async function fetchModelDetails(
   id: string,
-): Promise<Omit<ModelRecord, "id"> | undefined> {
-  const html = await fetchModelDocs(id);
-
-  if (html) {
-    return parseDetails(html);
-  }
-
+  pricing: Map<string, Pricing>,
+): Promise<Omit<ModelRecord, "id">> {
   const baseId = id.replace(snapshotSuffixPattern, "");
 
-  if (baseId === id) {
-    return undefined;
+  for (const pageId of new Set([id, baseId, `${baseId}-latest`])) {
+    if (pageId !== id && baseId === id) break;
+
+    const path = encodeURIComponent(pageId);
+    const markdown = await fetchModelPage(`${path}.md`);
+
+    if (!markdown) continue;
+    if (!markdown.includes(`\`${id}\``)) break;
+
+    const details = parseDetails(markdown);
+    const html = details ? await fetchModelPage(path) : undefined;
+
+    return compactObject({
+      ...details,
+      name: pageId === id ? details?.name : id,
+      features: { ...details?.features, ...parseFeatures(html ?? "") },
+      pricing: pricing.get(pageId),
+    });
   }
 
-  const baseHtml = await fetchModelDocs(baseId);
-
-  if (!baseHtml?.includes(id)) {
-    return undefined;
-  }
-
-  const details = parseDetails(baseHtml);
-
-  return details ? { ...details, name: id } : undefined;
+  return compactObject({ pricing: pricing.get(id) });
 }
 
 export const openaiProvider: ProviderDefinition = {
@@ -279,12 +224,28 @@ export const openaiProvider: ProviderDefinition = {
       release_date: timestampFromUnixSeconds(model.created),
     }));
 
+    const pricing = parsePricing(
+      await fetchText(`${docsBaseUrl}/pricing.md`, {
+        label: "OpenAI pricing docs error",
+      }),
+    );
+
+    if (pricing.size === 0) {
+      throw new Error("OpenAI pricing page contained no model prices");
+    }
+
     progress?.beginPhase("scraping", basicModels.length);
 
-    return mapWithConcurrency(basicModels, 8, async (model) => {
-      const details = await fetchModelDetails(model.id);
+    const models = await mapWithConcurrency(basicModels, 8, async (model) => {
+      const details = await fetchModelDetails(model.id, pricing);
       progress?.tick(model.id, true);
-      return details ? { ...model, ...details } : model;
+      return { ...model, ...details };
     });
+
+    if (!models.some((model) => model.modalities)) {
+      throw new Error("OpenAI model docs contained no model details");
+    }
+
+    return models;
   },
 };

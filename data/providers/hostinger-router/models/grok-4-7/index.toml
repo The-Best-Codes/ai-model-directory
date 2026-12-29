@@ -1,6 +1,5 @@
 id = "grok-4.7"
 name = "Grok 4.7"
-release_date = "1793104636"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 500000
-output = 500000
 
 [modalities]
 input = [ "image", "text" ]

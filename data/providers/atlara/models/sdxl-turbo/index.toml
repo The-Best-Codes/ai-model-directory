@@ -1,0 +1,6 @@
+id = "sdxl-turbo"
+name = "sdxl-turbo"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

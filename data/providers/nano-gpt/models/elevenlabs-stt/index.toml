@@ -1,0 +1,9 @@
+id = "Elevenlabs-STT"
+name = "ElevenLabs Scribe V1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

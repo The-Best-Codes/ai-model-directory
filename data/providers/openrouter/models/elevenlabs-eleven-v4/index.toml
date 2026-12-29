@@ -1,0 +1,11 @@
+id = "elevenlabs/eleven-v4"
+name = "ElevenLabs: Eleven v4"
+open_weights = false
+release_date = "1791386285"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

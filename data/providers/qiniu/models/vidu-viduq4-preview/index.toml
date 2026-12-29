@@ -1,0 +1,9 @@
+id = "vidu/viduq4-preview"
+name = "Vidu-Q4-Preview"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

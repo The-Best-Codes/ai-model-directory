@@ -1,0 +1,9 @@
+id = "elevenlabs/voice-changer"
+name = "ElevenLabs Voice Changer"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio" ]

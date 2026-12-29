@@ -1,7 +1,6 @@
 id = "meta-llama/llama-3.3-70b-instruct"
 name = "Llama 3.3 70B"
 open_weights = true
-release_date = "1794355200"
 
 [features]
 attachment = false

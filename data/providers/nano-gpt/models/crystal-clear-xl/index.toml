@@ -1,0 +1,9 @@
+id = "crystal-clear-xl"
+name = "Zuki Anime ILL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

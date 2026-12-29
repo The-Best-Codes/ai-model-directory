@@ -1,6 +1,5 @@
 id = "hume/audio-decision-model"
 name = "Audio Decision Model"
-release_date = "1793805757"
 
 [features]
 attachment = true

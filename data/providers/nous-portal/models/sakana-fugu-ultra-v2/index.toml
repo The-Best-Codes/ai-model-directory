@@ -1,6 +1,7 @@
 id = "sakana/fugu-ultra-v2"
 knowledge_cutoff = "1787875200"
 name = "Sakana: Fugu Ultra v2"
+open_weights = false
 release_date = "1789105383"
 
 [features]

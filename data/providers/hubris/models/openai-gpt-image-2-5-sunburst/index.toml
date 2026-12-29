@@ -1,0 +1,20 @@
+id = "openai/gpt-image-2.5-sunburst"
+name = "OpenAI: GPT Image 2.5 Sunburst"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 400000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 3.06867850041
+input = 12.2749570942

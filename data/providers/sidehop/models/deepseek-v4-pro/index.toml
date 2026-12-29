@@ -1,5 +1,5 @@
 id = "deepseek-v4-pro"
-name = "deepseek-v4-pro"
+name = "DeepSeek V4 Pro"
 release_date = "1776988800"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 1000000
 
 [pricing]
+cache_read = 0.099
 input = 1.07
 output = 2.14

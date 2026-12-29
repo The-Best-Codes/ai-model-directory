@@ -1,0 +1,9 @@
+id = "recraft-ai/recraft-v4.1-flash/text-to-image"
+name = "Recraft V4.1 Flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

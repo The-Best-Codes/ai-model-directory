@@ -1,0 +1,9 @@
+id = "google/gemini-omni-flash/v1.2"
+name = "Gemini Omni 1.2 Flash"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

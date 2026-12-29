@@ -1,0 +1,9 @@
+id = "heygen/heygen-avatar-6-turbo"
+name = "HeyGen: Avatar 6 Turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

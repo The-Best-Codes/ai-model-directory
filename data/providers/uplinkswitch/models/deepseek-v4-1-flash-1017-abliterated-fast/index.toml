@@ -1,7 +1,20 @@
 id = "deepseek-v4.1-flash-1017-abliterated-fast"
-name = "deepseek-v4.1-flash-1017-abliterated-fast"
+name = "DeepSeek V4.1 Flash 1017 Abliterated Fast"
 
 [features]
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.388
+input = 1.6975
+output = 3.395

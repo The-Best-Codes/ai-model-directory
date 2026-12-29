@@ -1,12 +1,8 @@
 id = "gemma-4-26b-a4b"
 name = "Gemma-4-26B-A4B"
-release_date = "1792604038"
 
 [features]
 attachment = true
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 262144

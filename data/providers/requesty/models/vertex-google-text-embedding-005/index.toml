@@ -1,0 +1,8 @@
+id = "vertex/google/text-embedding-005"
+name = "vertex/google/text-embedding-005"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.025

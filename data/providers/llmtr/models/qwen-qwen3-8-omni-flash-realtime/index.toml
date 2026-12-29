@@ -1,6 +1,5 @@
 id = "qwen/qwen3.8-omni-flash-realtime"
 name = "Qwen3.8 Omni Flash Realtime"
-release_date = "1798281770"
 
 [features]
 attachment = true

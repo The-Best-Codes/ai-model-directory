@@ -1,6 +1,5 @@
 id = "MiniMax-M4-Highspeed"
 name = "MiniMax-M4-Highspeed"
-release_date = "1798526172"
 
 [features]
 attachment = false

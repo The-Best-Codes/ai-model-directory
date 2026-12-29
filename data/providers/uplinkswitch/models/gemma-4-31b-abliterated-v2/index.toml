@@ -1,2 +1,16 @@
 id = "gemma-4-31b-abliterated-v2"
-name = "gemma-4-31b-abliterated-v2"
+name = "Gemma 4 31B Abliterated V2"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.6
+output = 1.8

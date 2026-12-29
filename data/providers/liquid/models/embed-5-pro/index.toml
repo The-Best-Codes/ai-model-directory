@@ -1,14 +1,12 @@
 id = "embed-5-pro"
 name = "embed-5-pro"
-release_date = "1798526172"
 
 [limit]
 context = 128000
 input = 128000
-output = 1
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.15010455
+input = 0.15011895

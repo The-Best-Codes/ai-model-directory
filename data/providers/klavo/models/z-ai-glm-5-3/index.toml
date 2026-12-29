@@ -3,6 +3,8 @@ name = "GLM 5.3"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 1048576
@@ -13,7 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.304248675
-cache_write = 1.70379258
-input = 1.70379258
-output = 5.35477668
+cache_read = 0.30487365
+input = 1.70729244
+output = 5.36577624

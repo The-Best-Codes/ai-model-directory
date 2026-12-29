@@ -2,10 +2,10 @@ id = "google/gemini-3.8-flash"
 name = "google/gemini-3.8-flash"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

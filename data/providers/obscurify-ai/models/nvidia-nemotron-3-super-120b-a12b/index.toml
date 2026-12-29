@@ -1,5 +1,6 @@
 id = "nvidia/nemotron-3-super-120b-a12b"
 name = "Nemotron 3 Super"
+release_date = "1773245239"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0975

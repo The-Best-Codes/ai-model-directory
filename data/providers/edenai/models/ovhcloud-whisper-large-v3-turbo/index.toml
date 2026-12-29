@@ -1,0 +1,12 @@
+id = "ovhcloud/whisper-large-v3-turbo"
+name = "ovhcloud/whisper-large-v3-turbo"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

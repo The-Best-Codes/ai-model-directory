@@ -1,3 +1,6 @@
 id = "openrouter/inworld/inworld-tts-2-flash"
 name = "Inworld: TTS-2 Flash"
-release_date = "1797912621"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

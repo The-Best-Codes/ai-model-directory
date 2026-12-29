@@ -2,6 +2,9 @@ id = "mureka/describe"
 name = "Mureka Describe"
 release_date = "1758758400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
-output = [ "audio" ]
+input = [ "audio" ]
+output = [ "text" ]

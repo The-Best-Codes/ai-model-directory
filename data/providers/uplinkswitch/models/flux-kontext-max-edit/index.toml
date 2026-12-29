@@ -1,0 +1,6 @@
+id = "flux-kontext-max-edit"
+name = "FLUX.1 Kontext Max Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

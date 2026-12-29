@@ -1,9 +1,11 @@
 id = "gpt-6-luna"
 name = "GPT-6 Luna"
+release_date = "1790100786"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1050000

@@ -1,17 +1,17 @@
 id = "ling-3.1-flash"
-name = "ling-3.1-flash"
+name = "Ling 3.1 Flash"
+open_weights = true
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
-tool_call = false
 
 [limit]
 context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.06

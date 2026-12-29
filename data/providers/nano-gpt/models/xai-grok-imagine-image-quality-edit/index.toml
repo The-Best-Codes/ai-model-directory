@@ -1,0 +1,9 @@
+id = "xai/grok-imagine-image/quality/edit"
+name = "Grok Imagine Image Quality Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

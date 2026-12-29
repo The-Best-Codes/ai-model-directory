@@ -1,16 +1,19 @@
 import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { fetchJson } from "../lib/http.ts";
+import { fetchJson, fetchText } from "../lib/http.ts";
+import { integerGreaterThanZero } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
 import type { ModelRecord } from "../schema.ts";
-import { openrouterProvider } from "./openrouter.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const quotaPerMillionTokens = new Decimal(2);
 const unsetModelRatio = 37.5;
 const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
 const expressionTermPattern = /^([a-z][a-z0-9_]*)\s*\*\s*(\d+(?:\.\d+)?)$/;
+
+const modelNamePattern = /^- `([^`]+)` — (.+)$/gm;
 
 const apiModelSchema = z.object({
   model_name: z.string(),
@@ -24,11 +27,27 @@ const apiModelSchema = z.object({
 });
 
 const responseSchema = z.object({
-  data: z.array(apiModelSchema),
+  data: z.array(apiModelSchema).min(1),
   group_ratio: z.record(z.string(), z.number()),
 });
 
 const statusSchema = z.object({ data: z.object({ price: z.number() }) });
+
+const capabilitySchema = z.object({
+  id: z.string(),
+  context_window: z.number().nullish(),
+  max_output_tokens: z.number().nullish(),
+  tool_calling: z.boolean().nullish(),
+  reasoning: z
+    .object({ supported_efforts: z.array(z.string()).nullish() })
+    .nullish(),
+  input_modalities: z.array(z.string()).nullish(),
+  output_modalities: z.array(z.string()).nullish(),
+});
+
+const capabilitiesSchema = z.object({
+  models: z.array(capabilitySchema).min(1),
+});
 
 type Pricing = NonNullable<ModelRecord["pricing"]>;
 
@@ -41,8 +60,28 @@ const expressionKeys = new Map<string, keyof Pricing>([
 
 const ignoredExpressionKeys = new Set(["cc1h", "img_o"]);
 
-function normalizeKey(id: string): string {
-  return id.split("/").at(-1)!.toLowerCase().replace(/[.:]/g, "-");
+function capabilityDetails(
+  capability: z.infer<typeof capabilitySchema> | undefined,
+): Pick<ModelRecord, "features" | "limit" | "modalities"> {
+  const input = filterModalities(capability?.input_modalities);
+
+  return {
+    features: compactObject({
+      attachment: hasAttachmentSupport(input),
+      reasoning: capability?.reasoning?.supported_efforts?.length
+        ? true
+        : undefined,
+      tool_call: capability?.tool_calling ?? undefined,
+    }),
+    limit: compactObject({
+      context: integerGreaterThanZero(capability?.context_window),
+      output: integerGreaterThanZero(capability?.max_output_tokens),
+    }),
+    modalities: compactObject({
+      input,
+      output: filterModalities(capability?.output_modalities),
+    }),
+  };
 }
 
 function groupMultiplier(
@@ -117,7 +156,7 @@ export const uncensuredaiProvider: ProviderDefinition = {
   name: "uncensuredai",
   outputDirectory: "data/providers/uncensuredai/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 3);
+    progress?.beginPhase("fetching", 4);
 
     const response = await fetchJson("https://uncensuredai.com/api/pricing", {
       schema: responseSchema,
@@ -140,40 +179,46 @@ export const uncensuredaiProvider: ProviderDefinition = {
       true,
     );
 
-    const openrouterModels = await openrouterProvider.fetchModels();
-    const openrouterByKey = new Map<string, ModelRecord>();
-
-    for (const model of openrouterModels) {
-      const key = normalizeKey(model.id);
-
-      if (!openrouterByKey.has(key)) {
-        openrouterByKey.set(key, model);
-      }
-    }
+    const capabilities = await fetchJson(
+      "https://uncensuredai.com/model-capabilities.json",
+      {
+        schema: capabilitiesSchema,
+        label: "UncensuredAI model capabilities error",
+      },
+    );
+    const capabilityById = new Map(
+      capabilities.models.map((model) => [model.id, model]),
+    );
 
     progress?.tick(
-      `openrouter.ai/api/v1/models (${openrouterModels.length})`,
+      `uncensuredai.com/model-capabilities.json (${capabilities.models.length})`,
       true,
     );
 
+    const apiDocs = await fetchText("https://uncensuredai.com/en/api.md", {
+      label: "UncensuredAI API docs error",
+    }).catch(() => "");
+    const nameById = new Map(
+      [...apiDocs.matchAll(modelNamePattern)].map(([, id, name]) => [
+        id!,
+        name!.trim(),
+      ]),
+    );
+
+    progress?.tick(`uncensuredai.com/en/api.md (${nameById.size})`, true);
+
     return response.data.map((model) => {
-      const matched = openrouterByKey.get(normalizeKey(model.model_name));
       const usdPerGroupQuota = usdPerQuota.mul(
         groupMultiplier(model.enable_groups, response.group_ratio),
       );
 
       return compactObject({
         id: model.model_name,
-        name: matched?.name ?? model.model_name,
-        knowledge_cutoff: matched?.knowledge_cutoff,
-        release_date: matched?.release_date,
-        open_weights: matched?.open_weights,
-        features: matched?.features,
+        name: nameById.get(model.model_name) ?? model.model_name,
+        ...capabilityDetails(capabilityById.get(model.model_name)),
         pricing: model.billing_expr
           ? expressionPricing(model.billing_expr, usdPerGroupQuota)
           : ratioPricing(model, quotaPerMillionTokens.mul(usdPerGroupQuota)),
-        limit: matched?.limit,
-        modalities: matched?.modalities,
       });
     });
   },

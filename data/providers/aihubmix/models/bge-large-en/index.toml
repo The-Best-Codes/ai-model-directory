@@ -1,9 +1,8 @@
 id = "bge-large-en"
-name = "bge-large-en"
+name = "Bge Large En"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 

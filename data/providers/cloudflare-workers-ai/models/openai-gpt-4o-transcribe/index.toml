@@ -1,10 +1,14 @@
 id = "openai/gpt-4o-transcribe"
+knowledge_cutoff = "1717200000"
 name = "GPT-4o Transcribe"
 
 [features]
 attachment = true
 temperature = true
 
+[limit]
+context = 16000
+
 [modalities]
-input = [ "audio" ]
+input = [ "audio", "text" ]
 output = [ "text" ]

@@ -1,0 +1,7 @@
+id = "mistralai/Voxtral-4B-TTS-2603"
+name = "mistralai/Voxtral-4B-TTS-2603"
+release_date = "1763399217"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

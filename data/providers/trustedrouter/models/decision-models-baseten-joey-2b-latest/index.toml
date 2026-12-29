@@ -1,5 +1,5 @@
 id = "decision-models/baseten-joey-2b-latest"
-name = "Joey 1"
+name = "joey-1"
 open_weights = false
 
 [features]

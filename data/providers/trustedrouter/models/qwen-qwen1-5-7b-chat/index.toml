@@ -1,12 +1,9 @@
 id = "qwen/qwen1.5-7b-chat"
-name = "Qwen1.5 7B Chat"
+name = "Qwen/Qwen1.5-7B-Chat"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

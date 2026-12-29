@@ -1,7 +1,13 @@
 id = "kimi-k3.1-pro-fast"
 name = "kimi-k3.1-pro-fast"
 
+[features]
+reasoning = true
+
+[limit]
+context = 1000000
+
 [pricing]
-cache_read = 0.46743417014
-input = 3.11622780093
-output = 14.0230251042
+cache_read = 0.467945906973
+input = 3.11963937982
+output = 14.0383772092

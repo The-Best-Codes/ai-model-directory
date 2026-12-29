@@ -6,5 +6,5 @@ attachment = true
 temperature = true
 
 [modalities]
-input = [ "audio" ]
+input = [ "audio", "video" ]
 output = [ "text" ]

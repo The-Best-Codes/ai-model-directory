@@ -4,5 +4,8 @@ name = "Llama Nemotron Rerank VL 1B V2"
 [limit]
 context = 10240
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
 input = 0.0104

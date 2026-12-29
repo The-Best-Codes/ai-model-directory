@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen3-14b"
 name = "Qwen: Qwen3 14B"
-release_date = "1788039866"
 
 [features]
 attachment = false

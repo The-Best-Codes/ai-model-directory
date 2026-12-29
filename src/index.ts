@@ -77,7 +77,7 @@ function selectProviders(
   filter: Set<string> | null,
 ) {
   if (!filter) {
-    return allProviders;
+    return allProviders.filter((provider) => !provider.paused);
   }
 
   const available = new Set(allProviders.map((provider) => provider.name));

@@ -1,0 +1,9 @@
+id = "elevenlabs/dubbing"
+name = "ElevenLabs Dubbing"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "audio" ]

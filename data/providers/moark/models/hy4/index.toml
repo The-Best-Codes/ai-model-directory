@@ -1,15 +1,20 @@
 id = "hy4"
-last_updated = "1794811100"
-name = "hy4"
+name = "Hy4"
 release_date = "1793883589"
 
 [features]
 attachment = false
+temperature = true
+
+[limit]
+context = 1048576
+output = 65536
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.89756604
-output = 2.69269812
+cache_read = 0.0359151216
+input = 0.718302432
+output = 2.154907296

@@ -1,7 +1,7 @@
 id = "Qwen/Qwen3.5-35B-A3B"
 name = "Qwen3.5-35B-A3B"
 open_weights = true
-release_date = "1772011559"
+release_date = "1771925216"
 
 [features]
 attachment = true

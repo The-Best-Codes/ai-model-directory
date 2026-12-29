@@ -1,6 +1,7 @@
 id = "minimax/speech-2.6-turbo"
 name = "MiniMax Speech 2.6 Turbo"
 open_weights = false
+release_date = "1794787200"
 
 [features]
 attachment = false

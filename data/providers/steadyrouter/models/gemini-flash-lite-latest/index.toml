@@ -1,8 +1,0 @@
-id = "gemini-flash-lite-latest"
-name = "gemini-flash-lite-latest"
-
-[pricing]
-cache_read = 0.00940966212578
-cache_write = 0.117620755589
-input = 0.0940966050732
-output = 0.784138375673

@@ -1,0 +1,6 @@
+id = "z-image"
+name = "Z-Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

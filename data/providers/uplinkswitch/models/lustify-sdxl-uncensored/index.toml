@@ -1,0 +1,6 @@
+id = "lustify-sdxl-uncensored"
+name = "Lustify SDXL Uncensored"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

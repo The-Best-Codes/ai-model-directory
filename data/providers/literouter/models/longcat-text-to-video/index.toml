@@ -2,4 +2,5 @@ id = "longcat-text-to-video"
 name = "longcat-text-to-video (Video)"
 
 [modalities]
+input = [ "text" ]
 output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "glm-4.6-turbo:thinking"
 name = "glm-4.6-turbo:thinking"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 204800
 input = 204800
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11022858
-input = 0.5511429
-output = 2.2045716
+cache_read = 0.11001694
+input = 0.5500847
+output = 2.2003388

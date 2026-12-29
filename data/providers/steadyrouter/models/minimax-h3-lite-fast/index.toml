@@ -1,2 +1,5 @@
 id = "MiniMax-H3-Lite-Fast"
 name = "MiniMax-H3-Lite-Fast"
+
+[modalities]
+output = [ "video" ]

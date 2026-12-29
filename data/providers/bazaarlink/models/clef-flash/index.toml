@@ -1,12 +1,12 @@
 id = "clef-flash"
 name = "Clef Flash"
+release_date = "1790870973"
 
 [features]
 attachment = true
 
 [limit]
 context = 24576
-output = 22118
 
 [modalities]
 input = [ "image", "text" ]

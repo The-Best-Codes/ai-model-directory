@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3-Coder-Next-TEE"
 name = "Qwen/Qwen3-Coder-Next-TEE"
+open_weights = true
 
 [features]
 attachment = false

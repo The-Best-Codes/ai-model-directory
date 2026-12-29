@@ -1,6 +1,6 @@
 id = "minimax/m4"
 name = "MiniMax M4"
-open_weights = true
+release_date = "1796342400"
 
 [features]
 attachment = false

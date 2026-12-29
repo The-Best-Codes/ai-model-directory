@@ -1,7 +1,5 @@
 id = "heygen/heygen-voice/turbo"
 name = "HeyGen Voice Turbo"
-open_weights = true
-release_date = "1796688000"
 
 [features]
 attachment = false

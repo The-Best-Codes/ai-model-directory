@@ -1,0 +1,11 @@
+id = "minimax/speech-2.8-hd"
+name = "MiniMax: Speech 2.8 HD"
+open_weights = false
+release_date = "1784164001"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

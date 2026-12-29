@@ -5,21 +5,16 @@ release_date = "1787788800"
 [features]
 attachment = true
 reasoning = false
-structured_output = true
-temperature = true
-tool_call = true
+structured_output = false
+tool_call = false
 
 [limit]
 context = 131072
-output = 1
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "video" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 1.5
 output = 9
-reasoning = 0

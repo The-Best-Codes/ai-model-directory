@@ -5,17 +5,8 @@ release_date = "1785196800"
 [features]
 attachment = true
 reasoning = false
-structured_output = true
 tool_call = false
-
-[limit]
-context = 128000
-output = 128000
 
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

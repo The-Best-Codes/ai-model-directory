@@ -1,0 +1,9 @@
+id = "wan-22-animate"
+name = "Wan 2.2 Animate"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

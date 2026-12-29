@@ -1,10 +1,10 @@
 id = "anthropic/claude-fable-5"
 name = "Claude Fable 5"
-release_date = "1781032857"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 temperature = false
 tool_call = true
 
@@ -13,7 +13,7 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

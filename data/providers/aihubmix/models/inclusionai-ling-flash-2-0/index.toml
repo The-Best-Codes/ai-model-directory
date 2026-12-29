@@ -1,14 +1,14 @@
 id = "inclusionAI/Ling-flash-2.0"
-name = "inclusionAI/Ling-flash-2.0"
+name = "Ling Flash 2.0"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.136

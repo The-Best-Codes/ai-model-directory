@@ -2,5 +2,5 @@ id = "tencent/hy3"
 name = "tencent/hy3"
 
 [pricing]
-input = 0.594547744896
-output = 2.37819097958
+input = 0.552
+output = 2.208

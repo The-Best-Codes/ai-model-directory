@@ -1,5 +1,6 @@
 id = "minimax-music-3"
 name = "MiniMax Music 3"
+open_weights = true
 release_date = "1786579200"
 
 [features]

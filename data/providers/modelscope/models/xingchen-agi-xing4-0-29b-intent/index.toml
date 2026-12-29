@@ -1,7 +1,7 @@
 id = "XingChen-AGI/Xing4.0-29B-Intent"
 name = "Xing4.0-29B-Intent"
 open_weights = true
-release_date = "1796814261"
+release_date = "1792031511"
 
 [features]
 attachment = false
@@ -9,3 +9,7 @@ attachment = false
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

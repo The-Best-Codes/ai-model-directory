@@ -1,0 +1,9 @@
+id = "inworld/inworld-tts-2-flash"
+name = "Inworld: TTS-2 Flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

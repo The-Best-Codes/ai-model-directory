@@ -1,11 +1,11 @@
 id = "FLUX.1-Kontext-dev"
-last_updated = "1796947417"
 name = "FLUX.1-Kontext-dev"
+open_weights = true
 release_date = "1751614294"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

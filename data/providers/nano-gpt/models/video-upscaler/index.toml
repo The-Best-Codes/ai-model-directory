@@ -1,0 +1,9 @@
+id = "video-upscaler"
+name = "Video upscaler"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

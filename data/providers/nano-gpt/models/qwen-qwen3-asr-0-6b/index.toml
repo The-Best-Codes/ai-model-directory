@@ -1,0 +1,12 @@
+id = "qwen/qwen3-asr-0.6b"
+name = "Qwen3 ASR 0.6B"
+
+[features]
+attachment = true
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

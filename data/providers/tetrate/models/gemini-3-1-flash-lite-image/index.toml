@@ -1,10 +1,11 @@
 id = "gemini-3.1-flash-lite-image"
-name = "gemini-3.1-flash-lite-image"
-release_date = "1788138235"
+name = "Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite)"
+release_date = "1782777600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 tool_call = false
 
 [limit]
@@ -12,9 +13,9 @@ context = 65536
 output = 4096
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text", "video" ]
+output = [ "image", "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.25
 output = 1.5

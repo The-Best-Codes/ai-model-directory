@@ -1,0 +1,6 @@
+id = "kling-2.1-pro"
+name = "Kling 2.1 Pro"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

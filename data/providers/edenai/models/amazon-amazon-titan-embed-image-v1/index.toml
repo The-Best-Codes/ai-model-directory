@@ -1,0 +1,19 @@
+id = "amazon/amazon.titan-embed-image-v1"
+name = "amazon/amazon.titan-embed-image-v1"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 128
+input = 128
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.8
+output = 0

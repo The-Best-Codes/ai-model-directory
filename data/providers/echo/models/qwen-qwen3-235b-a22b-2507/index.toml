@@ -1,0 +1,22 @@
+id = "qwen/qwen3-235b-a22b-2507"
+knowledge_cutoff = "1751241600"
+name = "Qwen: Qwen3 235B A22B Instruct 2507"
+open_weights = true
+release_date = "1753056000"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.14
+output = 0.8

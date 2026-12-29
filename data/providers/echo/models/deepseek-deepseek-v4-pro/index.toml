@@ -1,0 +1,24 @@
+id = "deepseek/deepseek-v4-pro"
+knowledge_cutoff = "1746057600"
+name = "DeepSeek: DeepSeek V4 Pro 0423"
+open_weights = true
+release_date = "1776988800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 0.81641
+output = 1.5381

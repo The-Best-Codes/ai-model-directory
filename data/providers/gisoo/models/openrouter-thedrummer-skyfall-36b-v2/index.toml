@@ -1,6 +1,5 @@
 id = "openrouter/thedrummer/skyfall-36b-v2"
 name = "TheDrummer: Skyfall 36B V2"
-release_date = "1788039866"
 
 [features]
 attachment = false
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 32768
-output = 29491
 
 [modalities]
 input = [ "text" ]

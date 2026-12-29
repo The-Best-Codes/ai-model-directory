@@ -1,0 +1,11 @@
+id = "heygen/avatar-iv"
+name = "HeyGen: Avatar IV"
+open_weights = false
+release_date = "1787595728"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

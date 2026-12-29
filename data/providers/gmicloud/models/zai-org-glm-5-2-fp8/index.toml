@@ -1,8 +1,14 @@
 id = "zai-org/GLM-5.2-FP8"
-name = "zai-org/GLM-5.2-FP8"
+name = "GLM 5.2 (FP8)"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

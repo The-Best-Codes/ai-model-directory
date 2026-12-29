@@ -1,0 +1,9 @@
+id = "bytedance/seedance-2.5/talking-avatar"
+name = "Seedance 2.5 Talking Avatar"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image" ]
+output = [ "video" ]

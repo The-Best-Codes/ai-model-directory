@@ -1,0 +1,14 @@
+id = "fireworks_ai/qwen3-reranker-8b"
+name = "fireworks_ai/qwen3-reranker-8b"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.2

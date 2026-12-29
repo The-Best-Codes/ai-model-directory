@@ -1,17 +1,18 @@
 id = "gpt-4o-mini"
-name = "gpt-4o-mini"
+last_updated = "1721260800"
+name = "GPT 4o Mini"
+release_date = "1721260800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 128000
+output = 16384
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.075

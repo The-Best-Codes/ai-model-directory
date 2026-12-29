@@ -1,10 +1,8 @@
 id = "openai/gpt-oss-120b"
 name = "gpt-oss-120b"
 open_weights = true
-release_date = "1784275286"
 
 [features]
-attachment = false
 reasoning = true
 structured_output = true
 temperature = true

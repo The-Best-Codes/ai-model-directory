@@ -1,0 +1,16 @@
+id = "nace-ai/drex-max-v2"
+name = "Nace.AI: Drex Max v2"
+release_date = "1796947200"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+output = 4096
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.06

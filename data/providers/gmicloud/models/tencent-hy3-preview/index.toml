@@ -1,5 +1,11 @@
 id = "tencent/hy3-preview"
-name = "tencent/hy3-preview"
+name = "Tencent Hy3 Preview"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
 
 [modalities]
 input = [ "text" ]

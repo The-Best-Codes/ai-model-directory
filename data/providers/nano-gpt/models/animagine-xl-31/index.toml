@@ -1,0 +1,9 @@
+id = "animagine-xl-31"
+name = "Crystal Clear XL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

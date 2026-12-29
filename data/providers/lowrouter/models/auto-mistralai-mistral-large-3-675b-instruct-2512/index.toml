@@ -12,3 +12,8 @@ output = 8192
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0499
+input = 0.4992
+output = 1.4976

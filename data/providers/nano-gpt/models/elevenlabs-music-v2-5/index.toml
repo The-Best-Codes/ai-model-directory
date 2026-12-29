@@ -1,0 +1,9 @@
+id = "elevenlabs/music/v2.5"
+name = "ElevenLabs Music v2.5"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

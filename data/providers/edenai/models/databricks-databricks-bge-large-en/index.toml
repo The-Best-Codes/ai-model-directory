@@ -1,0 +1,21 @@
+id = "databricks/databricks-bge-large-en"
+name = "databricks/databricks-bge-large-en"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 512
+input = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 0.1
+input = 0.1
+output = 0

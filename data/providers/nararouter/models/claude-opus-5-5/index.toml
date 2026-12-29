@@ -3,7 +3,6 @@ name = "Claude Opus 5.5"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +12,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.205746669395
-input = 1.19081748549
-output = 3.86435107917
+cache_read = 0.206091348612
+input = 1.19281241469
+output = 3.87082487294

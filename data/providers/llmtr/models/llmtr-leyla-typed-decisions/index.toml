@@ -1,6 +1,5 @@
 id = "llmtr/leyla-typed-decisions"
 name = "Leyla Typed Decisions"
-release_date = "1790679228"
 
 [features]
 attachment = false

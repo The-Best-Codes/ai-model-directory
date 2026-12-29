@@ -1,0 +1,5 @@
+id = "suno-add-instrumental"
+name = "Suno Add Instrumental"
+
+[modalities]
+input = [ "audio" ]

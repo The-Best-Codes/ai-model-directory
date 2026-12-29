@@ -1,4 +1,5 @@
 id = "gpt-6:free"
+knowledge_cutoff = "1779062400"
 name = "gpt-6:free"
 release_date = "1790100786"
 
@@ -7,12 +8,11 @@ attachment = true
 reasoning = true
 structured_output = true
 temperature = false
-tool_call = false
+tool_call = true
 
 [limit]
 context = 28000
 input = 28000
-output = 128000
 
 [modalities]
 input = [ "file", "image", "text" ]

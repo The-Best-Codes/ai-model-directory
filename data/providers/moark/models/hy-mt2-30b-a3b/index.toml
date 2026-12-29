@@ -1,10 +1,19 @@
 id = "Hy-MT2-30B-A3B"
-last_updated = "1792581847"
 name = "Hy-MT2-30B-A3B"
+open_weights = true
 release_date = "1779862155"
+
+[features]
+attachment = false
+temperature = true
 
 [limit]
 context = 32000
 
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 0.104716038
+input = 0.104752438
+output = 0.179575608

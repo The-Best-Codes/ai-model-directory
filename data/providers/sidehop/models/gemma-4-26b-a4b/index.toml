@@ -1,5 +1,5 @@
 id = "gemma-4-26b-a4b"
-name = "gemma-4-26b-a4b"
+name = "Gemma 4 26B A4B"
 release_date = "1775088000"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 262144
 
 [pricing]
+cache_read = 0.043
 input = 0.08
 output = 0.3

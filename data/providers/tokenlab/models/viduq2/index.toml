@@ -1,7 +1,7 @@
 id = "viduq2"
-name = "viduq2"
+name = "Vidu Q2"
 release_date = "1758672000"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

@@ -1,5 +1,5 @@
 id = "grok-voice-stt"
-name = "grok-voice-stt"
+name = "Grok Voice STT"
 release_date = "1776384000"
 
 [modalities]

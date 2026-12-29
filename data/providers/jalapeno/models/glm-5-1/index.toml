@@ -1,9 +1,8 @@
 id = "GLM-5.1"
 name = "GLM-5.1"
-release_date = "1776741934"
+release_date = "1775865600"
 
 [features]
-attachment = false
 reasoning = true
 tool_call = true
 

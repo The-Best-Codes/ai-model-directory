@@ -1,0 +1,9 @@
+id = "microsoft/mai-image-2.5/text-to-image"
+name = "MAI-Image-2.5"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

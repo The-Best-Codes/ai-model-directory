@@ -1,10 +1,12 @@
 id = "deepseek-v4.1-flash"
 name = "DeepSeek V4.1 Flash"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]
@@ -16,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00560784126
-input = 0.214219536132
-output = 0.641537040144
+cache_read = 0.00562254525
+input = 0.21478122855
+output = 0.6432191766

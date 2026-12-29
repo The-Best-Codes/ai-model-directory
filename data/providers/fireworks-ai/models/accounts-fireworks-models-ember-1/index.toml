@@ -1,6 +1,5 @@
 id = "accounts/fireworks/models/ember-1"
 name = "Ember-1"
-open_weights = true
 
 [features]
 attachment = true

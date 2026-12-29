@@ -3,7 +3,6 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { fetchCurrencyExchangeRate } from "../lib/pricing.ts";
 import type { ModelModality, ModelRecord } from "../schema.ts";
 import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
@@ -11,7 +10,14 @@ import type { ProviderDefinition } from "./types.ts";
 const quotaPerMillionTokens = new Decimal(2);
 const unsetModelRatio = 37.5;
 const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
+const offPeakTierPattern = /tier\(\s*"off_?peak"\s*,([^)]*)\)/;
 const expressionTermPattern = /^(p|c|cr|cc)\s*\*\s*(\d+(?:\.\d+)?)$/;
+
+const passthroughSuffixPattern = /__pt\d+$/;
+const dateSuffixPattern = /-20\d{6}$/;
+const servedByPattern = /now served by (\S+)/;
+const autoRouterPattern = /^modelis-auto(?::(\w+))?$/;
+const defaultAutoTier = "standard";
 
 const apiModelSchema = z.object({
   model_name: z.string(),
@@ -20,14 +26,18 @@ const apiModelSchema = z.object({
   completion_ratio: z.number(),
   cache_ratio: z.number().optional(),
   create_cache_ratio: z.number().optional(),
+  description: z.string().optional(),
   tags: z.string().optional(),
   billing_expr: z.string().optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
-const statusSchema = z.object({ data: z.object({ price: z.number() }) });
+const statusSchema = z.object({
+  data: z.object({ stripe_unit_price: z.number().positive() }),
+});
 
+type ApiModel = z.infer<typeof apiModelSchema>;
 type Pricing = NonNullable<ModelRecord["pricing"]>;
 
 const expressionKeys = new Map<string, keyof Pricing>([
@@ -45,7 +55,8 @@ function expressionPricing(
   expression: string,
   usdPerQuota: Decimal,
 ): Pricing | undefined {
-  const body = expression.match(firstTierPattern)?.[1];
+  const body = (expression.match(offPeakTierPattern) ??
+    expression.match(firstTierPattern))?.[1];
 
   if (!body) {
     return undefined;
@@ -68,7 +79,7 @@ function expressionPricing(
 }
 
 function ratioPricing(
-  model: z.infer<typeof apiModelSchema>,
+  model: ApiModel,
   usdPerQuota: Decimal,
 ): Pricing | undefined {
   if (model.quota_type !== 0 || model.model_ratio === unsetModelRatio) {
@@ -89,8 +100,44 @@ function ratioPricing(
   });
 }
 
+function billedModel(model: ApiModel, models: readonly ApiModel[]): ApiModel {
+  const autoRouter = model.model_name.match(autoRouterPattern);
+
+  if (!autoRouter) {
+    return model;
+  }
+
+  const prefix = `auto-${autoRouter[1] ?? defaultAutoTier}__`;
+
+  return (
+    models.find(({ model_name }) => model_name.startsWith(prefix)) ?? model
+  );
+}
+
+function modelPricing(
+  model: ApiModel,
+  usdPerQuota: Decimal,
+): Pricing | undefined {
+  return model.billing_expr
+    ? expressionPricing(model.billing_expr, usdPerQuota)
+    : ratioPricing(model, usdPerQuota);
+}
+
 function tagModalities(tags: readonly string[]): ModelModality[] | undefined {
   return tags.includes("vision") ? ["text", "image"] : undefined;
+}
+
+function withoutPlaceholderOutput(
+  limit: ModelRecord["limit"],
+): ModelRecord["limit"] {
+  const isShareOfContext =
+    limit?.context !== undefined &&
+    new Decimal(limit.context)
+      .mul(0.9)
+      .floor()
+      .eq(limit.output ?? 0);
+
+  return isShareOfContext ? { context: limit.context } : limit;
 }
 
 export const modelisProvider: ProviderDefinition = {
@@ -113,11 +160,10 @@ export const modelisProvider: ProviderDefinition = {
       schema: statusSchema,
       label: "Modelis status API error",
     });
-    const cnyToUsd = await fetchCurrencyExchangeRate("cny", "usd");
-    const usdPerQuota = new Decimal(status.data.price).mul(cnyToUsd);
+    const usdPerQuota = new Decimal(status.data.stripe_unit_price);
 
     progress?.tick(
-      `top-up rate (¥${status.data.price} per quota dollar)`,
+      `top-up rate ($${status.data.stripe_unit_price} per quota dollar)`,
       true,
     );
 
@@ -137,8 +183,18 @@ export const modelisProvider: ProviderDefinition = {
       true,
     );
 
+    const servedModelIds = new Map(
+      response.data.flatMap((model) => {
+        const servedBy = model.description?.match(servedByPattern)?.[1];
+        return servedBy ? [[model.model_name, servedBy] as const] : [];
+      }),
+    );
+
     return response.data.map((model) => {
-      const matched = openrouterByKey.get(normalizeKey(model.model_name));
+      const baseId = model.model_name.replace(passthroughSuffixPattern, "");
+      const findModel = (id: string) =>
+        openrouterByKey.get(normalizeKey(id.replace(dateSuffixPattern, "")));
+      const matched = findModel(servedModelIds.get(baseId) ?? baseId);
       const tags = (model.tags ?? "")
         .split(",")
         .map((tag) => tag.trim().toLowerCase())
@@ -147,7 +203,7 @@ export const modelisProvider: ProviderDefinition = {
 
       return compactObject({
         id: model.model_name,
-        name: matched?.name ?? model.model_name,
+        name: findModel(baseId)?.name ?? model.model_name,
         knowledge_cutoff: matched?.knowledge_cutoff,
         release_date: matched?.release_date,
         open_weights: matched?.open_weights,
@@ -160,10 +216,8 @@ export const modelisProvider: ProviderDefinition = {
             matched?.features?.reasoning ??
             (tags.includes("reasoning") || undefined),
         }),
-        pricing: model.billing_expr
-          ? expressionPricing(model.billing_expr, usdPerQuota)
-          : ratioPricing(model, usdPerQuota),
-        limit: matched?.limit,
+        pricing: modelPricing(billedModel(model, response.data), usdPerQuota),
+        limit: withoutPlaceholderOutput(matched?.limit),
         modalities: compactObject({
           input,
           output: matched?.modalities?.output,

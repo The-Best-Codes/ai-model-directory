@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-6.2-sol-pro"
 name = "OpenAI: GPT-6.2 Sol Pro"
-release_date = "1794975009"
 
 [features]
 attachment = true

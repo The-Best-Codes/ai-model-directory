@@ -6,10 +6,10 @@ release_date = "1773792000"
 attachment = false
 reasoning = false
 structured_output = false
-tool_call = false
+tool_call = true
 
 [limit]
-context = 32000
+context = 32768
 output = 4096
 
 [modalities]

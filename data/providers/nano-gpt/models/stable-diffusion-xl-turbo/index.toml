@@ -1,0 +1,9 @@
+id = "stable-diffusion-xl-turbo"
+name = "Fluently XL V3 Lightning"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

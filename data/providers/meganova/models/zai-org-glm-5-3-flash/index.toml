@@ -4,8 +4,6 @@ release_date = "1787765375"
 
 [features]
 attachment = true
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +18,3 @@ output = [ "text" ]
 cache_read = 0.03
 input = 0.15
 output = 0.5
-reasoning = 0

@@ -14,3 +14,7 @@ input = 64000
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

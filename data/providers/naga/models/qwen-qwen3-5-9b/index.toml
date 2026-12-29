@@ -1,0 +1,23 @@
+id = "qwen/qwen3.5-9b"
+name = "Qwen3.5-9B"
+open_weights = true
+release_date = "1773152396"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0617220832686
+input = 0.0685800925206
+output = 0.100853077236

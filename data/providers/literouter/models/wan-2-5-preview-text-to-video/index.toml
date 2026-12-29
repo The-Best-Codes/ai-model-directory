@@ -1,0 +1,6 @@
+id = "wan-2.5-preview-text-to-video"
+name = "wan-2.5-preview-text-to-video (Video)"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

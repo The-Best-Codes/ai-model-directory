@@ -1,0 +1,9 @@
+id = "flux-2-klein-base-4b/edit"
+name = "FLUX.2 [klein] Base 4B Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

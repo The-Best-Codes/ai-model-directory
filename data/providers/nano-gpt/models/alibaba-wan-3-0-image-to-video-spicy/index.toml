@@ -1,0 +1,9 @@
+id = "alibaba/wan-3.0/image-to-video-spicy"
+name = "Wan 3.0 Spicy Image-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "openrouter/thinkingmachines/inkling-2-mini"
 name = "Thinking Machines: Inkling 2 Mini"
-release_date = "1795234212"
 
 [features]
 attachment = true

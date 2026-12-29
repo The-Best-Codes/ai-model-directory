@@ -1,0 +1,20 @@
+id = "moonshotai/kimi-k3.1-pro:tee"
+name = "MoonshotAI: Kimi K3.1 Pro (TEE)"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+input = 4
+output = 20

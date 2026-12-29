@@ -1,12 +1,13 @@
 id = "qwen-plus-latest"
-name = "qwen-plus-latest"
+last_updated = "1725840000"
+name = "Qwen Plus"
+release_date = "1725840000"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.02252
+cache_write = 0.14075
 input = 0.1126
 output = 1.126

@@ -1,0 +1,9 @@
+id = "flux-lora/inpainting"
+name = "Flux LoRA Inpainting"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

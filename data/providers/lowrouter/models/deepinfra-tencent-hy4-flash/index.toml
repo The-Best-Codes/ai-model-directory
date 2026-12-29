@@ -3,6 +3,7 @@ name = "deepinfra/tencent/hy4-flash"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,5 +14,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0711757894322
-output = 0.285720046277
+cache_read = 0.003
+input = 0.07
+output = 0.281

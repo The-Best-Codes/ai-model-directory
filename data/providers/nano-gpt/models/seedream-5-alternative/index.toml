@@ -1,0 +1,9 @@
+id = "seedream-5-alternative"
+name = "Seedream 5 Alternative"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

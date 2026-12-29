@@ -1,5 +1,6 @@
 id = "whisper"
 name = "Whisper V3"
+open_weights = true
 
 [modalities]
 input = [ "audio" ]

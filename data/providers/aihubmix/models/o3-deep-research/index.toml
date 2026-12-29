@@ -1,10 +1,10 @@
 id = "o3-deep-research"
-name = "o3-deep-research"
+last_updated = "1750982400"
+name = "O3 Deep Research"
+release_date = "1750982400"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 cache_read = 2.5

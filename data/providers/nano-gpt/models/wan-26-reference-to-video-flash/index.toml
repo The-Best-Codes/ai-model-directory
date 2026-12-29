@@ -1,0 +1,9 @@
+id = "wan-26-reference-to-video-flash"
+name = "Wan 2.6 Reference-to-Video Flash"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

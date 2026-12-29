@@ -2,4 +2,5 @@ id = "seedream-v5-5"
 name = "seedream-v5-5 (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

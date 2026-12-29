@@ -1,7 +1,6 @@
 id = "Meta-Llama-3-1-8B-Instruct-FP8"
 name = "Llama 3.1 8B (decentralized)"
 open_weights = true
-release_date = "1704067200"
 
 [features]
 attachment = false

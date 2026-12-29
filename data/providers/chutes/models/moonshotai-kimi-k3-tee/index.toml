@@ -1,5 +1,6 @@
 id = "moonshotai/Kimi-K3-TEE"
 name = "moonshotai/Kimi-K3-TEE"
+open_weights = true
 
 [features]
 attachment = true

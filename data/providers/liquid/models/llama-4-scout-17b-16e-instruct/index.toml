@@ -1,6 +1,5 @@
 id = "llama-4-scout-17b-16e-instruct"
 name = "llama-4-scout-17b-16e-instruct"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 327680
 input = 327680
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1001211
-input = 0.1001211
-output = 0.3003633
+cache_read = 0.1000238
+input = 0.1000238
+output = 0.3000714

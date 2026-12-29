@@ -1,0 +1,17 @@
+id = "baseten/mammoth-1"
+name = "Baseten: Mammoth 1"
+open_weights = true
+release_date = "1792622578"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.1
+output = 0

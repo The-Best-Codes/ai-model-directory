@@ -2,6 +2,9 @@ id = "google/lyria-4"
 name = "Lyria 4"
 release_date = "1797292800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "audio" ]

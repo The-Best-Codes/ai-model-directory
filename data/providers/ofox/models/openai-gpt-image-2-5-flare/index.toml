@@ -5,7 +5,6 @@ release_date = "1788912000"
 [features]
 attachment = true
 reasoning = false
-structured_output = false
 tool_call = false
 
 [modalities]
@@ -13,6 +12,6 @@ input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]
-cache_read = 1.25
-input = 5
-output = 30
+cache_read = 1.0625
+input = 4.25
+output = 25.5

@@ -1,5 +1,8 @@
 id = "qwen3.5-27b"
-name = "qwen3.5-27b"
+last_updated = "1771804800"
+name = "Qwen3.5 27B"
+open_weights = true
+release_date = "1771804800"
 
 [features]
 attachment = true
@@ -9,9 +12,11 @@ tool_call = true
 
 [limit]
 context = 262144
+output = 65536
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0846

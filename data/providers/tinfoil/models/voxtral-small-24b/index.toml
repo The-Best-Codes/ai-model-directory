@@ -1,6 +1,6 @@
 id = "voxtral-small-24b"
 name = "Voxtral Small 24B"
-release_date = "1737590400"
+open_weights = true
 
 [features]
 attachment = true
@@ -11,5 +11,9 @@ tool_call = false
 context = 32768
 
 [modalities]
-input = [ "audio" ]
+input = [ "audio", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.6

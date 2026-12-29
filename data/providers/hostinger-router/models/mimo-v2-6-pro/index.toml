@@ -1,6 +1,5 @@
 id = "mimo-v2.6-pro"
 name = "MiMo V2.6 Pro"
-release_date = "1793106188"
 
 [features]
 attachment = true

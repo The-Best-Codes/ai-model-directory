@@ -1,11 +1,8 @@
 id = "deepinfra/BAAI/bge-m3-multi-8k"
-name = "deepinfra/BAAI/bge-m3-multi-8k"
-release_date = "1788836913"
+name = "BAAI/bge-m3-multi-8k"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
 
 [limit]
 context = 8192
@@ -14,6 +11,4 @@ context = 8192
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.01
-output = 0

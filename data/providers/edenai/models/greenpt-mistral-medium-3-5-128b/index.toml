@@ -1,6 +1,5 @@
 id = "greenpt/mistral-medium-3.5-128b"
 name = "greenpt/mistral-medium-3.5-128b"
-release_date = "1791839241"
 
 [features]
 attachment = true
@@ -17,5 +16,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.92185933484
-output = 9.60929667422
+input = 1.92510074694
+output = 9.6255037347

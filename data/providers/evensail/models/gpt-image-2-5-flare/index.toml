@@ -1,0 +1,23 @@
+id = "gpt-image-2.5-flare"
+name = "OpenAI: GPT Image 2.5 Flare"
+open_weights = false
+release_date = "1788825600"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 400000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0.4375
+input = 1.75
+output = 10.5

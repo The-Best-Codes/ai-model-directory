@@ -1,10 +1,8 @@
 id = "deepseek-v3.2"
-knowledge_cutoff = "1758499200"
 name = "DeepSeek V3.2"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

@@ -1,13 +1,11 @@
 id = "openrouter/amazon/titan-embed-image-v1"
 name = "Amazon: Titan Multimodal Embeddings G1"
-release_date = "1793074211"
 
 [limit]
 context = 128
-output = 115
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 1.2238

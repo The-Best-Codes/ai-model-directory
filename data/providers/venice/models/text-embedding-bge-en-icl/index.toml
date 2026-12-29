@@ -1,0 +1,16 @@
+id = "text-embedding-bge-en-icl"
+name = "BGE-EN-ICL"
+open_weights = true
+release_date = "1776384000"
+
+[features]
+attachment = false
+
+[limit]
+input = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0125

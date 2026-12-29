@@ -1,0 +1,6 @@
+id = "kyutai/pocket-tts"
+name = "Pocket TTS"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

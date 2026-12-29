@@ -1,0 +1,5 @@
+id = "suno-vocal-remover"
+name = "Suno Vocal Remover"
+
+[modalities]
+input = [ "audio" ]

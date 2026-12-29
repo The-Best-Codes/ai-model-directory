@@ -1,0 +1,9 @@
+id = "bytedance-seedance-2-0-mini-video-edit"
+name = "Seedance 2.0 Mini Video Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

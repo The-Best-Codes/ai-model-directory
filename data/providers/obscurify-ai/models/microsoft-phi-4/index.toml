@@ -1,5 +1,6 @@
 id = "microsoft/phi-4"
 name = "Phi 4"
+release_date = "1736489872"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 16384
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.091

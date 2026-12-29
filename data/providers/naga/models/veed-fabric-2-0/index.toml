@@ -1,0 +1,13 @@
+id = "veed/fabric-2.0"
+name = "VEED Fabric 2.0"
+release_date = "1797897600"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

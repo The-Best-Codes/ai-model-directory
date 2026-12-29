@@ -1,12 +1,11 @@
 id = "orcarouter/qwen3.8-27b-uncensored"
-name = "Qwen3.8 27B Uncensored"
+name = "orcarouter/Qwen3.8-27B-Uncensored"
 open_weights = true
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

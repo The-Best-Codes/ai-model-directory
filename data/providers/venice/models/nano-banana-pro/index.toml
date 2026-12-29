@@ -1,0 +1,10 @@
+id = "nano-banana-pro"
+name = "Nano Banana Pro"
+release_date = "1763653951"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,5 @@
+id = "glm-realtime-flash"
+name = "GLM-Realtime-Flash"
+
+[modalities]
+input = [ "audio", "text", "video" ]

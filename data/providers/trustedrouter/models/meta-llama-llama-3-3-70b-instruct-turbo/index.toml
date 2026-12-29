@@ -1,12 +1,10 @@
 id = "meta-llama/llama-3.3-70b-instruct-turbo"
-name = "Llama 3.3 70B Instruct Turbo"
+name = "meta-llama/Llama-3.3-70B-Instruct-Turbo"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

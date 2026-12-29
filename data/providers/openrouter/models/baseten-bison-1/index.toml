@@ -1,0 +1,17 @@
+id = "baseten/bison-1"
+name = "Baseten: Bison 1"
+open_weights = true
+release_date = "1795210416"
+
+[features]
+attachment = true
+
+[limit]
+context = 135168
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.1
+output = 0

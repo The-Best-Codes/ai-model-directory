@@ -1,5 +1,6 @@
 id = "stepfun/step-3.7-flash"
 name = "Step 3.7 Flash"
+release_date = "1779985069"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 256000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.052

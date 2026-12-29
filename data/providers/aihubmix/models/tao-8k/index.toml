@@ -1,10 +1,5 @@
 id = "tao-8k"
-name = "tao-8k"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Tao 8K"
 
 [pricing]
 input = 0.068

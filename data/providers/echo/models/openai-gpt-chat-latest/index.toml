@@ -1,0 +1,22 @@
+id = "openai/gpt-chat-latest"
+name = "OpenAI: GPT Chat Latest"
+open_weights = false
+release_date = "1777939200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 400000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+input = 5
+output = 30

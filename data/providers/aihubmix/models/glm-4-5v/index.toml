@@ -1,18 +1,22 @@
 id = "glm-4.5v"
-name = "glm-4.5v"
+last_updated = "1754870400"
+name = "GLM 4.5 Vision"
+open_weights = true
+release_date = "1754870400"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-tool_call = false
 
 [limit]
 context = 65536
+output = 16384
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
+cache_read = 0
 input = 0.274
-output = 0.822
+output = 1.096

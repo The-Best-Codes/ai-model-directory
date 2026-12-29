@@ -1,0 +1,11 @@
+id = "stepfun/stepaudio-3-tts"
+name = "StepFun: StepAudio 3 TTS"
+open_weights = false
+release_date = "1797304156"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

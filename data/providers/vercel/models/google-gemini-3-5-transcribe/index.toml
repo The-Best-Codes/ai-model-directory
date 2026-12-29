@@ -4,6 +4,7 @@ release_date = "1787702400"
 
 [features]
 attachment = true
+reasoning = true
 
 [modalities]
 input = [ "audio" ]

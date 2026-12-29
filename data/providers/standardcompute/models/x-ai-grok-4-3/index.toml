@@ -4,7 +4,6 @@ name = "Grok 4.3"
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [limit]

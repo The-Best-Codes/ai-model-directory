@@ -7,7 +7,6 @@ attachment = false
 
 [limit]
 context = 512
-output = 512
 
 [modalities]
 input = [ "text" ]

@@ -3,6 +3,8 @@ name = "Qwen3.6 35B A3B"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 208192
@@ -13,7 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.073019682
-cache_write = 0.340758516
-input = 0.340758516
-output = 2.06889099
+cache_read = 0.073169676
+input = 0.341458488
+output = 2.07314082

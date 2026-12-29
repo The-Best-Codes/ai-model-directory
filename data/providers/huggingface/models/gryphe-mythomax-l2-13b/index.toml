@@ -1,5 +1,6 @@
 id = "Gryphe/MythoMax-L2-13b"
 name = "Gryphe/MythoMax-L2-13b"
+open_weights = true
 release_date = "1691699734"
 
 [features]
@@ -11,7 +12,6 @@ tool_call = false
 
 [limit]
 context = 4096
-output = 3686
 
 [modalities]
 input = [ "text" ]

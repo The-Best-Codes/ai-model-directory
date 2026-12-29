@@ -1,10 +1,8 @@
 id = "kimi-k2-0711"
-knowledge_cutoff = "1735689600"
 name = "Kimi K2 (07/11)"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

@@ -1,12 +1,12 @@
 id = "anthracite-org/magnum-v2-72b"
 name = "Magnum V2 72B"
 open_weights = true
-release_date = "1704067200"
 
 [features]
 attachment = false
 reasoning = false
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]

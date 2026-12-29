@@ -1,5 +1,6 @@
 id = "meta/muse-ember-1.1"
 name = "Muse Ember 1.1"
+release_date = "1796741635"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0026

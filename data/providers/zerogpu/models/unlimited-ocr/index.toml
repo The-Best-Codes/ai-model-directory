@@ -1,19 +1,15 @@
 id = "unlimited-ocr"
 name = "Unlimited OCR"
 open_weights = true
-release_date = "1793646576"
 
 [features]
-attachment = false
-reasoning = false
-structured_output = false
+attachment = true
 temperature = true
-tool_call = false
 
 [limit]
 context = 32768
 output = 8192
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image" ]
 output = [ "text" ]

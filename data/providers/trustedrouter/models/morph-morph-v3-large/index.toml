@@ -1,13 +1,9 @@
 id = "morph/morph-v3-large"
-name = "Morph V3 Large"
+name = "morph-v3-large"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 262144

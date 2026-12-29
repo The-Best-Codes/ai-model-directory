@@ -2,4 +2,5 @@ id = "gpt-image-2.5-flare"
 name = "gpt-image-2.5-flare (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

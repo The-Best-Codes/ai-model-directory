@@ -1,0 +1,9 @@
+id = "kotoba-technologies/kotoba-stt/v1/speech-to-text"
+name = "Kotoba STT v1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "text" ]

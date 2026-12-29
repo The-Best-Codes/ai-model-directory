@@ -3,6 +3,7 @@ name = "auto/xiaomi/mimo-v2.6-flash/us"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00284771519984
-cache_write = 0.142351578864
-input = 0.142351578864
-output = 0.284703157729
+cache_read = 0.0028
+input = 0.14
+output = 0.28

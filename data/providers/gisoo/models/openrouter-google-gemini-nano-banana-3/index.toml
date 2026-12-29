@@ -1,6 +1,5 @@
 id = "openrouter/google/gemini-nano-banana-3"
 name = "Google: Nano Banana 3"
-release_date = "1796789415"
 
 [features]
 attachment = true

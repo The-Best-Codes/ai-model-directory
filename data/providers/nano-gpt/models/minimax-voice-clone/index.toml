@@ -1,0 +1,9 @@
+id = "minimax-voice-clone"
+name = "MiniMax Voice Clone"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

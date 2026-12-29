@@ -1,0 +1,13 @@
+id = "google/embeddinggemma-2"
+name = "google/embeddinggemma-2"
+open_weights = true
+release_date = "1791440440"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+input = 0.02

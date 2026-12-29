@@ -1,12 +1,9 @@
 id = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-name = "Nemotron 3 Nano Omni 30B A3B Reasoning"
+name = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [modalities]

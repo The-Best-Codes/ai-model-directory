@@ -2,7 +2,6 @@ id = "@cf/zai-org/glm-5.3"
 name = "glm-5.3"
 
 [features]
-attachment = false
 reasoning = true
 structured_output = true
 temperature = true

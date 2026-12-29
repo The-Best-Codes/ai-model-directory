@@ -1,0 +1,10 @@
+id = "wan-3-0-prime-pro-text-to-video"
+name = "Wan 3.0 Prime Pro"
+release_date = "1788825600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

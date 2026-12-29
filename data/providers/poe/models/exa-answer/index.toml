@@ -1,12 +1,8 @@
 id = "exa-answer"
 name = "Exa-Answer"
-release_date = "1764188987"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32000

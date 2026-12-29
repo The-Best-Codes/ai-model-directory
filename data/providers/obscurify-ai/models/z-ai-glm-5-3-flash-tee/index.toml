@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.3-flash:tee"
 name = "GLM 5.3 Flash (TEE)"
+release_date = "1787752741"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0156

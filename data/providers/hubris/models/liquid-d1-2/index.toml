@@ -1,0 +1,15 @@
+id = "liquid/d1.2"
+name = "LiquidAI: d1.2"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0307512045235
+output = 0

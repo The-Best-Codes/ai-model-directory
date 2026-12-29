@@ -1,12 +1,11 @@
 id = "qwen/qwen3.8-2.4t-a95b"
 name = "Qwen3.8 Max"
 open_weights = true
-release_date = "1794182400"
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = true
 

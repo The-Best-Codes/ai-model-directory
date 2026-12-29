@@ -1,11 +1,7 @@
 id = "x-ai/grok-build-0.1"
 name = "x-ai/grok-build-0.1"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -1,0 +1,13 @@
+id = "bria/bria-product-packshot"
+name = "Bria Product Packshot"
+release_date = "1757548800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

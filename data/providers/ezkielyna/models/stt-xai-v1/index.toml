@@ -1,6 +1,9 @@
 id = "stt-xai-v1"
 name = "stt-xai-v1"
 
-[pricing]
-input = 3.25846226488
-output = 3.25846226488
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

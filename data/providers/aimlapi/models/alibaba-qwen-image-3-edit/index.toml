@@ -2,6 +2,9 @@ id = "alibaba/qwen-image-3-edit"
 name = "Qwen Image 3 Edit"
 release_date = "1784678400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

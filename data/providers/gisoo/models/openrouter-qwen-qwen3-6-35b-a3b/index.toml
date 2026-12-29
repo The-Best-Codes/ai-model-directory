@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen3.6-35b-a3b"
 name = "Qwen: Qwen3.6 35B A3B"
-release_date = "1788039864"
 
 [features]
 attachment = true

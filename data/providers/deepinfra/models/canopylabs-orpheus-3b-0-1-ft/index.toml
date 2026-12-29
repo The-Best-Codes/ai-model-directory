@@ -1,0 +1,8 @@
+id = "canopylabs/orpheus-3b-0.1-ft"
+name = "canopylabs/orpheus-3b-0.1-ft"
+open_weights = true
+release_date = "1742897156"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

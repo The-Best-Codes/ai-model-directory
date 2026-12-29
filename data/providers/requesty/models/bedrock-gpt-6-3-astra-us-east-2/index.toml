@@ -1,10 +1,12 @@
 id = "bedrock/gpt-6.3-astra@us-east-2"
 name = "bedrock/gpt-6.3-astra@us-east-2"
+open_weights = false
 release_date = "1797033600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

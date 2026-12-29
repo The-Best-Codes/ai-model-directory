@@ -1,0 +1,11 @@
+id = "ltx-2-5-fast-text-to-video"
+name = "LTX Video 2.5 Fast"
+open_weights = true
+release_date = "1786406400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

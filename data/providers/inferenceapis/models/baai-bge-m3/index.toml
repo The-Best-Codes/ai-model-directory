@@ -1,5 +1,5 @@
 id = "BAAI/bge-m3"
-name = "BAAI/bge-m3"
+name = "BGE-M3"
 
 [limit]
 context = 8192

@@ -1,6 +1,5 @@
 id = "nova-pro-v1"
 name = "nova-pro-v1"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 300000
 input = 300000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.40042684
-input = 0.80085368
-output = 3.20341472
+cache_read = 0.39947923
+input = 0.79895845
+output = 3.19583381

@@ -4,5 +4,4 @@ id = "claude-sonnet-4-5-20250929"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

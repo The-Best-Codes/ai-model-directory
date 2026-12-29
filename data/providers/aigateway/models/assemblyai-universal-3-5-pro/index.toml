@@ -1,6 +1,7 @@
 id = "assemblyai/universal-3.5-pro"
 name = "AssemblyAI Universal-3.5 Pro"
 open_weights = false
+release_date = "1787616000"
 
 [features]
 attachment = true

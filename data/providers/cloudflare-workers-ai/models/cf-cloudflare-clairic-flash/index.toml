@@ -3,8 +3,6 @@ name = "clairic-flash"
 
 [features]
 attachment = true
-reasoning = false
-tool_call = false
 
 [limit]
 context = 65536

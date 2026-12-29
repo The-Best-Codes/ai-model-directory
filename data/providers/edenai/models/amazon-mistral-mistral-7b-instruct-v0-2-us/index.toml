@@ -1,11 +1,11 @@
 id = "amazon/mistral.mistral-7b-instruct-v0:2@us"
 name = "amazon/mistral.mistral-7b-instruct-v0:2@us"
-release_date = "1772632546"
 
 [features]
 attachment = false
 reasoning = false
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]

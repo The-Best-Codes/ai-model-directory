@@ -1,0 +1,11 @@
+id = "tts-chatterbox-hd"
+name = "Chatterbox HD (Resemble AI)"
+open_weights = true
+release_date = "1776384000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

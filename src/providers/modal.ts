@@ -1,8 +1,10 @@
 import { z } from "zod";
 
-import { fetchJson } from "../lib/http.ts";
+import { mapWithConcurrency } from "../lib/async.ts";
+import { parseScaledNumber } from "../lib/docs.ts";
+import { fetchJson, fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { nonNegativeNumber } from "../lib/model.ts";
+import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import type { ModelModality } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
@@ -14,6 +16,7 @@ const pageSchema = z.object({
 
 const libraryModelSchema = z.object({
   repoId: z.string(),
+  href: z.string().startsWith("/library/"),
   name: z.string().nullish(),
   supportsVision: z.boolean().nullish(),
   supportsAudio: z.boolean().nullish(),
@@ -76,6 +79,29 @@ function price(value: string | null | undefined) {
   return value ? nonNegativeNumber(Number(value)) : undefined;
 }
 
+function specification(page: string, label: string) {
+  return page.match(new RegExp(`^- \\*\\*${label}:\\*\\* (.+)$`, "m"))?.[1];
+}
+
+function parseModelPage(page: string) {
+  const introduction = page.split("\n## Model APIs")[0] ?? "";
+  const requestSupport = page.match(/Requests support ([^.]*)\./)?.[1] ?? "";
+
+  return {
+    context: integerGreaterThanZero(
+      parseScaledNumber(specification(page, "Context") ?? ""),
+    ),
+    openWeights: /\bopen-weights? /i.test(introduction) || undefined,
+    reasoning:
+      specification(page, "Reasoning") !== undefined ||
+      page.includes("reasoning_effort parameter") ||
+      undefined,
+    toolCall: /\btool calling\b/i.test(requestSupport) || undefined,
+    structuredOutput:
+      /\bstructured outputs?\b/i.test(requestSupport) || undefined,
+  };
+}
+
 export const modalProvider: ProviderDefinition = {
   name: "modal",
   outputDirectory: "data/providers/modal/models",
@@ -101,9 +127,21 @@ export const modalProvider: ProviderDefinition = {
       (model) => model.shared && !model.comingSoon,
     );
 
-    progress?.tick(`modal.com/library/__data.json (${models.length})`, true);
+    if (models.length === 0) {
+      throw new Error("Modal model library lists no Model API models");
+    }
 
-    return models.map((model) => {
+    progress?.tick(`modal.com/library/__data.json (${models.length})`, true);
+    progress?.beginPhase("processing", models.length);
+
+    const records = await mapWithConcurrency(models, 4, async (model) => {
+      const page = parseModelPage(
+        await fetchText(`https://modal.com${model.href}.md`, {
+          label: `Modal model page error (${model.repoId})`,
+        }),
+      );
+      progress?.tick(model.repoId, true);
+
       const input: ModelModality[] = [
         "text",
         ...(model.supportsVision ? (["image"] as const) : []),
@@ -113,14 +151,27 @@ export const modalProvider: ProviderDefinition = {
       return compactObject({
         id: model.repoId,
         name: model.name ?? model.repoId,
-        features: { attachment: input.length > 1 },
+        open_weights: page.openWeights,
+        features: compactObject({
+          attachment: input.length > 1,
+          reasoning: page.reasoning,
+          tool_call: page.toolCall,
+          structured_output: page.structuredOutput,
+        }),
         pricing: compactObject({
           input: price(model.tokenRates?.promptMtok),
           output: price(model.tokenRates?.completionMtok),
           cache_read: price(model.tokenRates?.cachedPromptMtok),
         }),
+        limit: compactObject({ context: page.context }),
         modalities: { input, output: ["text" as const] },
       });
     });
+
+    if (records.every((record) => record.limit.context === undefined)) {
+      throw new Error("Modal model page specifications not found");
+    }
+
+    return records;
   },
 };

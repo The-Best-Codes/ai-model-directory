@@ -1,0 +1,10 @@
+id = "seedance-2-0-reference-to-video-basic"
+name = "Seedance 2.0 R2V"
+release_date = "1774915200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

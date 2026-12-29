@@ -1,0 +1,11 @@
+id = "x-ai/grok-stt-2.0"
+name = "SpaceXSI: Grok STT 2.0"
+open_weights = false
+release_date = "1794329167"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,6 +1,5 @@
 id = "openrouter/mistralai/mistral-medium-3-5"
 name = "Mistral: Mistral Medium 3.5"
-release_date = "1788039864"
 
 [features]
 attachment = true

@@ -1,7 +1,6 @@
 id = "meta-llama/llama-4-scout"
 name = "Llama 4 Scout"
 open_weights = true
-release_date = "1794268800"
 
 [features]
 attachment = true

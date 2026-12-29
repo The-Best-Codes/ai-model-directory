@@ -1,0 +1,9 @@
+id = "byteplus/seedance-2.0-mini"
+name = "byteplus/seedance-2.0-mini"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]
+
+[pricing]
+output = 3.5

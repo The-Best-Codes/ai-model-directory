@@ -1,2 +1,13 @@
 id = "dreamina-seedance-2-0-mini-260615"
-name = "dreamina-seedance-2-0-mini-260615"
+name = "Dreamina Seedance 2.0 Mini"
+release_date = "1780272000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]
+
+[pricing]
+output = 3.5

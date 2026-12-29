@@ -8,7 +8,7 @@ import {
   nonNegativeNumber,
   timestampFromDateInput,
 } from "../lib/model.ts";
-import { filterModalities } from "./helpers.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const catalogBaseUrl = "https://www.jalapeno-cloud.ai/token-api/v1/models";
@@ -26,18 +26,18 @@ type PricingField = (typeof pricingFields)[keyof typeof pricingFields];
 const apiModelSchema = z.object({
   modelId: z.string(),
   modelName: z.string(),
+  versionNumber: z.string().nullish(),
   capabilities: z.object({
     inputTypes: z.array(z.string()).nullish(),
     outputTypes: z.array(z.string()).nullish(),
     functionCalling: z.boolean().nullish(),
     deepThinking: z.boolean().nullish(),
   }),
-  createdAt: z.string().nullish(),
   contextLength: z.number().nullish(),
 });
 
 const listResponseSchema = z.object({
-  data: z.object({ models: z.array(apiModelSchema) }),
+  data: z.object({ models: z.array(apiModelSchema).min(1), total: z.number() }),
 });
 
 const priceRowSchema = z.object({
@@ -78,6 +78,13 @@ function tokenPricing(rows: PriceRow[]) {
   return compactObject(pricing);
 }
 
+function releaseDate(versionNumber: string | null | undefined) {
+  const [, year, month, day] =
+    versionNumber?.match(/^(\d{2})(\d{2})(\d{2})$/) ?? [];
+
+  return year ? timestampFromDateInput(`20${year}-${month}-${day}`) : undefined;
+}
+
 async function fetchPriceRows(model: ApiModel) {
   const response = await fetchJson(`${catalogBaseUrl}/${model.modelId}`, {
     schema: detailResponseSchema,
@@ -98,7 +105,13 @@ export const jalapenoProvider: ProviderDefinition = {
       { schema: listResponseSchema, label: "Jalapeno models API error" },
     );
 
-    const models = response.data.models;
+    const { models, total } = response.data;
+
+    if (models.length < total) {
+      throw new Error(
+        `Jalapeno models API returned ${models.length} of ${total} models`,
+      );
+    }
 
     progress?.tick(
       `jalapeno-cloud.ai/token-api/v1/models (${models.length})`,
@@ -106,32 +119,34 @@ export const jalapenoProvider: ProviderDefinition = {
     );
     progress?.beginPhase("pricing", models.length);
 
-    return mapWithConcurrency(models, 8, async (model) => {
+    return mapWithConcurrency(models, 6, async (model) => {
       const output = filterModalities(model.capabilities.outputTypes);
       const input = filterModalities(model.capabilities.inputTypes);
       const chat =
         output === undefined || (output.length === 1 && output[0] === "text");
-      const priceRows = chat
-        ? await fetchPriceRows(model).catch(() => undefined)
-        : undefined;
+      const priceRows = output?.includes("video")
+        ? undefined
+        : await fetchPriceRows(model);
 
-      progress?.tick(model.modelName, !chat || priceRows !== undefined);
+      progress?.tick(model.modelName, true);
 
       return compactObject({
         id: model.modelName,
         name: model.modelName,
-        release_date: timestampFromDateInput(model.createdAt),
+        release_date: releaseDate(model.versionNumber),
         features: chat
-          ? {
-              attachment: (input?.length ?? 0) > 1,
-              reasoning: model.capabilities.deepThinking ?? false,
-              tool_call: model.capabilities.functionCalling ?? false,
-            }
+          ? compactObject({
+              attachment: hasAttachmentSupport(input),
+              reasoning: model.capabilities.deepThinking ?? undefined,
+              tool_call: model.capabilities.functionCalling ?? undefined,
+            })
           : undefined,
         pricing: priceRows ? tokenPricing(priceRows) : undefined,
-        limit: compactObject({
-          context: integerGreaterThanZero(model.contextLength),
-        }),
+        limit: chat
+          ? compactObject({
+              context: integerGreaterThanZero(model.contextLength),
+            })
+          : undefined,
         modalities: compactObject({
           input,
           output,

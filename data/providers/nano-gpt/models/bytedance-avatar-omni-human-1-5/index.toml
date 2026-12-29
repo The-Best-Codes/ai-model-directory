@@ -1,0 +1,9 @@
+id = "bytedance-avatar-omni-human-1.5"
+name = "Avatar Omni Human 1.5"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image" ]
+output = [ "video" ]

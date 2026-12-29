@@ -1,3 +1,11 @@
 id = "PaddlePaddle/ERNIE-4.5-0.3B-PT:auto"
-name = "PaddlePaddle/ERNIE-4.5-0.3B-PT:auto"
-release_date = "1751212800"
+name = "ERNIE-4.5-0.3B-PT:auto"
+open_weights = true
+release_date = "1751116750"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

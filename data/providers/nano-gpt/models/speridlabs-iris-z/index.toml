@@ -1,0 +1,9 @@
+id = "speridlabs/iris-z"
+name = "Iris-Z"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

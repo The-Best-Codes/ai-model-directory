@@ -1,2 +1,17 @@
 id = "step-5"
-name = "step-5"
+name = "Step 5"
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+input = 4
+output = 10.8

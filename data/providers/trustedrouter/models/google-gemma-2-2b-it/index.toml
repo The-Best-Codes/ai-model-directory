@@ -1,22 +1,13 @@
 id = "google/gemma-2-2b-it"
-name = "Gemma 2 2B IT"
+name = "gemma 2 2b it"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192
-output = 8192
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 0.0211
-output = 0.0633

@@ -1,6 +1,9 @@
 id = "gemini-3.5-transcribe"
 name = "Gemini 3.5 Transcribe"
-release_date = "1790799871"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 2.8

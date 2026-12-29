@@ -1,11 +1,11 @@
 id = "stable-diffusion-xl-base-v10"
 name = "stable-diffusion-xl-base-v10"
-release_date = "1729728000"
+open_weights = true
+release_date = "1690243200"
 
 [features]
 attachment = false
 reasoning = false
-structured_output = false
 tool_call = false
 
 [modalities]
@@ -13,7 +13,5 @@ input = [ "text" ]
 output = [ "image" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0
 output = 0

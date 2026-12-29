@@ -1,6 +1,6 @@
 id = "pfnet/plamo-embedding-1b"
 name = "plamo-embedding-1b"
-open_weights = true
+release_date = "1758672000"
 
 [features]
 attachment = false

@@ -1,0 +1,16 @@
+id = "typesafe/jev"
+name = "Jev"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0
+input = 0.042
+output = 0

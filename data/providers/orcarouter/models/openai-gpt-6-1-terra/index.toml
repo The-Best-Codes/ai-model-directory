@@ -1,5 +1,6 @@
 id = "openai/gpt-6.1-terra"
 name = "OpenAI: GPT-6.1 Terra"
+release_date = "1793038409"
 
 [features]
 attachment = true
@@ -18,5 +19,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.05
+cache_write = 1.25
 input = 1
 output = 5

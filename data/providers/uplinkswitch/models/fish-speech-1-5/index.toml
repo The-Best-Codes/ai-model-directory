@@ -1,0 +1,6 @@
+id = "fish-speech-1.5"
+name = "Fish Speech 1.5 (text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,5 +1,6 @@
 id = "e2ee-glm-5-3-flash"
 name = "GLM 5.3 Flash"
+open_weights = true
 release_date = "1788652800"
 
 [features]

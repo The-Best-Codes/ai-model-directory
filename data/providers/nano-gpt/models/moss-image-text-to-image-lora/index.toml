@@ -1,0 +1,9 @@
+id = "moss-image/text-to-image-lora"
+name = "MOSS Image LoRA"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

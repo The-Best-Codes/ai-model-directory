@@ -1,0 +1,9 @@
+id = "flux-pro/v1/erase"
+name = "FLUX.1 Pro Erase"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -2,6 +2,9 @@ id = "alibaba/custom:happyhorse-1.1"
 name = "Happy Horse 1.1"
 release_date = "1782086400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

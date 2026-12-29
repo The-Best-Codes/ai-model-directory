@@ -1,6 +1,5 @@
 id = "alibaba/wan2.7-image-pro"
 name = "Wan2.7-Image-Pro"
-open_weights = true
 release_date = "1775001600"
 
 [features]

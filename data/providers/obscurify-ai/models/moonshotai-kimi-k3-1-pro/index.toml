@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-k3.1-pro"
 name = "Kimi K3.1 Pro"
+release_date = "1792778188"
 
 [features]
 attachment = true
@@ -10,8 +11,9 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.1508
-input = 1.3884
-output = 7.9079
+cache_read = 0.1417
+input = 1.339
+output = 7.4165

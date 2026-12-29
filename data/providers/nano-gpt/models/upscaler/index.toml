@@ -1,0 +1,9 @@
+id = "Upscaler"
+name = "Upscaler"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -1,19 +1,15 @@
 id = "text-embedding-ada-002"
 name = "text-embedding-ada-002"
-release_date = "1777315809"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
 
 [limit]
 context = 8192
+input = 8192
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.1
-output = 0

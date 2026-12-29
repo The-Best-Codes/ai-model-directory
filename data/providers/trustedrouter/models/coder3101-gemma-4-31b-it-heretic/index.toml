@@ -1,12 +1,11 @@
 id = "coder3101/gemma-4-31b-it-heretic"
-name = "Gemma 4 31B IT Heretic"
+name = "coder3101/gemma-4-31B-it-heretic"
 open_weights = false
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

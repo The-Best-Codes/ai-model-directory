@@ -1,6 +1,5 @@
 id = "alibaba/qwen3.7-text-embedding"
 name = "Qwen3.7-Text-Embedding"
-open_weights = true
 release_date = "1785456000"
 
 [features]

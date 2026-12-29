@@ -26,14 +26,46 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const capabilitiesResponseSchema = z.object({
+  models: z.record(z.string(), z.object({ caps: z.array(z.string()) })),
+});
 
 type ApiModel = z.infer<typeof apiModelSchema>;
+type CatalogCapabilities = z.infer<typeof capabilitiesResponseSchema>["models"];
 
 function dollarsPerMillion(microDollars: number) {
   return microDollars > 0
     ? new Decimal(microDollars).div(microDollarsPerDollar).toNumber()
     : undefined;
+}
+
+function outputLimit(model: ApiModel) {
+  const context = integerGreaterThanZero(model.phase.context_window);
+  const output = integerGreaterThanZero(model.phase.max_output);
+
+  return output !== undefined && output === context ? undefined : output;
+}
+
+function supportsReasoning(model: ApiModel, catalog: CatalogCapabilities) {
+  if (hasAnyString(model.phase.tags, "reasoning")) {
+    return true;
+  }
+
+  return catalog[model.id]?.caps.includes("reasoning");
+}
+
+async function fetchCatalogCapabilities(): Promise<CatalogCapabilities> {
+  const response = await fetchJson(
+    "https://router.phase.xyz/model-capabilities.json",
+    {
+      schema: capabilitiesResponseSchema,
+      label: "Phase Router model capabilities error",
+    },
+  );
+
+  return response.models;
 }
 
 function modalitiesFor(model: ApiModel) {
@@ -49,6 +81,7 @@ function modalitiesFor(model: ApiModel) {
         output: ["text" as const],
       };
     case "embeddings":
+    case "rerank":
       return { input: ["text" as const] };
     case "image":
       return { input: ["text" as const], output: ["image" as const] };
@@ -62,6 +95,7 @@ function modalitiesFor(model: ApiModel) {
     case "asr":
       return { input: ["audio" as const], output: ["text" as const] };
     case "tts":
+    case "music":
       return { input: ["text" as const], output: ["audio" as const] };
     default:
       return undefined;
@@ -72,7 +106,7 @@ export const phaseProvider: ProviderDefinition = {
   name: "phase",
   outputDirectory: "data/providers/phase/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson("https://router.phase.xyz/v1/models", {
       schema: responseSchema,
@@ -85,6 +119,13 @@ export const phaseProvider: ProviderDefinition = {
 
     progress?.tick(`router.phase.xyz/v1/models (${models.length})`, true);
 
+    const catalog = await fetchCatalogCapabilities();
+
+    progress?.tick(
+      `router.phase.xyz/model-capabilities.json (${Object.keys(catalog).length})`,
+      true,
+    );
+
     return models.map((model) => {
       const details = model.phase;
       const capabilities = details.capabilities;
@@ -95,12 +136,12 @@ export const phaseProvider: ProviderDefinition = {
         name: details.display_name ?? model.id,
         features:
           details.kind === "chat"
-            ? {
+            ? compactObject({
                 attachment: hasAnyString(capabilities, "vision"),
-                reasoning: hasAnyString(details.tags, "reasoning"),
+                reasoning: supportsReasoning(model, catalog),
                 tool_call: hasAnyString(capabilities, "tools"),
                 structured_output: hasAnyString(capabilities, "json_mode"),
-              }
+              })
             : undefined,
         pricing: tokenPriced
           ? compactObject({
@@ -110,7 +151,7 @@ export const phaseProvider: ProviderDefinition = {
           : undefined,
         limit: compactObject({
           context: integerGreaterThanZero(details.context_window),
-          output: integerGreaterThanZero(details.max_output),
+          output: outputLimit(model),
         }),
         modalities: modalitiesFor(model),
       });

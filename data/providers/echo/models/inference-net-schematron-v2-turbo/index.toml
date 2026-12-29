@@ -1,0 +1,22 @@
+id = "inference-net/schematron-v2-turbo"
+name = "Inference.net: Schematron V2 Turbo"
+open_weights = true
+release_date = "1789171200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.03
+output = 0.15

@@ -1,11 +1,7 @@
 id = "xiaomi/mimo-v2.6-flash"
 name = "xiaomi/mimo-v2.6-flash"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

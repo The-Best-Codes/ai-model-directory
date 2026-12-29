@@ -3,6 +3,7 @@ name = "auto/nvidia/nemotron-3.5-lightning-30b-a3b/europe"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0305045201339
-cache_write = 0.0610079721076
-input = 0.0610079721076
-output = 0.24403188843
+cache_read = 0.03
+input = 0.06
+output = 0.24

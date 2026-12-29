@@ -1,13 +1,9 @@
 id = "mistralai/devstral-2-123b"
-name = "Devstral 2 123B"
+name = "devstral-2-123b"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 4096

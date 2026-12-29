@@ -1,7 +1,5 @@
 id = "minimax/h3-max/insert-video"
 name = "H3 Max Insert Video"
-open_weights = true
-release_date = "1796860800"
 
 [features]
 attachment = true

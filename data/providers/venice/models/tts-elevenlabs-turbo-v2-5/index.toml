@@ -1,0 +1,10 @@
+id = "tts-elevenlabs-turbo-v2-5"
+name = "ElevenLabs Turbo v2.5"
+release_date = "1776384000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

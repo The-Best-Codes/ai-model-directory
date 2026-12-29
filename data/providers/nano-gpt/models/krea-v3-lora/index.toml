@@ -1,0 +1,9 @@
+id = "krea/v3/lora"
+name = "Krea 3 LoRA"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

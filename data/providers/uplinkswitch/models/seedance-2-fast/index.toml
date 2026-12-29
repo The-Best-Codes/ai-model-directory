@@ -1,0 +1,6 @@
+id = "seedance-2-fast"
+name = "Seedance 2 Fast"
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

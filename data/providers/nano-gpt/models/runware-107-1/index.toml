@@ -1,0 +1,9 @@
+id = "runware:107@1"
+name = "Flux 1 Krea Dev"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

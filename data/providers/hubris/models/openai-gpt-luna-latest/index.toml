@@ -1,6 +1,5 @@
 id = "~openai/gpt-luna-latest"
 name = "OpenAI: GPT Luna Latest"
-release_date = "1798416127"
 
 [features]
 attachment = true

@@ -1,12 +1,9 @@
 id = "nvidia/acemath-7b-instruct"
-name = "AceMath 7B Instruct"
+name = "nvidia/AceMath-7B-Instruct"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

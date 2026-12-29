@@ -1,9 +1,11 @@
 id = "claude-sonnet-5.5"
 name = "Claude Sonnet 5.5"
+release_date = "1790618686"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000

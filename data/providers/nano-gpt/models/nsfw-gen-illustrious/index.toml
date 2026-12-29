@@ -1,0 +1,9 @@
+id = "nsfw-gen-illustrious"
+name = "Animagine XL 4.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

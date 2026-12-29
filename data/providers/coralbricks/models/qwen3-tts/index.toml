@@ -1,0 +1,10 @@
+id = "qwen3-tts"
+name = "Qwen3-TTS"
+open_weights = true
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

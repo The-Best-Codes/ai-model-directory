@@ -1,0 +1,9 @@
+id = "minimax-h3/reference-to-video"
+name = "MiniMax H3 Reference-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

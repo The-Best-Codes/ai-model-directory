@@ -2,6 +2,7 @@ id = "claude-opus-5-thinking-cheap:payg"
 name = "Claude Opus 5 Thinking Cheap (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,9 +11,10 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4631
-input = 1.8521
-output = 9.2605
+cache_read = 0.4428
+input = 1.7711
+output = 8.8552

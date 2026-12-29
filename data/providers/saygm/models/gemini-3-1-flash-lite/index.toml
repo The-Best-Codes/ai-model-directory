@@ -1,15 +1,20 @@
 id = "gemini-3.1-flash-lite"
-name = "gemini-3.1-flash-lite"
+name = "Gemini 3.1 Flash Lite"
 
 [features]
 attachment = true
 tool_call = true
 
+[limit]
+context = 1048576
+output = 65536
+
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0193125
-input = 0.193125
-output = 1.15875
+cache_read = 0.012875
+input = 0.12875
+input_audio = 0.2575
+output = 0.7725

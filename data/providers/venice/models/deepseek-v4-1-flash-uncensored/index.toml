@@ -1,5 +1,6 @@
 id = "deepseek-v4-1-flash-uncensored"
 name = "DeepSeek V4.1 Flash Uncensored"
+open_weights = true
 release_date = "1792713600"
 
 [features]

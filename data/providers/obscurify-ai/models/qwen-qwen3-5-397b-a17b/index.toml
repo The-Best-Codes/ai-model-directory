@@ -1,5 +1,6 @@
 id = "qwen/qwen3.5-397b-a17b"
 name = "Qwen3.5 397B A17B"
+release_date = "1771200000"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.286

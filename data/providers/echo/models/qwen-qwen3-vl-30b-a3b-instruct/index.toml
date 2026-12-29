@@ -1,0 +1,22 @@
+id = "qwen/qwen3-vl-30b-a3b-instruct"
+knowledge_cutoff = "1743379200"
+name = "Qwen: Qwen3 VL 30B A3B Instruct"
+open_weights = true
+release_date = "1759708800"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0.6

@@ -3,6 +3,7 @@ name = "auto/nvidia/nemotron-3.5-super-vl"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -11,3 +12,8 @@ context = 262144
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.06
+input = 0.3
+output = 0.9

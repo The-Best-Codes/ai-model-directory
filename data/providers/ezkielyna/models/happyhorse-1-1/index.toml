@@ -1,2 +1,15 @@
 id = "happyhorse-1.1"
-name = "happyhorse-1.1"
+name = "Alibaba: HappyHorse 1.1"
+open_weights = false
+release_date = "1782269643"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "~moonshotai/kimi-pro-latest:tee"
 name = "MoonshotAI: Kimi Pro Latest (TEE)"
-release_date = "1798366794"
 
 [features]
 attachment = true

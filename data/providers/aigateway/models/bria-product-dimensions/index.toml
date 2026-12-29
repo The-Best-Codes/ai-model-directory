@@ -1,7 +1,5 @@
 id = "bria/product-dimensions"
 name = "Bria Product Dimensions"
-open_weights = true
-release_date = "1784246400"
 
 [features]
 attachment = true

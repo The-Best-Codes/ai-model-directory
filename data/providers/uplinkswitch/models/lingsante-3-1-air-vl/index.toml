@@ -1,5 +1,0 @@
-id = "lingsante-3.1-air-vl"
-name = "lingsante-3.1-air-vl"
-
-[features]
-tool_call = true

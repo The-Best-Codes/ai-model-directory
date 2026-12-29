@@ -1,0 +1,17 @@
+id = "baseten/groundhog-1"
+name = "Baseten: Groundhog 1"
+open_weights = true
+release_date = "1795210420"
+
+[features]
+attachment = true
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.035
+output = 0

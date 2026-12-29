@@ -1,13 +1,12 @@
 id = "moondream/moondream3.1-9B-A2B"
 name = "moondream3.1-9B-A2B"
-open_weights = true
+release_date = "1783382400"
 
 [features]
 attachment = true
 
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
 input = [ "image", "text" ]

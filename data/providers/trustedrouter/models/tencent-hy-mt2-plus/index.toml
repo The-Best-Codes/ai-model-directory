@@ -1,13 +1,9 @@
 id = "tencent/hy-mt2-plus"
-name = "Hy MT3 Plus"
+name = "Hy-MT3-Plus"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192

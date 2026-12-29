@@ -1,0 +1,6 @@
+id = "mistral/voxtral-mini-transcribe-3-0"
+name = "mistral/voxtral-mini-transcribe-3-0"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

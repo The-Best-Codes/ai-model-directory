@@ -1,6 +1,5 @@
 id = "openrouter/sao10k/l3-lunaris-8b"
 name = "Sao10K: Llama 3 8B Lunaris"
-release_date = "1788039866"
 
 [features]
 attachment = false
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 8192
-output = 7372
 
 [modalities]
 input = [ "text" ]

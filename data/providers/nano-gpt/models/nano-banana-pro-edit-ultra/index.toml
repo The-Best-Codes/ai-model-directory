@@ -1,0 +1,9 @@
+id = "nano-banana-pro-edit-ultra"
+name = "Nano Banana Pro Ultra Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

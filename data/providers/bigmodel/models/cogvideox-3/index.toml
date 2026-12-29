@@ -1,0 +1,7 @@
+id = "cogvideox-3"
+name = "CogVideoX-3"
+release_date = "1752537600"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

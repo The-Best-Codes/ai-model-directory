@@ -1,6 +1,5 @@
 id = "deepseek-v4-flash-0731:thinking"
 name = "deepseek-v4-flash-0731:thinking"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.015027165
-input = 0.06010866
-output = 0.18032598
+cache_read = 0.01500429
+input = 0.06001716
+output = 0.18005148

@@ -1,0 +1,9 @@
+id = "minimax/h3-max/multi-angle/image-to-video"
+name = "MiniMax H3 Max Multi Angle"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

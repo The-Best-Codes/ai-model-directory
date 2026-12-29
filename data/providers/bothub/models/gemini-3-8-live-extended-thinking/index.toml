@@ -1,9 +1,0 @@
-id = "gemini-3.8-live-extended-thinking"
-name = "Gemini 3.8 Live Extended Thinking"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

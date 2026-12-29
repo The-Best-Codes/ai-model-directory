@@ -6,6 +6,7 @@ release_date = "1794700800"
 attachment = false
 reasoning = false
 structured_output = false
+temperature = false
 tool_call = false
 
 [limit]

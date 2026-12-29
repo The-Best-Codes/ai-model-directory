@@ -1,0 +1,12 @@
+id = "hexgrad/kokoro-82m"
+name = "hexgrad: Kokoro 82M"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,15 +1,20 @@
 id = "gemma-4-31b-turbo-tee"
-name = "Gemma 4 31B turbo"
+name = "Gemma 4 31B turbo (TEE)"
+open_weights = true
 
 [features]
 attachment = true
 tool_call = true
+
+[limit]
+context = 131072
+output = 65536
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0708
-input = 0.12
-output = 0.37
+cache_read = 0.0692778
+input = 0.11742
+output = 0.362045

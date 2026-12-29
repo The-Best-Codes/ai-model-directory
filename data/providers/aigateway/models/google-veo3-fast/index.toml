@@ -1,7 +1,6 @@
 id = "google/veo3-fast"
 name = "Veo 3 Fast"
-open_weights = true
-release_date = "1794873600"
+release_date = "1753920000"
 
 [features]
 attachment = false

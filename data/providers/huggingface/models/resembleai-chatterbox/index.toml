@@ -1,0 +1,7 @@
+id = "ResembleAI/chatterbox"
+name = "ResembleAI/chatterbox"
+release_date = "1745496213"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

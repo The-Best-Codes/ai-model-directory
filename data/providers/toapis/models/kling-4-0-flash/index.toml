@@ -1,2 +1,5 @@
 id = "kling-4.0-flash"
 name = "Kling v4 Flash"
+
+[modalities]
+output = [ "video" ]

@@ -1,12 +1,9 @@
 id = "unsloth/gemma-3-12b-it"
-name = "unsloth/gemma-3-12b-it"
+name = "Gemma 3 12B It"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.2
 output = 0.8

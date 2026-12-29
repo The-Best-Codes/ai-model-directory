@@ -1,0 +1,10 @@
+id = "gemini-omni-flash-1-1-video-to-video"
+name = "Gemini Omni Flash 1.1 Edit"
+release_date = "1787788800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

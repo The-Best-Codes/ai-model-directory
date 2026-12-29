@@ -1,6 +1,5 @@
 id = "greenpt/glm-5.2-honey-lite"
 name = "greenpt/glm-5.2-honey-lite"
-release_date = "1791839241"
 
 [features]
 attachment = false
@@ -16,6 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.293617398379
-input = 1.17446959352
-output = 4.69787837406
+cache_read = 0.294112614116
+input = 1.17645045646
+output = 4.70580182585

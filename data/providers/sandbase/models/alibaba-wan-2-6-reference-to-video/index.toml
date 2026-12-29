@@ -3,5 +3,5 @@ name = "Wan 2.6 Reference to Video"
 release_date = "1765861681"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

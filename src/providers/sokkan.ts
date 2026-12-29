@@ -49,6 +49,7 @@ export const sokkanProvider: ProviderDefinition = {
       compactObject({
         id: model.id,
         name: model.name ?? model.id,
+        open_weights: true,
         pricing: compactObject({
           input: price(model.pricing.prompt),
           output: price(model.pricing.completion),

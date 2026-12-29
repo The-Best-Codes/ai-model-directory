@@ -1,5 +1,4 @@
 id = "NeoHorse-Jev-4B"
-last_updated = "1792582142"
 name = "NeoHorse-Jev-4B"
 release_date = "1790680280"
 
@@ -11,8 +10,6 @@ context = 32000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "text" ]
 
 [pricing]
-input = 0.014959434
-output = 0
+input = 0.014964634

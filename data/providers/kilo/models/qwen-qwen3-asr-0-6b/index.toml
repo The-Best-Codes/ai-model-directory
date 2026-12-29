@@ -1,0 +1,10 @@
+id = "qwen/qwen3-asr-0.6b"
+name = "Qwen: Qwen3 ASR 0.6B"
+release_date = "1786591833"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

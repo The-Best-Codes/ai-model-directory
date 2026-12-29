@@ -1,5 +1,8 @@
 id = "bria/ad-delayer"
 name = "Ad Delayer"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image" ]

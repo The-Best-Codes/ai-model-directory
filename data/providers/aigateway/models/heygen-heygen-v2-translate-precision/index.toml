@@ -1,7 +1,5 @@
 id = "heygen/heygen-v2-translate-precision"
 name = "Heygen V2 Translate Precision"
-open_weights = true
-release_date = "1794355200"
 
 [features]
 attachment = true

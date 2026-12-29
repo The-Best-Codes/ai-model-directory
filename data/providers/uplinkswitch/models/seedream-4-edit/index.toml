@@ -1,0 +1,6 @@
+id = "seedream-4-edit"
+name = "Seedream 4 Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

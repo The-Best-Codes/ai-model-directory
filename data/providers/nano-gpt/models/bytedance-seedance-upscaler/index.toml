@@ -1,0 +1,9 @@
+id = "bytedance-seedance-upscaler"
+name = "Seedance Upscaler"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

@@ -2,10 +2,6 @@ id = "Bria/remove_background"
 name = "Bria/remove_background"
 release_date = "1756734102"
 
-[features]
-attachment = false
-reasoning = false
-
 [modalities]
-input = [ "text" ]
+input = [ "image" ]
 output = [ "image" ]

@@ -1,0 +1,13 @@
+id = "pixelcut/pixelcut-expand"
+name = "Pixelcut Expand"
+release_date = "1797531282"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

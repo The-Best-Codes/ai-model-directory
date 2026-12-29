@@ -2,11 +2,7 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  nonNegativeNumber,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import {
   filterModalities,
   hasAnyString,
@@ -19,7 +15,6 @@ const routingRoutes = new Set(["router", "alias"]);
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().nullish(),
-  created: z.number().nullish(),
   route: z.string().nullish(),
   available: z.boolean().nullish(),
   context_length: z.number().nullish(),
@@ -50,6 +45,16 @@ const responseSchema = z.object({ data: z.array(apiModelSchema) });
 
 type ApiModel = z.infer<typeof apiModelSchema>;
 
+function outputLimit(model: ApiModel, context: number | undefined) {
+  const output = integerGreaterThanZero(
+    model.top_provider?.max_completion_tokens,
+  );
+
+  return output !== undefined && context !== undefined && output >= context
+    ? undefined
+    : output;
+}
+
 function isConcreteModel(model: ApiModel) {
   return model.available !== false && !routingRoutes.has(model.route ?? "");
 }
@@ -67,33 +72,41 @@ export const synapProvider: ProviderDefinition = {
 
     const models = response.data.filter(isConcreteModel);
 
+    if (models.length === 0) {
+      throw new Error("Synap API returned no available models");
+    }
+
     progress?.tick(`synap402.com/v1/models (${models.length})`, true);
 
     return models.map((model) => {
       const inputModalities = model.architecture?.input_modalities;
-      const parameters = model.supported_parameters;
+      const parameters = model.supported_parameters?.length
+        ? model.supported_parameters
+        : undefined;
+      const context = integerGreaterThanZero(
+        model.top_provider?.context_length ?? model.context_length,
+      );
 
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
-          attachment: hasAttachmentSource(inputModalities) ?? false,
+          attachment: hasAttachmentSource(inputModalities),
           reasoning:
             model.reasoning_mandatory === true ||
-            hasAnyString(
-              parameters,
-              "reasoning",
-              "reasoning_effort",
-              "include_reasoning",
-            ),
-          tool_call: hasAnyString(parameters, "tools", "tool_choice"),
-          structured_output: hasAnyString(
-            parameters,
-            "structured_outputs",
-            "response_format",
-          ),
-          temperature: hasAnyString(parameters, "temperature"),
+            (parameters &&
+              hasAnyString(
+                parameters,
+                "reasoning",
+                "reasoning_effort",
+                "include_reasoning",
+              )),
+          tool_call:
+            parameters && hasAnyString(parameters, "tools", "tool_choice"),
+          structured_output:
+            parameters &&
+            hasAnyString(parameters, "structured_outputs", "response_format"),
+          temperature: parameters && hasAnyString(parameters, "temperature"),
         }),
         pricing: compactObject({
           input: nonNegativeNumber(model.pricing?.prompt_per_million),
@@ -103,12 +116,8 @@ export const synapProvider: ProviderDefinition = {
           ),
         }),
         limit: compactObject({
-          context: integerGreaterThanZero(
-            model.top_provider?.context_length ?? model.context_length,
-          ),
-          output: integerGreaterThanZero(
-            model.top_provider?.max_completion_tokens,
-          ),
+          context,
+          output: outputLimit(model, context),
         }),
         modalities: compactObject({
           input: filterModalities(inputModalities),

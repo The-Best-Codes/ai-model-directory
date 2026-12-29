@@ -14,6 +14,7 @@ const responseSchema = z.object({ data: z.array(apiModelSchema) });
 export const beeProvider: ProviderDefinition = {
   name: "bee",
   outputDirectory: "data/providers/bee/models",
+  paused: true,
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 

@@ -2,10 +2,18 @@ id = "motif-technologies/motif-3"
 name = "Motif 3"
 release_date = "1794355200"
 
+[features]
+structured_output = true
+
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.06348
+input = 0.3174
+output = 1.2696
+reasoning = 1.2696

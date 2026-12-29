@@ -16,7 +16,3 @@ output = 131072
 [modalities]
 input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-input = 4.35
-output = 8.7

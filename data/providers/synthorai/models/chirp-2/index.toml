@@ -1,2 +1,9 @@
 id = "chirp-2"
-name = "chirp-2"
+name = "Chirp 2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

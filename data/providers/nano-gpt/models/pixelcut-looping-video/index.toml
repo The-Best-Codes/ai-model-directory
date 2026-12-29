@@ -1,0 +1,9 @@
+id = "pixelcut/looping-video"
+name = "Pixelcut Looping Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

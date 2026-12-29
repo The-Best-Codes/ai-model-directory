@@ -1,6 +1,5 @@
 id = "openrouter/baidu/ernie-light-dt-1.0-intl"
 name = "Baidu: ERNIE-Light-DT-1.0"
-release_date = "1794370213"
 
 [features]
 attachment = false

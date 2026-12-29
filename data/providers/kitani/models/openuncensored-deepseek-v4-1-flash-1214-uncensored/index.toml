@@ -1,5 +1,6 @@
 id = "openuncensored/deepseek-v4.1-flash-1214-uncensored"
 name = "DeepSeek V4.1 Flash 1214 Uncensored"
+open_weights = true
 
 [features]
 attachment = false
@@ -15,5 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.02
 input = 0.2
 output = 0.75

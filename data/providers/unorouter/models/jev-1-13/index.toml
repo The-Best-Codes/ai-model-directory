@@ -1,16 +1,14 @@
 id = "jev-1.13"
-name = "jev-1.13"
+name = "TypeSafe: Jev 1.13"
+open_weights = false
 release_date = "1789689600"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = true
-tool_call = false
 
 [limit]
-context = 64000
-input = 64000
+context = 32000
+input = 32000
 
 [modalities]
 input = [ "text" ]

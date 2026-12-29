@@ -3,6 +3,7 @@ name = "scaleway/openai/gpt-oss-120b"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,5 +14,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.160224036
-output = 0.640896144
+input = 0.1602
+output = 0.6407

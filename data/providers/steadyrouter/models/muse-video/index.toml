@@ -1,2 +1,5 @@
 id = "muse-video"
 name = "muse-video"
+
+[modalities]
+output = [ "video" ]

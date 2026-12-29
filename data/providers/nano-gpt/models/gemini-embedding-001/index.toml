@@ -1,0 +1,8 @@
+id = "gemini-embedding-001"
+name = "Gemini Embedding 001"
+
+[limit]
+context = 2048
+
+[pricing]
+input = 0.15

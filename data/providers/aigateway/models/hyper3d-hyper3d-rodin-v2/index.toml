@@ -1,7 +1,5 @@
 id = "hyper3d/hyper3d-rodin-v2"
 name = "Hyper3d Rodin V2"
-open_weights = true
-release_date = "1795132800"
 
 [features]
 attachment = true

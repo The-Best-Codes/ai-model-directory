@@ -1,12 +1,9 @@
 id = "nousresearch/hermes-3-llama-3.2-3b"
-name = "Hermes 3 Llama 3.2 3B"
+name = "NousResearch/Hermes-3-Llama-3.2-3B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

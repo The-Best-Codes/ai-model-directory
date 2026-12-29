@@ -1,13 +1,12 @@
 id = "mistral/mistral-7b-instruct-v0.2-lora"
 name = "mistral-7b-instruct-v0.2-lora"
-open_weights = true
+release_date = "1711929600"
 
 [features]
 attachment = false
 
 [limit]
 context = 15000
-output = 15000
 
 [modalities]
 input = [ "text" ]

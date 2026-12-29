@@ -1,10 +1,10 @@
 id = "grok-3-mini"
-name = "grok-3-mini"
+last_updated = "1717200000"
+name = "Grok 3 Mini"
+release_date = "1717200000"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.25

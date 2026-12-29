@@ -1,11 +1,10 @@
 id = "happyhorse-1.0-t2v"
-name = "happyhorse-1.0-t2v"
+name = "Happyhorse 1.0 T2v"
+open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "video" ]

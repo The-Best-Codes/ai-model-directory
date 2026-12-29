@@ -1,9 +1,6 @@
 id = "flux-schnell"
 name = "flux-schnell"
 
-[limit]
-context = 2048
-
 [modalities]
 input = [ "text" ]
 output = [ "image" ]

@@ -1,0 +1,13 @@
+id = "black-forest-labs/flux-3-image-klein"
+name = "Black Forest Labs: FLUX 3 Image Klein"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

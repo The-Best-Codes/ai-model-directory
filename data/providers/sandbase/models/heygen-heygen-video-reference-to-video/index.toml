@@ -3,5 +3,5 @@ name = "HeyGen Video Reference to Video"
 release_date = "1792616476"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

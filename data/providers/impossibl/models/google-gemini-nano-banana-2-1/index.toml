@@ -3,14 +3,14 @@ name = "Nano Banana 2.1"
 release_date = "1791244800"
 
 [features]
-attachment = false
+attachment = true
 tool_call = false
 
 [limit]
 context = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

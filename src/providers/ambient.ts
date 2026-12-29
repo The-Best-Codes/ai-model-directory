@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -6,10 +7,11 @@ import {
   integerGreaterThanZero,
   nonNegativeNumber,
   pricePerMillion,
-  timestampFromUnixSeconds,
 } from "../lib/model.ts";
 import { filterModalities, hasAnyString } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
+
+const placeholderOutputShare = new Decimal("0.9");
 
 const apiPriceSchema = z.object({
   input: z.number().nullish(),
@@ -21,17 +23,17 @@ const apiPriceSchema = z.object({
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().nullish(),
-  created: z.number().nullish(),
+  hugging_face_id: z.string().nullish(),
   input_modalities: z.array(z.string()).nullish(),
   output_modalities: z.array(z.string()).nullish(),
   context_length: z.number().nullish(),
   max_output_length: z.number().nullish(),
   pricing: apiPriceSchema.nullish(),
   supported_features: z.array(z.string()).nullish(),
-  is_ready: z.boolean().nullish(),
+  supported_sampling_parameters: z.array(z.string()).nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 const controlCharacterPattern = /[\u0000-\u001f\u007f]/g;
 
@@ -40,6 +42,24 @@ function sanitizeName(value: string | null | undefined): string | undefined {
 
   const sanitized = value.replace(controlCharacterPattern, "").trim();
   return sanitized.length > 0 ? sanitized : undefined;
+}
+
+function outputLimit(
+  context: number | undefined,
+  output: number | undefined,
+): number | undefined {
+  if (context === undefined || output === undefined) return output;
+
+  return new Decimal(context).mul(placeholderOutputShare).floor().lte(output)
+    ? undefined
+    : output;
+}
+
+function supports(
+  values: readonly string[] | null | undefined,
+  expected: string,
+): boolean | undefined {
+  return values?.length ? hasAnyString(values, expected) : undefined;
 }
 
 export const ambientProvider: ProviderDefinition = {
@@ -55,42 +75,47 @@ export const ambientProvider: ProviderDefinition = {
 
     progress?.tick(`api.ambient.xyz/v1/models (${response.data.length})`, true);
 
-    return response.data
-      .filter((model) => model.is_ready !== false)
-      .map((model) => {
-        const inputModalities = filterModalities(model.input_modalities);
-        const outputModalities = filterModalities(model.output_modalities);
-        const features = model.supported_features ?? [];
-        const pricing = model.pricing;
+    return response.data.map((model) => {
+      const inputModalities = filterModalities(model.input_modalities);
+      const outputModalities = filterModalities(model.output_modalities);
+      const features = model.supported_features;
+      const pricing = model.pricing;
+      const context = integerGreaterThanZero(model.context_length);
 
-        return compactObject({
-          id: model.id,
-          name: sanitizeName(model.name) ?? model.id,
-          release_date: timestampFromUnixSeconds(model.created ?? undefined),
-          features: compactObject({
-            attachment:
-              inputModalities?.some(
-                (modality: string) => modality !== "text",
-              ) ?? undefined,
-            reasoning: hasAnyString(features, "reasoning"),
-            structured_output: hasAnyString(features, "structured_outputs"),
-            tool_call: hasAnyString(features, "tools"),
-          }),
-          pricing: compactObject({
-            input: nonNegativeNumber(pricing?.input),
-            output: nonNegativeNumber(pricing?.output),
-            cache_read: pricePerMillion(pricing?.input_cache_read),
-            cache_write: pricePerMillion(pricing?.input_cache_write),
-          }),
-          limit: compactObject({
-            context: integerGreaterThanZero(model.context_length),
-            output: integerGreaterThanZero(model.max_output_length),
-          }),
-          modalities: compactObject({
-            input: inputModalities,
-            output: outputModalities,
-          }),
-        });
+      return compactObject({
+        id: model.id,
+        name: sanitizeName(model.name) ?? model.id,
+        open_weights: model.hugging_face_id ? true : undefined,
+        features: compactObject({
+          attachment:
+            inputModalities?.some((modality: string) => modality !== "text") ??
+            undefined,
+          reasoning: supports(features, "reasoning"),
+          structured_output: supports(features, "structured_outputs"),
+          tool_call: supports(features, "tools"),
+          temperature: supports(
+            model.supported_sampling_parameters,
+            "temperature",
+          ),
+        }),
+        pricing: compactObject({
+          input: nonNegativeNumber(pricing?.input),
+          output: nonNegativeNumber(pricing?.output),
+          cache_read: pricePerMillion(pricing?.input_cache_read),
+          cache_write: pricePerMillion(pricing?.input_cache_write) || undefined,
+        }),
+        limit: compactObject({
+          context,
+          output: outputLimit(
+            context,
+            integerGreaterThanZero(model.max_output_length),
+          ),
+        }),
+        modalities: compactObject({
+          input: inputModalities,
+          output: outputModalities,
+        }),
       });
+    });
   },
 };

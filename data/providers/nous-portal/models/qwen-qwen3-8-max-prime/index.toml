@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-max-prime"
 name = "Qwen: Qwen3.8 Max Prime"
+open_weights = false
 release_date = "1790191228"
 
 [features]

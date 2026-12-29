@@ -1,0 +1,9 @@
+id = "minimax-h3/image-edit"
+name = "MiniMax H3 Image Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

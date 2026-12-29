@@ -1,12 +1,10 @@
 id = "qwen/qwen3.7-max"
-name = "Qwen3.7 Max"
+name = "Qwen/Qwen3.7-Max"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

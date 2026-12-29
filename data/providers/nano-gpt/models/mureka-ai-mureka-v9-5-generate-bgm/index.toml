@@ -1,0 +1,9 @@
+id = "mureka-ai/mureka-v9.5/generate-bgm"
+name = "Mureka v9.5 Generate BGM"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

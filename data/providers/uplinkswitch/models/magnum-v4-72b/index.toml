@@ -1,2 +1,16 @@
 id = "magnum-v4-72b"
-name = "magnum-v4-72b"
+name = "Magnum v4 72B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 10
+output = 20

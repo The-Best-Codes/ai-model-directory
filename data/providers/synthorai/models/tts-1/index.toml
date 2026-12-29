@@ -1,5 +1,10 @@
 id = "tts-1"
 name = "TTS-1"
+release_date = "1699228800"
 
-[limit]
-input = 4096
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

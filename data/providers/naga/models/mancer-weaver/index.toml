@@ -1,0 +1,10 @@
+id = "mancer/weaver"
+name = "Weaver (alpha)"
+release_date = "1690934400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

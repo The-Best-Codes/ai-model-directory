@@ -1,17 +1,12 @@
 id = "microsoft/phi-3-mini-4k-instruct"
-name = "Phi 3 Mini 4K Instruct"
+name = "microsoft/Phi-3-mini-4k-instruct"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
 input = [ "text" ]

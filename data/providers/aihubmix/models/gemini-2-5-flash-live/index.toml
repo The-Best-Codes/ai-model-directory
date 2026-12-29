@@ -1,11 +1,16 @@
 id = "gemini-2.5-flash-live"
-name = "gemini-2.5-flash-live"
+name = "Gemini 2.5 Flash Live"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.5
+input_audio = 3
+output = 2
+output_audio = 12

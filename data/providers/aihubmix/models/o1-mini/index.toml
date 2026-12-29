@@ -1,12 +1,12 @@
 id = "o1-mini"
-name = "o1-mini"
+last_updated = "1735689600"
+name = "O1 Mini"
+release_date = "1735689600"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 1.5
-input = 3
-output = 12
+cache_read = 0.55
+input = 1.1
+output = 4.4

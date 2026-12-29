@@ -1,17 +1,19 @@
 id = "o3-mini"
-name = "o3-mini"
+last_updated = "1734652800"
+name = "O3 Mini"
+release_date = "1734652800"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-tool_call = false
 
 [limit]
 context = 200000
+output = 100000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.55

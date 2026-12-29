@@ -14,9 +14,5 @@ context = 1048576
 output = 65536
 
 [modalities]
-input = [ "audio", "file", "image", "text", "video" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-input = 0.75
-output = 3.75

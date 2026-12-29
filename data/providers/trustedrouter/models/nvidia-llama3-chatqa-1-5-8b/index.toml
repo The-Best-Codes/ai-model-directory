@@ -1,12 +1,9 @@
 id = "nvidia/llama3-chatqa-1.5-8b"
-name = "Llama3 ChatQA 1.5 8B"
+name = "nvidia/Llama3-ChatQA-1.5-8B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

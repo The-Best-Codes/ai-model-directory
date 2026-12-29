@@ -1,2 +1,13 @@
 id = "qwen-flash-uncensored"
-name = "qwen-flash-uncensored"
+name = "Uplink Uncensored Qwen Flash"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0704
+input = 0.16
+output = 1.28

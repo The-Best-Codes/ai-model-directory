@@ -1,5 +1,6 @@
 id = "whisper-large-v3-turbo"
 name = "Whisper Large v3 Turbo"
+open_weights = true
 release_date = "1727740800"
 
 [features]

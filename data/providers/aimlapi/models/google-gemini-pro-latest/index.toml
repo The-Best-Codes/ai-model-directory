@@ -2,10 +2,24 @@ id = "google/gemini-pro-latest"
 name = "Gemini Pro Latest"
 release_date = "1777248000"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1048576
 output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.2116
+cache_write = 0.39675
+input = 2.116
+input_audio = 2.116
+output = 12.696
+reasoning = 12.696

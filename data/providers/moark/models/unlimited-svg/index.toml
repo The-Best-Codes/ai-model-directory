@@ -1,15 +1,16 @@
 id = "Unlimited-SVG"
-last_updated = "1796355850"
 name = "Unlimited-SVG"
+open_weights = true
 release_date = "1796350585"
 
 [features]
-attachment = false
+attachment = true
+temperature = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.418864152
-output = 0.418864152
+input = 0.3352078016
+output = 0.3352078016

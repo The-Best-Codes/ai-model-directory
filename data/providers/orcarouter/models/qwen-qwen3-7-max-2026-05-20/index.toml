@@ -1,5 +1,6 @@
 id = "qwen/qwen3.7-max-2026-05-20"
 name = "Qwen3.7 Max (2026-05-20)"
+release_date = "1779235200"
 
 [features]
 attachment = false
@@ -14,5 +15,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.25
+cache_write = 1.563
 input = 1.25
 output = 3.75

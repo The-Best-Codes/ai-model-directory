@@ -1,5 +1,6 @@
 id = "qwen/qwen3.6-flash"
 name = "Qwen3.6 Flash"
+release_date = "1777261362"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.024375

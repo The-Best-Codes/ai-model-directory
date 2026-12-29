@@ -1,2 +1,6 @@
 id = "bytedance/doubao-seedance-2-0-mini-260615"
-name = "bytedance/doubao-seedance-2-0-mini-260615"
+name = "Seedance 2.0 Mini · 260615"
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

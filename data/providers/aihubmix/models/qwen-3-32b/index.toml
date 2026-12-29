@@ -1,10 +1,10 @@
 id = "qwen-3-32b"
-name = "qwen-3-32b"
+last_updated = "1745798400"
+name = "Qwen 3 32B"
+release_date = "1745798400"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.4

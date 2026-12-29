@@ -1,9 +1,11 @@
 id = "perplexity/sonar-pro"
 name = "Sonar Pro"
-release_date = "1776880304"
 
 [features]
 attachment = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 200000

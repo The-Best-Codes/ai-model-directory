@@ -1,12 +1,12 @@
 id = "d1.2"
 name = "D1.2"
+release_date = "1794861505"
 
 [features]
 attachment = true
 
 [limit]
 context = 65536
-output = 58982
 
 [modalities]
 input = [ "image", "text" ]

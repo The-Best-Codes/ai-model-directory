@@ -1,0 +1,13 @@
+id = "sourceful/riverflow-v2.6-pro"
+name = "Sourceful: Riverflow V2.6 Pro"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,6 +1,7 @@
 id = "openai/gpt-image-2.5-flare"
 name = "GPT Image 2.5 Flare"
 open_weights = false
+release_date = "1788998400"
 
 [features]
 attachment = false

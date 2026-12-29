@@ -2,7 +2,11 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
+import {
+  integerGreaterThanZero,
+  nonNegativeNumber,
+  pricePerMillion,
+} from "../lib/model.ts";
 import { filterModalities } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
@@ -25,13 +29,25 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const pricingResponseSchema = z.object({
+  models: z
+    .array(
+      z.object({
+        model: z.string(),
+        cache_read_per_million: z.number().nullish(),
+        cache_write_per_million: z.number().nullish(),
+      }),
+    )
+    .min(1),
+});
 
 export const routingRunProvider: ProviderDefinition = {
   name: "routing-run",
   outputDirectory: "data/providers/routing-run/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson("https://api.routing.run/v1/models", {
       schema: responseSchema,
@@ -40,7 +56,25 @@ export const routingRunProvider: ProviderDefinition = {
 
     progress?.tick(`api.routing.run/v1/models (${response.data.length})`, true);
 
+    const pricingResponse = await fetchJson(
+      "https://api.routing.run/v1/pricing",
+      {
+        schema: pricingResponseSchema,
+        label: "routing.run pricing API error",
+      },
+    );
+
+    progress?.tick(
+      `api.routing.run/v1/pricing (${pricingResponse.models.length})`,
+      true,
+    );
+
+    const cachePrices = new Map(
+      pricingResponse.models.map((price) => [price.model, price]),
+    );
+
     return response.data.map((model) => {
+      const cachePrice = cachePrices.get(model.id);
       const input = filterModalities(model.modalities.input);
       const output = filterModalities(model.modalities.output);
 
@@ -54,6 +88,8 @@ export const routingRunProvider: ProviderDefinition = {
         pricing: compactObject({
           input: pricePerMillion(model.pricing.prompt),
           output: pricePerMillion(model.pricing.completion),
+          cache_read: nonNegativeNumber(cachePrice?.cache_read_per_million),
+          cache_write: nonNegativeNumber(cachePrice?.cache_write_per_million),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.limit.context),

@@ -1,5 +1,6 @@
 id = "Lykon/dreamshaper-8"
 name = "DreamShaper-8"
+open_weights = true
 release_date = "1771036668"
 
 [features]

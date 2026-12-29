@@ -2,14 +2,14 @@ id = "gpt-4o-mini-transcribe"
 name = "GPT 4o Mini Transcribe"
 
 [features]
-attachment = false
+attachment = true
 
 [limit]
 context = 16000
 output = 2000
 
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
 output = [ "text" ]
 
 [pricing]

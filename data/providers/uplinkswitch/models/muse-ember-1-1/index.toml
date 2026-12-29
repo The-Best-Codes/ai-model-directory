@@ -1,2 +1,17 @@
 id = "muse-ember-1.1"
-name = "muse-ember-1.1"
+name = "Muse Ember 1.1"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0084
+input = 0.29624
+output = 1.4812

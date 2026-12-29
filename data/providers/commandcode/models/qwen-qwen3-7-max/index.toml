@@ -1,5 +1,20 @@
 id = "Qwen/Qwen3.7-Max"
 name = "Qwen 3.7 Max"
+release_date = "1779148800"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+cache_write = 3.13
+input = 2.5
+output = 7.5

@@ -1,0 +1,8 @@
+id = "vertex/google/text-multilingual-embedding-002"
+name = "vertex/google/text-multilingual-embedding-002"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.025

@@ -1,0 +1,16 @@
+id = "jev-1-16-0"
+name = "Jev 1.16 (System One)"
+release_date = "1797811200"
+
+[features]
+attachment = true
+
+[limit]
+input = 64000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.042
+output = 0

@@ -1,0 +1,9 @@
+id = "kling-lipsync-t2v"
+name = "Kling Lipsync T2V"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "recraft-v3-svg-edit"
+name = "Recraft SVG Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

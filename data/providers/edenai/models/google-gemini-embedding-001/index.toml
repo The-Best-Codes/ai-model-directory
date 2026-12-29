@@ -1,0 +1,19 @@
+id = "google/gemini-embedding-001"
+name = "google/gemini-embedding-001"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 20000
+input = 2048
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0

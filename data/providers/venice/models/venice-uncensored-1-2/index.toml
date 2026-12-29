@@ -1,5 +1,6 @@
 id = "venice-uncensored-1-2"
 name = "Venice Uncensored 1.2"
+open_weights = true
 release_date = "1775001600"
 
 [features]

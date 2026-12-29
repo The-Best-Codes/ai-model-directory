@@ -1,6 +1,7 @@
 id = "xai/grok-tts"
 name = "Grok TTS"
 open_weights = false
+release_date = "1780444800"
 
 [features]
 attachment = false

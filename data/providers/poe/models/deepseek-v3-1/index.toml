@@ -1,11 +1,8 @@
 id = "deepseek-v3.1"
 name = "DeepSeek-v3.1"
-release_date = "1783976464"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
 tool_call = true
 
 [limit]

@@ -1,11 +1,10 @@
 id = "gpt-6.2-astra"
 last_updated = "1795599634"
 name = "gpt-6.2-astra"
-release_date = "1794982235"
+release_date = "1794960000"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -14,7 +13,7 @@ context = 922000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.4

@@ -1,0 +1,10 @@
+id = "pplx-embed-v2-context-9b"
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.12

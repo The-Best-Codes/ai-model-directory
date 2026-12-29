@@ -1,6 +1,5 @@
 id = "ember-1"
 name = "Ember-1"
-release_date = "1793664000"
 
 [features]
 attachment = true

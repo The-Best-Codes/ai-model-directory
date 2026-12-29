@@ -1,0 +1,9 @@
+id = "seedream-5-alternative/edit"
+name = "Seedream 5 Alternative Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,7 +1,6 @@
 id = "tensorx/qwen/qwen3.8-27b"
 name = "tensorx/qwen/qwen3.8-27b"
 open_weights = true
-release_date = "1787003349"
 
 [features]
 attachment = true

@@ -46,6 +46,7 @@ const responseSchema = z.object({ data: z.array(apiModelSchema) });
 export const hyperProvider: ProviderDefinition = {
   name: "hyper",
   outputDirectory: "data/providers/hyper/models",
+  paused: true,
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 

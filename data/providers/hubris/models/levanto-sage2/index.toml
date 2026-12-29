@@ -1,0 +1,15 @@
+id = "levanto/sage2"
+name = "Levanto: Sage2"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.153512930091
+output = 1.53440002334

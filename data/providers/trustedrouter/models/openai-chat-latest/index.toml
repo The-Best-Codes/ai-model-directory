@@ -1,12 +1,9 @@
 id = "openai/chat-latest"
-name = "Chat Latest"
+name = "chat-latest"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [modalities]

@@ -1,0 +1,9 @@
+id = "wan-25-extend-fast"
+name = "Wan 2.5 Extend Fast"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

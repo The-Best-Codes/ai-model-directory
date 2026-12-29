@@ -1,10 +1,8 @@
 id = "cc-kimi-k2-thinking"
-name = "cc-kimi-k2-thinking"
+name = "CC Kimi K2 Thinking"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.548

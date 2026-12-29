@@ -1,5 +1,10 @@
 id = "seed-tts-2.0"
 name = "BytePlus Seed TTS 2.0"
+release_date = "1760572800"
 
-[limit]
-input = 4096
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,9 +1,0 @@
-id = "gen3a_turbo"
-name = "Gen3A Turbo"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "video" ]

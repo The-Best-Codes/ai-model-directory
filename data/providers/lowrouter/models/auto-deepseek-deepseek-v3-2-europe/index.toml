@@ -12,3 +12,7 @@ output = 81920
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.961
+output = 2.8675

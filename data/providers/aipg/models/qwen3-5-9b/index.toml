@@ -4,6 +4,9 @@ name = "qwen3.5:9b"
 [features]
 attachment = true
 
+[limit]
+context = 4096
+
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]

@@ -1,5 +1,6 @@
 id = "gryphe/mythomax-l2-13b"
 name = "MythoMax 13B"
+release_date = "1688256000"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 4096
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.104

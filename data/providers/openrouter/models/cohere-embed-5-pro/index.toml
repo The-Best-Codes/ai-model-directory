@@ -1,0 +1,17 @@
+id = "cohere/embed-5-pro"
+name = "Cohere: Embed 5 Pro"
+open_weights = false
+release_date = "1793739016"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.12
+output = 0

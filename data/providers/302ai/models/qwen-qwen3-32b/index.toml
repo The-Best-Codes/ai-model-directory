@@ -1,12 +1,10 @@
 id = "Qwen/Qwen3-32B"
 last_updated = "1762164711"
 name = "Qwen/Qwen3-32B"
-release_date = "1750144909"
+release_date = "1750118400"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
@@ -14,7 +12,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.14
 output = 0.6

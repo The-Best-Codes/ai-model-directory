@@ -1,11 +1,8 @@
 id = "deepinfra/nvidia/Nemotron-3-Embed-8B"
-name = "deepinfra/nvidia/Nemotron-3-Embed-8B"
-release_date = "1788139672"
+name = "nvidia/Nemotron-3-Embed-8B"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
 
 [limit]
 context = 32768
@@ -14,6 +11,4 @@ context = 32768
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.035
-output = 0

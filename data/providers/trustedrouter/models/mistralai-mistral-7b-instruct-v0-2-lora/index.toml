@@ -1,13 +1,9 @@
 id = "mistralai/mistral-7b-instruct-v0.2-lora"
-name = "Mistral 7B Instruct v0.2 LoRA"
+name = "@cf/mistral/mistral-7b-instruct-v0.2-lora"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 15000

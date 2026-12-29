@@ -1,0 +1,24 @@
+id = "z-ai/glm-4.6"
+knowledge_cutoff = "1743465600"
+name = "Z.ai: GLM 4.6"
+open_weights = true
+release_date = "1759190400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 202752
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 0.5
+output = 2

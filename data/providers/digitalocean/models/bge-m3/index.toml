@@ -3,6 +3,9 @@ name = "Bge M3"
 open_weights = true
 release_date = "1774281224"
 
+[limit]
+context = 8192
+
 [modalities]
 input = [ "text" ]
 

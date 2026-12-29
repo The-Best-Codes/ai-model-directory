@@ -7,12 +7,13 @@ temperature = true
 
 [limit]
 context = 16000
+output = 8192
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.29918868
-input = 0.59837736
-output = 0.59837736
+cache_read = 0.29929268
+input = 0.59858536
+output = 0.59858536

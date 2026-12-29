@@ -1,5 +1,6 @@
 id = "ricursiveai/ripple-65b-preview"
 name = "Ripple 65B Preview"
+release_date = "1793818990"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.026

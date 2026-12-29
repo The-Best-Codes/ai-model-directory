@@ -1,0 +1,11 @@
+id = "stepfun/step-3.5-flash"
+name = "Step 3.5 Flash"
+open_weights = true
+release_date = "1769728337"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

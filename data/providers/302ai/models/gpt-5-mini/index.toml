@@ -1,11 +1,10 @@
 id = "gpt-5-mini"
 last_updated = "1798096198"
 name = "gpt-5-mini"
-release_date = "1754592698"
+release_date = "1754611200"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -14,10 +13,9 @@ context = 272000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.025
-cache_write = 0
 input = 0.25
 output = 2

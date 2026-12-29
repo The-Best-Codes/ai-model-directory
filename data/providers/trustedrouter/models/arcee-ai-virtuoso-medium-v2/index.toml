@@ -1,12 +1,9 @@
 id = "arcee-ai/virtuoso-medium-v2"
-name = "Virtuoso Medium v2"
+name = "arcee-ai/Virtuoso-Medium-v2"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

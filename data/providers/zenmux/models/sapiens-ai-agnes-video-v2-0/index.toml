@@ -1,0 +1,11 @@
+id = "sapiens-ai/agnes-video-v2.0"
+name = "Sapiens AI: Agnes Video V2.0"
+release_date = "1779667200"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

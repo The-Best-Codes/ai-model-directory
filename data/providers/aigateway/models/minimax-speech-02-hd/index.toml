@@ -1,6 +1,7 @@
 id = "minimax/speech-02-hd"
 name = "MiniMax Speech 02 HD"
 open_weights = false
+release_date = "1794787200"
 
 [features]
 attachment = false

@@ -1,3 +1,11 @@
 id = "MedAIBase/AntAngelMed:auto"
-name = "MedAIBase/AntAngelMed:auto"
-release_date = "1778513905"
+name = "AntAngelMed:auto"
+open_weights = true
+release_date = "1765440958"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

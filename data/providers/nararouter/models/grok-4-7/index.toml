@@ -3,7 +3,6 @@ name = "Grok 4.7"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 500000
@@ -13,6 +12,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0676388407297
-input = 0.167640769328
-output = 0.356675254063
+cache_read = 0.0677521533912
+input = 0.167921611245
+output = 0.35727277794

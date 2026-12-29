@@ -2,16 +2,20 @@ import { z } from "zod";
 
 import { markdownTables, parseScaledNumber } from "../lib/docs.ts";
 import { fetchJson, fetchText } from "../lib/http.ts";
-import { timestampFromUnixSeconds } from "../lib/model.ts";
+import {
+  timestampFromDateInput,
+  timestampFromUnixSeconds,
+} from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
 import type { ModelModality, ModelRecord } from "../schema.ts";
 import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const docsBaseUrl = "https://dev.meta.ai/docs";
+const researchBaseUrl = "https://research.meta.ai";
 
 const responseSchema = z.object({
-  data: z.array(z.object({ id: z.string(), created: z.number() })),
+  data: z.array(z.object({ id: z.string(), created: z.number() })).min(1),
 });
 
 const pricingKeys: Record<string, keyof NonNullable<ModelRecord["pricing"]>> = {
@@ -121,9 +125,10 @@ type FamilySpecs = {
   reasoning?: boolean;
   tool_call?: boolean;
   structured_output?: boolean;
+  temperature?: boolean;
 };
 
-function parseFamilyPage(page: string) {
+function parseFamilyPage(page: string, chatAcceptsTemperature: boolean) {
   const specs = new Map<string, FamilySpecs>();
   const rows = markdownTables(page).flat();
   const value = (pattern: RegExp) =>
@@ -133,6 +138,7 @@ function parseFamilyPage(page: string) {
     .flatMap((cells) => listedIds(cells[1]));
   const context = value(/^context window$/i);
   const output = value(/^max output$/i);
+  const supportsChat = /chat completions/i.test(value(/^endpoints$/i) ?? "");
 
   for (const id of ids) {
     specs.set(id, {
@@ -141,6 +147,7 @@ function parseFamilyPage(page: string) {
       reasoning: value(/^reasoning effort$/i) ? true : undefined,
       tool_call: /\[tool calling\]/i.test(page) ? true : undefined,
       structured_output: /\[structured output\]/i.test(page) ? true : undefined,
+      temperature: supportsChat && chatAcceptsTemperature ? true : undefined,
     });
   }
 
@@ -159,15 +166,68 @@ function familyPageSlugs(modelsPage: string): string[] {
   ];
 }
 
+function parseOverviewModalities(modelsPage: string) {
+  const [header, ...rows] =
+    markdownTables(modelsPage).find((table) =>
+      table[0]?.some((cell) => /^use case$/i.test(cell)),
+    ) ?? [];
+
+  return new Map(
+    rows.flatMap((row) =>
+      listedIds(columnValue(header ?? [], row, /^model$/i)).map(
+        (family) =>
+          [
+            family,
+            {
+              input: parseModalityList(
+                columnValue(header ?? [], row, /^input$/i),
+              ),
+              output: parseModalityList(
+                columnValue(header ?? [], row, /^output$/i),
+              ),
+            },
+          ] as const,
+      ),
+    ),
+  );
+}
+
+async function fetchReleaseDate(
+  id: string,
+  sitemap: string,
+): Promise<string | undefined> {
+  const slug = id.replace(/-1\.0$/, "").replaceAll(".", "-");
+  const url = sitemap.match(
+    new RegExp(
+      `${researchBaseUrl}/blog/(?:introducing-(?:[a-z0-9-]+-and-)?)?${slug}(?=<)`,
+    ),
+  )?.[0];
+
+  if (!url) return undefined;
+
+  const page = await fetchText(url, {
+    label: "Meta announcement error",
+  }).catch(() => "");
+
+  return timestampFromDateInput(
+    page.match(/article:published_time" content="([^"]+)"/)?.[1],
+    { rejectEpoch: true },
+  );
+}
+
 function parseModelDetails(
   modelsPage: string,
   familyPages: readonly string[],
+  chatAcceptsTemperature: boolean,
   ids: readonly string[],
 ) {
   const details = new Map<string, Omit<ModelRecord, "id">>();
   const familySpecs = new Map(
-    familyPages.flatMap((page) => [...parseFamilyPage(page)]),
+    familyPages.flatMap((page) => [
+      ...parseFamilyPage(page, chatAcceptsTemperature),
+    ]),
   );
+  const overviewModalities = parseOverviewModalities(modelsPage);
 
   for (const section of sections(modelsPage, "##")) {
     const heading = section.split("\n")[0]?.trim();
@@ -185,8 +245,17 @@ function parseModelDetails(
       if (!row) continue;
 
       const specs = familySpecs.get(id) ?? familySpecs.get(baseId);
-      const input = parseModalityList(columnValue(header, row, /^input$/i));
-      const output = parseModalityList(columnValue(header, row, /^output$/i));
+      const overview = overviewModalities.get(heading ?? "");
+      const input =
+        filterModalities([
+          ...parseModalityList(columnValue(header, row, /^input$/i)),
+          ...(overview?.input ?? []),
+        ]) ?? [];
+      const output =
+        filterModalities([
+          ...parseModalityList(columnValue(header, row, /^output$/i)),
+          ...(overview?.output ?? []),
+        ]) ?? [];
       const context = columnValue(header, row, /^context window$/i);
       const version = baseId.match(/\d+(\.\d+)*/)?.[0];
       const name = heading && version ? `${heading} ${version}` : heading;
@@ -212,6 +281,7 @@ function parseModelDetails(
             reasoning: specs?.reasoning,
             tool_call: specs?.tool_call,
             structured_output: specs?.structured_output,
+            temperature: specs?.temperature,
           }),
         }),
       );
@@ -259,16 +329,41 @@ export const metaProvider: ProviderDefinition = {
         return page;
       }),
     );
+    const [chatPage, sitemap] = await Promise.all([
+      fetchText(`${docsBaseUrl}/protocols/chat-completions.md`, {
+        label: "Meta chat completions docs error",
+      }).catch(() => ""),
+      fetchText(`${researchBaseUrl}/sitemap.xml`, {
+        label: "Meta research sitemap error",
+      }).catch(() => ""),
+    ]);
+    const chatAcceptsTemperature = markdownTables(chatPage)
+      .flat()
+      .some((cells) => cells[0] === "temperature");
     const pricing = parsePricing(pricingPage);
-    const details = parseModelDetails(modelsPage, familyPages, ids);
+    const details = parseModelDetails(
+      modelsPage,
+      familyPages,
+      chatAcceptsTemperature,
+      ids,
+    );
 
-    return response.data.map((model) =>
+    if (pricing.size === 0 || details.size === 0) {
+      throw new Error("Meta docs tables could not be parsed");
+    }
+
+    const releaseDates = await Promise.all(
+      response.data.map((model) =>
+        model.created > 0
+          ? timestampFromUnixSeconds(model.created)
+          : fetchReleaseDate(model.id, sitemap),
+      ),
+    );
+
+    return response.data.map((model, index) =>
       compactObject({
         id: model.id,
-        release_date:
-          model.created > 0
-            ? timestampFromUnixSeconds(model.created)
-            : undefined,
+        release_date: releaseDates[index],
         ...details.get(model.id),
         pricing: pricing.get(model.id),
       }),

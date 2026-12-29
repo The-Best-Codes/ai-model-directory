@@ -1,6 +1,5 @@
 id = "smart-coding"
 name = "Smart Coding Router"
-release_date = "1794395535"
 
 [features]
 attachment = false
