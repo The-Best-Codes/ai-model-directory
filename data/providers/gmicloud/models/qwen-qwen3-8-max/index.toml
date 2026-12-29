@@ -1,8 +1,14 @@
 id = "Qwen/Qwen3.8-Max"
 name = "Qwen3.8 Max"
 
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

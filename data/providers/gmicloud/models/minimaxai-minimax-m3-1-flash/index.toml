@@ -1,8 +1,14 @@
 id = "MiniMaxAI/MiniMax-M3.1-Flash"
-name = "MiniMaxAI/MiniMax-M3.1-Flash"
+name = "MiniMax M3.1 Flash"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

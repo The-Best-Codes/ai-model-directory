@@ -1,8 +1,15 @@
 id = "MiniMaxAI/MiniMax-M4"
-name = "MiniMaxAI/MiniMax-M4"
+name = "MiniMax M4"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
