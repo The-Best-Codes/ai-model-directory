@@ -1,4 +1,5 @@
 id = "gpt-6.2-astra"
+knowledge_cutoff = "1779062400"
 name = "OpenAI: GPT-6.2 Astra"
 open_weights = false
 release_date = "1794938423"
@@ -17,9 +18,3 @@ output = 128000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.0114285714286
-cache_write = 0.285714285714
-input = 0.228571428571
-output = 1.14285714286

@@ -1,4 +1,5 @@
 id = "claude-sonnet-4-6"
+knowledge_cutoff = "1754006400"
 name = "Anthropic: Claude Sonnet 4.6"
 open_weights = false
 release_date = "1771342990"
@@ -12,6 +13,7 @@ tool_call = true
 
 [limit]
 context = 1000000
+input = 1000000
 output = 128000
 
 [modalities]

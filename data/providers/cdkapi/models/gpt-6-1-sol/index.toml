@@ -1,4 +1,5 @@
 id = "gpt-6.1-sol"
+knowledge_cutoff = "1777507200"
 name = "OpenAI: GPT-6.1 Sol"
 open_weights = false
 release_date = "1790702882"
@@ -17,9 +18,3 @@ output = 128000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.00285714285714
-cache_write = 0.0714285714286
-input = 0.0571428571429
-output = 0.285714285714

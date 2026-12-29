@@ -49,19 +49,21 @@ function tokenPricing(
     return undefined;
   }
 
-  const tiers = Array.from(
-    model.billing_expr.matchAll(/tier\(\s*"([^"]+)"\s*,\s*([^()]*)\)/g),
-  );
-  const tier = tiers.find((match) => match[1] === "off_peak") ?? tiers[0];
-  if (!tier?.[2]) {
+  const expression = model.billing_expr.trim();
+  const unwrapped =
+    expression.startsWith("(") && expression.endsWith(")")
+      ? expression.slice(1, -1).trim()
+      : expression;
+  const tier = unwrapped.match(/^tier\(\s*"[^"]+"\s*,\s*([^()]*)\)$/);
+  if (!tier?.[1]) {
     return undefined;
   }
 
   const pricing: Pricing = {};
-  for (const term of tier[2].split("+")) {
+  for (const term of tier[1].split("+")) {
     const match = term.trim().match(/^(p|c|cr|cc)\s*\*\s*(\d+(?:\.\d+)?)$/);
     const key = match && expressionKeys.get(match[1]!);
-    if (!match || !key) {
+    if (!match || !key || Object.hasOwn(pricing, key)) {
       return undefined;
     }
     pricing[key] = new Decimal(match[2]!).mul(ratio).div(cnyPerUsd).toNumber();
@@ -116,7 +118,7 @@ export const cdkapiProvider: ProviderDefinition = {
         pricing: isImage
           ? undefined
           : tokenPricing(model, response.group_ratio),
-        limit: matched?.limit,
+        limit: matched?.limit && { context: matched.limit.context },
         modalities:
           matched?.modalities ?? (isImage ? { output: ["image"] } : undefined),
       });

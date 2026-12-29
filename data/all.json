@@ -127786,6 +127786,7 @@
       "claude-fable-5": {
         "id": "claude-fable-5",
         "name": "Anthropic: Claude Fable 5",
+        "knowledge_cutoff": "1767225600",
         "release_date": "1781007515",
         "open_weights": false,
         "features": {
@@ -127803,6 +127804,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -127819,6 +127821,7 @@
       "claude-fable-5-1": {
         "id": "claude-fable-5-1",
         "name": "Anthropic: Claude Fable 5.1",
+        "knowledge_cutoff": "1780272000",
         "release_date": "1788285838",
         "open_weights": false,
         "features": {
@@ -127836,6 +127839,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -127852,6 +127856,7 @@
       "claude-fable-5-2": {
         "id": "claude-fable-5-2",
         "name": "Anthropic: Claude Fable 5.2",
+        "knowledge_cutoff": "1780272000",
         "release_date": "1794253781",
         "open_weights": false,
         "features": {
@@ -127869,6 +127874,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -127917,6 +127923,7 @@
       "claude-haiku-5-5": {
         "id": "claude-haiku-5-5",
         "name": "Anthropic: Claude Haiku 5.5",
+        "knowledge_cutoff": "1780272000",
         "release_date": "1791397883",
         "open_weights": false,
         "features": {
@@ -127926,14 +127933,9 @@
           "structured_output": true,
           "temperature": false
         },
-        "pricing": {
-          "input": 0.009,
-          "output": 0.045,
-          "cache_read": 0.0009,
-          "cache_write": 0.01125
-        },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -127950,6 +127952,7 @@
       "claude-opus-4-6": {
         "id": "claude-opus-4-6",
         "name": "Anthropic: Claude Opus 4.6",
+        "knowledge_cutoff": "1746057600",
         "release_date": "1770219050",
         "open_weights": false,
         "features": {
@@ -127967,6 +127970,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -127983,6 +127987,7 @@
       "claude-opus-4-7": {
         "id": "claude-opus-4-7",
         "name": "Anthropic: Claude Opus 4.7",
+        "knowledge_cutoff": "1767225600",
         "release_date": "1776351100",
         "open_weights": false,
         "features": {
@@ -128000,6 +128005,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128016,6 +128022,7 @@
       "claude-opus-4-8": {
         "id": "claude-opus-4-8",
         "name": "Anthropic: Claude Opus 4.8",
+        "knowledge_cutoff": "1767225600",
         "release_date": "1779905091",
         "open_weights": false,
         "features": {
@@ -128033,6 +128040,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128049,6 +128057,7 @@
       "claude-opus-5": {
         "id": "claude-opus-5",
         "name": "Anthropic: Claude Opus 5",
+        "knowledge_cutoff": "1777593600",
         "release_date": "1784912544",
         "open_weights": false,
         "features": {
@@ -128066,6 +128075,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128082,6 +128092,7 @@
       "claude-opus-5-5": {
         "id": "claude-opus-5-5",
         "name": "Anthropic: Claude Opus 5.5",
+        "knowledge_cutoff": "1780272000",
         "release_date": "1790094732",
         "open_weights": false,
         "features": {
@@ -128099,6 +128110,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128115,6 +128127,7 @@
       "claude-opus-5-6": {
         "id": "claude-opus-5-6",
         "name": "Anthropic: Claude Opus 5.6",
+        "knowledge_cutoff": "1790812800",
         "release_date": "1797877359",
         "open_weights": false,
         "features": {
@@ -128131,6 +128144,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128147,6 +128161,7 @@
       "claude-sonnet-4-6": {
         "id": "claude-sonnet-4-6",
         "name": "Anthropic: Claude Sonnet 4.6",
+        "knowledge_cutoff": "1754006400",
         "release_date": "1771342990",
         "open_weights": false,
         "features": {
@@ -128164,6 +128179,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128180,6 +128196,7 @@
       "claude-sonnet-5": {
         "id": "claude-sonnet-5",
         "name": "Anthropic: Claude Sonnet 5",
+        "knowledge_cutoff": "1767225600",
         "release_date": "1782843083",
         "open_weights": false,
         "features": {
@@ -128197,6 +128214,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128213,6 +128231,7 @@
       "claude-sonnet-5-5": {
         "id": "claude-sonnet-5-5",
         "name": "Anthropic: Claude Sonnet 5.5",
+        "knowledge_cutoff": "1780272000",
         "release_date": "1790618686",
         "open_weights": false,
         "features": {
@@ -128230,6 +128249,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128246,6 +128266,7 @@
       "claude-sonnet-5-6": {
         "id": "claude-sonnet-5-6",
         "name": "Anthropic: Claude Sonnet 5.6",
+        "knowledge_cutoff": "1790812800",
         "release_date": "1797877358",
         "open_weights": false,
         "features": {
@@ -128262,6 +128283,7 @@
         },
         "limit": {
           "context": 1000000,
+          "input": 1000000,
           "output": 128000
         },
         "modalities": {
@@ -128293,8 +128315,7 @@
           "cache_read": 0.0012
         },
         "limit": {
-          "context": 1048576,
-          "output": 943718
+          "context": 1048576
         },
         "modalities": {
           "input": [
@@ -128318,14 +128339,8 @@
           "structured_output": true,
           "temperature": true
         },
-        "pricing": {
-          "input": 0.03,
-          "output": 0.12,
-          "cache_read": 0.0006
-        },
         "limit": {
-          "context": 1048576,
-          "output": 393216
+          "context": 1048576
         },
         "modalities": {
           "input": [
@@ -128339,27 +128354,22 @@
       },
       "deepseek-v4-flash": {
         "id": "deepseek-v4-flash",
-        "name": "DeepSeek: DeepSeek V4 Flash 0423",
-        "release_date": "1777000666",
+        "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+        "release_date": "1792225624",
         "open_weights": true,
         "features": {
-          "attachment": false,
+          "attachment": true,
           "reasoning": true,
           "tool_call": true,
           "structured_output": true,
           "temperature": true
         },
-        "pricing": {
-          "input": 0.044,
-          "output": 0.132,
-          "cache_read": 0.00014
-        },
         "limit": {
-          "context": 1048576,
-          "output": 393216
+          "context": 1048576
         },
         "modalities": {
           "input": [
+            "image",
             "text"
           ],
           "output": [
@@ -128379,14 +128389,9 @@
           "structured_output": true,
           "temperature": true
         },
-        "pricing": {
-          "input": 0.264,
-          "output": 0.792,
-          "cache_read": 0.0088
-        },
         "limit": {
-          "context": 1048576,
-          "output": 393216
+          "context": 1000000,
+          "output": 384000
         },
         "modalities": {
           "input": [
@@ -128402,6 +128407,7 @@
         "name": "Google: Gemini 3.5 Flash",
         "knowledge_cutoff": "1735689600",
         "release_date": "1779193800",
+        "last_updated": "1777593600",
         "open_weights": false,
         "features": {
           "attachment": true,
@@ -128417,6 +128423,7 @@
         },
         "limit": {
           "context": 1048576,
+          "input": 1048576,
           "output": 65536
         },
         "modalities": {
@@ -128436,6 +128443,7 @@
         "id": "gemini-3.6-flash",
         "name": "Google: Gemini 3.6 Flash",
         "release_date": "1784646733",
+        "last_updated": "1782864000",
         "open_weights": false,
         "features": {
           "attachment": true,
@@ -128451,6 +128459,7 @@
         },
         "limit": {
           "context": 1048576,
+          "input": 1048576,
           "output": 65536
         },
         "modalities": {
@@ -128470,6 +128479,7 @@
         "id": "gemini-3.7-flash",
         "name": "Google: Gemini 3.7 Flash",
         "release_date": "1786640581",
+        "last_updated": "1785542400",
         "open_weights": false,
         "features": {
           "attachment": true,
@@ -128485,6 +128495,7 @@
         },
         "limit": {
           "context": 1048576,
+          "input": 1048576,
           "output": 65536
         },
         "modalities": {
@@ -128504,6 +128515,7 @@
         "id": "gemini-3.8-flash",
         "name": "Google: Gemini 3.8 Flash",
         "release_date": "1788362056",
+        "last_updated": "1788220800",
         "open_weights": false,
         "features": {
           "attachment": true,
@@ -128519,6 +128531,7 @@
         },
         "limit": {
           "context": 1048576,
+          "input": 1048576,
           "output": 65536
         },
         "modalities": {
@@ -128538,6 +128551,7 @@
         "id": "gemini-4-carbon",
         "name": "Google: Gemini 4 Carbon",
         "release_date": "1794326871",
+        "last_updated": "1793491200",
         "open_weights": false,
         "features": {
           "attachment": true,
@@ -128553,7 +128567,8 @@
         },
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "input": 1048576,
+          "output": 32768
         },
         "modalities": {
           "input": [
@@ -128572,6 +128587,7 @@
         "id": "gemini-4-hydrogen",
         "name": "Google: Gemini 4 Hydrogen",
         "release_date": "1794506460",
+        "last_updated": "1793491200",
         "open_weights": false,
         "features": {
           "attachment": true,
@@ -128587,7 +128603,8 @@
         },
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "input": 1048576,
+          "output": 65536
         },
         "modalities": {
           "input": [
@@ -128606,6 +128623,7 @@
         "id": "gemini-4-neon",
         "name": "Google: Gemini 4 Neon",
         "release_date": "1795006977",
+        "last_updated": "1793491200",
         "open_weights": false,
         "features": {
           "attachment": true,
@@ -128621,7 +128639,8 @@
         },
         "limit": {
           "context": 1048576,
-          "output": 943718
+          "input": 1048576,
+          "output": 65536
         },
         "modalities": {
           "input": [
@@ -128655,8 +128674,8 @@
           "cache_write": 0
         },
         "limit": {
-          "context": 1048576,
-          "output": 943718
+          "context": 1000000,
+          "output": 128000
         },
         "modalities": {
           "input": [
@@ -128686,8 +128705,8 @@
           "cache_write": 0
         },
         "limit": {
-          "context": 1048576,
-          "output": 943718
+          "context": 1000000,
+          "output": 128000
         },
         "modalities": {
           "input": [
@@ -128719,8 +128738,8 @@
           "cache_write": 0
         },
         "limit": {
-          "context": 1048576,
-          "output": 943718
+          "context": 1000000,
+          "output": 128000
         },
         "modalities": {
           "input": [
@@ -128736,6 +128755,7 @@
       "gpt-6.1-sol": {
         "id": "gpt-6.1-sol",
         "name": "OpenAI: GPT-6.1 Sol",
+        "knowledge_cutoff": "1777507200",
         "release_date": "1790702882",
         "open_weights": false,
         "features": {
@@ -128744,12 +128764,6 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": false
-        },
-        "pricing": {
-          "input": 0.0571428571429,
-          "output": 0.285714285714,
-          "cache_read": 0.00285714285714,
-          "cache_write": 0.0714285714286
         },
         "limit": {
           "context": 1050000,
@@ -128769,6 +128783,7 @@
       "gpt-6.1-terra": {
         "id": "gpt-6.1-terra",
         "name": "OpenAI: GPT-6.1 Terra",
+        "knowledge_cutoff": "1780272000",
         "release_date": "1793038409",
         "open_weights": false,
         "features": {
@@ -128777,12 +128792,6 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": false
-        },
-        "pricing": {
-          "input": 0.0285714285714,
-          "output": 0.142857142857,
-          "cache_read": 0.00142857142857,
-          "cache_write": 0.0357142857143
         },
         "limit": {
           "context": 1050000,
@@ -128802,6 +128811,7 @@
       "gpt-6.2-astra": {
         "id": "gpt-6.2-astra",
         "name": "OpenAI: GPT-6.2 Astra",
+        "knowledge_cutoff": "1779062400",
         "release_date": "1794938423",
         "open_weights": false,
         "features": {
@@ -128810,12 +128820,6 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": false
-        },
-        "pricing": {
-          "input": 0.228571428571,
-          "output": 1.14285714286,
-          "cache_read": 0.0114285714286,
-          "cache_write": 0.285714285714
         },
         "limit": {
           "context": 1050000,
@@ -128835,6 +128839,7 @@
       "gpt-6.2-sol": {
         "id": "gpt-6.2-sol",
         "name": "OpenAI: GPT-6.2 Sol",
+        "knowledge_cutoff": "1780272000",
         "release_date": "1794938371",
         "open_weights": false,
         "features": {
@@ -128843,12 +128848,6 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": false
-        },
-        "pricing": {
-          "input": 0.0571428571429,
-          "output": 0.285714285714,
-          "cache_read": 0.00285714285714,
-          "cache_write": 0.0714285714286
         },
         "limit": {
           "context": 1050000,
@@ -128868,6 +128867,7 @@
       "gpt-6.3-astra": {
         "id": "gpt-6.3-astra",
         "name": "OpenAI: GPT-6.3 Astra",
+        "knowledge_cutoff": "1779062400",
         "release_date": "1796996550",
         "open_weights": false,
         "features": {
@@ -128876,12 +128876,6 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": false
-        },
-        "pricing": {
-          "input": 0.228571428571,
-          "output": 1.14285714286,
-          "cache_read": 0.0114285714286,
-          "cache_write": 0.285714285714
         },
         "limit": {
           "context": 1050000,
@@ -128902,6 +128896,7 @@
       "gpt-6-astra": {
         "id": "gpt-6-astra",
         "name": "OpenAI: GPT-6 Astra",
+        "knowledge_cutoff": "1777507200",
         "release_date": "1788552838",
         "open_weights": false,
         "features": {
@@ -128910,12 +128905,6 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": false
-        },
-        "pricing": {
-          "input": 0.285714285714,
-          "output": 1.42857142857,
-          "cache_read": 0.0285714285714,
-          "cache_write": 0.357142857143
         },
         "limit": {
           "context": 1050000,
@@ -128935,6 +128924,7 @@
       "gpt-6-sol": {
         "id": "gpt-6-sol",
         "name": "OpenAI: GPT-6 Sol",
+        "knowledge_cutoff": "1776643200",
         "release_date": "1790100775",
         "open_weights": false,
         "features": {
@@ -128943,12 +128933,6 @@
           "tool_call": true,
           "structured_output": true,
           "temperature": false
-        },
-        "pricing": {
-          "input": 0.0571428571429,
-          "output": 0.285714285714,
-          "cache_read": 0.00571428571429,
-          "cache_write": 0.0714285714286
         },
         "limit": {
           "context": 1050000,
@@ -129068,14 +129052,8 @@
           "structured_output": true,
           "temperature": true
         },
-        "pricing": {
-          "input": 0.04,
-          "output": 0.12,
-          "cache_read": 0.006
-        },
         "limit": {
-          "context": 500000,
-          "output": 450000
+          "context": 500000
         },
         "modalities": {
           "input": [
@@ -129100,14 +129078,8 @@
           "structured_output": true,
           "temperature": true
         },
-        "pricing": {
-          "input": 0.04,
-          "output": 0.12,
-          "cache_read": 0.01
-        },
         "limit": {
-          "context": 500000,
-          "output": 450000
+          "context": 500000
         },
         "modalities": {
           "input": [
@@ -129132,14 +129104,8 @@
           "structured_output": true,
           "temperature": true
         },
-        "pricing": {
-          "input": 0.04,
-          "output": 0.12,
-          "cache_read": 0.01
-        },
         "limit": {
-          "context": 500000,
-          "output": 450000
+          "context": 500000
         },
         "modalities": {
           "input": [
@@ -129171,8 +129137,7 @@
           "cache_write": 0
         },
         "limit": {
-          "context": 262144,
-          "output": 235929
+          "context": 262144
         },
         "modalities": {
           "input": [
@@ -129203,8 +129168,7 @@
           "cache_write": 0
         },
         "limit": {
-          "context": 1048576,
-          "output": 943718
+          "context": 1048576
         },
         "modalities": {
           "input": [
@@ -129236,8 +129200,7 @@
           "cache_write": 0
         },
         "limit": {
-          "context": 1048576,
-          "output": 943718
+          "context": 1048576
         },
         "modalities": {
           "input": [
@@ -129269,8 +129232,7 @@
           "cache_write": 0.12
         },
         "limit": {
-          "context": 1048576,
-          "output": 943718
+          "context": 1048576
         },
         "modalities": {
           "input": [

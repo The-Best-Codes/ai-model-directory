@@ -1,4 +1,5 @@
 id = "claude-opus-4-6"
+knowledge_cutoff = "1746057600"
 name = "Anthropic: Claude Opus 4.6"
 open_weights = false
 release_date = "1770219050"
@@ -12,6 +13,7 @@ tool_call = true
 
 [limit]
 context = 1000000
+input = 1000000
 output = 128000
 
 [modalities]

@@ -1,0 +1,1 @@
+extends = { path = "google/models/gemini-3-7-flash", omit = ["pricing"] }
