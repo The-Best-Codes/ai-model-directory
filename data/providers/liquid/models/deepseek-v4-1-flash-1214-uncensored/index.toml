@@ -1,6 +1,6 @@
 id = "deepseek-v4.1-flash-1214-uncensored"
 name = "deepseek-v4.1-flash-1214-uncensored"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.025
+cache_read = 0
 input = 0.29
 output = 1.15

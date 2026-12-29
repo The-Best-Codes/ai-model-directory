@@ -1,6 +1,6 @@
 id = "meta-llama-3-70b-instruct-abliterated-v3.5"
 name = "meta-llama-3-70b-instruct-abliterated-v3.5"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.34952155
-input = 0.6990431
-output = 0.6990431
+cache_read = 0.34991845
+input = 0.6998369
+output = 0.6998369

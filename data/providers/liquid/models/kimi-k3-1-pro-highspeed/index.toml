@@ -1,6 +1,6 @@
 id = "kimi-k3.1-pro-highspeed"
 name = "kimi-k3.1-pro-highspeed"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1999218
-input = 3.998436
-output = 19.99218
+cache_read = 0.2000384
+input = 4.000768
+output = 20.00384

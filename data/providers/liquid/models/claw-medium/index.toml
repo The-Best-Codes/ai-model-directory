@@ -1,6 +1,6 @@
 id = "claw-medium"
 name = "claw-medium"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1998582
-input = 0.5995746
-output = 1.0992201
+cache_read = 0.1997122
+input = 0.5991366
+output = 1.0984171

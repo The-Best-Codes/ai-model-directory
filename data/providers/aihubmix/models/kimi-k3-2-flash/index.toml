@@ -11,6 +11,6 @@ tool_call = false
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.2
-input = 2
-output = 10
+cache_read = 0.0066
+input = 0.33
+output = 1.32

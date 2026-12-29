@@ -1,0 +1,9 @@
+id = "deepseek-v4.1-flash"
+name = "DeepSeek V4.1 Flash"
+
+[limit]
+context = 1048576
+
+[pricing]
+input = 0.12
+output = 0.48

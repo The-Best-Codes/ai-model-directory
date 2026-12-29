@@ -1,6 +1,6 @@
 id = "qwen3.8-max-prime"
 name = "qwen3.8-max-prime"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.49963
-input = 3.99704
-output = 11.99112
+cache_read = 0.5001085
+input = 4.000868
+output = 12.002604

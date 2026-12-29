@@ -1,0 +1,19 @@
+id = "auto/meta/muse-glimmer-1.5-30b/europe"
+name = "auto/meta/muse-glimmer-1.5-30b/europe"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0366047832646
+cache_write = 0.274535340404
+input = 0.274535340404
+output = 1.09814136162

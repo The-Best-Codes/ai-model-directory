@@ -1,6 +1,6 @@
 id = "gemma-4-31b-assguard"
 name = "gemma-4-31b-assguard"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.153199971
-input = 0.306399942
-output = 0.306399942
+cache_read = 0.152714808
+input = 0.305429616
+output = 0.305429616

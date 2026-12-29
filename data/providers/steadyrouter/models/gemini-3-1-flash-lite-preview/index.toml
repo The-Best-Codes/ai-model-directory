@@ -1,25 +1,8 @@
 id = "gemini-3.1-flash-lite-preview"
-name = "Google: Gemini 3.1 Flash Lite Preview"
-open_weights = false
-release_date = "1772512673"
-
-[features]
-attachment = true
-reasoning = true
-structured_output = true
-temperature = true
-tool_call = true
-
-[limit]
-context = 1048576
-output = 65536
-
-[modalities]
-input = [ "audio", "file", "image", "text", "video" ]
-output = [ "text" ]
+name = "gemini-3.1-flash-lite-preview"
 
 [pricing]
-cache_read = 0.00647358981934
-cache_write = 0.0809198727418
-input = 0.0647358981934
-output = 0.275127567322
+cache_read = 0.00647134033786
+cache_write = 0.0808917542232
+input = 0.0647134033786
+output = 0.275031964359

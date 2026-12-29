@@ -2,6 +2,6 @@ id = "kimi-k2"
 name = "kimi-k2"
 
 [pricing]
-cache_read = 0.200323565238
-input = 1.33549043492
-output = 5.38883745395
+cache_read = 0.200104495159
+input = 1.33402996773
+output = 5.38294432278

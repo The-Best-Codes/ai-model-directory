@@ -1,6 +1,6 @@
 id = "qwen2.5-coder-32b-instruct"
 name = "qwen2.5-coder-32b-instruct"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.10016299
-input = 0.20032598
-output = 0.20032598
+cache_read = 0.100233702
+input = 0.200467403
+output = 0.200467403

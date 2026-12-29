@@ -10,15 +10,14 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 262144
-output = 65536
+context = 1048576
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.044379
-cache_write = 0.33
-input = 0.33
-output = 1.33
+cache_read = 0.04
+cache_write = 0.3
+input = 0.3
+output = 1.2

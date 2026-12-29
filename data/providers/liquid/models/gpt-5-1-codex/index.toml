@@ -1,6 +1,6 @@
 id = "gpt-5.1-codex"
 name = "gpt-5.1-codex"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12471625
-input = 1.2471625
-output = 9.9773
+cache_read = 0.125282125
+input = 1.25282125
+output = 10.02257

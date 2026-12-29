@@ -1,6 +1,6 @@
 id = "gpt-4o-2024-08-06"
 name = "gpt-4o-2024-08-06"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.252705
-input = 2.50541
-output = 10.02164
+cache_read = 1.247375
+input = 2.49475
+output = 9.979

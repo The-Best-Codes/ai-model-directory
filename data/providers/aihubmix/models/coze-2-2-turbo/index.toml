@@ -1,0 +1,16 @@
+id = "coze-2-2-turbo"
+name = "coze-2-2-turbo"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+cache_read = 0.02206
+input = 0.4412
+output = 2.206

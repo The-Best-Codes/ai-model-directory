@@ -2,6 +2,6 @@ id = "qwen3.5-plus"
 name = "Qwen3.5 Plus"
 
 [pricing]
-cache_read = 0.0838019504
-input = 0.419009752
-output = 2.514058512
+cache_read = 0.0837728304
+input = 0.418864152
+output = 2.513184912

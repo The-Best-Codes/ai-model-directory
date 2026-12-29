@@ -5,7 +5,7 @@ name = "deepseek-v4.1-flash-1214"
 attachment = true
 
 [limit]
-context = 1048576
+context = 1376256
 
 [modalities]
 input = [ "image", "text" ]

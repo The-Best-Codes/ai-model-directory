@@ -1,6 +1,6 @@
 id = "gemma-4-31b-cognitive-unshackled"
 name = "gemma-4-31b-cognitive-unshackled"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.152742807
-input = 0.305485614
-output = 0.305485614
+cache_read = 0.152771112
+input = 0.305542224
+output = 0.305542224

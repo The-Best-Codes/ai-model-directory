@@ -2,6 +2,6 @@ id = "gemini-3.1-flash-lite-preview-official"
 name = "Gemini 3.1 Flash Lite Preview Official"
 
 [pricing]
-cache_read = 0.0261881095
-input = 0.261881095
-output = 1.57128657
+cache_read = 0.0261790095
+input = 0.261790095
+output = 1.57074057

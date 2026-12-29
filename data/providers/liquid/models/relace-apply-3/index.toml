@@ -1,6 +1,6 @@
 id = "relace-apply-3"
 name = "relace-apply-3"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.85150875
-input = 0.85150875
-output = 1.25221875
+cache_read = 0.8510846
+input = 0.8510846
+output = 1.251595

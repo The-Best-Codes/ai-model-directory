@@ -1,6 +1,6 @@
 id = "cyber-v1"
 name = "cyber-v1"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.008994933
-input = 0.32981421
-output = 1.31925684
+cache_read = 0.008997291
+input = 0.32990067
+output = 1.31960268

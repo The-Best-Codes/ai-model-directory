@@ -2,5 +2,5 @@ id = "gemini-3-pro-image-official"
 name = "Gemini 3 Pro Image Official"
 
 [pricing]
-input = 2.09504876
-output = 12.57029256
+input = 2.09432076
+output = 12.56592456

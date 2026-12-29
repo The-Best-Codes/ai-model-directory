@@ -1,6 +1,6 @@
 id = "gemini-flash-latest"
 name = "gemini-flash-latest"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.074996775
-input = 1.4999355
-output = 7.4996775
+cache_read = 0.0751257
+input = 1.502514
+output = 7.51257

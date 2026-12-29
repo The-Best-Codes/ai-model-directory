@@ -4,7 +4,6 @@ release_date = "1785456000"
 
 [features]
 attachment = false
-reasoning = true
 
 [limit]
 context = 1048576

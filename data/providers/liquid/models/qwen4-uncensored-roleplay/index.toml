@@ -1,6 +1,6 @@
 id = "qwen4-uncensored-roleplay"
 name = "qwen4-uncensored-roleplay"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024999075
-input = 0.24999075
-output = 1.4999445
+cache_read = 0.02497885
+input = 0.2497885
+output = 1.498731

@@ -1,7 +1,6 @@
 id = "gemini-3.1-flash-lite-preview"
 knowledge_cutoff = "1735689600"
 name = "gemini-3.1-flash-lite-preview"
-release_date = "1772512673"
 
 [features]
 attachment = true
@@ -18,7 +17,7 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15
-cache_write = 0.1875
-input = 0.15
-output = 0.84
+cache_read = 0.03
+cache_write = 0.09
+input = 0.27
+output = 1.58

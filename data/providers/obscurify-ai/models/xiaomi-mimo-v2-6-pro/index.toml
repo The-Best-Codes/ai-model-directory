@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-pro"
-name = "MiMo V2.6 Pro"
+name = "MiMo-V2.6-Pro"
 
 [features]
 attachment = true
@@ -12,7 +12,6 @@ context = 1048576
 input = [ "image", "text" ]
 
 [pricing]
-cache_read = 0.00468
-cache_write = 0.706875
-input = 0.5655
-output = 1.131
+cache_read = 0.00416
+input = 0.5031
+output = 1.0179

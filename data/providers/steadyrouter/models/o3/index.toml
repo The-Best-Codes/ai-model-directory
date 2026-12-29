@@ -1,8 +1,0 @@
-id = "o3"
-name = "o3"
-
-[pricing]
-cache_read = 0.1092418282
-cache_write = 0.546209141
-input = 0.4369673128
-output = 1.7478692512

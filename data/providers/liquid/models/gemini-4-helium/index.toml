@@ -1,6 +1,6 @@
 id = "gemini-4-helium"
 name = "gemini-4-helium"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07504665
-input = 1.500933
-output = 7.504665
+cache_read = 0.075016425
+input = 1.5003285
+output = 7.5016425

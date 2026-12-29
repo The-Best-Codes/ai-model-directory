@@ -1,6 +1,6 @@
 id = "solar-mini-4.5"
 name = "solar-mini-4.5"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.002998743
-input = 0.02998743
-output = 0.11994972
+cache_read = 0.002995902
+input = 0.02995902
+output = 0.11983608

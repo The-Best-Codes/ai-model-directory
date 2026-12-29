@@ -2,6 +2,6 @@ id = "LongCat-2.0"
 name = "LongCat-2.0"
 
 [pricing]
-cache_read = 0.333112107098
-input = 3.33112107098
-output = 13.1246170197
+cache_read = 0.33274782197
+input = 3.3274782197
+output = 13.1102641856

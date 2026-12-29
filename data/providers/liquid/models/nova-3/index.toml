@@ -1,6 +1,6 @@
 id = "nova-3"
 name = "nova-3"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [limit]
 context = 8192

@@ -1,5 +1,0 @@
-id = "wan-2.5-preview-text-to-video"
-name = "wan-2.5-preview-text-to-video (Video)"
-
-[modalities]
-output = [ "video" ]

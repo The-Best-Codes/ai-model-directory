@@ -1,6 +1,6 @@
 id = "ms3.2-24b-magnum-diamond"
 name = "ms3.2-24b-magnum-diamond"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24677115
-input = 0.4935423
-output = 0.4935423
+cache_read = 0.246193108
+input = 0.492386215
+output = 0.492386215

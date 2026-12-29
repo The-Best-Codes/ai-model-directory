@@ -1,6 +1,6 @@
 id = "gemini-4-neon"
 name = "gemini-4-neon"
-release_date = "1798436055"
+release_date = "1798526136"
 
 [features]
 attachment = true

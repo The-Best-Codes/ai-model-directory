@@ -1,0 +1,9 @@
+id = "eleven-v4-turbo"
+name = "Eleven v4 Turbo"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,6 +1,6 @@
 id = "qwen3-vl-235b-a22b-instruct"
 name = "qwen3-vl-235b-a22b-instruct"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2002934
-input = 0.2002934
-output = 0.88129096
+cache_read = 0.1998184
+input = 0.1998184
+output = 0.87920096

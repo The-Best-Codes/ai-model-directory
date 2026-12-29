@@ -1,6 +1,6 @@
 id = "orcacyber-qwen3.8-flash-next"
 name = "orcacyber-qwen3.8-flash-next"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1499184
-input = 0.7995648
-output = 1.5991296
+cache_read = 0.1497189
+input = 0.7985008
+output = 1.5970016

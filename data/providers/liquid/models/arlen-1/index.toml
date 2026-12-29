@@ -1,6 +1,6 @@
 id = "arlen-1"
 name = "arlen-1"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2994255
-input = 2.994255
-output = 9.98085
+cache_read = 0.2996874
+input = 2.996874
+output = 9.98958

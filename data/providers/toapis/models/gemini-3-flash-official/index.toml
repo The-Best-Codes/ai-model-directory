@@ -2,6 +2,6 @@ id = "gemini-3-flash-official"
 name = "Gemini 3 Flash Official"
 
 [pricing]
-cache_read = 0.052376219
-input = 0.52376219
-output = 3.14257314
+cache_read = 0.052358019
+input = 0.52358019
+output = 3.14148114

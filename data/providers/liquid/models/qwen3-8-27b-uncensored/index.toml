@@ -1,6 +1,6 @@
 id = "qwen3.8-27b-uncensored"
 name = "qwen3.8-27b-uncensored"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.22053042
-input = 1.002411
-output = 3.007233
+cache_read = 0.2198317
+input = 0.999235
+output = 2.997705

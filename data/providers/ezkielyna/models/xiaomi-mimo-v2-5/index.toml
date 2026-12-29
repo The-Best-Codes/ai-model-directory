@@ -2,6 +2,6 @@ id = "xiaomi-mimo-v2-5"
 name = "xiaomi-mimo-v2-5"
 
 [pricing]
-cache_read = 0.124958169349
-input = 0.624790846747
-output = 3.12395423374
+cache_read = 0.124821517448
+input = 0.624107587241
+output = 3.1205379362

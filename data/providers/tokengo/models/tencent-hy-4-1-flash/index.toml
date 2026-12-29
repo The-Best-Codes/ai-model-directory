@@ -2,6 +2,6 @@ id = "tencent/hy-4.1-flash"
 name = "tencent/hy-4.1-flash"
 
 [pricing]
-cache_read = 0.003277254846
-input = 0.07646927974
-output = 0.306969537242
+cache_read = 0.003276116046
+input = 0.07644270774
+output = 0.306862869642

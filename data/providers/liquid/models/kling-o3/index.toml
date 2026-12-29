@@ -1,6 +1,6 @@
 id = "kling-o3"
 name = "kling-o3"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [limit]
 context = 3072

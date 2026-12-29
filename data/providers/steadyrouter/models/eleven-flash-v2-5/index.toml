@@ -2,7 +2,7 @@ id = "eleven_flash_v2_5"
 name = "eleven_flash_v2_5"
 
 [pricing]
-cache_read = 52.436077536
-cache_write = 65.54509692
-input = 52.436077536
-output = 52.436077536
+cache_read = 52.417856736
+cache_write = 65.52232092
+input = 52.417856736
+output = 52.417856736

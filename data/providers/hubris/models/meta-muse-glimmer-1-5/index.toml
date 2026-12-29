@@ -1,6 +1,6 @@
 id = "meta/muse-glimmer-1.5"
 name = "Meta: Muse Glimmer 1.5"
-release_date = "1798351810"
+release_date = "1798460687"
 
 [features]
 attachment = true
@@ -11,13 +11,13 @@ tool_call = true
 
 [limit]
 context = 1048576
-output = 65536
+output = 943718
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0598007613658
-input = 0.444980868618
+cache_read = 0.061380862784
+input = 0.460417244011
 output = 1.84130433726

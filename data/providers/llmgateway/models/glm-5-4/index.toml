@@ -18,8 +18,8 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.22
+cache_read = 0.221
 cache_write = 0
-input = 1.2
-output = 4
+input = 1.19
+output = 3.74
 reasoning = 0

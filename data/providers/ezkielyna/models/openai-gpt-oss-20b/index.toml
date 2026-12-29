@@ -2,5 +2,5 @@ id = "openai-gpt-oss-20b"
 name = "openai-gpt-oss-20b"
 
 [pricing]
-input = 0.046859313506
-output = 0.203055463216
+input = 0.0468080690431
+output = 0.202833405584

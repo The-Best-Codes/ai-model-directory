@@ -1,5 +1,2 @@
 id = "longcat-2.0"
 name = "longcat-2.0"
-
-[features]
-tool_call = true

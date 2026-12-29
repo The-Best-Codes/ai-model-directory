@@ -1,5 +1,0 @@
-id = "tts-qwen3-1-7b"
-name = "tts-qwen3-1-7b (Text to speech)"
-
-[modalities]
-output = [ "audio" ]

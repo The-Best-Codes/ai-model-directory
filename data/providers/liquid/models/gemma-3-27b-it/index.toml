@@ -1,6 +1,6 @@
 id = "gemma-3-27b-it"
 name = "gemma-3-27b-it"
-release_date = "1798436092"
+release_date = "1798526172"
 
 [features]
 attachment = true
@@ -17,6 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07989872
-input = 0.07989872
-output = 0.15979744
+cache_read = 0.07999096
+input = 0.07999096
+output = 0.15998192

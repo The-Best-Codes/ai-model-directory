@@ -2,7 +2,7 @@ id = "gpt-image-2.6-sunburst"
 name = "gpt-image-2.6-sunburst"
 
 [pricing]
-cache_read = 0.257068129142
-cache_write = 0.803337096374
-input = 0.642670322855
-output = 3.85603100071
+cache_read = 0.25697880158
+cache_write = 0.803057948023
+input = 0.64244700395
+output = 3.85469108413
