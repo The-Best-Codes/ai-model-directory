@@ -250680,69 +250680,6 @@
       ]
     },
     "models": {
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "name": "DeepSeek-V4.1-Flash-1017",
-        "release_date": "1792195200",
-        "open_weights": true,
-        "features": {
-          "attachment": true,
-          "reasoning": true,
-          "tool_call": true,
-          "structured_output": true,
-          "temperature": true
-        },
-        "pricing": {
-          "input": 0.2,
-          "output": 0.6,
-          "cache_read": 0.005
-        },
-        "limit": {
-          "context": 1048576,
-          "output": 393216
-        },
-        "modalities": {
-          "input": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored": {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored",
-        "name": "DeepSeek V4.1 Flash 1017 Uncensored",
-        "release_date": "1792195200",
-        "features": {
-          "attachment": true,
-          "reasoning": true,
-          "tool_call": true,
-          "structured_output": true,
-          "temperature": true
-        },
-        "pricing": {
-          "input": 0.3,
-          "output": 1,
-          "cache_read": 0.01
-        },
-        "limit": {
-          "context": 1048576,
-          "output": 393216
-        },
-        "modalities": {
-          "input": [
-            "file",
-            "image",
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
       "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "name": "DeepSeek-V4.1-Flash-1214",
@@ -250822,6 +250759,38 @@
         },
         "modalities": {
           "input": [
+            "text"
+          ]
+        }
+      },
+      "Qwen/Qwen4-35B-A3B": {
+        "id": "Qwen/Qwen4-35B-A3B",
+        "name": "Qwen4-35B-A3B",
+        "release_date": "1796342400",
+        "open_weights": true,
+        "features": {
+          "attachment": true,
+          "reasoning": true,
+          "tool_call": true,
+          "structured_output": true,
+          "temperature": true
+        },
+        "pricing": {
+          "input": 0.05,
+          "output": 0.25,
+          "cache_read": 0.005
+        },
+        "limit": {
+          "context": 1048576,
+          "output": 131072
+        },
+        "modalities": {
+          "input": [
+            "file",
+            "image",
+            "text"
+          ],
+          "output": [
             "text"
           ]
         }
@@ -858144,34 +858113,6 @@
         "modalities": {
           "input": [
             "image",
-            "text"
-          ],
-          "output": [
-            "text"
-          ]
-        }
-      },
-      "umans-glm-5.3": {
-        "id": "umans-glm-5.3",
-        "name": "Umans GLM 5.3",
-        "release_date": "1787961600",
-        "open_weights": true,
-        "features": {
-          "attachment": false,
-          "reasoning": true,
-          "tool_call": true
-        },
-        "pricing": {
-          "input": 1.4,
-          "output": 4.4,
-          "cache_read": 0.26
-        },
-        "limit": {
-          "context": 1048576,
-          "output": 131072
-        },
-        "modalities": {
-          "input": [
             "text"
           ],
           "output": [
