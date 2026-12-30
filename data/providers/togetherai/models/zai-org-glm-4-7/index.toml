@@ -2,16 +2,9 @@ id = "zai-org/GLM-4.7"
 name = "GLM 4.7 FP8"
 release_date = "1780427525"
 
-[features]
-attachment = false
-
 [limit]
 context = 202752
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 0.45
-output = 2

@@ -1,0 +1,9 @@
+id = "topaz/video/hdr"
+name = "Topaz Hyperion Video HDR"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

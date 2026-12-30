@@ -1,5 +1,16 @@
 id = "nemotron-3-nano-30b-a3b"
-name = "nemotron-3-nano-30b-a3b"
+name = "Nemotron 3 Nano 30B-A3B"
 
 [features]
-tool_call = true
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2556
+output = 1.008

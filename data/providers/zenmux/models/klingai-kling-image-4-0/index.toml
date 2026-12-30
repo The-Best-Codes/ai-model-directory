@@ -1,0 +1,11 @@
+id = "klingai/kling-image-4.0"
+name = "KlingAI: Kling Image 4.0"
+release_date = "1795392000"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

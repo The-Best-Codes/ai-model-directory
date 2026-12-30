@@ -2,10 +2,16 @@ id = "juice/juice-1"
 name = "Juice 1"
 release_date = "1797292800"
 
+[features]
+attachment = true
+
 [limit]
 context = 32000
-output = 28800
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 4.232
+output = 23.276

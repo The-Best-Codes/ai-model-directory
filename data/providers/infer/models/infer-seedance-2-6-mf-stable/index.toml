@@ -1,0 +1,11 @@
+id = "infer/seedance-2-6-mf:stable"
+name = "seedance-2-6-mf (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

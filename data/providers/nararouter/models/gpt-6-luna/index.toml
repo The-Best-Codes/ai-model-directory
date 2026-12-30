@@ -3,7 +3,6 @@ name = "GPT 6 Luna"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +12,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00553179650013
-input = 0.0406749742657
-output = 0.108466598042
+cache_read = 0.00552231581567
+input = 0.0406052633505
+output = 0.108280702268

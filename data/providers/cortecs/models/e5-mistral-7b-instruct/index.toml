@@ -1,0 +1,15 @@
+id = "e5-mistral-7b-instruct"
+name = "e5-mistral-7b-instruct"
+release_date = "1780659122"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.139

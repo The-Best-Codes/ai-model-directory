@@ -1,0 +1,10 @@
+id = "azure/openai/gpt-image-2"
+name = "azure/openai/gpt-image-2"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 5
+output = 30

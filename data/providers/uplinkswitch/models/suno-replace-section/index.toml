@@ -1,0 +1,5 @@
+id = "suno-replace-section"
+name = "Suno Replace Section"
+
+[modalities]
+input = [ "audio", "text" ]

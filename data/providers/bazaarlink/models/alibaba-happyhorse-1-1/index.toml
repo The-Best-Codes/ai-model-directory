@@ -1,5 +1,6 @@
 id = "alibaba/happyhorse-1.1"
 name = "Happyhorse 1.1"
+release_date = "1783555200"
 
 [features]
 attachment = true

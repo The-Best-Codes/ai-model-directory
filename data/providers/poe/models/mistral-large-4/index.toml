@@ -1,11 +1,9 @@
 id = "mistral-large-4"
 name = "Mistral-Large-4"
-release_date = "1791390484"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

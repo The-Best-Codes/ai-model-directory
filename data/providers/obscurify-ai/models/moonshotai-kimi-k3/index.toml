@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-k3"
 name = "Kimi K3"
+release_date = "1784215858"
 
 [features]
 attachment = true
@@ -10,9 +11,9 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.2431
-cache_write = 0.73125
-input = 0.585
-output = 13.8528
+cache_read = 0.3159
+input = 1.95
+output = 15.34

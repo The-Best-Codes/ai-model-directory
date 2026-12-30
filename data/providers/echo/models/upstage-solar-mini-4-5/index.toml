@@ -1,0 +1,21 @@
+id = "upstage/solar-mini-4-5"
+name = "Upstage: Solar Mini 4.5"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 524288
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.03
+output = 0.12

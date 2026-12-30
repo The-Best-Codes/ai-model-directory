@@ -14,3 +14,9 @@ output = 128000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 5
+input = 4
+output = 20

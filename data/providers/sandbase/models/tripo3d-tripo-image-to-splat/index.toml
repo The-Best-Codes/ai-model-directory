@@ -3,4 +3,4 @@ name = "Tripo Image to Splat"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

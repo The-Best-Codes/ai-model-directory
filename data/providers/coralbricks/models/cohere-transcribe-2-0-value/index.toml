@@ -1,0 +1,10 @@
+id = "cohere-transcribe-2.0-value"
+name = "Cohere Transcribe 2.0 Value"
+open_weights = true
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

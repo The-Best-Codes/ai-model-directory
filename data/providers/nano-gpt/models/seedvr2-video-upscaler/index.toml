@@ -1,0 +1,9 @@
+id = "seedvr2-video-upscaler"
+name = "SeedVR2 Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

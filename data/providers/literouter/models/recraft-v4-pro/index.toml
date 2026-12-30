@@ -1,5 +1,0 @@
-id = "recraft-v4-pro"
-name = "recraft-v4-pro (Image)"
-
-[modalities]
-output = [ "image" ]

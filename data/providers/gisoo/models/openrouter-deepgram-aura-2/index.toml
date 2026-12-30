@@ -1,3 +1,6 @@
 id = "openrouter/deepgram/aura-2"
 name = "Deepgram: Aura-2"
-release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,11 +1,9 @@
 id = "Hi3DGen"
-last_updated = "1792581847"
 name = "Hi3DGen"
 release_date = "1746584244"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "image" ]

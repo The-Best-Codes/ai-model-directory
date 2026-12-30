@@ -1,5 +1,6 @@
 id = "celeris/celeris-1.1-decision"
 name = "Celeris 1.1 Decision"
+release_date = "1796257011"
 
 [features]
 attachment = false

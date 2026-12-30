@@ -1,7 +1,5 @@
 id = "blackforestlabs/flux-3/extend-video"
 name = "Flux 3 Extend Video"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

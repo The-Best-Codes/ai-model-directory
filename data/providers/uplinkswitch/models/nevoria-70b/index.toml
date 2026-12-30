@@ -1,2 +1,16 @@
 id = "nevoria-70b"
-name = "nevoria-70b"
+name = "Nevoria 70B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 13
+output = 15

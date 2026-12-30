@@ -1,0 +1,16 @@
+id = "upstage/solar-decide"
+name = "Upstage: Solar Decide"
+
+[features]
+attachment = false
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.05
+output = 0

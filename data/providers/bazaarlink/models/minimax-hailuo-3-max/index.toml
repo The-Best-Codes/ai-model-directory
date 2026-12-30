@@ -1,5 +1,6 @@
 id = "minimax/hailuo-3-max"
 name = "MiniMax Hailuo 3 Max"
+release_date = "1788313310"
 
 [features]
 attachment = true

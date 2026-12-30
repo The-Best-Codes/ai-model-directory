@@ -1,2 +1,5 @@
 id = "viduq2-fast"
 name = "viduq2-fast"
+
+[modalities]
+output = [ "image" ]

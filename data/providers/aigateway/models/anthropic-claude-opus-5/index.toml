@@ -1,6 +1,7 @@
 id = "anthropic/claude-opus-5"
 name = "Claude Opus 5"
 open_weights = false
+release_date = "1784851200"
 
 [features]
 attachment = true

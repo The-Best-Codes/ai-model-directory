@@ -1,0 +1,10 @@
+id = "nano-banana-edit"
+name = "Nano Banana Edit"
+release_date = "1756166400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

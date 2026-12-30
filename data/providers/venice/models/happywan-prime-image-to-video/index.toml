@@ -1,0 +1,10 @@
+id = "happywan-prime-image-to-video"
+name = "HappyWan Prime"
+release_date = "1796601600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

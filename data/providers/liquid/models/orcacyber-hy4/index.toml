@@ -1,6 +1,5 @@
 id = "orcacyber-hy4"
 name = "orcacyber-hy4"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048064
 input = 1048064
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15017565
-input = 0.8009368
-output = 1.6018736
+cache_read = 0.14988345
+input = 0.7993784
+output = 1.5987568

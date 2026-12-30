@@ -1,0 +1,10 @@
+id = "happyhorse-1-0-image-to-video"
+name = "HappyHorse 1.0"
+release_date = "1777075200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

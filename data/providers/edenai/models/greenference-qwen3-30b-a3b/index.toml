@@ -2,11 +2,10 @@ id = "greenference/qwen3-30b-a3b"
 knowledge_cutoff = "1743379200"
 name = "greenference/qwen3-30b-a3b"
 open_weights = true
-release_date = "1790948154"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

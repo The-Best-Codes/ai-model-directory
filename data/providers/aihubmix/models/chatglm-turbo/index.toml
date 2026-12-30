@@ -1,10 +1,8 @@
 id = "chatglm_turbo"
-name = "chatglm_turbo"
+name = "Chatglm_turbo"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.7144

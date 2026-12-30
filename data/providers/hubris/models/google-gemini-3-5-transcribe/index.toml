@@ -1,0 +1,16 @@
+id = "google/gemini-3.5-transcribe"
+name = "Google: Gemini 3.5 Transcribe"
+
+[features]
+attachment = true
+
+[limit]
+context = 98304
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.06880004667
+output = 18.412314095

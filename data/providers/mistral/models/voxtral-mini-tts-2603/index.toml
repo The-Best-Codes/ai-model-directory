@@ -4,7 +4,7 @@ open_weights = true
 release_date = "1774224000"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 temperature = true
 tool_call = true
@@ -13,5 +13,5 @@ tool_call = true
 context = 4096
 
 [modalities]
-input = [ "text" ]
-output = [ "audio", "text" ]
+input = [ "audio", "text" ]
+output = [ "audio" ]

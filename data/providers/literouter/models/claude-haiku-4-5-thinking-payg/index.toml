@@ -2,14 +2,16 @@ id = "claude-haiku-4.5-thinking:payg"
 name = "Claude Haiku 4.5 Thinking (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1081
-input = 0.4321
-output = 2.1602
+cache_read = 0.1032
+input = 0.4128
+output = 2.064

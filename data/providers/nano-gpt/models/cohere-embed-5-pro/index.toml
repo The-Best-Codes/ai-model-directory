@@ -1,0 +1,14 @@
+id = "cohere/embed-5-pro"
+name = "Cohere Embed 5 Pro"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.15

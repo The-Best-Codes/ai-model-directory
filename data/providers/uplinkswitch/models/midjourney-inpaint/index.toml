@@ -1,0 +1,6 @@
+id = "midjourney-inpaint"
+name = "Midjourney Inpaint"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

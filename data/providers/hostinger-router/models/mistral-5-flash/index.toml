@@ -1,6 +1,5 @@
 id = "mistral-5-flash"
 name = "Mistral 5 Flash"
-release_date = "1797848730"
 
 [features]
 attachment = true

@@ -1,6 +1,5 @@
 id = "minimax-latest"
 name = "minimax-latest"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04996695
-input = 0.7994712
-output = 3.0979509
+cache_read = 0.05001705
+input = 0.8002728
+output = 3.1010571

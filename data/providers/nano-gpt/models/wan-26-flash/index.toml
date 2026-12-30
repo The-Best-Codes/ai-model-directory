@@ -1,0 +1,9 @@
+id = "wan-26-flash"
+name = "Wan 2.6 Flash"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

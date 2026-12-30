@@ -1,0 +1,9 @@
+id = "recast-pro"
+name = "Recast Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

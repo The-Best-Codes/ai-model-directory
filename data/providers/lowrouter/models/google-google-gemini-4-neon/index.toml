@@ -3,6 +3,7 @@ name = "google/google/gemini-4-neon"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,6 +11,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15287908837
-input = 3.05758069485
-output = 15.2879013292
+cache_read = 0.15
+input = 3
+output = 15

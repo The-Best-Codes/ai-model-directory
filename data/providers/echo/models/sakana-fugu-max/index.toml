@@ -1,0 +1,23 @@
+id = "sakana/fugu-max"
+name = "Sakana: Fugu Max"
+open_weights = false
+release_date = "1789084800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.25
+input = 2
+output = 6

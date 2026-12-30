@@ -1,5 +1,4 @@
 id = "deepseek-v3.1-terminus"
-knowledge_cutoff = "1758499200"
 name = "DeepSeek V3.1 Terminus"
 
 [features]

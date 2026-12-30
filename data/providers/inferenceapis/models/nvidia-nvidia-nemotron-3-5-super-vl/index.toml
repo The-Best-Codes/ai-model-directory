@@ -1,5 +1,5 @@
 id = "nvidia/NVIDIA-Nemotron-3.5-Super-VL"
-name = "nvidia/NVIDIA-Nemotron-3.5-Super-VL"
+name = "Nemotron 3.5 Super VL"
 
 [features]
 attachment = true

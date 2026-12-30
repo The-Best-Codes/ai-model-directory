@@ -1,0 +1,7 @@
+id = "Bria/gen_fill"
+name = "Bria/gen_fill"
+release_date = "1756734099"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -3,7 +3,6 @@ name = "Elorian Glimpse 1.0"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 

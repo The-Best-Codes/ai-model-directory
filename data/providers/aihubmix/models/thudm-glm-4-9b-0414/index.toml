@@ -1,10 +1,8 @@
 id = "THUDM/GLM-4-9B-0414"
-name = "THUDM/GLM-4-9B-0414"
+name = "GLM 4 9B 0414"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.05

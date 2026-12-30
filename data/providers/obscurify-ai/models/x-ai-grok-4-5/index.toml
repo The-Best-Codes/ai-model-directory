@@ -1,5 +1,6 @@
 id = "x-ai/grok-4.5"
 name = "Grok 4.5"
+release_date = "1783523154"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 500000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.39

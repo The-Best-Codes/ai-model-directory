@@ -1,6 +1,7 @@
 id = "deepgram/flux"
 name = "flux"
 open_weights = false
+release_date = "1759104000"
 
 [features]
 attachment = true

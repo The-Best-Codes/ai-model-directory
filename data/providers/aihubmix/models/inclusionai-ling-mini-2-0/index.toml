@@ -1,14 +1,14 @@
 id = "inclusionAI/Ling-mini-2.0"
-name = "inclusionAI/Ling-mini-2.0"
+name = "Ling Mini 2.0"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.068

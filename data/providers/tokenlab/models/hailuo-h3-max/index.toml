@@ -1,7 +1,7 @@
 id = "hailuo-h3-max"
-name = "hailuo-h3-max"
+name = "Hailuo H3 Max"
 release_date = "1787702400"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

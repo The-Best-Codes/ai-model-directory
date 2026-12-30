@@ -1,20 +1,17 @@
 id = "qwen3.5-397b-a17b"
 last_updated = "1797401887"
 name = "qwen3.5-397b-a17b"
-release_date = "1771244629"
+release_date = "1771200000"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text", "video" ]
-output = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.171
 output = 1.03

@@ -1,0 +1,13 @@
+id = "minimax/hailuo-3-max-multi-angle"
+name = "MiniMax H3 Max Multi-Angle"
+release_date = "1789084800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

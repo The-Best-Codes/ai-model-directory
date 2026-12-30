@@ -1,5 +1,5 @@
 id = "doubao-seed-2-1-pro-260628"
-name = "doubao-seed-2-1-pro-260628"
+name = "Doubao Seed 2.1 Pro 260628"
 
 [features]
 attachment = true
@@ -12,6 +12,7 @@ context = 256000
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.1859

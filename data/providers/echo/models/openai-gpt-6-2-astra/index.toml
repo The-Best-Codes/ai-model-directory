@@ -1,0 +1,26 @@
+id = "openai/gpt-6.2-astra"
+knowledge_cutoff = "1779062400"
+name = "OpenAI: GPT-6.2 Astra"
+open_weights = false
+release_date = "1794873600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 10
+input = 8
+output = 40

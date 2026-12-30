@@ -1,6 +1,7 @@
 id = "google/gemini-decision-1"
 name = "Gemini Decision 1"
 open_weights = false
+release_date = "1794528000"
 
 [features]
 attachment = false

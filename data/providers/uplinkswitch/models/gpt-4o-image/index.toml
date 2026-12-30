@@ -1,0 +1,6 @@
+id = "gpt-4o-image"
+name = "GPT-4o Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

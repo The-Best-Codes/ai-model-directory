@@ -1,0 +1,18 @@
+id = "openai/gpt-4o-mini-transcribe"
+name = "OpenAI: GPT-4o Mini Transcribe"
+open_weights = false
+release_date = "1777658151"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.25
+output = 5

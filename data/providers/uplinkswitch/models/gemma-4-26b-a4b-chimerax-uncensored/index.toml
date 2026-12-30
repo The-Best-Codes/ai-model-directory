@@ -1,5 +1,16 @@
 id = "gemma-4-26b-a4b-chimerax-uncensored"
-name = "gemma-4-26b-a4b-chimerax-uncensored"
+name = "Uplink Uncensored Gemma 4 26B-A4B ChimeraX"
 
 [features]
 reasoning = true
+
+[limit]
+context = 131072
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.21
+input = 0.42
+output = 1.33

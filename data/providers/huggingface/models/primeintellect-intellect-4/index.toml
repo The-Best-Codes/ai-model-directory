@@ -1,5 +1,6 @@
 id = "PrimeIntellect/INTELLECT-4"
 name = "PrimeIntellect/INTELLECT-4"
+open_weights = true
 release_date = "1797569363"
 
 [features]

@@ -13,13 +13,14 @@ import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
-  created: z.number(),
-  owned_by: z.string(),
+  created: z.number().optional(),
   context_window: z.number().optional(),
   max_completion_tokens: z.number().optional(),
 });
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
+
+const placeholderCreated = 1693721698;
 
 type ListedModel = Pick<z.infer<typeof apiModelSchema>, "id"> &
   Partial<z.infer<typeof apiModelSchema>>;
@@ -237,9 +238,11 @@ export function parseDocPage(
   return compactObject({
     name,
     knowledge_cutoff: parseKnowledgeCutoff(text),
-    open_weights: /\bopen-weights?\b|\bopen weights\b/i.test(text)
-      ? true
-      : undefined,
+    open_weights:
+      /\bopen[- ]weights?\b/i.test(text) ||
+      text.includes("[Model card](https://huggingface.co/")
+        ? true
+        : undefined,
     features,
     pricing: parsePricingSection(extractHeadingSection(text, "PRICING")),
     limit: parseLimitSection(extractHeadingSection(text, "LIMITS")),
@@ -247,27 +250,24 @@ export function parseDocPage(
   });
 }
 
-function getModelDocUrl(model: ListedModel): string {
-  if (model.id.startsWith("groq/compound")) {
-    const slug = model.id.split("/").at(-1) ?? model.id;
-    return `https://console.groq.com/docs/compound/systems/${slug}.md`;
-  }
-
-  return `https://console.groq.com/docs/model/${model.id}.md`;
-}
-
 async function fetchModelDetails(
   model: ListedModel,
 ): Promise<DocInfo | undefined> {
-  try {
-    const text = await fetchText(getModelDocUrl(model), {
-      init: { redirect: "follow" },
-      label: "Groq model docs error",
-    });
+  const label = "Groq model docs error";
 
-    return parseDocPage(text);
-  } catch {
-    return undefined;
+  try {
+    const text = await fetchText(
+      `https://console.groq.com/docs/model/${model.id}.md`,
+      { label },
+    );
+
+    return text.includes(`\`${model.id}\``) ? parseDocPage(text) : undefined;
+  } catch (error) {
+    if (error instanceof Error && error.message.startsWith(`${label}: 404`)) {
+      return undefined;
+    }
+
+    throw error;
   }
 }
 
@@ -286,16 +286,17 @@ export function parseDocModelIds(text: string): string[] {
 }
 
 async function fetchDocModelIds(): Promise<string[]> {
-  try {
-    const text = await fetchText("https://console.groq.com/docs/models.md", {
-      init: { redirect: "follow" },
+  const ids = parseDocModelIds(
+    await fetchText("https://console.groq.com/docs/models.md", {
       label: "Groq models docs error",
-    });
+    }),
+  );
 
-    return parseDocModelIds(text);
-  } catch {
-    return [];
+  if (ids.length === 0) {
+    throw new Error("Groq models docs contained no models");
   }
+
+  return ids;
 }
 
 export const groqProvider: ProviderDefinition = {
@@ -320,6 +321,10 @@ export const groqProvider: ProviderDefinition = {
       `api.groq.com/openai/v1/models (${response.data.length})`,
       true,
     );
+
+    if (response.data.length === 0) {
+      throw new Error("Groq API returned no models");
+    }
 
     const apiIds = new Set(response.data.map((model) => model.id));
     const docOnlyIds = (await fetchDocModelIds()).filter(
@@ -351,6 +356,10 @@ export const groqProvider: ProviderDefinition = {
       }
     }
 
+    if (![...docDetails.values()].some((detail) => detail.modalities)) {
+      throw new Error("Groq model docs contained no model details");
+    }
+
     return models.flatMap((model) => {
       const detail = docDetails.get(model.id);
 
@@ -362,7 +371,9 @@ export const groqProvider: ProviderDefinition = {
         id: model.id,
         name: detail?.name || model.id,
         knowledge_cutoff: detail?.knowledge_cutoff,
-        release_date: timestampFromUnixSeconds(model.created),
+        release_date: timestampFromUnixSeconds(
+          model.created === placeholderCreated ? undefined : model.created,
+        ),
         open_weights: detail?.open_weights,
         features: detail?.features,
         pricing: detail?.pricing,

@@ -1,0 +1,10 @@
+id = "lustify-v7"
+name = "Lustify v7"
+release_date = "1736635129"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

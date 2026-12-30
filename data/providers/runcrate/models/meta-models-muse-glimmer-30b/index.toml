@@ -1,6 +1,5 @@
 id = "meta-models/Muse-Glimmer-30B"
 name = "Muse Glimmer 30B"
-release_date = "1791228381"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 131072
-output = 131072
 
 [modalities]
 input = [ "image", "text" ]
@@ -19,6 +17,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.042
-cache_write = 0.315
 input = 0.315
 output = 1.26

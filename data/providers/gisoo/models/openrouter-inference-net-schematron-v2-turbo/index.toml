@@ -1,6 +1,5 @@
 id = "openrouter/inference-net/schematron-v2-turbo"
 name = "Inference.net: Schematron V2 Turbo"
-release_date = "1789186203"
 
 [features]
 attachment = false

@@ -1,0 +1,9 @@
+id = "openai/gpt-transcribe"
+name = "OpenAI: GPT Transcribe"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

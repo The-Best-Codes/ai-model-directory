@@ -1,6 +1,17 @@
 id = "kimi-k3.1-pro-highspeed"
 name = "kimi-k3.1-pro-highspeed"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 4.9231650566
-output = 25.7519402961
+cache_read = 0.225333
+cache_write = 4.50667
+input = 4.50667
+output = 23.5733

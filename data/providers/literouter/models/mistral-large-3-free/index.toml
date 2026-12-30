@@ -3,16 +3,17 @@ name = "Mistral Large 3 (Free)"
 release_date = "1764633600"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 tool_call = false
 
 [limit]
 context = 256000
+input = 15000
 output = 8191
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

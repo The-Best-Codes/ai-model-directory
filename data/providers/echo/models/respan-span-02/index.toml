@@ -1,0 +1,15 @@
+id = "respan/span-02"
+name = "Respan: Span-02"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01
+output = 0

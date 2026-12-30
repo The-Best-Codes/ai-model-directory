@@ -1,67 +1,18 @@
-import * as cheerio from "cheerio";
 import { z } from "zod";
 
-import { parseScaledNumber } from "../lib/docs.ts";
-import { fetchJson, fetchText } from "../lib/http.ts";
-import { timestampFromDateInput } from "../lib/model.ts";
+import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const responseSchema = z.array(
-  z.object({
-    id: z.string(),
-    display_name: z.string().optional(),
-  }),
-);
-
-type ModelDetails = { context?: number; releaseDate?: string };
-
-function parseModelTable(html: string): Map<string, ModelDetails> {
-  const $ = cheerio.load(html);
-  const details = new Map<string, ModelDetails>();
-
-  $("table").each((_, table) => {
-    const headers = $(table)
-      .find("thead th")
-      .map((_, cell) => $(cell).text().trim().toLowerCase())
-      .get();
-    const idIndex = headers.indexOf("model id");
-    const contextIndex = headers.findIndex((header) =>
-      header.startsWith("context window"),
-    );
-    const releaseIndex = headers.findIndex((header) =>
-      header.startsWith("release date"),
-    );
-
-    if (idIndex < 0) return;
-
-    $(table)
-      .find("tbody tr")
-      .each((_, row) => {
-        const cells = $(row)
-          .find("td")
-          .map((_, cell) => $(cell).text().trim())
-          .get();
-        const id = cells[idIndex];
-
-        if (!id) return;
-
-        details.set(id, {
-          context:
-            contextIndex >= 0
-              ? parseScaledNumber(cells[contextIndex] ?? "")
-              : undefined,
-          releaseDate:
-            releaseIndex >= 0
-              ? timestampFromDateInput(cells[releaseIndex])
-              : undefined,
-        });
-      });
-  });
-
-  return details;
-}
+const responseSchema = z
+  .array(
+    z.object({
+      id: z.string(),
+      display_name: z.string().optional(),
+    }),
+  )
+  .min(1);
 
 function modalitiesFor(id: string) {
   if (id.includes("asr")) {
@@ -82,7 +33,7 @@ export const typhoonProvider: ProviderDefinition = {
   name: "typhoon",
   outputDirectory: "data/providers/typhoon/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 2);
+    progress?.beginPhase("fetching", 1);
     const response = await fetchJson("https://api.opentyphoon.ai/v1/models", {
       schema: responseSchema,
       label: "Typhoon models API error",
@@ -91,24 +42,15 @@ export const typhoonProvider: ProviderDefinition = {
       `https://api.opentyphoon.ai/v1/models (${response.length})`,
       true,
     );
-    const details = parseModelTable(
-      await fetchText("https://docs.opentyphoon.ai/en/models/", {
-        label: "Typhoon model docs error",
-      }),
-    );
-    progress?.tick(`docs.opentyphoon.ai/en/models (${details.size})`, true);
 
     return response.map((model) => {
-      const detail = details.get(model.id);
       const modalities = modalitiesFor(model.id);
       const chat = model.id.includes("instruct");
 
       return compactObject({
         id: model.id,
         name: model.display_name,
-        release_date: detail?.releaseDate,
         open_weights: true,
-        limit: compactObject({ context: detail?.context }),
         modalities: compactObject(modalities),
         features: compactObject({
           attachment: hasAttachmentSupport(modalities.input),

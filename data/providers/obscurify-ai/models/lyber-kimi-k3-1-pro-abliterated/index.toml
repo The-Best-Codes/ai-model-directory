@@ -1,5 +1,6 @@
 id = "lyber/kimi-k3.1-pro-abliterated"
 name = "Kimi K3.1 Pro Abliterated"
+release_date = "1794787200"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.52

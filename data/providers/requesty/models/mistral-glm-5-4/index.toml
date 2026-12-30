@@ -1,10 +1,12 @@
 id = "mistral/glm-5-4"
 name = "mistral/glm-5-4"
-release_date = "1796232245"
+open_weights = true
+release_date = "1796169600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

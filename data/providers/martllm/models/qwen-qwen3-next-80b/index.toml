@@ -1,0 +1,21 @@
+id = "qwen/qwen3-next-80b"
+name = "Qwen 3 Next 80b"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 256000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.30625
+output = 1.6625

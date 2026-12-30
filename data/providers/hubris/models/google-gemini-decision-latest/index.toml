@@ -1,0 +1,15 @@
+id = "~google/gemini-decision-latest"
+name = "Google: Gemini Decision Latest"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+
+[pricing]
+input = 0.153512930091
+output = 0

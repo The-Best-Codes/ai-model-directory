@@ -1,0 +1,16 @@
+id = "typesafe/jev-1.14"
+name = "typesafe/jev-1.14"
+release_date = "1792971481"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.042
+output = 0

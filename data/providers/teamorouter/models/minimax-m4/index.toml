@@ -5,6 +5,6 @@ name = "MiniMax M4"
 context = 1000000
 
 [pricing]
-cache_read = 0.03215
-input = 0.5144
-output = 1.9933
+cache_read = 0.0396
+input = 0.6336
+output = 2.4552

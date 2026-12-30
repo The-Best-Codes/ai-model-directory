@@ -1,0 +1,9 @@
+id = "hassaku-hentai"
+name = "Moxie Diffusion XL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

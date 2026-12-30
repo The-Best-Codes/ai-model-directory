@@ -1,7 +1,5 @@
 id = "elevenlabs/elevenlabs-audio-isolation"
 name = "ElevenLabs Audio Isolation"
-open_weights = true
-release_date = "1796947200"
 
 [features]
 attachment = true

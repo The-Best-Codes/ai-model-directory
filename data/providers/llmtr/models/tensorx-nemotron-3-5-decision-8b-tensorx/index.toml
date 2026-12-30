@@ -1,6 +1,5 @@
 id = "tensorx/nemotron-3.5-decision-8b-tensorx"
 name = "Nemotron 3.5 Decision 8B"
-release_date = "1798125423"
 
 [features]
 attachment = false

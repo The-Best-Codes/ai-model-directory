@@ -7,7 +7,12 @@ import {
   pricePerMillion,
   timestampFromUnixSeconds,
 } from "../lib/model.ts";
-import { filterModalities, hasAttachmentSource } from "./helpers.ts";
+import type { ModelRecord } from "../schema.ts";
+import {
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSource,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
@@ -24,9 +29,58 @@ const apiModelSchema = z.object({
     })
     .nullish(),
   reasoning: z.unknown().optional(),
+  supported_parameters: z
+    .object({
+      input_references: z.object({ max: z.number().nullish() }).nullish(),
+    })
+    .nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+type ApiModel = z.infer<typeof apiModelSchema>;
+
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const catalogLaunchTimestamp = 1_783_800_861;
+
+const schemaModalities = new Map([
+  ["speech", "audio"],
+  ["transcription", "text"],
+]);
+
+function isChatModel(model: ApiModel): boolean {
+  return hasAnyString(model.output_modalities, "text");
+}
+
+function inputModalities(model: ApiModel): string[] {
+  const acceptsReferenceImages =
+    (model.supported_parameters?.input_references?.max ?? 0) > 0;
+
+  return [
+    ...(model.input_modalities ?? []),
+    ...(acceptsReferenceImages ? ["image"] : []),
+  ];
+}
+
+function tokenPricing(model: ApiModel): ModelRecord["pricing"] {
+  if (hasAnyString(model.output_modalities, "transcription")) {
+    return undefined;
+  }
+
+  const completion = pricePerMillion(model.pricing?.completion);
+
+  return compactObject({
+    input: pricePerMillion(model.pricing?.prompt),
+    output: hasAnyString(model.output_modalities, "image")
+      ? undefined
+      : completion,
+    output_audio: hasAnyString(model.output_modalities, "speech")
+      ? completion
+      : undefined,
+    cache_read: isChatModel(model)
+      ? pricePerMillion(model.pricing?.input_cache_read)
+      : undefined,
+  });
+}
 
 export const kelnProvider: ProviderDefinition = {
   name: "keln",
@@ -41,32 +95,36 @@ export const kelnProvider: ProviderDefinition = {
 
     progress?.tick(`api.keln.ai/v1/models (${response.data.length})`, true);
 
-    return response.data
-      .filter((model) => model.output_modalities?.includes("text"))
-      .map((model) =>
-        compactObject({
-          id: model.id,
-          name: model.id,
-          release_date: timestampFromUnixSeconds(model.added),
-          features: compactObject({
-            attachment: hasAttachmentSource(model.input_modalities),
-            reasoning: model.reasoning != null,
-            tool_call: true,
-            structured_output: true,
-          }),
-          pricing: compactObject({
-            input: pricePerMillion(model.pricing?.prompt),
-            output: pricePerMillion(model.pricing?.completion),
-            cache_read: pricePerMillion(model.pricing?.input_cache_read),
-          }),
-          limit: compactObject({
-            context: integerGreaterThanZero(model.context_length),
-          }),
-          modalities: compactObject({
-            input: filterModalities(model.input_modalities),
-            output: filterModalities(model.output_modalities),
-          }),
+    return response.data.map((model) => {
+      const chat = isChatModel(model);
+      const input = inputModalities(model);
+
+      return compactObject({
+        id: model.id,
+        name: model.id,
+        release_date:
+          model.added === catalogLaunchTimestamp
+            ? undefined
+            : timestampFromUnixSeconds(model.added),
+        features: compactObject({
+          attachment: hasAttachmentSource(input),
+          reasoning: chat ? model.reasoning != null : undefined,
+          tool_call: chat || undefined,
+          structured_output: chat || undefined,
         }),
-      );
+        pricing: tokenPricing(model),
+        limit: compactObject({
+          context: integerGreaterThanZero(model.context_length),
+        }),
+        modalities: compactObject({
+          input: filterModalities(input),
+          output: filterModalities(
+            model.output_modalities?.map(
+              (modality) => schemaModalities.get(modality) ?? modality,
+            ),
+          ),
+        }),
+      });
+    });
   },
 };

@@ -1,10 +1,12 @@
 id = "perplexity/pplx-decider-v1-27b"
 name = "perplexity/pplx-decider-v1-27b"
+open_weights = false
 release_date = "1790726400"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [limit]

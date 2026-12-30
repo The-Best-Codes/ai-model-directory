@@ -2,6 +2,9 @@ id = "minimax/hailuo-2.3-fast"
 name = "Hailuo 2.3 Fast"
 release_date = "1764288000"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

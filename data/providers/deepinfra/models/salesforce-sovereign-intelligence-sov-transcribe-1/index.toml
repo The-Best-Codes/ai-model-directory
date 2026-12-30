@@ -1,0 +1,8 @@
+id = "salesforce-sovereign-intelligence/SOV-Transcribe-1"
+name = "salesforce-sovereign-intelligence/SOV-Transcribe-1"
+open_weights = true
+release_date = "1798131358"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

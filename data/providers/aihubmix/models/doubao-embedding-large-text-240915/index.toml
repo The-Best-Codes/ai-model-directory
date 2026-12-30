@@ -1,11 +1,10 @@
 id = "doubao-embedding-large-text-240915"
-name = "doubao-embedding-large-text-240915"
+last_updated = "1726358400"
+name = "Doubao Embedding Large Text 240915"
+release_date = "1726358400"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

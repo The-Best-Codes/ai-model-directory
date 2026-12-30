@@ -1,10 +1,8 @@
 id = "qwen-3.7-plus"
 name = "Qwen 3.7 Plus"
-release_date = "1789567103"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

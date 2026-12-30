@@ -1,0 +1,10 @@
+id = "whisper-large-v3-turbo"
+name = "Whisper Large V3 Turbo"
+open_weights = true
+
+[limit]
+context = 448
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

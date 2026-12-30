@@ -6,13 +6,12 @@ attachment = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.08044066275
-input = 0.1608813255
-output = 0.6971524105
+cache_read = 0.0801
+input = 0.1602
+output = 0.6941

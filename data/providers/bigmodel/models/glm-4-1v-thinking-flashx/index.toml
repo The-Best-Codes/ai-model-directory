@@ -8,11 +8,12 @@ temperature = true
 
 [limit]
 context = 64000
+output = 16384
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.29929268
-output = 0.29929268
+input = 0.29965286
+output = 0.29965286

@@ -1,0 +1,17 @@
+id = "cohere/embed-5-fast"
+name = "Cohere: Embed 5 Fast"
+open_weights = false
+release_date = "1793739025"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.08
+output = 0

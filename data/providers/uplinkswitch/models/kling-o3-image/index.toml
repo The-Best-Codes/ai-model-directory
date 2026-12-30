@@ -1,0 +1,6 @@
+id = "kling-o3-image"
+name = "Kling O3 Image"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,3 +1,6 @@
 id = "tripo-3d-v3-1"
-name = "tripo-3d-v3-1"
+name = "Tripo 3D v3.1"
 release_date = "1772755200"
+
+[modalities]
+input = [ "image", "text" ]

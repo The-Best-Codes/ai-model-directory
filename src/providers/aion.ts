@@ -11,23 +11,26 @@ import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const responseSchema = z.object({
-  data: z.array(
-    z.object({
-      id: z.string(),
-      name: z.string(),
-      date: z.string().optional(),
-      created: z.number().optional(),
-      context_length: z.number(),
-      max_completion_tokens: z.number(),
-      reasoning: z.boolean(),
-      architecture: z.object({ modality: z.string() }),
-      pricing: z.object({
-        prompt: z.union([z.string(), z.number()]).nullish(),
-        completion: z.union([z.string(), z.number()]).nullish(),
-        input_cache_read: z.union([z.string(), z.number()]).nullish(),
+  data: z
+    .array(
+      z.object({
+        id: z.string(),
+        name: z.string(),
+        date: z.string().optional(),
+        created: z.number().optional(),
+        context_length: z.number(),
+        max_completion_tokens: z.number(),
+        reasoning: z.boolean(),
+        tool_calls: z.boolean().optional(),
+        architecture: z.object({ modality: z.string() }),
+        pricing: z.object({
+          prompt: z.union([z.string(), z.number()]).nullish(),
+          completion: z.union([z.string(), z.number()]).nullish(),
+          input_cache_read: z.union([z.string(), z.number()]).nullish(),
+        }),
       }),
-    }),
-  ),
+    )
+    .min(1),
 });
 
 export const aionProvider: ProviderDefinition = {
@@ -61,6 +64,7 @@ export const aionProvider: ProviderDefinition = {
         features: compactObject({
           attachment: hasAttachmentSupport(input),
           reasoning: model.reasoning,
+          tool_call: model.tool_calls,
           temperature: true,
         }),
         pricing: compactObject({

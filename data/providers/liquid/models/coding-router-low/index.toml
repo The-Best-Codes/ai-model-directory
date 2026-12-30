@@ -1,6 +1,5 @@
 id = "coding-router:low"
 name = "coding-router:low"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.027932016
-input = 0.13966008
-output = 0.27932016
+cache_read = 0.02800339
+input = 0.14001694
+output = 0.28003388

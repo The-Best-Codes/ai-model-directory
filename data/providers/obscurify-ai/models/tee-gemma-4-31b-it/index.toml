@@ -1,5 +1,6 @@
 id = "tee/gemma-4-31b-it"
 name = "Gemma 4 31B TEE"
+release_date = "1779753600"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0975

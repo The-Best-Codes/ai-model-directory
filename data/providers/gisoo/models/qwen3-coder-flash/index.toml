@@ -1,9 +1,7 @@
 id = "qwen3-coder-flash"
 name = "Qwen3 Coder Flash"
-release_date = "1792140117"
 
 [features]
-attachment = false
 structured_output = true
 tool_call = true
 
@@ -11,7 +9,6 @@ tool_call = true
 context = 1000000
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

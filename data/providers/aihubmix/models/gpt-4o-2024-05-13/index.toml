@@ -1,14 +1,16 @@
 id = "gpt-4o-2024-05-13"
-name = "gpt-4o-2024-05-13"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+last_updated = "1715558400"
+name = "GPT 4o 2024 05-13"
+release_date = "1715558400"
 
 [limit]
 context = 128000
+output = 4096
+
+[modalities]
+output = [ "text" ]
 
 [pricing]
+cache_read = 5
 input = 5
 output = 15

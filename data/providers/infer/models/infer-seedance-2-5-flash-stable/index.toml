@@ -1,0 +1,11 @@
+id = "infer/seedance-2-5-flash:stable"
+name = "seedance-2-5-flash (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

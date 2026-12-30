@@ -1,6 +1,5 @@
 id = "gemini-4-hydrogen"
 name = "gemini-4-hydrogen"
-release_date = "1798436092"
 
 [features]
 attachment = true

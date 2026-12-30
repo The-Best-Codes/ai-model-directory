@@ -1,5 +1,17 @@
 id = "qwen2.5-72b-abliterated"
-name = "qwen2.5-72b-abliterated"
+name = "Qwen2.5 72B Abliterated"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 7.4
+output = 8

@@ -2,6 +2,9 @@ id = "alibaba/wan2.1-t2v-turbo"
 name = "Wan 2.1 Turbo Text to Video"
 release_date = "1763596800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

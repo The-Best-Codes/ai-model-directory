@@ -2,18 +2,13 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  nonNegativeNumber,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import { filterModalities, hasAttachmentSource } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().nullish(),
-  created: z.number().nullish(),
   type: z.string().nullish(),
   context_length: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
@@ -31,7 +26,7 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const nokeepProvider: ProviderDefinition = {
   name: "nokeep",
@@ -53,12 +48,13 @@ export const nokeepProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
         features: chat
-          ? {
-              attachment: hasAttachmentSource(model.input_modalities) ?? false,
-              reasoning: (model.reasoning_efforts?.length ?? 0) > 0,
-            }
+          ? compactObject({
+              attachment: hasAttachmentSource(model.input_modalities),
+              reasoning: model.reasoning_efforts?.some(
+                (effort) => effort !== "none",
+              ),
+            })
           : undefined,
         pricing: prices
           ? compactObject({

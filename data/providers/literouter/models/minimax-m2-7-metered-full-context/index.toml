@@ -1,4 +1,5 @@
 id = "minimax-m2.7:metered:full-context"
+knowledge_cutoff = "1772323200"
 name = "MiniMax M2.7 (Metered, Full Context)"
 release_date = "1773792000"
 
@@ -16,8 +17,3 @@ output = 131072
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.06
-input = 0.6
-output = 1.8

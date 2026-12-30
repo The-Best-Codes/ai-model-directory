@@ -2,6 +2,9 @@ id = "x-ai/grok-imagine-video"
 name = "Grok Imagine Video"
 release_date = "1780272000"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

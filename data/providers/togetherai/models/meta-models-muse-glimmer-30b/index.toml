@@ -2,7 +2,7 @@ id = "meta-models/Muse-Glimmer-30B"
 name = "Muse Glimmer 30B"
 
 [features]
-attachment = false
+attachment = true
 structured_output = true
 tool_call = true
 
@@ -10,7 +10,7 @@ tool_call = true
 context = 131072
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

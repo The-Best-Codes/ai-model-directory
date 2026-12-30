@@ -1,3 +1,6 @@
 id = "eleven-v3"
 name = "ElevenLabs Eleven v3"
-release_date = "1793850125"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

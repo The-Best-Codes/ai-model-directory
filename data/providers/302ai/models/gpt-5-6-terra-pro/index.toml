@@ -1,20 +1,17 @@
 id = "gpt-5.6-terra-pro"
 last_updated = "1789466221"
 name = "gpt-5.6-terra-pro"
-release_date = "1783665646"
+release_date = "1783641600"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 2
 output = 12

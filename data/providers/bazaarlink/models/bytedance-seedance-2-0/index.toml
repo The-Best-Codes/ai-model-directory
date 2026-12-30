@@ -1,5 +1,6 @@
 id = "bytedance/seedance-2.0"
 name = "Seedance 2.0"
+release_date = "1776211362"
 
 [features]
 attachment = true

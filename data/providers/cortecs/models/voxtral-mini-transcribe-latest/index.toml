@@ -1,0 +1,10 @@
+id = "voxtral-mini-transcribe:latest"
+name = "voxtral-mini-transcribe:latest"
+release_date = "1770367993"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

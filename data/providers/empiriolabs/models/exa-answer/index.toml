@@ -3,7 +3,6 @@ name = "Exa Answer"
 
 [features]
 attachment = false
-reasoning = true
 
 [modalities]
 input = [ "text" ]

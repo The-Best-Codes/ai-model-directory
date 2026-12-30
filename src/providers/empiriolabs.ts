@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -8,7 +9,7 @@ import {
   timestampFromDateInput,
 } from "../lib/model.ts";
 import { filterModalities } from "./helpers.ts";
-import type { ModelModality } from "../schema.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const modalityMap = new Map<string, ModelModality>([
@@ -18,8 +19,10 @@ const modalityMap = new Map<string, ModelModality>([
   ["video", "video"],
   ["file", "file"],
   ["document", "file"],
-  ["3d", "image"],
+  ["3d", "file"],
 ]);
+
+const cacheReadLabels = ["Implicit cache read", "Cached input"];
 
 const pricingEntrySchema = z.object({
   prompt: z.string(),
@@ -38,25 +41,21 @@ const apiModelSchema = z.object({
   context_window: z.number().nullable().optional(),
   context_length: z.number().nullable().optional(),
   max_output_tokens: z.number().nullable().optional(),
+  hugging_face_id: z.string().nullish(),
   model_released_at: z.string().nullable().optional(),
   supported_parameters: z
     .array(z.union([z.string(), z.object({ name: z.string() })]))
     .nullish(),
-  capabilities: z
-    .object({
-      reasoning: z.boolean().optional(),
-      images: z.boolean().optional(),
-      audio: z.boolean().optional(),
-      video: z.boolean().optional(),
-    })
-    .optional(),
   pricing: z
     .union([pricingEntrySchema, z.array(pricingEntrySchema)])
     .nullable()
     .optional(),
+  pricing_rows: z.array(z.object({ label: z.string(), value: z.string() })),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+type ApiModel = z.infer<typeof apiModelSchema>;
+
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function parseModalities(
   values: readonly string[] | null | undefined,
@@ -69,22 +68,31 @@ function parseModalities(
   );
 }
 
-function basePricing(model: z.infer<typeof apiModelSchema>) {
-  const pricing = model.pricing;
+function buildPricing(model: ApiModel): ModelRecord["pricing"] {
+  const base = Array.isArray(model.pricing) ? model.pricing[0] : model.pricing;
+  const rows = new Map(
+    model.pricing_rows.map(({ label, value }) => [label, value]),
+  );
 
-  if (Array.isArray(pricing)) {
-    return pricing[0];
+  if (!base || !(rows.has("Input") || rows.has("Text input"))) {
+    return undefined;
   }
 
-  return pricing ?? undefined;
-}
+  const lowestTierPrice = (label: string) => {
+    const amount = rows.get(label)?.match(/\$([\d.]+)/)?.[1];
 
-function hasTokenPricing(entry: z.infer<typeof pricingEntrySchema>) {
-  return (
-    Number(entry.prompt) > 0 ||
-    Number(entry.completion) > 0 ||
-    Number(entry.input_cache_read ?? "0") > 0
-  );
+    return amount === undefined ? undefined : new Decimal(amount).toNumber();
+  };
+
+  return compactObject({
+    input: pricePerMillion(base.prompt),
+    output: rows.has("Output") ? pricePerMillion(base.completion) : undefined,
+    cache_read: cacheReadLabels.some((label) => rows.has(label))
+      ? pricePerMillion(base.input_cache_read)
+      : undefined,
+    input_audio: lowestTierPrice("Input: audio"),
+    output_audio: lowestTierPrice("Output: audio"),
+  });
 }
 
 export const empiriolabsProvider: ProviderDefinition = {
@@ -103,10 +111,9 @@ export const empiriolabsProvider: ProviderDefinition = {
       true,
     );
 
-    return response.data.map((model) => {
+    const models = response.data.map((model) => {
       const input = parseModalities(model.input_modalities);
       const output = parseModalities(model.output_modalities);
-      const pricing = basePricing(model);
       const features = new Set(
         model.features?.map((feature) => feature.trim().toLowerCase()),
       );
@@ -120,16 +127,15 @@ export const empiriolabsProvider: ProviderDefinition = {
         id: model.id,
         name: model.display_name,
         release_date: timestampFromDateInput(model.model_released_at),
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: input?.some((modality) => modality !== "text"),
-          reasoning:
-            model.capabilities?.reasoning || features.has("reasoning")
-              ? true
-              : undefined,
+          reasoning: features.has("reasoning") ? true : undefined,
           tool_call:
             features.has("function_calling") ||
             features.has("tool_use") ||
-            features.has("tools")
+            features.has("tools") ||
+            parameters.has("tools")
               ? true
               : undefined,
           structured_output:
@@ -138,17 +144,12 @@ export const empiriolabsProvider: ProviderDefinition = {
             features.has("structured_output") ||
             features.has("json_mode")
               ? true
-              : undefined,
+              : model.structured_output === "none"
+                ? false
+                : undefined,
           temperature: parameters.has("temperature") ? true : undefined,
         }),
-        pricing:
-          pricing && hasTokenPricing(pricing)
-            ? compactObject({
-                input: pricePerMillion(pricing.prompt),
-                output: pricePerMillion(pricing.completion),
-                cache_read: pricePerMillion(pricing.input_cache_read),
-              })
-            : undefined,
+        pricing: buildPricing(model),
         limit: compactObject({
           context: integerGreaterThanZero(
             model.context_window ?? model.context_length,
@@ -158,5 +159,11 @@ export const empiriolabsProvider: ProviderDefinition = {
         modalities: compactObject({ input, output }),
       });
     });
+
+    if (!models.some((model) => model.pricing)) {
+      throw new Error("EmpirioLabs API returned no recognizable token prices");
+    }
+
+    return models;
   },
 };

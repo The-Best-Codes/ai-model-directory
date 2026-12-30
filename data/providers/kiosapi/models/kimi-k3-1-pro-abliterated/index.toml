@@ -1,12 +1,6 @@
 id = "kimi-k3.1-pro-abliterated"
 name = "kimi-k3.1-pro-abliterated"
 
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-
 [pricing]
 cache_read = 0.35
 input = 3.5

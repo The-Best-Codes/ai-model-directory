@@ -1,0 +1,9 @@
+id = "wai-illustrious-sdxl"
+name = "WAI Illustrious SDXL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

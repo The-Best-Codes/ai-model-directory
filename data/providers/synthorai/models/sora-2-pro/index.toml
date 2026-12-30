@@ -1,2 +1,10 @@
 id = "sora-2-pro"
-name = "sora-2-pro"
+name = "Sora 2 Pro"
+release_date = "1756684800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

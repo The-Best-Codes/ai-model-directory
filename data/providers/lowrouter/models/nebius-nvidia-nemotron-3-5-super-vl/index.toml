@@ -3,6 +3,7 @@ name = "nebius/nvidia/nemotron-3.5-super-vl"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,6 +14,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0611520643647
-input = 0.305758176739
-output = 0.917274530218
+cache_read = 0.06
+input = 0.3
+output = 0.9

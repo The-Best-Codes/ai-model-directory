@@ -1,6 +1,5 @@
 id = "gemma-4-31b-it-darkidol"
 name = "gemma-4-31b-it-darkidol"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.05010455
-input = 0.1002091
-output = 0.45094095
+cache_read = 0.04997458
+input = 0.09994915
+output = 0.44977118

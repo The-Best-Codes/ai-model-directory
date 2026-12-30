@@ -1,0 +1,11 @@
+id = "black-forest-labs/flux-video-edit"
+name = "Black Forest Labs: FLUX Video Edit"
+open_weights = false
+release_date = "1789073532"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

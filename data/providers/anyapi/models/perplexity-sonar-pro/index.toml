@@ -1,6 +1,6 @@
 id = "perplexity/sonar-pro"
-knowledge_cutoff = "1735689600"
 name = "Perplexity: Sonar Pro"
+release_date = "1735689600"
 
 [features]
 attachment = false

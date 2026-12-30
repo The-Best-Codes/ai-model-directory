@@ -1,0 +1,10 @@
+id = "gemini-omni-flash-text-to-video"
+name = "Gemini Omni Flash"
+release_date = "1782777600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

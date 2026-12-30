@@ -1,6 +1,5 @@
 id = "ember-1"
 name = "ember-1"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3001404
-input = 3.001404
-output = 15.00702
+cache_read = 0.2998902
+input = 2.998902
+output = 14.99451

@@ -26,7 +26,7 @@ const apiModelSchema = z.object({
     .optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const avianProvider: ProviderDefinition = {
   name: "avian",
@@ -48,7 +48,7 @@ export const avianProvider: ProviderDefinition = {
         name: model.display_name || model.id,
         // release_date: timestampFromUnixSeconds(model.created), // Omitted for now, as API returns current date
         features: compactObject({
-          reasoning: model.reasoning,
+          reasoning: model.reasoning || undefined,
         }),
         pricing: compactObject({
           input: nonNegativeNumber(model.pricing?.input_per_million),
@@ -57,7 +57,10 @@ export const avianProvider: ProviderDefinition = {
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
-          output: integerGreaterThanZero(model.max_output),
+          output:
+            model.max_output === model.context_length
+              ? undefined
+              : integerGreaterThanZero(model.max_output),
         }),
       }),
     );

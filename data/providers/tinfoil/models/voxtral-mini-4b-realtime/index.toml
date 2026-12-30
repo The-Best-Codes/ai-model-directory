@@ -1,6 +1,6 @@
 id = "voxtral-mini-4b-realtime"
 name = "Voxtral Mini 4B Realtime"
-release_date = "1781900473"
+open_weights = true
 
 [features]
 attachment = true

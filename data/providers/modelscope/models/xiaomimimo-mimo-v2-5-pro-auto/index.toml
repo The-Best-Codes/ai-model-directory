@@ -1,2 +1,4 @@
 id = "XiaomiMiMo/MiMo-V2.5-Pro:auto"
-name = "XiaomiMiMo/MiMo-V2.5-Pro:auto"
+name = "MiMo-V2.5-Pro:auto"
+open_weights = true
+release_date = "1777313623"

@@ -2,4 +2,5 @@ id = "qwen-image-3-pro"
 name = "qwen-image-3-pro (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

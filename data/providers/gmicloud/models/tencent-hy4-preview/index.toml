@@ -1,8 +1,14 @@
 id = "tencent/hy4-preview"
-name = "tencent/hy4-preview"
+name = "Tencent Hy4 Preview"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

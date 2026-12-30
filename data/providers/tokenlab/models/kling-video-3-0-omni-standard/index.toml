@@ -1,7 +1,7 @@
 id = "kling-video-3-0-omni-standard"
-name = "kling-video-3-0-omni-standard"
+name = "Kling VIDEO 3.0 Omni Standard"
 release_date = "1770249600"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

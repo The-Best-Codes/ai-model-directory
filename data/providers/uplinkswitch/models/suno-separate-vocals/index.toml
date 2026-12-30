@@ -1,0 +1,5 @@
+id = "suno-separate-vocals"
+name = "Suno Separate Vocals"
+
+[modalities]
+input = [ "audio" ]

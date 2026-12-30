@@ -1,6 +1,5 @@
 id = "juice/juice-1"
 name = "Juice 1"
-release_date = "1797411661"
 
 [features]
 attachment = true

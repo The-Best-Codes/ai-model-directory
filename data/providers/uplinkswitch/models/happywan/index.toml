@@ -1,0 +1,6 @@
+id = "happywan"
+name = "HappyWan"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

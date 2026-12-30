@@ -1,0 +1,6 @@
+id = "wan-2.7-image"
+name = "Wan 2.7 Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

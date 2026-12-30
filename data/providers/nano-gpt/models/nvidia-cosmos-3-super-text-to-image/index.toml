@@ -1,0 +1,9 @@
+id = "nvidia/cosmos-3-super/text-to-image"
+name = "Cosmos 3 Super"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

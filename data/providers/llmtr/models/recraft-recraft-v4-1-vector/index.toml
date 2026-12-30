@@ -1,6 +1,5 @@
 id = "recraft/recraft-v4.1-vector"
 name = "Recraft V4.1 Vector"
-release_date = "1790235044"
 
 [features]
 attachment = true

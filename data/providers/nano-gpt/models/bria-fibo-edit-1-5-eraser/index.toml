@@ -1,0 +1,9 @@
+id = "bria/fibo-edit-1.5/eraser"
+name = "Bria FIBO 1.5 Erase"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

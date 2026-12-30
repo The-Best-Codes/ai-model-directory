@@ -1,10 +1,9 @@
 id = "tensorx/qwen/qwen3-235b-a22b-2507"
 name = "tensorx/qwen/qwen3-235b-a22b-2507"
-release_date = "1787003349"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

@@ -1,14 +1,18 @@
 id = "gemini-3.8-flash-lite-tts"
-name = "gemini-3.8-flash-lite-tts"
+name = "Gemini 3.8 Flash Lite TTS"
 
 [features]
 attachment = false
 tool_call = false
 
+[limit]
+input = 8192
+output = 16384
+
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
+output = [ "audio" ]
 
 [pricing]
 input = 0.38625
-output = 0
+output_audio = 4.635

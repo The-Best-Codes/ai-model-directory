@@ -1,0 +1,22 @@
+id = "qwen/qwen3-vl-235b-a22b-instruct"
+knowledge_cutoff = "1743379200"
+name = "Qwen: Qwen3 VL 235B A22B Instruct"
+open_weights = true
+release_date = "1758585600"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+input = 0.21
+output = 1.9

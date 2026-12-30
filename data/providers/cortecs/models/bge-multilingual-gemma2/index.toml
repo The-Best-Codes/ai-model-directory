@@ -1,0 +1,15 @@
+id = "bge-multilingual-gemma2"
+name = "bge-multilingual-gemma2"
+release_date = "1747913882"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.011

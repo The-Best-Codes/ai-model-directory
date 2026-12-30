@@ -1,11 +1,9 @@
 id = "hy-3d-polygen-image-3.0"
-name = "hy-3d-polygen-image-3.0"
+name = "Hy 3d Polygen Image 3.0"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image" ]

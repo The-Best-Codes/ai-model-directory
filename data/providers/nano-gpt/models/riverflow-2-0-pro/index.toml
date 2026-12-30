@@ -1,0 +1,9 @@
+id = "riverflow-2.0-pro"
+name = "Riverflow 2.0 Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

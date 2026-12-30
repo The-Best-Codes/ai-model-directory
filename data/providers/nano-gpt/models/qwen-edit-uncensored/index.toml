@@ -1,0 +1,9 @@
+id = "qwen-edit-uncensored"
+name = "Qwen Edit Uncensored"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

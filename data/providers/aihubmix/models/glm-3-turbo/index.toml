@@ -1,10 +1,8 @@
 id = "glm-3-turbo"
-name = "glm-3-turbo"
+name = "GLM 3 Turbo"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.71

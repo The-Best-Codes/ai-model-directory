@@ -2,10 +2,17 @@ id = "gryphe/mythomax-l2-13b"
 name = "MythoMax 13B"
 release_date = "1765238400"
 
+[features]
+attachment = true
+
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 1.98375
+input = 1.98375
+output = 1.98375

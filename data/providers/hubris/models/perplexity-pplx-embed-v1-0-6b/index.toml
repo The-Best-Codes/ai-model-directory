@@ -1,0 +1,15 @@
+id = "perplexity/pplx-embed-v1-0.6b"
+name = "Perplexity: Embed V1 0.6B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.00619885940987
+output = 0

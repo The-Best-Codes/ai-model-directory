@@ -1,0 +1,9 @@
+id = "wan-video-22-5b"
+name = "Wan 2.2 5b"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

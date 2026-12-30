@@ -1,0 +1,6 @@
+[manual_data]
+name = "SenseNova Decision"
+open_weights = true
+
+[manual_data.modalities]
+input = ["image", "text"]

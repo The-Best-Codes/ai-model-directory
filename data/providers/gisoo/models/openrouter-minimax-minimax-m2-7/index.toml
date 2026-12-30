@@ -1,6 +1,5 @@
 id = "openrouter/minimax/minimax-m2.7"
 name = "MiniMax: MiniMax M2.7"
-release_date = "1788039864"
 
 [features]
 attachment = false

@@ -1,7 +1,6 @@
 id = "prism-ml/ternary-bonsai-2.5-27b-uncensored"
 name = "Ternary Bonsai 2.5 27B Uncensored"
 open_weights = true
-release_date = "1796385519"
 
 [features]
 attachment = false

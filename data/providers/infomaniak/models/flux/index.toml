@@ -1,5 +1,9 @@
 id = "flux"
 name = "Flux schnell"
+open_weights = true
+
+[limit]
+context = 77
 
 [modalities]
 input = [ "text" ]

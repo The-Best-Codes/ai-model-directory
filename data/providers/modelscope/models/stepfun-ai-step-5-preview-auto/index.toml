@@ -1,2 +1,11 @@
 id = "stepfun-ai/Step-5-Preview:auto"
-name = "stepfun-ai/Step-5-Preview:auto"
+name = "Step-5-Preview:auto"
+open_weights = true
+release_date = "1789871708"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

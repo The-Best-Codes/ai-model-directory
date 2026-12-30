@@ -1,6 +1,12 @@
 id = "lucidquery-agi-01-frontier"
-name = "lucidquery-agi-01-frontier"
+name = "AGI 01 Frontier"
 release_date = "1781568000"
+
+[features]
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
 
 [limit]
 context = 300000
@@ -11,7 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 4.826439765
-input = 4.826439765
-output = 23.59592774
-reasoning = 23.59592774
+input = 4.8193245
+output = 23.561142
+reasoning = 23.561142

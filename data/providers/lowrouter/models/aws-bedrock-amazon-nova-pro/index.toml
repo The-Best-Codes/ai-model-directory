@@ -12,3 +12,8 @@ output = 10000
 [modalities]
 input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.2175
+input = 0.87
+output = 3.48

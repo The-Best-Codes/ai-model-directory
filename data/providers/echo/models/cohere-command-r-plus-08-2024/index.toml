@@ -1,0 +1,22 @@
+id = "cohere/command-r-plus-08-2024"
+knowledge_cutoff = "1717200000"
+name = "Cohere: Command R+ (08-2024)"
+open_weights = true
+release_date = "1724976000"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 4000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.5
+output = 10

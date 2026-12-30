@@ -1,5 +1,6 @@
 id = "perplexity/sonar-pro-search"
 name = "Sonar Pro Search"
+release_date = "1761854366"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 200000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 3.9

@@ -6,7 +6,6 @@ attachment = true
 
 [limit]
 context = 400000
-output = 360000
 
 [modalities]
 input = [ "image", "text" ]
@@ -14,4 +13,4 @@ output = [ "image" ]
 
 [pricing]
 input = 8
-output = 8
+output = 30

@@ -1,11 +1,8 @@
 id = "gemini/gemini-3-flash-preview"
 name = "Gemini-3-Flash-Preview"
-release_date = "1770695854"
 
 [features]
 attachment = true
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +17,3 @@ output = [ "text" ]
 cache_read = 0.05
 input = 0.4
 output = 2.4
-reasoning = 0

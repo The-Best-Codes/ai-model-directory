@@ -1,7 +1,19 @@
 id = "mimo-v2.6-flash-uncensored-thinking"
 name = "mimo-v2.6-flash-uncensored-thinking"
 
+[features]
+attachment = false
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 1.5706068247
-input = 1.5821131018
-output = 4.72045881162
+cache_read = 1.56565362299
+input = 1.5771236129
+output = 4.70557196389

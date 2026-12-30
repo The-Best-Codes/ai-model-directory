@@ -1,0 +1,11 @@
+id = "bfl/flux-3-image"
+name = "Black Forest Labs: FLUX.3 Image"
+release_date = "1790812800"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

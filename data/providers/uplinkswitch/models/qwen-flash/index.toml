@@ -1,2 +1,13 @@
 id = "qwen-flash"
-name = "qwen-flash"
+name = "Qwen Flash"
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0704
+input = 0.12
+output = 0.96

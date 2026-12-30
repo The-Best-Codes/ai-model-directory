@@ -3,7 +3,6 @@ name = "GPT Image 2.6 Sunburst"
 
 [features]
 attachment = true
-reasoning = false
 
 [modalities]
 input = [ "image", "text" ]

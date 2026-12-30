@@ -1,0 +1,6 @@
+id = "openai/tts-1-hd"
+name = "openai/tts-1-hd"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

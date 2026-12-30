@@ -1,11 +1,9 @@
 id = "hy-3d-3.1"
-name = "hy-3d-3.1"
+name = "Hy 3d 3.1"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

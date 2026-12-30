@@ -1,0 +1,15 @@
+id = "deepseek-v3-2"
+name = "DeepSeek V3.2"
+release_date = "1764594642"
+
+[features]
+tool_call = true
+
+[limit]
+context = 163840
+output = 128000
+
+[pricing]
+cache_read = 0.0299
+input = 0.05980001
+output = 0.0874

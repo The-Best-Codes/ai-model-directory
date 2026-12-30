@@ -1,5 +1,11 @@
 id = "aisingapore/Gemma-SEA-LION-Guard-v2-31B"
 name = "Gemma-SEA-LION-Guard-v2-31B"
+open_weights = true
+release_date = "1791710808"
 
 [limit]
 context = 256000
+
+[pricing]
+input = 0
+output = 0

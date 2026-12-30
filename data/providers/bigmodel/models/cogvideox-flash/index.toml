@@ -1,0 +1,6 @@
+id = "cogvideox-flash"
+name = "CogVideoX-Flash"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

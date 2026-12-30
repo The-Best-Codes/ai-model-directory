@@ -2,5 +2,15 @@ id = "typesafe/jev-1.13"
 name = "Jev 1.13"
 release_date = "1789603200"
 
+[features]
+attachment = true
+
 [limit]
 context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.042

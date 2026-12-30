@@ -3,6 +3,7 @@ name = "auto/thinkingmachines/inkling-2-mini/eu"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -14,7 +15,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0152880160912
-cache_write = 0.0764400804559
-input = 0.0764400804559
-output = 0.305758176739
+cache_read = 0.015
+input = 0.075
+output = 0.3

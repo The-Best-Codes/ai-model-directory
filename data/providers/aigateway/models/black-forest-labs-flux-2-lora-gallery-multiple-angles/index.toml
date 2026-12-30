@@ -1,7 +1,5 @@
 id = "black-forest-labs/flux-2-lora-gallery-multiple-angles"
 name = "Flux 2 Lora Gallery Multiple Angles"
-open_weights = true
-release_date = "1795046400"
 
 [features]
 attachment = true

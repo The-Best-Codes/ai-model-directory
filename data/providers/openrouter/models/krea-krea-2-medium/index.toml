@@ -1,0 +1,14 @@
+id = "krea/krea-2-medium"
+name = "Krea: Krea 2 Medium"
+open_weights = false
+release_date = "1784574928"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

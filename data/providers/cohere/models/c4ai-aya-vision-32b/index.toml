@@ -1,5 +1,6 @@
 id = "c4ai-aya-vision-32b"
 name = "c4ai-aya-vision-32b"
+open_weights = true
 
 [features]
 attachment = true

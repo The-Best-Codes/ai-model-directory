@@ -1,0 +1,17 @@
+id = "heygen/heygen-decision-1"
+name = "HeyGen: HeyGen Decision 1"
+open_weights = false
+release_date = "1794530508"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+input = 0.14
+output = 0

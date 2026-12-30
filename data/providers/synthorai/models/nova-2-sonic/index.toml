@@ -1,2 +1,21 @@
 id = "nova-2-sonic"
 name = "nova-2-sonic"
+release_date = "1764633600"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 64000
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input = 0.06
+input_audio = 3
+output = 0.24
+output_audio = 12

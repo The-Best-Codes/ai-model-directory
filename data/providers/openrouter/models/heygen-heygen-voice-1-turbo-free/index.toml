@@ -1,0 +1,15 @@
+id = "heygen/heygen-voice-1-turbo:free"
+name = "HeyGen: HeyGen Voice Turbo (free)"
+open_weights = false
+release_date = "1793030422"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

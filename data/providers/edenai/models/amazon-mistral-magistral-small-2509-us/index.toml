@@ -1,11 +1,11 @@
 id = "amazon/mistral.magistral-small-2509@us"
 name = "amazon/mistral.magistral-small-2509@us"
-release_date = "1767692616"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]

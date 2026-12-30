@@ -1,0 +1,10 @@
+id = "seedream-v4"
+name = "Seedream V4.5"
+release_date = "1762383600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

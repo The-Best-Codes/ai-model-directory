@@ -1,10 +1,9 @@
 id = "arkanecloud/gemma4-31b"
 name = "arkanecloud/gemma4-31b"
-release_date = "1792768060"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = false
 tool_call = true
 

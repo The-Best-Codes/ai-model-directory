@@ -1,6 +1,7 @@
 import { z } from "zod";
 
-import { fetchJson } from "../lib/http.ts";
+import { markdownTables } from "../lib/docs.ts";
+import { fetchJson, fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import {
   integerGreaterThanZero,
@@ -14,9 +15,13 @@ import {
 } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
+const reasoningDocsUrl =
+  "https://docs.coreweave.com/products/inference/serverless/response-settings/reasoning.md";
+
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().optional(),
+  hugging_face_id: z.string().nullish(),
   created: z.number().optional(),
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
@@ -34,13 +39,25 @@ const apiModelSchema = z.object({
   supported_features: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+function parseReasoningModels(text: string) {
+  const table = markdownTables(text).find(
+    ([header]) => header?.[1] === "Reasoning support",
+  );
+
+  if (!table) {
+    throw new Error("Weights & Biases reasoning models table was not found");
+  }
+
+  return new Set(table.slice(1).map(([id]) => id));
+}
 
 export const wandbProvider: ProviderDefinition = {
   name: "wandb",
   outputDirectory: "data/providers/wandb/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson(
       "https://trace.wandb.ai/inference/analysis/artificialanalysis/models",
@@ -55,7 +72,20 @@ export const wandbProvider: ProviderDefinition = {
       true,
     );
 
+    const reasoningModels = parseReasoningModels(
+      await fetchText(reasoningDocsUrl, {
+        label: "Weights & Biases reasoning docs error",
+      }),
+    );
+
+    progress?.tick(
+      `docs.coreweave.com/products/inference/serverless (${reasoningModels.size})`,
+      true,
+    );
+
     return response.data.map((model) => {
+      const context = integerGreaterThanZero(model.context_length);
+      const maxOutput = integerGreaterThanZero(model.max_output_length);
       const input = filterModalities(model.input_modalities);
       const output = filterModalities(model.output_modalities);
 
@@ -63,13 +93,10 @@ export const wandbProvider: ProviderDefinition = {
         id: model.id,
         name: model.name ?? model.id,
         release_date: timestampFromUnixSeconds(model.created),
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: hasAttachmentSource(model.input_modalities),
-          reasoning: hasAnyString(
-            model.supported_features,
-            "reasoning",
-            "thinking",
-          ),
+          reasoning: reasoningModels.has(model.id),
           tool_call: hasAnyString(model.supported_features, "tools"),
           structured_output: hasAnyString(
             model.supported_features,
@@ -88,8 +115,8 @@ export const wandbProvider: ProviderDefinition = {
           cache_write: pricePerMillion(model.pricing?.input_cache_write),
         }),
         limit: compactObject({
-          context: integerGreaterThanZero(model.context_length),
-          output: integerGreaterThanZero(model.max_output_length),
+          context,
+          output: maxOutput === context ? undefined : maxOutput,
         }),
         modalities: compactObject({ input, output }),
       });

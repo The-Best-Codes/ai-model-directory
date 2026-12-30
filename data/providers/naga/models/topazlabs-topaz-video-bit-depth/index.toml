@@ -1,0 +1,13 @@
+id = "topazlabs/topaz-video-bit-depth"
+name = "Topaz Video Bit Depth"
+release_date = "1796860800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

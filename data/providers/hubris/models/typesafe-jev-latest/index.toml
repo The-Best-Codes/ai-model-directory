@@ -1,0 +1,15 @@
+id = "~typesafe/jev-latest"
+name = "TypeSafe: Jev Latest"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0323313059417
+output = 0

@@ -1,0 +1,20 @@
+id = "google/gemini-nano-banana-2.1-p"
+name = "Nano Banana 2.1 Plus"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 65536
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

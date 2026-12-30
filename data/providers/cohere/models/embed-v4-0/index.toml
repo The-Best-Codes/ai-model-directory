@@ -5,7 +5,7 @@ name = "embed-v4.0"
 attachment = true
 
 [limit]
-context = 8192
+context = 128000
 
 [modalities]
 input = [ "file", "image", "text" ]

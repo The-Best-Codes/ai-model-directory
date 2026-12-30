@@ -1,19 +1,22 @@
 id = "gemini-2.5-flash-preview-05-20-nothink"
-name = "gemini-2.5-flash-preview-05-20-nothink"
+name = "Gemini 2.5 Flash Preview 05-20 (no think)"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
 [limit]
 context = 1048576
+output = 65536
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.03
 input = 0.3
+input_audio = 0.9999
 output = 2.499

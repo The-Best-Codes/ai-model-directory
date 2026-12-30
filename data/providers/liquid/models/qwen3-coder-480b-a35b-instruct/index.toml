@@ -1,6 +1,5 @@
 id = "qwen3-coder-480b-a35b-instruct"
 name = "qwen3-coder-480b-a35b-instruct"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2995938
-input = 0.2995938
-output = 0.998646
+cache_read = 0.29988435
+input = 0.29988435
+output = 0.9996145

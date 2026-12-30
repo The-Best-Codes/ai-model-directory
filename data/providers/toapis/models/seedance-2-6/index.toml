@@ -1,6 +1,15 @@
 id = "seedance-2-6"
 name = "seedance-2-6"
+open_weights = false
+release_date = "1797613136"
 
-[pricing]
-input = 12.256035246
-output = 12.256035246
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

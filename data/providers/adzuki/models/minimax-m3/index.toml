@@ -1,5 +1,5 @@
 id = "minimax-m3"
-name = "MiniMax: MiniMax M3"
+name = "MiniMax-M3"
 open_weights = true
 release_date = "1780245374"
 
@@ -19,6 +19,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0746675378064
-input = 0.373337689032
-output = 1.49335075613
+cache_read = 0.0713
+input = 0.3564
+output = 1.4256

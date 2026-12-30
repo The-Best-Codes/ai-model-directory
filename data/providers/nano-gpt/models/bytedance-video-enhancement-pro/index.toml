@@ -1,0 +1,9 @@
+id = "bytedance-video-enhancement-pro"
+name = "BytePlus Video Enhancement Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

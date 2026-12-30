@@ -1,0 +1,9 @@
+id = "black-forest-labs/flux-3-video"
+name = "Black Forest Labs: FLUX 3 Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

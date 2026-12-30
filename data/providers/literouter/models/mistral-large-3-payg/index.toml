@@ -3,7 +3,7 @@ name = "Mistral Large 3 (Pay As You Go)"
 release_date = "1764633600"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 tool_call = false
 
@@ -12,10 +12,10 @@ context = 256000
 output = 8191
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0012
-input = 0.0544
-output = 0.1631
+cache_read = 0.0049
+input = 0.05
+output = 0.15

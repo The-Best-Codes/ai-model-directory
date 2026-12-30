@@ -1,7 +1,5 @@
 id = "elevenlabs/sound-effects/v3"
 name = "ElevenLabs Sound Effects V3"
-open_weights = true
-release_date = "1794960000"
 
 [features]
 attachment = false

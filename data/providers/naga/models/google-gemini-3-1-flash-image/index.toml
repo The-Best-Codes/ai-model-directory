@@ -1,0 +1,24 @@
+id = "google/gemini-3.1-flash-image"
+knowledge_cutoff = "1735689600"
+name = "Nano Banana 2 (Gemini 3.1 Flash Image)"
+release_date = "1781754065"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.0557786905786
+input = 0.557786905789
+output = 3.34672143474

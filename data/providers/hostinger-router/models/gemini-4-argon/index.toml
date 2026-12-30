@@ -1,6 +1,5 @@
 id = "gemini-4-argon"
 name = "Gemini 4 Argon"
-release_date = "1792400259"
 
 [features]
 attachment = true

@@ -2,6 +2,9 @@ id = "blackforestlabs/flux-3-video-v2v"
 name = "FLUX 3 Video Video to Video"
 release_date = "1786492800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "text", "video" ]
 output = [ "video" ]

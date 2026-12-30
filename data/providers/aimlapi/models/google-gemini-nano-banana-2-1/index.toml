@@ -5,3 +5,8 @@ release_date = "1791244800"
 [modalities]
 input = [ "text" ]
 output = [ "image" ]
+
+[pricing]
+input = 1.05
+output = 21
+reasoning = 5.25

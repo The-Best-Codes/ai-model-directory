@@ -1,6 +1,5 @@
 id = "mythomax-l2-13b"
 name = "mythomax-l2-13b"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 4096
 input = 4096
-output = 4096
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.08019464
-input = 0.08019464
-output = 0.11026763
+cache_read = 0.08002496
+input = 0.08002496
+output = 0.11003432

@@ -1,9 +1,9 @@
 id = "tongyi-embedding-vision-plus"
-name = "tongyi-embedding-vision-plus"
+name = "Tongyi Embedding Vision Plus"
 release_date = "1758585600"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.09

@@ -1,6 +1,5 @@
 id = "qwen3-8b"
 name = "qwen3-8b"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,7 +9,6 @@ tool_call = false
 [limit]
 context = 32768
 input = 32768
-output = 32768
 
 [modalities]
 input = [ "text" ]

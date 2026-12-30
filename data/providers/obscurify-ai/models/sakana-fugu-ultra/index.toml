@@ -1,5 +1,6 @@
 id = "sakana/fugu-ultra"
 name = "Fugu Ultra"
+release_date = "1782276303"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.65

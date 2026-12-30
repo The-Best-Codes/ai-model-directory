@@ -1,9 +1,6 @@
 id = "Wan3.0-Video-Prime"
 name = "Wan3.0-Video-Prime"
-release_date = "1796721121"
-
-[limit]
-context = 1
+release_date = "1787184000"
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]

@@ -1,0 +1,16 @@
+id = "solar-pro4"
+name = "solar-pro4"
+release_date = "1786371636"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 524288
+output = 128000
+
+[pricing]
+cache_read = 0.0353237
+input = 0.17661831
+output = 0.70647322

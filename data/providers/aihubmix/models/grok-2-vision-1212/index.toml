@@ -1,14 +1,12 @@
 id = "grok-2-vision-1212"
-name = "grok-2-vision-1212"
+name = "Grok 2 Vision 1212"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.8

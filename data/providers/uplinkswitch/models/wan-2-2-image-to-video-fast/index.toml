@@ -1,0 +1,6 @@
+id = "wan-2.2-image-to-video-fast"
+name = "Wan 2.2 Fast Image to Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

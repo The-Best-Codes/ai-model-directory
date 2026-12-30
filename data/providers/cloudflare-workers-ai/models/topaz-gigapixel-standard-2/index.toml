@@ -5,5 +5,5 @@ name = "Gigapixel Standard 2"
 attachment = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image" ]
 output = [ "image" ]

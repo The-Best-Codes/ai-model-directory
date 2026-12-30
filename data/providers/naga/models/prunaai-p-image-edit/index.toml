@@ -1,0 +1,13 @@
+id = "prunaai/p-image-edit"
+name = "P-Image-Edit"
+release_date = "1782086400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

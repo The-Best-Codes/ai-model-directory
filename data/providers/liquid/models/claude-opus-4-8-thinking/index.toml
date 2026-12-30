@@ -1,6 +1,5 @@
 id = "claude-opus-4-8:thinking"
 name = "claude-opus-4-8:thinking"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.5011205
-input = 5.011205
-output = 25.056025
+cache_read = 0.49939525
+input = 4.9939525
+output = 24.9697625

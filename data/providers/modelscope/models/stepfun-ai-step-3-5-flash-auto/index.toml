@@ -1,2 +1,4 @@
 id = "stepfun-ai/Step-3.5-Flash:auto"
-name = "stepfun-ai/Step-3.5-Flash:auto"
+name = "Step-3.5-Flash:auto"
+open_weights = true
+release_date = "1769999915"

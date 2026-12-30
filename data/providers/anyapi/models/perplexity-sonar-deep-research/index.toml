@@ -1,6 +1,6 @@
 id = "perplexity/sonar-deep-research"
-knowledge_cutoff = "1740787200"
 name = "Perplexity: Sonar Deep Research"
+release_date = "1740787200"
 
 [features]
 attachment = false

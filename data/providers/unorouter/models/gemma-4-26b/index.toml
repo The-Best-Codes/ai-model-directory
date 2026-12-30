@@ -1,5 +1,6 @@
 id = "gemma-4-26b"
 name = "gemma-4-26b"
+open_weights = true
 release_date = "1775174400"
 
 [features]

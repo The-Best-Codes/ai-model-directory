@@ -1,12 +1,8 @@
 id = "grok-imagine-image"
 name = "Grok-Imagine-Image"
-release_date = "1769805492"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

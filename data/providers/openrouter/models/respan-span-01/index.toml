@@ -1,0 +1,14 @@
+id = "respan/span-01"
+name = "Respan: Span-01"
+open_weights = false
+release_date = "1790387550"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

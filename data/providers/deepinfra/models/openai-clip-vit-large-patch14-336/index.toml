@@ -1,0 +1,6 @@
+id = "openai/clip-vit-large-patch14-336"
+name = "openai/clip-vit-large-patch14-336"
+release_date = "1682985485"
+
+[modalities]
+input = [ "image" ]

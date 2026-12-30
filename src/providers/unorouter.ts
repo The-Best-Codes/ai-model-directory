@@ -1,7 +1,6 @@
 import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { documentationTimestamp } from "../lib/docs.ts";
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import {
@@ -18,6 +17,9 @@ import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const usdPerMillionTokensPerRatio = new Decimal(2);
+const placeholderOutputShare = 0.9;
+const openrouterLanePrefix = "or-";
+const variantAffixPattern = /^or-|:free$/g;
 
 const metadataSchema = z.object({
   releaseDate: z.string().optional(),
@@ -33,6 +35,8 @@ const metadataSchema = z.object({
   supportedParameters: z.array(z.string()).optional(),
 });
 
+type Metadata = z.infer<typeof metadataSchema>;
+
 const apiModelSchema = z.object({
   model_name: z.string(),
   quota_type: z.number(),
@@ -42,11 +46,12 @@ const apiModelSchema = z.object({
   create_cache_ratio: z.number().optional(),
   enable_groups: z.array(z.string()).optional(),
   metadata: z.string().optional(),
+  tags: z.string().optional(),
   is_free: z.boolean().optional(),
 });
 
 const responseSchema = z.object({
-  data: z.array(apiModelSchema),
+  data: z.array(apiModelSchema).min(1),
   group_ratio: z.record(z.string(), z.number()),
 });
 
@@ -54,9 +59,50 @@ function normalizeKey(id: string): string {
   return id.split("/").at(-1)!.toLowerCase().replace(/[.:]/g, "-");
 }
 
-function parseMetadata(
-  value: string | undefined,
-): z.infer<typeof metadataSchema> | undefined {
+function roundedForDisplay(tokens: number): number {
+  const unit = tokens >= 1_000_000 ? 1_000_000 : 1000;
+
+  return new Decimal(tokens).div(unit).toDecimalPlaces(1).mul(unit).toNumber();
+}
+
+function exactTokens(
+  listed: number | undefined,
+  exact: number | undefined,
+): number | undefined {
+  const tokens = integerGreaterThanZero(listed);
+
+  return exact !== undefined && tokens === roundedForDisplay(exact)
+    ? exact
+    : tokens;
+}
+
+function modelLimit(
+  metadata: Metadata | undefined,
+  matched: ModelRecord["limit"],
+): NonNullable<ModelRecord["limit"]> {
+  const context =
+    exactTokens(metadata?.contextWindow, matched?.context) ?? matched?.context;
+  const input = exactTokens(metadata?.maxInputTokens, matched?.context);
+  const outputsText = metadata?.outputModalities?.includes("text") ?? true;
+  const smallestPlaceholder =
+    context === undefined
+      ? undefined
+      : new Decimal(context).mul(placeholderOutputShare).floor();
+  const output = [metadata?.maxOutputTokens, matched?.output]
+    .map((value) => integerGreaterThanZero(value))
+    .find((value) => value !== undefined && !smallestPlaceholder?.lte(value));
+
+  return compactObject({
+    context,
+    input:
+      input !== undefined && context !== undefined && input > context
+        ? undefined
+        : input,
+    output: outputsText ? output : undefined,
+  });
+}
+
+function parseMetadata(value: string | undefined): Metadata | undefined {
   if (!value) {
     return undefined;
   }
@@ -141,8 +187,21 @@ export const unorouterProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const metadata = parseMetadata(model.metadata);
-      const matched = openrouterByKey.get(normalizeKey(model.model_name));
+      const matched =
+        openrouterByKey.get(normalizeKey(model.model_name)) ??
+        openrouterByKey.get(
+          normalizeKey(model.model_name.replace(variantAffixPattern, "")),
+        );
+      const parsedMetadata = parseMetadata(model.metadata);
+      const metadata =
+        matched && model.model_name.startsWith(openrouterLanePrefix)
+          ? {
+              ...parsedMetadata,
+              inputModalities: undefined,
+              releaseDate: undefined,
+            }
+          : parsedMetadata;
+      const hasOpenWeightsTag = model.tags?.split(",").includes("Open Weights");
       const parameters = metadata?.supportedParameters;
       const input = filterModalities(metadata?.inputModalities);
 
@@ -150,13 +209,15 @@ export const unorouterProvider: ProviderDefinition = {
         id: model.model_name,
         name: matched?.name ?? model.model_name,
         knowledge_cutoff:
-          documentationTimestamp(metadata?.knowledgeCutoff) ??
-          matched?.knowledge_cutoff,
+          timestampFromDateInput(metadata?.knowledgeCutoff, {
+            rejectEpoch: true,
+          }) ?? matched?.knowledge_cutoff,
         release_date:
           timestampFromDateInput(metadata?.releaseDate, {
             rejectEpoch: true,
           }) ?? matched?.release_date,
-        open_weights: matched?.open_weights,
+        open_weights:
+          matched?.open_weights ?? (hasOpenWeightsTag ? true : undefined),
         features: compactObject({
           attachment:
             hasAttachmentSource(metadata?.inputModalities) ??
@@ -171,15 +232,7 @@ export const unorouterProvider: ProviderDefinition = {
             : matched?.features?.temperature,
         }),
         pricing: modelPricing(model, response.group_ratio),
-        limit: compactObject({
-          context:
-            integerGreaterThanZero(metadata?.contextWindow) ??
-            matched?.limit?.context,
-          input: integerGreaterThanZero(metadata?.maxInputTokens),
-          output:
-            integerGreaterThanZero(metadata?.maxOutputTokens) ??
-            matched?.limit?.output,
-        }),
+        limit: modelLimit(metadata, matched?.limit),
         modalities: compactObject({
           input: input ?? matched?.modalities?.input,
           output:

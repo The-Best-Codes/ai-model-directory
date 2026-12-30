@@ -1,0 +1,9 @@
+id = "bria/fibo-edit-1.5/expand"
+name = "Bria FIBO 1.5 Expand"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

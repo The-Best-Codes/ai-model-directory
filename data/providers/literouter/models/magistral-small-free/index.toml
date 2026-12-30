@@ -1,6 +1,9 @@
 id = "magistral-small:free"
 name = "Magistral Small (Free)"
 
+[limit]
+input = 15000
+
 [modalities]
 output = [ "text" ]
 

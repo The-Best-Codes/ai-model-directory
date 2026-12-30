@@ -1,0 +1,9 @@
+id = "z-image-turbo"
+name = "z-image-turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

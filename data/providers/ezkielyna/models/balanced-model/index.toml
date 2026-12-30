@@ -1,7 +1,14 @@
 id = "balanced-model"
 name = "balanced-model"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.0182035056924
-input = 0.0364070113848
-output = 0.153718484423
+cache_read = 0.0181460975403
+input = 0.0362921950806
+output = 0.153233704497

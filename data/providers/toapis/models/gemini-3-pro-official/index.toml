@@ -1,7 +1,10 @@
 id = "gemini-3-pro-official"
 name = "Gemini 3 Pro Official"
 
+[modalities]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.209504876
-input = 2.09504876
-output = 12.57029256
+cache_read = 0.2
+input = 2
+output = 12

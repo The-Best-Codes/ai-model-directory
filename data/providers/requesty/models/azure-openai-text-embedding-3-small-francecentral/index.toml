@@ -1,0 +1,8 @@
+id = "azure/openai/text-embedding-3-small@francecentral"
+name = "azure/openai/text-embedding-3-small@francecentral"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

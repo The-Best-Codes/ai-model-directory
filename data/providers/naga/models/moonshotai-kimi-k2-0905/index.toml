@@ -1,0 +1,24 @@
+id = "moonshotai/kimi-k2-0905"
+name = "Kimi K2 0905"
+open_weights = true
+release_date = "1757021147"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 4.7904051909
+cache_write = 5.98800648862
+input = 4.7904051909
+output = 19.1616207636

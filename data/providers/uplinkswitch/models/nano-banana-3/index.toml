@@ -1,0 +1,6 @@
+id = "nano-banana-3"
+name = "Nano Banana 3"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

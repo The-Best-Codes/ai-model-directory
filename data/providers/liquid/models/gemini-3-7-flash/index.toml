@@ -1,6 +1,5 @@
 id = "gemini-3.7-flash"
 name = "gemini-3.7-flash"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07507845
-input = 0.7507845
-output = 3.7539225
+cache_read = 0.0749934
+input = 0.749934
+output = 3.74967

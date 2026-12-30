@@ -1,9 +1,9 @@
 id = "lingsante-3.1-air-vl"
 name = "LingSante 3.1 Air VL"
+release_date = "1795651200"
 
 [features]
 attachment = true
-reasoning = false
 tool_call = true
 
 [limit]

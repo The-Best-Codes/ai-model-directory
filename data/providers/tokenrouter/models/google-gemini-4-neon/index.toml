@@ -2,10 +2,10 @@ id = "google/gemini-4-neon"
 name = "google/gemini-4-neon"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

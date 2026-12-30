@@ -1,0 +1,20 @@
+id = "lyria-4"
+last_updated = "1796083200"
+name = "Lyria 4"
+release_date = "1797292800"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 1048576
+input = 1048576
+output = 65536
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "audio", "text" ]

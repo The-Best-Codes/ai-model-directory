@@ -1,2 +1,8 @@
 id = "BAAI/bge-reranker-v2-m3"
 name = "bge-reranker-v2-m3"
+open_weights = true
+release_date = "1710509538"
+
+[pricing]
+input = 0
+output = 0

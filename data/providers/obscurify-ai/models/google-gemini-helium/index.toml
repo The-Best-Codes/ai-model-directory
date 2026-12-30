@@ -1,5 +1,6 @@
 id = "google/gemini-helium"
 name = "Gemini Helium"
+release_date = "1797612338"
 
 [features]
 attachment = true
@@ -10,8 +11,10 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0975
 input = 1.95
+input_audio = 1.95
 output = 9.75

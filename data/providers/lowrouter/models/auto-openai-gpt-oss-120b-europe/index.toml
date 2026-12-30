@@ -3,6 +3,7 @@ name = "auto/openai/gpt-oss-120b/europe"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -12,3 +13,8 @@ output = 65536
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.0427
+input = 0.2136
+output = 0.8542

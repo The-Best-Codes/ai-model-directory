@@ -1,0 +1,7 @@
+id = "Bria/video_mask_by_key_points"
+name = "Bria/video_mask_by_key_points"
+release_date = "1769623920"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

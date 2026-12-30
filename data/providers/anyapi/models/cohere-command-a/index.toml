@@ -1,6 +1,6 @@
 id = "cohere/command-a"
-knowledge_cutoff = "1740787200"
 name = "Cohere: Command A"
+release_date = "1740787200"
 
 [features]
 attachment = false

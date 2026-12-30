@@ -1,7 +1,10 @@
 id = "deep-research-preview-04-2026"
+last_updated = "1775001600"
 name = "Deep Research Preview (Apr-21-2026)"
+release_date = "1776729600"
 
 [features]
+attachment = true
 reasoning = true
 temperature = true
 
@@ -9,3 +12,7 @@ temperature = true
 context = 1048576
 input = 1048576
 output = 65536
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "image", "text" ]

@@ -3,5 +3,5 @@ name = "Kling O3 Pro Reference to Video"
 release_date = "1770220124"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

@@ -1,0 +1,14 @@
+id = "qwen3.7-text-embedding"
+name = "Qwen 3.7 Text Embedding"
+
+[features]
+attachment = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.07

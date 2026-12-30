@@ -12,9 +12,9 @@ tool_call = true
 context = 262144
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.08
-output = 0.15
+input = 0.084
+output = 0.1575

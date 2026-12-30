@@ -1,0 +1,17 @@
+id = "mistralai/mistral-embed-2312"
+name = "Mistral: Mistral Embed 2312"
+open_weights = false
+release_date = "1761944622"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

@@ -3,5 +3,5 @@ name = "Grok Imagine Video Reference to Video"
 release_date = "1774374941"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

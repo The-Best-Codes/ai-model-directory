@@ -1,9 +1,10 @@
 id = "qwen/qwen-mt-plus"
 name = "Qwen-Mt-Plus"
-release_date = "1776880301"
 
 [features]
 attachment = false
+structured_output = false
+temperature = true
 tool_call = true
 
 [limit]

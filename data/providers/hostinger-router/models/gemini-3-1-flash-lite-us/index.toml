@@ -1,6 +1,5 @@
 id = "gemini-3.1-flash-lite-us"
 name = "Gemini 3.1 Flash Lite (US)"
-release_date = "1789567089"
 
 [features]
 attachment = true

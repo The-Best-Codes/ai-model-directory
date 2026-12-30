@@ -1,0 +1,22 @@
+id = "meta-llama/llama-guard-4-12b"
+knowledge_cutoff = "1725062400"
+name = "Meta: Llama Guard 4 12B"
+open_weights = true
+release_date = "1745971200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 163840
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.18
+output = 0.18

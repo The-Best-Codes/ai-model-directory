@@ -1,6 +1,5 @@
 id = "gemma-3-4b-it"
 name = "gemma-3-4b-it"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.100516347
-input = 0.201032694
-output = 0.201032694
+cache_read = 0.10025792
+input = 0.20051585
+output = 0.20051585

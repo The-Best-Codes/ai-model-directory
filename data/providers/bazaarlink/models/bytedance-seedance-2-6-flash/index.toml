@@ -5,5 +5,5 @@ name = "Seedance 2.6 Flash"
 attachment = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

@@ -2,6 +2,7 @@ id = "claude-sonnet-5-thinking:metered"
 name = "Claude Sonnet 5 Thinking (Metered)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,9 +11,5 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.2
-input = 2
-output = 10

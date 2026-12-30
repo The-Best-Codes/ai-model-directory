@@ -1,5 +1,6 @@
 id = "muse-realtime-voice-1.0"
 name = "Muse Realtime Voice 1.0"
+release_date = "1797465600"
 
 [features]
 attachment = true

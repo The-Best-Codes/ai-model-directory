@@ -1,0 +1,9 @@
+id = "bagel"
+name = "BAGEL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

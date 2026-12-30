@@ -2,6 +2,9 @@ id = "inference-net/schematron-v2-small"
 name = "Schematron V2 Small"
 release_date = "1789171200"
 
+[features]
+structured_output = true
+
 [limit]
 context = 128000
 output = 4096
@@ -9,3 +12,7 @@ output = 4096
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.0529
+output = 0.24334

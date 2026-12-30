@@ -1,8 +1,10 @@
 id = "nvidia/nemotron-3.5-lightning:thinking"
 name = "Nvidia Nemotron 3.5 Lightning Thinking"
+release_date = "1786492800"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -10,6 +12,7 @@ context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.013

@@ -4,6 +4,7 @@ name = "Claude Sonnet 5.6"
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

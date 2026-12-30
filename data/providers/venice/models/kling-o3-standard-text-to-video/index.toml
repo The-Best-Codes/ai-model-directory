@@ -1,0 +1,10 @@
+id = "kling-o3-standard-text-to-video"
+name = "Kling O3 Standard"
+release_date = "1770076800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

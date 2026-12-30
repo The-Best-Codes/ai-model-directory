@@ -1,17 +1,16 @@
 id = "aihub-Phi-4-multimodal-instruct"
-name = "aihub-Phi-4-multimodal-instruct"
+name = "Aihub Phi 4 Multimodal Instruct"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 128000
+output = 4000
 
 [modalities]
 input = [ "audio", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.12

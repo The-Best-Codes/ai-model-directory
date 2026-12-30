@@ -1,14 +1,10 @@
 id = "x-ai/grok-4.5"
 name = "x-ai/grok-4.5"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3
+cache_read = 0.5
 input = 2
 output = 6

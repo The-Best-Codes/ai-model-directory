@@ -1,5 +1,6 @@
 id = "rerank-v4.0-pro"
 name = "rerank-v4.0-pro"
+release_date = "1765411200"
 
 [features]
 attachment = false

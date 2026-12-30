@@ -2,6 +2,7 @@ id = "xai/grok-4.6"
 name = "Grok 4.6"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 temperature = true
@@ -11,7 +12,7 @@ tool_call = true
 context = 500000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

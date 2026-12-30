@@ -1,5 +1,6 @@
 id = "muse-voice-transcribe-1.0"
 name = "Muse Voice Transcribe 1.0"
+release_date = "1788220800"
 
 [features]
 attachment = true

@@ -1,0 +1,14 @@
+id = "x-ai/grok-voice-tts-1.0"
+name = "SpaceXSI: Grok Voice TTS 1.0"
+open_weights = false
+release_date = "1778805456"
+
+[features]
+attachment = false
+
+[limit]
+context = 15000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

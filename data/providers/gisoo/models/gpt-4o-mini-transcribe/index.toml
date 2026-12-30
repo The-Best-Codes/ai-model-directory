@@ -1,6 +1,9 @@
 id = "gpt-4o-mini-transcribe"
 name = "GPT-4o mini Transcribe"
-release_date = "1788039471"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.75

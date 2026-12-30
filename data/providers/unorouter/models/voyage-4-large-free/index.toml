@@ -1,5 +1,6 @@
 id = "voyage-4-large:free"
-name = "voyage-4-large:free"
+name = "VoyageAI by MongoDB: voyage-4-large"
+open_weights = false
 release_date = "1768435200"
 
 [features]

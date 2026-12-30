@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-pro-0813"
-name = "deepseek/deepseek-v4-pro-0813"
+name = "DeepSeek V4 Pro 0813"
 
 [features]
 attachment = false
@@ -17,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.044
-input = 0.6
-output = 1.79
+cache_read = 0.0372307692308
+input = 0.501265822785
+output = 1.48915966387

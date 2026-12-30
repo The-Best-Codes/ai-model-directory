@@ -1,6 +1,6 @@
 id = "elevenlabs/eleven-multilingual-v2"
 name = "Eleven Multilingual v2"
-open_weights = true
+release_date = "1784851200"
 
 [features]
 attachment = false

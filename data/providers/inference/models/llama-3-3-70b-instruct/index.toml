@@ -1,8 +1,11 @@
 id = "llama-3.3-70b-instruct"
-name = "llama-3.3-70b-instruct"
+name = "Llama 3.3 70B Instruct"
+open_weights = true
+release_date = "1733443200"
 
 [features]
 attachment = false
+temperature = true
 tool_call = false
 
 [limit]

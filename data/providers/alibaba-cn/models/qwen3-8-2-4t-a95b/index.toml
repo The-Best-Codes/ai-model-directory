@@ -1,10 +1,12 @@
 id = "qwen3.8-2.4t-a95b"
 last_updated = "1786509424"
 name = "Qwen3.8-2.4T-A95B"
+open_weights = true
 release_date = "1786509424"
 
 [features]
 attachment = false
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -18,7 +20,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14964634
-cache_write = 2.2446951
-input = 1.79575608
-output = 5.38726824
+cache_read = 0.14982643
+cache_write = 2.24739645
+input = 1.79791716
+output = 5.39375148

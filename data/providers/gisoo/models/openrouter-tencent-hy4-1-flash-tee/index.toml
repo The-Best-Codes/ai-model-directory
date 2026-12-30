@@ -1,6 +1,5 @@
 id = "openrouter/tencent/hy4.1-flash:tee"
 name = "Tencent: Hy4.1 flash (TEE)"
-release_date = "1798344616"
 
 [features]
 attachment = true

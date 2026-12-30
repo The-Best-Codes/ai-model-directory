@@ -1,0 +1,9 @@
+id = "bria-fibo"
+name = "Bria Fibo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

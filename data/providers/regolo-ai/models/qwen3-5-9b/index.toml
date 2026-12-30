@@ -1,2 +1,19 @@
 id = "qwen3.5-9b"
 name = "qwen3.5-9b"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 200000
+input = 80000
+output = 120000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.106657763
+output = 0.213315526

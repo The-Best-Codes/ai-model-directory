@@ -1,0 +1,6 @@
+id = "flux-3-extend-video"
+name = "FLUX 3 Extend Video"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

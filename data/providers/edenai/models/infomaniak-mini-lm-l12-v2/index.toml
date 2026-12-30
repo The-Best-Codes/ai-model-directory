@@ -1,0 +1,17 @@
+id = "infomaniak/mini_lm_l12_v2"
+name = "infomaniak/mini_lm_l12_v2"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 128
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0

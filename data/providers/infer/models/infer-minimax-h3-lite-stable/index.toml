@@ -1,0 +1,11 @@
+id = "infer/minimax-h3-lite:stable"
+name = "minimax-h3-lite (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

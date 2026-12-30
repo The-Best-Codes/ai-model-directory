@@ -1,0 +1,9 @@
+id = "pixverse/music-video/vibemv"
+name = "PixVerse VibeMV"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "video" ]

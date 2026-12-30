@@ -1,5 +1,6 @@
 id = "venice-uncensored-role-play"
-name = "Venice Role Play Uncensored"
+name = "Venice Role Play Unrestricted"
+open_weights = true
 release_date = "1771545600"
 
 [features]
@@ -17,5 +18,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.5
-output = 2
+input = 0.25
+output = 1

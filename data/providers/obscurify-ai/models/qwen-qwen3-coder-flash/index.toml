@@ -1,5 +1,6 @@
 id = "qwen/qwen3-coder-flash"
 name = "Qwen3 Coder Flash"
+release_date = "1758115536"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0507

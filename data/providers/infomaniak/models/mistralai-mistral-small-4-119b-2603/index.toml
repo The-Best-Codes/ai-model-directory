@@ -1,13 +1,18 @@
 id = "mistralai/Mistral-Small-4-119B-2603"
 name = "mistralai/Mistral-Small-4-119B-2603"
+open_weights = true
+
+[features]
+attachment = true
+tool_call = true
 
 [limit]
 context = 256000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.232108796
-output = 0.870407985
+input = 0.23095369
+output = 0.8660763375

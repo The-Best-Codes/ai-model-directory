@@ -3,6 +3,7 @@ name = "google/google/gemini-3.1-pro-preview"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,6 +11,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.203838784493
-input = 2.03838784493
-output = 12.2303217069
+cache_read = 0.2
+input = 2
+output = 12

@@ -1,6 +1,6 @@
 id = "mistralai/mixtral-8x22b-instruct"
-knowledge_cutoff = "1711929600"
 name = "Mistral: Mixtral 8x22B Instruct"
+release_date = "1711929600"
 
 [features]
 attachment = false

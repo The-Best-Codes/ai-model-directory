@@ -1,11 +1,7 @@
 id = "stepfun/step-3.5-flash"
 name = "stepfun/step-3.5-flash"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

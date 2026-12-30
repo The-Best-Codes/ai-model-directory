@@ -1,14 +1,12 @@
 id = "text-embedding-3-small"
 name = "text-embedding-3-small"
-release_date = "1798436092"
 
 [limit]
 context = 8191
 input = 8191
-output = 1
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.01995276
+input = 0.01998172

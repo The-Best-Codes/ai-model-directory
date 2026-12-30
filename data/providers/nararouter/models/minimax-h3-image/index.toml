@@ -3,7 +3,6 @@ name = "MiniMax H3 Image"
 
 [features]
 attachment = true
-reasoning = false
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,10 +1,12 @@
 id = "perplexity/sonar"
 name = "perplexity/sonar"
+open_weights = false
 release_date = "1737936000"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = true
 tool_call = false
 
 [limit]

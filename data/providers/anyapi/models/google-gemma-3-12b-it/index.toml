@@ -1,6 +1,6 @@
 id = "google/gemma-3-12b-it"
-knowledge_cutoff = "1740787200"
 name = "Google: Gemma 3 12B"
+release_date = "1740787200"
 
 [features]
 attachment = true

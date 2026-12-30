@@ -1,9 +1,5 @@
 id = "wan2.7-image-pro-tl1"
 name = "Wan2.7 Image Pro TL1"
-release_date = "1765440000"
-
-[limit]
-context = 128000
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,11 +1,9 @@
 id = "wan2.5-i2v-preview"
-name = "wan2.5-i2v-preview"
+name = "Wan2.5 I2v Preview"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "video" ]

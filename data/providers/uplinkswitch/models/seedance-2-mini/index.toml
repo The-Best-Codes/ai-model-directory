@@ -1,0 +1,6 @@
+id = "seedance-2-mini"
+name = "Seedance 2 Mini"
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

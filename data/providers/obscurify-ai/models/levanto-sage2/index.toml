@@ -1,5 +1,6 @@
 id = "levanto/sage2"
 name = "Sage2"
+release_date = "1797466689"
 
 [features]
 attachment = false

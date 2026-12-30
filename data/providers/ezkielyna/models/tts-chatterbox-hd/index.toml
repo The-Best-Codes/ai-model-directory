@@ -1,6 +1,9 @@
 id = "tts-chatterbox-hd"
 name = "tts-chatterbox-hd"
 
-[pricing]
-input = 86.29707828
-output = 86.29707828
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

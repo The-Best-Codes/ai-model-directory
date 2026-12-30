@@ -1,2 +1,11 @@
 id = "faster-whisper-large-v3"
 name = "faster-whisper-large-v3"
+open_weights = true
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

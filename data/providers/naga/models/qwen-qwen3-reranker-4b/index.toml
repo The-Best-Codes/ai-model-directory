@@ -1,0 +1,16 @@
+id = "qwen/qwen3-reranker-4b"
+name = "Qwen3 Reranker 4B"
+open_weights = true
+release_date = "1748962007"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0276954528204

@@ -1,6 +1,5 @@
 id = "greenpt/green-l"
 name = "greenpt/green-l"
-release_date = "1791649789"
 
 [features]
 attachment = false
@@ -17,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.267375103742
-output = 0.855600331973
+input = 0.266550095425
+output = 0.85296030536

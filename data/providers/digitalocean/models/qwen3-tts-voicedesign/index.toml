@@ -5,4 +5,7 @@ release_date = "1776717589"
 
 [limit]
 context = 32768
-output = 1
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,6 @@
+id = "kling-o3-image-edit"
+name = "Kling O3 Image Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

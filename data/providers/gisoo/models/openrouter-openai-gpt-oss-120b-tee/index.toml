@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-oss-120b:tee"
 name = "OpenAI: gpt-oss-120b (TEE)"
-release_date = "1798344618"
 
 [features]
 attachment = false

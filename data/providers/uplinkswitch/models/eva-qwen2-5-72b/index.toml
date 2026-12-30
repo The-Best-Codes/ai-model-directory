@@ -1,2 +1,16 @@
 id = "eva-qwen2.5-72b"
-name = "eva-qwen2.5-72b"
+name = "EVA Qwen2.5 72B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 7.4
+output = 8

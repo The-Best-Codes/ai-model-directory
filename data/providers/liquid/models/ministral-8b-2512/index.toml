@@ -1,6 +1,5 @@
 id = "ministral-8b-2512"
 name = "ministral-8b-2512"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01496544
-input = 0.1496544
-output = 0.1496544
+cache_read = 0.01500311
+input = 0.15003113
+output = 0.15003113

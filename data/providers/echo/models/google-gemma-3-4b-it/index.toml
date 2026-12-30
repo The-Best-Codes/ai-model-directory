@@ -1,0 +1,22 @@
+id = "google/gemma-3-4b-it"
+knowledge_cutoff = "1722470400"
+name = "Google: Gemma 3 4B"
+open_weights = true
+release_date = "1741737600"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.04
+output = 0.05

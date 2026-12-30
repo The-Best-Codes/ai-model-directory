@@ -1,0 +1,22 @@
+id = "google/gemma-4-26b-a4b-it:tee"
+name = "Google: Gemma 4 26B A4B  (TEE)"
+open_weights = true
+release_date = "1775088000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00864
+input = 0.032
+output = 0.117

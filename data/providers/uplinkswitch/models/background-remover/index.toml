@@ -1,0 +1,5 @@
+id = "background-remover"
+name = "Background Remover"
+
+[modalities]
+input = [ "image" ]

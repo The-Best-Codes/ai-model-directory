@@ -1,0 +1,11 @@
+id = "cohere-transcribe-arabic-07-2026"
+name = "cohere-transcribe-arabic-07-2026"
+open_weights = true
+release_date = "1783382400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,5 +1,6 @@
 id = "google/gemini-nano-banana-3"
 name = "Google: Nano Banana 3"
+open_weights = false
 release_date = "1796749366"
 
 [features]

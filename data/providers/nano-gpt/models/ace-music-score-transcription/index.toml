@@ -1,0 +1,9 @@
+id = "ace-music/score-transcription"
+name = "ACE Music Score Transcription"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

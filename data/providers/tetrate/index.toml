@@ -4,4 +4,4 @@ apiBaseUrl = "https://api.router.tetrate.ai/v1/"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["TARS_API_KEY"]
+defaultApiKeyEnv = ["TETRATE_API_KEY"]

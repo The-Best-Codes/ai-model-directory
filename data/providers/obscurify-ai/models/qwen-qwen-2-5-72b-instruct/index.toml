@@ -1,5 +1,6 @@
 id = "qwen/qwen-2.5-72b-instruct"
 name = "Qwen2.5 72B Instruct"
+release_date = "1726704000"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.468

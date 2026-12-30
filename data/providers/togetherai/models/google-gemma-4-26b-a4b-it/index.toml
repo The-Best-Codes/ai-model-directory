@@ -3,15 +3,12 @@ name = "Gemma 4 26B A4b It"
 release_date = "1776343034"
 
 [features]
-attachment = false
+attachment = true
+reasoning = true
 
 [limit]
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

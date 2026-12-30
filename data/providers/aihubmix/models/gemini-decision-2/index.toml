@@ -1,11 +1,10 @@
 id = "gemini-decision-2"
-name = "gemini-decision-2"
+last_updated = "1797379200"
+name = "Gemini Decision 2"
+release_date = "1797379200"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 262144

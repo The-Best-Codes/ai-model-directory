@@ -1,7 +1,5 @@
 id = "ideogram/ideogram-v3-remix"
 name = "Ideogram V3 Remix"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

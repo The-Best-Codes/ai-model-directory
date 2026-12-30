@@ -2,6 +2,9 @@ id = "flux-2-pro/edit"
 name = "Flux 2 Pro Edit"
 release_date = "1764115200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

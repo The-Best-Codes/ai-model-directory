@@ -3,5 +3,5 @@ website = "https://together.ai"
 apiBaseUrl = "https://api.together.ai/v1"
 
 [aiSdk]
-npmPackage = "@ai-sdk/together"
+npmPackage = "@ai-sdk/togetherai"
 defaultApiKeyEnv = ["TOGETHER_API_KEY"]

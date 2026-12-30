@@ -1,10 +1,8 @@
 id = "gpt-4o-mini-global"
-name = "gpt-4o-mini-global"
+name = "GPT 4o Mini Global"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.075

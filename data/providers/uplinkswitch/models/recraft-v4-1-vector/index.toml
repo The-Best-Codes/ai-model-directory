@@ -1,0 +1,6 @@
+id = "recraft-v4.1-vector"
+name = "Recraft V4.1 Vector"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

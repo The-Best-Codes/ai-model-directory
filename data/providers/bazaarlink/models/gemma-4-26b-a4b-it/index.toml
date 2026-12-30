@@ -1,13 +1,14 @@
 id = "gemma-4-26b-a4b-it"
 name = "Gemma 4 26B A4B"
+release_date = "1775227989"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text", "video" ]

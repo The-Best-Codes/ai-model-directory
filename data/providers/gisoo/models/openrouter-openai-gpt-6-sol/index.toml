@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-6-sol"
 name = "OpenAI: GPT-6 Sol"
-release_date = "1790136603"
 
 [features]
 attachment = true

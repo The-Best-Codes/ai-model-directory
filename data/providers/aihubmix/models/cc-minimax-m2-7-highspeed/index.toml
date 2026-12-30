@@ -1,9 +1,9 @@
 id = "cc-minimax-m2.7-highspeed"
-name = "cc-minimax-m2.7-highspeed"
+name = "CC MiniMax M2.7 Highspeed"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -12,6 +12,7 @@ context = 204800
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.1

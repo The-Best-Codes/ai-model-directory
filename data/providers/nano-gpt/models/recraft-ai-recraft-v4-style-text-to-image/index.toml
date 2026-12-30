@@ -1,0 +1,9 @@
+id = "recraft-ai/recraft-v4-style/text-to-image"
+name = "Recraft V4 Style"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

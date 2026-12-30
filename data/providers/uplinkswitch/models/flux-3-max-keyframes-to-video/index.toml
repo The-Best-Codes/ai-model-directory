@@ -1,0 +1,6 @@
+id = "flux-3-max-keyframes-to-video"
+name = "FLUX 3 Max Keyframes to Video"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

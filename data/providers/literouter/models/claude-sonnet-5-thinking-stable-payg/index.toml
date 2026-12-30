@@ -2,6 +2,7 @@ id = "claude-sonnet-5-thinking-stable:payg"
 name = "Claude Sonnet 5 Thinking Stable (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,6 +11,7 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

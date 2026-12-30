@@ -1,2 +1,11 @@
 id = "deepseek-ai/DeepSeek-R1-0528:auto"
-name = "deepseek-ai/DeepSeek-R1-0528:auto"
+name = "DeepSeek-R1-0528:auto"
+open_weights = true
+release_date = "1748447303"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

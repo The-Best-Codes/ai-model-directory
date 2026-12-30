@@ -1,0 +1,9 @@
+id = "alibaba/wan-3.0/text-to-video"
+name = "Wan 3.0 Text-to-Video"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,2 +1,6 @@
 id = "MiniMax-H3"
-name = "MiniMax-H3"
+name = "MiniMax H3"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

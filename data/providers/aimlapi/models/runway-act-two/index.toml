@@ -2,6 +2,9 @@ id = "runway/act_two"
 name = "Runway Act Two"
 release_date = "1764806400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

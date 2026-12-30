@@ -1,9 +1,12 @@
 id = "gemini-3.5-flash-lite"
-name = "gemini-3.5-flash-lite"
+name = "Gemini 3.5 Flash-Lite"
+release_date = "1784592000"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = false
 tool_call = true
 
 [limit]

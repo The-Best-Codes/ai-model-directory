@@ -1,0 +1,22 @@
+id = "moonshotai/kimi-k3.1-pro"
+name = "MoonshotAI: Kimi K3.1 Pro"
+open_weights = true
+release_date = "1792800000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.17205
+input = 0.2298
+output = 8.991

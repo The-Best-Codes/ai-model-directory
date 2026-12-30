@@ -2,5 +2,5 @@ id = "auto-premium__gpt5"
 name = "auto-premium__gpt5"
 
 [pricing]
-input = 6.5051263998
-output = 32.525631999
+input = 6.0375
+output = 30.1875

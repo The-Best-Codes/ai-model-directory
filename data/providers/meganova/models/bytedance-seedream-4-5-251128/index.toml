@@ -1,11 +1,10 @@
 id = "Bytedance/seedream-4-5-251128"
 name = "Bytedance-Seedream-4.5"
-release_date = "1765571302"
 
 [features]
-attachment = false
+attachment = true
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

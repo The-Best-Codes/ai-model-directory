@@ -1,0 +1,9 @@
+id = "minimax-h3-singularity/image-to-video"
+name = "MiniMax H3 Singularity Image-to-Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

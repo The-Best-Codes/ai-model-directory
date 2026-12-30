@@ -1,0 +1,5 @@
+id = "pixverse/v5"
+name = "pixverse/v5"
+
+[modalities]
+output = [ "video" ]

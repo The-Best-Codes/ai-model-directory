@@ -1,0 +1,9 @@
+id = "mureka-ai/mureka-v7.6/extend-song"
+name = "Mureka v7.6 Extend Song"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

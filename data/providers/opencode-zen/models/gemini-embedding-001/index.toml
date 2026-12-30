@@ -13,7 +13,6 @@ tool_call = false
 
 [limit]
 context = 2048
-output = 1
 
 [modalities]
 input = [ "text" ]

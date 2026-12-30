@@ -1,5 +1,15 @@
 id = "gemma-31b-heretic-uncensored"
-name = "gemma-31b-heretic-uncensored"
+name = "Gemma 31B Heretic Uncensored"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 1.224
+output = 1.224

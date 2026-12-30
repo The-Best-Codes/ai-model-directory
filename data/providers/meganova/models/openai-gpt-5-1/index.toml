@@ -1,11 +1,8 @@
 id = "openai/gpt-5.1"
 name = "GPT-5.1"
-release_date = "1770695854"
 
 [features]
 attachment = true
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -19,4 +16,3 @@ output = [ "text" ]
 [pricing]
 input = 1
 output = 8
-reasoning = 0

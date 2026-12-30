@@ -1,0 +1,9 @@
+id = "3d-to-video"
+name = "3D to Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

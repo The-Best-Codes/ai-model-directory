@@ -1,0 +1,9 @@
+id = "wan-2.7-video"
+name = "Wan 2.7 Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

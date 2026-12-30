@@ -1,0 +1,11 @@
+id = "bfl/flux-2-pro"
+name = "Black Forest Labs: FLUX.2 Pro"
+release_date = "1764028800"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

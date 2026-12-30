@@ -1,0 +1,7 @@
+id = "XiaomiMiMo/MiMo-V2.5-tts-voiceclone"
+name = "XiaomiMiMo/MiMo-V2.5-tts-voiceclone"
+release_date = "1778158714"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

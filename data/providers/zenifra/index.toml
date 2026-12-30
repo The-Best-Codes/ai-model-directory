@@ -4,4 +4,4 @@ apiBaseUrl = "https://ai.zenifra.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["ZENIFRA_AI_KEY"]
+defaultApiKeyEnv = ["ZENIFRA_AI_API_KEY"]

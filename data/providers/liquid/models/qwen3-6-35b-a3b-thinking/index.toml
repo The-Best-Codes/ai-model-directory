@@ -1,6 +1,5 @@
 id = "qwen3.6-35b-a3b:thinking"
 name = "qwen3.6-35b-a3b:thinking"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.055941928
-input = 0.111883856
-output = 0.7991704
+cache_read = 0.05600398
+input = 0.11200795
+output = 0.8000568

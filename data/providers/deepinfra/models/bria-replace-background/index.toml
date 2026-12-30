@@ -1,0 +1,7 @@
+id = "Bria/replace_background"
+name = "Bria/replace_background"
+release_date = "1756734104"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,7 +1,7 @@
 id = "gemini-robotics-er-2-preview"
-knowledge_cutoff = "1735689600"
 last_updated = "1782864000"
 name = "Gemini Robotics-ER 2 Preview"
+release_date = "1785369600"
 
 [features]
 attachment = true

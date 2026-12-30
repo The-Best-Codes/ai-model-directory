@@ -3,16 +3,16 @@ name = "Grok 4.3"
 release_date = "1777507200"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1000000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

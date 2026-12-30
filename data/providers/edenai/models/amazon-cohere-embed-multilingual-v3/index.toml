@@ -1,0 +1,19 @@
+id = "amazon/cohere.embed-multilingual-v3"
+name = "amazon/cohere.embed-multilingual-v3"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 512
+input = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

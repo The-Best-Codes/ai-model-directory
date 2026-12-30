@@ -3,18 +3,16 @@ name = "auto/deepseek/deepseek-v4.1-flash-1214-tl5/cloud-act-free"
 
 [features]
 attachment = true
-tool_call = false
+reasoning = true
 
 [limit]
 context = 1048576
-output = 1048576
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.08151320492
-cache_write = 0.321762651
-input = 0.321762651
-output = 1.287050604
+cache_read = 0.0812
+input = 0.3203
+output = 1.2814

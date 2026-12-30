@@ -3,6 +3,7 @@ name = "auto/mistralai/ministral-3-14b-instruct-2512/europe"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -12,3 +13,7 @@ output = 4096
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0.15

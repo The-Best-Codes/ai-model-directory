@@ -1,6 +1,7 @@
 id = "bytedance/seedance-1.5-pro"
 name = "Seedance 1.5 Pro"
 open_weights = false
+release_date = "1794960000"
 
 [features]
 attachment = false

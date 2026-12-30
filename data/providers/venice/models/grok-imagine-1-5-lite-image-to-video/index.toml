@@ -1,0 +1,10 @@
+id = "grok-imagine-1-5-lite-image-to-video"
+name = "Grok Imagine 1.5 Lite"
+release_date = "1790726400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

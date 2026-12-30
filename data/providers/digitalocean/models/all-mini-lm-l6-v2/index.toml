@@ -3,6 +3,9 @@ name = "All MiniLM L6 v2"
 open_weights = true
 release_date = "1727124486"
 
+[limit]
+context = 256
+
 [modalities]
 input = [ "text" ]
 

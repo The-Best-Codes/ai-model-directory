@@ -1,0 +1,15 @@
+id = "perplexity/pplx-decider-v1.2"
+name = "Perplexity: Decider V1.2"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

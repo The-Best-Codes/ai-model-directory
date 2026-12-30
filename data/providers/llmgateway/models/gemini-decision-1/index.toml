@@ -13,11 +13,7 @@ tool_call = false
 context = 262144
 
 [modalities]
-input = [ "audio", "image", "text", "video" ]
+input = [ "audio", "file", "image", "text", "video" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.1
-output = 0
-reasoning = 0

@@ -1,0 +1,6 @@
+id = "deepgram/nova-3"
+name = "Deepgram Nova-3"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

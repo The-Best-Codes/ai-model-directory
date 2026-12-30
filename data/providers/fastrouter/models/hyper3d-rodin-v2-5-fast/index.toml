@@ -1,0 +1,9 @@
+id = "hyper3d/rodin-v2.5-fast"
+name = "Hyper3D: Rodin 2.5 Fast"
+release_date = "1796292610"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]

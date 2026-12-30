@@ -1,0 +1,17 @@
+id = "typesafe/jev-1.14"
+name = "TypeSafe: Jev 1.14"
+open_weights = false
+release_date = "1792021417"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.042
+output = 0

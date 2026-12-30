@@ -1,22 +1,10 @@
 id = "wanx/wan-v2-6"
-name = "Alibaba: Wan 2.6 "
+name = "Alibaba: Wan 2.6"
 release_date = "1765823400"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
-
-[limit]
-context = 8192
-output = 4096
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "video" ]
-
-[pricing]
-input = 0
-output = 0

@@ -1,0 +1,10 @@
+id = "elevenlabs-voice-changer"
+name = "ElevenLabs Voice Changer"
+release_date = "1785110400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio" ]

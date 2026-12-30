@@ -1,7 +1,17 @@
 id = "text-embedding-3-large"
-name = "text-embedding-3-large"
+name = "OpenAI: Text Embedding 3 Large"
+open_weights = false
+release_date = "1761862866"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
-cache_read = 0.0920582021883
-input = 0.14054687357
-output = 0.14054687357
+cache_read = 0.091767879469
+input = 0.140103632777

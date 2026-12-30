@@ -1,5 +1,6 @@
 id = "meta-llama/llama-prompt-guard-2-86m"
 name = "Prompt Guard 2 86M"
+open_weights = true
 release_date = "1748632165"
 
 [features]

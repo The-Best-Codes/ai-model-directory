@@ -2,7 +2,16 @@ id = "LongCat-2.5"
 name = "LongCat-2.5"
 
 [features]
+attachment = true
 reasoning = true
+
+[limit]
+context = 1048576
+output = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.006

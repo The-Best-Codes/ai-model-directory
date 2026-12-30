@@ -1,5 +1,6 @@
 id = "nex-agi/nex-ic"
 name = "Nex-IC"
+release_date = "1797504610"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0156

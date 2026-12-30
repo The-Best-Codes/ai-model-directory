@@ -1,5 +1,0 @@
-id = "gpt-6-luna-decisions"
-name = "GPT 6 Luna Decisions"
-
-[features]
-attachment = false

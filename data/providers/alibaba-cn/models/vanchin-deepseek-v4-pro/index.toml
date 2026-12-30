@@ -5,6 +5,7 @@ release_date = "1780042254"
 
 [features]
 attachment = false
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -18,6 +19,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14964634
-input = 1.79575608
-output = 3.59151216
+cache_read = 0.14982643
+input = 1.79791716
+output = 3.59583432

@@ -4,4 +4,4 @@ apiBaseUrl = "https://api.302.ai/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["302AI_API_KEY"]
+defaultApiKeyEnv = ["AI302_API_KEY"]

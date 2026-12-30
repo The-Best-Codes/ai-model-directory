@@ -1,6 +1,5 @@
 id = "nemotron-3-super-120b-a12b:thinking"
 name = "nemotron-3-super-120b-a12b:thinking"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.037419113
-input = 0.074838225
-output = 0.3991372
+cache_read = 0.03751564
+input = 0.07503128
+output = 0.4001668

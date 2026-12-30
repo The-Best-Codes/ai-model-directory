@@ -1,0 +1,17 @@
+id = "qwen/qwen3-embedding-8b"
+name = "Qwen: Qwen3 Embedding 8B"
+open_weights = true
+release_date = "1761680622"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01
+output = 0

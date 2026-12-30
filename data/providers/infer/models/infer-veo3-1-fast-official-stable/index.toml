@@ -1,0 +1,11 @@
+id = "infer/veo3.1-fast-official:stable"
+name = "veo3.1-fast-official (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

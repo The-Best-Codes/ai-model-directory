@@ -1,0 +1,14 @@
+id = "morph-v3-large"
+name = "morph-v3-large"
+release_date = "1751910858"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+output = 128000
+
+[pricing]
+input = 0.9018206
+output = 1.90384348

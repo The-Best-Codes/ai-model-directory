@@ -2,6 +2,9 @@ id = "bytedance/seedance-2-6"
 name = "Seedance 2.6"
 release_date = "1797379200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

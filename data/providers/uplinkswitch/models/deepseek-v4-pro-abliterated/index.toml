@@ -1,5 +1,17 @@
 id = "deepseek-v4-pro-abliterated"
-name = "deepseek-v4-pro-abliterated"
+name = "DeepSeek V4 Pro Abliterated"
 
 [features]
 tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.20952
+input = 2.0952
+output = 8.3808

@@ -1,5 +1,6 @@
 id = "meta-llama/llama-4-scout"
 name = "Llama 4 Scout"
+release_date = "1743881519"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 327680
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.13

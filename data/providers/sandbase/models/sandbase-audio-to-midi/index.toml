@@ -1,0 +1,6 @@
+id = "sandbase/audio-to-midi"
+name = "Audio to MIDI"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

@@ -1,13 +1,14 @@
 id = "llama-3.3-70b"
-name = "llama-3.3-70b"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+last_updated = "1733443200"
+name = "Llama 3.3 70B"
+release_date = "1733443200"
 
 [limit]
 context = 65536
+output = 8192
+
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.6

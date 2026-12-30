@@ -1,6 +1,5 @@
 id = "deepseek-v3"
 name = "deepseek-v3"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 163840
 input = 163840
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.31976256
-input = 0.31976256
-output = 0.88933962
+cache_read = 0.32028736
+input = 0.32028736
+output = 0.89079922

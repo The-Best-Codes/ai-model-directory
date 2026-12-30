@@ -1,14 +1,10 @@
 id = "BAAI/bge-large-en-v1.5"
 name = "BAAI/bge-large-en-v1.5"
+open_weights = true
 release_date = "1700681478"
-
-[features]
-attachment = false
-reasoning = false
 
 [limit]
 context = 512
-output = 512
 
 [modalities]
 input = [ "text" ]

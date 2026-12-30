@@ -1,6 +1,5 @@
 id = "mimo-v2.6-flash-uncensored:thinking"
 name = "mimo-v2.6-flash-uncensored:thinking"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.199895609
-input = 0.5009915
-output = 1.5029745
+cache_read = 0.19943766
+input = 0.49984375
+output = 1.49953125

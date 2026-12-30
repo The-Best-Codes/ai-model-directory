@@ -1,0 +1,22 @@
+id = "thedrummer/skyfall-36b-v2"
+knowledge_cutoff = "1719705600"
+name = "TheDrummer: Skyfall 36B V2"
+open_weights = true
+release_date = "1741564800"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.25
+input = 0.55
+output = 0.8

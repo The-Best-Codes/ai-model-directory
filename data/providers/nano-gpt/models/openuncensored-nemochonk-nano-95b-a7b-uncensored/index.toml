@@ -1,0 +1,24 @@
+id = "openuncensored/nemochonk-nano-95b-a7b-uncensored"
+name = "NemoChonk Nano 95B A7B Uncensored"
+open_weights = true
+release_date = "1798502400"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.15
+output = 0.6

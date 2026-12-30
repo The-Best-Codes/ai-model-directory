@@ -1,11 +1,10 @@
 id = "flux-1-schnell"
-last_updated = "1792581847"
-name = "flux-1-schnell"
+name = "FLUX.1-schnell"
 release_date = "1725354000"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "image" ]

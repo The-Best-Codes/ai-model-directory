@@ -1,5 +1,6 @@
 id = "google/gemma-4-26b-a4b-it-fast"
 name = "Gemma 4 26B A4B (fast)"
+open_weights = true
 release_date = "1773264357"
 
 [features]

@@ -1,9 +1,7 @@
 id = "alibaba/glm-5.1"
 name = "GLM-5.1"
-release_date = "1792140117"
 
 [features]
-attachment = false
 reasoning = true
 structured_output = true
 tool_call = true
@@ -12,7 +10,6 @@ tool_call = true
 context = 200000
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -2,4 +2,5 @@ id = "wan-2.7-pro"
 name = "wan-2.7-pro (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

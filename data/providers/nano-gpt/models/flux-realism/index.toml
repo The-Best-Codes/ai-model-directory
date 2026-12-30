@@ -1,0 +1,9 @@
+id = "flux-realism"
+name = "Flux Realism"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

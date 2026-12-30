@@ -1,9 +1,14 @@
 id = "gemma-4-31b-heretic-tee"
-name = "Gemma 4 31B Heretic"
+name = "Gemma 4 31B Heretic (TEE)"
+open_weights = true
 
 [features]
 attachment = true
 tool_call = true
+
+[limit]
+context = 131072
+output = 65536
 
 [modalities]
 input = [ "image", "text" ]

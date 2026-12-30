@@ -1,0 +1,9 @@
+id = "flux-2-turbo-image-to-image"
+name = "FLUX.2 [turbo] Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

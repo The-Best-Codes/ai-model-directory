@@ -1,0 +1,16 @@
+id = "granite-4-2-8b"
+name = "granite-4-2-8b"
+release_date = "1788206780"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 117964
+
+[pricing]
+cache_read = 0.0150303
+input = 0.06012138
+output = 0.15030344

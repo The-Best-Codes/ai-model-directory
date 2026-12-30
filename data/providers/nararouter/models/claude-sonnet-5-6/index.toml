@@ -3,7 +3,6 @@ name = "Claude Sonnet 5.6"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +12,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0462607171165
-input = 0.399876365541
-output = 1.9993818276
+cache_read = 0.0461814330608
+input = 0.399191036346
+output = 1.99595518162

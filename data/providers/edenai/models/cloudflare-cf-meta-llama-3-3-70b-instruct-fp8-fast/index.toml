@@ -1,6 +1,5 @@
 id = "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 name = "cloudflare/@cf/meta/llama-3.3-70b-instruct-fp8-fast"
-release_date = "1782119040"
 
 [features]
 attachment = false

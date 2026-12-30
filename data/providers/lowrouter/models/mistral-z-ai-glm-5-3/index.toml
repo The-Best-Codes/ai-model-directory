@@ -3,6 +3,7 @@ name = "mistral/z-ai/glm-5.3"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -12,3 +13,8 @@ output = 128000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.1271
+input = 1.2707
+output = 3.9936

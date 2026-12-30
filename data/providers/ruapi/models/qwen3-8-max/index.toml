@@ -1,5 +1,13 @@
 id = "qwen3.8-max"
-name = "qwen3.8-max"
+name = "Qwen3.8-Max"
+
+[limit]
+context = 1000000
+input = 991808
+output = 131072
+
+[modalities]
+input = [ "image", "text", "video" ]
 
 [pricing]
 cache_read = 0.432

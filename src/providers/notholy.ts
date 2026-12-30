@@ -20,6 +20,8 @@ const apiModelSchema = z.object({
   context_length: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
   pricing: z.object({
+    currency: z.literal("USD"),
+    unit: z.literal("1M tokens"),
     input: priceSchema,
     output: priceSchema,
     cached_input: priceSchema,
@@ -31,7 +33,7 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function price(value: string | null | undefined) {
   return value === null || value === undefined
@@ -62,7 +64,7 @@ export const notholyProvider: ProviderDefinition = {
         name: model.name ?? model.id,
         release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
-          attachment: hasAttachmentSource(model.input_modalities) ?? false,
+          attachment: hasAttachmentSource(model.input_modalities),
           reasoning: model.capabilities.reasoning ?? undefined,
           tool_call: model.capabilities.tools ?? undefined,
         }),

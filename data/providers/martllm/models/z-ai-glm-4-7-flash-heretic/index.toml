@@ -1,0 +1,23 @@
+id = "z-ai/glm-4.7-flash-heretic"
+name = "GLM 4.7 Flash Heretic"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 200000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01091
+cache_write = 0.021818
+input = 0.021818
+output = 0.124675

@@ -2,4 +2,6 @@ id = "openai/gpt-audio-1.5"
 
 [pricing]
 input = 2.5
+input_audio = 32
 output = 10
+output_audio = 64

@@ -1,6 +1,5 @@
 id = "claude-opus-4.7-us"
 name = "Claude Opus 4.7 (US)"
-release_date = "1789567086"
 
 [features]
 attachment = true

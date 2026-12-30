@@ -8,8 +8,29 @@ import {
 } from "../lib/pricing.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero } from "../lib/model.ts";
-import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
+import {
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSupport,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
+
+const modelsUrl = "https://kenari.id/v1/models";
+
+const separatelyListedModalities = [
+  "embedding",
+  "rerank",
+  "moderation",
+  "systemone",
+];
+
+const tokenBilledEndpoints = [
+  "chat",
+  "embeddings",
+  "rerank",
+  "moderations",
+  "systemone",
+];
 
 const apiModelSchema = z.object({
   id: z.string(),
@@ -40,6 +61,7 @@ const apiModelSchema = z.object({
 });
 
 const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const defaultListSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function normalizeModalities(values: readonly string[] | undefined) {
   return filterModalities(
@@ -64,10 +86,10 @@ export const kenariProvider: ProviderDefinition = {
   name: "kenari",
   outputDirectory: "data/providers/kenari/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 2);
+    progress?.beginPhase("fetching", 2 + separatelyListedModalities.length);
 
-    const responsePromise = fetchJson("https://kenari.id/v1/models", {
-      schema: responseSchema,
+    const responsePromise = fetchJson(modelsUrl, {
+      schema: defaultListSchema,
       label: "Kenari API error",
     });
     const exchangeRatePromise = fetchCurrencyExchangeRate("idr", "usd");
@@ -76,15 +98,35 @@ export const kenariProvider: ProviderDefinition = {
 
     progress?.tick(`kenari.id/v1/models (${response.data.length})`, true);
 
+    const models = [...response.data];
+
+    for (const modality of separatelyListedModalities) {
+      const { data } = await fetchJson(`${modelsUrl}?modality=${modality}`, {
+        schema: responseSchema,
+        label: `Kenari ${modality} models API error`,
+      });
+
+      models.push(...data);
+      progress?.tick(
+        `kenari.id/v1/models?modality=${modality} (${data.length})`,
+        true,
+      );
+    }
+
     const exchangeRate = await exchangeRatePromise;
 
     progress?.tick(`idr->usd exchange rate (${exchangeRate.toString()})`, true);
 
-    return response.data.map((model) => {
+    return models.map((model) => {
       const input = normalizeModalities(model.modalities?.input);
-      const output = normalizeModalities(model.modalities?.output);
+      const output = model.endpoints?.includes("embeddings")
+        ? undefined
+        : normalizeModalities(model.modalities?.output);
       const pricing = model.pricing;
-      const tokenBilled = model.endpoints?.includes("chat");
+      const tokenBilled = hasAnyString(
+        model.endpoints,
+        ...tokenBilledEndpoints,
+      );
       const free = pricing?.free === true;
 
       return compactObject({

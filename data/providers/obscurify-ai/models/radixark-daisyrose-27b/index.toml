@@ -1,5 +1,6 @@
 id = "radixark/daisyrose-27b"
 name = "DaisyRose 27B"
+release_date = "1795222188"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.065

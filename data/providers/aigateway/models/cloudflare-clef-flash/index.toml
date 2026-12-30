@@ -1,13 +1,12 @@
 id = "cloudflare/clef-flash"
 name = "clef-flash"
-open_weights = true
+release_date = "1790640000"
 
 [features]
 attachment = true
 
 [limit]
 context = 24576
-output = 24576
 
 [modalities]
 input = [ "image", "text" ]

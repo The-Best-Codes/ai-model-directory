@@ -1,6 +1,5 @@
 id = "c4ai-command-r7b-12-2024"
 name = "c4ai-command-r7b-12-2024"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.037553325
-input = 0.037553325
-output = 0.1502133
+cache_read = 0.03746424
+input = 0.03746424
+output = 0.14985698

@@ -1,5 +1,6 @@
 id = "kling/kling-4.5-preview"
 name = "Kling: Kling 4.5 Preview"
+release_date = "1797508800"
 
 [features]
 attachment = true

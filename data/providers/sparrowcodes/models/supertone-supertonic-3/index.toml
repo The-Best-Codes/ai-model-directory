@@ -1,0 +1,6 @@
+id = "supertone/supertonic-3"
+name = "Supertonic 3"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

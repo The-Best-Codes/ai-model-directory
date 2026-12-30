@@ -1,0 +1,9 @@
+id = "Qwen-3-TTS-1.7B"
+name = "Qwen 3 TTS 1.7B"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -3,6 +3,7 @@ name = "vertex/google/gemini-3.5-flash"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -14,6 +15,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15287908837
-input = 1.5287908837
-output = 9.17274101201
+cache_read = 0.15
+input = 1.5
+output = 9

@@ -1,10 +1,18 @@
 id = "HY-MT3-7B"
-last_updated = "1795664471"
 name = "HY-MT3-7B"
 release_date = "1795660081"
+
+[features]
+attachment = false
+temperature = true
 
 [limit]
 context = 8000
 
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 0.044893902
+input = 0.044947929
+output = 0.044947929

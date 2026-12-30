@@ -1,6 +1,7 @@
 id = "amazon/nova-micro-v1"
 knowledge_cutoff = "1730332800"
 name = "Amazon: Nova Micro 1.0"
+open_weights = false
 release_date = "1733437237"
 
 [features]

@@ -1,0 +1,19 @@
+id = "amazon/amazon.nova-2-multimodal-embeddings-v1:0"
+name = "amazon/amazon.nova-2-multimodal-embeddings-v1:0"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8172
+input = 8172
+
+[modalities]
+input = [ "audio", "text", "video" ]
+
+[pricing]
+input = 0.135
+output = 0

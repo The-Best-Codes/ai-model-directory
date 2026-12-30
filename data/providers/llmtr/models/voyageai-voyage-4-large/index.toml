@@ -1,9 +1,8 @@
 id = "voyageai/voyage-4-large"
 name = "Voyage 4 Large"
-release_date = "1785304534"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 32000

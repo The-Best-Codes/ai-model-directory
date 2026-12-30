@@ -1,9 +1,11 @@
 id = "hy4.1-flash"
 name = "Hy4.1 flash"
+release_date = "1798084902"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1048576

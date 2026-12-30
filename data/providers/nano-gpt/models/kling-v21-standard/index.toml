@@ -1,0 +1,9 @@
+id = "kling-v21-standard"
+name = "Kling 2.1 Standard"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

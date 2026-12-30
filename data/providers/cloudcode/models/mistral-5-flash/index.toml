@@ -3,6 +3,10 @@ name = "mistral-5-flash"
 
 [features]
 attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
 
 [modalities]
 input = [ "image", "text" ]

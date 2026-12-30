@@ -1,0 +1,9 @@
+id = "kling-v3-omni"
+name = "Kling-V3-Omni"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "image", "video" ]

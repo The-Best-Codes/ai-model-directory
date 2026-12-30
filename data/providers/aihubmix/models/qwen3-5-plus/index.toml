@@ -1,5 +1,8 @@
 id = "qwen3.5-plus"
-name = "qwen3.5-plus"
+last_updated = "1771200000"
+name = "Qwen3.5 Plus"
+open_weights = false
+release_date = "1771200000"
 
 [features]
 attachment = true
@@ -9,11 +12,14 @@ tool_call = true
 
 [limit]
 context = 1000000
+output = 65536
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.01096
+cache_write = 0.137
 input = 0.1096
 output = 0.6576

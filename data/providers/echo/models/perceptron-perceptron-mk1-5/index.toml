@@ -1,0 +1,21 @@
+id = "perceptron/perceptron-mk1.5"
+name = "Perceptron: Perceptron Mk1.5"
+release_date = "1790294400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 36864
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 1.5

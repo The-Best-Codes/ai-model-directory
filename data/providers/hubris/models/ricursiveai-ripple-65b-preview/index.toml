@@ -1,6 +1,5 @@
 id = "ricursiveai/ripple-65b-preview"
 name = "Ricursive: Ripple 65B Preview"
-release_date = "1797275438"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = false
 
 [limit]
 context = 131072
-output = 117964
 
 [modalities]
 input = [ "text" ]

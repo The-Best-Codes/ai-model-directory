@@ -1,0 +1,9 @@
+id = "elevenlabs/sound-effects/v2"
+name = "ElevenLabs Sound Effects V2"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,10 +1,12 @@
 id = "typesafe/jev-1.16.0"
 name = "typesafe/jev-1.16.0"
+open_weights = false
 release_date = "1797379200"
 
 [features]
 attachment = false
 reasoning = false
+structured_output = false
 tool_call = false
 
 [limit]
@@ -13,8 +15,7 @@ output = 1024
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
-input = 0.042
+input = 0.021
 output = 0

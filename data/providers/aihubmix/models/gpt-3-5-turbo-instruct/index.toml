@@ -1,11 +1,11 @@
 id = "gpt-3.5-turbo-instruct"
-name = "gpt-3.5-turbo-instruct"
+last_updated = "1695254400"
+name = "GPT 3.5 Turbo Instruct"
+release_date = "1695254400"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 1.5
-output = 1.9999999995
+output = 2

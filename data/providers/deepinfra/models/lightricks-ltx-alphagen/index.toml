@@ -1,0 +1,7 @@
+id = "Lightricks/LTX-AlphaGen"
+name = "Lightricks/LTX-AlphaGen"
+release_date = "1794090901"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

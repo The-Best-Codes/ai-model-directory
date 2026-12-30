@@ -1,0 +1,10 @@
+id = "fish-audio/transcribe-1-pro"
+name = "Fish Audio: Transcribe 1 Pro"
+release_date = "1790278301"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

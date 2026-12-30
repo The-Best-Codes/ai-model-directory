@@ -1,20 +1,18 @@
 id = "o1"
 last_updated = "1798096198"
 name = "o1"
-release_date = "1726099200"
+release_date = "1734393600"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 7.5
-cache_write = 0
 input = 15
 output = 60

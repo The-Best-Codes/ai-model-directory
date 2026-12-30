@@ -1,0 +1,8 @@
+id = "happywan"
+name = "happywan"
+
+[modalities]
+output = [ "video" ]
+
+[pricing]
+output = 1

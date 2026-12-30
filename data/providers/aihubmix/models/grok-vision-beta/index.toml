@@ -1,14 +1,12 @@
 id = "grok-vision-beta"
-name = "grok-vision-beta"
+name = "Grok Vision Beta"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 5.6

@@ -2,6 +2,9 @@ id = "luma/ray-flash-2"
 name = "Luma Dream Machine Ray-Flash-2"
 release_date = "1764633600"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

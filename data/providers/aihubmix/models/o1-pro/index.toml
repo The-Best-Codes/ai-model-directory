@@ -1,15 +1,17 @@
 id = "o1-pro"
-name = "o1-pro"
+last_updated = "1742342400"
+name = "O1 Pro"
+release_date = "1742342400"
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-input = 170
-output = 680
+cache_read = 150
+input = 150
+output = 600

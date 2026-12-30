@@ -1,11 +1,9 @@
 id = "gpt-4.1-mini"
 name = "gpt-4.1-mini"
-release_date = "1789759080"
 
 [features]
-attachment = false
-reasoning = false
-structured_output = false
+attachment = true
+structured_output = true
 temperature = true
 tool_call = true
 
@@ -14,7 +12,7 @@ context = 1047576
 output = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

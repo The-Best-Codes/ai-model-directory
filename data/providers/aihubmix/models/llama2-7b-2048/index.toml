@@ -1,10 +1,8 @@
 id = "llama2-7b-2048"
-name = "llama2-7b-2048"
+name = "Llama2 7B 2048"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.1

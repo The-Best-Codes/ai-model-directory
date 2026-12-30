@@ -1,0 +1,11 @@
+id = "zai-org/GLM-5.4-TEE"
+name = "zai-org/GLM-5.4-TEE"
+open_weights = true
+
+[limit]
+context = 262144
+
+[pricing]
+cache_read = 0.25998
+input = 1.4
+output = 4.4

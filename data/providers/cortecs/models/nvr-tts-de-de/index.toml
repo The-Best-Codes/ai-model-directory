@@ -1,0 +1,10 @@
+id = "nvr-tts-de-de"
+name = "nvr-tts-de-de"
+release_date = "1780558562"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

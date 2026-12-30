@@ -1,0 +1,11 @@
+id = "rerank"
+name = "Rerank"
+
+[limit]
+context = 4000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.119861144

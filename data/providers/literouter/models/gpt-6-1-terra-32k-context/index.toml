@@ -11,14 +11,9 @@ tool_call = true
 
 [limit]
 context = 1050000
+input = 32000
 output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.05
-cache_write = 1.25
-input = 1
-output = 5

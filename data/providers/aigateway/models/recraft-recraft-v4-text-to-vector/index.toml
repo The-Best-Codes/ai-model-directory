@@ -1,7 +1,5 @@
 id = "recraft/recraft-v4-text-to-vector"
 name = "Recraft V4 (Vector)"
-open_weights = true
-release_date = "1772496000"
 
 [features]
 attachment = false

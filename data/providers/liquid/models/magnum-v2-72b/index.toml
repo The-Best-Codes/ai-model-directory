@@ -1,6 +1,5 @@
 id = "magnum-v2-72b"
 name = "magnum-v2-72b"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 16384
 input = 16384
-output = 16384
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.004954847
-input = 2.009909694
-output = 2.997831408
+cache_read = 1.00283751
+input = 2.00567503
+output = 2.9915153

@@ -2,4 +2,5 @@ id = "krea-v2-medium"
 name = "krea-v2-medium (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

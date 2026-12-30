@@ -1,6 +1,5 @@
 id = "cyber-v1"
 name = "cyber-v1"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.008994933
-input = 0.32981421
-output = 1.31925684
+cache_read = 0.00900293
+input = 0.33010758
+output = 1.32043032

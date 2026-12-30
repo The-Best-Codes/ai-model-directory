@@ -1,3 +1,6 @@
 id = "openrouter/stepfun/stepaudio-3-tts"
 name = "StepFun: StepAudio 3 TTS"
-release_date = "1797307816"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

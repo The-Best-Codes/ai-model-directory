@@ -1,11 +1,17 @@
 id = "gpt-image-2.5-sunburst"
-name = "gpt-image-2.5-sunburst"
+last_updated = "1788825600"
+name = "GPT Image 2.5 Sunburst"
+open_weights = false
+release_date = "1788825600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 1.25
+input = 5
+output = 10

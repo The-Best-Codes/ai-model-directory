@@ -1,6 +1,5 @@
 id = "openai/gpt-6.3-astra"
 name = "GPT-6.3 Astra"
-release_date = "1797072936"
 
 [features]
 attachment = true
@@ -13,7 +12,7 @@ tool_call = true
 context = 1050000
 
 [modalities]
-input = [ "audio", "image", "text" ]
+input = [ "audio", "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -1,2 +1,15 @@
 id = "gpt-image-1.5"
 name = "gpt-image-1.5"
+release_date = "1770681600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 1.25
+input = 5
+output = 32

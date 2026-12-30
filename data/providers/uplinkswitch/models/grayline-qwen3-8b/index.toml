@@ -1,2 +1,16 @@
 id = "grayline-qwen3-8b"
-name = "grayline-qwen3-8b"
+name = "GrayLine Qwen3 8B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.2
+output = 1.2

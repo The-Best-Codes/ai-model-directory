@@ -1,0 +1,6 @@
+id = "flux-3-klein-edit"
+name = "FLUX 3 Klein Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -36,7 +36,9 @@ const apiModelSchema = z.object({
   model_card_url: z.string().optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({
+  data: z.array(apiModelSchema).min(1),
+});
 
 export const incoProvider: ProviderDefinition = {
   name: "inco",
@@ -66,7 +68,9 @@ export const incoProvider: ProviderDefinition = {
         features: compactObject({
           attachment: hasAttachmentSource(model.modalities?.input),
           reasoning: model.reasoning
-            ? (model.reasoning.modes?.supported?.includes("enabled") ?? true)
+            ? (model.reasoning.modes?.supported?.some(
+                (mode) => mode !== "disabled",
+              ) ?? true)
             : undefined,
         }),
         pricing: compactObject({

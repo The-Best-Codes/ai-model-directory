@@ -1,12 +1,12 @@
 id = "drex-max-v2"
 name = "Drex Max V2"
+release_date = "1797280287"
 
 [features]
 attachment = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text" ]

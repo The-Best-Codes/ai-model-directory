@@ -1,6 +1,16 @@
 id = "Qwen/Qwen3.6-Plus"
 name = "Qwen3.6 Plus"
 
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.5
+output = 3

@@ -1,9 +1,9 @@
 id = "sensenova-u1.6-lite"
-release_date = "1777392000"
+name = "SenseNova U1.6 Lite"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

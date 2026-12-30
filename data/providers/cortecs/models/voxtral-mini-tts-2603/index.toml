@@ -1,0 +1,10 @@
+id = "voxtral-mini-tts-2603"
+name = "voxtral-mini-tts-2603"
+release_date = "1780569362"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

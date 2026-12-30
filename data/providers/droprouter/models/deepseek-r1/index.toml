@@ -1,0 +1,13 @@
+id = "deepseek-r1"
+name = "DeepSeek R1"
+
+[features]
+tool_call = true
+
+[limit]
+context = 160000
+output = 32768
+
+[pricing]
+input = 0.60540541
+output = 2.42162163

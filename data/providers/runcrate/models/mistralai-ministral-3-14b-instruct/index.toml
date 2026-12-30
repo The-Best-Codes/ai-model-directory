@@ -1,6 +1,5 @@
 id = "mistralai/ministral-3-14b-instruct"
 name = "Ministral 14B 3.0"
-release_date = "1735689600"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 128000
-output = 128000
 
 [modalities]
 input = [ "image", "text" ]

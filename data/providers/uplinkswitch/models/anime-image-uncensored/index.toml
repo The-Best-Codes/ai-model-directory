@@ -1,0 +1,6 @@
+id = "anime-image-uncensored"
+name = "Anime Image Uncensored"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

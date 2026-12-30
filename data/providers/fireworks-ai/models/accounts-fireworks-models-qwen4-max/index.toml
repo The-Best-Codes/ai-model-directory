@@ -1,6 +1,5 @@
 id = "accounts/fireworks/models/qwen4-max"
 name = "Qwen4 Max"
-open_weights = true
 
 [features]
 attachment = true

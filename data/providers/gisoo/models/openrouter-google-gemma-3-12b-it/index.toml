@@ -1,6 +1,5 @@
 id = "openrouter/google/gemma-3-12b-it"
 name = "Google: Gemma 3 12B"
-release_date = "1788039866"
 
 [features]
 attachment = true

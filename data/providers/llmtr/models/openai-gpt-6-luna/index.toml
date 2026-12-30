@@ -1,6 +1,5 @@
 id = "openai/gpt-6-luna"
 name = "GPT-6 Luna"
-release_date = "1790159267"
 
 [features]
 attachment = true
@@ -13,7 +12,7 @@ tool_call = true
 context = 1050000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

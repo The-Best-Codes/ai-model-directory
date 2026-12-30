@@ -1,6 +1,6 @@
 id = "ibm-granite/granite-4.0-h-micro"
 name = "granite-4.0-h-micro"
-open_weights = true
+release_date = "1759795200"
 
 [features]
 attachment = false

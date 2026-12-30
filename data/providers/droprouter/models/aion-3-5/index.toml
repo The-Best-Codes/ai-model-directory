@@ -1,0 +1,16 @@
+id = "aion-3-5"
+name = "Aion 3.5"
+release_date = "1790170961"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 32768
+
+[pricing]
+cache_read = 0.302154
+input = 1.20861487
+output = 2.41722973

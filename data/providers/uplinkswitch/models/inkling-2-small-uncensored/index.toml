@@ -1,2 +1,16 @@
 id = "inkling-2-small-uncensored"
-name = "inkling-2-small-uncensored"
+name = "Inkling 2 Small Uncensored"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.4
+output = 9.6

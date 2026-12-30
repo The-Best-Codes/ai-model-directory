@@ -1,6 +1,5 @@
 id = "seed-2.1-turbo"
 name = "seed-2.1-turbo"
-release_date = "1798436092"
 
 [features]
 attachment = true

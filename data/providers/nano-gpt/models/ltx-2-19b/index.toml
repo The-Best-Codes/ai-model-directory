@@ -1,0 +1,9 @@
+id = "ltx-2-19b"
+name = "LTX-2 19B"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

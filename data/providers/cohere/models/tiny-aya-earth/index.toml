@@ -1,5 +1,6 @@
 id = "tiny-aya-earth"
 name = "tiny-aya-earth"
+open_weights = true
 
 [features]
 attachment = false

@@ -3,6 +3,7 @@ name = "deepinfra/moonshotai/kimi-k3"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,7 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.290470160648
-cache_write = 3.6308770081
-input = 2.90470160648
-output = 14.5235069599
+cache_read = 0.285
+cache_write = 3.5625
+input = 2.85
+output = 14.25

@@ -3,6 +3,8 @@ name = "Qwen3.8 Max"
 
 [features]
 attachment = true
+reasoning = true
+tool_call = true
 
 [limit]
 context = 262144

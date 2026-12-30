@@ -1,11 +1,11 @@
 id = "Qwen3-0.6B"
-last_updated = "1792581847"
 name = "Qwen3-0.6B"
 release_date = "1745844211"
 
 [features]
 attachment = false
 reasoning = true
+temperature = true
 
 [limit]
 context = 32000

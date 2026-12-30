@@ -1,7 +1,19 @@
 id = "qwen3.8-27b-fimi-uncensored"
-name = "qwen3.8-27b-fimi-uncensored"
+name = "Uplink Uncensored Qwen3.8 27B Fimi"
 
 [features]
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.182
+input = 0.35
+output = 2.1

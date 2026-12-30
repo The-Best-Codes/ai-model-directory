@@ -1,6 +1,5 @@
 id = "solar-pro4"
 name = "solar-pro4"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 524288
 input = 524288
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02997105
-input = 0.14985525
-output = 0.599421
+cache_read = 0.02998803
+input = 0.14994015
+output = 0.5997606

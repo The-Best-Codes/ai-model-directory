@@ -1,5 +1,7 @@
 id = "command-a-vision-07-2025"
 name = "command-a-vision-07-2025"
+open_weights = true
+release_date = "1753920000"
 
 [features]
 attachment = true
@@ -14,7 +16,3 @@ output = 8000
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 2.5
-output = 10

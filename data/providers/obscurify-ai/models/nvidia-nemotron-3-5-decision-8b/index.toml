@@ -1,5 +1,6 @@
 id = "nvidia/nemotron-3.5-decision-8b"
 name = "Nemotron 3.5 Decision 8B"
+release_date = "1797385334"
 
 [features]
 attachment = false

@@ -1,17 +1,15 @@
 id = "qwen3-235b-a22b-2507"
-name = "qwen3-235b-a22b-2507"
+name = "Qwen3 235B A22B 2507"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.07

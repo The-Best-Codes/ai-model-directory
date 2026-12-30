@@ -1,6 +1,5 @@
 id = "mistral-large-3"
 name = "Mistral Large 3"
-release_date = "1797848784"
 
 [features]
 attachment = true

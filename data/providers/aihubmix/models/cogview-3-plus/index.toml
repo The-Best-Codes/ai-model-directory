@@ -1,10 +1,8 @@
 id = "cogview-3-plus"
-name = "cogview-3-plus"
+name = "Cogview 3 Plus"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "image" ]
 
 [pricing]
 input = 10

@@ -1,0 +1,22 @@
+id = "meta/muse-spark-open"
+name = "Meta: Muse Spark Open"
+open_weights = true
+release_date = "1792022400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 1.25
+output = 4.25

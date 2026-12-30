@@ -1,0 +1,11 @@
+id = "qwen-image"
+name = "Qwen Image"
+open_weights = true
+release_date = "1736635129"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

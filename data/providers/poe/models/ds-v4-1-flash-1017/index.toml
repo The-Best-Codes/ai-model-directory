@@ -1,11 +1,9 @@
 id = "ds-v4.1-flash-1017"
 name = "DS-V4.1-Flash-1017"
-release_date = "1792358001"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

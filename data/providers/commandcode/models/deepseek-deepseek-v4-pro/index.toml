@@ -1,5 +1,19 @@
 id = "deepseek/deepseek-v4-pro"
 name = "DeepSeek V4 Pro (latest)"
+release_date = "1786579200"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.022
+input = 0.66
+output = 1.98

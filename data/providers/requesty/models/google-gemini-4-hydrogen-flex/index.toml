@@ -1,10 +1,12 @@
 id = "google/gemini-4-hydrogen:flex"
 name = "google/gemini-4-hydrogen:flex"
+open_weights = false
 release_date = "1794441600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

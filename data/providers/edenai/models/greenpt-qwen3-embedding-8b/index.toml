@@ -1,0 +1,18 @@
+id = "greenpt/qwen3-embedding-8b"
+name = "greenpt/qwen3-embedding-8b"
+open_weights = true
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.266550095425

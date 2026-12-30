@@ -7,4 +7,4 @@ tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "text" ]
+output = [ "video" ]

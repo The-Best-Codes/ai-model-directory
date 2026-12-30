@@ -1,18 +1,18 @@
 id = "intern-s2-free"
-name = "intern-s2-free"
+last_updated = "1778716800"
+name = "Intern S2 (free)"
+release_date = "1778716800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

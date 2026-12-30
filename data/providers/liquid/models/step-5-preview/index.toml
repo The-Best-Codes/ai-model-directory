@@ -1,6 +1,5 @@
 id = "step-5-preview"
 name = "step-5-preview"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0501035
-input = 1.00207
-output = 2.705589
+cache_read = 0.0499905
+input = 0.99981
+output = 2.699487

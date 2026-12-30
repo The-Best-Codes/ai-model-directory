@@ -1,0 +1,9 @@
+id = "depth-pro-2/video"
+name = "Depth Pro 2 Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

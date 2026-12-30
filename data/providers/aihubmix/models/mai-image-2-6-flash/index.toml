@@ -1,14 +1,20 @@
 id = "mai-image-2.6-flash"
-name = "mai-image-2.6-flash"
+last_updated = "1788566400"
+name = "Mai Image 2.6 Flash"
+open_weights = false
+release_date = "1788566400"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 32000
+output = 4096
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 1.75
+output = 1.75

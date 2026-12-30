@@ -1,0 +1,9 @@
+id = "boogu-image"
+name = "Boogu Image"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

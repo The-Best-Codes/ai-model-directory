@@ -13,14 +13,11 @@ tool_call = true
 
 [limit]
 context = 1047576
-output = 942818
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.096132808816
-cache_write = 0.12016601102
-input = 0.096132808816
-output = 0.384531235264
+input = 0.088
+output = 0.352

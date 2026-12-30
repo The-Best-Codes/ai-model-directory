@@ -8,3 +8,6 @@ attachment = true
 
 [modalities]
 input = [ "image", "text", "video" ]
+
+[pricing]
+input = 0.0224739645

@@ -1,2 +1,16 @@
 id = "mistral-small-3.2-24b-abliterated"
-name = "mistral-small-3.2-24b-abliterated"
+name = "Mistral Small 3.2 24B Abliterated"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 4.336
+output = 8.05

@@ -1,12 +1,10 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash-1017"
 name = "DeepSeek V4.1 Flash 1017"
-release_date = "1793255438"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

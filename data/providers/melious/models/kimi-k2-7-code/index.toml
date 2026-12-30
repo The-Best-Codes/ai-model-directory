@@ -1,2 +1,22 @@
 id = "kimi-k2.7-code"
-name = "kimi-k2.7-code"
+name = "Kimi K2.7 Code"
+open_weights = true
+release_date = "1781222400"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2239813023
+input = 0.959919867
+output = 3.839679468

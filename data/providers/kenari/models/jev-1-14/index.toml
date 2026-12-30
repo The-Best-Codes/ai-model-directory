@@ -1,0 +1,11 @@
+id = "jev-1-14"
+name = "Jev 1.14"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0459881671

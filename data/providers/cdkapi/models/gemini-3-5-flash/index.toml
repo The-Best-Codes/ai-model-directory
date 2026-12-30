@@ -1,0 +1,28 @@
+id = "gemini-3.5-flash"
+knowledge_cutoff = "1735689600"
+last_updated = "1777593600"
+name = "Google: Gemini 3.5 Flash"
+open_weights = false
+release_date = "1779193800"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+output = 65536
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0314635503
+cache_write = 0
+input = 0.314635503
+output = 1.887813018

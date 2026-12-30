@@ -3,5 +3,5 @@ name = "Gemini Omni Flash Reference to Video"
 release_date = "1782840381"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

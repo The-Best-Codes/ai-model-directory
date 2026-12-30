@@ -33,7 +33,7 @@ const apiModelSchema = z.object({
   output_modalities: z.array(modalitySchema),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 type ApiModality = z.infer<typeof modalitySchema>;
 

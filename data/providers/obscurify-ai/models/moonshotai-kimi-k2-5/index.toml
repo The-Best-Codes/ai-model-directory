@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-k2.5"
 name = "Kimi K2.5"
+release_date = "1769385600"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 256000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.208

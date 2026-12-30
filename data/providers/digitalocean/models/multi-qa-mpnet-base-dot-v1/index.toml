@@ -3,6 +3,9 @@ name = "Multi QA MPNet Base Dot v1"
 open_weights = true
 release_date = "1727124486"
 
+[limit]
+context = 512
+
 [modalities]
 input = [ "text" ]
 

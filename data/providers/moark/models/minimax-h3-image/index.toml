@@ -1,11 +1,10 @@
 id = "minimax-h3-image"
-last_updated = "1795413870"
-name = "minimax-h3-image"
+name = "MiniMax-H3-Image"
 release_date = "1794985049"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

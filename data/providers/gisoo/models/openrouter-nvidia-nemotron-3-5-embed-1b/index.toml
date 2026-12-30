@@ -1,13 +1,11 @@
 id = "openrouter/nvidia/nemotron-3.5-embed-1b"
 name = "NVIDIA: Nemotron 3.5 Embed 1B"
-release_date = "1797048622"
 
 [limit]
 context = 32768
-output = 29491
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.022947

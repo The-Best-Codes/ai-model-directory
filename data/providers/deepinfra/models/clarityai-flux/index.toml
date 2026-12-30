@@ -1,0 +1,7 @@
+id = "ClarityAI/flux"
+name = "ClarityAI/flux"
+release_date = "1769431786"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

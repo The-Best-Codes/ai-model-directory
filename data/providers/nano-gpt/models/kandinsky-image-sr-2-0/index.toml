@@ -1,0 +1,9 @@
+id = "kandinsky/image-sr-2.0"
+name = "Kandinsky Image SR 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

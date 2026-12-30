@@ -1,5 +1,6 @@
 id = "~anthropic/claude-opus-latest"
 name = "Anthropic: Claude Opus Latest"
+open_weights = false
 release_date = "1776795361"
 
 [features]

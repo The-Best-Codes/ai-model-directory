@@ -1,5 +1,8 @@
 id = "grok-4.7"
-name = "grok-4.7"
+last_updated = "1790035200"
+name = "Grok 4.7"
+open_weights = false
+release_date = "1790035200"
 
 [features]
 attachment = true
@@ -12,6 +15,7 @@ context = 500000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.5

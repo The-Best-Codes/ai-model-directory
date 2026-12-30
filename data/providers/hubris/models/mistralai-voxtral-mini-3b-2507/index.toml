@@ -1,0 +1,9 @@
+id = "mistralai/voxtral-mini-3b-2507"
+name = "Mistral: Voxtral Mini 3B 2507"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

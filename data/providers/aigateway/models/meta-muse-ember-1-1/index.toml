@@ -1,6 +1,6 @@
 id = "meta/muse-ember-1.1"
 name = "Muse Ember 1.1"
-open_weights = true
+release_date = "1796688000"
 
 [features]
 attachment = true

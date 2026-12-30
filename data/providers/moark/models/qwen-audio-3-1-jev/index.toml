@@ -1,7 +1,14 @@
 id = "qwen-audio-3.1-jev"
-last_updated = "1796971211"
-name = "qwen-audio-3.1-jev"
+name = "Qwen-Audio-3.1-Jev"
+open_weights = true
 release_date = "1796363061"
 
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+
 [pricing]
-input = 0.07482317
+input = 0.074913215
+output = 0

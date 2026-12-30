@@ -1,10 +1,8 @@
 id = "command-light"
-name = "command-light"
+name = "Command Light"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 1

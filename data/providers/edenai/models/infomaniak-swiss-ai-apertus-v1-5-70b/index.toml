@@ -1,10 +1,9 @@
 id = "infomaniak/swiss-ai/Apertus-v1.5-70B"
 name = "infomaniak/swiss-ai/Apertus-v1.5-70B"
-release_date = "1792029544"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = false
 tool_call = false
 
@@ -16,5 +15,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.748650290476
-output = 2.67375103742
+input = 0.74634026719
+output = 2.66550095425

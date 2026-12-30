@@ -1,5 +1,6 @@
 id = "upstage/solar-mini-4-5:free"
 name = "Upstage: Solar Mini 4.5 (free)"
+open_weights = false
 release_date = "1795562304"
 
 [features]

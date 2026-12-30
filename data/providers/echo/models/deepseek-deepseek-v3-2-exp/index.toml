@@ -1,0 +1,22 @@
+id = "deepseek/deepseek-v3.2-exp"
+knowledge_cutoff = "1753920000"
+name = "DeepSeek: DeepSeek V3.2 Exp"
+open_weights = true
+release_date = "1759104000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 163840
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.27
+output = 0.41

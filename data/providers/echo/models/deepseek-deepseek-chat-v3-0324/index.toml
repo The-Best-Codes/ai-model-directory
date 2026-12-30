@@ -1,0 +1,21 @@
+id = "deepseek/deepseek-chat-v3-0324"
+knowledge_cutoff = "1722384000"
+name = "DeepSeek: DeepSeek V3 0324"
+open_weights = true
+release_date = "1742774400"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 163840
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.25
+output = 1

@@ -6,20 +6,17 @@ release_date = "1797552000"
 attachment = true
 reasoning = true
 structured_output = true
-temperature = true
 tool_call = true
 
 [limit]
 context = 1048576
-output = 1000000
+output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04
-cache_write = 0
-input = 0.3
-output = 1.2
-reasoning = 0
+cache_read = 0.0388
+input = 0.291
+output = 1.164

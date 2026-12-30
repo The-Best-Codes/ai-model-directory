@@ -1,4 +1,5 @@
 id = "gemini-3.1-pro"
+knowledge_cutoff = "1735689600"
 name = "gemini-3.1-pro"
 release_date = "1771509627"
 
@@ -7,7 +8,7 @@ attachment = true
 reasoning = true
 structured_output = true
 temperature = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1000000
@@ -19,6 +20,5 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04894
 input = 0.4894
 output = 2.9364

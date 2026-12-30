@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen-plus"
 name = "Qwen: Qwen-Plus"
-release_date = "1788039866"
 
 [features]
 attachment = false

@@ -1,0 +1,9 @@
+id = "kandinsky5-pro"
+name = "Kandinsky 5 Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

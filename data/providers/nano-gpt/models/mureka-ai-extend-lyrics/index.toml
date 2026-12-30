@@ -1,0 +1,9 @@
+id = "mureka-ai/extend-lyrics"
+name = "Mureka Extend Lyrics"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

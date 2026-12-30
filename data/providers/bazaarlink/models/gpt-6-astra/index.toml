@@ -1,9 +1,11 @@
 id = "gpt-6-astra"
 name = "GPT-6 Astra"
+release_date = "1788552838"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1050000

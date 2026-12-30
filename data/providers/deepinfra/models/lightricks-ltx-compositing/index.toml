@@ -1,0 +1,7 @@
+id = "Lightricks/LTX-Compositing"
+name = "Lightricks/LTX-Compositing"
+release_date = "1796154609"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

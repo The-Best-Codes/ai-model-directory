@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -7,16 +8,26 @@ import {
   pricePerMillion,
   timestampFromUnixSeconds,
 } from "../lib/model.ts";
-import {
-  filterModalities,
-  hasAnyString,
-  hasAttachmentSource,
-} from "./helpers.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
+
+const placeholderOutputShare = 0.9;
+
+const mediaJobOutput = 1;
+
+const outputModalityNames: Record<string, string> = {
+  transcription: "text",
+  ocr: "text",
+};
 
 const apiProviderSchema = z.object({
   tools: z.boolean().optional(),
   reasoning: z.boolean().optional(),
+  document: z.boolean().optional(),
+  context_length: z.number().nullish(),
+  max_output: z.number().nullish(),
+  supported_parameters: z.array(z.string()).optional(),
+  deactivated_at: z.string().optional(),
 });
 
 const apiModelSchema = z.object({
@@ -36,18 +47,91 @@ const apiModelSchema = z.object({
       completion: z.string().nullish(),
       input_cache_read: z.string().nullish().optional(),
       input_cache_write: z.string().nullish().optional(),
-      internal_reasoning: z.string().nullish().optional(),
       input_audio: z.string().nullish(),
       output_audio: z.string().nullish(),
+      discount: z.string().nullish(),
     })
     .optional(),
   context_length: z.number().nullish().optional(),
-  max_output: z.number().nullish(),
-  supported_parameters: z.array(z.string()).optional(),
   structured_outputs: z.boolean().optional(),
+  free: z.boolean().optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+type ApiProvider = z.infer<typeof apiProviderSchema>;
+type ApiModel = z.infer<typeof apiModelSchema>;
+
+function activeProviders(model: ApiModel) {
+  return (model.providers ?? []).filter(
+    ({ deactivated_at }) =>
+      deactivated_at === undefined || Date.parse(deactivated_at) > Date.now(),
+  );
+}
+
+function parsePricing({ pricing, free }: ApiModel) {
+  const multiplier = new Decimal(1).minus(pricing?.discount ?? 0);
+  const price = (value: string | null | undefined) => {
+    const perMillion = pricePerMillion(value);
+
+    return perMillion ? multiplier.mul(perMillion).toNumber() : undefined;
+  };
+  const unpriced = free ? 0 : undefined;
+
+  return compactObject({
+    input: price(pricing?.prompt) ?? unpriced,
+    output: price(pricing?.completion) ?? unpriced,
+    cache_read: price(pricing?.input_cache_read),
+    cache_write: price(pricing?.input_cache_write),
+    input_audio: price(pricing?.input_audio),
+    output_audio: price(pricing?.output_audio),
+  });
+}
+
+function declaredOutputLimit({ context_length, max_output }: ApiProvider) {
+  const context = integerGreaterThanZero(context_length);
+  const output = integerGreaterThanZero(max_output);
+
+  if (output === undefined || output === mediaJobOutput) {
+    return undefined;
+  }
+
+  if (context === undefined) {
+    return output;
+  }
+
+  return new Decimal(output)
+    .div(context)
+    .toDecimalPlaces(3)
+    .gte(placeholderOutputShare)
+    ? undefined
+    : output;
+}
+
+function largestOutputLimit(providers: ApiProvider[]) {
+  return integerGreaterThanZero(
+    Math.max(
+      0,
+      ...providers.map((provider) => declaredOutputLimit(provider) ?? 0),
+    ),
+  );
+}
+
+function supportsTemperature(providers: ApiProvider[]) {
+  const declared = providers.flatMap((provider) =>
+    provider.supported_parameters?.length
+      ? [provider.supported_parameters]
+      : [],
+  );
+
+  if (declared.some((parameters) => parameters.includes("temperature"))) {
+    return true;
+  }
+
+  return declared.length > 0 && declared.length === providers.length
+    ? false
+    : undefined;
+}
 
 export const llmgatewayProvider: ProviderDefinition = {
   name: "llmgateway",
@@ -66,10 +150,16 @@ export const llmgatewayProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const input = filterModalities(model.architecture?.input_modalities);
+      const providers = activeProviders(model);
+      const outputModalities = model.architecture?.output_modalities;
+      const input = filterModalities([
+        ...(model.architecture?.input_modalities ?? []),
+        ...(outputModalities?.includes("transcription") ? ["audio"] : []),
+        ...(providers.some((provider) => provider.document) ? ["file"] : []),
+      ]);
       const output = filterModalities(
-        model.architecture?.output_modalities?.map((modality) =>
-          modality === "transcription" ? "text" : modality,
+        outputModalities?.map(
+          (modality) => outputModalityNames[modality] ?? modality,
         ),
       );
 
@@ -78,43 +168,16 @@ export const llmgatewayProvider: ProviderDefinition = {
         name: model.name ?? model.id,
         release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
-          attachment:
-            model.architecture !== undefined
-              ? (hasAttachmentSource(model.architecture.input_modalities) ??
-                false)
-              : undefined,
-          reasoning:
-            model.providers?.some((provider) => provider.reasoning) ||
-            hasAnyString(model.supported_parameters, "reasoning"),
-          tool_call:
-            model.providers?.some((provider) => provider.tools) ||
-            hasAnyString(
-              model.supported_parameters,
-              "tools",
-              "tool_choice",
-              "parallel_tool_calls",
-            ),
-          structured_output:
-            model.structured_outputs ||
-            hasAnyString(
-              model.supported_parameters,
-              "structured_outputs",
-              "response_format",
-            ),
-          temperature: hasAnyString(model.supported_parameters, "temperature"),
+          attachment: hasAttachmentSupport(input),
+          reasoning: providers.some((provider) => provider.reasoning),
+          tool_call: providers.some((provider) => provider.tools),
+          structured_output: model.structured_outputs,
+          temperature: supportsTemperature(providers),
         }),
-        pricing: compactObject({
-          input: pricePerMillion(model.pricing?.prompt),
-          output: pricePerMillion(model.pricing?.completion),
-          reasoning: pricePerMillion(model.pricing?.internal_reasoning),
-          cache_read: pricePerMillion(model.pricing?.input_cache_read),
-          cache_write: pricePerMillion(model.pricing?.input_cache_write),
-          input_audio: pricePerMillion(model.pricing?.input_audio),
-          output_audio: pricePerMillion(model.pricing?.output_audio),
-        }),
+        pricing: parsePricing(model),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
-          output: integerGreaterThanZero(model.max_output),
+          output: largestOutputLimit(providers),
         }),
         modalities: compactObject({ input, output }),
       });

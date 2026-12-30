@@ -1,5 +1,6 @@
 id = "meta-llama/Llama-4-Maverick-17B-128E-Instruct"
 name = "meta-llama/Llama-4-Maverick-17B-128E-Instruct"
+open_weights = true
 release_date = "1743545840"
 
 [features]

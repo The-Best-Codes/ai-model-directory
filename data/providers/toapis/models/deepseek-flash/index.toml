@@ -1,7 +1,10 @@
 id = "deepseek-flash"
-name = "DeepSeek"
+name = "deepseek-flash"
+
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.00209504876
-input = 0.104752438
-output = 0.419009752
+cache_read = 0.002
+input = 0.1
+output = 0.4

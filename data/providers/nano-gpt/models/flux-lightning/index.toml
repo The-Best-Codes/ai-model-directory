@@ -1,0 +1,9 @@
+id = "flux-lightning"
+name = "Flux Lightning"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

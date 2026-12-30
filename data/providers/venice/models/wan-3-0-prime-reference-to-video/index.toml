@@ -1,0 +1,10 @@
+id = "wan-3-0-prime-reference-to-video"
+name = "Wan 3.0 Prime Reference"
+release_date = "1787529600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

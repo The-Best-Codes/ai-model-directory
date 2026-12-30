@@ -1,11 +1,12 @@
 id = "happywan"
-name = "happywan"
+last_updated = "1796688000"
+name = "Happywan"
+open_weights = false
+release_date = "1796688000"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

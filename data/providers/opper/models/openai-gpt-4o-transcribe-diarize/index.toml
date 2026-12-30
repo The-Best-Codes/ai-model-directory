@@ -10,3 +10,4 @@ output = 2000
 
 [modalities]
 input = [ "audio", "text" ]
+output = [ "text" ]

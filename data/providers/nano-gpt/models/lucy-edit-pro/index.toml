@@ -1,0 +1,9 @@
+id = "lucy-edit-pro"
+name = "Lucy Edit Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

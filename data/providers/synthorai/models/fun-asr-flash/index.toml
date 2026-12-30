@@ -1,2 +1,10 @@
 id = "fun-asr-flash"
 name = "Fun-ASR Flash"
+release_date = "1780272000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

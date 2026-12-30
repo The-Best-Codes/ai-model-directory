@@ -1,0 +1,9 @@
+id = "seedream-5-0-260128"
+last_updated = "1798601482"
+name = "doubao-seedream-5-5-261028"
+
+[features]
+tool_call = false
+
+[modalities]
+output = [ "image" ]

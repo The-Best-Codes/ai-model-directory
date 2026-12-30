@@ -3,8 +3,8 @@ name = "Kling v3.0 Image-to-Video"
 release_date = "1770249600"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

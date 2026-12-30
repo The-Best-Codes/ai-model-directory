@@ -35,6 +35,8 @@ const responseSchema = z.object({
   last_id: z.string().nullable(),
 });
 
+const docsBaseUrl = "https://platform.claude.com/docs/en";
+
 type PricingInfo = {
   input?: number;
   output?: number;
@@ -55,8 +57,7 @@ function parsePrice(value: string): number | undefined {
 
 function normalizeModelName(value: string): string {
   return value
-    .replace(/\(deprecated\)/gi, "")
-    .replace(/\(for prompts [^)]*\)/gi, "")
+    .replace(/\s\(.*$/, "")
     .replace(/\s+/g, " ")
     .trim()
     .toLowerCase();
@@ -117,28 +118,34 @@ export function parsePricingMarkdown(
   return result;
 }
 
-export function parseOverview(
+export function parseSupportedModels(markdown: string): Set<string> {
+  const list = markdown.match(/^ *supportedModels:\n((?: *- \S+\n)+)/m)?.[1];
+  return new Set(list?.match(/claude-[\w.-]+/g));
+}
+
+export function parseFixedTemperatureVersion(
   markdown: string,
-): Map<string, Omit<ModelRecord, "id">> {
-  const result = new Map<string, Omit<ModelRecord, "id">>();
-  for (const table of markdownTables(markdown)) {
-    const ids = table.find((row) => row[0] === "Claude API ID");
-    const aliases = table.find((row) => row[0] === "Claude API alias");
-    const cutoff = table.find((row) => row[0] === "Reliable knowledge cutoff");
-    if (!ids) continue;
-    for (let index = 1; index < ids.length; index += 1) {
-      const details = compactObject({
-        knowledge_cutoff: documentationTimestamp(cutoff?.[index]),
-        features: /All current models support[^\n]+tool use\./.test(markdown)
-          ? { tool_call: true }
-          : undefined,
-      });
-      for (const id of [ids[index], aliases?.[index]]) {
-        if (id?.startsWith("claude-")) result.set(id, details);
+): number | undefined {
+  for (const [header = [], ...rows] of markdownTables(markdown)) {
+    const models = header.indexOf("Models");
+    const temperature = header.indexOf("temperature");
+    if (models < 0 || temperature < 0) continue;
+
+    for (const row of rows) {
+      const version = row[models]?.match(
+        /Claude (\d+(?:\.\d+)?) and later models/,
+      )?.[1];
+      if (version && /^(?:None|Only 1)$/.test(row[temperature] ?? "")) {
+        return Number(version);
       }
     }
   }
-  return result;
+
+  return undefined;
+}
+
+function modelVersion(name: string): number {
+  return Number(name.match(/ (\d+(?:\.\d+)?)$/)?.[1]);
 }
 
 export function parseModelDocs(markdown: string): Omit<ModelRecord, "id"> {
@@ -149,64 +156,75 @@ export function parseModelDocs(markdown: string): Omit<ModelRecord, "id"> {
     const model = table.find((row) => row[0]?.includes("(this model)"));
     if (!cutoff && column >= 0 && model) cutoff = model[column];
   }
-  const toolUse = rows.find((row) =>
-    /^(?:Tool use|Tool calling)$/i.test(row[0] ?? ""),
-  )?.[1];
+  const released = rows.find((row) => row[0] === "Released")?.[1];
   return compactObject({
     knowledge_cutoff: documentationTimestamp(cutoff),
-    features: compactObject({
-      tool_call: toolUse ? /^supported|^yes$/i.test(toolUse) : undefined,
-      temperature:
-        /Setting `temperature`[^\n]+(?:returns a 400 error|not supported)/i.test(
-          markdown,
-        )
-          ? false
-          : undefined,
-    }),
+    release_date: documentationTimestamp(released),
   });
-}
-
-async function fetchOverview(): Promise<Map<string, Omit<ModelRecord, "id">>> {
-  try {
-    return parseOverview(
-      await fetchText(
-        "https://platform.claude.com/docs/en/models/overview.md",
-        {
-          label: "Anthropic model overview error",
-        },
-      ),
-    );
-  } catch {
-    return new Map();
-  }
 }
 
 async function fetchModelDocs(id: string): Promise<Omit<ModelRecord, "id">> {
   const slug = id.replace(/^claude-/, "").replace(/-\d{8}$/, "");
+  const label = "Anthropic model docs error";
+
   try {
     return parseModelDocs(
       await fetchText(
-        `https://platform.claude.com/docs/en/models/${encodeURIComponent(slug)}/overview.md`,
-        {
-          label: "Anthropic model docs error",
-        },
+        `${docsBaseUrl}/models/${encodeURIComponent(slug)}/overview.md`,
+        { label },
       ),
     );
-  } catch {
-    return {};
+  } catch (error) {
+    if (error instanceof Error && error.message.startsWith(`${label}: 404`)) {
+      return {};
+    }
+
+    throw error;
   }
 }
 
 async function fetchPricing(): Promise<Map<string, PricingInfo>> {
-  try {
-    const markdown = await fetchText(
-      "https://platform.claude.com/docs/en/about-claude/pricing.md",
-      { label: "Anthropic pricing page error" },
-    );
-    return parsePricingMarkdown(markdown);
-  } catch {
-    return new Map();
+  const pricing = parsePricingMarkdown(
+    await fetchText(`${docsBaseUrl}/about-claude/pricing.md`, {
+      label: "Anthropic pricing page error",
+    }),
+  );
+
+  if (pricing.size === 0) {
+    throw new Error("Anthropic pricing page contained no model prices");
   }
+
+  return pricing;
+}
+
+async function fetchToolModels(): Promise<Set<string>> {
+  const models = parseSupportedModels(
+    await fetchText(
+      `${docsBaseUrl}/agents-and-tools/tool-use/define-tools.md`,
+      { label: "Anthropic tool docs error" },
+    ),
+  );
+
+  if (models.size === 0) {
+    throw new Error("Anthropic tool docs contained no supported models");
+  }
+
+  return models;
+}
+
+async function fetchFixedTemperatureVersion(): Promise<number> {
+  const version = parseFixedTemperatureVersion(
+    await fetchText(
+      `${docsBaseUrl}/build-with-claude/thinking/reference/configuration.md`,
+      { label: "Anthropic sampling docs error" },
+    ),
+  );
+
+  if (version === undefined) {
+    throw new Error("Anthropic sampling docs contained no temperature rules");
+  }
+
+  return version;
 }
 
 export const anthropicProvider: ProviderDefinition = {
@@ -253,11 +271,10 @@ export const anthropicProvider: ProviderDefinition = {
       afterId = response.last_id;
     }
 
-    const [pricingMap, overview] = await Promise.all([
-      fetchPricing(),
-      fetchOverview(),
-    ]);
-    progress?.tick("fetched pricing data", true);
+    const [pricingMap, toolModels, fixedTemperatureVersion] = await Promise.all(
+      [fetchPricing(), fetchToolModels(), fetchFixedTemperatureVersion()],
+    );
+    progress?.tick("fetched pricing and feature docs", true);
 
     progress?.beginPhase("scraping", models.length);
     return mapWithConcurrency(
@@ -266,7 +283,6 @@ export const anthropicProvider: ProviderDefinition = {
       async (model): Promise<ModelRecord> => {
         const docs = await fetchModelDocs(model.id);
         progress?.tick(model.id, true);
-        const details = overview.get(model.id);
         const imageInput = model.capabilities?.image_input?.supported;
         const pdfInput = model.capabilities?.pdf_input?.supported;
         const pricing = pricingMap.get(normalizeModelName(model.display_name));
@@ -274,13 +290,16 @@ export const anthropicProvider: ProviderDefinition = {
         return compactObject({
           id: model.id,
           name: model.display_name || model.id,
-          knowledge_cutoff: docs.knowledge_cutoff ?? details?.knowledge_cutoff,
-          release_date: timestampFromDateInput(model.created_at, {
-            rejectEpoch: true,
-          }),
+          knowledge_cutoff: docs.knowledge_cutoff,
+          release_date:
+            docs.release_date ??
+            timestampFromDateInput(model.created_at, { rejectEpoch: true }),
           features: compactObject({
-            ...details?.features,
-            ...docs.features,
+            tool_call: toolModels.has(model.id) ? true : undefined,
+            temperature:
+              modelVersion(model.display_name) >= fixedTemperatureVersion
+                ? false
+                : undefined,
             attachment:
               imageInput === undefined && pdfInput === undefined
                 ? undefined

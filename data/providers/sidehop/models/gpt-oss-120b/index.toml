@@ -11,5 +11,6 @@ tool_call = true
 context = 131072
 
 [pricing]
+cache_read = 0.055
 input = 0.1
 output = 0.4

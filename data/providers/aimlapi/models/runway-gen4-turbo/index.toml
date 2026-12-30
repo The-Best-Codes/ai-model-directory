@@ -2,6 +2,9 @@ id = "runway/gen4_turbo"
 name = "Gen 4 Turbo"
 release_date = "1764806400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

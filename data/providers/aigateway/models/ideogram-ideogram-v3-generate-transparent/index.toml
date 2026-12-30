@@ -1,7 +1,5 @@
 id = "ideogram/ideogram-v3-generate-transparent"
 name = "Ideogram Transparent"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = false

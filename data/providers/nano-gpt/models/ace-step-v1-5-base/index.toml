@@ -1,0 +1,9 @@
+id = "ACE-Step-v1.5-Base"
+name = "ACE-Step v1.5 Base"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,6 +1,5 @@
 id = "gpt-5.2-codex"
 name = "gpt-5.2-codex"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 400000
 input = 400000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1752324
-input = 1.752324
-output = 14.018592
+cache_read = 0.17503334
+input = 1.75033338
+output = 14.002667

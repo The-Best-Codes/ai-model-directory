@@ -1,11 +1,9 @@
 id = "doubao-seedream-5.0-lite"
-name = "doubao-seedream-5.0-lite"
+name = "Doubao Seedream 5.0 Lite"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

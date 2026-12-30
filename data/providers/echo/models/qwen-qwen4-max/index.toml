@@ -1,0 +1,23 @@
+id = "qwen/qwen4-max"
+name = "Qwen: Qwen4 Max"
+release_date = "1794787200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.07125
+cache_write = 1.78125
+input = 1.425
+output = 4.275

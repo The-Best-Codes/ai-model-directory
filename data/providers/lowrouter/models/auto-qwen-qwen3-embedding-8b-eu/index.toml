@@ -9,3 +9,7 @@ context = 8000
 
 [modalities]
 input = [ "text" ]
+
+[pricing]
+input = 0.1068
+output = 0.1068

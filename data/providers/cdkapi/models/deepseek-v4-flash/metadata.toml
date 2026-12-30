@@ -1,0 +1,5 @@
+priorities = ["manual_data", "extends", "api"]
+extends = { path = "openrouter/models/deepseek-deepseek-v4-1-flash-1017", omit = ["pricing", "limit.output"] }
+
+[manual_data]
+id = "deepseek-v4-flash"

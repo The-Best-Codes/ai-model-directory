@@ -1,11 +1,11 @@
 id = "Kandinsky-ImageSR-2.0"
-last_updated = "1796117295"
 name = "Kandinsky-ImageSR-2.0"
+open_weights = true
 release_date = "1796117295"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

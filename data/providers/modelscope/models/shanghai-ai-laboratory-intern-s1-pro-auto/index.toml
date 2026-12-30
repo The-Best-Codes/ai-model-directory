@@ -1,2 +1,11 @@
 id = "Shanghai_AI_Laboratory/Intern-S1-Pro:auto"
-name = "Shanghai_AI_Laboratory/Intern-S1-Pro:auto"
+name = "Intern-S1-Pro:auto"
+open_weights = true
+release_date = "1770089119"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

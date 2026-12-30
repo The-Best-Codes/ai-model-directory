@@ -1,0 +1,9 @@
+id = "sonilo/video-to-music"
+name = "Sonilo Video-to-Music"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

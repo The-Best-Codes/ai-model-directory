@@ -1,0 +1,6 @@
+id = "xai/grok-4.3"
+name = "xai/grok-4.3"
+
+[pricing]
+input = 1.625
+output = 3.25

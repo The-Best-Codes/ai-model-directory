@@ -1,9 +1,14 @@
 id = "lightonocr-3-0.8b"
 name = "lightonocr-3-0.8b"
+open_weights = true
+
+[features]
+structured_output = false
+tool_call = false
 
 [modalities]
 input = [ "file", "image" ]
 output = [ "text" ]
 
 [pricing]
-input = 2.359592774
+input = 2.346470786

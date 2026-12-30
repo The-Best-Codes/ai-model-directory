@@ -1,0 +1,10 @@
+id = "glm-image"
+name = "GLM-Image"
+open_weights = true
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,9 @@
+id = "mureka/generate/soundtrack"
+name = "Mureka Soundtrack"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "audio" ]

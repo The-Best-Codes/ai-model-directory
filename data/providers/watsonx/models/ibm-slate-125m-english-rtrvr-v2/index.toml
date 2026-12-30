@@ -1,5 +1,9 @@
 id = "ibm/slate-125m-english-rtrvr-v2"
 name = "slate-125m-english-rtrvr-v2"
+release_date = "1749945600"
 
 [limit]
 context = 512
+
+[pricing]
+input = 0.106

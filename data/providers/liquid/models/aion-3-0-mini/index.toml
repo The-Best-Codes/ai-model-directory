@@ -1,6 +1,5 @@
 id = "aion-3.0-mini"
 name = "aion-3.0-mini"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 131072
 input = 131072
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.17967258
-input = 0.6987267
-output = 1.3974534
+cache_read = 0.18005895
+input = 0.70022925
+output = 1.4004585

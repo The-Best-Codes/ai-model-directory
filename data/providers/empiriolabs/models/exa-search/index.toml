@@ -3,7 +3,6 @@ name = "Exa Search"
 
 [features]
 attachment = false
-reasoning = true
 
 [modalities]
 input = [ "text" ]

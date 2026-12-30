@@ -1,0 +1,13 @@
+id = "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+name = "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+release_date = "1797337907"
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.042
+output = 0

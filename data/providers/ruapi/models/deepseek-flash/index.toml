@@ -1,5 +1,12 @@
 id = "deepseek-flash"
-name = "deepseek-flash"
+name = "DeepSeek Flash"
+
+[limit]
+context = 1000000
+output = 384000
+
+[modalities]
+input = [ "image", "text" ]
 
 [pricing]
 cache_read = 0.0120000000001

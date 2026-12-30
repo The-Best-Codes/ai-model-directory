@@ -1,6 +1,5 @@
 id = "nemotron-3.5-lightning"
 name = "nemotron-3.5-lightning"
-release_date = "1798436092"
 
 [features]
 attachment = false

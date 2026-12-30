@@ -1,9 +1,8 @@
 id = "restyler-1"
 name = "Restyler 1.1"
 
-[limit]
-context = 4096
-output = 2048
+[features]
+attachment = false
 
 [modalities]
 input = [ "text" ]

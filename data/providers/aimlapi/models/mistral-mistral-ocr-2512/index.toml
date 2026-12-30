@@ -2,6 +2,9 @@ id = "mistral/mistral-ocr-2512"
 name = "Mistral OCR 3"
 release_date = "1781568000"
 
+[features]
+attachment = true
+
 [modalities]
 input = [ "file", "image" ]
 output = [ "text" ]

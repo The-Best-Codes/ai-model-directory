@@ -3,5 +3,5 @@ name = "MiniMax H3 Reference to Video"
 release_date = "1785283200"
 
 [modalities]
-input = [ "audio", "text", "video" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

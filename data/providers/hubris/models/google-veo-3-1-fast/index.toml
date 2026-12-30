@@ -1,0 +1,9 @@
+id = "google/veo-3.1-fast"
+name = "Google: Veo 3.1 Fast"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

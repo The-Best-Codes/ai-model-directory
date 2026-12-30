@@ -1,0 +1,14 @@
+id = "mistralai/voxtral-small-transcribe-3-1"
+name = "Mistral: Voxtral Small Transcribe 3.1"
+release_date = "1797884975"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+output = 52428
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

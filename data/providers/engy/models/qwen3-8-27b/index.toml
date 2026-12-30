@@ -1,11 +1,14 @@
 id = "qwen3.8-27b"
 name = "qwen3.8-27b"
+open_weights = true
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1001536
+output = 65536
 
 [modalities]
 input = [ "image", "text" ]

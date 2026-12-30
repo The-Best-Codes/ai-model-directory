@@ -1,7 +1,6 @@
 id = "z-ai/glm-flash-latest"
 name = "Z.ai: GLM Flash Latest"
 open_weights = true
-release_date = "1787873595"
 
 [features]
 attachment = true

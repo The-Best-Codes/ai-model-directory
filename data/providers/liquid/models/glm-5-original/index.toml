@@ -1,6 +1,5 @@
 id = "glm-5-original"
 name = "glm-5-original"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 200000
 input = 200000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.16974942
-input = 0.85873236
-output = 2.73596124
+cache_read = 0.16985219
+input = 0.85925223
+output = 2.73761757

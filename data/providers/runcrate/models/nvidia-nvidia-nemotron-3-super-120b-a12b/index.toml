@@ -1,6 +1,5 @@
 id = "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B"
 name = "Nemotron 3 Super 120B A12B"
-release_date = "1778607681"
 
 [features]
 attachment = false
@@ -18,7 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07875
-cache_write = 0.07875
 input = 0.07875
 output = 0.42

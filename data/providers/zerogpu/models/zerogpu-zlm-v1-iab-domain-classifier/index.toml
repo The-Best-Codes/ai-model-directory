@@ -1,14 +1,6 @@
 id = "zerogpu/zlm-v1-iab-domain-classifier"
 name = "zlm-v1-iab-domain-classifier"
 open_weights = true
-release_date = "1782397523"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 100

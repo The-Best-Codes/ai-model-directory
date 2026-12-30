@@ -1,0 +1,7 @@
+id = "bria/video/background-removal/3.0"
+name = "Bria's VRMBG 3.0"
+release_date = "1781098865"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

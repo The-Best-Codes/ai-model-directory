@@ -5,7 +5,7 @@ name = "Gemini Omni Flash 1.1"
 attachment = true
 
 [modalities]
-input = [ "audio", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text", "video" ]
 
 [pricing]

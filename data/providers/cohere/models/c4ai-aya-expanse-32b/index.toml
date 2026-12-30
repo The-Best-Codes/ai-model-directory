@@ -1,5 +1,6 @@
 id = "c4ai-aya-expanse-32b"
 name = "c4ai-aya-expanse-32b"
+open_weights = true
 
 [features]
 attachment = false
@@ -11,3 +12,7 @@ output = 4000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.5
+output = 1.5

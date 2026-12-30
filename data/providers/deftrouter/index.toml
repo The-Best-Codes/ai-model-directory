@@ -1,0 +1,7 @@
+name = "Deftrouter"
+website = "https://deftrouter.com"
+apiBaseUrl = "https://api.deftrouter.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["DEFTROUTER_API_KEY"]

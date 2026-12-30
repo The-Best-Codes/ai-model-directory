@@ -1,5 +1,18 @@
 id = "glimpse"
-name = "glimpse"
+name = "Glimpse"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.254
+input = 2.5392
+output = 12.696

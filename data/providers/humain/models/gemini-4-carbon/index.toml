@@ -2,7 +2,6 @@ id = "gemini-4-carbon"
 name = "gemini-4-carbon"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

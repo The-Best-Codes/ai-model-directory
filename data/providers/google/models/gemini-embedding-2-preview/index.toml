@@ -1,11 +1,15 @@
 id = "gemini-embedding-2-preview"
 last_updated = "1772323200"
 name = "Gemini Embedding 2 Preview"
+release_date = "1773100800"
+
+[features]
+attachment = true
 
 [limit]
 context = 8192
 input = 8192
-output = 1
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]

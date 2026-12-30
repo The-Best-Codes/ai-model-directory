@@ -1,8 +1,11 @@
 id = "thinkingmachines/Inkling-2-Small"
 name = "Tinker Inkling 2 Small"
+open_weights = true
 
 [features]
 attachment = true
+reasoning = true
+tool_call = true
 
 [limit]
 context = 65536

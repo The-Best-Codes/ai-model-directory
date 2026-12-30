@@ -1,11 +1,18 @@
 id = "Qwen/Qwen3.8-Max-0902"
-name = "Qwen3.8 Max 0902"
+name = "Qwen3.8 Max (0902)"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
 cache_read = 0.206
+cache_write = 2.063
 input = 1.65
 output = 4.951

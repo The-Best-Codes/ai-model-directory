@@ -3,6 +3,7 @@ name = "arkane/deepseek/deepseek-v4-pro"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -14,6 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15287908837
-input = 1.73262966819
-output = 3.46525826384
+cache_read = 0.15
+input = 1.7
+output = 3.4

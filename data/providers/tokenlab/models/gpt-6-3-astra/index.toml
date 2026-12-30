@@ -1,5 +1,5 @@
 id = "gpt-6.3-astra"
-name = "gpt-6.3-astra"
+name = "GPT-6.3 Astra"
 release_date = "1796947200"
 
 [features]

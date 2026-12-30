@@ -1,5 +1,18 @@
 id = "mistral-small-2603"
-name = "mistral-small-2603"
+name = "Mistral Small (2603)"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0636
+input = 0.7935
+output = 3.174

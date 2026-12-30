@@ -1,5 +1,19 @@
 id = "tencent/hy3-paid"
 name = "Tencent Hy3"
+release_date = "1783296000"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.035
+input = 0.14
+output = 0.58

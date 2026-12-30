@@ -1,0 +1,13 @@
+id = "kimi-k2-thinking"
+name = "Kimi K2 Thinking"
+
+[features]
+tool_call = true
+
+[limit]
+context = 256000
+output = 65536
+
+[pricing]
+input = 0.156
+output = 0.65

@@ -1,0 +1,6 @@
+id = "alibaba/happywan"
+name = "alibaba/happywan"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]

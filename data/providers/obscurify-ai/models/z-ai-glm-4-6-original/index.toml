@@ -1,5 +1,6 @@
 id = "z-ai/glm-4.6-original"
 name = "GLM 4.6 Original"
+release_date = "1765411200"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 256000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.143

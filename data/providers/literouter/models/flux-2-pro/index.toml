@@ -2,4 +2,5 @@ id = "flux-2-pro"
 name = "flux-2-pro (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

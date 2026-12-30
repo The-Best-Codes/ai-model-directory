@@ -1,5 +1,19 @@
 id = "dolphinx-uncensored"
-name = "dolphinx-uncensored"
+name = "DolphinX Uncensored"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 128000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1
+input = 1
+output = 4.5

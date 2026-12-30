@@ -4,4 +4,4 @@ apiBaseUrl = "https://api.vultrinference.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["VULTR_API_KEY"]
+defaultApiKeyEnv = ["VULTR_INFERENCE_API_KEY"]

@@ -1,0 +1,12 @@
+id = "openai/text-embedding-3-large"
+name = "OpenAI: Text Embedding 3 Large"
+
+[limit]
+context = 8191
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.13

@@ -3,7 +3,6 @@ name = "NVIDIA Nemotron Nano 12B V2 VL BF16"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 tool_call = true
 

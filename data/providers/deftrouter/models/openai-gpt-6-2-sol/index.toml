@@ -1,0 +1,12 @@
+id = "openai-gpt-6-2-sol"
+name = "OpenAI: GPT-6.2 Sol"
+
+[features]
+attachment = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

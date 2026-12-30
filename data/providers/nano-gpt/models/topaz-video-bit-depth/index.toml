@@ -1,0 +1,9 @@
+id = "topaz/video/bit-depth"
+name = "Topaz Video Bit-Depth"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

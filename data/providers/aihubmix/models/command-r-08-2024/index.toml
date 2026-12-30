@@ -1,14 +1,14 @@
 id = "command-r-08-2024"
-name = "command-r-08-2024"
+last_updated = "1724976000"
+name = "Command R 08 2024"
+release_date = "1724976000"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.2

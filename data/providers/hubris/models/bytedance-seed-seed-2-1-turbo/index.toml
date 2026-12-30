@@ -1,6 +1,5 @@
 id = "bytedance-seed/seed-2-1-turbo"
 name = "ByteDance Seed: Seed 2.1 Turbo"
-release_date = "1797275438"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text", "video" ]

@@ -1,7 +1,7 @@
 id = "MusePublic/Qwen-Image-Edit"
 name = "Qwen-Image-Edit"
 open_weights = true
-release_date = "1760111983"
+release_date = "1755573766"
 
 [features]
 attachment = true

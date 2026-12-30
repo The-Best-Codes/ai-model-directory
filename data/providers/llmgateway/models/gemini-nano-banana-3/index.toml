@@ -6,7 +6,6 @@ release_date = "1796688000"
 attachment = true
 reasoning = false
 structured_output = false
-temperature = false
 tool_call = false
 
 [limit]
@@ -18,8 +17,5 @@ input = [ "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 1.5
 output = 7.5
-reasoning = 0

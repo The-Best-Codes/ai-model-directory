@@ -1,14 +1,6 @@
 id = "zerogpu/zlm-v1-signal-extract"
 name = "zlm-v1-signal-extract"
 open_weights = true
-release_date = "1784175223"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 400

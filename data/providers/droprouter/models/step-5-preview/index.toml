@@ -1,0 +1,13 @@
+id = "step-5-preview"
+name = "Step 5 Preview"
+
+[features]
+tool_call = true
+
+[limit]
+context = 1000000
+output = 64000
+
+[pricing]
+input = 0.34941892
+output = 0.94343109

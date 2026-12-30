@@ -1,0 +1,7 @@
+id = "intfloat/e5-base-v2"
+name = "intfloat/e5-base-v2"
+open_weights = true
+release_date = "1684480874"
+
+[modalities]
+input = [ "text" ]

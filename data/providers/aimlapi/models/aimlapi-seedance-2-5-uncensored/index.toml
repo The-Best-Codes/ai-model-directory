@@ -2,6 +2,9 @@ id = "aimlapi/seedance-2.5-uncensored"
 name = "Seedance 2.5 Uncensored"
 release_date = "1796083200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

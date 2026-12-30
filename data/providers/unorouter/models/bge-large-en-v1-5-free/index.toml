@@ -1,5 +1,6 @@
 id = "bge-large-en-v1.5:free"
-name = "bge-large-en-v1.5:free"
+name = "BAAI: bge-large-en-v1.5"
+open_weights = true
 release_date = "1694476800"
 
 [features]

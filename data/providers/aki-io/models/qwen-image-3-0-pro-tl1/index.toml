@@ -1,9 +1,5 @@
 id = "qwen-image-3.0-pro-tl1"
 name = "Qwen Image 3.0 Pro TL1"
-release_date = "1765440000"
-
-[limit]
-context = 128000
 
 [modalities]
 input = [ "image", "text" ]

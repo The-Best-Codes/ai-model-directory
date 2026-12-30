@@ -2,6 +2,9 @@ id = "minimax/h3-max-recast"
 name = "MiniMax H3 Max Recast"
 release_date = "1790812800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "text", "video" ]
 output = [ "video" ]

@@ -1,12 +1,12 @@
 id = "glm-ocr"
 name = "GLM-OCR"
+open_weights = true
 
 [features]
 attachment = true
-temperature = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image" ]
 output = [ "text" ]
 
 [pricing]

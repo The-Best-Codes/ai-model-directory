@@ -4,13 +4,6 @@ name = "Qwen Image 3"
 [features]
 attachment = true
 
-[limit]
-output = 58982
-
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]
-
-[pricing]
-input = 0
-output = 0

@@ -1,5 +1,6 @@
 id = "meta/Muse-Glimmer-1.5-30B-TEE"
 name = "meta/Muse-Glimmer-1.5-30B-TEE"
+open_weights = true
 
 [features]
 attachment = true

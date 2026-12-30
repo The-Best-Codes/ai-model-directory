@@ -1,5 +1,6 @@
 id = "subquadratic/subq-snap-1.3"
 name = "SubQ Snap 1.3"
+release_date = "1797895842"
 
 [features]
 attachment = true

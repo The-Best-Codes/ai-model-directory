@@ -1,8 +1,12 @@
 id = "bge_multilingual_gemma2"
 name = "Bge Multilingual Gemma2"
+open_weights = true
 
 [limit]
 context = 8000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
-input = 0.0754353587
+input = 0.07505994925

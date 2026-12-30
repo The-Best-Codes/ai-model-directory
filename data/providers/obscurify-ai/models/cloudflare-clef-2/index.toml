@@ -1,5 +1,6 @@
 id = "cloudflare/clef-2"
 name = "Clef 2"
+release_date = "1797021659"
 
 [features]
 attachment = true

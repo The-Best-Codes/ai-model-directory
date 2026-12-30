@@ -1,10 +1,8 @@
 id = "o3-pro-global"
-name = "o3-pro-global"
+name = "O3 Pro Global"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 20

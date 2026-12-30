@@ -5,5 +5,5 @@ name = "Muse Video 2.0"
 attachment = true
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "audio", "video" ]

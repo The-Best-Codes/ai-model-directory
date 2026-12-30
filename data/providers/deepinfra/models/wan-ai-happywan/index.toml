@@ -1,0 +1,7 @@
+id = "Wan-AI/HappyWan"
+name = "Wan-AI/HappyWan"
+release_date = "1797353313"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

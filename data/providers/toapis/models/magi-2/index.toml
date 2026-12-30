@@ -1,2 +1,5 @@
 id = "magi-2"
 name = "MAGI-2"
+
+[modalities]
+output = [ "video" ]

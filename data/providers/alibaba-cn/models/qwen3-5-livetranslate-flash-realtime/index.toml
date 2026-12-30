@@ -14,3 +14,8 @@ output = 4096
 [modalities]
 input = [ "audio", "image" ]
 output = [ "audio", "text" ]
+
+[pricing]
+input_audio = 5.9930572
+output = 14.982643
+output_audio = 23.9722288

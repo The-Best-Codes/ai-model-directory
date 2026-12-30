@@ -1,0 +1,9 @@
+id = "wan-22-spicy"
+name = "Wan 2.2 Spicy"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

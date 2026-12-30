@@ -1,0 +1,9 @@
+id = "stoiqo-new-reality"
+name = "STOIQO New Reality"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

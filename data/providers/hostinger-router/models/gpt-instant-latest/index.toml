@@ -1,6 +1,5 @@
 id = "gpt-instant-latest"
 name = "GPT Instant Latest"
-release_date = "1789567097"
 
 [features]
 attachment = true

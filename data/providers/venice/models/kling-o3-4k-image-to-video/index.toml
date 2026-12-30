@@ -1,0 +1,10 @@
+id = "kling-o3-4k-image-to-video"
+name = "Kling O3 4K"
+release_date = "1776816000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

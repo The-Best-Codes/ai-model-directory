@@ -1,0 +1,9 @@
+id = "kimi-k3.1-pro-highspeed"
+name = "kimi-k3.1-pro-highspeed"
+release_date = "1792800000"
+
+[pricing]
+cache_read = 0.07
+cache_write = 1.4
+input = 1.4
+output = 7

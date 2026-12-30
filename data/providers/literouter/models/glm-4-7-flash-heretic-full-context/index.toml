@@ -2,9 +2,11 @@ id = "glm-4.7-flash-heretic:full-context"
 name = "GLM 4.7 Flash Heretic (Full Context)"
 
 [features]
+attachment = false
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]

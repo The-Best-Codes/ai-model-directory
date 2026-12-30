@@ -1,6 +1,5 @@
 id = "tencent/kimi-k2.7-code"
 name = "tencent/kimi-k2.7-code"
-release_date = "1790867221"
 
 [features]
 attachment = false

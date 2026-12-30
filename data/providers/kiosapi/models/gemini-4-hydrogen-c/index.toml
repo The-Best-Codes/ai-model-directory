@@ -1,8 +1,2 @@
 id = "gemini-4-hydrogen-c"
 name = "gemini-4-hydrogen-c"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

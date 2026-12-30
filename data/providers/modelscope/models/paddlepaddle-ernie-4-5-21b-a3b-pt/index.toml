@@ -1,7 +1,7 @@
 id = "PaddlePaddle/ERNIE-4.5-21B-A3B-PT"
 name = "ERNIE-4.5-21B-A3B-PT"
 open_weights = true
-release_date = "1751212800"
+release_date = "1751116949"
 
 [features]
 attachment = false
@@ -9,3 +9,7 @@ attachment = false
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

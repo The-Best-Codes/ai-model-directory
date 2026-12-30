@@ -1,5 +1,6 @@
 id = "moonshotai/Kimi-K3"
 name = "Kimi K3"
+open_weights = true
 release_date = "1785046332"
 
 [features]
@@ -11,12 +12,13 @@ tool_call = true
 
 [limit]
 context = 1048576
-output = 262144
+output = 131000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.3
 input = 3
 output = 15

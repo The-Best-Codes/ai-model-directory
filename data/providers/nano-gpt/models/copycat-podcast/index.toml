@@ -1,0 +1,9 @@
+id = "copycat/podcast"
+name = "Copycat Podcast"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

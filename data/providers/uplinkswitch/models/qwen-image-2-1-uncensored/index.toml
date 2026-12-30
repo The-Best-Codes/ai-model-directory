@@ -1,0 +1,6 @@
+id = "qwen-image-2.1-uncensored"
+name = "Qwen Image 2.1 Uncensored"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

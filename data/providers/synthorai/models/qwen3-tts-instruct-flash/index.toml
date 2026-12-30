@@ -1,5 +1,9 @@
 id = "qwen3-tts-instruct-flash"
 name = "Qwen3 TTS Instruct Flash"
 
-[limit]
-input = 4096
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

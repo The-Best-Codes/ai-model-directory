@@ -3,11 +3,8 @@ name = "Seedance v1.0 Pro"
 release_date = "1749600000"
 
 [features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

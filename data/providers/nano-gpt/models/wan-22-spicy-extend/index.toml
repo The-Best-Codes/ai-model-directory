@@ -1,0 +1,9 @@
+id = "wan-22-spicy-extend"
+name = "Wan 2.2 Spicy Extend"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

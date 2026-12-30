@@ -1,0 +1,14 @@
+id = "nace-ai/drex-max-v2"
+name = "nace-ai/drex-max-v2"
+release_date = "1797034437"
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.06
+input = 0.06
+output = 0

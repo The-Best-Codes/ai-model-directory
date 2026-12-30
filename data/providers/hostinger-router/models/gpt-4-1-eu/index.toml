@@ -1,10 +1,8 @@
 id = "gpt-4.1-eu"
 name = "GPT 4.1 (EU)"
-release_date = "1789567090"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

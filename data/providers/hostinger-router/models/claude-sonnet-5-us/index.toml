@@ -1,6 +1,5 @@
 id = "claude-sonnet-5-us"
 name = "Claude Sonnet 5 (US)"
-release_date = "1789567087"
 
 [features]
 attachment = true

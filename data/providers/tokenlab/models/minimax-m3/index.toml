@@ -1,10 +1,9 @@
 id = "minimax-m3"
-name = "minimax-m3"
+name = "MiniMax-M3"
 release_date = "1780272000"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = false
 tool_call = true
 

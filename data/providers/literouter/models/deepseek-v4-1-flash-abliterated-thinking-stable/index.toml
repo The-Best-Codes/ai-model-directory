@@ -2,13 +2,11 @@ id = "deepseek-v4.1-flash-abliterated-thinking-stable"
 name = "DeepSeek V4.1 Flash Abliterated Thinking Stable"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 0.44
-output = 1.32

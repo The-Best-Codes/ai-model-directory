@@ -7,7 +7,7 @@ attachment = true
 tool_call = true
 
 [limit]
-context = 16384
+context = 57344
 output = 8192
 
 [modalities]
@@ -15,6 +15,7 @@ input = [ "audio", "text" ]
 output = [ "audio", "text" ]
 
 [pricing]
-cache_read = 0.27
 input = 0.27
+input_audio = 1.06
 output = 0.8
+output_audio = 2.12

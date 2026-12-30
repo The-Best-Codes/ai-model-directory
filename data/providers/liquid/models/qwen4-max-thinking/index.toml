@@ -1,6 +1,5 @@
 id = "qwen4-max:thinking"
 name = "qwen4-max:thinking"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.070917143
-input = 1.411351029
-output = 4.23505192
+cache_read = 0.07093425
+input = 1.41169156
+output = 4.23607376

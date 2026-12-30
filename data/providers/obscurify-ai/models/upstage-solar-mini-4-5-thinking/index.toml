@@ -1,8 +1,10 @@
 id = "upstage/solar-mini-4-5:thinking"
 name = "Solar Mini 4.5 Preview Thinking"
+release_date = "1795564800"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -10,6 +12,7 @@ context = 524288
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0039

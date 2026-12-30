@@ -1,0 +1,8 @@
+id = "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+name = "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+open_weights = true
+release_date = "1793007970"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

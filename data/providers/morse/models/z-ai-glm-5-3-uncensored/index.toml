@@ -1,7 +1,6 @@
 id = "z-ai/glm-5.3-uncensored"
 name = "GLM 5.3 Uncensored"
 open_weights = true
-release_date = "1795305600"
 
 [features]
 attachment = false

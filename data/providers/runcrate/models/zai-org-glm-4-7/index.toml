@@ -1,6 +1,5 @@
 id = "zai-org/GLM-4.7"
 name = "GLM 4.7"
-release_date = "1776015681"
 
 [features]
 attachment = false
@@ -19,6 +18,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.084
-cache_write = 0.42
 input = 0.42
 output = 1.8375

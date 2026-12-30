@@ -10,3 +10,9 @@ tool_call = true
 [modalities]
 input = [ "audio", "image", "text", "video" ]
 output = [ "audio", "text" ]
+
+[pricing]
+input = 0.224739645
+input_audio = 0.89895858
+output = 0.674218935
+output_audio = 1.79791716

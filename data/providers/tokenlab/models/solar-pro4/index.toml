@@ -1,10 +1,9 @@
 id = "solar-pro4"
-name = "solar-pro4"
+name = "Solar Pro 4"
 release_date = "1786406400"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = false
 tool_call = true
 

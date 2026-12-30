@@ -1,0 +1,9 @@
+id = "gemini-3.1-flash-lite-image"
+last_updated = "1798601482"
+name = "gemini-3.1-flash-lite-image"
+
+[features]
+tool_call = false
+
+[modalities]
+output = [ "image" ]

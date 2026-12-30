@@ -1,89 +1,158 @@
-import { z } from "zod";
-
-import { fetchJson } from "../lib/http.ts";
+import { markdownTables, parseScaledNumber } from "../lib/docs.ts";
+import { fetchText } from "../lib/http.ts";
+import { integerGreaterThanZero } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
+import type { ModelRecord } from "../schema.ts";
 import {
-  integerGreaterThanZero,
-  nonNegativeNumber,
-  timestampFromDateInput,
-} from "../lib/model.ts";
-import { filterModalities, hasAnyString } from "./helpers.ts";
+  filterModalities,
+  hasAnyString,
+  hasAttachmentSupport,
+} from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const pricesSchema = z.object({
-  input_usd_per_million: z.string().nullish(),
-  cached_input_usd_per_million: z.string().nullish(),
-  output_usd_per_million: z.string().nullish(),
-});
+const modelsUrl = "https://docs.fortytwo.network/docs/models.md";
+const pricingUrl = "https://docs.fortytwo.network/docs/pricing.md";
 
-const apiModelSchema = z.object({
-  id: z.string(),
-  display_name: z.string().nullish(),
-  standard_prices: pricesSchema,
-  context_token_limit: z.number().nullish(),
-  output_token_limit: z.number().nullish(),
-  knowledge_cutoff: z.string().nullish(),
-  capabilities: z.object({
-    reasoning: z.boolean().nullish(),
-    input_modalities: z.array(z.string()).nullish(),
-    output_modalities: z.array(z.string()).nullish(),
-    function_calling: z.boolean().nullish(),
-    structured_outputs: z.boolean().nullish(),
-    parameters: z.array(z.string()).nullish(),
-  }),
-});
+function requiredCell(
+  cells: readonly string[] | undefined,
+  index: number,
+  label: string,
+): string {
+  const value = cells?.[index];
 
-const responseSchema = z.object({ models: z.array(apiModelSchema) });
+  if (!value) {
+    throw new Error(`Fortytwo docs are missing "${label}"`);
+  }
 
-function price(value: string | null | undefined) {
-  return value ? nonNegativeNumber(Number(value)) : undefined;
+  return value;
+}
+
+function requiredNumber(value: string, label: string): number {
+  const parsed = parseScaledNumber(value);
+
+  if (parsed === undefined) {
+    throw new Error(`Fortytwo docs have an unreadable "${label}": ${value}`);
+  }
+
+  return parsed;
+}
+
+function parsePricing(markdown: string): Map<string, ModelRecord["pricing"]> {
+  const table = markdownTables(markdown).find(
+    ([header]) =>
+      header?.includes("Model ID") && header.includes("Input / 1M tokens"),
+  );
+  const [header = [], ...rows] = table ?? [];
+
+  function price(row: readonly string[], label: string): number {
+    return requiredNumber(
+      requiredCell(row, header.indexOf(label), label),
+      label,
+    );
+  }
+
+  return new Map(
+    rows.map((row) => [
+      requiredCell(row, header.indexOf("Model ID"), "Model ID"),
+      {
+        input: price(row, "Input / 1M tokens"),
+        output: price(row, "Output / 1M tokens"),
+        cache_read: price(row, "Cached input / 1M tokens"),
+      },
+    ]),
+  );
+}
+
+function parseModels(
+  markdown: string,
+  pricingById: ReadonlyMap<string, ModelRecord["pricing"]>,
+): ModelRecord[] {
+  const table = markdownTables(markdown).find((rows) =>
+    rows.some(([label]) => label === "Context window (tokens)"),
+  );
+  const [names = [], ...rows] = table ?? [];
+  const rowsByLabel = new Map(rows.map((row) => [row[0], row]));
+
+  return names.slice(1).flatMap((name, offset) => {
+    const cell = (label: string) =>
+      requiredCell(rowsByLabel.get(label), offset + 1, label);
+
+    if (/^on request/i.test(cell("Access"))) {
+      return [];
+    }
+
+    const id = cell("Model ID");
+    const pricing = id.endsWith(":free")
+      ? { input: 0, output: 0 }
+      : pricingById.get(id);
+
+    if (!pricing) {
+      throw new Error(`Fortytwo pricing page has no price for ${id}`);
+    }
+
+    const input = filterModalities(cell("Input").split(","));
+    const supportedParameters = cell("Sampling parameters")
+      .split(/\bNot\b/)[0]
+      ?.split(/[,.]/);
+
+    return [
+      compactObject({
+        id,
+        name,
+        features: compactObject({
+          attachment: hasAttachmentSupport(input),
+          reasoning: /\b(low|medium|high)\b/.test(cell("Reasoning effort")),
+          tool_call: /^yes\b/i.test(cell("Tool calling")),
+          structured_output: cell("Structured output").includes("json_schema"),
+          temperature: hasAnyString(supportedParameters, "temperature"),
+        }),
+        pricing,
+        limit: compactObject({
+          context: integerGreaterThanZero(
+            parseScaledNumber(cell("Context window (tokens)")),
+          ),
+          output: integerGreaterThanZero(
+            parseScaledNumber(cell("Max output (tokens)")),
+          ),
+        }),
+        modalities: compactObject({
+          input,
+          output: filterModalities(cell("Output").split(",")),
+        }),
+      }),
+    ];
+  });
 }
 
 export const fortytwoProvider: ProviderDefinition = {
   name: "fortytwo",
   outputDirectory: "data/providers/fortytwo/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
-    const response = await fetchJson(
-      "https://platform.fortytwo.network/api/v1/public/catalog/models",
-      { schema: responseSchema, label: "Fortytwo catalog API error" },
+    const pricingById = parsePricing(
+      await fetchText(pricingUrl, { label: "Fortytwo pricing docs error" }),
     );
 
     progress?.tick(
-      `platform.fortytwo.network/api/v1/public/catalog/models (${response.models.length})`,
+      `docs.fortytwo.network/docs/pricing.md (${pricingById.size})`,
       true,
     );
 
-    return response.models.map((model) => {
-      const capabilities = model.capabilities;
-      const input = filterModalities(capabilities.input_modalities);
+    const models = parseModels(
+      await fetchText(modelsUrl, { label: "Fortytwo models docs error" }),
+      pricingById,
+    );
 
-      return compactObject({
-        id: model.id,
-        name: model.display_name ?? model.id,
-        knowledge_cutoff: timestampFromDateInput(model.knowledge_cutoff),
-        features: {
-          attachment: (input?.length ?? 0) > 1,
-          reasoning: capabilities.reasoning ?? false,
-          tool_call: capabilities.function_calling ?? false,
-          structured_output: capabilities.structured_outputs ?? false,
-          temperature: hasAnyString(capabilities.parameters, "temperature"),
-        },
-        pricing: compactObject({
-          input: price(model.standard_prices.input_usd_per_million),
-          output: price(model.standard_prices.output_usd_per_million),
-          cache_read: price(model.standard_prices.cached_input_usd_per_million),
-        }),
-        limit: compactObject({
-          context: integerGreaterThanZero(model.context_token_limit),
-          output: integerGreaterThanZero(model.output_token_limit),
-        }),
-        modalities: compactObject({
-          input,
-          output: filterModalities(capabilities.output_modalities),
-        }),
-      });
-    });
+    if (models.length === 0) {
+      throw new Error("Fortytwo models page lists no callable models");
+    }
+
+    progress?.tick(
+      `docs.fortytwo.network/docs/models.md (${models.length})`,
+      true,
+    );
+
+    return models;
   },
 };

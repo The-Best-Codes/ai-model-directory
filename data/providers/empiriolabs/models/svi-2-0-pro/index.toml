@@ -1,5 +1,6 @@
 id = "svi-2-0-pro"
 name = "SVI 2.0 Pro"
+open_weights = true
 release_date = "1766707200"
 
 [features]

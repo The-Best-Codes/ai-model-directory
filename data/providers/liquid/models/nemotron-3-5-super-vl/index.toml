@@ -1,6 +1,5 @@
 id = "nemotron-3.5-super-vl"
 name = "nemotron-3.5-super-vl"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01995558
-input = 0.14966685
-output = 0.46895613
+cache_read = 0.01999578
+input = 0.14996835
+output = 0.46990083

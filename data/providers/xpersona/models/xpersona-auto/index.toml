@@ -1,6 +1,5 @@
 id = "xpersona-auto"
 name = "xpersona-auto"
-release_date = "1760000000"
 
 [limit]
 context = 1050000

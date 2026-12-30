@@ -1,6 +1,6 @@
 id = "anthropic/claude-haiku-4.5"
-knowledge_cutoff = "1759276800"
 name = "Anthropic: Claude Haiku 4.5"
+release_date = "1759276800"
 
 [features]
 attachment = true

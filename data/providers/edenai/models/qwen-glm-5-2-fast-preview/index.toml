@@ -1,10 +1,9 @@
 id = "qwen/glm-5.2-fast-preview"
 name = "qwen/glm-5.2-fast-preview"
-release_date = "1785412138"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

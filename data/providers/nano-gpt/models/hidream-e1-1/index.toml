@@ -1,0 +1,9 @@
+id = "hidream-e1-1"
+name = "HiDream Edit 1.1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

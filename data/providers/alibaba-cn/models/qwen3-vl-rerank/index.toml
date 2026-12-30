@@ -12,3 +12,6 @@ input = 120000
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.074913215

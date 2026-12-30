@@ -2,7 +2,6 @@ id = "gpt-oss-safeguard-20b"
 name = "gpt-oss-safeguard-20b"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

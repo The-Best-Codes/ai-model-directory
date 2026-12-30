@@ -1,0 +1,11 @@
+id = "hunyuan-image-v3"
+name = "Hunyuan Image 3.0"
+open_weights = true
+release_date = "1772323200"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

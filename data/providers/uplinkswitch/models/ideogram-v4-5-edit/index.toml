@@ -1,0 +1,6 @@
+id = "ideogram-v4.5-edit"
+name = "Ideogram 4.5 Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

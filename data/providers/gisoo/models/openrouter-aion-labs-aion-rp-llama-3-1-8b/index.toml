@@ -1,6 +1,5 @@
 id = "openrouter/aion-labs/aion-rp-llama-3.1-8b"
 name = "AionLabs: Aion-RP 1.0 (8B)"
-release_date = "1788039866"
 
 [features]
 attachment = false
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 32768
-output = 29491
 
 [modalities]
 input = [ "text" ]

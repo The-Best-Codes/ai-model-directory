@@ -1,5 +1,6 @@
 id = "dealignai/GLM-5.3-Flash-UNCENSORED-TEE"
 name = "dealignai/GLM-5.3-Flash-UNCENSORED-TEE"
+open_weights = true
 
 [features]
 attachment = false

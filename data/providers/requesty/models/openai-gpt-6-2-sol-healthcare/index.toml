@@ -1,10 +1,12 @@
 id = "openai/gpt-6.2-sol-healthcare"
 name = "openai/gpt-6.2-sol-healthcare"
+open_weights = false
 release_date = "1793577600"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

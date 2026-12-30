@@ -1,6 +1,5 @@
 id = "openrouter/google/gemini-3.8-flash"
 name = "Google: Gemini 3.8 Flash"
-release_date = "1788408602"
 
 [features]
 attachment = true

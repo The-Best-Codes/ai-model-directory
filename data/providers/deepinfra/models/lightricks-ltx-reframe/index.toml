@@ -1,0 +1,7 @@
+id = "Lightricks/LTX-Reframe"
+name = "Lightricks/LTX-Reframe"
+release_date = "1794090926"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

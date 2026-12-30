@@ -1,6 +1,7 @@
 id = "qwen3.5-27b"
 last_updated = "1771818147"
 name = "Qwen3.5-27B"
+open_weights = true
 release_date = "1771818147"
 
 [features]
@@ -19,5 +20,5 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.089787804
-output = 0.718302432
+input = 0.089895858
+output = 0.719166864

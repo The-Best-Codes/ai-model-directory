@@ -1,11 +1,9 @@
 id = "fugu-ultra-v1.1-el"
 name = "Fugu-Ultra-v1.1-EL"
-release_date = "1784875218"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

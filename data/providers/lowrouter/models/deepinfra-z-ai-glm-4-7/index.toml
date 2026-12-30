@@ -3,6 +3,7 @@ name = "deepinfra/z-ai/glm-4.7"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,6 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0815357283056
-input = 0.407677568986
-output = 1.78358936431
+cache_read = 0.08
+input = 0.4
+output = 1.75

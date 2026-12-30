@@ -1,0 +1,15 @@
+id = "baseten/elephant-1"
+name = "Baseten: Elephant 1"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0537234482189
+output = 0

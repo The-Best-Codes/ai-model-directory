@@ -1,7 +1,7 @@
 id = "stepfun-ai/Step-3.7-Flash"
 name = "Step-3.7-Flash"
 open_weights = true
-release_date = "1780053405"
+release_date = "1779885812"
 
 [features]
 attachment = true

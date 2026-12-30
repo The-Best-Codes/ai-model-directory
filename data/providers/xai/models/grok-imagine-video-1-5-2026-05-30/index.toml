@@ -1,0 +1,10 @@
+id = "grok-imagine-video-1.5-2026-05-30"
+name = "grok-imagine-video-1.5-2026-05-30"
+release_date = "1779840000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

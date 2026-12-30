@@ -1,7 +1,7 @@
 id = "deepseek-ai/DeepSeek-V4-Pro"
 name = "DeepSeek-V4-Pro"
 open_weights = true
-release_date = "1782297885"
+release_date = "1776838046"
 
 [features]
 attachment = false

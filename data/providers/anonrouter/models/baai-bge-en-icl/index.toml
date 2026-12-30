@@ -1,6 +1,11 @@
 id = "baai/bge-en-icl"
 name = "BGE-EN-ICL"
-release_date = "1776384000"
 
 [limit]
 context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0144

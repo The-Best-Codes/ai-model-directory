@@ -2,6 +2,7 @@ id = "claude-opus-4.8-thinking-code:payg"
 name = "Claude Opus 4.8 Thinking Code (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,9 +11,10 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.7418
-input = 2.967
-output = 14.835
+cache_read = 0.7555
+input = 3.0219
+output = 15.1092

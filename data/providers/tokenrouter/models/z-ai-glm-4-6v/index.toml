@@ -1,11 +1,7 @@
 id = "z-ai/glm-4.6v"
 name = "z-ai/glm-4.6v"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

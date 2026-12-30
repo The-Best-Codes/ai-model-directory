@@ -1,0 +1,14 @@
+id = "deepinfra/Qwen/Qwen3-Reranker-4B"
+name = "deepinfra/Qwen/Qwen3-Reranker-4B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.025

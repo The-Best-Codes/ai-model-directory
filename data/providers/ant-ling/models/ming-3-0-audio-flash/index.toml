@@ -1,0 +1,10 @@
+id = "Ming-3.0-audio-flash"
+open_weights = true
+
+[features]
+attachment = true
+temperature = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "text" ]

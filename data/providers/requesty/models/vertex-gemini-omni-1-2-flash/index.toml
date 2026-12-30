@@ -1,0 +1,10 @@
+id = "vertex/gemini-omni-1.2-flash"
+name = "vertex/gemini-omni-1.2-flash"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]
+
+[pricing]
+input = 1.5
+output = 12

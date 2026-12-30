@@ -1,0 +1,10 @@
+id = "seedance-2-6-flash-edit-video-basic"
+name = "Seedance 2.6 Flash Edit"
+release_date = "1797465600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

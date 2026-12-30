@@ -3,6 +3,7 @@ name = "regolo/qwen/qwen3.8-27b"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,5 +11,5 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.536271085
-output = 3.646643378
+input = 0.5339
+output = 3.6305

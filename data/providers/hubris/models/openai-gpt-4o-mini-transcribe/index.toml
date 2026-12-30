@@ -1,0 +1,16 @@
+id = "openai/gpt-4o-mini-transcribe"
+name = "OpenAI: GPT-4o Mini Transcribe"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.91800002917
+output = 7.67187857042

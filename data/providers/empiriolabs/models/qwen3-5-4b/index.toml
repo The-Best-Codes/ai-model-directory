@@ -1,5 +1,6 @@
 id = "qwen3-5-4b"
 name = "Qwen3.5 4B"
+open_weights = true
 release_date = "1772409600"
 
 [features]

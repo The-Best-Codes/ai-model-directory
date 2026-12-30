@@ -1,8 +1,12 @@
 id = "qwen-plus-character"
 name = "qwen-plus-character"
 
+[features]
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.546209141
-cache_write = 0.68276142625
-input = 0.546209141
-output = 1.52938559535
+input = 0.5
+output = 1.4

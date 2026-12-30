@@ -1,0 +1,7 @@
+id = "glm-tts-clone"
+name = "GLM-TTS-Clone"
+release_date = "1765411200"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

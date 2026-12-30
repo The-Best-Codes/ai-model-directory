@@ -1,5 +1,6 @@
 id = "e2ee-gemma-4-26b-a4b-uncensored-p"
-name = "Gemma 4 26B A4B Uncensored"
+name = "Gemma 4 26B A4B Unrestricted"
+open_weights = true
 release_date = "1779580800"
 
 [features]
@@ -17,5 +18,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.19
-output = 0.88
+input = 0.095
+output = 0.44

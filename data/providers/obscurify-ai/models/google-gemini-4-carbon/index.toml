@@ -1,5 +1,6 @@
 id = "google/gemini-4-carbon"
 name = "Gemini 4 Carbon"
+release_date = "1794326871"
 
 [features]
 attachment = true
@@ -10,8 +11,10 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.26
 input = 5.2
+input_audio = 5.2
 output = 26

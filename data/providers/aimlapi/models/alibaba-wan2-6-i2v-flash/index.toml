@@ -2,6 +2,9 @@ id = "alibaba/wan2.6-i2v-flash"
 name = "Wan 2.6 Image to Video Flash"
 release_date = "1769990400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

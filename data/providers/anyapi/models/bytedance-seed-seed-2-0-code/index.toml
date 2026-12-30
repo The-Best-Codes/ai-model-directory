@@ -1,6 +1,6 @@
 id = "bytedance-seed/seed-2.0-code"
-knowledge_cutoff = "1769904000"
 name = "ByteDance Seed: Seed-2.0-Code"
+release_date = "1769904000"
 
 [features]
 attachment = true

@@ -1,0 +1,14 @@
+id = "canopylabs/orpheus-3b-0.1-ft"
+name = "Canopy Labs: Orpheus 3B"
+open_weights = false
+release_date = "1776983168"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

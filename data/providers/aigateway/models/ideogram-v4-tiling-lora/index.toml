@@ -1,7 +1,5 @@
 id = "ideogram/v4/tiling/lora"
 name = "Ideogram V4.0q Tiling LoRA"
-open_weights = true
-release_date = "1782864000"
 
 [features]
 attachment = true

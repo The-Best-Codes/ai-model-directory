@@ -1,15 +1,16 @@
 id = "tencent/kimi-k3"
 name = "tencent/kimi-k3"
+open_weights = true
 release_date = "1784160000"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
 context = 1048576
-output = 1048576
 
 [modalities]
 input = [ "image", "text" ]

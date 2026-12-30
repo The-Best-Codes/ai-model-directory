@@ -5,6 +5,7 @@ release_date = "1764777600"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -15,3 +16,9 @@ output = 16384
 [modalities]
 input = [ "audio", "image", "text", "video" ]
 output = [ "audio", "text" ]
+
+[pricing]
+input = 0.269687574
+input_audio = 2.367257594
+output = 1.033802367
+output_audio = 9.379134518

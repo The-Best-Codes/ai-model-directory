@@ -1,0 +1,18 @@
+id = "qwen/qwen3.7-text-embedding"
+name = "Qwen3.7 Text Embedding"
+release_date = "1785456000"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.041212523549

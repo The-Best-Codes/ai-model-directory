@@ -1,5 +1,5 @@
 id = "openai/whisper-large-v3-turbo"
-name = "openai/whisper-large-v3-turbo"
+name = "Whisper Large v3 Turbo"
 
 [modalities]
 input = [ "audio" ]

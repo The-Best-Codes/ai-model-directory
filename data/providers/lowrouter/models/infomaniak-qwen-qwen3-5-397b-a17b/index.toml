@@ -3,6 +3,7 @@ name = "infomaniak/qwen/qwen3.5-397b-a17b"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,5 +11,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.858033736
-output = 3.861151812
+input = 0.8542
+output = 3.8441

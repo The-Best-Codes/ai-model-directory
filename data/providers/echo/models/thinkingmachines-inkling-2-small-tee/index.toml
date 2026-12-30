@@ -1,0 +1,22 @@
+id = "thinkingmachines/inkling-2-small:tee"
+name = "Thinking Machines: Inkling 2 Small (TEE)"
+open_weights = true
+release_date = "1793836800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.3
+output = 1

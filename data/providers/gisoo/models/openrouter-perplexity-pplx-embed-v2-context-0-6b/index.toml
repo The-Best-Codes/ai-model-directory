@@ -1,13 +1,11 @@
 id = "openrouter/perplexity/pplx-embed-v2-context-0.6b"
 name = "Perplexity: Embed V2 Context 0.6B"
-release_date = "1795234212"
 
 [limit]
 context = 32000
-output = 28800
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.030595

@@ -1,0 +1,10 @@
+id = "stepfun/stepaudio-3-asr-max"
+name = "StepFun: StepAudio 3 ASR Max"
+release_date = "1797304159"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

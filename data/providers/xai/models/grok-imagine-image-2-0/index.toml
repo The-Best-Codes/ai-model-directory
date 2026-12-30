@@ -1,0 +1,10 @@
+id = "grok-imagine-image-2.0"
+name = "grok-imagine-image-2.0"
+release_date = "1786147200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -3,6 +3,7 @@ name = "groq/openai/gpt-oss-120b"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,5 +14,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.336334208922
-output = 0.723628113966
+input = 0.33
+output = 0.71

@@ -4,7 +4,6 @@ import { abacusProvider } from "./abacus.ts";
 import { abliteratedllmProvider } from "./abliteratedllm.ts";
 import { aboveProvider } from "./above.ts";
 import { adzukiProvider } from "./adzuki.ts";
-import { agentrouterProvider } from "./agentrouter.ts";
 import { agnesProvider } from "./agnes.ts";
 import { aiRouterProvider } from "./ai-router.ts";
 import { aiandProvider } from "./aiand.ts";
@@ -12,7 +11,6 @@ import { aigatewayProvider } from "./aigateway.ts";
 import { aigrowProvider } from "./aigrow.ts";
 import { aihubmixProvider } from "./aihubmix.ts";
 import { aimlapiProvider } from "./aimlapi.ts";
-import { ainetcafeProvider } from "./ainetcafe.ts";
 import { aionProvider } from "./aion.ts";
 import { aipgProvider } from "./aipg.ts";
 import { akiIoProvider } from "./aki-io.ts";
@@ -23,6 +21,7 @@ import { ambientProvider } from "./ambient.ts";
 import { anonrouterProvider } from "./anonrouter.ts";
 import { antLingProvider } from "./ant-ling.ts";
 import { anthropicProvider } from "./anthropic.ts";
+import { antirefusalProvider } from "./antirefusal.ts";
 import { anyapiProvider } from "./anyapi.ts";
 import { apiAirforceProvider } from "./api-airforce.ts";
 import { apikoProvider } from "./apiko.ts";
@@ -34,9 +33,9 @@ import { bazaarlinkProvider } from "./bazaarlink.ts";
 import { beeProvider } from "./bee.ts";
 import { bergetProvider } from "./berget.ts";
 import { bigmodelProvider } from "./bigmodel.ts";
-import { bothubProvider } from "./bothub.ts";
 import { boundlessProvider } from "./boundless.ts";
 import { bumoProvider } from "./bumo.ts";
+import { cdkapiProvider } from "./cdkapi.ts";
 import { cerebrasProvider } from "./cerebras.ts";
 import { cheapaimodelProvider } from "./cheapaimodel.ts";
 import { cheapestTokenProvider } from "./cheapest-token.ts";
@@ -56,16 +55,19 @@ import { crossmodelProvider } from "./crossmodel.ts";
 import { daoxeProvider } from "./daoxe.ts";
 import { deepinfraProvider } from "./deepinfra.ts";
 import { deepseekProvider } from "./deepseek.ts";
+import { deftrouterProvider } from "./deftrouter.ts";
 import { digitaloceanProvider } from "./digitalocean.ts";
 import { dinferenceProvider } from "./dinference.ts";
 import { dothooshProvider } from "./dothoosh.ts";
 import { doublewordProvider } from "./doubleword.ts";
+import { droprouterProvider } from "./droprouter.ts";
 import { echoProvider } from "./echo.ts";
 import { edenaiProvider } from "./edenai.ts";
 import { electronhubProvider } from "./electronhub.ts";
 import { empiriolabsProvider } from "./empiriolabs.ts";
 import { engyProvider } from "./engy.ts";
 import { entrimProvider } from "./entrim.ts";
+import { evensailProvider } from "./evensail.ts";
 import { ezkielynaProvider } from "./ezkielyna.ts";
 import { fastinoProvider } from "./fastino.ts";
 import { fastrouterProvider } from "./fastrouter.ts";
@@ -86,8 +88,8 @@ import { hubrisProvider } from "./hubris.ts";
 import { huggingfaceProvider } from "./huggingface.ts";
 import { humainProvider } from "./humain.ts";
 import { hyperProvider } from "./hyper.ts";
+import { icodeeasyProvider } from "./icodeeasy.ts";
 import { impossiblProvider } from "./impossibl.ts";
-import { inceptionProvider } from "./inception.ts";
 import { inceptronProvider } from "./inceptron.ts";
 import { incoProvider } from "./inco.ts";
 import { inferProvider } from "./infer.ts";
@@ -103,7 +105,6 @@ import { iteracomputeProvider } from "./iteracompute.ts";
 import { jalapenoProvider } from "./jalapeno.ts";
 import { jiekouProvider } from "./jiekou.ts";
 import { joingonkaProvider } from "./joingonka.ts";
-import { jzstokenProvider } from "./jzstoken.ts";
 import { kelnProvider } from "./keln.ts";
 import { kenariProvider } from "./kenari.ts";
 import { kiloProvider } from "./kilo.ts";
@@ -122,6 +123,7 @@ import { longcatProvider } from "./longcat.ts";
 import { lowrouterProvider } from "./lowrouter.ts";
 import { lucidqueryProvider } from "./lucidquery.ts";
 import { mallardProvider } from "./mallard.ts";
+import { martllmProvider } from "./martllm.ts";
 import { meganovaProvider } from "./meganova.ts";
 import { meliousProvider } from "./melious.ts";
 import { meragptProvider } from "./meragpt.ts";
@@ -167,7 +169,6 @@ import { poeProvider } from "./poe.ts";
 import { powerspringProvider } from "./powerspring.ts";
 import { primeProvider } from "./prime.ts";
 import { proxystacksProvider } from "./proxystacks.ts";
-import { qihangAiProvider } from "./qihang-ai.ts";
 import { qiniuProvider } from "./qiniu.ts";
 import { quiverProvider } from "./quiver.ts";
 import { raylineProvider } from "./rayline.ts";
@@ -194,7 +195,6 @@ import { sparrowcodesProvider } from "./sparrowcodes.ts";
 import { spekaProvider } from "./speka.ts";
 import { standardcomputeProvider } from "./standardcompute.ts";
 import { steadyrouterProvider } from "./steadyrouter.ts";
-import { submodelProvider } from "./submodel.ts";
 import { subqProvider } from "./subq.ts";
 import { synapProvider } from "./synap.ts";
 import { syntheticProvider } from "./synthetic.ts";
@@ -249,7 +249,6 @@ export const providers: ProviderDefinition[] = [
   abliteratedllmProvider,
   aboveProvider,
   adzukiProvider,
-  agentrouterProvider,
   agnesProvider,
   aiRouterProvider,
   aiandProvider,
@@ -257,7 +256,6 @@ export const providers: ProviderDefinition[] = [
   aigrowProvider,
   aihubmixProvider,
   aimlapiProvider,
-  ainetcafeProvider,
   aionProvider,
   aipgProvider,
   akiIoProvider,
@@ -268,6 +266,7 @@ export const providers: ProviderDefinition[] = [
   anonrouterProvider,
   antLingProvider,
   anthropicProvider,
+  antirefusalProvider,
   anyapiProvider,
   apiAirforceProvider,
   apikoProvider,
@@ -279,9 +278,9 @@ export const providers: ProviderDefinition[] = [
   beeProvider,
   bergetProvider,
   bigmodelProvider,
-  bothubProvider,
   boundlessProvider,
   bumoProvider,
+  cdkapiProvider,
   cerebrasProvider,
   cheapaimodelProvider,
   cheapestTokenProvider,
@@ -301,16 +300,19 @@ export const providers: ProviderDefinition[] = [
   daoxeProvider,
   deepinfraProvider,
   deepseekProvider,
+  deftrouterProvider,
   digitaloceanProvider,
   dinferenceProvider,
   dothooshProvider,
   doublewordProvider,
+  droprouterProvider,
   echoProvider,
   edenaiProvider,
   electronhubProvider,
   empiriolabsProvider,
   engyProvider,
   entrimProvider,
+  evensailProvider,
   ezkielynaProvider,
   fastinoProvider,
   fastrouterProvider,
@@ -331,8 +333,8 @@ export const providers: ProviderDefinition[] = [
   huggingfaceProvider,
   humainProvider,
   hyperProvider,
+  icodeeasyProvider,
   impossiblProvider,
-  inceptionProvider,
   inceptronProvider,
   incoProvider,
   inferProvider,
@@ -348,7 +350,6 @@ export const providers: ProviderDefinition[] = [
   jalapenoProvider,
   jiekouProvider,
   joingonkaProvider,
-  jzstokenProvider,
   kelnProvider,
   kenariProvider,
   kiloProvider,
@@ -367,6 +368,7 @@ export const providers: ProviderDefinition[] = [
   lowrouterProvider,
   lucidqueryProvider,
   mallardProvider,
+  martllmProvider,
   meganovaProvider,
   meliousProvider,
   meragptProvider,
@@ -412,7 +414,6 @@ export const providers: ProviderDefinition[] = [
   powerspringProvider,
   primeProvider,
   proxystacksProvider,
-  qihangAiProvider,
   qiniuProvider,
   quiverProvider,
   raylineProvider,
@@ -439,7 +440,6 @@ export const providers: ProviderDefinition[] = [
   spekaProvider,
   standardcomputeProvider,
   steadyrouterProvider,
-  submodelProvider,
   subqProvider,
   synapProvider,
   syntheticProvider,

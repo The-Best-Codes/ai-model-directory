@@ -2,10 +2,24 @@ id = "google/gemini-3.1-pro-preview-customtools"
 name = "Gemini 3.1 Pro Preview Custom Tools"
 release_date = "1771977600"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 1048756
 output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.2116
+cache_write = 0.39675
+input = 2.116
+input_audio = 2.116
+output = 12.696
+reasoning = 12.696

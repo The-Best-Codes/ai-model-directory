@@ -1,0 +1,19 @@
+id = "mistralai/pixtral-large-2502"
+name = "Mistral: Pixtral Large 2502"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 102400
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2
+output = 6

@@ -1,0 +1,23 @@
+id = "amazon/ergo-1.0:tee"
+name = "Amazon Ergo (TEE)"
+open_weights = true
+release_date = "1796083200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.028475
+input = 0.85
+output = 2.65

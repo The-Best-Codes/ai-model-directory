@@ -1,0 +1,9 @@
+id = "topaz/video/colorize"
+name = "Topaz Video Colorize"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

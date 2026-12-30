@@ -12,5 +12,5 @@ tool_call = true
 context = 16384
 
 [modalities]
-input = [ "file", "image", "text" ]
-output = [ "text" ]
+input = [ "file", "image" ]
+output = [ "image", "text" ]

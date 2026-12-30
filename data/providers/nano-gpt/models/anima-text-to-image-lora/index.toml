@@ -1,0 +1,9 @@
+id = "anima/text-to-image-lora"
+name = "Anima LoRA"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

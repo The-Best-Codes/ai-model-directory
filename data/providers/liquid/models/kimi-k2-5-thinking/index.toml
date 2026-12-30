@@ -1,6 +1,5 @@
 id = "kimi-k2.5:thinking"
 name = "kimi-k2.5:thinking"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -11,13 +10,12 @@ tool_call = true
 [limit]
 context = 256000
 input = 256000
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1596336
-input = 0.625065315
-output = 3.211329177
+cache_read = 0.16007032
+input = 0.62677535
+output = 3.22011462

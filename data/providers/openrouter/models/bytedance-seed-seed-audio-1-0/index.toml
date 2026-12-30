@@ -1,0 +1,11 @@
+id = "bytedance-seed/seed-audio-1-0"
+name = "ByteDance Seed: Seed Audio 1.0"
+open_weights = false
+release_date = "1790372476"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

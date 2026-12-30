@@ -1,0 +1,22 @@
+id = "qwen/qwen3.5-27b"
+name = "Qwen: Qwen3.5-27B"
+open_weights = true
+release_date = "1771891200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 81920
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.26
+output = 2.6

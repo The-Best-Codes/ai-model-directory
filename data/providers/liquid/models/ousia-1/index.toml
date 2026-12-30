@@ -1,6 +1,5 @@
 id = "ousia-1"
 name = "ousia-1"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.997974
-input = 1.997974
-output = 9.98987
+cache_read = 1.999555
+input = 1.999555
+output = 9.997775

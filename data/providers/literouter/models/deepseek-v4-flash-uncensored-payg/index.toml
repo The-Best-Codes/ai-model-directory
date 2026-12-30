@@ -2,14 +2,16 @@ id = "deepseek-v4-flash-uncensored:payg"
 name = "DeepSeek V4 Flash Uncensored (Pay As You Go)"
 
 [features]
+attachment = false
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0027
-input = 0.0105
-output = 0.0209
+cache_read = 0.0017
+input = 0.0065
+output = 0.0227

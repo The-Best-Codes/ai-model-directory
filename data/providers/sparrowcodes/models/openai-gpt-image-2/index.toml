@@ -1,0 +1,10 @@
+id = "openai/gpt-image-2"
+name = "GPT Image 2"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 5
+output = 30

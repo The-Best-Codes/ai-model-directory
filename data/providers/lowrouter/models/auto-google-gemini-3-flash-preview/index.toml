@@ -3,6 +3,7 @@ name = "auto/google/gemini-3-flash-preview"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,7 +11,6 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0509596961232
-cache_write = 0.509596961232
-input = 0.509596961232
-output = 3.05758069485
+cache_read = 0.05
+input = 0.5
+output = 3

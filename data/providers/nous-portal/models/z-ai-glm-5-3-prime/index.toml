@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.3-prime"
 name = "Z.ai: GLM 5.3 Prime"
+open_weights = false
 release_date = "1790199651"
 
 [features]

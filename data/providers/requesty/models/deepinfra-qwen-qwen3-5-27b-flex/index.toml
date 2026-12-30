@@ -1,10 +1,12 @@
 id = "deepinfra/Qwen/Qwen3.5-27B:flex"
 name = "deepinfra/Qwen/Qwen3.5-27B:flex"
+open_weights = true
 release_date = "1772053810"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

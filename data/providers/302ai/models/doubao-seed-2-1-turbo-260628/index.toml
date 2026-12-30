@@ -1,20 +1,18 @@
 id = "doubao-seed-2-1-turbo-260628"
 last_updated = "1782282040"
 name = "doubao-seed-2-1-turbo-260628"
-release_date = "1782215002"
+release_date = "1782259200"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text", "video" ]
-output = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.08625
-cache_write = 0
 input = 0.43125
 output = 2.15625

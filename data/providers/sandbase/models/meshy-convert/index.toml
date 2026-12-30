@@ -2,5 +2,5 @@ id = "meshy/convert"
 name = "Meshy Convert"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

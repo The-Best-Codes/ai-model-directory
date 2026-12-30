@@ -1,0 +1,14 @@
+id = "baai/bge-small-en-v1.5"
+name = "BGE Small English v1.5"
+
+[features]
+attachment = false
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.025

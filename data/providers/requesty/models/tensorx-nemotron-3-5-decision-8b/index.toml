@@ -1,0 +1,9 @@
+id = "tensorx/nemotron-3.5-decision-8b"
+name = "tensorx/nemotron-3.5-decision-8b"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05
+output = 0

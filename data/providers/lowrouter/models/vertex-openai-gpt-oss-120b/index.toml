@@ -3,12 +3,12 @@ name = "vertex/openai/gpt-oss-120b"
 
 [features]
 attachment = false
-tool_call = false
+reasoning = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0917280965471
-output = 0.366910241104
+input = 0.09
+output = 0.36

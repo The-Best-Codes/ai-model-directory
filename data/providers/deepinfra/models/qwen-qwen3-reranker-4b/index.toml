@@ -1,0 +1,13 @@
+id = "Qwen/Qwen3-Reranker-4B"
+name = "Qwen/Qwen3-Reranker-4B"
+open_weights = true
+release_date = "1751451361"
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.025

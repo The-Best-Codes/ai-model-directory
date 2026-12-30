@@ -1,10 +1,9 @@
 id = "mimo-v2.6-flash"
-name = "mimo-v2.6-flash"
+name = "MiMo-V2.6-Flash"
 release_date = "1790035200"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 tool_call = true
 

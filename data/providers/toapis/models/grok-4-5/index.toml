@@ -1,5 +1,5 @@
 id = "grok-4.5"
-name = "Grok"
+name = "SpaceXSI: Grok 4.5"
 open_weights = false
 release_date = "1783523154"
 
@@ -12,14 +12,13 @@ tool_call = true
 
 [limit]
 context = 500000
-output = 450000
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.104752438
-cache_write = 0.52376219
-input = 0.419009752
-output = 1.257029256
+cache_read = 0.1
+cache_write = 0.5
+input = 0.4
+output = 1.2

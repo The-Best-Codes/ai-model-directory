@@ -1,7 +1,10 @@
 id = "gemma-4-31b-it"
+knowledge_cutoff = "1735689600"
 name = "Gemma 4 31B IT"
+open_weights = true
 
 [features]
+attachment = true
 reasoning = true
 temperature = true
 
@@ -9,3 +12,7 @@ temperature = true
 context = 262144
 input = 262144
 output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

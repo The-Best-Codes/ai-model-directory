@@ -1,0 +1,11 @@
+id = "tencent/hy-image-v3.0"
+name = "Tencent: HY-Image-V3.0"
+release_date = "1759017600"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

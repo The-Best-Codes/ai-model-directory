@@ -1,0 +1,9 @@
+id = "pixelcut/video-background-removal"
+name = "Pixelcut Video Background Remover"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

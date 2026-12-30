@@ -1,0 +1,22 @@
+id = "qwen/qwen3.5-flash-02-23"
+name = "Qwen: Qwen3.5-Flash"
+open_weights = false
+release_date = "1771977600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.065
+output = 0.26

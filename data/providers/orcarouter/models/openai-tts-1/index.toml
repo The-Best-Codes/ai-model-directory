@@ -9,7 +9,3 @@ tool_call = false
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 15
-output = 15

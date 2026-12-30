@@ -1,7 +1,6 @@
 id = "MiniMax-M3"
 name = "MiniMax-M3"
 open_weights = true
-release_date = "1781000000"
 
 [features]
 attachment = true

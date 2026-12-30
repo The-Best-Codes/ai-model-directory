@@ -1,14 +1,14 @@
 id = "Qwen3Guard-Gen-0.6B"
-last_updated = "1792581847"
 name = "Qwen3Guard-Gen-0.6B"
+open_weights = true
 release_date = "1760601889"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 32000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]

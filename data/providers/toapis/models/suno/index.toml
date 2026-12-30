@@ -1,2 +1,5 @@
 id = "suno"
 name = "Suno"
+
+[modalities]
+output = [ "audio" ]

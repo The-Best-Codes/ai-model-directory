@@ -1,5 +1,6 @@
 id = "~google/gemini-neon-latest"
 name = "Google: Gemini Neon Latest"
+open_weights = false
 release_date = "1796075579"
 
 [features]

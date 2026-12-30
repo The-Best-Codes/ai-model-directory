@@ -1,0 +1,15 @@
+id = "nemotron-3-super-120b-a12b"
+name = "nemotron-3-super-120b-a12b"
+release_date = "1773245239"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 32000
+
+[pricing]
+input = 0.07515234
+output = 0.40080916

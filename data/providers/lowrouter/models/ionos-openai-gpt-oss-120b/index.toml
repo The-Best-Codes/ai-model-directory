@@ -3,12 +3,12 @@ name = "ionos/openai/gpt-oss-120b"
 
 [features]
 attachment = false
-tool_call = false
+reasoning = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.1608813255
-output = 0.6971524105
+input = 0.1602
+output = 0.6941

@@ -1,12 +1,17 @@
 id = "glm-4.5v"
 name = "GLM-4.5V"
+open_weights = true
 
 [features]
 attachment = true
+reasoning = true
 temperature = true
 
+[limit]
+output = 16000
+
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

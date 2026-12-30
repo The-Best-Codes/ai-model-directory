@@ -1,7 +1,5 @@
 id = "baidu/ernie-image-lora"
 name = "Ernie Image Lora"
-open_weights = true
-release_date = "1794614400"
 
 [features]
 attachment = false

@@ -1,10 +1,11 @@
 id = "gui-plus-2026-02-26"
-last_updated = "1794554252"
-name = "gui-plus-2026-02-26"
+name = "GUI-Plus-2026-02-26"
 release_date = "1777564800"
 
 [features]
 attachment = true
+reasoning = true
+temperature = true
 
 [limit]
 output = 32000
@@ -14,5 +15,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.22446951
-output = 0.67340853
+input = 0.224739645
+output = 0.674218935

@@ -3,8 +3,8 @@ name = "Wan v2.6 Reference-to-Video"
 release_date = "1765843200"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

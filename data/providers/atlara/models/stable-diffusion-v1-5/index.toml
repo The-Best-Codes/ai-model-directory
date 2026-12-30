@@ -1,0 +1,6 @@
+id = "stable-diffusion-v1-5"
+name = "stable-diffusion-v1-5"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

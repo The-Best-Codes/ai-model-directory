@@ -1,10 +1,8 @@
 id = "aihubmix-Jamba-1-5-Large"
-name = "aihubmix-Jamba-1-5-Large"
+name = "Aihubmix Jamba 1.5 Large"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 2.2

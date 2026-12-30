@@ -2,10 +2,21 @@ id = "deepseek/deepseek-non-reasoner-v3.1-terminus"
 name = "DeepSeek V3.1"
 release_date = "1756339200"
 
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 128000
 output = 8000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.28566
+input = 0.28566
+output = 1.058
+reasoning = 1.058

@@ -1,0 +1,11 @@
+id = "black-forest-labs/flux-3-video"
+name = "Black Forest Labs: FLUX 3 Video"
+open_weights = false
+release_date = "1785858831"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

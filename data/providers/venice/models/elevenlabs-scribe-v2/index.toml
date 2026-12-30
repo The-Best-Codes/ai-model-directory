@@ -1,0 +1,10 @@
+id = "elevenlabs/scribe-v2"
+name = "ElevenLabs Scribe V2"
+release_date = "1776384000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,6 +1,9 @@
 id = "google/lyria-3-pro"
 name = "Lyria 3 Pro"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "audio" ]

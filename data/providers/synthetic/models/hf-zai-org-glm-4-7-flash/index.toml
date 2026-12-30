@@ -1,5 +1,6 @@
 id = "hf:zai-org/GLM-4.7-Flash"
-name = "zai-org/GLM-4.7-Flash"
+name = "GLM 4.7 Flash"
+open_weights = true
 release_date = "1768780800"
 
 [features]

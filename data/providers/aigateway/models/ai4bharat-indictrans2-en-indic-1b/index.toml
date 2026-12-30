@@ -1,6 +1,5 @@
 id = "ai4bharat/indictrans2-en-indic-1B"
 name = "indictrans2-en-indic-1B"
-open_weights = true
 
 [features]
 attachment = false

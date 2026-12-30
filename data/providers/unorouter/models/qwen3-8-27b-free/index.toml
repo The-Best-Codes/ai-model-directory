@@ -1,5 +1,6 @@
 id = "qwen3.8-27b:free"
-name = "qwen3.8-27b:free"
+name = "Qwen: Qwen3.8 27B"
+open_weights = true
 release_date = "1786722910"
 
 [features]
@@ -10,8 +11,8 @@ temperature = true
 tool_call = true
 
 [limit]
-context = 262100
-input = 262100
+context = 262144
+input = 262144
 output = 32768
 
 [modalities]

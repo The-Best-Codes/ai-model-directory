@@ -1,5 +1,19 @@
 id = "meituan/LongCat-2.0"
 name = "LongCat 2.0"
+release_date = "1782691200"
+
+[features]
+attachment = false
+reasoning = true
 
 [limit]
 context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.006
+input = 0.3
+output = 1.2

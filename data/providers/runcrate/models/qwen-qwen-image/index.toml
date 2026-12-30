@@ -1,7 +1,6 @@
 id = "Qwen/Qwen-Image"
 name = "Qwen Image"
-release_date = "1776015681"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

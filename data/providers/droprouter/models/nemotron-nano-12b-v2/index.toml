@@ -1,0 +1,13 @@
+id = "nemotron-nano-12b-v2"
+name = "NVIDIA Nemotron Nano 12B v2 VL BF16"
+
+[features]
+tool_call = true
+
+[limit]
+context = 128000
+output = 8000
+
+[pricing]
+input = 0.05400001
+output = 0.162

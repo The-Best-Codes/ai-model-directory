@@ -1,13 +1,17 @@
 id = "extractor-1"
 name = "Extractor 1"
 
+[features]
+attachment = true
+
 [limit]
 context = 32768
 output = 4096
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
 input = 0.04
+output = 0

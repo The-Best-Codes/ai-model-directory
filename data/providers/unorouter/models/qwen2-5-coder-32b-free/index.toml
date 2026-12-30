@@ -1,6 +1,7 @@
 id = "qwen2.5-coder-32b:free"
 knowledge_cutoff = "1719705600"
 name = "qwen2.5-coder-32b:free"
+open_weights = true
 release_date = "1731368400"
 
 [features]
@@ -13,7 +14,6 @@ tool_call = false
 [limit]
 context = 32800
 input = 32800
-output = 32768
 
 [modalities]
 input = [ "text" ]

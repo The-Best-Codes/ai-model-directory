@@ -1,10 +1,11 @@
 id = "DeepSeek-V4-Pro"
-last_updated = "1792581847"
 name = "DeepSeek-V4-Pro"
+open_weights = true
 release_date = "1777027997"
 
 [features]
 attachment = false
+temperature = true
 tool_call = true
 
 [modalities]
@@ -12,5 +13,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.79575608
-output = 3.59151216
+cache_read = 0.119861144
+input = 1.438333728
+output = 2.876667456

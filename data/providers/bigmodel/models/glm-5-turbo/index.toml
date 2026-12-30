@@ -1,15 +1,22 @@
 id = "glm-5-turbo"
 name = "GLM-5-Turbo"
+release_date = "1773532800"
 
 [features]
 attachment = false
+reasoning = true
 temperature = true
+tool_call = true
+
+[limit]
+context = 200000
+output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.179575608
-input = 0.7482317
-output = 3.29221948
+cache_read = 0.179791716
+input = 0.74913215
+output = 3.29618146

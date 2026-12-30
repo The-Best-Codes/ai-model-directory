@@ -3,4 +3,4 @@ name = "Hunyuan 3D Motion"
 
 [modalities]
 input = [ "text" ]
-output = [ "image" ]
+output = [ "file" ]

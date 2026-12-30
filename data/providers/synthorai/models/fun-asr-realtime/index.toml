@@ -1,2 +1,10 @@
 id = "fun-asr-realtime"
-name = "fun-asr-realtime"
+name = "Fun-ASR Realtime"
+release_date = "1758585600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

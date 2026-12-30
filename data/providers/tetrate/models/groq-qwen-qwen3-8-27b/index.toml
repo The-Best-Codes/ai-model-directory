@@ -1,10 +1,10 @@
 id = "groq/qwen/qwen3.8-27b"
-name = "groq/qwen/qwen3.8-27b"
-release_date = "1788139563"
+name = "Qwen3.8-27B"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
@@ -13,8 +13,8 @@ output = 16384
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.8
 output = 4

@@ -1,6 +1,6 @@
 id = "z-ai/glm-5.3"
-knowledge_cutoff = "1785542400"
 name = "Z.ai: GLM 5.3"
+release_date = "1785542400"
 
 [features]
 attachment = true

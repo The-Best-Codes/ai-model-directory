@@ -1,0 +1,17 @@
+id = "morph/prism"
+name = "Morph: Prism"
+open_weights = false
+release_date = "1796772351"
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.042
+output = 0

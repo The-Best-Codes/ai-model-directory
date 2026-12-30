@@ -1,0 +1,17 @@
+id = "langchain/raven-1:free"
+name = "LangChain: raven-1 (free)"
+open_weights = false
+release_date = "1797448485"
+
+[features]
+attachment = false
+
+[limit]
+context = 5000000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

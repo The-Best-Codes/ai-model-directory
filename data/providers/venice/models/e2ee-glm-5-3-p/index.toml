@@ -1,5 +1,6 @@
 id = "e2ee-glm-5-3-p"
 name = "GLM 5.3"
+open_weights = true
 release_date = "1788652800"
 
 [features]

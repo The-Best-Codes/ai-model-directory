@@ -2,6 +2,9 @@ id = "mureka/v9.5/remix"
 name = "Mureka 9.5 Remix"
 release_date = "1789344000"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "audio" ]

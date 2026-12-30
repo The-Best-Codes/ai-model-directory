@@ -3,6 +3,7 @@ name = "auto/meta/muse-spark-open/us"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15287908837
-cache_write = 1.27399240308
-input = 1.27399240308
-output = 4.33157202539
+cache_read = 0.15
+input = 1.25
+output = 4.25

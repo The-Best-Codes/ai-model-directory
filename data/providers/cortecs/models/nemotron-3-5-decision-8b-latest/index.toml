@@ -1,0 +1,15 @@
+id = "nemotron-3.5-decision-8b:latest"
+name = "nemotron-3.5-decision-8b:latest"
+release_date = "1797577814"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.045

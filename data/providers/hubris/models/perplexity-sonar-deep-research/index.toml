@@ -1,17 +1,15 @@
 id = "perplexity/sonar-deep-research"
 name = "Perplexity: Sonar Deep Research"
-release_date = "1797275438"
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = false
 
 [limit]
 context = 128000
-output = 115200
 
 [modalities]
 input = [ "text" ]

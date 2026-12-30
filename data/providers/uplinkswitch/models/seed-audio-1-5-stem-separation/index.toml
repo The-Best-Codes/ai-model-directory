@@ -1,0 +1,5 @@
+id = "seed-audio-1.5-stem-separation"
+name = "Seed Audio 1.5 Stem Separation"
+
+[modalities]
+input = [ "audio", "text" ]

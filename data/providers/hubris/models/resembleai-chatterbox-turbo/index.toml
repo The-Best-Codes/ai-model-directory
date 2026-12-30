@@ -1,0 +1,12 @@
+id = "resembleai/chatterbox-turbo"
+name = "Resemble AI: Chatterbox Turbo"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

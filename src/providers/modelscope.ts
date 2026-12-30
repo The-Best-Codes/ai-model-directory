@@ -19,10 +19,17 @@ const hubModelSchema = z.object({
   Data: z
     .object({
       Name: z.string().nullish(),
+      CreatedTime: z.number().nullish(),
       Tasks: z.array(z.object({ Name: z.string() })).nullish(),
     })
     .nullish(),
 });
+
+const modelProvidersSchema = z.object({
+  Data: z.object({ Providers: z.array(z.object({ Name: z.string() })) }),
+});
+
+const autoRoutingSuffix = ":auto";
 
 const taskModalities = new Map<
   string,
@@ -51,6 +58,22 @@ async function fetchHubModel(id: string) {
   }
 }
 
+async function isHostedByModelScope(id: string) {
+  try {
+    const response = await fetchJson(
+      `https://modelscope.cn/api/v1/inference/list_model_providers?ModelId=${encodeURIComponent(id)}`,
+      {
+        schema: modelProvidersSchema,
+        label: `ModelScope inference providers API error (${id})`,
+      },
+    );
+
+    return response.Data.Providers.some(({ Name }) => Name === "ModelScope");
+  } catch {
+    return false;
+  }
+}
+
 export const modelscopeProvider: ProviderDefinition = {
   name: "modelscope",
   outputDirectory: "data/providers/modelscope/models",
@@ -70,27 +93,61 @@ export const modelscopeProvider: ProviderDefinition = {
       true,
     );
 
-    progress?.beginPhase("hub", response.data.length);
+    if (response.data.length === 0) {
+      throw new Error("ModelScope API returned no models");
+    }
 
-    return mapWithConcurrency(response.data, 4, async (model) => {
-      const hub = await fetchHubModel(model.id);
-      progress?.tick(model.id, hub !== undefined);
+    const repositoryIds = [
+      ...new Set(
+        response.data.map((model) => model.id.replace(autoRoutingSuffix, "")),
+      ),
+    ];
 
+    progress?.beginPhase("hub", repositoryIds.length);
+
+    const repositories = new Map(
+      await mapWithConcurrency(repositoryIds, 4, async (id) => {
+        const [hub, hosted] = await Promise.all([
+          fetchHubModel(id),
+          isHostedByModelScope(id),
+        ]);
+        progress?.tick(id, hub !== undefined);
+
+        return [id, { hub, hosted }] as const;
+      }),
+    );
+
+    if (![...repositories.values()].some(({ hub }) => hub)) {
+      throw new Error("ModelScope hub API returned no model details");
+    }
+
+    return response.data.map((model) => {
+      const isAutoRouted = model.id.endsWith(autoRoutingSuffix);
+      const repository = repositories.get(
+        model.id.replace(autoRoutingSuffix, ""),
+      );
+      const hub = repository?.hub;
       const modalities = hub?.Tasks?.map((task) =>
         taskModalities.get(task.Name),
       ).find((value) => value !== undefined);
+      const releasedAt = hub?.CreatedTime || model.created;
+      const isFree =
+        !isAutoRouted &&
+        repository?.hosted &&
+        modalities?.output.includes("text");
 
       return compactObject({
         id: model.id,
-        name: hub?.Name ?? model.id,
+        name: hub?.Name
+          ? `${hub.Name}${isAutoRouted ? autoRoutingSuffix : ""}`
+          : model.id,
         release_date:
-          model.created > 0
-            ? timestampFromUnixSeconds(model.created)
-            : undefined,
+          releasedAt > 0 ? timestampFromUnixSeconds(releasedAt) : undefined,
         open_weights: hub?.Name ? true : undefined,
         features: compactObject({
           attachment: hasAttachmentSupport(modalities?.input),
         }),
+        pricing: isFree ? { input: 0, output: 0 } : undefined,
         modalities: compactObject({
           input: modalities?.input,
           output: modalities?.output,

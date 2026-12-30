@@ -1,5 +1,5 @@
 id = "qwen4-35b-a3b"
-name = "qwen4-35b-a3b"
+name = "Qwen4 35B A3B"
 release_date = "1796342400"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 1048576
 
 [pricing]
+cache_read = 0.002
 input = 0.04
 output = 0.3

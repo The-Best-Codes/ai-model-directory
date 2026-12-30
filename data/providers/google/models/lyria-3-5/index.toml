@@ -1,6 +1,7 @@
 id = "lyria-3.5"
 last_updated = "1788220800"
 name = "Lyria 3.5"
+release_date = "1788393600"
 
 [features]
 attachment = true

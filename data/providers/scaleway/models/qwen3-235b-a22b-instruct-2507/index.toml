@@ -1,14 +1,21 @@
 id = "qwen3-235b-a22b-instruct-2507"
 name = "qwen3-235b-a22b-instruct-2507"
+open_weights = true
 
 [features]
 attachment = false
 reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 250000
+output = 16000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.8044066275
-output = 2.4132198825
+input = 0.7999332225
+output = 2.3997996675

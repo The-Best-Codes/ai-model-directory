@@ -1,14 +1,21 @@
 id = "gpt-oss-120b"
 name = "gpt-oss-120b"
+open_weights = true
 
 [features]
 attachment = false
 reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 128000
+output = 32000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.1608813255
-output = 0.643525302
+input = 0.1599866445
+output = 0.639946578

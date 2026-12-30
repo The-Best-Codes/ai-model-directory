@@ -1,5 +1,8 @@
 id = "coding-glm-5.1"
-name = "coding-glm-5.1"
+last_updated = "1775865600"
+name = "Coding GLM 5.1"
+open_weights = true
+release_date = "1775865600"
 
 [features]
 attachment = false
@@ -9,9 +12,11 @@ tool_call = true
 
 [limit]
 context = 200000
+output = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.12

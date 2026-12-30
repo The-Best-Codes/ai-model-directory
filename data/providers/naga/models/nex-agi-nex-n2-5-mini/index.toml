@@ -1,0 +1,11 @@
+id = "nex-agi/nex-n2.5-mini"
+name = "Nex-N2.5-Mini"
+open_weights = true
+release_date = "1788890061"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

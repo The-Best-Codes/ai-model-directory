@@ -1,10 +1,12 @@
 id = "vertex/gemini-3.1-flash-image"
 name = "vertex/gemini-3.1-flash-image"
+open_weights = false
 release_date = "1781740800"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 tool_call = true
 
 [limit]
@@ -17,6 +19,5 @@ output = [ "image", "text" ]
 
 [pricing]
 cache_read = 0.05
-cache_write = 0
 input = 0.5
 output = 3

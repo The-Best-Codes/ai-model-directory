@@ -2,6 +2,7 @@ id = "deepseek-v4-flash-thinking-cheap:payg"
 name = "DeepSeek V4 Flash Thinking Cheap (Pay As You Go)"
 
 [features]
+attachment = false
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,9 +11,10 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0024
-input = 0.0093
-output = 0.0176
+cache_read = 0.0062
+input = 0.0245
+output = 0.0474

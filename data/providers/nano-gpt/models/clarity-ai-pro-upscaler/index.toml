@@ -1,0 +1,9 @@
+id = "clarity-ai-pro-upscaler"
+name = "Clarity AI Pro Upscaler"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

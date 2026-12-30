@@ -3,15 +3,12 @@ name = "Qwen3.6 35B A3b Fp8"
 release_date = "1776874155"
 
 [features]
-attachment = false
+attachment = true
+reasoning = true
 
 [limit]
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

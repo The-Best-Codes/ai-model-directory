@@ -1,0 +1,13 @@
+id = "gemini-3-flash-image:latest"
+name = "gemini-3-flash-image:latest"
+release_date = "1790062682"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0.526

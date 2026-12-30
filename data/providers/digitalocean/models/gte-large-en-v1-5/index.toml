@@ -3,6 +3,9 @@ name = "GTE Large EN v1.5"
 open_weights = true
 release_date = "1727124486"
 
+[limit]
+context = 8192
+
 [modalities]
 input = [ "text" ]
 

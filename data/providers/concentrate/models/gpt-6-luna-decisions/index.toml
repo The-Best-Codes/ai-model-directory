@@ -11,13 +11,11 @@ tool_call = false
 
 [limit]
 context = 600000
-output = 600000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "text" ]
 
 [pricing]
 cache_read = 0.01
+cache_write = 0.125
 input = 0.1
-output = 0

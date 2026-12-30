@@ -1,0 +1,10 @@
+id = "seedance-2-0-mini-image-to-video-basic"
+name = "Seedance 2.0 Mini"
+release_date = "1782345600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

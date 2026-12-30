@@ -1,5 +1,5 @@
 id = "claude-opus-4-1-20250805"
-knowledge_cutoff = "1754352000"
+knowledge_cutoff = "1740787200"
 name = "Anthropic: Claude Opus 4.1 (20250805)"
 
 [features]

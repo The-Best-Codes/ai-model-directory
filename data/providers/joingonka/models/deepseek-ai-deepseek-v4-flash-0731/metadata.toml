@@ -1,0 +1,5 @@
+[manual_data]
+open_weights = true
+
+[manual_data.features]
+reasoning = true

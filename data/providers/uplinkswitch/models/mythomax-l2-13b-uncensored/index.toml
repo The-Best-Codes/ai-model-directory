@@ -1,5 +1,15 @@
 id = "mythomax-l2-13b-uncensored"
-name = "mythomax-l2-13b-uncensored"
+name = "MythoMax L2 13B (Uncensored)"
 
 [features]
 tool_call = true
+
+[limit]
+context = 4096
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0.404
+output = 0.404

@@ -3,5 +3,5 @@ name = "Happy Horse 1.1 Reference to Video"
 release_date = "1782108889"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

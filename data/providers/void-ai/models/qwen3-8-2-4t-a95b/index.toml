@@ -4,5 +4,4 @@ id = "qwen3.8-2.4t-a95b"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

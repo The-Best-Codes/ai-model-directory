@@ -1,0 +1,5 @@
+id = "suno-lyrics"
+name = "Suno Lyrics (text file)"
+
+[modalities]
+input = [ "text" ]

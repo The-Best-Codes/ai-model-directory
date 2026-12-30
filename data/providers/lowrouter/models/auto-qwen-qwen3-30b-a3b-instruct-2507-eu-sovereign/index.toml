@@ -3,6 +3,7 @@ name = "auto/qwen/qwen3-30b-a3b-instruct-2507/eu-sovereign"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.101919392246
-cache_write = 0.101919392246
-input = 0.101919392246
-output = 0.305758176739
+cache_read = 0.1
+input = 0.1
+output = 0.3

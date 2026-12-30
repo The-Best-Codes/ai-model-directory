@@ -1,6 +1,8 @@
 id = "tencent/HunyuanOCR"
 name = "Tencent: HunyuanOCR"
 
+[limit]
+context = 32768
+
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

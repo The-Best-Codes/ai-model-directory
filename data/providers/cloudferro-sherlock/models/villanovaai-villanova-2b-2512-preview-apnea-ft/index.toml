@@ -6,6 +6,7 @@ open_weights = true
 attachment = false
 reasoning = false
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]
@@ -16,6 +17,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01
-input = 0.1
-output = 0.15
+cache_read = 0.0106657763
+input = 0.106657763
+output = 0.1599866445

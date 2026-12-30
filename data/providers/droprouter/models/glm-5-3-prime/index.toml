@@ -1,0 +1,16 @@
+id = "glm-5-3-prime"
+name = "GLM 5.3 Prime"
+release_date = "1790199651"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[pricing]
+cache_read = 0.145297
+input = 0.72648649
+output = 2.28324325

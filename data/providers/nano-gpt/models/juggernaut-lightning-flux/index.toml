@@ -1,0 +1,9 @@
+id = "juggernaut-lightning-flux"
+name = "Juggernaut Lightning Flux"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

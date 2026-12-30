@@ -1,6 +1,5 @@
 id = "coding-router"
 name = "coding-router"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.11012804
-input = 1.1012804
-output = 2.2025608
+cache_read = 0.1100484
+input = 1.100484
+output = 2.200968

@@ -1,0 +1,9 @@
+id = "topaz/video/denoise"
+name = "Topaz Nyx Video Denoise"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

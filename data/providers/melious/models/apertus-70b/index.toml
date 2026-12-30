@@ -1,2 +1,19 @@
 id = "apertus-70b"
 name = "apertus-70b"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 60000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.06657763
+output = 3.626363942

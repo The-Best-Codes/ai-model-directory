@@ -1,6 +1,5 @@
 id = "qwen3-5-omni-flash"
 name = "qwen3-5-omni-flash"
-release_date = "1798436092"
 
 [features]
 attachment = true

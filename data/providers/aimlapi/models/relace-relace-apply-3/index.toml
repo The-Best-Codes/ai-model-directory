@@ -2,10 +2,19 @@ id = "relace/relace-apply-3"
 name = "Apply 3"
 release_date = "1758844800"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+
 [limit]
 context = 256000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.8993
+output = 1.3225

@@ -1,2 +1,10 @@
 id = "veo-2.0-generate-001"
-name = "veo-2.0-generate-001"
+name = "Veo 2"
+release_date = "1733011200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

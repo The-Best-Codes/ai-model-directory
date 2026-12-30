@@ -1,6 +1,7 @@
 id = "llama-4-scout:free"
 knowledge_cutoff = "1725062400"
-name = "llama-4-scout:free"
+name = "Meta: Llama 4 Scout"
+open_weights = true
 release_date = "1743881519"
 
 [features]

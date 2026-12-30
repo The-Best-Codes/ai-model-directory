@@ -3,5 +3,5 @@ name = "Meta Muse Video 2 Reference to Video"
 release_date = "1797460301"
 
 [modalities]
-input = [ "audio", "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "video" ]

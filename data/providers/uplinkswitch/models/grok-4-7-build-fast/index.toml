@@ -1,5 +1,17 @@
 id = "grok-4.7-build-fast"
-name = "grok-4.7-build-fast"
+name = "Grok 4.7 Build Fast"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 500000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.5
+output = 7.5

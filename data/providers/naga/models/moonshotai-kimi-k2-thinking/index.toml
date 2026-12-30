@@ -1,0 +1,24 @@
+id = "moonshotai/kimi-k2-thinking"
+name = "Kimi K2 Thinking"
+open_weights = true
+release_date = "1762440622"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01287
+cache_write = 0.0858
+input = 0.0858
+output = 0.3575

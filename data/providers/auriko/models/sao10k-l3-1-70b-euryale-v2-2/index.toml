@@ -6,7 +6,6 @@ attachment = false
 reasoning = false
 structured_output = true
 temperature = true
-tool_call = false
 
 [limit]
 context = 131072

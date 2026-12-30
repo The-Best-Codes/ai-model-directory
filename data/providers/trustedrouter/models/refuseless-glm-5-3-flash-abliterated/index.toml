@@ -1,0 +1,19 @@
+id = "refuseless/glm-5.3-flash-abliterated"
+name = "GLM 5.3 Flash Abliterated/Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.026375
+input = 0.1266
+output = 0.5275

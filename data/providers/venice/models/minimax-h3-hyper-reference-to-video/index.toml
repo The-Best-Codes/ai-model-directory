@@ -1,0 +1,10 @@
+id = "minimax-h3-hyper-reference-to-video"
+name = "MiniMax H3 Hyper R2V"
+release_date = "1791417600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

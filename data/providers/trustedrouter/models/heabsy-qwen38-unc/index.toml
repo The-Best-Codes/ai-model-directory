@@ -1,0 +1,18 @@
+id = "heabsy/qwen38-unc"
+name = "Heabsy Qwen3.8 27B Uncensored"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.066043
+input = 0.515579
+output = 2.28935

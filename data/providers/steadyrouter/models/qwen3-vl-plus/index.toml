@@ -1,6 +1,15 @@
 id = "qwen3-vl-plus"
 name = "qwen3-vl-plus"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 0.2184836564
-output = 1.7478692512
+input = 0.2
+output = 1.6

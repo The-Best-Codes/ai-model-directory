@@ -1,3 +1,9 @@
 id = "gpt-6.2-sol-healthcare"
 name = "gpt-6.2-sol-healthcare"
 release_date = "1793642076"
+
+[pricing]
+cache_read = 0.1
+cache_write = 2.5
+input = 2
+output = 10

@@ -1,0 +1,9 @@
+id = "minimax/music-3"
+name = "MiniMax Music 3"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,6 +1,5 @@
 id = "mistral/pixtral-12b-2409"
 name = "mistral/pixtral-12b-2409"
-release_date = "1777389105"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 128000
 
 [modalities]
 input = [ "image", "text" ]

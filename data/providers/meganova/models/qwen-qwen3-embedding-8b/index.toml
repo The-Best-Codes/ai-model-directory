@@ -1,6 +1,6 @@
 id = "Qwen/Qwen3-Embedding-8B"
 name = "Qwen3-Embedding-8B"
-release_date = "1765571302"
+open_weights = true
 
 [features]
 attachment = false
@@ -12,4 +12,3 @@ input = [ "text" ]
 [pricing]
 input = 0
 output = 0
-reasoning = 0

@@ -1,6 +1,5 @@
 id = "claude-fable-latest"
 name = "claude-fable-latest"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2002582
-input = 8.010328
-output = 40.05164
+cache_read = 0.1999491
+input = 7.997964
+output = 39.98982

@@ -1,0 +1,9 @@
+id = "persona:376130@2456367"
+name = "Nova Anime XL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

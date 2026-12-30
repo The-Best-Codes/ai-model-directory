@@ -1,0 +1,9 @@
+id = "recraft-ai/recraft-20b"
+name = "Recraft 20B"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

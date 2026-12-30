@@ -2,6 +2,7 @@ id = "gemini-2.5-flash-native-audio-preview-12-2025"
 knowledge_cutoff = "1735689600"
 last_updated = "1756684800"
 name = "Gemini 2.5 Flash Native Audio Preview 12-2025"
+release_date = "1765497600"
 
 [features]
 attachment = true

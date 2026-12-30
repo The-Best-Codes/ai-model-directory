@@ -3,4 +3,4 @@ name = "Miora 3D T1 Image to 3D"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

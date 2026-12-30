@@ -1,5 +1,17 @@
 id = "gemma-4-31b-cognitive-unshackled"
-name = "gemma-4-31b-cognitive-unshackled"
+name = "Gemma 4 31B Cognitive Unshackled"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.224
+output = 1.224

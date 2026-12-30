@@ -2,10 +2,6 @@ id = "Bria/blur_background"
 name = "Bria/blur_background"
 release_date = "1756734109"
 
-[features]
-attachment = false
-reasoning = false
-
 [modalities]
-input = [ "text" ]
+input = [ "image" ]
 output = [ "image" ]

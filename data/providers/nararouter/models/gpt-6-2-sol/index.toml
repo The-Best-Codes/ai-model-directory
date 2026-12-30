@@ -3,7 +3,6 @@ name = "GPT 6.2 SOL"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 1000000
@@ -13,6 +12,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0227779855888
-input = 0.249473175496
-output = 0.921966083355
+cache_read = 0.0227389474763
+input = 0.249045615217
+output = 0.920385969279

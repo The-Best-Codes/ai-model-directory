@@ -1,10 +1,8 @@
 id = "grok-3-mini-fast-beta"
-name = "grok-3-mini-fast-beta"
+name = "Grok 3 Mini Fast Beta"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.33

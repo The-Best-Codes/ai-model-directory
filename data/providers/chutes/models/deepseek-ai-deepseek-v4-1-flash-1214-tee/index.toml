@@ -1,5 +1,6 @@
 id = "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE"
 name = "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE"
+open_weights = true
 
 [features]
 attachment = true

@@ -1,0 +1,10 @@
+id = "muse-image"
+name = "Muse Image"
+release_date = "1788393600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

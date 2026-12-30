@@ -1,7 +1,5 @@
 id = "alibaba/wan-vace-14b-reframe"
 name = "Wan Vace 14b Reframe"
-open_weights = true
-release_date = "1793750400"
 
 [features]
 attachment = true

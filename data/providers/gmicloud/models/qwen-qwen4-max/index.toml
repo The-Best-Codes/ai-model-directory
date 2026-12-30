@@ -1,11 +1,18 @@
 id = "Qwen/Qwen4-Max"
-name = "Qwen4-Max"
+name = "Qwen4 Max"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
 cache_read = 0.075
+cache_write = 1.875
 input = 1.5
 output = 4.5

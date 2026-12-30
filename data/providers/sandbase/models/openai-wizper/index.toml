@@ -4,4 +4,4 @@ release_date = "1712534400"
 
 [modalities]
 input = [ "audio", "text" ]
-output = [ "audio" ]
+output = [ "text" ]

@@ -1,5 +1,6 @@
 id = "cloudflare/clef-omni"
 name = "Clef Omni"
+release_date = "1791577078"
 
 [features]
 attachment = true

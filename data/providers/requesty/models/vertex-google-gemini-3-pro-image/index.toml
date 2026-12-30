@@ -1,0 +1,10 @@
+id = "vertex/google/gemini-3-pro-image"
+name = "vertex/google/gemini-3-pro-image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 2
+output = 120

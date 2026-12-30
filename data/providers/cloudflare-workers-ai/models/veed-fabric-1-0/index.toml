@@ -5,5 +5,5 @@ name = "VEED Fabric 1.0"
 attachment = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image" ]
 output = [ "video" ]

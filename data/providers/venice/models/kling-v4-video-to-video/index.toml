@@ -1,0 +1,10 @@
+id = "kling-v4-video-to-video"
+name = "Kling 4.0 Edit"
+release_date = "1795219200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

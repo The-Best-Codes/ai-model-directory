@@ -3,11 +3,7 @@ name = "Ministral 3 8B Instruct (256K Context)"
 
 [limit]
 context = 262000
+input = 253808
 
 [modalities]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.015
-input = 0.15
-output = 0.15

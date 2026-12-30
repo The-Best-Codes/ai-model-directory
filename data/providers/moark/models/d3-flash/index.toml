@@ -1,10 +1,16 @@
 id = "d3-flash"
-last_updated = "1792658860"
 name = "d3-flash"
 release_date = "1792487890"
+
+[features]
+attachment = false
 
 [limit]
 context = 32000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
-input = 0.029929268
+input = 0.029965286
+output = 0

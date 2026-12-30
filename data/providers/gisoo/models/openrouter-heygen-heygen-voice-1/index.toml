@@ -1,3 +1,6 @@
 id = "openrouter/heygen/heygen-voice-1"
 name = "HeyGen: HeyGen Voice"
-release_date = "1791951014"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,17 @@
+id = "google/gemini-embedding-001:batch"
+name = "Google: Gemini Embedding 001 (batch)"
+open_weights = false
+release_date = "1761943410"
+
+[features]
+attachment = false
+
+[limit]
+context = 20000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.075
+output = 0

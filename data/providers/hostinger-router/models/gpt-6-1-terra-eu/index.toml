@@ -1,6 +1,5 @@
 id = "gpt-6.1-terra-eu"
 name = "GPT 6.1 Terra (EU)"
-release_date = "1797326492"
 
 [features]
 attachment = true

@@ -1,17 +1,17 @@
 id = "gpt-image-2.6-flare"
-name = "gpt-image-2.6-flare"
-release_date = "1794296057"
+name = "GPT Image 2.6 Flare"
+release_date = "1793750400"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]
 
 [pricing]
 cache_read = 1.25
-cache_write = 0
 input = 5
-output = 0

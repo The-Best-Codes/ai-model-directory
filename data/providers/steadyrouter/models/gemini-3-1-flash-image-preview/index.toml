@@ -1,25 +1,9 @@
 id = "gemini-3.1-flash-image-preview"
-name = "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)"
-open_weights = false
-release_date = "1772119558"
-
-[features]
-attachment = true
-reasoning = true
-structured_output = true
-temperature = true
-tool_call = false
-
-[limit]
-context = 65536
-output = 58982
+name = "gemini-3.1-flash-image-preview"
 
 [modalities]
-input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "image" ]
 
 [pricing]
-cache_read = 10.9241828173
-cache_write = 13.6552285216
-input = 10.9241828173
-output = 43.6967312691
+input = 10
+output = 40

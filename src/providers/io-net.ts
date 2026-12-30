@@ -27,7 +27,7 @@ const apiModelSchema = z.object({
   cache_write_token_price: z.number().nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const ioNetProvider: ProviderDefinition = {
   name: "io-net",
@@ -52,6 +52,8 @@ export const ioNetProvider: ProviderDefinition = {
     return response.data.map((model) => {
       const supportsCache = model.supports_prompt_cache === true;
       const input = filterModalities(model.input_modalities);
+      const context = integerGreaterThanZero(model.context_window);
+      const output = integerGreaterThanZero(model.max_tokens);
 
       return compactObject({
         id: model.id,
@@ -76,8 +78,8 @@ export const ioNetProvider: ProviderDefinition = {
             : undefined,
         }),
         limit: compactObject({
-          context: integerGreaterThanZero(model.context_window),
-          output: integerGreaterThanZero(model.max_tokens),
+          context,
+          output: output === context ? undefined : output,
         }),
         modalities: compactObject({
           input,

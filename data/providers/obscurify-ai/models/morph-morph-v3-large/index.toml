@@ -1,5 +1,6 @@
 id = "morph/morph-v3-large"
 name = "Morph V3 Large"
+release_date = "1751910858"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.17

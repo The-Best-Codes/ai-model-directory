@@ -3,6 +3,7 @@ name = "Claude Fable 5.1"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

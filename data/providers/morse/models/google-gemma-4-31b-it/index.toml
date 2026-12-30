@@ -1,7 +1,6 @@
 id = "google/gemma-4-31b-it"
 name = "Gemma 4 31B"
 open_weights = true
-release_date = "1794268800"
 
 [features]
 attachment = true

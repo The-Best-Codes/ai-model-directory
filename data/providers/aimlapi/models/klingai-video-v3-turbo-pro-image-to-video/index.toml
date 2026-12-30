@@ -2,6 +2,9 @@ id = "klingai/video-v3-turbo-pro-image-to-video"
 name = "Kling 3.0 Turbo Pro Image to Video"
 release_date = "1781654400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

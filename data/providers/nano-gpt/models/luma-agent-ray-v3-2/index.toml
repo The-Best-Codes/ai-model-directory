@@ -1,0 +1,9 @@
+id = "luma/agent/ray/v3.2"
+name = "Luma Ray 3.2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "claude-sonnet-latest"
 name = "claude-sonnet-latest"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0998001
-input = 1.996002
-output = 9.98001
+cache_read = 0.09995025
+input = 1.999005
+output = 9.995025

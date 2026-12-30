@@ -1,5 +1,6 @@
 id = "openai/gpt-6-luna-pro"
 name = "GPT-6 Luna Pro"
+release_date = "1790100791"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1050000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.013

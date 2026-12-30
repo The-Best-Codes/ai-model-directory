@@ -1,3 +1,6 @@
 id = "suno-music"
-name = "suno-music"
-release_date = "1798007944"
+name = "Suno"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

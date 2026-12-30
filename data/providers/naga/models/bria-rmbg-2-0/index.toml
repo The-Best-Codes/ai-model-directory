@@ -1,0 +1,14 @@
+id = "bria/rmbg-2.0"
+name = "RMBG 2.0"
+open_weights = true
+release_date = "1734566400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

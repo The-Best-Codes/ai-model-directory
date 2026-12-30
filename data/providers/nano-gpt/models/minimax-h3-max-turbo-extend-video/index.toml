@@ -1,0 +1,9 @@
+id = "minimax/h3-max-turbo/extend-video"
+name = "MiniMax H3 Max Turbo Extend"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text", "video" ]
+output = [ "video" ]

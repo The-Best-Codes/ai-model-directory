@@ -3,6 +3,7 @@ name = "auto/qwen/qwen3.5-122b-a10b"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,7 +11,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.643525302
-cache_write = 0.643525302
-input = 0.643525302
-output = 3.646643378
+input = 0.6407
+output = 3.6305

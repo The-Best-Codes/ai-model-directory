@@ -3,6 +3,7 @@ name = "auto/google/gemini-4-argon"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,7 +11,5 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 4.07677461731
-cache_write = 4.07677461731
-input = 4.07677461731
-output = 20.3838687964
+input = 4
+output = 20

@@ -2,6 +2,9 @@ id = "pixverse/lip-sync"
 name = "Pixverse Lip Sync"
 release_date = "1762300800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

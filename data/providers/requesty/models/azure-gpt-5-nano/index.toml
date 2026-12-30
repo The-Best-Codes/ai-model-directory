@@ -1,10 +1,12 @@
 id = "azure/gpt-5-nano"
 name = "azure/gpt-5-nano"
+open_weights = false
 release_date = "1754587402"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

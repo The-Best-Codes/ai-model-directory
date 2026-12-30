@@ -1,0 +1,9 @@
+id = "kwaivgi/kling-image-v3"
+name = "Kling Image V3"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

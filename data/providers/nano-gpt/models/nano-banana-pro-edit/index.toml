@@ -1,0 +1,9 @@
+id = "nano-banana-pro-edit"
+name = "Nano Banana Pro Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

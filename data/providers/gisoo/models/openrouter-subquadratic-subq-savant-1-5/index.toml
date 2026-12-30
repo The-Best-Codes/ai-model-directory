@@ -1,6 +1,5 @@
 id = "openrouter/subquadratic/subq-savant-1.5"
 name = "Subquadratic: SubQ Savant 1.5"
-release_date = "1797912621"
 
 [features]
 attachment = true

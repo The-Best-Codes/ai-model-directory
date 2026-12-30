@@ -1,6 +1,6 @@
 id = "upstage/solar-decide"
-knowledge_cutoff = "1788220800"
 name = "Upstage: Solar Decide"
+release_date = "1788220800"
 
 [features]
 attachment = false
@@ -8,7 +8,6 @@ reasoning = false
 
 [limit]
 context = 524288
-output = 471859
 
 [modalities]
 input = [ "text" ]

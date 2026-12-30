@@ -3,3 +3,7 @@ id = "nvidia/nemotron-3-ultra-550b-a55b:free"
 [features]
 reasoning = true
 tool_call = true
+
+[pricing]
+input = 0
+output = 0

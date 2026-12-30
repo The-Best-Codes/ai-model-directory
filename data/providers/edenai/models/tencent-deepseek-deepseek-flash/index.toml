@@ -1,6 +1,5 @@
 id = "tencent/deepseek/deepseek-flash"
 name = "tencent/deepseek/deepseek-flash"
-release_date = "1790867221"
 
 [features]
 attachment = true

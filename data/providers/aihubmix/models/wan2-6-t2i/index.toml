@@ -1,11 +1,9 @@
 id = "wan2.6-t2i"
-name = "wan2.6-t2i"
+name = "Wan2.6 T2i"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

@@ -11,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "video" ]
 
 [pricing]
 input = 1.5

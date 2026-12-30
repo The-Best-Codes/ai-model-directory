@@ -2,6 +2,7 @@ id = "claude-sonnet-4.6-thinking-stable:metered:full-context"
 name = "Claude Sonnet 4.6 Thinking Stable (Metered, Full Context)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,8 +11,5 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 3
-output = 15

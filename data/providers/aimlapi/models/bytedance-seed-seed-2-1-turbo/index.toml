@@ -2,10 +2,20 @@ id = "bytedance-seed/seed-2-1-turbo"
 name = "Seed 2.1 Turbo"
 release_date = "1786320000"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.529
+output = 2.645
+reasoning = 2.645

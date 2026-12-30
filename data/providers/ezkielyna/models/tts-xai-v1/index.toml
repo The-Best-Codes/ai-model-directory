@@ -1,6 +1,9 @@
 id = "tts-xai-v1"
 name = "tts-xai-v1"
 
-[pricing]
-input = 32.361404355
-output = 32.361404355
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

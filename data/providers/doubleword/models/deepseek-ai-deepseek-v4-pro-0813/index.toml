@@ -1,0 +1,12 @@
+id = "deepseek-ai/DeepSeek-V4-Pro-0813"
+name = "DeepSeek V4 Pro 0813"
+
+[features]
+attachment = false
+reasoning = true
+
+[pricing]
+cache_read = 0.132
+cache_write = 1.65
+input = 1.32
+output = 3.96

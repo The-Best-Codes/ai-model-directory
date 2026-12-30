@@ -3,10 +3,7 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero } from "../lib/model.ts";
 import {
   filterModalities,
   hasAnyString,
@@ -14,14 +11,19 @@ import {
 } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const tokensPerPriceUnit = new Decimal(10_000);
+const dollarsPerCredit = new Decimal("0.01");
+const creditsPerTokenToDollarsPerMillion = dollarsPerCredit.mul(1_000_000);
+const textGenerationEndpoints = [
+  "/v1/chat/completions",
+  "/v1/responses",
+  "/v1/messages",
+];
 
 const priceSchema = z.string().nullish();
 
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().nullish(),
-  created: z.number().nullish(),
   context_length: z.number().nullish(),
   max_input_tokens: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
@@ -39,16 +41,76 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+type ApiModel = z.infer<typeof apiModelSchema>;
+
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function pricePerMillionTokens(value: string | null | undefined) {
   if (value === null || value === undefined || value.trim() === "") {
     return undefined;
   }
 
-  const price = new Decimal(value).mul(tokensPerPriceUnit);
+  const price = new Decimal(value).mul(creditsPerTokenToDollarsPerMillion);
 
   return price.isFinite() && price.gte(0) ? price.toNumber() : undefined;
+}
+
+function tokenPricing(pricing: ApiModel["pricing"]) {
+  const input = pricePerMillionTokens(pricing.prompt);
+  const output = pricePerMillionTokens(pricing.completion);
+
+  if (!input && !output) {
+    return undefined;
+  }
+
+  return compactObject({
+    input,
+    output,
+    cache_read: pricePerMillionTokens(pricing.input_cache_read),
+    cache_write: pricePerMillionTokens(pricing.input_cache_write),
+  });
+}
+
+function parameterFeatures(model: ApiModel) {
+  const parameters = model.supported_parameters;
+  const endpoints = model.supported_endpoints;
+
+  if (
+    !parameters?.length ||
+    (endpoints && !hasAnyString(endpoints, ...textGenerationEndpoints))
+  ) {
+    return {};
+  }
+
+  return compactObject({
+    reasoning:
+      hasAnyString(
+        parameters,
+        "reasoning",
+        "reasoning_effort",
+        "include_reasoning",
+      ) || undefined,
+    tool_call: hasAnyString(parameters, "tools", "tool_choice"),
+    structured_output: hasAnyString(
+      parameters,
+      "structured_outputs",
+      "response_format",
+    ),
+    temperature: hasAnyString(parameters, "temperature"),
+  });
+}
+
+function tokenLimits(model: ApiModel) {
+  const context = integerGreaterThanZero(model.context_length);
+  const input = integerGreaterThanZero(model.max_input_tokens);
+  const output = integerGreaterThanZero(model.max_output_tokens);
+  const placeholderOutputFloor = new Decimal(context ?? Infinity).mul(0.9);
+
+  return compactObject({
+    context,
+    input: context && input && input > context ? undefined : input,
+    output: output && placeholderOutputFloor.lte(output) ? undefined : output,
+  });
 }
 
 export const hostingerRouterProvider: ProviderDefinition = {
@@ -68,40 +130,17 @@ export const hostingerRouterProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const parameters = model.supported_parameters;
       const inputModalities = model.architecture.input_modalities;
 
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
-        features: {
-          attachment: hasAttachmentSource(inputModalities) ?? false,
-          reasoning: hasAnyString(
-            parameters,
-            "reasoning",
-            "reasoning_effort",
-            "include_reasoning",
-          ),
-          tool_call: hasAnyString(parameters, "tools", "tool_choice"),
-          structured_output: hasAnyString(
-            parameters,
-            "structured_outputs",
-            "response_format",
-          ),
-          temperature: hasAnyString(parameters, "temperature"),
-        },
-        pricing: compactObject({
-          input: pricePerMillionTokens(model.pricing.prompt),
-          output: pricePerMillionTokens(model.pricing.completion),
-          cache_read: pricePerMillionTokens(model.pricing.input_cache_read),
-          cache_write: pricePerMillionTokens(model.pricing.input_cache_write),
+        features: compactObject({
+          attachment: hasAttachmentSource(inputModalities),
+          ...parameterFeatures(model),
         }),
-        limit: compactObject({
-          context: integerGreaterThanZero(model.context_length),
-          input: integerGreaterThanZero(model.max_input_tokens),
-          output: integerGreaterThanZero(model.max_output_tokens),
-        }),
+        pricing: tokenPricing(model.pricing),
+        limit: tokenLimits(model),
         modalities: compactObject({
           input: filterModalities(inputModalities),
           output: filterModalities(model.architecture.output_modalities),

@@ -3,13 +3,11 @@ name = "MagicPath: Juice 1"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 tool_call = false
 
 [limit]
 context = 32000
-output = 32000
 
 [modalities]
 input = [ "image", "text" ]

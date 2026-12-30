@@ -1,2 +1,6 @@
 id = "happyhorse/happyhorse-1.0-video-edit"
-name = "happyhorse/happyhorse-1.0-video-edit"
+name = "HappyHorse 1.0 Video Edit"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

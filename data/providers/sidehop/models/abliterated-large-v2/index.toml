@@ -1,6 +1,5 @@
 id = "abliterated-large-v2"
-name = "abliterated-large-v2"
-release_date = "1786665600"
+name = "Abliterated Large V2"
 
 [features]
 structured_output = true
@@ -11,5 +10,6 @@ tool_call = true
 context = 1000000
 
 [pricing]
+cache_read = 0.185
 input = 1.85
 output = 3.1

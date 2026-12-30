@@ -1,17 +1,12 @@
 id = "cohere-rerank-v4.0-pro"
-name = "cohere-rerank-v4.0-pro"
+name = "Cohere Rerank V4.0 Pro"
+open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 32768
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 0.068

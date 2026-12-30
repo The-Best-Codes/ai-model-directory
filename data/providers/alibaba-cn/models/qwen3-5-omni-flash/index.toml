@@ -15,3 +15,9 @@ output = 65536
 [modalities]
 input = [ "audio", "image", "text", "video" ]
 output = [ "audio", "text" ]
+
+[pricing]
+input = 0.329618146
+input_audio = 2.69687574
+output = 1.992691519
+output_audio = 10.78750296

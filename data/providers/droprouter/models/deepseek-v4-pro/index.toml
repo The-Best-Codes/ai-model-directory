@@ -1,0 +1,16 @@
+id = "deepseek-v4-pro"
+name = "DeepSeek V4 Pro"
+release_date = "1777000679"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1048576
+output = 128000
+
+[pricing]
+cache_read = 0.0419109
+input = 0.18651948
+output = 0.316722

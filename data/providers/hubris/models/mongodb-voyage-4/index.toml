@@ -1,0 +1,15 @@
+id = "mongodb/voyage-4"
+name = "VoyageAI by MongoDB: voyage-4"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0921320673075
+output = 0

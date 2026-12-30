@@ -1,0 +1,26 @@
+id = "openai/gpt-6.1-terra"
+knowledge_cutoff = "1780272000"
+name = "OpenAI: GPT-6.1 Terra"
+open_weights = false
+release_date = "1792972800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+cache_write = 1.25
+input = 1
+output = 5

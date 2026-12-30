@@ -1,0 +1,11 @@
+id = "cohere/rerank-4-pro"
+name = "Cohere: Rerank 4 Pro"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]

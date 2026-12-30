@@ -1,0 +1,11 @@
+id = "fish-audio/s1"
+name = "Fish Audio: S1"
+open_weights = false
+release_date = "1785353734"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

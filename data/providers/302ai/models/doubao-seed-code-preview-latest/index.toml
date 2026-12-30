@@ -1,20 +1,17 @@
 id = "doubao-seed-code-preview-latest"
 last_updated = "1792741050"
 name = "doubao-seed-code-preview-latest"
-release_date = "1762889296"
+release_date = "1762819200"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text", "video" ]
-output = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.1715
 output = 1.1429

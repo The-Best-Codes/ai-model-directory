@@ -1,5 +1,10 @@
 id = "google-tts-neural2"
 name = "Google TTS Neural2"
+release_date = "1656288000"
 
-[limit]
-input = 4096
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

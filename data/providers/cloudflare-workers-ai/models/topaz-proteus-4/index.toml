@@ -5,5 +5,5 @@ name = "Proteus 4"
 attachment = true
 
 [modalities]
-input = [ "text", "video" ]
+input = [ "video" ]
 output = [ "video" ]

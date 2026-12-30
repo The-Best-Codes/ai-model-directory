@@ -1,6 +1,5 @@
 id = "hy3"
 name = "hy3"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 262144
 input = 262144
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0350329
-input = 0.1401316
-output = 0.5805452
+cache_read = 0.03498714
+input = 0.13994855
+output = 0.57978685

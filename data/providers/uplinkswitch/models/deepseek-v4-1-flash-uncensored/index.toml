@@ -1,5 +1,16 @@
 id = "deepseek-v4.1-flash-uncensored"
-name = "deepseek-v4.1-flash-uncensored"
+name = "Uplink Uncensored DeepSeek V4.1 Flash"
 
 [features]
 tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.177171
+input = 0.70867
+output = 2.83468

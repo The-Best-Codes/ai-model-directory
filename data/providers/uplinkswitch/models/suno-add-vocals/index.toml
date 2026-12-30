@@ -1,0 +1,5 @@
+id = "suno-add-vocals"
+name = "Suno Add Vocals"
+
+[modalities]
+input = [ "audio", "text" ]

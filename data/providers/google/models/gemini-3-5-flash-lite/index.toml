@@ -1,12 +1,13 @@
 id = "gemini-3.5-flash-lite"
 last_updated = "1782864000"
 name = "Gemini 3.5 Flash Lite"
+release_date = "1784592000"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = true
+temperature = false
 tool_call = true
 
 [limit]

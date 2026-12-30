@@ -1,2 +1,17 @@
 id = "clef-flash"
 name = "clef-flash"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+input = 65536
+output = 1024
+
+[modalities]
+input = [ "image", "text", "video" ]
+
+[pricing]
+input = 0.1599866445
+output = 0

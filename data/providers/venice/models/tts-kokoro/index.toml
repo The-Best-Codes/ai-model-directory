@@ -1,0 +1,11 @@
+id = "tts-kokoro"
+name = "Kokoro Text to Speech"
+open_weights = true
+release_date = "1742418046"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

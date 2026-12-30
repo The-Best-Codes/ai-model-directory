@@ -1,5 +1,6 @@
 id = "subquadratic/subq-savant-1.5"
 name = "SubQ Savant 1.5"
+release_date = "1797869677"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 4194304
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0065

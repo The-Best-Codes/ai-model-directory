@@ -1,6 +1,5 @@
 id = "ernie-light-dt-1.0-intl"
 name = "ernie-light-dt-1.0-intl"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1024000
 input = 1024000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12995541
-input = 1.2995541
-output = 4.4984565
+cache_read = 0.13002522
+input = 1.3002522
+output = 4.500873

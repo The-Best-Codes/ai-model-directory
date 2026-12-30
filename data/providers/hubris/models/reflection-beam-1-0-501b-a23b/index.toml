@@ -1,6 +1,5 @@
 id = "reflection/beam-1.0-501b-a23b"
 name = "Reflection: Beam 1.0 501B A23B"
-release_date = "1798416127"
 
 [features]
 attachment = false

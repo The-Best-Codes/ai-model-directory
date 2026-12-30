@@ -1,5 +1,5 @@
 id = "glm-5.3-flash"
-name = "GLM"
+name = "Z.ai: GLM 5.3 Flash"
 open_weights = true
 release_date = "1787752741"
 
@@ -12,14 +12,13 @@ tool_call = true
 
 [limit]
 context = 1048576
-output = 943718
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03037820702
-cache_write = 0.1309405475
-input = 0.104752438
-output = 0.3299701797
+cache_read = 0.029
+cache_write = 0.125
+input = 0.1
+output = 0.315

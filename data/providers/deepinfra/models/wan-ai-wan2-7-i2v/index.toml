@@ -1,0 +1,7 @@
+id = "Wan-AI/Wan2.7-I2V"
+name = "Wan-AI/Wan2.7-I2V"
+release_date = "1777303502"
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

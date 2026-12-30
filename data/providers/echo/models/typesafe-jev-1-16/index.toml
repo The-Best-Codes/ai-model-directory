@@ -1,0 +1,15 @@
+id = "typesafe/jev-1.16"
+name = "TypeSafe: Jev 1.16"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.021
+output = 0

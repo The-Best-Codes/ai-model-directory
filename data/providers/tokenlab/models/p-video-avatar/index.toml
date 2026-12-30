@@ -1,7 +1,6 @@
 id = "p-video-avatar"
-name = "p-video-avatar"
-release_date = "1798007944"
+name = "P-Video-Avatar"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

@@ -1,5 +1,6 @@
 id = "rekaai/reka-edge"
 name = "Reka Edge"
+release_date = "1774026965"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 16384
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.13

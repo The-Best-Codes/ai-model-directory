@@ -1,0 +1,6 @@
+id = "wan-2.5-image-to-video"
+name = "Wan 2.5 Image to Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "resemble-ai/chatterbox-hd"
 name = "Chatterbox HD"
-release_date = "1776384000"
 
 [modalities]
 input = [ "text" ]

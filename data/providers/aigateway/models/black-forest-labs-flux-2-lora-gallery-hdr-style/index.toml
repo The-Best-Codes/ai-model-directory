@@ -1,7 +1,5 @@
 id = "black-forest-labs/flux-2-lora-gallery-hdr-style"
 name = "FLUX 2 Lora Gallery Hdr Style"
-open_weights = true
-release_date = "1776729600"
 
 [features]
 attachment = false

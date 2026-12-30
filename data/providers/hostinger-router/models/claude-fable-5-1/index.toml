@@ -1,6 +1,5 @@
 id = "claude-fable-5.1"
 name = "Claude Fable 5.1"
-release_date = "1793011652"
 
 [features]
 attachment = true

@@ -2,6 +2,9 @@ id = "pixverse/v6-max/image-to-video"
 name = "Pixverse V6 Max Image to Video"
 release_date = "1794441600"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

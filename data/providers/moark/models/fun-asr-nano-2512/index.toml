@@ -1,6 +1,6 @@
 id = "Fun-ASR-Nano-2512"
-last_updated = "1792581847"
 name = "Fun-ASR-Nano-2512"
+open_weights = true
 release_date = "1766991599"
 
 [features]

@@ -3,7 +3,6 @@ name = "Perplexity Sonar"
 
 [features]
 attachment = true
-reasoning = true
 
 [limit]
 context = 919327
@@ -13,6 +12,5 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 2.4
 input = 2.4
 output = 2.4

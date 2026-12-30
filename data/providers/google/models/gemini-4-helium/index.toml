@@ -1,0 +1,11 @@
+id = "gemini-4-helium"
+name = "Gemini 4 Helium"
+
+[features]
+reasoning = true
+temperature = false
+
+[limit]
+context = 1048576
+input = 1048576
+output = 65536

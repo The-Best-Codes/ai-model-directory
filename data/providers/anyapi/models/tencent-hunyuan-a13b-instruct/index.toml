@@ -1,5 +1,6 @@
 id = "tencent/hunyuan-a13b-instruct"
 name = "Tencent: Hunyuan A13B Instruct"
+release_date = "1751328000"
 
 [features]
 attachment = true

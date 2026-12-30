@@ -1,5 +1,6 @@
 id = "qwen/qwen-plus"
 name = "Qwen-Plus"
+release_date = "1738409840"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0676

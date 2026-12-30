@@ -1,5 +1,18 @@
 id = "doubao-seed-2.0-code"
-name = "doubao-seed-2.0-code"
+name = "Doubao Seed 2.0 Code"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+input = 2
+output = 12

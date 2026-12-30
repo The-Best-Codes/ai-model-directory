@@ -1,2 +1,16 @@
 id = "llama-3.1-8b-abliterated"
-name = "llama-3.1-8b-abliterated"
+name = "Llama 3.1 8B Abliterated"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.25
+output = 0.4

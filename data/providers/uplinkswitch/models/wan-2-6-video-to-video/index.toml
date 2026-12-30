@@ -1,0 +1,6 @@
+id = "wan-2.6-video-to-video"
+name = "Wan 2.6 Video to Video"
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

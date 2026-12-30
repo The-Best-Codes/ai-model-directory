@@ -1,0 +1,17 @@
+id = "greenpt/green-embedding"
+name = "greenpt/green-embedding"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.21324007634

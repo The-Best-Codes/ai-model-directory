@@ -1,8 +1,10 @@
 id = "zai-org/GLM-5.3-Flash"
 name = "zai-org/GLM-5.3-Flash"
+open_weights = true
 
 [features]
 attachment = false
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true
@@ -16,5 +18,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0045375
-output = 0.009075
+input = 0.004719
+output = 0.009438

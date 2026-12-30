@@ -4,7 +4,7 @@ open_weights = false
 release_date = "1789744020"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,10 +15,10 @@ context = 1048576
 output = 131072
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0244138749308
-input = 0.0976554997232
-output = 0.489419677341
+cache_read = 0.0243368812204
+input = 0.0973475248816
+output = 0.487876201059

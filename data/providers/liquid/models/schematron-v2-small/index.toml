@@ -1,6 +1,5 @@
 id = "schematron-v2-small"
 name = "schematron-v2-small"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024981075
-input = 0.04996215
-output = 0.22982589
+cache_read = 0.02499926
+input = 0.04999853
+output = 0.22999322

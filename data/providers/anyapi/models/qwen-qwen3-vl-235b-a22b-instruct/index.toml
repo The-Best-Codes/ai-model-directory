@@ -1,5 +1,6 @@
 id = "qwen/qwen3-vl-235b-a22b-instruct"
 name = "Qwen: Qwen3 235B A22B Instruct 2507"
+release_date = "1751328000"
 
 [features]
 attachment = true

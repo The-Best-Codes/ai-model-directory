@@ -1,0 +1,14 @@
+id = "sourceful/riverflow-v2-fast"
+name = "Sourceful: Riverflow V2 Fast"
+open_weights = false
+release_date = "1770051423"
+
+[features]
+attachment = true
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

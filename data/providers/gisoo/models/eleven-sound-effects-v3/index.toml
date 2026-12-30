@@ -1,3 +1,5 @@
 id = "eleven-sound-effects-v3"
 name = "ElevenLabs Sound Effects v3"
-release_date = "1793850125"
+
+[modalities]
+output = [ "audio" ]

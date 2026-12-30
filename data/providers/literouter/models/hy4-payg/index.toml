@@ -3,7 +3,7 @@ name = "HY4 (Pay As You Go)"
 release_date = "1793750400"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = true
@@ -14,10 +14,10 @@ context = 1048576
 output = 65536
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0204
-input = 0.1095
-output = 0.4671
+cache_read = 0.0202
+input = 0.1033
+output = 0.4469

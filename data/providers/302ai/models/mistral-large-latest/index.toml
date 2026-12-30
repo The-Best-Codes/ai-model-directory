@@ -1,12 +1,10 @@
 id = "mistral-large-latest"
 last_updated = "1766474470"
 name = "mistral-large-latest"
-release_date = "1742315038"
+release_date = "1742256000"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
@@ -15,6 +13,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.07
-cache_write = 0
 input = 0.7
 output = 2.1

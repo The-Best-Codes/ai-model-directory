@@ -1,7 +1,5 @@
 id = "ace-step/ace-step-audio-outpaint"
 name = "ACE Step Audio Outpaint"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

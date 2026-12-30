@@ -1,0 +1,12 @@
+id = "tencent/hy-image-v3.5-preview"
+name = "Tencent: Hy Image 3.5 Preview"
+
+[features]
+attachment = true
+
+[limit]
+context = 100000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

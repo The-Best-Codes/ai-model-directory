@@ -2,7 +2,6 @@ id = "greenpt/llama-3.3-70b-instruct"
 knowledge_cutoff = "1703980800"
 name = "greenpt/llama-3.3-70b-instruct"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = false
@@ -19,5 +18,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.17645045646
-output = 1.17645045646
+input = 1.17282041987
+output = 1.17282041987

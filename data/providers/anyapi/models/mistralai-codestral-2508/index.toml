@@ -1,6 +1,6 @@
 id = "mistralai/codestral-2508"
-knowledge_cutoff = "1754006400"
 name = "Mistral: Codestral 2508"
+release_date = "1754006400"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "deepseek-v4-pro-0813"
 name = "DeepSeek V4 Pro 0813"
+open_weights = true
 release_date = "1786665600"
 
 [features]

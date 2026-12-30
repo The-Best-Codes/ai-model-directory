@@ -12,12 +12,9 @@ tool_call = true
 
 [limit]
 context = 1050000
+input = 64000
 output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 10
-output = 50

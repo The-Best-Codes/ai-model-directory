@@ -1,5 +1,6 @@
 id = "tencent/hy4.1-flash"
 name = "Hy4.1 flash"
+release_date = "1798084902"
 
 [features]
 attachment = true
@@ -10,8 +11,9 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.00312
-input = 0.0975
-output = 0.2925
+input = 0.0728
+output = 0.29224

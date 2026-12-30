@@ -1,0 +1,15 @@
+id = "~perplexity/pplx-decider-latest:free"
+name = "Perplexity: Decider Latest (free)"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0
+output = 0

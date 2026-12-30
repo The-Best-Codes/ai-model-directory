@@ -1,5 +1,6 @@
 id = "command-r7b-arabic-02-2025"
 name = "command-r7b-arabic-02-2025"
+open_weights = true
 
 [features]
 attachment = false

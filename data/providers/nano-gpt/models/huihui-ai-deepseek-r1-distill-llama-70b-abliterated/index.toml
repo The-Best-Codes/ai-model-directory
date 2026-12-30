@@ -1,12 +1,12 @@
 id = "huihui-ai/DeepSeek-R1-Distill-Llama-70B-abliterated"
 name = "DeepSeek R1 Llama 70B Abliterated"
 open_weights = true
-release_date = "1704067200"
 
 [features]
 attachment = false
 reasoning = true
 structured_output = false
+temperature = true
 tool_call = false
 
 [limit]

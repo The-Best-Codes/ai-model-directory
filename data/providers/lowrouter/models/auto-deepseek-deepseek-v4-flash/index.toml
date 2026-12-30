@@ -3,6 +3,7 @@ name = "auto/deepseek/deepseek-v4-flash"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,7 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0183458338179
-cache_write = 0.114660120684
-input = 0.0917280965471
-output = 0.183455120552
+cache_read = 0.018
+cache_write = 0.1125
+input = 0.09
+output = 0.18

@@ -1,6 +1,5 @@
 id = "venice-uncensored"
 name = "venice-uncensored"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4000416
-input = 0.4000416
-output = 1.8001872
+cache_read = 0.3998468
+input = 0.3998468
+output = 1.7993106

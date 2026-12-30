@@ -3,6 +3,7 @@ name = "vertex/google/gemini-4-hydrogen"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -14,5 +15,5 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.5287908837
-output = 7.64395120085
+input = 1.5
+output = 7.5

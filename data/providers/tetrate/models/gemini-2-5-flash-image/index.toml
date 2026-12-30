@@ -1,10 +1,12 @@
 id = "gemini-2.5-flash-image"
-name = "gemini-2.5-flash-image"
-release_date = "1788138475"
+knowledge_cutoff = "1748736000"
+name = "Gemini 2.5 Flash Image (Nano Banana)"
+release_date = "1759363200"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [limit]
@@ -13,8 +15,8 @@ output = 32768
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image", "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.3
 output = 2.5

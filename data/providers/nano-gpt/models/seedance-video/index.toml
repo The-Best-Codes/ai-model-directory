@@ -1,0 +1,9 @@
+id = "seedance-video"
+name = "Seedance 1.0 Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

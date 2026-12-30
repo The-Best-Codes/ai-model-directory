@@ -3,7 +3,7 @@ name = "Ripple 65B Preview"
 release_date = "1793816203"
 
 [features]
-attachment = false
+reasoning = true
 structured_output = true
 tool_call = true
 

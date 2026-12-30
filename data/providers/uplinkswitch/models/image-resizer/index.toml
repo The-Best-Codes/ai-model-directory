@@ -1,0 +1,5 @@
+id = "image-resizer"
+name = "Image Resizer"
+
+[modalities]
+input = [ "image" ]

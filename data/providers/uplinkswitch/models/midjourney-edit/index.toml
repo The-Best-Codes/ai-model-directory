@@ -1,0 +1,6 @@
+id = "midjourney-edit"
+name = "Midjourney Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

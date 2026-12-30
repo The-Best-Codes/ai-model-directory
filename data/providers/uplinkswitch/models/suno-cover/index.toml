@@ -1,0 +1,5 @@
+id = "suno-cover"
+name = "Suno Cover"
+
+[modalities]
+input = [ "audio", "text" ]

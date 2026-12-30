@@ -1,7 +1,13 @@
 id = "qwen4-35b-abliterated"
 name = "qwen4-35b-abliterated"
 
+[features]
+reasoning = true
+
+[limit]
+context = 1000000
+
 [pricing]
-cache_read = 0.0132034529768
-input = 0.0880230198456
-output = 0.281673663506
+cache_read = 0.013161813424
+input = 0.0877454228268
+output = 0.280785353046

@@ -1,0 +1,9 @@
+id = "kling-image-v4"
+name = "Kling Image V4"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

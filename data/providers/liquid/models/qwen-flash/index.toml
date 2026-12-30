@@ -1,6 +1,5 @@
 id = "qwen-flash"
 name = "qwen-flash"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 256000
 input = 256000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00998389
-input = 0.04991945
-output = 0.3993556
+cache_read = 0.01000253
+input = 0.05001265
+output = 0.4001012

@@ -1,11 +1,8 @@
 id = "qwen3-reranker-8b"
-name = "qwen3-reranker-8b"
+name = "Qwen3 Reranker 8B"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

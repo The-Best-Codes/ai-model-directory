@@ -1,7 +1,7 @@
 id = "wan-3.0"
-name = "wan-3.0"
+name = "Wan 3.0"
 release_date = "1785974400"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

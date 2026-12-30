@@ -1,5 +1,6 @@
 id = "google/gemini-3-flash-preview"
 name = "Google: Gemini 3 Flash Preview"
+release_date = "1765987078"
 
 [features]
 attachment = true
@@ -19,4 +20,5 @@ output = [ "text" ]
 [pricing]
 cache_read = 0.05
 input = 0.5
+input_audio = 1
 output = 3

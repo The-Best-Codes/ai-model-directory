@@ -1,6 +1,9 @@
 id = "pruna/p-video"
 name = "P-Video"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "video" ]

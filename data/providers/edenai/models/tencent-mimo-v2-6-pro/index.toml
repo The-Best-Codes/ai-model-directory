@@ -1,6 +1,5 @@
 id = "tencent/mimo-v2.6-pro"
 name = "tencent/mimo-v2.6-pro"
-release_date = "1790867221"
 
 [features]
 attachment = true

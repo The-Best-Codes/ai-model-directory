@@ -1,15 +1,18 @@
 id = "zai-org/glm-5.3"
 name = "Z.ai: GLM 5.3"
+open_weights = true
 release_date = "1788091388"
 
 [features]
 attachment = false
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]
 context = 1048576
+output = 131072
 
 [modalities]
 input = [ "text" ]

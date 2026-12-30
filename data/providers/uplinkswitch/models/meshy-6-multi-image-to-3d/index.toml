@@ -1,0 +1,5 @@
+id = "meshy-6-multi-image-to-3d"
+name = "Meshy 6 Multi-image to 3D"
+
+[modalities]
+input = [ "image" ]

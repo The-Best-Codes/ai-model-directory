@@ -1,6 +1,5 @@
 id = "openrouter/~openai/gpt-astra-latest"
 name = "OpenAI: GPT Astra Latest"
-release_date = "1789186203"
 
 [features]
 attachment = true

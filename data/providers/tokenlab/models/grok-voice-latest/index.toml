@@ -1,3 +1,7 @@
 id = "grok-voice-latest"
-name = "grok-voice-latest"
+name = "Grok Voice Latest"
 release_date = "1776902400"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]

@@ -1,11 +1,11 @@
 id = "doubao-seedream-5-5"
-name = "doubao-seedream-5-5"
+last_updated = "1794355200"
+name = "Doubao Seedream 5.5"
+release_date = "1794355200"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

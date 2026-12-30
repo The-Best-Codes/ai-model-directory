@@ -1,6 +1,6 @@
 id = "nousresearch/hermes-4-405b"
-knowledge_cutoff = "1754006400"
 name = "Nous: Hermes 4 405B"
+release_date = "1754006400"
 
 [features]
 attachment = true

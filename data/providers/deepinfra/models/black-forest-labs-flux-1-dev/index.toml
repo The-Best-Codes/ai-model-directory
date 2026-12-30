@@ -1,0 +1,8 @@
+id = "black-forest-labs/FLUX-1-dev"
+name = "black-forest-labs/FLUX-1-dev"
+open_weights = true
+release_date = "1724242193"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

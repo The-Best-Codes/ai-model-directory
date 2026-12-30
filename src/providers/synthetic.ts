@@ -18,6 +18,8 @@ const apiModelSchema = z.object({
   provider: z.string(),
   id: z.string(),
   name: z.string().optional(),
+  display_name: z.string().nullish(),
+  hugging_face_id: z.string().nullish(),
   created: z.number().optional(),
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
@@ -64,11 +66,13 @@ export const syntheticProvider: ProviderDefinition = {
     return response.data.map((model) => {
       const input = filterModalities(model.input_modalities);
       const output = filterModalities(model.output_modalities);
+      const subscriberOnly = model.id.startsWith("infinite:");
 
       return compactObject({
         id: model.id,
-        name: model.name ?? model.id,
+        name: model.display_name ?? model.name ?? model.id,
         release_date: timestampFromUnixSeconds(model.created),
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: hasAttachmentSource(model.input_modalities),
           reasoning: hasAnyString(
@@ -87,12 +91,16 @@ export const syntheticProvider: ProviderDefinition = {
             "temperature",
           ),
         }),
-        pricing: compactObject({
-          input: parseSyntheticPrice(model.pricing?.prompt),
-          output: parseSyntheticPrice(model.pricing?.completion),
-          cache_read: parseSyntheticPrice(model.pricing?.input_cache_reads),
-          cache_write: parseSyntheticPrice(model.pricing?.input_cache_writes),
-        }),
+        pricing: subscriberOnly
+          ? undefined
+          : compactObject({
+              input: parseSyntheticPrice(model.pricing?.prompt),
+              output: parseSyntheticPrice(model.pricing?.completion),
+              cache_read: parseSyntheticPrice(model.pricing?.input_cache_reads),
+              cache_write: parseSyntheticPrice(
+                model.pricing?.input_cache_writes,
+              ),
+            }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
           output: integerGreaterThanZero(model.max_output_length),

@@ -1,0 +1,9 @@
+id = "minimax/h3-max/relight"
+name = "MiniMax H3 Max Relight"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

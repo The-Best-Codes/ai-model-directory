@@ -1,7 +1,5 @@
 id = "kuaishou/kling-video-o3-standard-video-to-video-reference"
 name = "Kling O3 Reference Video to Video [Standard]"
-open_weights = true
-release_date = "1777161600"
 
 [features]
 attachment = true

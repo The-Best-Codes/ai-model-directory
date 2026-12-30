@@ -1,3 +1,19 @@
 id = "perplexity-ai/pplx-decider-v1.3"
-name = "perplexity-ai/pplx-decider-v1.3"
+name = "pplx-decider-v1.3"
+open_weights = true
 release_date = "1794182400"
+
+[features]
+attachment = true
+structured_output = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.02
+output = 0

@@ -1,0 +1,11 @@
+id = "infer/magi-2:stable"
+name = "magi-2 (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

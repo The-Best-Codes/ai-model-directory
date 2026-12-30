@@ -1,12 +1,6 @@
 id = "glm-5.4-abliterated"
 name = "glm-5.4-abliterated"
 
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-
 [pricing]
 cache_read = 0.21
 input = 1.225

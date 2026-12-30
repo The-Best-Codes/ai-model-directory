@@ -1,0 +1,13 @@
+id = "minimax/minimax-h3-image"
+name = "MiniMax-H3-Image"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 2.17391
+output = 3.62319

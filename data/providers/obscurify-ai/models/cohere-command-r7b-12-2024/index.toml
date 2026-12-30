@@ -1,5 +1,6 @@
 id = "cohere/command-r7b-12-2024"
 name = "Command R7B (12-2024)"
+release_date = "1734158152"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.04875

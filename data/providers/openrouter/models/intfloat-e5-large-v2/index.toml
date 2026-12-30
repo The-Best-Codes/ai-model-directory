@@ -1,0 +1,17 @@
+id = "intfloat/e5-large-v2"
+name = "Intfloat: E5-Large-v2"
+open_weights = true
+release_date = "1763433432"
+
+[features]
+attachment = false
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01
+output = 0

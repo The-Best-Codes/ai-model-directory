@@ -3,8 +3,8 @@ name = "Wan v2.5 Text-to-Video Preview"
 release_date = "1758672000"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "video" ]

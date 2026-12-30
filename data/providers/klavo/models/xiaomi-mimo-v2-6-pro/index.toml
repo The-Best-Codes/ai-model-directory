@@ -3,6 +3,8 @@ name = "MiMo-V2.6-Pro"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 1048576
@@ -13,7 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.012212951
-cache_write = 0.85490657
-input = 0.85490657
-output = 1.70981314
+cache_read = 0.012160893
+input = 0.85126251
+output = 1.70252502

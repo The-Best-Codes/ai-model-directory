@@ -1,0 +1,21 @@
+id = "meta/muse-wonder"
+name = "Meta: Muse Wonder"
+release_date = "1791763200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 4
+output = 20

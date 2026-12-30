@@ -1,5 +1,6 @@
 id = "stepfun/step-5"
 name = "Step 5"
+release_date = "1796019325"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.13

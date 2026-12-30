@@ -1,28 +1,63 @@
-import { z } from "zod";
+import Decimal from "decimal.js";
 
-import { fetchJson } from "../lib/http.ts";
+import { fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
+import { integerGreaterThanZero } from "../lib/model.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
+import { hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const apiModelSchema = z.object({
-  id: z.string(),
-  meragpt: z.object({
-    name: z.string().nullish(),
-    available: z.boolean(),
-    context_window: z.number().nullish(),
-    max_output_tokens: z.number().nullish(),
-    pricing: z.object({
-      input_usd_per_million_tokens: z.number().nullish(),
-      output_usd_per_million_tokens: z.number().nullish(),
-    }),
-  }),
-});
+function parseTable(html: string, headers: readonly string[]) {
+  const table = [...html.matchAll(/<table[^>]*>(.*?)<\/table>/gs)]
+    .map(([, body = ""]) =>
+      [...body.matchAll(/<tr[^>]*>(.*?)<\/tr>/gs)].map(([, row = ""]) =>
+        [...row.matchAll(/<t[dh][^>]*>(.*?)<\/t[dh]>/gs)].map(([, cell = ""]) =>
+          cell.replace(/<[^>]*>/g, "").trim(),
+        ),
+      ),
+    )
+    .find(([header]) => header?.join("|") === headers.join("|"));
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+  if (!table || table.length < 2) {
+    throw new Error(`meraGPT docs have no table with: ${headers.join(", ")}`);
+  }
 
-function positivePrice(value: number | null | undefined) {
-  return value === 0 ? undefined : nonNegativeNumber(value);
+  return table.slice(1);
+}
+
+function parsePrice(cell: string | undefined) {
+  const amount = cell?.match(/^\$(\d+(?:\.\d+)?) \/ 1M$/)?.[1];
+
+  if (!amount) {
+    throw new Error(`meraGPT docs have an unexpected price: ${cell}`);
+  }
+
+  return new Decimal(amount).toNumber();
+}
+
+function parseTokens(value: string | undefined) {
+  return value
+    ? integerGreaterThanZero(new Decimal(value.replaceAll(",", "")).toNumber())
+    : undefined;
+}
+
+function parseModelPage(html: string, id: string) {
+  const name = html
+    .match(/<h1[^>]*>(.*?)<\/h1>/s)?.[1]
+    ?.replace(/<[^>]*>/g, "")
+    .trim();
+  const maxOutput = html.match(
+    /<dt[^>]*>max output<\/dt><dd[^>]*>([^<]+)<\/dd>/,
+  )?.[1];
+
+  if (!name || !maxOutput) {
+    throw new Error(`meraGPT model page for ${id} has no name or max output`);
+  }
+
+  return {
+    name,
+    output: parseTokens(maxOutput.match(/^([\d,]+) tokens$/)?.[1]),
+  };
 }
 
 export const meragptProvider: ProviderDefinition = {
@@ -31,31 +66,67 @@ export const meragptProvider: ProviderDefinition = {
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 
-    const response = await fetchJson("https://meragpt.com/v1/models", {
-      schema: responseSchema,
-      label: "meraGPT API error",
+    const docs = await fetchText("https://meragpt.com/docs/models", {
+      label: "meraGPT models docs error",
     });
+    const models = parseTable(docs, [
+      "model",
+      "context",
+      "input, per 1M tokens",
+      "output, per 1M tokens",
+      "status",
+    ]).filter(([, , , , status]) => status === "Available");
+    const maxInputs = new Map(
+      parseTable(docs, ["model", "max input", "max output"]).map(
+        ([id, maxInput = ""]) => [id, maxInput],
+      ),
+    );
 
-    const models = response.data.filter((model) => model.meragpt.available);
+    if (models.length === 0) {
+      throw new Error("meraGPT docs list no available models");
+    }
 
-    progress?.tick(`meragpt.com/v1/models (${models.length})`, true);
+    progress?.tick(`meragpt.com/docs/models (${models.length})`, true);
+    progress?.beginPhase("fetching details", models.length);
 
-    return models.map((model) => {
-      const details = model.meragpt;
+    const records: ModelRecord[] = [];
 
-      return compactObject({
-        id: model.id,
-        name: details.name ?? model.id,
-        pricing: compactObject({
-          input: positivePrice(details.pricing.input_usd_per_million_tokens),
-          output: positivePrice(details.pricing.output_usd_per_million_tokens),
+    for (const [id = "", context, inputPrice, outputPrice] of models) {
+      const page = parseModelPage(
+        await fetchText(`https://meragpt.com/models/${id}`, {
+          label: `meraGPT ${id} page error`,
         }),
-        limit: compactObject({
-          context: integerGreaterThanZero(details.context_window),
-          output: integerGreaterThanZero(details.max_output_tokens),
+        id,
+      );
+      const maxInput = maxInputs.get(id);
+
+      if (maxInput === undefined) {
+        throw new Error(`meraGPT docs have no request size for ${id}`);
+      }
+
+      const input: ModelModality[] = /\bimages?\b/.test(maxInput)
+        ? ["text", "image"]
+        : ["text"];
+
+      records.push(
+        compactObject({
+          id,
+          name: page.name,
+          features: { attachment: hasAttachmentSupport(input) },
+          pricing: {
+            input: parsePrice(inputPrice),
+            output: parsePrice(outputPrice),
+          },
+          limit: compactObject({
+            context: parseTokens(context?.match(/^[\d,]+$/)?.[0]),
+            output: page.output,
+          }),
+          modalities: { input, output: ["text" as const] },
         }),
-        modalities: { input: ["text" as const], output: ["text" as const] },
-      });
-    });
+      );
+      progress?.tick(id, true);
+    }
+
+    return records;
   },
 };

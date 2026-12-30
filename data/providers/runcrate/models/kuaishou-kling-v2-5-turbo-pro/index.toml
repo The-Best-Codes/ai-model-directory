@@ -1,7 +1,6 @@
 id = "kuaishou/kling-v2.5-turbo-pro"
 name = "Kling 2.5 Turbo Pro"
-release_date = "1778607681"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

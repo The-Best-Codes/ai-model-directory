@@ -1,0 +1,19 @@
+id = "lebrel/deepseek-v4.1-flash-uncensored"
+name = "Lebrel DeepSeek V4.1 Flash Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1048544
+output = 393216
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01055
+input = 0.34815
+output = 1.3926

@@ -3,7 +3,6 @@ name = "Krea 3"
 
 [features]
 attachment = true
-reasoning = false
 
 [modalities]
 input = [ "image", "text" ]

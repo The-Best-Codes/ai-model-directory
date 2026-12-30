@@ -1,6 +1,5 @@
 id = "openrouter/meta/muse-glimmer-1.5:tee"
 name = "Meta: Muse Glimmer 1.5 (TEE)"
-release_date = "1798431017"
 
 [features]
 attachment = true

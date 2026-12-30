@@ -1,5 +1,15 @@
 id = "gemma-4-31b-assguard-uncensored"
-name = "gemma-4-31b-assguard-uncensored"
+name = "Uplink Uncensored Gemma 4 31B AssGuard"
 
 [features]
 reasoning = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 1.071
+output = 1.071

@@ -1,6 +1,5 @@
 id = "openrouter/microsoft/phi-4"
 name = "Microsoft: Phi 4"
-release_date = "1788039866"
 
 [features]
 attachment = false
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 16384
-output = 14745
 
 [modalities]
 input = [ "text" ]

@@ -1,5 +1,6 @@
 id = "tiny-aya-fire"
 name = "tiny-aya-fire"
+open_weights = true
 
 [features]
 attachment = false

@@ -1,11 +1,9 @@
 id = "Sao10K/L3-70B-Euryale-v2.1"
 name = "L3-70B-Euryale-v2.1"
-release_date = "1765571302"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = false
 
@@ -19,4 +17,3 @@ output = [ "text" ]
 [pricing]
 input = 0
 output = 0
-reasoning = 0

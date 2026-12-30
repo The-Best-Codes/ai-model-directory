@@ -1,0 +1,26 @@
+id = "openai/gpt-6.1-sol-pro"
+knowledge_cutoff = "1777507200"
+name = "OpenAI: GPT-6.1 Sol Pro"
+open_weights = false
+release_date = "1790640000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+input = 922000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 2.5
+input = 2
+output = 10

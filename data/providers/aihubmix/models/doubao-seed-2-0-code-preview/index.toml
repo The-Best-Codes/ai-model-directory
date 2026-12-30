@@ -1,17 +1,21 @@
 id = "doubao-seed-2-0-code-preview"
-name = "doubao-seed-2-0-code-preview"
+last_updated = "1771027200"
+name = "Doubao Seed 2.0 Code Preview"
+open_weights = false
+release_date = "1771027200"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [limit]
 context = 256000
+output = 128000
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.09644

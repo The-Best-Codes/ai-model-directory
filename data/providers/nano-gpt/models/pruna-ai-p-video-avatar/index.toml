@@ -1,0 +1,9 @@
+id = "pruna-ai/p-video/avatar"
+name = "P-Video Avatar"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

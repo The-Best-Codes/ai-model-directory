@@ -1,0 +1,19 @@
+id = "greenpt/metis"
+name = "greenpt/metis"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.127944045804
+output = 0

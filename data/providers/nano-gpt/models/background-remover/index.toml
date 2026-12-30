@@ -1,0 +1,9 @@
+id = "background-remover"
+name = "Background Remover"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

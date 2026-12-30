@@ -1,5 +1,8 @@
 id = "coding-minimax-m2"
-name = "coding-minimax-m2"
+last_updated = "1761523200"
+name = "Coding MiniMax M2"
+open_weights = true
+release_date = "1761523200"
 
 [features]
 attachment = false
@@ -12,6 +15,7 @@ context = 204800
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.2

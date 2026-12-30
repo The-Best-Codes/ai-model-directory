@@ -4,5 +4,4 @@ id = "kimi-k2.6"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

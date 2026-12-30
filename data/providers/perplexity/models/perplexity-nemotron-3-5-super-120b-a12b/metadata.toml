@@ -1,0 +1,9 @@
+[manual_data.features]
+reasoning = true
+
+[manual_data.limit]
+context = 1048576
+output = 131072
+
+[manual_data.modalities]
+input = ["text"]

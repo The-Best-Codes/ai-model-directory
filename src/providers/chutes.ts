@@ -1,12 +1,8 @@
 import { z } from "zod";
 
-import { fetchJson, withBearerToken } from "../lib/http.ts";
+import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  nonNegativeNumber,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import {
   filterModalities,
   hasAttachmentSource,
@@ -16,7 +12,9 @@ import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
-  created: z.number(),
+  root: z.string().nullish(),
+  owned_by: z.string().nullish(),
+  hugging_face_id: z.string().nullish(),
   context_length: z.number().optional(),
   max_model_len: z.number().optional(),
   max_output_length: z.number().optional(),
@@ -33,7 +31,16 @@ const apiModelSchema = z.object({
     .optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const selfHostedEngines = new Set(["vllm", "sglang"]);
+
+function hasPublicWeights(model: z.infer<typeof apiModelSchema>): boolean {
+  return Boolean(
+    model.hugging_face_id ||
+    (model.root && selfHostedEngines.has(model.owned_by ?? "")),
+  );
+}
 
 export const chutesProvider: ProviderDefinition = {
   name: "chutes",
@@ -43,7 +50,6 @@ export const chutesProvider: ProviderDefinition = {
 
     const response = await fetchJson("https://llm.chutes.ai/v1/models", {
       schema: responseSchema,
-      headers: withBearerToken(process.env.CHUTES_API_KEY),
       label: "Chutes API error",
     });
 
@@ -53,12 +59,16 @@ export const chutesProvider: ProviderDefinition = {
       const input = filterModalities(model.input_modalities);
       const output = filterModalities(model.output_modalities);
       const features = parseCommaSet(model.supported_features?.join(","));
-      const featuresProvided = model.supported_features !== undefined;
+      const featuresProvided = features.size > 0;
+      const context = integerGreaterThanZero(
+        model.context_length ?? model.max_model_len,
+      );
+      const outputLimit = integerGreaterThanZero(model.max_output_length);
 
       return compactObject({
         id: model.id,
         name: model.id,
-        // release_date: timestampFromUnixSeconds(model.created), // Omitted for now, as API returns current date
+        open_weights: hasPublicWeights(model) || undefined,
         features: compactObject({
           attachment: hasAttachmentSource(model.input_modalities),
           reasoning: featuresProvided ? features.has("reasoning") : undefined,
@@ -66,7 +76,7 @@ export const chutesProvider: ProviderDefinition = {
           structured_output: featuresProvided
             ? features.has("structured_outputs")
             : undefined,
-          temperature: model.supported_sampling_parameters
+          temperature: model.supported_sampling_parameters?.length
             ? model.supported_sampling_parameters.includes("temperature")
             : undefined,
         }),
@@ -76,10 +86,8 @@ export const chutesProvider: ProviderDefinition = {
           cache_read: nonNegativeNumber(model.pricing?.input_cache_read),
         }),
         limit: compactObject({
-          context: integerGreaterThanZero(
-            model.context_length ?? model.max_model_len,
-          ),
-          output: integerGreaterThanZero(model.max_output_length),
+          context,
+          output: outputLimit === context ? undefined : outputLimit,
         }),
         modalities: compactObject({ input, output }),
       });

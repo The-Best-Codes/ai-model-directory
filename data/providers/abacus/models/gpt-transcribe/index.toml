@@ -2,16 +2,12 @@ id = "gpt-transcribe"
 name = "GPT Transcribe"
 
 [features]
-attachment = false
+attachment = true
 
 [limit]
 context = 16000
 output = 2000
 
 [modalities]
-input = [ "text" ]
+input = [ "audio" ]
 output = [ "text" ]
-
-[pricing]
-input = 75
-output = 0

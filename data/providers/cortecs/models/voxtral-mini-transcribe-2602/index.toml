@@ -1,0 +1,10 @@
+id = "voxtral-mini-transcribe-2602"
+name = "voxtral-mini-transcribe-2602"
+release_date = "1770367993"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

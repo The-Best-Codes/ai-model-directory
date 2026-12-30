@@ -1,0 +1,15 @@
+id = "llama-3-3-70b-instruct"
+name = "Llama 3.3 70B Instruct"
+release_date = "1733506137"
+
+[features]
+tool_call = true
+
+[limit]
+context = 131072
+output = 32768
+
+[pricing]
+cache_read = 0.06195
+input = 0.1239
+output = 0.1659

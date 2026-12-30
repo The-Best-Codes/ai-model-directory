@@ -1,6 +1,7 @@
 id = "whisper-large-v3"
 name = "whisper-large-v3"
-release_date = "1752537600"
+open_weights = true
+release_date = "1698796800"
 
 [features]
 attachment = true
@@ -11,9 +12,3 @@ tool_call = false
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0
-cache_write = 0
-input = 0
-output = 0

@@ -1,6 +1,5 @@
 id = "huihui-ai/qwen3.8-27b-abliterated"
 name = "Huihui: Qwen3.8 27B (Uncensored)"
-release_date = "1795695735"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 65536
-output = 65536
 
 [modalities]
 input = [ "image", "text" ]

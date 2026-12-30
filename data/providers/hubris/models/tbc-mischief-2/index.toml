@@ -1,0 +1,9 @@
+id = "tbc/mischief-2"
+name = "TBC: mischief 2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

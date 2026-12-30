@@ -1,3 +1,11 @@
 id = "Qwen/Qwen4-35B-A3B:auto"
-name = "Qwen/Qwen4-35B-A3B:auto"
-release_date = "1796379553"
+name = "Qwen4-35B-A3B:auto"
+open_weights = true
+release_date = "1796264852"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

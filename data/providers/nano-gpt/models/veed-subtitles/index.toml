@@ -1,0 +1,9 @@
+id = "veed/subtitles"
+name = "VEED Subtitles"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

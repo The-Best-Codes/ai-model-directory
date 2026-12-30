@@ -1,0 +1,24 @@
+id = "google/gemini-3.8-flash"
+name = "Google: Gemini 3.8 Flash"
+open_weights = false
+release_date = "1788307200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0825
+cache_write = 0.0416666666667
+input = 0.825
+output = 4.125

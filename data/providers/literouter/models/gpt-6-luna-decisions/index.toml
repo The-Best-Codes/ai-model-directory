@@ -2,4 +2,7 @@ id = "gpt-6-luna-decisions"
 name = "gpt-6-luna-decisions (Decisions)"
 
 [modalities]
-output = [ "text" ]
+input = [ "text" ]
+
+[pricing]
+input = 0.0525

@@ -1,4 +1,5 @@
 import * as cheerio from "cheerio";
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson, fetchText, withBearerToken } from "../lib/http.ts";
@@ -10,29 +11,30 @@ import {
   timestampFromDateInput,
 } from "../lib/model.ts";
 import type { ModelModality, ModelRecord } from "../schema.ts";
+import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiCapabilitiesSchema = z.object({
-  completion_chat: z.boolean(),
-  function_calling: z.boolean(),
-  reasoning: z.boolean(),
-  completion_fim: z.boolean(),
-  fine_tuning: z.boolean(),
-  vision: z.boolean(),
-  ocr: z.boolean(),
-  classification: z.boolean(),
-  moderation: z.boolean(),
-  audio: z.boolean(),
-  audio_transcription: z.boolean(),
-  audio_transcription_realtime: z.boolean(),
-  audio_speech: z.boolean(),
+  completion_chat: z.boolean().default(false),
+  function_calling: z.boolean().default(false),
+  reasoning: z.boolean().default(false),
+  completion_fim: z.boolean().default(false),
+  fine_tuning: z.boolean().default(false),
+  vision: z.boolean().default(false),
+  ocr: z.boolean().default(false),
+  classification: z.boolean().default(false),
+  moderation: z.boolean().default(false),
+  audio: z.boolean().default(false),
+  audio_transcription: z.boolean().default(false),
+  audio_transcription_realtime: z.boolean().default(false),
+  audio_speech: z.boolean().default(false),
 });
 
 const apiModelSchema = z.object({
   id: z.string(),
   created: z.number(),
-  name: z.string(),
-  aliases: z.array(z.string()),
+  name: z.string().nullish(),
+  aliases: z.array(z.string()).default([]),
   max_context_length: z.number().nullable().optional(),
   default_model_temperature: z.number().nullable().optional(),
   capabilities: apiCapabilitiesSchema,
@@ -43,10 +45,18 @@ const responseSchema = z.object({ data: z.array(apiModelSchema) });
 type PricingMetadata = Omit<ModelRecord, "id">;
 
 const catalogModelSchema = z.object({
+  id: z.number(),
   name: z.string(),
   modelIds: z.array(z.string()),
   aliases: z.array(z.string()).nullish(),
   releasedAt: z.string().nullish(),
+  retiredAt: z.string().nullish(),
+  replacedBy: z
+    .union([z.number(), z.object({ id: z.number() }).transform(({ id }) => id)])
+    .nullish(),
+  inputs: z.array(z.string()).nullish(),
+  outputs: z.array(z.string()).nullish(),
+  contextWindow: z.number().nullish(),
   licence: z.unknown(),
   weights: z.array(z.unknown()).nullish(),
   features: z.array(z.string()).nullish(),
@@ -132,7 +142,38 @@ function hasOpenWeights(model: CatalogModel): boolean | undefined {
     : undefined;
 }
 
-function catalogMetadata(model: CatalogModel): PricingMetadata {
+function isRetired(model: CatalogModel, now: Date): boolean {
+  return Boolean(model.retiredAt) && new Date(model.retiredAt ?? "") <= now;
+}
+
+function servedModel(
+  model: CatalogModel,
+  modelsById: Map<number, CatalogModel>,
+  now: Date,
+): CatalogModel {
+  const visited = new Set<number>();
+  let current = model;
+
+  while (isRetired(current, now) && !visited.has(current.id)) {
+    visited.add(current.id);
+    current = modelsById.get(current.replacedBy ?? -1) ?? current;
+  }
+
+  return current;
+}
+
+function catalogModalities(
+  values: string[] | null | undefined,
+): ModelModality[] | undefined {
+  return filterModalities(
+    values?.map((value) => (value === "document" ? "file" : value)),
+  );
+}
+
+function catalogMetadata(
+  model: CatalogModel,
+  cachedInputShare: Decimal | undefined,
+): PricingMetadata {
   const pricing: NonNullable<ModelRecord["pricing"]> = {};
 
   for (const entry of model.pricing ?? []) {
@@ -144,12 +185,24 @@ function catalogMetadata(model: CatalogModel): PricingMetadata {
   }
 
   const features = model.features ?? [];
+  const input = catalogModalities(model.inputs);
+
+  if (
+    cachedInputShare &&
+    pricing.input !== undefined &&
+    pricing.cache_read === undefined &&
+    features.includes("chat-completions")
+  ) {
+    pricing.cache_read = cachedInputShare.mul(pricing.input).toNumber();
+  }
 
   return compactObject({
     name: model.name,
     open_weights: hasOpenWeights(model),
     release_date: timestampFromDateInput(model.releasedAt),
     features: compactObject({
+      attachment: hasAttachmentSupport(input),
+      reasoning: model.outputs?.includes("reasoning") ? true : undefined,
       structured_output: features.includes("structured-outputs")
         ? true
         : undefined,
@@ -159,12 +212,29 @@ function catalogMetadata(model: CatalogModel): PricingMetadata {
       ? compactObject(pricing)
       : undefined,
     limit: compactObject({
+      context: integerGreaterThanZero(model.contextWindow),
       output: integerGreaterThanZero(model.maxOutputTokens),
+    }),
+    modalities: compactObject({
+      input,
+      output: catalogModalities(model.outputs),
     }),
   });
 }
 
-export function parseCatalogPage(html: string): Map<string, PricingMetadata> {
+export function parseCachedInputShare(markdown: string): Decimal | undefined {
+  const percentage = markdown.match(
+    /billed at (\d+(?:\.\d+)?)% of the model's standard input token price/,
+  )?.[1];
+
+  return percentage ? new Decimal(percentage).div(100) : undefined;
+}
+
+export function parseCatalogPage(
+  html: string,
+  cachedInputShare?: Decimal,
+  now = new Date(),
+): { metadata: Map<string, PricingMetadata>; callableIds: string[][] } {
   const $ = cheerio.load(html);
   const payload = $("script")
     .toArray()
@@ -187,6 +257,10 @@ export function parseCatalogPage(html: string): Map<string, PricingMetadata> {
     if (parsed.success) models.push(parsed.data);
   }
 
+  const modelsById = new Map(models.map((model) => [model.id, model]));
+  const callableIds = [...modelsById.values()]
+    .filter((model) => model.pricing?.length && !isRetired(model, now))
+    .map((model) => model.modelIds);
   const result = new Map<string, PricingMetadata>();
 
   for (const keys of [
@@ -194,7 +268,10 @@ export function parseCatalogPage(html: string): Map<string, PricingMetadata> {
     (model: CatalogModel) => model.aliases ?? [],
   ]) {
     for (const model of models) {
-      const metadata = catalogMetadata(model);
+      const metadata = catalogMetadata(
+        servedModel(model, modelsById, now),
+        cachedInputShare,
+      );
 
       for (const key of keys(model)) {
         if (!result.has(key)) result.set(key, metadata);
@@ -202,16 +279,22 @@ export function parseCatalogPage(html: string): Map<string, PricingMetadata> {
     }
   }
 
-  return result;
+  return { metadata: result, callableIds };
 }
 
-async function fetchPricing(): Promise<Map<string, PricingMetadata>> {
-  const html = await fetchText("https://docs.mistral.ai/models", {
-    label: "Mistral models docs error",
-  });
-  const catalog = parseCatalogPage(html);
+async function fetchCatalog(): Promise<ReturnType<typeof parseCatalogPage>> {
+  const [html, caching] = await Promise.all([
+    fetchText("https://docs.mistral.ai/models", {
+      label: "Mistral models docs error",
+    }),
+    fetchText(
+      "https://docs.mistral.ai/inference/conversations/advanced/prompt-caching.md",
+      { label: "Mistral prompt caching docs error" },
+    ),
+  ]);
+  const catalog = parseCatalogPage(html, parseCachedInputShare(caching));
 
-  if (catalog.size === 0) {
+  if (catalog.metadata.size === 0) {
     throw new Error("Mistral models docs contained no model catalog");
   }
 
@@ -236,7 +319,7 @@ function pickPricingMetadata(
     }
   }
 
-  return pricing.get(model.name);
+  return model.name ? pricing.get(model.name) : undefined;
 }
 
 function orderedModalities(
@@ -359,27 +442,34 @@ export const mistralProvider: ProviderDefinition = {
 
     progress?.beginPhase("fetching", 2);
 
-    const [response, pricing] = await Promise.all([
+    const [response, { metadata: pricing, callableIds }] = await Promise.all([
       fetchJson("https://api.mistral.ai/v1/models", {
         schema: responseSchema,
         headers: withBearerToken(apiKey),
         label: "Mistral API error",
       }),
-      fetchPricing(),
+      fetchCatalog(),
     ]);
 
     progress?.tick(`api.mistral.ai/v1/models (${response.data.length})`, true);
     progress?.tick(`docs.mistral.ai/models (${pricing.size})`, true);
 
-    const models = response.data.map((model) => {
+    if (response.data.length === 0) {
+      throw new Error("Mistral API returned no models");
+    }
+
+    const models: ModelRecord[] = response.data.map((model) => {
       const metadata = pickPricingMetadata(model, pricing);
-      const modalities = buildModalities(model);
+      const modalities = {
+        ...buildModalities(model),
+        ...metadata?.modalities,
+      };
       const hasAttachments =
         modalities?.input?.some((modality) => modality !== "text") ?? false;
 
       return compactObject({
         id: model.id,
-        name: metadata?.name ?? model.name,
+        name: metadata?.name ?? model.name ?? undefined,
         open_weights: metadata?.open_weights,
         release_date: metadata?.release_date,
         features: compactObject({
@@ -393,15 +483,21 @@ export const mistralProvider: ProviderDefinition = {
         }),
         pricing: metadata?.pricing,
         limit: compactObject({
-          context: integerGreaterThanZero(
-            model.max_context_length ?? undefined,
-          ),
+          context:
+            integerGreaterThanZero(model.max_context_length) ??
+            metadata?.limit?.context,
           output: metadata?.limit?.output,
         }),
         modalities,
       });
     });
 
-    return dedupeModels(models);
+    const listedIds = new Set(models.map((model) => model.id));
+    const documentedModels = callableIds
+      .filter((ids) => !ids.some((id) => listedIds.has(id)))
+      .flat()
+      .map((id) => ({ id, ...pricing.get(id) }));
+
+    return dedupeModels([...models, ...documentedModels]);
   },
 };

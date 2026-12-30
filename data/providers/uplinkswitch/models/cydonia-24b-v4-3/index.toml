@@ -1,2 +1,16 @@
 id = "cydonia-24b-v4.3"
-name = "cydonia-24b-v4.3"
+name = "Cydonia 24B v4.3"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.5
+output = 5.8

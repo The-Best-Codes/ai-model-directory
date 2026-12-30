@@ -12,3 +12,8 @@ output = 10000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.013
+input = 0.052
+output = 0.208

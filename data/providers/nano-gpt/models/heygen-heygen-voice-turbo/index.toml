@@ -1,0 +1,9 @@
+id = "heygen/heygen-voice/turbo"
+name = "HeyGen Voice Turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

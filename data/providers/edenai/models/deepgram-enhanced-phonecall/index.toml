@@ -1,0 +1,12 @@
+id = "deepgram/enhanced-phonecall"
+name = "deepgram/enhanced-phonecall"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

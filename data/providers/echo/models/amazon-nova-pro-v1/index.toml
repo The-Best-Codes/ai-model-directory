@@ -1,0 +1,22 @@
+id = "amazon/nova-pro-v1"
+knowledge_cutoff = "1730332800"
+name = "Amazon: Nova Pro 1.0"
+open_weights = false
+release_date = "1733356800"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 300000
+output = 5120
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.8
+output = 3.2

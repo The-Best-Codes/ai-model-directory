@@ -1,11 +1,9 @@
 id = "MiniMaxAI/MiniMax-M2.1"
 name = "MiniMax-M2.1"
-release_date = "1770695854"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -19,4 +17,3 @@ output = [ "text" ]
 [pricing]
 input = 0.28
 output = 1.2
-reasoning = 0

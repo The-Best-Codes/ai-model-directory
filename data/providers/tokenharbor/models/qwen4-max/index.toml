@@ -3,6 +3,7 @@ name = "Qwen4 Max"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

@@ -1,11 +1,14 @@
 id = "mai-image-2.5"
-name = "mai-image-2.5"
+name = "Mai Image 2.5"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 5
+output = 5

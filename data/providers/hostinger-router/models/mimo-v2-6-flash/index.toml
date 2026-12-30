@@ -1,6 +1,5 @@
 id = "mimo-v2.6-flash"
 name = "MiMo V2.6 Flash"
-release_date = "1793106005"
 
 [features]
 attachment = true

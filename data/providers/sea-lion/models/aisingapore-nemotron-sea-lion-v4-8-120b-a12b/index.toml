@@ -1,5 +1,15 @@
 id = "aisingapore/Nemotron-SEA-LION-v4.8-120B-A12B"
 name = "Nemotron-SEA-LION-v4.8-120B-A12B"
+open_weights = true
+release_date = "1788844120"
 
 [limit]
-context = 262000
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

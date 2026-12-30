@@ -1,5 +1,6 @@
 id = "other/claw-low"
 name = "Claw Low"
+release_date = "1778457600"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.26

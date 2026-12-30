@@ -1,0 +1,23 @@
+id = "thinkingmachines/inkling-2-small"
+name = "Inkling 2 Small"
+open_weights = true
+release_date = "1794261847"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0173250131658
+input = 0.173250131653
+output = 0.577500438842

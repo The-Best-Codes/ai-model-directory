@@ -1,7 +1,7 @@
 id = "nex-agi/Nex-N2.5-mini"
 name = "Nex-N2.5-mini"
 open_weights = true
-release_date = "1789153448"
+release_date = "1788843303"
 
 [features]
 attachment = false
@@ -9,3 +9,7 @@ attachment = false
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

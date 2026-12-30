@@ -3,7 +3,6 @@ name = "Qwen 3.7 Max Thinking"
 
 [features]
 attachment = false
-reasoning = false
 tool_call = true
 
 [limit]

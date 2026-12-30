@@ -3,6 +3,9 @@ name = "E5 Large V2"
 open_weights = true
 release_date = "1774281191"
 
+[limit]
+context = 512
+
 [modalities]
 input = [ "text" ]
 

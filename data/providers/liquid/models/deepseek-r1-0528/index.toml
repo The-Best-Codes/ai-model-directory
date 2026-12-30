@@ -1,6 +1,5 @@
 id = "deepseek-r1-0528"
 name = "deepseek-r1-0528"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 163840
 input = 163840
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.34996115
-input = 0.4999445
-output = 2.14976135
+cache_read = 0.50026425
+input = 0.50026425
+output = 2.15113628

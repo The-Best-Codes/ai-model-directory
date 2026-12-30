@@ -1,15 +1,20 @@
 id = "MiniMax-M3.1-Flash"
-last_updated = "1793260944"
 name = "MiniMax-M3.1-Flash"
 release_date = "1793070412"
 
 [features]
 attachment = true
+temperature = true
+
+[limit]
+context = 1000000
+output = 512000
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.14964634
-output = 0.59858536
+cache_read = 0.0119861144
+input = 0.119861144
+output = 0.479444576

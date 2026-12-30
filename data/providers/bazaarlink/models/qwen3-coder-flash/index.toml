@@ -1,8 +1,10 @@
 id = "qwen3-coder-flash"
 name = "Qwen3 Coder Flash"
+release_date = "1758115536"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 1000000

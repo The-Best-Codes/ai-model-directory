@@ -1,0 +1,13 @@
+id = "venice-uncensored-1.2"
+name = "Venice Uncensored 1.2"
+
+[features]
+tool_call = true
+
+[limit]
+context = 128000
+output = 32768
+
+[pricing]
+input = 0.06432433
+output = 0.28945946

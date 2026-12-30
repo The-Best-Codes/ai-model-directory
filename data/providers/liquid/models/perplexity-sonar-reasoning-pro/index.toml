@@ -1,6 +1,5 @@
 id = "perplexity-sonar-reasoning-pro"
 name = "perplexity-sonar-reasoning-pro"
-release_date = "1798436092"
 
 [features]
 attachment = true

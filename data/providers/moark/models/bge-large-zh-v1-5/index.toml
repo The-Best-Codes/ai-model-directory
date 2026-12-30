@@ -1,6 +1,6 @@
 id = "bge-large-zh-v1.5"
-last_updated = "1792581847"
 name = "bge-large-zh-v1.5"
+open_weights = true
 release_date = "1718356952"
 
 [features]

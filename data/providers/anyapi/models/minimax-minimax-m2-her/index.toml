@@ -1,6 +1,6 @@
 id = "minimax/minimax-m2-her"
-knowledge_cutoff = "1759276800"
 name = "MiniMax: MiniMax M2-her"
+release_date = "1759276800"
 
 [features]
 attachment = true

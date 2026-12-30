@@ -1,5 +1,6 @@
 id = "meta-llama/Llama-Guard-4-12B"
 name = "meta-llama/Llama-Guard-4-12B"
+open_weights = true
 release_date = "1745407825"
 
 [features]

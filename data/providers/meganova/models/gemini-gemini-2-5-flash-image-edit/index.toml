@@ -1,11 +1,13 @@
 id = "gemini/gemini-2.5-flash-image-edit"
 name = "Nano-Banana-Edit"
-release_date = "1770695854"
 
 [features]
-attachment = false
+attachment = true
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
+
+[pricing]
+output = 24

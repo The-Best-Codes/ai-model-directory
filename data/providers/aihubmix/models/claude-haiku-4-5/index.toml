@@ -1,5 +1,8 @@
 id = "claude-haiku-4-5"
-name = "claude-haiku-4-5"
+last_updated = "1759276800"
+name = "Claude Haiku 4.5"
+open_weights = false
+release_date = "1759276800"
 
 [features]
 attachment = true
@@ -9,10 +12,14 @@ tool_call = true
 
 [limit]
 context = 200000
+output = 64000
 
 [modalities]
 input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
+cache_read = 0.11
+cache_write = 1.375
 input = 1.1
 output = 5.5

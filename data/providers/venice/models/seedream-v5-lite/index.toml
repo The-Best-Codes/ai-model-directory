@@ -1,0 +1,10 @@
+id = "seedream-v5-lite"
+name = "Seedream V5 Lite"
+release_date = "1771804800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

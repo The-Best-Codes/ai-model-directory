@@ -1,2 +1,16 @@
 id = "command-a"
-name = "command-a"
+name = "Command A"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 10.58
+output = 42.32

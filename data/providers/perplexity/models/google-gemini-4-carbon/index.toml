@@ -1,5 +1,9 @@
 id = "google/gemini-4-carbon"
 
+[limit]
+context = 1048576
+output = 65536
+
 [pricing]
 cache_read = 0.2
 input = 4

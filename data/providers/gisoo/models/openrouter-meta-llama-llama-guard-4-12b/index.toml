@@ -1,6 +1,5 @@
 id = "openrouter/meta-llama/llama-guard-4-12b"
 name = "Meta: Llama Guard 4 12B"
-release_date = "1788039866"
 
 [features]
 attachment = true

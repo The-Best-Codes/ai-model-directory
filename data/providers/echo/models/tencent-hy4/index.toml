@@ -1,0 +1,23 @@
+id = "tencent/hy4"
+name = "Tencent: Hy4"
+open_weights = true
+release_date = "1793750400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.021
+input = 0.417
+output = 1.2505

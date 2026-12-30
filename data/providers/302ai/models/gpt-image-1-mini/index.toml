@@ -1,0 +1,14 @@
+id = "gpt-image-1-mini"
+last_updated = "1798096198"
+name = "gpt-image-1-mini"
+
+[features]
+tool_call = false
+
+[modalities]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0.2
+input = 2
+output = 8

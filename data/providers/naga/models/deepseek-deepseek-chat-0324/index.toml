@@ -1,0 +1,23 @@
+id = "deepseek/deepseek-chat-0324"
+name = "DeepSeek Chat"
+open_weights = true
+release_date = "1742824755"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 163840
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0206062617745
+input = 0.335
+output = 0.879375

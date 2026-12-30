@@ -3,6 +3,7 @@ name = "ovhcloud/nvidia/nemotron-3-nano-30b-a3b"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,5 +14,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0536271085
-output = 0.214508434
+input = 0.0534
+output = 0.2136

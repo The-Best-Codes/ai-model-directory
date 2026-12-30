@@ -1,5 +1,6 @@
 id = "qwen/qwen3-30b-a3b"
 name = "Qwen3 30B A3B"
+release_date = "1745878604"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 40960
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.156

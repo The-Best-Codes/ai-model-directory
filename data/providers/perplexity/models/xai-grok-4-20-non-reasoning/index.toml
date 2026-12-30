@@ -1,4 +1,5 @@
 id = "xai/grok-4.20-non-reasoning"
+name = "Grok 4.20 Non Reasoning"
 
 [pricing]
 cache_read = 0.2

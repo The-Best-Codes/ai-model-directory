@@ -1,0 +1,9 @@
+id = "flux-3-max"
+name = "FLUX.3 Max"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

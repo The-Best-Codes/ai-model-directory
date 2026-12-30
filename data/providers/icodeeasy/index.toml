@@ -1,0 +1,7 @@
+name = "I Code Easy"
+website = "https://icodeeasy.ai"
+apiBaseUrl = "https://api.icodeeasy.ai/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ICODEEASY_API_KEY"]

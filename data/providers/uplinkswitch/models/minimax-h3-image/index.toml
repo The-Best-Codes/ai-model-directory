@@ -1,0 +1,6 @@
+id = "minimax-h3-image"
+name = "MiniMax H3 Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

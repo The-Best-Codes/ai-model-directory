@@ -3,6 +3,7 @@ name = "auto/openai/gpt-oss-20b/eu"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -12,3 +13,7 @@ output = 128000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.0427
+output = 0.1602

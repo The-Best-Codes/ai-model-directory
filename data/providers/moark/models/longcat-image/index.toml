@@ -1,6 +1,6 @@
 id = "LongCat-Image"
-last_updated = "1792581847"
 name = "LongCat-Image"
+open_weights = true
 release_date = "1765187832"
 
 [features]

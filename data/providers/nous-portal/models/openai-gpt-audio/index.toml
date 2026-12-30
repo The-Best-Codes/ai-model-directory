@@ -1,5 +1,6 @@
 id = "openai/gpt-audio"
 name = "OpenAI: GPT Audio"
+open_weights = false
 release_date = "1768862569"
 
 [features]

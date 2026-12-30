@@ -1,5 +1,6 @@
 id = "minimax/minimax-m3.1-flash"
 name = "MiniMax M3.1 Flash"
+release_date = "1792379569"
 
 [features]
 attachment = true
@@ -10,8 +11,9 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.0143
-input = 0.143
-output = 0.624
+cache_read = 0.012675
+input = 0.12675
+output = 0.585

@@ -1,7 +1,10 @@
 id = "google/gemini-nano-banana-3"
 name = "google/gemini-nano-banana-3"
-release_date = "1798436055"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
+
+[pricing]
+input = 1.59
+output = 7.95

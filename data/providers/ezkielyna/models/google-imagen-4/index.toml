@@ -1,2 +1,5 @@
 id = "google-imagen-4"
 name = "google-imagen-4"
+
+[modalities]
+output = [ "image" ]

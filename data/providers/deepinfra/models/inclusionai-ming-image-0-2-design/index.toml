@@ -1,0 +1,8 @@
+id = "inclusionAI/Ming-Image-0.2-Design"
+name = "inclusionAI/Ming-Image-0.2-Design"
+open_weights = true
+release_date = "1796312995"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,6 +1,5 @@
 id = "tensorx/z-ai/glm-5-turbo"
 name = "tensorx/z-ai/glm-5-turbo"
-release_date = "1787003349"
 
 [features]
 attachment = false

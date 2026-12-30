@@ -1,6 +1,5 @@
 id = "abliterated-model-large"
 name = "abliterated-model-large"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1000000
 input = 1000000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3006729
-input = 3.006729
-output = 5.011215
+cache_read = 0.3001812
+input = 3.001812
+output = 5.00302

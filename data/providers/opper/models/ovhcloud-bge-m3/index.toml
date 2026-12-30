@@ -7,11 +7,10 @@ attachment = false
 
 [limit]
 context = 8192
-output = 8192
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.010695
+input = 0.010662
 output = 0

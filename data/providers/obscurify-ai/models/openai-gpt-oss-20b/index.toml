@@ -1,5 +1,6 @@
 id = "openai/gpt-oss-20b"
 name = "GPT OSS 20B"
+release_date = "1754352000"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0195

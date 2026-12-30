@@ -1,6 +1,5 @@
 id = "cognitivecomputations/dolphin-mistral-24b-venice-edition"
 name = "Venice: Uncensored"
-release_date = "1798434427"
 
 [features]
 attachment = false
@@ -18,5 +17,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.30690431392
-output = 1.38100863951
+input = 0.153512930091
+output = 0.690504319754

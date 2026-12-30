@@ -1,5 +1,6 @@
 id = "gemini-3-pro-image-preview"
 name = "Nano Banana Pro"
+release_date = "1763596800"
 
 [features]
 reasoning = true

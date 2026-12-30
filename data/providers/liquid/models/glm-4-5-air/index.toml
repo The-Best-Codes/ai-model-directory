@@ -1,6 +1,5 @@
 id = "glm-4.5-air"
 name = "glm-4.5-air"
-release_date = "1798436092"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.024949925
-input = 0.12973961
-output = 0.84829745
+cache_read = 0.02499053
+input = 0.12995073
+output = 0.84967785

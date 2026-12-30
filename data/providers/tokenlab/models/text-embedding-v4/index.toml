@@ -1,5 +1,5 @@
 id = "text-embedding-v4"
-name = "text-embedding-v4"
+name = "Text Embedding v4"
 release_date = "1749081600"
 
 [limit]

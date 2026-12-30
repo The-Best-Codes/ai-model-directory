@@ -1,0 +1,9 @@
+id = "recraft-ai/recraft-v4-style-pro/text-to-vector"
+name = "Recraft V4 Style Pro Vector"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -3,6 +3,7 @@ name = "regolo/z-ai/glm-5.3"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [modalities]
@@ -10,5 +11,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 2.466846991
-output = 7.400540973
+input = 2.4559
+output = 7.3678

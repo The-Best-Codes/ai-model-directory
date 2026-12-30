@@ -1,6 +1,16 @@
 id = "Qwen/Qwen3.5-397B-A17B"
 name = "Qwen3.5 397B A17B"
 
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.6
+output = 3.6

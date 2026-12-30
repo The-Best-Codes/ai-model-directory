@@ -1,7 +1,5 @@
 id = "ernie-image-turbo"
-name = "ernie-image-turbo"
+name = "ERNIE Image Turbo"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "image" ]

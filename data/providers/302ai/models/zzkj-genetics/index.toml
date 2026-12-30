@@ -1,20 +1,12 @@
 id = "zzkj-genetics"
 last_updated = "1767519606"
 name = "zzkj-genetics"
-release_date = "1739821914"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+release_date = "1739750400"
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 22
 output = 86

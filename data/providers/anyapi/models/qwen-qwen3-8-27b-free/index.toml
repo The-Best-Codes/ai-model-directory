@@ -1,6 +1,10 @@
 id = "qwen/qwen3.8-27b:free"
-knowledge_cutoff = "1785542400"
 name = "Qwen: Qwen3.8 27B (free)"
+release_date = "1785542400"
 
 [features]
 reasoning = false
+
+[pricing]
+input = 0
+output = 0

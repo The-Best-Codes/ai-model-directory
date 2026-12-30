@@ -1,0 +1,23 @@
+id = "openai/gpt-5.4-pro"
+knowledge_cutoff = "1756598400"
+name = "OpenAI: GPT-5.4 Pro"
+open_weights = false
+release_date = "1772668800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 30
+output = 180

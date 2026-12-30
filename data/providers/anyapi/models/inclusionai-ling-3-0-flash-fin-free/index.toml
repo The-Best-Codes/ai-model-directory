@@ -1,6 +1,6 @@
 id = "inclusionai/ling-3.0-flash-fin:free"
-knowledge_cutoff = "1785542400"
 name = "inclusionAI: Ling 3.0 Flash Fin (free)"
+release_date = "1785542400"
 
 [features]
 attachment = true
@@ -13,3 +13,7 @@ output = 32768
 [modalities]
 input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

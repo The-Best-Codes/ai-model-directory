@@ -1,6 +1,5 @@
 id = "ergo"
 name = "Ergo"
-release_date = "1796291326"
 
 [features]
 attachment = false

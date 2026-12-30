@@ -1,10 +1,16 @@
 id = "APUS-OpenJev-v1-4B"
-last_updated = "1792582142"
 name = "APUS-OpenJev-v1-4B"
 release_date = "1790162223"
+
+[features]
+attachment = false
 
 [limit]
 context = 128000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
-input = 0.014964634
+input = 0.014982643
+output = 0

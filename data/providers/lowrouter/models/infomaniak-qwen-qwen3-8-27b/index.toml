@@ -3,12 +3,12 @@ name = "infomaniak/qwen/qwen3.8-27b"
 
 [features]
 attachment = false
-tool_call = false
+reasoning = true
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.429016868
-output = 3.21762651
+input = 0.4271
+output = 3.2034

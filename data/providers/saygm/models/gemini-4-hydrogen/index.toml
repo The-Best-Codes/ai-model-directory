@@ -5,11 +5,16 @@ name = "Gemini 4 Hydrogen"
 attachment = true
 tool_call = true
 
+[limit]
+context = 1048576
+output = 65536
+
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0579375
-input = 1.15875
-output = 5.79375
+cache_read = 0.038625
+input = 0.7725
+input_audio = 0.7725
+output = 3.8625

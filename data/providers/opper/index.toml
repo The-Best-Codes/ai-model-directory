@@ -3,5 +3,5 @@ website = "https://opper.ai"
 apiBaseUrl = "https://api.opper.ai/v3/compat"
 
 [aiSdk]
-npmPackage = "@ai-sdk/openai-compatible"
+npmPackage = "@opperai/ai-sdk-provider"
 defaultApiKeyEnv = ["OPPER_API_KEY"]

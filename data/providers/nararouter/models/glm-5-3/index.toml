@@ -4,6 +4,8 @@ name = "GLM 5.3"
 [features]
 attachment = false
 reasoning = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 1000000
@@ -13,6 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0744773908268
-input = 0.401032104531
-output = 1.26038661423
+cache_read = 0.0743497475482
+input = 0.40034479457
+output = 1.2582264972

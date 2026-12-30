@@ -1,5 +1,6 @@
 id = "tee/glm-5.3-flash"
 name = "GLM 5.3 Flash TEE"
+release_date = "1787875200"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.039

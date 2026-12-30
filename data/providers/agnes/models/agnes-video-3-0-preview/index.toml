@@ -1,1 +1,9 @@
 id = "agnes-video-3.0-preview"
+name = "Agnes Video 3.0 Preview"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

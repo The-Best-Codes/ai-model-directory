@@ -14,9 +14,10 @@ context = 1048576
 output = 1048576
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.04
 input = 0.2
 output = 0.5

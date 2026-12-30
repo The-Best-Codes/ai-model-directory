@@ -1,5 +1,6 @@
 id = "ibm-granite/granite-4.2-8b"
 name = "Granite 4.2 8B"
+release_date = "1788206780"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0195

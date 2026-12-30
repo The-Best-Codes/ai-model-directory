@@ -1,10 +1,12 @@
 id = "vertex/gemini-2.5-flash-image"
 name = "vertex/gemini-2.5-flash-image"
+open_weights = false
 release_date = "1759795200"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [limit]

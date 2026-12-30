@@ -1,6 +1,5 @@
 id = "openrouter/aion-labs/aion-3.5"
 name = "AionLabs: Aion 3.5"
-release_date = "1790223003"
 
 [features]
 attachment = false

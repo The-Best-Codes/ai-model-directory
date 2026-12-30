@@ -2,15 +2,13 @@ id = "@cf/google/embeddinggemma-2"
 name = "embeddinggemma-2"
 
 [features]
-attachment = false
-reasoning = false
-tool_call = false
+attachment = true
 
 [limit]
 context = 8192
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text", "video" ]
 
 [pricing]
 input = 0.0017

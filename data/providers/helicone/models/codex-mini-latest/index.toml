@@ -1,10 +1,8 @@
 id = "codex-mini-latest"
-knowledge_cutoff = "1735689600"
 name = "OpenAI Codex Mini Latest"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = false
 tool_call = true

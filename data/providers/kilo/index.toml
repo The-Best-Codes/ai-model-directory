@@ -1,6 +1,6 @@
 name = "Kilo Gateway"
 website = "https://kilo.ai"
-apiBaseUrl = "https://api.kilo.ai/api/gateway"
+apiBaseUrl = "https://ai-gateway.kilo.ai/api/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"

@@ -1,6 +1,5 @@
 id = "openrouter/perplexity/sonar-pro-search"
 name = "Perplexity: Sonar Pro Search"
-release_date = "1788039865"
 
 [features]
 attachment = true

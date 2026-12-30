@@ -1,6 +1,5 @@
 id = "motif-technologies/motif-3"
 name = "Motif Technologies: Motif 3"
-release_date = "1798423412"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "text" ]

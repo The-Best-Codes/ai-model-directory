@@ -1,5 +1,7 @@
 id = "claude-fable-5-1"
+knowledge_cutoff = "1780272000"
 name = "Claude Fable 5.1"
+release_date = "1788220800"
 
 [features]
 attachment = true
@@ -8,7 +10,7 @@ structured_output = true
 tool_call = true
 
 [limit]
-input = 1000000
+context = 1000000
 output = 128000
 
 [modalities]

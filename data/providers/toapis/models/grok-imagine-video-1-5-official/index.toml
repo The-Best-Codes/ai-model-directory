@@ -1,2 +1,15 @@
 id = "grok-imagine-video-1.5-official"
 name = "Grok Imagine Video 1.5 (Official)"
+open_weights = false
+release_date = "1784548100"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

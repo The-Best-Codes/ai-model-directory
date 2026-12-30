@@ -1,7 +1,21 @@
 id = "qwen3.8-27b-darkidol"
-name = "qwen3.8-27b-darkidol"
+name = "Qwen3.8 27B DarkIdol"
 
 [features]
+attachment = false
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.208
+input = 0.4
+output = 2.4

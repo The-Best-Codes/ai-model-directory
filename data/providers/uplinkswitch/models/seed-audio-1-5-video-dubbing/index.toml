@@ -1,0 +1,5 @@
+id = "seed-audio-1.5-video-dubbing"
+name = "Seed Audio 1.5 Video Dubbing"
+
+[modalities]
+input = [ "text", "video" ]

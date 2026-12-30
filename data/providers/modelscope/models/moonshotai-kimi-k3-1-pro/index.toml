@@ -1,7 +1,7 @@
 id = "moonshotai/Kimi-K3.1-Pro"
 name = "Kimi-K3.1-Pro"
 open_weights = true
-release_date = "1785231580"
+release_date = "1793808159"
 
 [features]
 attachment = true

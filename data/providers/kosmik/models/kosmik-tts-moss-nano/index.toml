@@ -1,6 +1,6 @@
 id = "kosmik/tts-moss-nano"
 name = "Kosmik: MOSS-TTS-Nano"
-release_date = "1750000000"
+open_weights = true
 
 [features]
 attachment = false

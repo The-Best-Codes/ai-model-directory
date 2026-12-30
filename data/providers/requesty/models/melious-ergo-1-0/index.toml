@@ -1,10 +1,12 @@
 id = "melious/ergo-1.0"
 name = "melious/ergo-1.0"
+open_weights = true
 release_date = "1796083200"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

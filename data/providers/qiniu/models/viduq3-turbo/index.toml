@@ -1,0 +1,9 @@
+id = "viduq3-turbo"
+name = "Viduq3-Turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

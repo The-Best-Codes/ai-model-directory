@@ -1,7 +1,5 @@
 id = "veed/fabric-1.0"
 name = "Fabric 1.0"
-open_weights = true
-release_date = "1795046400"
 
 [features]
 attachment = true

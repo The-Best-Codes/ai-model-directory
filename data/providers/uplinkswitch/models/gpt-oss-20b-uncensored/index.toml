@@ -1,5 +1,16 @@
 id = "gpt-oss-20b-uncensored"
-name = "gpt-oss-20b-uncensored"
+name = "Uplink Uncensored gpt-oss-20b"
 
 [features]
 tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1588
+input = 0.3174
+output = 1.2696

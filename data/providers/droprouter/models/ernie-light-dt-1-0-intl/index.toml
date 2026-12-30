@@ -1,0 +1,16 @@
+id = "ernie-light-dt-1.0-intl"
+name = "ernie-light-dt-1.0-intl"
+release_date = "1794331260"
+
+[features]
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1024000
+output = 128000
+
+[pricing]
+cache_read = 0.133052
+input = 1.33052456
+output = 4.63917411

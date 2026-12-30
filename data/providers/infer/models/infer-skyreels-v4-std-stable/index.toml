@@ -1,0 +1,11 @@
+id = "infer/skyreels-v4-std:stable"
+name = "skyreels-v4-std (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

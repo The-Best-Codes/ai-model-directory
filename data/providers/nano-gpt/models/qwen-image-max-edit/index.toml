@@ -1,0 +1,9 @@
+id = "qwen-image-max-edit"
+name = "Qwen Image Max Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

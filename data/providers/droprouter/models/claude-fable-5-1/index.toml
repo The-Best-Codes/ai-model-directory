@@ -1,0 +1,20 @@
+id = "claude-fable-5-1"
+name = "Claude Fable 5.1"
+release_date = "1788285838"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.161993
+input = 6.47972973
+output = 32.39864865

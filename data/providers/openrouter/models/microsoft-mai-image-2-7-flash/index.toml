@@ -1,0 +1,22 @@
+id = "microsoft/mai-image-2.7-flash"
+name = "Microsoft AI: MAI-Image-2.7 Flash"
+open_weights = false
+release_date = "1794938265"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 1.75
+output = 10

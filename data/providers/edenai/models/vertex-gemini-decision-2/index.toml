@@ -1,0 +1,19 @@
+id = "vertex/gemini-decision-2"
+name = "vertex/gemini-decision-2"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+input = 262144
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0

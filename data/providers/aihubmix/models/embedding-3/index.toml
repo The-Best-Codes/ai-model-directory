@@ -1,11 +1,8 @@
 id = "embedding-3"
-name = "embedding-3"
+name = "Embedding 3"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 8000

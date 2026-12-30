@@ -1,11 +1,9 @@
 id = "moss-image-turbo"
 name = "moss-image-turbo"
-release_date = "1798436092"
 
 [limit]
 context = 1024
 input = 1024
-output = 1024
 
 [modalities]
 input = [ "text" ]

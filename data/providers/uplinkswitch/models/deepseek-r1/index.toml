@@ -1,5 +1,16 @@
 id = "deepseek-r1"
-name = "deepseek-r1"
+name = "DeepSeek R1"
 
 [features]
 tool_call = true
+
+[limit]
+context = 163840
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.0811
+input = 2.000035
+output = 8.720244

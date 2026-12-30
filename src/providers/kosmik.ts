@@ -2,11 +2,7 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  pricePerMillion,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
 import {
   filterModalities,
   hasAnyString,
@@ -17,7 +13,7 @@ import type { ProviderDefinition } from "./types.ts";
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().optional(),
-  created: z.number().optional(),
+  hugging_face_id: z.string().nullish(),
   kind: z.string().optional(),
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
@@ -34,7 +30,7 @@ const apiModelSchema = z.object({
   supported_parameters: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const kosmikProvider: ProviderDefinition = {
   name: "kosmik",
@@ -60,7 +56,7 @@ export const kosmikProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: hasAttachmentSource(model.input_modalities),
           reasoning:
@@ -75,7 +71,7 @@ export const kosmikProvider: ProviderDefinition = {
             isChat && features
               ? hasAnyString(features, "structured_outputs")
               : undefined,
-          temperature: parameters
+          temperature: parameters?.length
             ? hasAnyString(parameters, "temperature")
             : undefined,
         }),

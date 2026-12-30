@@ -1,5 +1,6 @@
 id = "mistralai/ministral-3b-2512"
 name = "Ministral 3 3B 2512"
+release_date = "1764681560"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.013

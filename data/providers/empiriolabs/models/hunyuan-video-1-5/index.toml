@@ -1,5 +1,6 @@
 id = "hunyuan-video-1-5"
 name = "Hunyuan Video 1.5"
+open_weights = true
 release_date = "1763596800"
 
 [features]

@@ -3,6 +3,7 @@ name = "tensorx/z-ai/glm-5.3"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -14,6 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.445897609214
-input = 1.78358936431
-output = 4.586370506
+cache_read = 0.4375
+input = 1.75
+output = 4.5

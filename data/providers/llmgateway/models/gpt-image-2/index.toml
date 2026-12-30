@@ -5,9 +5,8 @@ release_date = "1776729600"
 [features]
 attachment = true
 reasoning = false
-structured_output = true
-temperature = true
-tool_call = true
+structured_output = false
+tool_call = false
 
 [limit]
 context = 272000
@@ -19,7 +18,4 @@ output = [ "image" ]
 
 [pricing]
 cache_read = 1.25
-cache_write = 0
 input = 5
-output = 0
-reasoning = 0

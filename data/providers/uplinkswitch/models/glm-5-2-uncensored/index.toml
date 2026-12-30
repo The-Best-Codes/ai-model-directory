@@ -1,5 +1,19 @@
 id = "glm-5.2-uncensored"
-name = "glm-5.2-uncensored"
+name = "Uplink Uncensored GLM 5.2"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 262144
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 0.6
+output = 2

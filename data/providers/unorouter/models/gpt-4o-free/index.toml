@@ -1,6 +1,7 @@
 id = "gpt-4o:free"
 knowledge_cutoff = "1698710400"
-name = "gpt-4o:free"
+name = "OpenAI: GPT-4o"
+open_weights = false
 release_date = "1732127594"
 
 [features]

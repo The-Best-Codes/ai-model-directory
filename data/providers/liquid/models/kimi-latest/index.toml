@@ -1,6 +1,5 @@
 id = "kimi-latest"
 name = "kimi-latest"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.14012572
-input = 1.4012572
-output = 7.006286
+cache_read = 0.13999832
+input = 1.3999832
+output = 6.999916

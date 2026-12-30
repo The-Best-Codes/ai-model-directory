@@ -1,20 +1,17 @@
 id = "Qwen/Qwen3-VL-30B-A3B-Instruct"
 last_updated = "1762165627"
 name = "Qwen/Qwen3-VL-30B-A3B-Instruct"
-release_date = "1760327636"
+release_date = "1758585600"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.1
 output = 0.4

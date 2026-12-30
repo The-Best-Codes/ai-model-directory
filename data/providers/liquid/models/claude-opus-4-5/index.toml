@@ -1,6 +1,5 @@
 id = "claude-opus-4-5"
 name = "claude-opus-4-5"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 200000
 input = 200000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4991205
-input = 4.991205
-output = 24.956025
+cache_read = 0.499985
+input = 4.99985
+output = 24.99925

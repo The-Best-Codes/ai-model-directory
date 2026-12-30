@@ -1,0 +1,14 @@
+id = "black-forest-labs/flux-1-fill-dev"
+name = "FLUX.1 Fill [dev]"
+open_weights = true
+release_date = "1732147200"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

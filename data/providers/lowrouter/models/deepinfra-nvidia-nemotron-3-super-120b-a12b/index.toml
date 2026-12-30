@@ -3,6 +3,7 @@ name = "deepinfra/nvidia/nemotron-3-super-120b-a12b"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,5 +14,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.0764400804559
-output = 0.407677568986
+input = 0.075
+output = 0.4

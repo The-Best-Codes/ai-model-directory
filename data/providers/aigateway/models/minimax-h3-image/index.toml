@@ -1,6 +1,6 @@
 id = "minimax/h3-image"
 name = "MiniMax H3 Image"
-open_weights = true
+release_date = "1794960000"
 
 [features]
 attachment = false

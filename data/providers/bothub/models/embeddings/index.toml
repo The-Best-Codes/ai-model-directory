@@ -1,8 +1,0 @@
-id = "Embeddings"
-name = "Embeddings"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

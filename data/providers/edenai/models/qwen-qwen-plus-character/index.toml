@@ -1,6 +1,5 @@
 id = "qwen/qwen-plus-character"
 name = "qwen/qwen-plus-character"
-release_date = "1785412138"
 
 [features]
 attachment = false

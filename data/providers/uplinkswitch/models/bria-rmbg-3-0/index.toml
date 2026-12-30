@@ -1,0 +1,6 @@
+id = "bria-rmbg-3.0"
+name = "Bria RMBG 3.0"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

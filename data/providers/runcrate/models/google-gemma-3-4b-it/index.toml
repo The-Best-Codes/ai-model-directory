@@ -1,6 +1,5 @@
 id = "google/gemma-3-4b-it"
 name = "Gemma 3 4B"
-release_date = "1778591192"
 
 [features]
 attachment = true
@@ -18,7 +17,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0525
-cache_write = 0.0525
+cache_read = 0.0233331
 input = 0.0525
 output = 0.105

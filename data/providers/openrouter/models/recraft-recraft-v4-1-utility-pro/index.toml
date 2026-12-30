@@ -1,0 +1,14 @@
+id = "recraft/recraft-v4.1-utility-pro"
+name = "Recraft: Recraft V4.1 Utility Pro"
+open_weights = false
+release_date = "1778707389"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

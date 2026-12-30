@@ -1,11 +1,9 @@
 id = "deepseek-ai/DeepSeek-V3.2"
 name = "DeepSeek-V3.2"
-release_date = "1770695854"
+open_weights = true
 
 [features]
 attachment = false
-reasoning = true
-structured_output = false
 temperature = true
 tool_call = true
 
@@ -20,4 +18,3 @@ output = [ "text" ]
 cache_read = 0.13
 input = 0.26
 output = 0.38
-reasoning = 0

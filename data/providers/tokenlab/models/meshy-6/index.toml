@@ -1,3 +1,6 @@
 id = "meshy-6"
-name = "meshy-6"
+name = "Meshy-6"
 release_date = "1767916800"
+
+[modalities]
+input = [ "image", "text" ]

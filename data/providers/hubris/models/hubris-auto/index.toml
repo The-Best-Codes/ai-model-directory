@@ -1,6 +1,5 @@
 id = "hubris/auto"
 name = "Hubris: Auto Router"
-release_date = "1797724800"
 
 [features]
 attachment = true

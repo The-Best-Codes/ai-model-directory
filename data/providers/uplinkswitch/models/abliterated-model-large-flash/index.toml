@@ -1,5 +1,16 @@
 id = "abliterated-model-large-flash"
-name = "abliterated-model-large-flash"
+name = "Abliterated Large Flash"
 
 [features]
 tool_call = true
+
+[limit]
+context = 1048576
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.412
+input = 4.12
+output = 8.24

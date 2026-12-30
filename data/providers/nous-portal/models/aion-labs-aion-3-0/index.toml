@@ -1,5 +1,6 @@
 id = "aion-labs/aion-3.0"
 name = "AionLabs: Aion-3.0"
+open_weights = false
 release_date = "1783443095"
 
 [features]

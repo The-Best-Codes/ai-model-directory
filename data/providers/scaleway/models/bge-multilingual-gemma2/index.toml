@@ -1,5 +1,16 @@
 id = "bge-multilingual-gemma2"
 name = "bge-multilingual-gemma2"
+open_weights = true
+
+[features]
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]
 
 [pricing]
-input = 0.107254217
+input = 0.106657763

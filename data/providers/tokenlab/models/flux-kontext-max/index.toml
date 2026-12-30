@@ -1,10 +1,9 @@
 id = "flux-kontext-max"
-name = "flux-kontext-max"
+name = "FLUX.1 Kontext [max]"
 release_date = "1748476800"
 
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
 input = [ "image", "text" ]

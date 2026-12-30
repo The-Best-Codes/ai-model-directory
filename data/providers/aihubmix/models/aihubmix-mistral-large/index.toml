@@ -1,10 +1,8 @@
 id = "aihubmix-Mistral-large"
-name = "aihubmix-Mistral-large"
+name = "Aihubmix Mistral Large"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 4

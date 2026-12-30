@@ -1,10 +1,16 @@
 id = "DiffusionGemma-26B-A4B-it-Jev"
-last_updated = "1792582142"
 name = "DiffusionGemma-26B-A4B-it-Jev"
 release_date = "1790246026"
+
+[features]
+attachment = false
 
 [limit]
 output = 64000
 
+[modalities]
+input = [ "text" ]
+
 [pricing]
-input = 0.044893902
+input = 0.044947929
+output = 0

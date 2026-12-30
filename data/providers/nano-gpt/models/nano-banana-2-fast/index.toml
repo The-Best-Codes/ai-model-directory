@@ -1,0 +1,9 @@
+id = "nano-banana-2-fast"
+name = "Nano Banana 2 Fast"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

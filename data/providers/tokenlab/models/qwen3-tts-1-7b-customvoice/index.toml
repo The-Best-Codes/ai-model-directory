@@ -1,5 +1,5 @@
 id = "qwen3-tts-1-7b-customvoice"
-name = "qwen3-tts-1-7b-customvoice"
+name = "Qwen3-TTS 1.7B CustomVoice"
 release_date = "1769040000"
 
 [modalities]

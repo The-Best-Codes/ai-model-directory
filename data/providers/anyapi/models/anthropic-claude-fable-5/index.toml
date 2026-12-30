@@ -1,6 +1,6 @@
 id = "anthropic/claude-fable-5"
-knowledge_cutoff = "1780272000"
 name = "Anthropic: Claude Fable 5"
+release_date = "1780272000"
 
 [features]
 attachment = true

@@ -1,0 +1,9 @@
+id = "bytedance/seedance-2.5-spicy"
+name = "Seedance 2.5 Spicy"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

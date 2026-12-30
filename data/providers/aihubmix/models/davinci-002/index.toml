@@ -1,10 +1,8 @@
 id = "davinci-002"
-name = "davinci-002"
+name = "Davinci 002"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 2

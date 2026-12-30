@@ -1,0 +1,14 @@
+id = "recraft/recraft-v4"
+name = "Recraft: Recraft V4"
+open_weights = false
+release_date = "1778185437"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

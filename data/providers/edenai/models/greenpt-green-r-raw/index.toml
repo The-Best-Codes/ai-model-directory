@@ -1,6 +1,5 @@
 id = "greenpt/green-r-raw"
 name = "greenpt/green-r-raw"
-release_date = "1791649789"
 
 [features]
 attachment = false
@@ -17,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.374325145238
-output = 1.01602539422
+input = 0.373170133595
+output = 1.01289036261

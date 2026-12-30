@@ -1,0 +1,10 @@
+id = "azure/mai-image-2.5"
+name = "azure/mai-image-2.5"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 5
+output = 108

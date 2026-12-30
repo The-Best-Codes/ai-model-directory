@@ -1,0 +1,9 @@
+id = "aligner-1"
+name = "Aligner 1"
+release_date = "1793176171"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]

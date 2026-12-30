@@ -1,0 +1,22 @@
+id = "qwen/qwen4-35b-a3b:tee"
+name = "Qwen: Qwen4 35B A3B (TEE)"
+open_weights = true
+release_date = "1796342400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00145
+input = 0.029
+output = 0.175

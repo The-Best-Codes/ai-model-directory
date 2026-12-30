@@ -1,0 +1,6 @@
+id = "cosyvoice-2"
+name = "CosyVoice 2 (text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,6 +1,6 @@
 id = "google/gemini-2.0-flash-001"
-knowledge_cutoff = "1738368000"
 name = "Google: Gemini 2.0 Flash"
+release_date = "1738368000"
 
 [features]
 attachment = true

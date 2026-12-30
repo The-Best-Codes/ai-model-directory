@@ -1,10 +1,9 @@
 id = "mistral/open-mixtral-8x22b"
 name = "mistral/open-mixtral-8x22b"
-release_date = "1777389105"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

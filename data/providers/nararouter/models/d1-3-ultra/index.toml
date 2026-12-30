@@ -3,7 +3,6 @@ name = "Liquid D1.3 Ultra"
 
 [features]
 attachment = true
-reasoning = false
 
 [limit]
 context = 64000
@@ -13,6 +12,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-input = 0.0162699897063
+input = 0.0162421053402
 output = 0

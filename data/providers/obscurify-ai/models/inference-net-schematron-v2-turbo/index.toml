@@ -1,5 +1,6 @@
 id = "inference-net/schematron-v2-turbo"
 name = "Schematron V2 Turbo"
+release_date = "1789176949"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.039

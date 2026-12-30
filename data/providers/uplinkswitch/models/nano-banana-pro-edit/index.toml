@@ -1,0 +1,6 @@
+id = "nano-banana-pro-edit"
+name = "Nano Banana Pro Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

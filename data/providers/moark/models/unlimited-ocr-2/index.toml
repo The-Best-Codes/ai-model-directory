@@ -1,14 +1,18 @@
 id = "Unlimited-OCR-2"
-last_updated = "1798168440"
 name = "Unlimited-OCR-2"
 release_date = "1793179954"
 
 [features]
 attachment = true
+temperature = true
 
 [limit]
 context = 32000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.419514004
+output = 0.419514004

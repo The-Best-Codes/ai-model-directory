@@ -1,5 +1,6 @@
 id = "command-a-plus-05-2026:free"
 name = "command-a-plus-05-2026:free"
+open_weights = true
 release_date = "1790102896"
 
 [features]

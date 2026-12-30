@@ -1,0 +1,13 @@
+id = "cohere/rerank-4-pro"
+name = "Cohere: Rerank 4 Pro"
+open_weights = false
+release_date = "1775446247"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]

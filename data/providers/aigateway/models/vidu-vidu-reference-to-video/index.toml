@@ -1,7 +1,5 @@
 id = "vidu/vidu-reference-to-video"
 name = "Vidu Reference to Video"
-open_weights = true
-release_date = "1777248000"
 
 [features]
 attachment = true

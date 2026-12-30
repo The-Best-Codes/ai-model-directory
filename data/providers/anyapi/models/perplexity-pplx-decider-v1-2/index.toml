@@ -1,6 +1,6 @@
 id = "perplexity/pplx-decider-v1.2"
-knowledge_cutoff = "1790812800"
 name = "Perplexity: Decider V1.2"
+release_date = "1790812800"
 
 [features]
 attachment = false
@@ -8,7 +8,6 @@ reasoning = false
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "text" ]

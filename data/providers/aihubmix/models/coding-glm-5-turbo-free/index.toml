@@ -1,5 +1,8 @@
 id = "coding-glm-5-turbo-free"
-name = "coding-glm-5-turbo-free"
+last_updated = "1773619200"
+name = "Coding GLM 5 Turbo (free)"
+open_weights = true
+release_date = "1773619200"
 
 [features]
 attachment = false
@@ -9,10 +12,12 @@ tool_call = true
 
 [limit]
 context = 204800
+output = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

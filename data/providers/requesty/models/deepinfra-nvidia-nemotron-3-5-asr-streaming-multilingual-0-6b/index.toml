@@ -1,0 +1,6 @@
+id = "deepinfra/nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b"
+name = "deepinfra/nvidia/Nemotron-3.5-ASR-Streaming-Multilingual-0.6b"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

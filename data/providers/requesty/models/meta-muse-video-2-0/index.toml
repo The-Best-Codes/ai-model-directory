@@ -1,0 +1,6 @@
+id = "meta/muse-video-2.0"
+name = "meta/muse-video-2.0"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]

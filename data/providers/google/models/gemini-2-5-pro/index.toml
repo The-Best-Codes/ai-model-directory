@@ -2,6 +2,7 @@ id = "gemini-2.5-pro"
 knowledge_cutoff = "1735689600"
 last_updated = "1748736000"
 name = "Gemini 2.5 Pro"
+release_date = "1750118400"
 
 [features]
 attachment = true
@@ -18,3 +19,8 @@ output = 65536
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 0.75
+output = 3.75

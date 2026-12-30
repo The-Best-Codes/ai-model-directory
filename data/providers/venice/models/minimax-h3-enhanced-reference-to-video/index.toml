@@ -1,0 +1,10 @@
+id = "minimax-h3-enhanced-reference-to-video"
+name = "MiniMax H3 R2V Enhanced"
+release_date = "1785888000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

@@ -1,9 +1,11 @@
 id = "qwen/qwen-flash"
 name = "Qwen-Flash"
-release_date = "1776880300"
 
 [features]
 attachment = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 1000000
@@ -12,3 +14,8 @@ output = 32768
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.05
+output = 0.4

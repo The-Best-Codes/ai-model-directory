@@ -1,12 +1,8 @@
 id = "llama-3.3-70b-t"
 name = "Llama-3.3-70B-T"
-release_date = "1733509126"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 131072

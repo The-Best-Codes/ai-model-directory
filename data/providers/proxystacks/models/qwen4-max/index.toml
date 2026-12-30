@@ -1,5 +1,5 @@
 id = "qwen4-max"
-name = "qwen4-max"
+name = "Qwen 4 Max"
 
 [limit]
 context = 1000000

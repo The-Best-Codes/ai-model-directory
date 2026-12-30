@@ -1,5 +1,5 @@
 id = "ergo-1.0"
-name = "ergo-1.0"
+name = "Ergo 1.0"
 release_date = "1796083200"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 1048576
 
 [pricing]
+cache_read = 0.018
 input = 0.6
 output = 1.8

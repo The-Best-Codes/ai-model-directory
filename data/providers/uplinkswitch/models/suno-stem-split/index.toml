@@ -1,0 +1,5 @@
+id = "suno-stem-split"
+name = "Suno Stem Split"
+
+[modalities]
+input = [ "audio" ]

@@ -1,6 +1,8 @@
 id = "Qwen/Qwen3-32B-FP8"
 name = "Qwen3 32B FP8"
 
+[limit]
+context = 32768
+
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

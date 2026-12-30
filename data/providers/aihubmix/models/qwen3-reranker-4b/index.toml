@@ -1,11 +1,10 @@
 id = "qwen3-reranker-4b"
-name = "qwen3-reranker-4b"
+last_updated = "1753833600"
+name = "Qwen3 Reranker 4B"
+release_date = "1753833600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

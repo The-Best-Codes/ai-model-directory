@@ -1,0 +1,9 @@
+id = "lipsync"
+name = "Lip Sync"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "video" ]
+output = [ "video" ]

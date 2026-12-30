@@ -1,0 +1,9 @@
+id = "flux-2-klein-base-9b/edit-lora"
+name = "FLUX.2 [klein] Base 9B Edit LoRA"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

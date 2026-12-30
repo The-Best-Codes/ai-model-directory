@@ -1,11 +1,12 @@
 id = "sybil/north-alpha-1"
 name = "North Alpha 1"
-release_date = "1797768801"
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
+temperature = true
+tool_call = false
 
 [limit]
 context = 262144

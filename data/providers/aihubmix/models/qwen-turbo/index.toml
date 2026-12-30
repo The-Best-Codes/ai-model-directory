@@ -1,14 +1,14 @@
 id = "qwen-turbo"
-name = "qwen-turbo"
+last_updated = "1730419200"
+name = "Qwen Turbo"
+release_date = "1730419200"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0092

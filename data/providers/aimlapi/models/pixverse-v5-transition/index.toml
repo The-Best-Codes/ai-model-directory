@@ -2,6 +2,9 @@ id = "pixverse/v5/transition"
 name = "Pixverse v5 Transition"
 release_date = "1762300800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

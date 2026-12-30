@@ -1,6 +1,5 @@
 id = "gemma-4-26b-a4b-uncensored"
-name = "gemma-4-26b-a4b-uncensored"
-release_date = "1775088000"
+name = "Gemma 4 26B A4B Uncensored"
 
 [features]
 structured_output = true
@@ -11,5 +10,6 @@ tool_call = false
 context = 262144
 
 [pricing]
+cache_read = 0.018
 input = 0.12
 output = 0.55

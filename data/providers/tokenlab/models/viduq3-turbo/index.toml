@@ -1,7 +1,7 @@
 id = "viduq3-turbo"
-name = "viduq3-turbo"
+name = "Vidu Q3 Turbo"
 release_date = "1770768000"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

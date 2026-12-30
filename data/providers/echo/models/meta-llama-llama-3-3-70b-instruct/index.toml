@@ -1,0 +1,23 @@
+id = "meta-llama/llama-3.3-70b-instruct"
+knowledge_cutoff = "1701388800"
+name = "Meta: Llama 3.3 70B Instruct"
+open_weights = true
+release_date = "1733443200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.295
+input = 0.59
+output = 0.79

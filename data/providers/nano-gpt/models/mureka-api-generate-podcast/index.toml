@@ -1,0 +1,9 @@
+id = "mureka/api/generate/podcast"
+name = "Mureka 9.5 Podcast"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

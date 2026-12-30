@@ -1,5 +1,6 @@
 id = "zai-org/GLM-5.2"
 name = "zai-org/GLM-5.2"
+open_weights = true
 release_date = "1781595560"
 
 [features]
@@ -19,5 +20,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.14
-input = 1.4
-output = 4.4
+input = 0.62
+output = 2.42

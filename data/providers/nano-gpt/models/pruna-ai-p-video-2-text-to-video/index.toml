@@ -1,0 +1,9 @@
+id = "pruna-ai/p-video-2/text-to-video"
+name = "P-Video 2"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

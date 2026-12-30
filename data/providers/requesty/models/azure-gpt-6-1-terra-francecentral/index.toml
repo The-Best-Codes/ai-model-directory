@@ -1,10 +1,12 @@
 id = "azure/gpt-6.1-terra@francecentral"
 name = "azure/gpt-6.1-terra@francecentral"
+open_weights = false
 release_date = "1792972800"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

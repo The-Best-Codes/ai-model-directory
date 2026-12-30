@@ -1,7 +1,5 @@
 id = "lightricks/ltx-video-image-to-video"
 name = "LTX Video (preview) (Image To Video)"
-open_weights = true
-release_date = "1792368000"
 
 [features]
 attachment = true

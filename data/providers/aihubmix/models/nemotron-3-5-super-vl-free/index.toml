@@ -1,15 +1,13 @@
 id = "nemotron-3.5-super-vl-free"
-name = "nemotron-3.5-super-vl-free"
+name = "Nemotron 3.5 Super VL (free)"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

@@ -1,6 +1,5 @@
 id = "gpt-luna-latest"
 name = "gpt-luna-latest"
-release_date = "1798436092"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 272000
 input = 272000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00998032
-input = 0.0998032
-output = 0.499016
+cache_read = 0.01000289
+input = 0.10002885
+output = 0.50014425
