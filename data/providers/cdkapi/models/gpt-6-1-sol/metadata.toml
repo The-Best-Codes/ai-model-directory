@@ -1,0 +1,1 @@
+extends = { path = "openai/models/gpt-6-1-sol", omit = ["pricing"] }

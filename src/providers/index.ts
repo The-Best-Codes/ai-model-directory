@@ -35,6 +35,7 @@ import { bergetProvider } from "./berget.ts";
 import { bigmodelProvider } from "./bigmodel.ts";
 import { boundlessProvider } from "./boundless.ts";
 import { bumoProvider } from "./bumo.ts";
+import { cdkapiProvider } from "./cdkapi.ts";
 import { cerebrasProvider } from "./cerebras.ts";
 import { cheapaimodelProvider } from "./cheapaimodel.ts";
 import { cheapestTokenProvider } from "./cheapest-token.ts";
@@ -277,6 +278,7 @@ export const providers: ProviderDefinition[] = [
   bigmodelProvider,
   boundlessProvider,
   bumoProvider,
+  cdkapiProvider,
   cerebrasProvider,
   cheapaimodelProvider,
   cheapestTokenProvider,

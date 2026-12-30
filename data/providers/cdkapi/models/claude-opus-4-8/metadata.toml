@@ -1,0 +1,1 @@
+extends = { path = "anthropic/models/claude-opus-4-8", omit = ["pricing"] }

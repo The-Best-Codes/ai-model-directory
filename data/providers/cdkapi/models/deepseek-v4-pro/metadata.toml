@@ -1,0 +1,2 @@
+priorities = ["manual_data", "extends", "api"]
+extends = { path = "deepseek/models/deepseek-v4-pro", omit = ["pricing", "name", "release_date", "features", "modalities"] }

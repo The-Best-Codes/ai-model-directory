@@ -1,0 +1,2 @@
+priorities = ["manual_data", "extends", "api"]
+extends = { path = "zai/models/glm-5-3-flash", omit = ["pricing", "name", "release_date", "features", "modalities"] }
