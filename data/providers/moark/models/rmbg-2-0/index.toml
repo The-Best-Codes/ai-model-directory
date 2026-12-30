@@ -1,11 +1,11 @@
 id = "RMBG-2.0"
-last_updated = "1792581847"
 name = "RMBG-2.0"
+open_weights = true
 release_date = "1734598369"
 
 [features]
 attachment = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image" ]
 output = [ "image" ]

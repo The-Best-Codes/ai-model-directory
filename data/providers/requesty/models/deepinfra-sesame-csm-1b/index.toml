@@ -1,0 +1,6 @@
+id = "deepinfra/sesame/csm-1b"
+name = "deepinfra/sesame/csm-1b"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

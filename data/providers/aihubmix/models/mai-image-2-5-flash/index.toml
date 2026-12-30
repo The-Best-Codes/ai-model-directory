@@ -1,11 +1,14 @@
 id = "mai-image-2.5-flash"
-name = "mai-image-2.5-flash"
+name = "Mai Image 2.5 Flash"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 1.75
+output = 1.75

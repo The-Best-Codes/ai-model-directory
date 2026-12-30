@@ -1,6 +1,22 @@
 id = "gemini-3.1-flash-image-official"
 name = "Gemini 3.1 Flash Image Official"
+open_weights = false
+release_date = "1781754065"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
 
 [pricing]
-input = 0.52358019
-output = 3.14148114
+input = 0.5
+output = 3

@@ -4,5 +4,4 @@ id = "sonar-deep-research"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

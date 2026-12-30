@@ -1,7 +1,19 @@
 id = "glm-5.3-flash-abliterated"
 name = "glm-5.3-flash-abliterated"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.0439633094228
-input = 0.211024222868
-output = 0.879267665625
+cache_read = 0.0440114395044
+input = 0.211255247629
+output = 0.880230268874

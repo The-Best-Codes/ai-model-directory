@@ -1,5 +1,9 @@
 id = "openai/gpt-6.3-astra"
 
+[limit]
+context = 1000000
+output = 128000
+
 [pricing]
 cache_read = 0.4
 cache_write = 10

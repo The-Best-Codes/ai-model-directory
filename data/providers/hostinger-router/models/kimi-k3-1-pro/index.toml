@@ -1,6 +1,5 @@
 id = "kimi-k3.1-pro"
 name = "Kimi K3.1 Pro (EU)"
-release_date = "1793877705"
 
 [features]
 attachment = true

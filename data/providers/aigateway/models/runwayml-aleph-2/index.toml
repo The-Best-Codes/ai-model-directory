@@ -1,6 +1,7 @@
 id = "runwayml/aleph-2"
 name = "RunwayML Aleph 2"
 open_weights = false
+release_date = "1781481600"
 
 [features]
 attachment = false

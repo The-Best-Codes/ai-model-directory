@@ -1,8 +1,15 @@
 id = "happywan"
-name = "happywan"
+name = "Alibaba: HappyWan"
+open_weights = false
+release_date = "1796669671"
 
 [features]
-attachment = false
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

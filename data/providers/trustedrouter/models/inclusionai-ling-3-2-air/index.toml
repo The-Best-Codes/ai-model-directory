@@ -1,13 +1,9 @@
 id = "inclusionai/ling-3.2-air"
-name = "Ling 3.2 Air"
+name = "inclusionAI/Ling-3.2-air"
 open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 262144

@@ -1,10 +1,13 @@
 id = "gpt-image-2"
-name = "gpt-image-2"
+name = "OpenAI: GPT Image 2"
+open_weights = false
 release_date = "1776729600"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = true
+temperature = false
 tool_call = false
 
 [limit]

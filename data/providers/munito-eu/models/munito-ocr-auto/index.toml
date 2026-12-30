@@ -1,3 +1,10 @@
 id = "munito/ocr-auto"
 name = "munito/ocr-auto"
 release_date = "1788220800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]

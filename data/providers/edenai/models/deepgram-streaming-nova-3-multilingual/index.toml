@@ -1,0 +1,12 @@
+id = "deepgram/streaming/nova-3-multilingual"
+name = "deepgram/streaming/nova-3-multilingual"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

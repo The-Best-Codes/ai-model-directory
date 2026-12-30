@@ -1,5 +1,6 @@
 id = "baseten/elephant-1"
 name = "Elephant 1"
+release_date = "1792622577"
 
 [features]
 attachment = true

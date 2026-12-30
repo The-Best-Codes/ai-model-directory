@@ -1,0 +1,22 @@
+id = "mistralai/mistral-small-24b-instruct-2501"
+knowledge_cutoff = "1698710400"
+name = "Mistral: Mistral Small 3"
+open_weights = true
+release_date = "1738195200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.05
+output = 0.08

@@ -1,0 +1,13 @@
+id = "Cloudflare/clef"
+name = "Cloudflare/clef"
+release_date = "1791645226"
+
+[limit]
+context = 65537
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.192
+output = 0

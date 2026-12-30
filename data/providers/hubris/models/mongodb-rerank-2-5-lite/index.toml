@@ -1,0 +1,15 @@
+id = "mongodb/rerank-2.5-lite"
+name = "VoyageAI by MongoDB: rerank-2.5-lite"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.0307512045235
+output = 0

@@ -1,12 +1,9 @@
 id = "arcee-ai/arcee-vylinh"
-name = "Arcee VyLinh"
+name = "arcee-ai/Arcee-VyLinh"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

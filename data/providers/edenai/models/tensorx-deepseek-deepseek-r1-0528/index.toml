@@ -1,6 +1,5 @@
 id = "tensorx/deepseek/deepseek-r1-0528"
 name = "tensorx/deepseek/deepseek-r1-0528"
-release_date = "1787003349"
 
 [features]
 attachment = false

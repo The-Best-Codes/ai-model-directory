@@ -1,5 +1,5 @@
 id = "Qwen/Qwen3-TTS"
-name = "Qwen/Qwen3-TTS"
+name = "Qwen3 TTS"
 
 [modalities]
 input = [ "text" ]

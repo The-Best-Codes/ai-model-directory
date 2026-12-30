@@ -1,14 +1,13 @@
 id = "o1-preview"
-name = "o1-preview"
+name = "O1 Preview"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 7.5

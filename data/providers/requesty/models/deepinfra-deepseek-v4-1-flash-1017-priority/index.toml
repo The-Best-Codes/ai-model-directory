@@ -1,10 +1,12 @@
 id = "deepinfra/deepseek-v4.1-flash-1017:priority"
 name = "deepinfra/deepseek-v4.1-flash-1017:priority"
+open_weights = true
 release_date = "1792195200"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

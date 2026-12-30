@@ -1,0 +1,8 @@
+id = "tensorx/qwen/qwen3-embedding-8b"
+name = "tensorx/qwen/qwen3-embedding-8b"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

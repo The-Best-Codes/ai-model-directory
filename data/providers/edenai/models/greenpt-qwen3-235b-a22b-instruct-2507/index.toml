@@ -1,6 +1,5 @@
 id = "greenpt/qwen3-235b-a22b-instruct-2507"
 name = "greenpt/qwen3-235b-a22b-instruct-2507"
-release_date = "1791839241"
 
 [features]
 attachment = false
@@ -17,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.960929667422
-output = 2.88278900227
+input = 0.96255037347
+output = 2.88765112041

@@ -1,0 +1,10 @@
+id = "wan-2-7-enhanced-text-to-video"
+name = "Wan 2.7 Enhanced"
+release_date = "1780444800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -13,12 +13,11 @@ tool_call = false
 
 [limit]
 context = 16384
-output = 14745
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.193228017091
-output = 0.416174503211
+input = 0.1794
+output = 0.38639172

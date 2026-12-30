@@ -1,6 +1,5 @@
 id = "accounts/fireworks/models/minimax-m4"
 name = "MiniMax M4"
-open_weights = true
 
 [features]
 attachment = true

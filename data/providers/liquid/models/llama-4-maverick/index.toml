@@ -1,22 +1,20 @@
 id = "llama-4-maverick"
 name = "llama-4-maverick"
-release_date = "1798526172"
 
 [features]
 attachment = true
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.17004029
-input = 0.35008295
-output = 1.000237
+cache_read = 0.16998938
+input = 0.34997813
+output = 0.9999375

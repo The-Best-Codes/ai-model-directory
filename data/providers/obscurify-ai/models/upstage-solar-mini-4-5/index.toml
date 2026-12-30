@@ -1,5 +1,6 @@
 id = "upstage/solar-mini-4-5"
 name = "Solar Mini 4.5"
+release_date = "1795562304"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 524288
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0039

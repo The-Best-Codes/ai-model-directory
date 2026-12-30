@@ -2,6 +2,9 @@ id = "amazon/ergo-1.0"
 name = "Ergo 1.0"
 release_date = "1796083200"
 
+[features]
+reasoning = true
+
 [limit]
 context = 1048568
 output = 131072
@@ -9,3 +12,9 @@ output = 131072
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.03174
+input = 1.058
+output = 3.174
+reasoning = 3.174

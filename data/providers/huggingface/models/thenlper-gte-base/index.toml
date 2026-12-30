@@ -1,0 +1,7 @@
+id = "thenlper/gte-base"
+name = "thenlper/gte-base"
+open_weights = true
+release_date = "1690428080"
+
+[modalities]
+input = [ "text" ]

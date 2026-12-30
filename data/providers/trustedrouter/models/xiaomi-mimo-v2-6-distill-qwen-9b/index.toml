@@ -1,17 +1,13 @@
 id = "xiaomi/mimo-v2.6-distill-qwen-9b"
-name = "MiMo V2.6 Distill Qwen 9B"
+name = "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B"
 open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]
 context = 32768
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]

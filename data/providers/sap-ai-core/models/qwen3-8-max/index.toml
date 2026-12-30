@@ -1,2 +1,5 @@
 id = "qwen3.8-max"
 name = "qwen3.8-max"
+
+[limit]
+context = 1000000

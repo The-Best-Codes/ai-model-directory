@@ -1,14 +1,21 @@
 id = "gemini-omni-1.2-flash"
-name = "gemini-omni-1.2-flash"
+last_updated = "1794009600"
+name = "Gemini Omni 1.2 Flash"
+release_date = "1794009600"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 131072
+output = 65536
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "video" ]
+
+[pricing]
+cache_read = 0.15
+input = 1.5
+input_audio = 1.5
+output = 9

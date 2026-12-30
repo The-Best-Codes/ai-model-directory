@@ -1,6 +1,6 @@
 id = "openai/gpt-6-astra"
 name = "GPT-6 Astra"
-open_weights = true
+release_date = "1788998400"
 
 [features]
 attachment = true

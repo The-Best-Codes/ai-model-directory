@@ -2,10 +2,22 @@ id = "google/gemini-2.5-flash-image"
 name = "Nano Banana (Gemini 2.5 Flash Image)"
 release_date = "1759795200"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+
 [limit]
 context = 32768
-output = 32768
 
 [modalities]
-input = [ "text" ]
-output = [ "text" ]
+input = [ "file", "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+cache_read = 0.057132
+cache_write = 0.1587
+input = 0.57132
+input_audio = 1.058
+output = 4.761
+reasoning = 2.645

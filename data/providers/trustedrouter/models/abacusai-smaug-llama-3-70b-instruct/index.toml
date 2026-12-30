@@ -1,12 +1,9 @@
 id = "abacusai/smaug-llama-3-70b-instruct"
-name = "Smaug Llama 3 70B Instruct"
+name = "abacusai/Smaug-Llama-3-70B-Instruct"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

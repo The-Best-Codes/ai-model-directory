@@ -1,6 +1,5 @@
 id = "qwen4-max"
 name = "qwen4-max"
-release_date = "1795046400"
 
 [pricing]
 input = 5.289199

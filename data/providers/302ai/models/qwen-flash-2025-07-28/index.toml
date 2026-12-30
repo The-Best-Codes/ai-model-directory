@@ -1,12 +1,10 @@
 id = "qwen-flash-2025-07-28"
 last_updated = "1797401936"
 name = "qwen-flash-2025-07-28"
-release_date = "1767160074"
+release_date = "1753660800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
@@ -14,7 +12,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.022
 output = 0.22

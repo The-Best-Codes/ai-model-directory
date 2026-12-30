@@ -1,0 +1,14 @@
+id = "recraft/recraft-v4-styles-pro-vector"
+name = "Recraft: Recraft V4 Styles Pro Vector"
+open_weights = false
+release_date = "1787742628"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

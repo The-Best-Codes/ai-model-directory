@@ -1,5 +1,6 @@
 id = "typesafe/jev-1.16"
 name = "Jev 1.16"
+release_date = "1797456208"
 
 [features]
 attachment = true

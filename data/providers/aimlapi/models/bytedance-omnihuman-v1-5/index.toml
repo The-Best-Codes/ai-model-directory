@@ -2,6 +2,9 @@ id = "bytedance/omnihuman/v1.5"
 name = "OmniHuman v1.5"
 release_date = "1763942400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

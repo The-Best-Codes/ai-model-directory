@@ -1,0 +1,11 @@
+id = "microsoft/mai-voice-2-flash"
+name = "Microsoft AI: MAI-Voice-2-Flash"
+open_weights = false
+release_date = "1784822080"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

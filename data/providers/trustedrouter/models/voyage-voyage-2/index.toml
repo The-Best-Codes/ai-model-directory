@@ -1,13 +1,9 @@
 id = "voyage/voyage-2"
-name = "Voyage 2"
+name = "voyage-2"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 4000

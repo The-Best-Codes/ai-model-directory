@@ -1,3 +1,6 @@
 id = "openrouter/fish-audio/s1"
 name = "Fish Audio: S1"
-release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

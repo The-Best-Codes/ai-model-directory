@@ -1,0 +1,18 @@
+id = "claude-fable-5.2-fast"
+name = "Claude Fable 5.2 Fast"
+
+[features]
+attachment = true
+reasoning = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 16
+output = 80

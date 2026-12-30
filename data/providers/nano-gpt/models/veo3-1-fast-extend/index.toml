@@ -1,0 +1,9 @@
+id = "veo3-1-fast-extend"
+name = "Veo 3.1 Fast Extend"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

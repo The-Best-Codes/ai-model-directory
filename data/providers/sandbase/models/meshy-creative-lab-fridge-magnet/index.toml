@@ -3,4 +3,4 @@ name = "Meshy Creative Lab Fridge Magnet"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

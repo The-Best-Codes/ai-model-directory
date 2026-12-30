@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -6,7 +7,6 @@ import {
   integerGreaterThanZero,
   nonNegativeNumber,
   timestampFromDateInput,
-  timestampFromUnixSeconds,
 } from "../lib/model.ts";
 import type { ModelModality } from "../schema.ts";
 import { hasAnyString } from "./helpers.ts";
@@ -27,7 +27,6 @@ const cachePricingSchema = z.object({
 
 const apiModelSchema = z.object({
   id: z.string(),
-  created: z.number().nullish(),
   tokenlab: z.object({
     pricing: tokenPricingSchema,
     official_pricing: tokenPricingSchema,
@@ -39,10 +38,34 @@ const apiModelSchema = z.object({
     category: z.string(),
     pricing_unit: z.string(),
     lifecycle: z.object({ released_at: z.string().nullish() }).nullish(),
+    public_contract_summary: z
+      .object({ public_operations: z.array(z.string()).nullish() })
+      .nullish(),
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const catalogSchema = z.object({
+  models: z.array(z.object({ id: z.string(), displayName: z.string().min(1) })),
+});
+
+const imageInputOperations = [
+  "vision",
+  "image-edit",
+  "image-to-image",
+  "image-to-video",
+  "start-end-to-video",
+  "reference-to-video",
+  "motion-control",
+  "image-to-3d",
+];
+
+const videoInputOperations = [
+  "video-input",
+  "video-to-video",
+  "motion-control",
+];
 
 type ApiModel = z.infer<typeof apiModelSchema>;
 
@@ -79,34 +102,70 @@ function tokenPricing(model: ApiModel) {
   });
 }
 
+async function fetchDisplayNames() {
+  const catalog = await fetchJson(
+    "https://tokenlab.sh/model-data/latest.json",
+    {
+      schema: catalogSchema,
+      label: "TokenLab model catalog error",
+    },
+  );
+
+  return new Map(catalog.models.map((model) => [model.id, model.displayName]));
+}
+
+function outputLimit(model: ApiModel) {
+  const { max_input_tokens: context, max_output_tokens: output } =
+    model.tokenlab;
+
+  return context && output && new Decimal(output).gte(Decimal.mul(context, 0.9))
+    ? undefined
+    : integerGreaterThanZero(output);
+}
+
 function modalitiesFor(model: ApiModel) {
-  const capabilities = model.tokenlab.capabilities;
+  const operations = [
+    ...model.tokenlab.capabilities,
+    ...(model.tokenlab.public_contract_summary?.public_operations ?? []),
+  ];
+  const input: ModelModality[] = [
+    "text",
+    ...(hasAnyString(operations, ...imageInputOperations)
+      ? (["image"] as const)
+      : []),
+    ...(hasAnyString(operations, ...videoInputOperations)
+      ? (["video"] as const)
+      : []),
+    ...(hasAnyString(operations, "audio-to-video", "realtime")
+      ? (["audio"] as const)
+      : []),
+  ];
 
   switch (model.tokenlab.category) {
     case "chat":
-      return {
-        input: [
-          "text",
-          ...(hasAnyString(capabilities, "vision") ? (["image"] as const) : []),
-        ] as ModelModality[],
-        output: ["text" as const],
-      };
+    case "translation":
+      return { input, output: ["text" as const] };
+    case "3d":
     case "embedding":
-      return { input: ["text" as const] };
+    case "rerank":
+      return { input };
     case "image":
       return {
-        input: [
-          "text",
-          ...(hasAnyString(capabilities, "image-edit", "image-to-image")
-            ? (["image"] as const)
+        input,
+        output: [
+          "image",
+          ...(hasAnyString(operations, "text-to-video")
+            ? (["video"] as const)
             : []),
         ] as ModelModality[],
-        output: ["image" as const],
       };
     case "video":
-      return { input: ["text" as const], output: ["video" as const] };
+      return { input, output: ["video" as const] };
+    case "music":
     case "tts":
-      return { input: ["text" as const], output: ["audio" as const] };
+      return { input, output: ["audio" as const] };
+    case "audio":
+      return { input, output: ["text" as const, "audio" as const] };
     case "stt":
       return { input: ["audio" as const], output: ["text" as const] };
     default:
@@ -118,7 +177,7 @@ export const tokenlabProvider: ProviderDefinition = {
   name: "tokenlab",
   outputDirectory: "data/providers/tokenlab/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson("https://api.tokenlab.sh/v1/models", {
       schema: responseSchema,
@@ -127,6 +186,10 @@ export const tokenlabProvider: ProviderDefinition = {
 
     progress?.tick(`api.tokenlab.sh/v1/models (${response.data.length})`, true);
 
+    const names = await fetchDisplayNames();
+
+    progress?.tick(`tokenlab.sh/model-data (${names.size})`, names.size > 0);
+
     return response.data.map((model) => {
       const details = model.tokenlab;
       const capabilities = details.capabilities;
@@ -134,15 +197,13 @@ export const tokenlabProvider: ProviderDefinition = {
 
       return compactObject({
         id: model.id,
-        name: model.id,
-        release_date:
-          timestampFromDateInput(details.lifecycle?.released_at) ??
-          timestampFromUnixSeconds(model.created),
+        name: names.get(model.id) ?? model.id,
+        release_date: timestampFromDateInput(details.lifecycle?.released_at),
         features:
-          details.category === "chat"
+          details.category === "chat" && capabilities.length > 0
             ? {
                 attachment: hasAnyString(capabilities, "vision"),
-                reasoning: hasAnyString(capabilities, "reasoning"),
+                reasoning: hasAnyString(capabilities, "reasoning") || undefined,
                 tool_call: hasAnyString(capabilities, "tool-use"),
                 structured_output: hasAnyString(capabilities, "json-mode"),
               }
@@ -150,7 +211,7 @@ export const tokenlabProvider: ProviderDefinition = {
         pricing: tokenPricing(model),
         limit: compactObject({
           context: integerGreaterThanZero(details.max_input_tokens),
-          output: integerGreaterThanZero(details.max_output_tokens),
+          output: outputLimit(model),
         }),
         modalities,
       });

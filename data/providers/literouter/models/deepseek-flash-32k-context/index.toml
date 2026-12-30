@@ -1,9 +1,8 @@
 id = "deepseek-flash:32k-context"
 name = "DeepSeek Flash (32K Context)"
 
+[limit]
+input = 32000
+
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.034
-output = 0.46

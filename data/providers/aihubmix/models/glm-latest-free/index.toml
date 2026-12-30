@@ -1,5 +1,6 @@
 id = "glm-latest-free"
-name = "glm-latest-free"
+name = "GLM (free)"
+open_weights = true
 
 [features]
 attachment = false
@@ -9,10 +10,12 @@ tool_call = true
 
 [limit]
 context = 1048576
+output = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

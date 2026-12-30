@@ -1,5 +1,6 @@
 id = "anthropic/claude-haiku-4.5"
 name = "Anthropic: Claude Haiku 4.5"
+open_weights = false
 release_date = "1760547638"
 
 [features]

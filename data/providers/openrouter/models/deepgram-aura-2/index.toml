@@ -1,0 +1,11 @@
+id = "deepgram/aura-2"
+name = "Deepgram: Aura-2"
+open_weights = false
+release_date = "1784237167"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

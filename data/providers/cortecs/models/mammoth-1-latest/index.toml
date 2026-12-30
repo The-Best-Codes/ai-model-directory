@@ -1,0 +1,15 @@
+id = "mammoth-1:latest"
+name = "mammoth-1:latest"
+release_date = "1796639018"
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.102

@@ -1,0 +1,9 @@
+id = "kling-v21-master"
+name = "Kling 2.1 Master"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

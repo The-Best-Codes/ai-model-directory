@@ -1,0 +1,12 @@
+id = "resembleai/chatterbox-multilingual"
+name = "Resemble AI: Chatterbox Multilingual"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -3,5 +3,5 @@ name = "Tripo Segment"
 release_date = "1786047841"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

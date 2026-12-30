@@ -1,11 +1,12 @@
 id = "gpt-live-transcribe"
-name = "gpt-live-transcribe"
+last_updated = "1785196800"
+name = "GPT Live Transcribe"
+open_weights = false
+release_date = "1785196800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio", "text" ]
+output = [ "text" ]

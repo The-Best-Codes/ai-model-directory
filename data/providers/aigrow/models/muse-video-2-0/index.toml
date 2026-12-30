@@ -1,0 +1,5 @@
+id = "muse-video-2.0"
+name = "Muse Video 2"
+
+[modalities]
+output = [ "video" ]

@@ -1,0 +1,10 @@
+id = "topaz-video-hyperion"
+name = "Topaz Video Hyperion"
+release_date = "1795564800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

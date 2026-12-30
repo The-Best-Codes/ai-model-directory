@@ -1,6 +1,5 @@
 id = "openrouter/cognitivecomputations/dolphin-mistral-24b-venice-edition"
 name = "Venice: Uncensored"
-release_date = "1788039865"
 
 [features]
 attachment = false

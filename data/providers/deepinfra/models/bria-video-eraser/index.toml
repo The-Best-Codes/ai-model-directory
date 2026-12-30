@@ -1,0 +1,7 @@
+id = "Bria/video_eraser"
+name = "Bria/video_eraser"
+release_date = "1769623594"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

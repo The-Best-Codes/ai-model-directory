@@ -1,6 +1,9 @@
 id = "gpt-6"
-name = "gpt-6"
-release_date = "1777593600"
+name = "GPT-6"
+
+[features]
+reasoning = true
+tool_call = true
 
 [limit]
 context = 272000
@@ -11,5 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.5
 input = 5
 output = 25

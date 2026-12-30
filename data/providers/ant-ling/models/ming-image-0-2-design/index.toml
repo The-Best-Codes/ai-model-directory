@@ -2,8 +2,8 @@ id = "Ming-Image-0.2-Design"
 open_weights = true
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

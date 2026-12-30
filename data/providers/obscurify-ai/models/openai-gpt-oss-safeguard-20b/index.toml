@@ -1,5 +1,6 @@
 id = "openai/gpt-oss-safeguard-20b"
 name = "GPT OSS Safeguard 20B"
+release_date = "1771804800"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.0975

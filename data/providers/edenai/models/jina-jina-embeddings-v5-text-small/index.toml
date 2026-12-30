@@ -1,0 +1,17 @@
+id = "jina/jina-embeddings-v5-text-small"
+name = "jina/jina-embeddings-v5-text-small"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05

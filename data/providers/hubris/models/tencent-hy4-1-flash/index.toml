@@ -1,6 +1,5 @@
 id = "tencent/hy4.1-flash"
 name = "Tencent: Hy4.1 flash"
-release_date = "1798355514"
 
 [features]
 attachment = true

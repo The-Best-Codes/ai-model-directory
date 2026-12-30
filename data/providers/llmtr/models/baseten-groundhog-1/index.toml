@@ -1,6 +1,5 @@
 id = "baseten/groundhog-1"
 name = "Groundhog-1"
-release_date = "1795540689"
 
 [features]
 attachment = true

@@ -1,0 +1,6 @@
+id = "mistral/voxtral-mini-latest"
+name = "mistral/voxtral-mini-latest"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

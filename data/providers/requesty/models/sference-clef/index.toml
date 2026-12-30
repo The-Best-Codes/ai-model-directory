@@ -1,10 +1,12 @@
 id = "sference/clef"
 name = "sference/clef"
+open_weights = true
 release_date = "1791232124"
 
 [features]
 attachment = true
 reasoning = false
+structured_output = false
 tool_call = false
 
 [limit]

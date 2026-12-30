@@ -4,4 +4,4 @@ apiBaseUrl = "https://api.routing.run/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["ROUTING_RUN_API_KEY"]
+defaultApiKeyEnv = ["ROUTING_API_KEY"]

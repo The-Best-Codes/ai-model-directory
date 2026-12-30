@@ -1,7 +1,7 @@
 id = "opencompass/CompassJudger-1-32B-Instruct"
 name = "CompassJudger-1-32B-Instruct"
 open_weights = true
-release_date = "1733414400"
+release_date = "1729433537"
 
 [features]
 attachment = false
@@ -9,3 +9,7 @@ attachment = false
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

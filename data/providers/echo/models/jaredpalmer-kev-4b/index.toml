@@ -1,0 +1,15 @@
+id = "jaredpalmer/kev-4b"
+name = "Jared Palmer: Kev 4B"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.042
+output = 0

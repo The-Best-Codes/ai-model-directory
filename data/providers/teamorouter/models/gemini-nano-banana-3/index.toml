@@ -2,5 +2,5 @@ id = "gemini-nano-banana-3"
 name = "Nano Banana 3"
 
 [pricing]
-input = 0.957
-output = 19.14
+input = 0.9675
+output = 19.35

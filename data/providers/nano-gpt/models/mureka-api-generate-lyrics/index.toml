@@ -1,0 +1,9 @@
+id = "mureka/api/generate/lyrics"
+name = "Mureka 9.5 Lyrics"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

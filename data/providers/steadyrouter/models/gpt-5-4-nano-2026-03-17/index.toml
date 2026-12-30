@@ -1,8 +1,17 @@
 id = "gpt-5.4-nano-2026-03-17"
 name = "gpt-5.4-nano-2026-03-17"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.0321190417471
-cache_write = 0.401488021758
-input = 0.32119041715
-output = 2.00744010719
+cache_read = 0.0235296
+cache_write = 0.29412
+input = 0.235296
+output = 1.4706

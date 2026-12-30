@@ -1,0 +1,9 @@
+id = "yue2-3b/music-to-music"
+name = "Yue2 3B Music-to-Music"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

@@ -1,13 +1,9 @@
 id = "sentence-transformers/clip-vit-b-32-multilingual-v1"
-name = "CLIP ViT B 32 Multilingual v1"
+name = "clip-ViT-B-32-multilingual-v1"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 512

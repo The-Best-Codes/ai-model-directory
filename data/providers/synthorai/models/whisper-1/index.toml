@@ -1,2 +1,10 @@
 id = "whisper-1"
 name = "Whisper v1"
+release_date = "1677628800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

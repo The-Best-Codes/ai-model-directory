@@ -1,0 +1,9 @@
+id = "video-background-remover-pro"
+name = "Video Background Remover Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

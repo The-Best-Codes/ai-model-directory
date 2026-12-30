@@ -1,0 +1,17 @@
+id = "gpt-6.3-astra-fast"
+name = "GPT-6.3 Astra Fast"
+
+[features]
+attachment = true
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 16
+output = 80

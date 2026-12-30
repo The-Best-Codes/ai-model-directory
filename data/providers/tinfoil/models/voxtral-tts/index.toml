@@ -1,6 +1,6 @@
 id = "voxtral-tts"
 name = "Voxtral TTS"
-release_date = "1781900473"
+open_weights = true
 
 [features]
 attachment = false

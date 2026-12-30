@@ -1,0 +1,10 @@
+id = "ming-image-0.1-design"
+name = "ming image 0.1 design"
+release_date = "1789699980"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "image", "text" ]

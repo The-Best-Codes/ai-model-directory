@@ -1,11 +1,7 @@
 id = "qwen/qwen4-35b-a3b"
 name = "qwen/qwen4-35b-a3b"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

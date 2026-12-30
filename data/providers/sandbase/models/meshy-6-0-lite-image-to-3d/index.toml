@@ -3,4 +3,4 @@ name = "Meshy 6 Lite Image to 3D"
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image" ]
+output = [ "file" ]

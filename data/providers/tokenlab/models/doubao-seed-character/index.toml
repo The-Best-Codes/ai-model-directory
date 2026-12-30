@@ -1,6 +1,5 @@
 id = "doubao-seed-character"
-name = "doubao-seed-character"
-release_date = "1798007944"
+name = "Doubao-Seed-Character"
 
 [features]
 attachment = true

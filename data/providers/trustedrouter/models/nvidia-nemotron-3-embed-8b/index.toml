@@ -1,13 +1,9 @@
 id = "nvidia/nemotron-3-embed-8b"
-name = "Nemotron 3 Embed 8B"
+name = "Nemotron-3-Embed-8B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32768

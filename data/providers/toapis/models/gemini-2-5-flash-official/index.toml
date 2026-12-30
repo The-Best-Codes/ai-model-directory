@@ -1,7 +1,11 @@
 id = "gemini-2.5-flash-official"
 name = "Gemini 2.5 Flash Official"
 
+[modalities]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.0314148114
-input = 0.314148114
-output = 2.6178904784
+cache_read = 0.03
+input = 0.3
+input_audio = 1
+output = 2.49999

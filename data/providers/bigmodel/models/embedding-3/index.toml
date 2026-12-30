@@ -1,0 +1,11 @@
+id = "embedding-3"
+name = "Embedding-3"
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.07482317

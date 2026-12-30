@@ -1,0 +1,9 @@
+id = "google/chirp-3"
+name = "Google: Chirp 3"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

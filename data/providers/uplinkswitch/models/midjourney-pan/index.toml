@@ -1,0 +1,5 @@
+id = "midjourney-pan"
+name = "Midjourney Pan"
+
+[modalities]
+output = [ "image" ]

@@ -1,13 +1,7 @@
 id = "Pro/deepseek-ai/DeepSeek-R1"
 last_updated = "1798515777"
 name = "Pro/deepseek-ai/DeepSeek-R1"
-release_date = "1738918650"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+release_date = "1738886400"
 
 [limit]
 context = 65536
@@ -18,6 +12,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.14
-cache_write = 0
 input = 0.55
 output = 2.19

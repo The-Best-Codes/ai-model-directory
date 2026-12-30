@@ -1,0 +1,21 @@
+id = "subquadratic/subq-savant-1.5"
+name = "Subquadratic: SubQ Savant 1.5"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 4194304
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005
+input = 0.05
+output = 0.25

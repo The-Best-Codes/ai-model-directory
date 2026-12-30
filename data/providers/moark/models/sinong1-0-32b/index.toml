@@ -1,10 +1,19 @@
 id = "Sinong1.0-32B"
-last_updated = "1792581847"
 name = "Sinong1.0-32B"
+open_weights = true
 release_date = "1768446528"
+
+[features]
+attachment = false
+temperature = true
 
 [limit]
 context = 32000
 
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 0.29918868
+input = 1.19717072
+output = 1.19717072

@@ -1,5 +1,0 @@
-id = "hy4.1-flash"
-name = "hy4.1-flash"
-
-[features]
-tool_call = true

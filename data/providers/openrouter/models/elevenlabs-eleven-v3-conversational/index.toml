@@ -1,0 +1,11 @@
+id = "elevenlabs/eleven-v3-conversational"
+name = "ElevenLabs: Eleven v3 Conversational"
+open_weights = false
+release_date = "1791386266"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

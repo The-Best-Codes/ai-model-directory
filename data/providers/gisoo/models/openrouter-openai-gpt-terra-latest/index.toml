@@ -1,6 +1,5 @@
 id = "openrouter/~openai/gpt-terra-latest"
 name = "OpenAI: GPT Terra Latest"
-release_date = "1789186203"
 
 [features]
 attachment = true

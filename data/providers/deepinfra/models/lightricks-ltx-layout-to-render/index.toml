@@ -1,0 +1,7 @@
+id = "Lightricks/LTX-Layout-to-Render"
+name = "Lightricks/LTX-Layout-to-Render"
+release_date = "1797269163"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

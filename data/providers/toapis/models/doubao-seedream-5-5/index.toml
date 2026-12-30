@@ -1,2 +1,5 @@
 id = "doubao-seedream-5-5"
 name = "Seedream 5.5"
+
+[modalities]
+output = [ "image" ]

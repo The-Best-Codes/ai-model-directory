@@ -1,10 +1,8 @@
 id = "gpt-5.2-chat-latest"
-knowledge_cutoff = "1765411200"
 name = "OpenAI GPT-5.2 Chat"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

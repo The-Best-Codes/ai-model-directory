@@ -1,0 +1,10 @@
+id = "vertex/gemini-3.8-flash-lite-tts"
+name = "vertex/gemini-3.8-flash-lite-tts"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0.5
+output = 6

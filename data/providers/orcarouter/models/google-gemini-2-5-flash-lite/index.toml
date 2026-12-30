@@ -1,5 +1,6 @@
 id = "google/gemini-2.5-flash-lite"
 name = "Google: Gemini 2.5 Flash Lite"
+release_date = "1753200276"
 
 [features]
 attachment = true
@@ -19,4 +20,5 @@ output = [ "text" ]
 [pricing]
 cache_read = 0.01
 input = 0.1
+input_audio = 0.3
 output = 0.4

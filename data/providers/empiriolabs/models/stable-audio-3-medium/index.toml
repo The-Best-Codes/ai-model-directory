@@ -1,5 +1,6 @@
 id = "stable-audio-3-medium"
 name = "Stable Audio 3 Medium"
+open_weights = true
 release_date = "1779235200"
 
 [features]

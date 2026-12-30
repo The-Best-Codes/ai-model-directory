@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3"
-name = "z-ai/glm-5.3"
+name = "GLM-5.3"
 
 [features]
 attachment = false

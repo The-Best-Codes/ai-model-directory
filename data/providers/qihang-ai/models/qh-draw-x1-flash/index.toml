@@ -1,5 +1,0 @@
-id = "qh-draw-x1-flash"
-name = "qh-draw-x1-flash"
-
-[modalities]
-output = [ "image" ]

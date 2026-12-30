@@ -1,16 +1,8 @@
 id = "hy-mt2-pro"
-name = "hy-mt2-pro"
-release_date = "1798007944"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Hy-MT2 Pro"
 
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
 input = [ "text" ]

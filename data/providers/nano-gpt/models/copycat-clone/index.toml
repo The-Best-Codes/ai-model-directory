@@ -1,0 +1,9 @@
+id = "copycat/clone"
+name = "Copycat Clone"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

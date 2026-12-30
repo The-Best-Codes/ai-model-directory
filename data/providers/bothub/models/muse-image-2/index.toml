@@ -1,9 +1,0 @@
-id = "muse-image-2"
-name = "Muse Image 2"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "image" ]

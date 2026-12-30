@@ -1,0 +1,10 @@
+id = "gpt-image-2-6-flare-edit"
+name = "GPT Image 2.6 Flare Edit"
+release_date = "1793836800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

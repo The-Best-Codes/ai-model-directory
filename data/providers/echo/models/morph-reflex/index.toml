@@ -1,0 +1,16 @@
+id = "morph/reflex"
+name = "Morph: Reflex"
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.002
+input = 0.042
+output = 0

@@ -1,0 +1,11 @@
+id = "elevenlabs/eleven-v3"
+name = "ElevenLabs: Eleven v3"
+open_weights = false
+release_date = "1791386272"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

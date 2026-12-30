@@ -3,12 +3,12 @@ name = "ionos/qwen/qwen3.5-9b"
 
 [features]
 attachment = true
-tool_call = false
+reasoning = true
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.106816024
-output = 0.160224036
+input = 0.1068
+output = 0.1602

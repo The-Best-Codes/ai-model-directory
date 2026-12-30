@@ -14,7 +14,7 @@ context = 128000
 output = 16384
 
 [modalities]
-input = [ "audio", "text" ]
+input = [ "audio", "file", "text" ]
 output = [ "audio", "text" ]
 
 [pricing]

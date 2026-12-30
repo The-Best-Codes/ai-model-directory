@@ -2,6 +2,9 @@ id = "stable-audio"
 name = "Stable Audio"
 release_date = "1764892800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "audio" ]

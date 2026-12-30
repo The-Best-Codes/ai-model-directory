@@ -1,0 +1,7 @@
+id = "sentence-transformers/all-MiniLM-L6-v2"
+name = "sentence-transformers/all-MiniLM-L6-v2"
+open_weights = true
+release_date = "1646263745"
+
+[modalities]
+input = [ "text" ]

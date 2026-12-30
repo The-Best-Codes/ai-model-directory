@@ -1,6 +1,5 @@
 id = "gpt-6-luna"
 name = "gpt-6-luna"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 272000
 input = 272000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01001644
-input = 0.1001644
-output = 0.500822
+cache_read = 0.00999607
+input = 0.09996065
+output = 0.49980325

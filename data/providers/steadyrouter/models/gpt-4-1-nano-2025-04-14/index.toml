@@ -1,8 +1,16 @@
 id = "gpt-4.1-nano-2025-04-14"
 name = "gpt-4.1-nano-2025-04-14"
 
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.024024851004
-cache_write = 0.12012425502
-input = 0.096099404016
-output = 0.384397616064
+cache_read = 0.022
+cache_write = 0.11
+input = 0.088
+output = 0.352

@@ -1,0 +1,23 @@
+id = "qwen/qwen-flash-character"
+name = "Qwen Flash Character"
+release_date = "1768262400"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0205861251391
+cache_write = 0.0257326564239
+input = 0.0205861251391
+output = 0.123516750835

@@ -1,0 +1,11 @@
+id = "fish-audio/s2-pro"
+name = "Fish Audio: S2 Pro"
+open_weights = false
+release_date = "1785353734"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

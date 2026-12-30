@@ -1,6 +1,5 @@
 id = "radixark/daisyrose-27b"
 name = "RadixArk: DaisyRose 27B"
-release_date = "1797520150"
 
 [features]
 attachment = true
@@ -11,7 +10,6 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text" ]

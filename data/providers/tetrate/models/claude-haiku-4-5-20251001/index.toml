@@ -1,10 +1,12 @@
 id = "claude-haiku-4-5-20251001"
-name = "claude-haiku-4-5-20251001"
-release_date = "1761101814"
+knowledge_cutoff = "1738368000"
+name = "Claude Haiku 4.5 (20251001)"
+release_date = "1760486400"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]
@@ -12,7 +14,8 @@ context = 200000
 output = 64000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.1

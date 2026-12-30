@@ -1,20 +1,16 @@
 id = "zai-org/autoglm-phone-9b-multilingual"
 last_updated = "1798515777"
 name = "zai-org/autoglm-phone-9b-multilingual"
-release_date = "1767862927"
+release_date = "1765411200"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.036
 output = 0.143

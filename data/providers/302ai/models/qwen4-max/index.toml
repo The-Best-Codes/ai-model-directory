@@ -1,17 +1,16 @@
 id = "qwen4-max"
 last_updated = "1795599669"
 name = "qwen4-max"
-release_date = "1794896370"
+release_date = "1794873600"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text", "video" ]
-output = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.075

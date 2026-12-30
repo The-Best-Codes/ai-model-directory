@@ -1,5 +1,6 @@
 id = "thedrummer/skyfall-36b-v2"
 name = "Skyfall 36B V2"
+release_date = "1741636566"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.325

@@ -1,10 +1,8 @@
 id = "qwen-max-0125"
-name = "qwen-max-0125"
+name = "Qwen Max 0125"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.38

@@ -1,0 +1,7 @@
+id = "perplexity-ai/pplx-embed-v1-4b"
+name = "perplexity-ai/pplx-embed-v1-4b"
+open_weights = true
+release_date = "1768914923"
+
+[modalities]
+input = [ "text" ]

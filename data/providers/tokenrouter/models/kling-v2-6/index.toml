@@ -1,12 +1,5 @@
 id = "kling-v2-6"
 name = "kling-v2-6"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "video" ]
-
-[pricing]
-output = 3.36

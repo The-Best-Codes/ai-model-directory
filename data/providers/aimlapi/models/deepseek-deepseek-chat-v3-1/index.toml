@@ -2,10 +2,21 @@ id = "deepseek/deepseek-chat-v3.1"
 name = "DeepSeek V3.1"
 release_date = "1756339200"
 
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 128000
 output = 8000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.2116
+input = 0.529
+output = 1.587
+reasoning = 1.587

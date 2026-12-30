@@ -1,5 +1,5 @@
 name = "Google"
-website = "https://ai.google.dev"
+website = "https://aistudio.google.com/docs"
 apiBaseUrl = "https://generativelanguage.googleapis.com/v1beta/openai/"
 
 [aiSdk]

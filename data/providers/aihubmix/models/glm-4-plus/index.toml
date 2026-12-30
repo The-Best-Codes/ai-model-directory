@@ -1,10 +1,8 @@
 id = "glm-4-plus"
-name = "glm-4-plus"
+name = "GLM 4 Plus"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 8

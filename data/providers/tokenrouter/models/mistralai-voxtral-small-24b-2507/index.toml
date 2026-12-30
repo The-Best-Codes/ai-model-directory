@@ -2,10 +2,10 @@ id = "mistralai/voxtral-small-24b-2507"
 name = "mistralai/voxtral-small-24b-2507"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]

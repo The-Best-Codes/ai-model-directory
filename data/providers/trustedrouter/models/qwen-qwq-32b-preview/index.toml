@@ -1,12 +1,9 @@
 id = "qwen/qwq-32b-preview"
-name = "QwQ 32B Preview"
+name = "Qwen/QwQ-32B-Preview"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

@@ -1,5 +1,7 @@
 id = "deepseek-v3-0324"
+knowledge_cutoff = "1756684800"
 name = "deepseek-v3-0324"
+open_weights = true
 release_date = "1742774400"
 
 [features]
@@ -9,8 +11,6 @@ tool_call = true
 
 [limit]
 context = 128000
-input = 163800
-output = 163840
 
 [modalities]
 input = [ "file", "text" ]

@@ -1,7 +1,0 @@
-id = "pixelcut/video-background-removal"
-name = "Pixelcut Video Background Removal"
-release_date = "1781199322"
-
-[modalities]
-input = [ "text", "video" ]
-output = [ "video" ]

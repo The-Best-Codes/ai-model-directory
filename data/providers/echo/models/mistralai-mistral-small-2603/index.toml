@@ -1,0 +1,24 @@
+id = "mistralai/mistral-small-2603"
+knowledge_cutoff = "1748736000"
+name = "Mistral: Mistral Small 4"
+open_weights = true
+release_date = "1773619200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015
+input = 0.15
+output = 0.6

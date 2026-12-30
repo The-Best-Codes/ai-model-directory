@@ -4,5 +4,4 @@ id = "gemini-3.5-flash"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

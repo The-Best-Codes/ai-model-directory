@@ -1,0 +1,9 @@
+id = "riverflow-2-fast"
+name = "Riverflow 2 Fast"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

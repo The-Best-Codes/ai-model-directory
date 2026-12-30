@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen3.8-flash"
 name = "Qwen: Qwen3.8 Flash"
-release_date = "1788039863"
 
 [features]
 attachment = true

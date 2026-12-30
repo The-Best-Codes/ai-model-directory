@@ -1,12 +1,12 @@
 id = "elephant-1"
 name = "Elephant 1"
+release_date = "1792622577"
 
 [features]
 attachment = true
 
 [limit]
 context = 16384
-output = 14745
 
 [modalities]
 input = [ "image", "text" ]

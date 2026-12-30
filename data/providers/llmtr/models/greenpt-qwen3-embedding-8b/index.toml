@@ -1,9 +1,8 @@
 id = "greenpt/qwen3-embedding-8b"
 name = "Qwen3 Embedding 8B"
-release_date = "1788950360"
 
 [features]
-attachment = true
+attachment = false
 
 [limit]
 context = 32000

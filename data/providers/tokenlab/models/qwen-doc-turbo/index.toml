@@ -1,10 +1,9 @@
 id = "qwen-doc-turbo"
-name = "qwen-doc-turbo"
+name = "Qwen-Doc-Turbo"
 release_date = "1753228800"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = false
 tool_call = false
 

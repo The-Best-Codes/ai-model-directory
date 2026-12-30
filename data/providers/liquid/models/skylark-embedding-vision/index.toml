@@ -1,11 +1,9 @@
 id = "skylark-embedding-vision"
 name = "skylark-embedding-vision"
-release_date = "1798526172"
 
 [limit]
 context = 8000
 input = 8000
-output = 8000
 
 [modalities]
 input = [ "text" ]

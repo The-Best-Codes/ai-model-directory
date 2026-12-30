@@ -1,0 +1,24 @@
+id = "xiaomi/mimo-v2.6-pro"
+knowledge_cutoff = "1790035200"
+name = "Xiaomi: MiMo-V2.6-Pro"
+open_weights = false
+release_date = "1790035200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0036
+input = 0.435
+output = 0.87

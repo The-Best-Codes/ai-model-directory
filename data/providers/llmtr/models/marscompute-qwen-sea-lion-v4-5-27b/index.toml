@@ -1,9 +1,11 @@
 id = "marscompute/qwen-sea-lion-v4.5-27b"
 name = "Qwen-SEA-LION-v4.5-27B-IT"
-release_date = "1793350709"
 
 [features]
 attachment = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 8192

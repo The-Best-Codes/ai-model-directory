@@ -1,0 +1,9 @@
+id = "prunaai:1@1"
+name = "P-Image"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

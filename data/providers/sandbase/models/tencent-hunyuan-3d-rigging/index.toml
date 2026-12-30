@@ -2,5 +2,5 @@ id = "tencent/hunyuan-3d/rigging"
 name = "Hunyuan 3D Rigging"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

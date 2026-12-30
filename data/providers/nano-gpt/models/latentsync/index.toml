@@ -1,0 +1,9 @@
+id = "latentsync"
+name = "LatentSync"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

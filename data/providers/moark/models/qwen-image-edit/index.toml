@@ -1,11 +1,11 @@
 id = "Qwen-Image-Edit"
-last_updated = "1792581847"
 name = "Qwen-Image-Edit"
+open_weights = true
 release_date = "1755690336"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

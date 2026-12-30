@@ -4,6 +4,9 @@ name = "deepseek-v4-pro"
 [features]
 attachment = false
 
+[limit]
+context = 1000000
+
 [modalities]
 input = [ "text" ]
 output = [ "text" ]

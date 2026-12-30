@@ -1,6 +1,6 @@
 id = "sam3"
-last_updated = "1792581847"
 name = "sam3"
+open_weights = true
 release_date = "1767000755"
 
 [features]
@@ -8,4 +8,4 @@ attachment = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]

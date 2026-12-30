@@ -1,5 +1,13 @@
 id = "claude-opus-4.6"
-name = "claude-opus-4.6"
+name = "Claude Opus 4.6"
 
 [features]
 tool_call = true
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.2
+output = 1

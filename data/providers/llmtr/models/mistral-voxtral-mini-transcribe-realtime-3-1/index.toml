@@ -1,10 +1,9 @@
 id = "mistral/voxtral-mini-transcribe-realtime-3-1"
 name = "Voxtral Mini Transcribe Realtime 3.1"
-release_date = "1798281770"
 
 [features]
 attachment = true
 
 [modalities]
-input = [ "audio", "text" ]
+input = [ "audio" ]
 output = [ "text" ]

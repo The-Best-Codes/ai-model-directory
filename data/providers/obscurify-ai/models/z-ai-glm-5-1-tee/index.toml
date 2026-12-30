@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.1:tee"
 name = "GLM 5.1 (TEE)"
+release_date = "1775578025"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 202752
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.4056

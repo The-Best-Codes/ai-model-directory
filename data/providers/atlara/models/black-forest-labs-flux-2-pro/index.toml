@@ -1,0 +1,6 @@
+id = "black-forest-labs/flux.2-pro"
+name = "black-forest-labs/flux.2-pro"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

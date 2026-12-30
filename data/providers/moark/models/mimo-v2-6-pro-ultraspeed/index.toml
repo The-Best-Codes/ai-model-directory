@@ -1,19 +1,21 @@
 id = "MiMo-V2.6-Pro-UltraSpeed"
-last_updated = "1795576961"
 name = "MiMo-V2.6-Pro-UltraSpeed"
 release_date = "1795576961"
 
 [features]
 attachment = false
+temperature = true
 tool_call = true
 
 [limit]
-output = 128000
+context = 1048576
+output = 131072
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 4.4878302
-output = 8.9756604
+cache_read = 0.029929268
+input = 3.59151216
+output = 7.18302432

@@ -1,0 +1,10 @@
+id = "scaledown/toolcall-fast:free"
+name = "Toolcall Fast"
+release_date = "1797356898"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

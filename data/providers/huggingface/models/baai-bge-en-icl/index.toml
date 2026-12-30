@@ -1,0 +1,7 @@
+id = "BAAI/bge-en-icl"
+name = "BAAI/bge-en-icl"
+open_weights = true
+release_date = "1721900254"
+
+[modalities]
+input = [ "text" ]

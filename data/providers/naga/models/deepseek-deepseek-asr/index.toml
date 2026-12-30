@@ -1,0 +1,13 @@
+id = "deepseek/deepseek-asr"
+name = "DeepSeek ASR"
+release_date = "1794528000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

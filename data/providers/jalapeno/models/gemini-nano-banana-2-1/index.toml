@@ -1,10 +1,11 @@
 id = "Gemini-Nano-Banana-2.1"
 name = "Gemini-Nano-Banana-2.1"
-release_date = "1796372425"
-
-[limit]
-context = 1048576
+release_date = "1791244800"
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "image", "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

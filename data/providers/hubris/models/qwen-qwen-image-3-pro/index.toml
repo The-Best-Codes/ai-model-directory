@@ -1,0 +1,13 @@
+id = "qwen/qwen-image-3-pro"
+name = "Qwen: Qwen Image 3 Pro"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

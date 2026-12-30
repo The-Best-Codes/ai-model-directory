@@ -1,0 +1,9 @@
+id = "HeartMuLa"
+name = "HeartMuLa"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

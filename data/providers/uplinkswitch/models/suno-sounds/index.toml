@@ -1,0 +1,5 @@
+id = "suno-sounds"
+name = "Suno Sounds"
+
+[modalities]
+input = [ "text" ]

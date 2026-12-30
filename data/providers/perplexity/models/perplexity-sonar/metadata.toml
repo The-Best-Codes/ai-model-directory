@@ -1,1 +1,1 @@
-extends = { path = "openrouter/models/perplexity-sonar" }
+extends = { path = "openrouter/models/perplexity-sonar", omit = ["features.tool_call", "features.structured_output", "limit.output"] }

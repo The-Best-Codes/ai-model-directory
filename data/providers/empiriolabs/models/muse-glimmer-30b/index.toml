@@ -1,5 +1,6 @@
 id = "muse-glimmer-30b"
 name = "Muse Glimmer 30B"
+open_weights = true
 release_date = "1786320000"
 
 [features]

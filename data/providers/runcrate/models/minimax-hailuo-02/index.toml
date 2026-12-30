@@ -1,7 +1,6 @@
 id = "minimax/hailuo-02"
 name = "Hailuo 02"
-release_date = "1776905959"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

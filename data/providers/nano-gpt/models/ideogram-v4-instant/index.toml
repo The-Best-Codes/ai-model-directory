@@ -1,0 +1,9 @@
+id = "ideogram/v4/instant"
+name = "Ideogram V4 Instant"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

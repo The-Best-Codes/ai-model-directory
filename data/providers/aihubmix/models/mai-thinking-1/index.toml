@@ -1,5 +1,8 @@
 id = "mai-thinking-1"
-name = "mai-thinking-1"
+last_updated = "1786492800"
+name = "Mai Thinking 1"
+open_weights = false
+release_date = "1786492800"
 
 [features]
 attachment = false
@@ -9,9 +12,11 @@ tool_call = true
 
 [limit]
 context = 256000
+output = 64000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 2

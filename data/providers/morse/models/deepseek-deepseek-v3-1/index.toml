@@ -1,7 +1,6 @@
 id = "deepseek/deepseek-v3.1"
 name = "DeepSeek V3.1"
 open_weights = true
-release_date = "1794355200"
 
 [features]
 attachment = false

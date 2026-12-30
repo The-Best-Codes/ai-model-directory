@@ -1,20 +1,19 @@
 id = "deepinfra/openai/gpt-oss-120b-Ultra"
-name = "deepinfra/openai/gpt-oss-120b-Ultra"
-release_date = "1788139672"
+name = "openai/gpt-oss-120b-Ultra"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = false
 tool_call = true
 
 [limit]
 context = 131072
-output = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.2
 output = 0.95

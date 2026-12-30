@@ -1,0 +1,9 @@
+id = "atomix-xl"
+name = "Atomix XL"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

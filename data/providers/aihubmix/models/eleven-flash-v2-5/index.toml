@@ -1,11 +1,9 @@
 id = "eleven_flash_v2_5"
-name = "eleven_flash_v2_5"
+name = "Eleven Flash v2.5"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "audio" ]

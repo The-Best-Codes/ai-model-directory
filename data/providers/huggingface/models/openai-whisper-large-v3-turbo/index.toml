@@ -1,0 +1,8 @@
+id = "openai/whisper-large-v3-turbo"
+name = "openai/whisper-large-v3-turbo"
+open_weights = true
+release_date = "1727768368"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

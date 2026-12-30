@@ -1,0 +1,7 @@
+id = "Lightricks/LTX-HDR"
+name = "Lightricks/LTX-HDR"
+release_date = "1794090914"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

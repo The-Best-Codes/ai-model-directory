@@ -1,6 +1,7 @@
 id = "leonardo/lucid-origin"
 name = "lucid-origin"
 open_weights = false
+release_date = "1756080000"
 
 [features]
 attachment = false

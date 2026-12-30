@@ -1,0 +1,5 @@
+id = "pruna/p-video-2"
+name = "pruna/p-video-2"
+
+[modalities]
+output = [ "video" ]

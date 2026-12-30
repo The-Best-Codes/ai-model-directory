@@ -1,5 +1,6 @@
 id = "minimax/minimax-m4"
 name = "MiniMax M4"
+release_date = "1796311489"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.065

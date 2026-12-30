@@ -3,6 +3,7 @@ name = "Gemini 3.8 Flash"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

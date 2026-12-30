@@ -1,6 +1,5 @@
 id = "mistralai/mistral-5-nano"
 name = "Mistral: Mistral 5 Nano"
-release_date = "1798389564"
 
 [features]
 attachment = true

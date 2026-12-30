@@ -1,5 +1,6 @@
 id = "thedrummer/cydonia-24b-v4.1"
 name = "Cydonia 24B V4.1"
+release_date = "1758931878"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.195

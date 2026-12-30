@@ -2,11 +2,11 @@ id = "kitani/morgana-v1.2"
 name = "Morgana v1.2"
 
 [features]
-attachment = true
+attachment = false
 reasoning = false
 temperature = false
 tool_call = false
 
 [modalities]
-input = [ "image" ]
-output = [ "text" ]
+input = [ "text" ]
+output = [ "image" ]

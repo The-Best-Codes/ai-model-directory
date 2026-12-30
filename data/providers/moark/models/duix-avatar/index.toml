@@ -1,11 +1,10 @@
 id = "Duix-Avatar"
-last_updated = "1792582142"
 name = "Duix-Avatar"
 release_date = "1782835200"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "video" ]
 output = [ "video" ]

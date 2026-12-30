@@ -1,11 +1,7 @@
 id = "google/gemini-2.5-flash-image"
 name = "google/gemini-2.5-flash-image"
 
-[features]
-attachment = true
-
 [modalities]
-input = [ "image", "text" ]
 output = [ "image", "text" ]
 
 [pricing]

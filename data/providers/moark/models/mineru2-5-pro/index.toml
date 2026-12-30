@@ -1,5 +1,4 @@
 id = "MinerU2.5-Pro"
-last_updated = "1792581847"
 name = "MinerU2.5-Pro"
 release_date = "1784806764"
 
@@ -10,5 +9,5 @@ attachment = true
 context = 8000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image" ]
 output = [ "text" ]

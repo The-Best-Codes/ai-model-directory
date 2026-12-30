@@ -30,7 +30,7 @@ const apiModelSchema = z.object({
   supported_parameters: z.array(z.string()).nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const joingonkaProvider: ProviderDefinition = {
   name: "joingonka",

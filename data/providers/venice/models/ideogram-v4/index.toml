@@ -1,0 +1,10 @@
+id = "ideogram-v4"
+name = "Ideogram V4"
+release_date = "1780444800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

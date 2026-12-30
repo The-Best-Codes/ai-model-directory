@@ -1,0 +1,9 @@
+id = "vosr2/image"
+name = "VOSR2 Image Upscaler"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

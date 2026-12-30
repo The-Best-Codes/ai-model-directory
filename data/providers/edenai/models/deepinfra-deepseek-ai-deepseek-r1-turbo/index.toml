@@ -1,6 +1,5 @@
 id = "deepinfra/deepseek-ai/DeepSeek-R1-Turbo"
 name = "deepinfra/deepseek-ai/DeepSeek-R1-Turbo"
-release_date = "1780377273"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = true
 [limit]
 context = 40960
 input = 40960
-output = 40960
 
 [modalities]
 input = [ "text" ]

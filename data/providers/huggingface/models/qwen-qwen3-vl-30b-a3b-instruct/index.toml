@@ -1,5 +1,6 @@
 id = "Qwen/Qwen3-VL-30B-A3B-Instruct"
 name = "Qwen/Qwen3-VL-30B-A3B-Instruct"
+open_weights = true
 release_date = "1759229521"
 
 [features]

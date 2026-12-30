@@ -1,7 +1,20 @@
 id = "MiniMax-H3-Image"
-name = "MiniMax-H3-Image"
+name = "MiniMax: MiniMax H3 Image"
+open_weights = true
+release_date = "1794340143"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 4096
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

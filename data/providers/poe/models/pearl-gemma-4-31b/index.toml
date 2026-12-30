@@ -1,12 +1,8 @@
 id = "pearl-gemma-4-31b"
 name = "Pearl-Gemma-4-31B"
-release_date = "1778889155"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32768

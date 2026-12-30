@@ -1,13 +1,9 @@
 id = "google/gemma-4-31b-it-nvfp4"
-name = "Gemma 4 31B IT NVFP4"
+name = "nvidia/Gemma-4-31B-IT-NVFP4"
 open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 262144

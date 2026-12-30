@@ -1,14 +1,10 @@
 id = "Qwen/Qwen3-Embedding-0.6B"
 name = "Qwen/Qwen3-Embedding-0.6B"
+open_weights = true
 release_date = "1751402417"
-
-[features]
-attachment = false
-reasoning = false
 
 [limit]
 context = 32768
-output = 32768
 
 [modalities]
 input = [ "text" ]

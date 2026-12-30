@@ -1,13 +1,9 @@
 id = "openai/gpt-oss-safeguard-20b"
-name = "GPT OSS Safeguard 20B"
+name = "gpt-oss-safeguard-20b"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 128000

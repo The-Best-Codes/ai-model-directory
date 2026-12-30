@@ -3,10 +3,7 @@ name = "Kimi K2.8 (256K Context)"
 
 [limit]
 context = 1000000
+input = 256000
 
 [modalities]
 output = [ "text" ]
-
-[pricing]
-input = 0.192
-output = 16

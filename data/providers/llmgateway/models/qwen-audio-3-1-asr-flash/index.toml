@@ -3,19 +3,15 @@ name = "Qwen-Audio-3.1-ASR Flash"
 release_date = "1796601600"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
-structured_output = true
-temperature = true
-tool_call = true
+structured_output = false
+tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.15
 output = 0.47
-reasoning = 0

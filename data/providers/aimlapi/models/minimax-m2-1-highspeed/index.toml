@@ -2,10 +2,20 @@ id = "minimax/m2-1-highspeed"
 name = "MiniMax M2.1 Highspeed"
 release_date = "1776124800"
 
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 204800
-output = 204800
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.6
+input = 0.6
+output = 2.4
+reasoning = 2.4

@@ -1,2 +1,5 @@
 id = "doubao-seedance-1-5-pro"
-name = "豆包视频"
+name = "doubao-seedance-1-5-pro"
+
+[modalities]
+output = [ "video" ]

@@ -1,2 +1,5 @@
 id = "grok-imagine-image-lite"
 name = "grok-imagine-image-lite"
+
+[modalities]
+output = [ "image" ]

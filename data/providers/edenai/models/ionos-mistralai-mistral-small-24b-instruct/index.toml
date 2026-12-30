@@ -1,6 +1,5 @@
 id = "ionos/mistralai/Mistral-Small-24B-Instruct"
 name = "ionos/mistralai/Mistral-Small-24B-Instruct"
-release_date = "1786647205"
 
 [features]
 attachment = true
@@ -17,5 +16,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.106769963047
-output = 0.320309889141
+input = 0.106950041497
+output = 0.32085012449

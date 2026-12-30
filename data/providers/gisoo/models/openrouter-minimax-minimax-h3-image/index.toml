@@ -1,13 +1,11 @@
 id = "openrouter/minimax/minimax-h3-image"
 name = "MiniMax: MiniMax H3 Image"
-release_date = "1794370213"
 
 [limit]
 context = 4096
-output = 3686
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

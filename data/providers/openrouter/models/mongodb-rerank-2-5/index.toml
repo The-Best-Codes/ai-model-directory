@@ -1,0 +1,17 @@
+id = "mongodb/rerank-2.5"
+name = "VoyageAI by MongoDB: rerank-2.5"
+open_weights = false
+release_date = "1785188630"
+
+[features]
+attachment = false
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.05
+output = 0

@@ -1,5 +1,6 @@
 id = "harness-hub/inkling-2-mini-pi-adapted"
 name = "Inkling 2 Mini pi-adapted"
+open_weights = true
 
 [features]
 attachment = false

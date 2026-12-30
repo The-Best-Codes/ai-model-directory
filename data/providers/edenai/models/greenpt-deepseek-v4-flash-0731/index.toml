@@ -1,7 +1,6 @@
 id = "greenpt/deepseek-v4-flash-0731"
 name = "greenpt/deepseek-v4-flash-0731"
 open_weights = true
-release_date = "1791839241"
 
 [features]
 attachment = false
@@ -17,6 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0427079852188
-input = 0.384371866969
-output = 1.54816446418
+cache_read = 0.0427800165986
+input = 0.385020149388
+output = 1.5507756017

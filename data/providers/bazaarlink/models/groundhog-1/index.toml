@@ -1,12 +1,12 @@
 id = "groundhog-1"
 name = "Groundhog 1"
+release_date = "1795210420"
 
 [features]
 attachment = true
 
 [limit]
 context = 131072
-output = 117964
 
 [modalities]
 input = [ "image", "text" ]

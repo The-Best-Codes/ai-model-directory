@@ -1,6 +1,5 @@
 id = "openrouter/perceptron/perceptron-mk1.5"
 name = "Perceptron: Perceptron Mk1.5"
-release_date = "1790395803"
 
 [features]
 attachment = true

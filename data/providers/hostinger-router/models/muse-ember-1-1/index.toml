@@ -1,6 +1,5 @@
 id = "muse-ember-1.1"
 name = "Muse Ember 1.1"
-release_date = "1797252822"
 
 [features]
 attachment = true
@@ -16,9 +15,3 @@ output = 524288
 [modalities]
 input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0
-cache_write = 0
-input = 0
-output = 0

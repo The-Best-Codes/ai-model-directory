@@ -1,0 +1,9 @@
+id = "mureka-ai/mureka-v7.6/recognize-song"
+name = "Mureka Recognize Song"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

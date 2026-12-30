@@ -1,6 +1,5 @@
 id = "tensorx/minimax/minimax-m3"
 name = "tensorx/minimax/minimax-m3"
-release_date = "1787003349"
 
 [features]
 attachment = true

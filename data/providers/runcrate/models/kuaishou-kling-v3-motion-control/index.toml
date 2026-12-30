@@ -1,7 +1,6 @@
 id = "kuaishou/kling-v3-motion-control"
 name = "Kling 3 Motion Control"
-release_date = "1778611743"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text", "video" ]
 output = [ "video" ]

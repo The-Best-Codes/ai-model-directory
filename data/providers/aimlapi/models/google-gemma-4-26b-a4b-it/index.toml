@@ -2,10 +2,21 @@ id = "google/gemma-4-26b-a4b-it"
 name = "Gemma 4 26B A4B IT"
 release_date = "1782172800"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+
 [limit]
 context = 262144
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.1058
+input = 0.1587
+output = 0.6348
+reasoning = 0.6348

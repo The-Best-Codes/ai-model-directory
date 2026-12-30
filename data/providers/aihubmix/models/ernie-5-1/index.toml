@@ -1,18 +1,23 @@
 id = "ernie-5.1"
-name = "ernie-5.1"
+last_updated = "1778371200"
+name = "ERNIE 5.1"
+open_weights = false
+release_date = "1778371200"
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
 tool_call = true
 
 [limit]
 context = 119000
+output = 65536
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
+cache_read = 0.5634
 input = 0.5634
 output = 2.5353

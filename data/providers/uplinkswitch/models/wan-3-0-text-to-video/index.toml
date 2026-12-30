@@ -1,0 +1,6 @@
+id = "wan-3.0-text-to-video"
+name = "Wan 3.0 Text to Video"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

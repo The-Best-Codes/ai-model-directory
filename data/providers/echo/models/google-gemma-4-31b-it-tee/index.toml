@@ -1,0 +1,20 @@
+id = "google/gemma-4-31b-it:tee"
+name = "Google: Gemma 4 31B (TEE)"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05664
+input = 0.096
+output = 0.296

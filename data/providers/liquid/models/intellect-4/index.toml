@@ -1,6 +1,5 @@
 id = "intellect-4"
 name = "intellect-4"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0999941
-input = 0.0999941
-output = 0.3999764
+cache_read = 0.10000255
+input = 0.10000255
+output = 0.4000102

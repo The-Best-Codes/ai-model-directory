@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-4.1"
 name = "OpenAI: GPT-4.1"
-release_date = "1788039866"
 
 [features]
 attachment = true

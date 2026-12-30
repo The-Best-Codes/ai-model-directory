@@ -1,10 +1,9 @@
 id = "qwen3.5-ocr"
-name = "qwen3.5-ocr"
+name = "Qwen3.5-OCR"
 release_date = "1781568000"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 tool_call = false
 

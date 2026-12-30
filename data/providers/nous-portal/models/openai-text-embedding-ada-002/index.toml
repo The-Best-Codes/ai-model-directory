@@ -1,17 +1,13 @@
 id = "openai/text-embedding-ada-002"
 name = "OpenAI: Text Embedding Ada 002"
+open_weights = false
 release_date = "1761865798"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192
-output = 7372
 
 [modalities]
 input = [ "text" ]

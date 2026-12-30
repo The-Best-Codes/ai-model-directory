@@ -1,6 +1,5 @@
 id = "deepinfra/openai/gpt-oss-120b-Turbo"
 name = "deepinfra/openai/gpt-oss-120b-Turbo"
-release_date = "1782119040"
 
 [features]
 attachment = false

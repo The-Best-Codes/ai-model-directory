@@ -1,3 +1,11 @@
 id = "meituan-longcat/LongCat-Flash-Lite:auto"
-name = "meituan-longcat/LongCat-Flash-Lite:auto"
-release_date = "1770396434"
+name = "LongCat-Flash-Lite:auto"
+open_weights = true
+release_date = "1769624536"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

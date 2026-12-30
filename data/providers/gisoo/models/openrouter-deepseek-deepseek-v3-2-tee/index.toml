@@ -1,6 +1,5 @@
 id = "openrouter/deepseek/deepseek-v3.2:tee"
 name = "DeepSeek: DeepSeek V3.2 (TEE)"
-release_date = "1798344618"
 
 [features]
 attachment = false
@@ -17,6 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.456172
-input = 2.172245
-output = 7.189825
+cache_read = 0.198868
+input = 0.397735
+output = 0.642495

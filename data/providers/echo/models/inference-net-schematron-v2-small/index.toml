@@ -1,0 +1,22 @@
+id = "inference-net/schematron-v2-small"
+name = "Inference.net: Schematron V2 Small"
+open_weights = true
+release_date = "1789171200"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.05
+output = 0.23

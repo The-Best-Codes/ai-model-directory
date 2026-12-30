@@ -1,6 +1,5 @@
 id = "qwen3.8-27b-uncensored-fast"
 name = "qwen3.8-27b-uncensored-fast"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048576
 input = 1048576
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.21968804
-input = 0.998582
-output = 2.995746
+cache_read = 0.21991827
+input = 0.9996285
+output = 2.9988855

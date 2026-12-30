@@ -2,10 +2,19 @@ id = "deepseek/deepseek-r1"
 name = "DeepSeek Reasoner V3.1"
 release_date = "1756339200"
 
+[features]
+attachment = true
+
 [limit]
 context = 128000
 output = 64000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.3703
+input = 0.604118
+output = 2.418588
+reasoning = 2.418588

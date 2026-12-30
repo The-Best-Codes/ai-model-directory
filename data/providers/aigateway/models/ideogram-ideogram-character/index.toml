@@ -1,7 +1,5 @@
 id = "ideogram/ideogram-character"
 name = "Ideogram V3 Character"
-open_weights = true
-release_date = "1792454400"
 
 [features]
 attachment = true

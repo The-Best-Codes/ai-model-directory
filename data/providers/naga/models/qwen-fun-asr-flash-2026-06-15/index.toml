@@ -1,0 +1,13 @@
+id = "qwen/fun-asr-flash-2026-06-15"
+name = "Fun-ASR Flash (2026-06-15)"
+release_date = "1781654400"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

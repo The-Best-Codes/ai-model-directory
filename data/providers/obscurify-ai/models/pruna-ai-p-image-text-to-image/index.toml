@@ -1,0 +1,10 @@
+id = "pruna-ai/p-image/text-to-image"
+name = "P-Image"
+release_date = "1778544000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

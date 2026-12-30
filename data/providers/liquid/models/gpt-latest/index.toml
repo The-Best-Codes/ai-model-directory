@@ -1,6 +1,5 @@
 id = "gpt-latest"
 name = "gpt-latest"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 272000
 input = 272000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.4002376
-input = 8.004752
-output = 40.02376
+cache_read = 0.400337
+input = 8.00674
+output = 40.0337

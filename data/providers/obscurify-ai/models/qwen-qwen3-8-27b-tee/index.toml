@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-27b:tee"
 name = "Qwen3.8 27B (TEE)"
+release_date = "1786722910"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.021216

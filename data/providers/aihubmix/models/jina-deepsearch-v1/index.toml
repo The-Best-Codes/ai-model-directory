@@ -1,17 +1,16 @@
 id = "jina-deepsearch-v1"
-name = "jina-deepsearch-v1"
+name = "Jina Deepsearch V1"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-tool_call = false
 
 [limit]
 context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.05

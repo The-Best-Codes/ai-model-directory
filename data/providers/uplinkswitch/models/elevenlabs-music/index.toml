@@ -1,0 +1,5 @@
+id = "elevenlabs-music"
+name = "Eleven Music"
+
+[modalities]
+input = [ "text" ]

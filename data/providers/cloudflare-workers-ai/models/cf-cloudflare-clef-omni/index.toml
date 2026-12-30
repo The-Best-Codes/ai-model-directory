@@ -1,16 +1,15 @@
 id = "@cf/cloudflare/clef-omni"
 name = "clef-omni"
+open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-tool_call = false
 
 [limit]
 context = 64000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

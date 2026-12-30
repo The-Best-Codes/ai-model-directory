@@ -1,6 +1,5 @@
 id = "thedrummer/cydonia-24b-v4.1"
 name = "TheDrummer: Cydonia 24B V4.1"
-release_date = "1797275438"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = false
 
 [limit]
 context = 131072
-output = 117964
 
 [modalities]
 input = [ "text" ]

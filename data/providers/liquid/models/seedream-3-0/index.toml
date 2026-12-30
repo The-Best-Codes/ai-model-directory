@@ -1,11 +1,9 @@
 id = "seedream-3.0"
 name = "seedream-3.0"
-release_date = "1798526172"
 
 [limit]
 context = 32001
 input = 32001
-output = 1
 
 [modalities]
 input = [ "text" ]

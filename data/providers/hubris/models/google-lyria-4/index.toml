@@ -1,6 +1,5 @@
 id = "google/lyria-4"
 name = "Google: Lyria 4"
-release_date = "1797387911"
 
 [features]
 attachment = true

@@ -1,5 +1,8 @@
 id = "kimi-k2-thinking"
-name = "kimi-k2-thinking"
+last_updated = "1762387200"
+name = "Kimi K2 Thinking"
+open_weights = true
+release_date = "1762387200"
 
 [features]
 attachment = false
@@ -12,6 +15,7 @@ context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.137

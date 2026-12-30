@@ -1,0 +1,9 @@
+id = "bytedance/seedream-v5.0-flash/edit"
+name = "Seedream 5.0 Flash Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,10 +1,13 @@
 id = "google/lyria-4"
 name = "Lyria 4"
 
+[features]
+attachment = true
+
 [limit]
 context = 1048576
 output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "audio" ]

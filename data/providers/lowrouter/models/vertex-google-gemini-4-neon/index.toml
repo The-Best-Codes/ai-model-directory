@@ -3,6 +3,7 @@ name = "vertex/google/gemini-4-neon"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -14,5 +15,5 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 3.0503900601
-output = 15.2519492323
+input = 3
+output = 15

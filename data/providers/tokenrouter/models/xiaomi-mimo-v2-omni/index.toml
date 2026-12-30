@@ -1,11 +1,7 @@
 id = "xiaomi/mimo-v2-omni"
 name = "xiaomi/mimo-v2-omni"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

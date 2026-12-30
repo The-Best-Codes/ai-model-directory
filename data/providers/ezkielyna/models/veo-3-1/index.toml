@@ -1,2 +1,15 @@
 id = "veo-3.1"
-name = "veo-3.1"
+name = "Google: Veo 3.1"
+open_weights = false
+release_date = "1774277148"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

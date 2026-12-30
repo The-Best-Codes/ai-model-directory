@@ -1,10 +1,9 @@
 id = "unsloth/gemma-3-12b-it"
 name = "Gemma 3 12B IT"
 open_weights = true
-release_date = "1704067200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 structured_output = false
 tool_call = false
@@ -14,7 +13,7 @@ context = 131072
 output = 16384
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]

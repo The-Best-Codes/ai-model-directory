@@ -1,6 +1,6 @@
 id = "Qwen3-Embedding-4B"
-last_updated = "1792581847"
 name = "Qwen3-Embedding-4B"
+open_weights = true
 release_date = "1749203763"
 
 [features]

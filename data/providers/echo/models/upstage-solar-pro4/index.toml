@@ -1,0 +1,23 @@
+id = "upstage/solar-pro4"
+name = "Upstage: Solar Pro 4"
+open_weights = false
+release_date = "1786320000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 524288
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.15
+output = 0.6

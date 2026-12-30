@@ -1,0 +1,10 @@
+id = "inception/mercury-2.5"
+name = "Mercury 2.5"
+release_date = "1790669996"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

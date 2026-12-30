@@ -1,6 +1,6 @@
 id = "qwen3-tts"
 name = "Qwen3-TTS 1.7B"
-release_date = "1740700800"
+open_weights = true
 
 [features]
 attachment = false

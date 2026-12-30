@@ -1,15 +1,15 @@
 id = "ernie-5.5-flash-preview-free"
-name = "ernie-5.5-flash-preview-free"
+last_updated = "1794268800"
+name = "ERNIE 5.5 Flash Preview (free)"
+release_date = "1794268800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

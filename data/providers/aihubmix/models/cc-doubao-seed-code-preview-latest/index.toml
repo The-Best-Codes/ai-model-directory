@@ -1,10 +1,8 @@
 id = "cc-doubao-seed-code-preview-latest"
-name = "cc-doubao-seed-code-preview-latest"
+name = "CC Doubao Seed Code Preview"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.2

@@ -1,0 +1,9 @@
+id = "bytedance-seed/seed-audio-1-0"
+name = "ByteDance Seed: Seed Audio 1.0"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

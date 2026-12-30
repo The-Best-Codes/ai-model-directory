@@ -3,6 +3,9 @@ name = "Qwen3 Embedding 0.6B"
 open_weights = true
 release_date = "1765803500"
 
+[limit]
+context = 8000
+
 [modalities]
 input = [ "text" ]
 

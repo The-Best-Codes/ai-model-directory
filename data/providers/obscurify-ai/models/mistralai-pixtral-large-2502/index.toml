@@ -1,5 +1,6 @@
 id = "mistralai/pixtral-large-2502"
 name = "Pixtral Large 2502"
+release_date = "1795135865"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 128000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 2.6

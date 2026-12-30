@@ -1,0 +1,11 @@
+id = "microsoft/azure-llm-speech"
+name = "Microsoft: Azure LLM Speech"
+open_weights = false
+release_date = "1796172954"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

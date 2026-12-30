@@ -1,6 +1,6 @@
 id = "openai/whisper-large-v3-turbo"
 name = "OpenAI: Whisper Large v3 Turbo"
-release_date = "1780704000"
+open_weights = true
 
 [features]
 attachment = true

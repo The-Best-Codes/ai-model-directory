@@ -1,5 +1,8 @@
 id = "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16"
-name = "NVIDIA-Nemotron-3.5-Decision-8B-BF16"
+name = "NVIDIA Nemotron 3.5 Decision 8B (BF16)"
+
+[features]
+attachment = false
 
 [modalities]
 input = [ "text" ]

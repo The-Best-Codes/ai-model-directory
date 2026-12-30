@@ -1,0 +1,7 @@
+id = "Lightricks/LTX-Shot-Edit"
+name = "Lightricks/LTX-Shot-Edit"
+release_date = "1796154620"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -1,5 +1,6 @@
 id = "gemma-3-4b-it"
 name = "Gemma 3 4B"
+release_date = "1741905510"
 
 [features]
 attachment = true

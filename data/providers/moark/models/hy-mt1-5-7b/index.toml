@@ -1,10 +1,19 @@
 id = "HY-MT1.5-7B"
-last_updated = "1792581847"
 name = "HY-MT1.5-7B"
+open_weights = true
 release_date = "1767871848"
+
+[features]
+attachment = false
+temperature = true
 
 [limit]
 context = 32000
 
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
 [pricing]
-input = 0.044878302
+input = 0.044893902
+output = 0.044893902

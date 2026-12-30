@@ -1,2 +1,10 @@
 id = "seedream-4-5-251128"
-name = "seedream-4-5-251128"
+name = "Seedream 4.5"
+release_date = "1764547200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

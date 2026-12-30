@@ -1,10 +1,8 @@
 id = "deepinfra-llama-3.1-8b-instant"
-name = "deepinfra-llama-3.1-8b-instant"
+name = "Deepinfra Llama 3.1 8B Instant"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.033

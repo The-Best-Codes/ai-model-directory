@@ -1,7 +1,6 @@
 id = "recraft/v4/style/text-to-image"
 name = "Recraft V4 Styles Text to Image"
 open_weights = false
-release_date = "1792454400"
 
 [features]
 attachment = false

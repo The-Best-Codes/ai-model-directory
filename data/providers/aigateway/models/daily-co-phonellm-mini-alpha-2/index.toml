@@ -1,6 +1,6 @@
 id = "daily-co/phonellm-mini-alpha-2"
 name = "phonellm-mini-alpha-2"
-open_weights = true
+release_date = "1791849600"
 
 [features]
 attachment = false

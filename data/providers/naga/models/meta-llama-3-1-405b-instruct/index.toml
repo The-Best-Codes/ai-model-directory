@@ -1,0 +1,24 @@
+id = "meta/llama-3.1-405b-instruct"
+name = "Llama 3.1 405B Instruct"
+open_weights = true
+release_date = "1748198038"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 131000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 7.18560778635
+cache_write = 8.98200973294
+input = 7.18560778635
+output = 14.3712155727

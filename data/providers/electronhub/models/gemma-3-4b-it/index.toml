@@ -15,6 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.02
-input = 0.05
-output = 0.1
+cache_read = 0.01
+input = 0.025
+output = 0.05

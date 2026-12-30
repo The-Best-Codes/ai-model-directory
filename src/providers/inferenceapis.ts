@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { fetchJson } from "../lib/http.ts";
+import { fetchJson, fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import type { ModelModality } from "../schema.ts";
@@ -32,7 +32,7 @@ const apiModelSchema = z.object({
     .nullish(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 type ApiModel = z.infer<typeof apiModelSchema>;
 
@@ -71,11 +71,27 @@ function pricingFor(model: ApiModel) {
   });
 }
 
+function parseDisplayNames(html: string): Map<string, string> {
+  const names = new Map(
+    [
+      ...html.matchAll(
+        /<td[^>]*><a href="\/models\/([^"]+)"[^>]*>([^<&]+)<\/a>/g,
+      ),
+    ].map((match) => [match[1]!, match[2]!.trim()]),
+  );
+
+  if (names.size === 0) {
+    throw new Error("Inference APIs pricing page has no model names");
+  }
+
+  return names;
+}
+
 export const inferenceapisProvider: ProviderDefinition = {
   name: "inferenceapis",
   outputDirectory: "data/providers/inferenceapis/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson(
       "https://api.inferenceapis.com/v1/models",
@@ -91,13 +107,21 @@ export const inferenceapisProvider: ProviderDefinition = {
 
     progress?.tick(`api.inferenceapis.com/v1/models (${models.length})`, true);
 
+    const displayNames = parseDisplayNames(
+      await fetchText("https://inferenceapis.com/pricing", {
+        label: "Inference APIs pricing page error",
+      }),
+    );
+
+    progress?.tick(`inferenceapis.com/pricing (${displayNames.size})`, true);
+
     return models.map((model) => {
       const modalities = modalitiesFor(model);
       const capabilities = model.capabilities;
 
       return compactObject({
         id: model.id,
-        name: model.id,
+        name: displayNames.get(model.id) ?? model.id,
         features:
           model.type === "chat"
             ? compactObject({

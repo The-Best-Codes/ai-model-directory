@@ -1,0 +1,12 @@
+id = "canopylabs/orpheus-3b-0.1-ft"
+name = "Canopy Labs: Orpheus 3B"
+
+[features]
+attachment = false
+
+[limit]
+context = 4096
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

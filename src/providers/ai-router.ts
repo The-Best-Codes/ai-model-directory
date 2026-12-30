@@ -1,27 +1,74 @@
-import { z } from "zod";
-
-import { fetchJson } from "../lib/http.ts";
+import { markdownTables, parseScaledNumber } from "../lib/docs.ts";
+import { fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { nonNegativeNumber } from "../lib/model.ts";
+import type { ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const modelPriceSchema = z.object({
-  model: z.string(),
-  display_name: z.string().nullish(),
-  input: z.number().nullish(),
-  output: z.number().nullish(),
-  cache_write: z.number().nullish(),
-  cache_read: z.number().nullish(),
-  unit: z.literal("1M tokens"),
-  reasoning_options: z.array(z.string()).nullish(),
-});
+const requiredColumns = [
+  "Model",
+  "Input",
+  "Output",
+  "Cache write",
+  "Cache read",
+  "Reasoning effort",
+  "Unit",
+];
 
-const responseSchema = z.object({
-  data: z.object({
-    platform_currency: z.literal("USD"),
-    opencode_model_prices: z.array(modelPriceSchema),
-  }),
-});
+function toModel(row: Record<string, string>): ModelRecord {
+  const id = row["Model"];
+  const input = parseScaledNumber(row["Input"] ?? "");
+  const output = parseScaledNumber(row["Output"] ?? "");
+
+  if (
+    !id ||
+    input === undefined ||
+    output === undefined ||
+    row["Unit"] !== "1M tokens"
+  ) {
+    throw new Error(`AI-ROUTER pricing row is not readable: ${id}`);
+  }
+
+  const supportsReasoning = (row["Reasoning effort"] ?? "")
+    .split(",")
+    .some((effort) =>
+      /^(minimal|low|medium|high|xhigh|max)$/.test(effort.trim()),
+    );
+
+  return compactObject({
+    id,
+    name: id,
+    features: supportsReasoning ? { reasoning: true } : undefined,
+    pricing: compactObject({
+      input,
+      output,
+      cache_read: parseScaledNumber(row["Cache read"] ?? ""),
+      cache_write: parseScaledNumber(row["Cache write"] ?? ""),
+    }),
+  });
+}
+
+function parseModels(markdown: string): ModelRecord[] {
+  if (!/^Currency: USD$/m.test(markdown)) {
+    throw new Error("AI-ROUTER pricing page is not in USD");
+  }
+
+  const [header, ...rows] =
+    markdownTables(markdown).find(([columns]) =>
+      requiredColumns.every((column) => columns?.includes(column)),
+    ) ?? [];
+
+  if (!header || rows.length === 0) {
+    throw new Error("AI-ROUTER pricing page has no model price table");
+  }
+
+  return rows.map((row) =>
+    toModel(
+      Object.fromEntries(
+        header.map((column, index) => [column, row[index] ?? ""]),
+      ),
+    ),
+  );
+}
 
 export const aiRouterProvider: ProviderDefinition = {
   name: "ai-router",
@@ -29,32 +76,14 @@ export const aiRouterProvider: ProviderDefinition = {
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 
-    const response = await fetchJson(
-      "https://api.ai-router.dev/api/v1/payment/public/catalog",
-      { schema: responseSchema, label: "AI-ROUTER catalog API error" },
-    );
-
-    const prices = response.data.opencode_model_prices;
-
-    progress?.tick(
-      `api.ai-router.dev/api/v1/payment/public/catalog (${prices.length})`,
-      true,
-    );
-
-    return prices.map((price) =>
-      compactObject({
-        id: price.model,
-        name: price.display_name ?? price.model,
-        features: {
-          reasoning: (price.reasoning_options?.length ?? 0) > 0,
-        },
-        pricing: compactObject({
-          input: nonNegativeNumber(price.input),
-          output: nonNegativeNumber(price.output),
-          cache_read: nonNegativeNumber(price.cache_read),
-          cache_write: nonNegativeNumber(price.cache_write),
-        }),
+    const models = parseModels(
+      await fetchText("https://ai-router.dev/pricing.md", {
+        label: "AI-ROUTER pricing page error",
       }),
     );
+
+    progress?.tick(`ai-router.dev/pricing.md (${models.length})`, true);
+
+    return models;
   },
 };

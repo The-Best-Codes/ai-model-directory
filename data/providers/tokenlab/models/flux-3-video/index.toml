@@ -1,7 +1,7 @@
 id = "flux-3-video"
-name = "flux-3-video"
+name = "FLUX 3 Video"
 release_date = "1785801600"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

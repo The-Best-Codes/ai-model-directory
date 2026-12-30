@@ -1,0 +1,9 @@
+id = "p-h3-image"
+name = "P-H3 Image"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

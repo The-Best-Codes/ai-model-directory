@@ -3,18 +3,16 @@ name = "Kimi K2.7 Code HighSpeed"
 open_weights = true
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

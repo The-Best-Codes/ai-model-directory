@@ -1,0 +1,9 @@
+id = "flux-pro"
+name = "Flux Pro V1"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

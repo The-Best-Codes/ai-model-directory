@@ -1,5 +1,6 @@
 id = "sakana/fugu-max"
 name = "Fugu Max"
+release_date = "1789104771"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.325

@@ -5,17 +5,16 @@ release_date = "1765756800"
 [features]
 attachment = true
 reasoning = false
-structured_output = true
 tool_call = false
 
 [limit]
 context = 128000
-output = 128000
 
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.25
-output = 5
+input = 1.0625
+input_audio = 2.55
+output = 4.25

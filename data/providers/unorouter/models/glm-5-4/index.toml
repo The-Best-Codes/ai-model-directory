@@ -11,15 +11,14 @@ temperature = true
 tool_call = true
 
 [limit]
-context = 1000000
-input = 1000000
-output = 943718
+context = 1048576
+input = 1048576
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.03574725
-input = 0.1925
-output = 0.60500825
+cache_read = 0.013362972
+input = 0.07196
+output = 0.226163084

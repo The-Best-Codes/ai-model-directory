@@ -1,5 +1,5 @@
 id = "qwen3-asr-flash"
-name = "qwen3-asr-flash"
+name = "Qwen3 ASR Flash"
 release_date = "1757289600"
 
 [modalities]

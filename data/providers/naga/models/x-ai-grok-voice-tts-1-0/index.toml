@@ -1,0 +1,13 @@
+id = "x-ai/grok-voice-tts-1.0"
+name = "Grok Voice TTS 1.0"
+release_date = "1778805456"
+
+[features]
+attachment = false
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,9 @@
+id = "tensorx/clef"
+name = "tensorx/clef"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.24
+output = 0

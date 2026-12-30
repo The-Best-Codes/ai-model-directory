@@ -1,12 +1,8 @@
 id = "llama-4-maverick"
 name = "Llama-4-Maverick"
-release_date = "1792604752"
 
 [features]
 attachment = true
-reasoning = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 128000

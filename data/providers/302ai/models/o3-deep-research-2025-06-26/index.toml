@@ -1,7 +1,7 @@
 id = "o3-deep-research-2025-06-26"
 last_updated = "1798096198"
 name = "o3-deep-research-2025-06-26"
-release_date = "1751274568"
+release_date = "1751241600"
 
 [features]
 attachment = true
@@ -14,10 +14,9 @@ context = 200000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 2.5
-cache_write = 0
 input = 10
 output = 40

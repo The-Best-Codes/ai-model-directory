@@ -1,6 +1,5 @@
 id = "gpt-5.4-mini-eu"
 name = "GPT 5.4 mini (EU)"
-release_date = "1797327874"
 
 [features]
 attachment = true

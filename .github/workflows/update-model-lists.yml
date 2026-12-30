@@ -40,13 +40,11 @@ jobs:
           GOOGLE_VERTEX_TOKEN: ${{ secrets.GOOGLE_VERTEX_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
-          MIXLAYER_API_KEY: ${{ secrets.MIXLAYER_API_KEY }}
           MUSE_API_KEY: ${{ secrets.MUSE_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           QUIVER_AI_API_KEY: ${{ secrets.QUIVER_AI_API_KEY }}
           SEA_LION_API_KEY: ${{ secrets.SEA_LION_API_KEY }}
           SENSENOVA_API_KEY: ${{ secrets.SENSENOVA_API_KEY }}
-          TARS_API_KEY: ${{ secrets.TARS_API_KEY }}
           TOGETHER_API_KEY: ${{ secrets.TOGETHER_API_KEY }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}

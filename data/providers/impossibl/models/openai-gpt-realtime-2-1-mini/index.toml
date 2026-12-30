@@ -7,12 +7,15 @@ attachment = true
 
 [limit]
 context = 128000
+output = 4096
 
 [modalities]
 input = [ "audio", "image", "text" ]
+output = [ "audio", "text" ]
 
 [pricing]
 cache_read = 0.06
 input = 0.6
 input_audio = 10
 output = 2.4
+output_audio = 20

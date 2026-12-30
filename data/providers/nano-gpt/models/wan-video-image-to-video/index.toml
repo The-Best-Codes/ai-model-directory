@@ -1,0 +1,9 @@
+id = "wan-video-image-to-video"
+name = "Wan 2.1"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

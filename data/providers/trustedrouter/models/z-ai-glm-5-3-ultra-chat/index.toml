@@ -1,13 +1,9 @@
 id = "z-ai/glm-5.3-ultra-chat"
-name = "GLM 5.3 Ultra Chat"
+name = "GLM-5.3-ultra-chat"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 1048576

@@ -3,9 +3,9 @@ name = "Gemini 3.1 Flash TTS"
 open_weights = false
 
 [features]
-attachment = true
+attachment = false
 tool_call = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "audio" ]

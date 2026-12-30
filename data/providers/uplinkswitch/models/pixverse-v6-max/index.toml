@@ -1,0 +1,6 @@
+id = "pixverse-v6-max"
+name = "PixVerse V6 Max"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

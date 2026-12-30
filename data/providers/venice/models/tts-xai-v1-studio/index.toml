@@ -1,0 +1,10 @@
+id = "tts-xai-v1-studio"
+name = "xAI TTS v1"
+release_date = "1776384000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

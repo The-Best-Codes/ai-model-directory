@@ -1,0 +1,9 @@
+id = "topaz/video/frame-interpolation"
+name = "Topaz Video Frame Interpolation"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

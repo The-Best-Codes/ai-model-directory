@@ -1,8 +1,17 @@
 id = "o4-mini"
 name = "o4-mini"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.132136680522
-cache_write = 0.66068340261
-input = 0.528546722088
-output = 2.11418688835
+cache_read = 0.121
+cache_write = 0.605
+input = 0.484
+output = 1.936

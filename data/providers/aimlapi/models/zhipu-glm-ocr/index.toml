@@ -2,6 +2,9 @@ id = "zhipu/glm-ocr"
 name = "GLM-OCR"
 release_date = "1770595200"
 
+[features]
+attachment = true
+
 [modalities]
 input = [ "file", "image" ]
 output = [ "text" ]

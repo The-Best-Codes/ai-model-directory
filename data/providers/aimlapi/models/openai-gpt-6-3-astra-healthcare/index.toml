@@ -2,6 +2,9 @@ id = "openai/gpt-6.3-astra-healthcare"
 name = "GPT-6.3 Astra Healthcare"
 release_date = "1796428800"
 
+[features]
+reasoning = true
+
 [limit]
 context = 1050000
 output = 128000
@@ -9,3 +12,10 @@ output = 128000
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.4
+cache_write = 10
+input = 8
+output = 40
+reasoning = 40

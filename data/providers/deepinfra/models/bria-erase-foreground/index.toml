@@ -2,10 +2,6 @@ id = "Bria/erase_foreground"
 name = "Bria/erase_foreground"
 release_date = "1756734106"
 
-[features]
-attachment = false
-reasoning = false
-
 [modalities]
-input = [ "text" ]
+input = [ "image" ]
 output = [ "image" ]

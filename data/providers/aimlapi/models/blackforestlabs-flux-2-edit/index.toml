@@ -2,6 +2,9 @@ id = "blackforestlabs/flux-2-edit"
 name = "Flux 2 Edit"
 release_date = "1764115200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

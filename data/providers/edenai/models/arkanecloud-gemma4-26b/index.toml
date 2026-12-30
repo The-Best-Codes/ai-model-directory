@@ -1,6 +1,5 @@
 id = "arkanecloud/gemma4-26b"
 name = "arkanecloud/gemma4-26b"
-release_date = "1792768060"
 
 [features]
 attachment = true

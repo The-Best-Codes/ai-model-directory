@@ -1,0 +1,17 @@
+id = "mongodb/voyage-multimodal-3.5"
+name = "VoyageAI by MongoDB: voyage-multimodal-3.5"
+open_weights = false
+release_date = "1785188629"
+
+[features]
+attachment = true
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.12
+output = 0

@@ -1,6 +1,5 @@
 id = "openrouter/scaledown/extract"
 name = "ScaleDown: Extract"
-release_date = "1791951014"
 
 [features]
 attachment = true
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 1000000
-output = 900000
 
 [modalities]
 input = [ "image", "text" ]

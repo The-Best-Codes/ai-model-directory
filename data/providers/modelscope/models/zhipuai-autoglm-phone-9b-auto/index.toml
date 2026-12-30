@@ -1,2 +1,11 @@
 id = "ZhipuAI/AutoGLM-Phone-9B:auto"
-name = "ZhipuAI/AutoGLM-Phone-9B:auto"
+name = "AutoGLM-Phone-9B:auto"
+open_weights = true
+release_date = "1765180828"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

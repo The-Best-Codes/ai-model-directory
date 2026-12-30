@@ -1,0 +1,11 @@
+id = "bfl/flux-2-max"
+name = "Black Forest Labs: FLUX.2 Max"
+release_date = "1765843200"
+
+[features]
+attachment = true
+reasoning = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

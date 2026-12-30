@@ -1,5 +1,6 @@
 id = "coralbricks/deepseek-v4.1-flash-fast"
 name = "DeepSeek V4.1 Flash Fast"
+open_weights = true
 
 [features]
 attachment = true

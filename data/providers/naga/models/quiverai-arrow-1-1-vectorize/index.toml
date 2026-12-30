@@ -1,0 +1,13 @@
+id = "quiverai/arrow-1.1-vectorize"
+name = "Arrow 1.1 Vectorize"
+release_date = "1776816000"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

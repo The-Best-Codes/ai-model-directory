@@ -1,7 +1,7 @@
 id = "flux-kontext-max"
-name = "flux-kontext-max"
+last_updated = "1748476800"
+name = "Flux Kontext Max"
+release_date = "1748476800"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "image" ]

@@ -3,7 +3,6 @@ name = "Tencent: Hy4 flash"
 
 [features]
 attachment = true
-reasoning = false
 tool_call = true
 
 [limit]

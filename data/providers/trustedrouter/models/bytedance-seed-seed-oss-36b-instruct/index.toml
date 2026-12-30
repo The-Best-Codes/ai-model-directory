@@ -1,13 +1,9 @@
 id = "bytedance-seed/seed-oss-36b-instruct"
-name = "Seed OSS 36B Instruct"
+name = "ByteDance-Seed/Seed-OSS-36B-Instruct"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 262144

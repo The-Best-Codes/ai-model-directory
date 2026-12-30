@@ -1,6 +1,5 @@
 id = "openrouter/z-ai/glm-5.1:tee"
 name = "Z.ai: GLM 5.1 (TEE)"
-release_date = "1796703016"
 
 [features]
 attachment = false
@@ -17,6 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.477282
-input = 2.983013
-output = 9.48445
+cache_read = 0.30595
+input = 1.912188
+output = 6.119

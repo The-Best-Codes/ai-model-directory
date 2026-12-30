@@ -4,6 +4,7 @@ name = "Qwen 3 Max"
 [features]
 reasoning = true
 temperature = true
+tool_call = true
 
 [modalities]
 input = [ "text" ]

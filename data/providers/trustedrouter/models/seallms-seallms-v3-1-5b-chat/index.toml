@@ -1,12 +1,9 @@
 id = "seallms/seallms-v3-1.5b-chat"
-name = "SeaLLMs V3 1.5B Chat"
+name = "SeaLLMs/SeaLLMs-v3-1.5B-Chat"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

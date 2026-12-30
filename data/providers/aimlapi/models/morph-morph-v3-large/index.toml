@@ -2,10 +2,19 @@ id = "morph/morph-v3-large"
 name = "V3 Large"
 release_date = "1751846400"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+
 [limit]
 context = 262144
 output = 131072
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.9522
+output = 2.0102

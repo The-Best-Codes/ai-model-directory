@@ -1,12 +1,9 @@
 id = "cc-kimi-dev-72b"
-name = "cc-kimi-dev-72b"
+name = "CC Kimi Dev 72B"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.32
 output = 1.28

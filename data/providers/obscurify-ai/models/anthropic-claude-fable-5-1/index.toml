@@ -1,5 +1,6 @@
 id = "anthropic/claude-fable-5.1"
 name = "Claude Fable 5.1"
+release_date = "1788285838"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.325

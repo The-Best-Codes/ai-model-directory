@@ -1,0 +1,13 @@
+id = "gpt-image-2-plus"
+last_updated = "1798096198"
+name = "gpt-image-2-plus"
+
+[features]
+tool_call = false
+
+[modalities]
+output = [ "image" ]
+
+[pricing]
+input = 5
+output = 30

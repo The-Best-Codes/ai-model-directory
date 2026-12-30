@@ -1,20 +1,12 @@
 id = "u1"
 last_updated = "1767513750"
 name = "u1"
-release_date = "1755769035"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+release_date = "1755734400"
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.6
 output = 0.6

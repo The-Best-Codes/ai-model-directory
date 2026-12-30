@@ -1,12 +1,12 @@
 id = "mammoth-1"
 name = "Mammoth 1"
+release_date = "1792622578"
 
 [features]
 attachment = true
 
 [limit]
 context = 16384
-output = 14745
 
 [modalities]
 input = [ "image", "text" ]

@@ -1,5 +1,5 @@
 id = "claude-opus-5"
-name = "claude-opus-5"
+name = "Claude Opus 5"
 
 [features]
 attachment = true

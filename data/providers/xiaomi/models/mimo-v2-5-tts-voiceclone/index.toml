@@ -1,0 +1,14 @@
+id = "mimo-v2.5-tts-voiceclone"
+name = "mimo-v2.5-tts-voiceclone"
+
+[limit]
+context = 8192
+output = 8192
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]
+
+[pricing]
+input = 0
+output = 0

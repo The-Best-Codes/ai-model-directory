@@ -1,14 +1,10 @@
 id = "sentence-transformers/clip-ViT-B-32-multilingual-v1"
 name = "sentence-transformers/clip-ViT-B-32-multilingual-v1"
+open_weights = true
 release_date = "1677811966"
-
-[features]
-attachment = false
-reasoning = false
 
 [limit]
 context = 512
-output = 512
 
 [modalities]
 input = [ "text" ]

@@ -1,8 +1,9 @@
 id = "llama-3.1-405b"
 name = "llama-3.1-405b"
 
+[modalities]
+output = [ "text" ]
+
 [pricing]
-cache_read = 6.552232092
-cache_write = 8.190290115
-input = 6.552232092
-output = 13.104464184
+input = 6
+output = 12

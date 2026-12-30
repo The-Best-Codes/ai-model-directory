@@ -1,5 +1,16 @@
 id = "deepseek-v4.1-flash-0910-uncensored-thinking"
-name = "deepseek-v4.1-flash-0910-uncensored-thinking"
+name = "Uplink Uncensored DeepSeek V4.1 Flash 0910"
 
 [features]
 tool_call = true
+
+[limit]
+context = 524288
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00094
+input = 0.04706
+output = 0.188236

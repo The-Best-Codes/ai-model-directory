@@ -1,6 +1,5 @@
 id = "gpt-6-sol-pro"
 name = "gpt-6-sol-pro"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 272000
 input = 272000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2003312
-input = 2.003312
-output = 10.01656
+cache_read = 0.2000016
+input = 2.000016
+output = 10.00008

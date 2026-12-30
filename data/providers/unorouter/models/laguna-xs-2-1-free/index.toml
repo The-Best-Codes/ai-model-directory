@@ -1,5 +1,6 @@
 id = "laguna-xs-2.1:free"
 name = "laguna-xs-2.1:free"
+open_weights = true
 release_date = "1782950400"
 
 [features]

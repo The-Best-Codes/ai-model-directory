@@ -2,20 +2,16 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  nonNegativeNumber,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import type { ModelModality } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().optional(),
-  created: z.number().optional(),
   type: z.string().optional(),
   endpoints: z.array(z.string()).optional(),
+  hugging_face_id: z.string().optional(),
   context_window: z.number().optional(),
   multimodal: z.boolean().optional(),
   reasoning: z.boolean().optional(),
@@ -25,17 +21,29 @@ const apiModelSchema = z.object({
       inputTokenPricePer1M: z.number().optional(),
       outputTokenPricePer1M: z.number().optional(),
       cachedInputTokenPricePer1M: z.number().optional(),
+      requestPrice: z.number().optional(),
     })
     .optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+type ApiModel = z.infer<typeof apiModelSchema>;
 
-const tokenPricedTypes = new Set(["chat", "embedding", "safety", "decision"]);
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const serviceTypes = new Set(["tool", "document"]);
+
+function isBilledOnlyPerRequest(pricing: ApiModel["pricing"]): boolean {
+  return Boolean(
+    pricing?.requestPrice &&
+    !pricing.inputTokenPricePer1M &&
+    !pricing.outputTokenPricePer1M,
+  );
+}
 
 function modalitiesForType(
   type: string | undefined,
   multimodal: boolean | undefined,
+  hasChatEndpoint: boolean,
 ): { input?: ModelModality[]; output?: ModelModality[] } {
   switch (type) {
     case "chat":
@@ -46,13 +54,15 @@ function modalitiesForType(
     case "safety":
       return { input: ["text"], output: ["text"] };
     case "embedding":
+    case "decision":
       return { input: ["text"] };
     case "audio":
-      return { input: ["audio"], output: ["text"] };
+      return {
+        input: hasChatEndpoint ? ["text", "audio"] : ["audio"],
+        output: ["text"],
+      };
     case "tts":
       return { input: ["text"], output: ["audio"] };
-    case "document":
-      return { input: ["file"], output: ["text"] };
     default:
       return {};
   }
@@ -69,31 +79,39 @@ export const tinfoilProvider: ProviderDefinition = {
       label: "Tinfoil API error",
     });
 
-    progress?.tick(
-      `inference.tinfoil.sh/v1/models (${response.data.length})`,
-      true,
+    const models = response.data.filter(
+      (model) => !serviceTypes.has(model.type ?? ""),
     );
 
-    return response.data.map((model) => {
+    progress?.tick(`inference.tinfoil.sh/v1/models (${models.length})`, true);
+
+    return models.map((model) => {
       const isChat = model.type === "chat";
       const hasChatEndpoint =
         model.endpoints?.includes("/v1/chat/completions") ?? isChat;
-      const modalities = modalitiesForType(model.type, model.multimodal);
+      const modalities = modalitiesForType(
+        model.type,
+        model.multimodal,
+        hasChatEndpoint,
+      );
+      const generatesStructuredText =
+        hasChatEndpoint && (isChat || model.type === "safety");
 
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
-        open_weights: isChat ? true : undefined,
+        open_weights: model.hugging_face_id ? true : undefined,
         features: compactObject({
           attachment: modalities.input
             ? modalities.input.some((entry) => entry !== "text")
             : undefined,
           reasoning: hasChatEndpoint ? model.reasoning : undefined,
           tool_call: hasChatEndpoint ? model.tool_calling : undefined,
+          structured_output: generatesStructuredText ? true : undefined,
         }),
-        pricing: tokenPricedTypes.has(model.type ?? "")
-          ? compactObject({
+        pricing: isBilledOnlyPerRequest(model.pricing)
+          ? undefined
+          : compactObject({
               input: nonNegativeNumber(model.pricing?.inputTokenPricePer1M),
               output: hasChatEndpoint
                 ? nonNegativeNumber(model.pricing?.outputTokenPricePer1M)
@@ -101,8 +119,7 @@ export const tinfoilProvider: ProviderDefinition = {
               cache_read: nonNegativeNumber(
                 model.pricing?.cachedInputTokenPricePer1M,
               ),
-            })
-          : undefined,
+            }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_window),
         }),

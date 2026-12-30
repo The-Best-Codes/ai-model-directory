@@ -1,0 +1,6 @@
+id = "grok-imagine-image"
+name = "Grok Imagine Image"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

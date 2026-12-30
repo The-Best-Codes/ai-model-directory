@@ -1,6 +1,7 @@
 id = "bytedance/seedream-5.5"
 name = "Seedream 5.5"
 open_weights = false
+release_date = "1794960000"
 
 [features]
 attachment = false

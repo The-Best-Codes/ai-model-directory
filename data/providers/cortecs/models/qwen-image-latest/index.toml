@@ -1,0 +1,10 @@
+id = "qwen-image:latest"
+name = "qwen-image:latest"
+release_date = "1786358282"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

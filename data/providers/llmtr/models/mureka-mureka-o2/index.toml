@@ -1,10 +1,9 @@
 id = "mureka/mureka-o2"
 name = "Mureka O2"
-release_date = "1798107852"
 
 [features]
-attachment = true
+attachment = false
 
 [modalities]
-input = [ "audio", "text" ]
+input = [ "text" ]
 output = [ "audio" ]

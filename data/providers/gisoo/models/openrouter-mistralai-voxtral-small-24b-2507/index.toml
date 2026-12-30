@@ -1,6 +1,5 @@
 id = "openrouter/mistralai/voxtral-small-24b-2507"
 name = "Mistral: Voxtral Small 24B 2507"
-release_date = "1788039865"
 
 [features]
 attachment = true

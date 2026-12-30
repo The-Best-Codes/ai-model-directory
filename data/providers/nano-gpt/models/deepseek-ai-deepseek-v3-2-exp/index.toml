@@ -1,7 +1,6 @@
 id = "deepseek-ai/deepseek-v3.2-exp"
 name = "DeepSeek V3.2 Exp"
 open_weights = true
-release_date = "1704067200"
 
 [features]
 attachment = false

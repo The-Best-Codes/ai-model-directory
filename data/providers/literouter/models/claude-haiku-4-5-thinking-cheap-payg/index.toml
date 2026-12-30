@@ -2,11 +2,13 @@ id = "claude-haiku-4.5-thinking-cheap:payg"
 name = "Claude Haiku 4.5 Thinking Cheap (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

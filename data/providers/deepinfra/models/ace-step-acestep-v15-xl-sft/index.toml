@@ -1,0 +1,7 @@
+id = "ACE-Step/acestep-v15-xl-sft"
+name = "ACE-Step/acestep-v15-xl-sft"
+release_date = "1780962190"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

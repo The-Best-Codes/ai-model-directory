@@ -1,9 +1,0 @@
-id = "eleven-turbo-v2"
-name = "Eleven Turbo v2"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

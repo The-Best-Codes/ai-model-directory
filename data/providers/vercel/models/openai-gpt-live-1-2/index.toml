@@ -4,10 +4,7 @@ release_date = "1797552000"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 temperature = true
-tool_call = false
 
 [modalities]
 input = [ "audio", "text" ]

@@ -1,5 +1,6 @@
 id = "tencent/Hy4.1-Flash-TEE"
 name = "tencent/Hy4.1-Flash-TEE"
+open_weights = true
 
 [features]
 attachment = true

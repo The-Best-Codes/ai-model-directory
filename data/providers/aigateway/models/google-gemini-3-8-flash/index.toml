@@ -1,6 +1,7 @@
 id = "google/gemini-3.8-flash"
 name = "Gemini 3.8 Flash"
 open_weights = false
+release_date = "1788480000"
 
 [features]
 attachment = true

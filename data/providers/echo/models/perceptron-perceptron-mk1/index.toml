@@ -1,0 +1,22 @@
+id = "perceptron/perceptron-mk1"
+name = "Perceptron: Perceptron Mk1"
+open_weights = false
+release_date = "1778544000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 1.5

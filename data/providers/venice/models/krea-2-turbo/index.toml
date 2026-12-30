@@ -1,0 +1,11 @@
+id = "krea-2-turbo"
+name = "Krea 2 Turbo"
+open_weights = true
+release_date = "1782777600"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

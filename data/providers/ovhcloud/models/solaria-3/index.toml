@@ -1,5 +1,6 @@
 id = "solaria-3"
 name = "solaria-3"
+open_weights = false
 release_date = "1795046400"
 
 [features]
@@ -11,9 +12,3 @@ tool_call = false
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0
-cache_write = 0
-input = 0
-output = 0

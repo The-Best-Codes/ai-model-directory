@@ -1,5 +1,6 @@
 id = "z-ai/glm-5.3-flash-apex"
 name = "Apex Flash 1"
+release_date = "1791158400"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0975

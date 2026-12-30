@@ -1,10 +1,12 @@
 id = "xiaomi/mimo-v2.6-pro-ultraspeed"
 name = "xiaomi/mimo-v2.6-pro-ultraspeed"
+open_weights = true
 release_date = "1790075438"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

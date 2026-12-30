@@ -1,0 +1,6 @@
+id = "xai-tts-1"
+name = "xAI TTS 1"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

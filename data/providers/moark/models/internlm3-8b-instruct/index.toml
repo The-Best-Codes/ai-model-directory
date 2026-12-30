@@ -1,10 +1,11 @@
 id = "internlm3-8b-instruct"
-last_updated = "1792581847"
-name = "internlm3-8b-instruct"
+name = "InternLM3-8B-Instruct"
+open_weights = true
 release_date = "1742354841"
 
 [features]
 attachment = false
+temperature = true
 
 [limit]
 context = 32000

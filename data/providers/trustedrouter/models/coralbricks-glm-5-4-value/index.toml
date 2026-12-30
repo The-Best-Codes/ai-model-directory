@@ -1,12 +1,10 @@
 id = "coralbricks/glm-5.4-value"
-name = "GLM 5.4 Value (Coral Bricks)"
+name = "glm-5.4-value"
 open_weights = false
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

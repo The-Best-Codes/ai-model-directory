@@ -1,0 +1,6 @@
+id = "deepseek-v4.1-flash-1214-free"
+name = "deepseek-v4.1-flash-1214-free"
+
+[pricing]
+input = 0
+output = 0

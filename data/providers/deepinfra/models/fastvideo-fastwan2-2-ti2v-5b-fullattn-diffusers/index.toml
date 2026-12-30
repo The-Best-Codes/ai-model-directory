@@ -1,0 +1,7 @@
+id = "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers"
+name = "FastVideo/FastWan2.2-TI2V-5B-FullAttn-Diffusers"
+release_date = "1785794172"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

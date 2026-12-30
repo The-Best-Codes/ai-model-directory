@@ -1,0 +1,6 @@
+id = "glm-4-voice"
+name = "GLM-4-Voice"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio" ]

@@ -1,6 +1,5 @@
 id = "mistral-code-latest"
 name = "mistral-code-latest"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 256000
 input = 256000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1503357
-input = 0.3006714
-output = 0.9020142
+cache_read = 0.15000548
+input = 0.30001095
+output = 0.90003285

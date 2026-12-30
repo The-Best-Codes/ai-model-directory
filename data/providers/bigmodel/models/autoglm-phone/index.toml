@@ -1,0 +1,13 @@
+id = "autoglm-phone"
+name = "AutoGLM-Phone"
+release_date = "1765411200"
+
+[features]
+temperature = true
+
+[limit]
+context = 20000
+output = 2048
+
+[modalities]
+output = [ "text" ]

@@ -1,5 +1,0 @@
-id = "qwen2.5-72b-abliterated"
-name = "qwen2.5-72b-abliterated"
-
-[features]
-tool_call = true

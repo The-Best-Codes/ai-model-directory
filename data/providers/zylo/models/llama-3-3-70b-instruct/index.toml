@@ -3,7 +3,6 @@ name = "Llama 3.3 70B Instruct"
 
 [features]
 attachment = false
-reasoning = false
 tool_call = true
 
 [limit]

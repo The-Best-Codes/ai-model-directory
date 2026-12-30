@@ -2,15 +2,11 @@ id = "claude-sonnet-4.5-thinking:metered:full-context"
 name = "Claude Sonnet 4.5 Thinking (Metered, Full Context)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.3
-cache_write = 3.75
-input = 3
-output = 15

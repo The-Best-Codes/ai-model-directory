@@ -1,2 +1,6 @@
 id = "kling/kling-3.0-omni"
-name = "kling/kling-3.0-omni"
+name = "Kling 3.0 Omni"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -1,5 +1,5 @@
 id = "voyage/rerank-lite-1"
-name = "Rerank Lite 1"
+name = "rerank-lite-1"
 open_weights = false
 
 [features]

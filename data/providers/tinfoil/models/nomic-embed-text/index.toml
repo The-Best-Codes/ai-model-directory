@@ -1,6 +1,6 @@
 id = "nomic-embed-text"
 name = "Nomic Embed Text"
-release_date = "1713509298"
+open_weights = true
 
 [features]
 attachment = false

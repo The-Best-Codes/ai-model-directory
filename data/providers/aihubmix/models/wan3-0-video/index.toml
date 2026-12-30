@@ -1,11 +1,10 @@
 id = "wan3.0-video"
-name = "wan3.0-video"
+name = "Wan3.0 Video"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
-input = [ "audio", "image", "text", "video" ]
+input = [ "audio", "file", "image", "text", "video" ]
+output = [ "video" ]

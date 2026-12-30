@@ -4,6 +4,7 @@ import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import {
   timestampFromDateInput,
+  integerGreaterThanZero,
   nonNegativeNumber,
   pricePerMillion,
 } from "../lib/model.ts";
@@ -41,14 +42,21 @@ const apiModelSchema = z.object({
   license: z.string().optional(),
   reasoning_efforts: z.array(z.string()).nullish(),
   release_date: z.string().optional(),
-  status: z
-    .object({
-      up: z.boolean().optional(),
-    })
-    .optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
+
+const modelDetailsSchema = z.object({
+  id: z.string(),
+  hugging_face_id: z.string().nullish(),
+  context_length: z.number().nullish(),
+  max_output_length: z.number().nullish(),
+  supported_sampling_parameters: z.array(z.string()).nullish(),
+});
+
+type ModelDetails = z.infer<typeof modelDetailsSchema>;
+
+const detailsResponseSchema = z.object({ data: z.array(modelDetailsSchema) });
 
 const modalityOrder: readonly ModelModality[] = [
   "audio",
@@ -93,7 +101,7 @@ function inferModalities(model: z.infer<typeof apiModelSchema>) {
     output.add("text");
   }
 
-  if (type === "embedding" || type === "rerank") {
+  if (type === "embedding" || type === "rerank" || type === "system-one") {
     input.add("text");
   }
 
@@ -117,18 +125,24 @@ function inferModalities(model: z.infer<typeof apiModelSchema>) {
   });
 }
 
-function supportsOpenWeights(license: string | undefined): boolean | undefined {
-  if (!license) {
-    return undefined;
-  }
+function supportsOpenWeights(
+  license: string | undefined,
+  details: ModelDetails | undefined,
+): true | undefined {
+  return details?.hugging_face_id ||
+    /\b(?:apache|mit|cc-by)\b/i.test(license ?? "")
+    ? true
+    : undefined;
+}
 
-  const normalized = license.trim().toLowerCase();
+function buildLimit(details: ModelDetails | undefined): ModelRecord["limit"] {
+  const context = integerGreaterThanZero(details?.context_length);
+  const output = integerGreaterThanZero(details?.max_output_length);
 
-  if (!normalized) {
-    return undefined;
-  }
-
-  return /\b(?:apache|mit|cc-by)\b/.test(normalized);
+  return compactObject({
+    context,
+    output: output === context ? undefined : output,
+  });
 }
 
 function isTokenPricing(unit: string | undefined): boolean {
@@ -191,15 +205,20 @@ function buildPricing(
     return undefined;
   }
 
+  const isInputOnly =
+    model.model_type === "embedding" || model.model_type === "rerank";
+
   return compactObject({
     input: convertCurrencyAmount(
       tokenPricePerMillion(model.pricing?.input, model.pricing?.unit),
       exchangeRate,
     ),
-    output: convertCurrencyAmount(
-      tokenPricePerMillion(model.pricing?.output, model.pricing?.unit),
-      exchangeRate,
-    ),
+    output: isInputOnly
+      ? undefined
+      : convertCurrencyAmount(
+          tokenPricePerMillion(model.pricing?.output, model.pricing?.unit),
+          exchangeRate,
+        ),
     cache_read: convertCurrencyAmount(
       tokenPricePerMillion(model.pricing?.cached_input, model.pricing?.unit),
       exchangeRate,
@@ -209,6 +228,7 @@ function buildPricing(
 
 function buildRecords(
   model: z.infer<typeof apiModelSchema>,
+  details: ModelDetails | undefined,
   exchangeRates: ReadonlyMap<
     string,
     Awaited<ReturnType<typeof fetchCurrencyExchangeRate>>
@@ -221,9 +241,10 @@ function buildRecords(
     timestampFromDateInput(model.release_date, { rejectEpoch: true }) ??
     timestampFromUnixMilliseconds(model.created);
   const ids = [...new Set([model.id, ...(model.aliases ?? [])])];
+  const textDetails = model.model_type === "text" ? details : undefined;
   const shared = compactObject({
     release_date: releaseDate,
-    open_weights: supportsOpenWeights(model.license),
+    open_weights: supportsOpenWeights(model.license, details),
     features: compactObject({
       attachment:
         inputModalities.some((modality) => modality !== "text") || undefined,
@@ -233,7 +254,11 @@ function buildRecords(
       tool_call: model.capabilities?.function_calling,
       structured_output:
         model.capabilities?.json_mode || model.capabilities?.formatted_output,
+      temperature:
+        textDetails?.supported_sampling_parameters?.includes("temperature") ||
+        undefined,
     }),
+    limit: buildLimit(textDetails),
     pricing,
     modalities,
   });
@@ -245,20 +270,38 @@ function buildRecords(
   }));
 }
 
+async function fetchModelDetails(): Promise<Map<string, ModelDetails>> {
+  try {
+    const response = await fetchJson(
+      "https://api.berget.ai/v1/openrouter/models",
+      { schema: detailsResponseSchema, label: "Berget model details error" },
+    );
+
+    return new Map(response.data.map((details) => [details.id, details]));
+  } catch {
+    return new Map();
+  }
+}
+
 export const bergetProvider: ProviderDefinition = {
   name: "berget",
   outputDirectory: "data/providers/berget/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
-    const response = await fetchJson("https://api.berget.ai/v1/models", {
-      schema: responseSchema,
-      label: "Berget API error",
-    });
-
-    const models = response.data.filter((model) => model.status?.up !== false);
+    const [{ data: models }, detailsById] = await Promise.all([
+      fetchJson("https://api.berget.ai/v1/models", {
+        schema: responseSchema,
+        label: "Berget API error",
+      }),
+      fetchModelDetails(),
+    ]);
 
     progress?.tick(`api.berget.ai/v1/models (${models.length})`, true);
+    progress?.tick(
+      `api.berget.ai/v1/openrouter/models (${detailsById.size})`,
+      detailsById.size > 0,
+    );
 
     const currencies = [
       ...new Set(
@@ -289,6 +332,8 @@ export const bergetProvider: ProviderDefinition = {
       }
     }
 
-    return models.flatMap((model) => buildRecords(model, exchangeRates));
+    return models.flatMap((model) =>
+      buildRecords(model, detailsById.get(model.id), exchangeRates),
+    );
   },
 };

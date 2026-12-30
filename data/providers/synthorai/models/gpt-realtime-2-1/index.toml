@@ -1,2 +1,22 @@
 id = "gpt-realtime-2.1"
+knowledge_cutoff = "1725148800"
 name = "GPT Realtime 2.1"
+release_date = "1783296000"
+
+[features]
+attachment = true
+
+[limit]
+context = 128000
+output = 32000
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]
+
+[pricing]
+cache_read = 0.4
+input = 4
+input_audio = 32
+output = 24
+output_audio = 64

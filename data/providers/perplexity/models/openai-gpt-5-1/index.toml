@@ -1,1 +1,10 @@
 id = "openai/gpt-5.1"
+
+[limit]
+context = 400000
+output = 128000
+
+[pricing]
+cache_read = 0.125
+input = 1.25
+output = 10

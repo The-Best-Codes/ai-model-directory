@@ -1,17 +1,13 @@
 id = "stepfun-ai/gelab-zero-4b-preview"
-name = "GELab Zero 4B Preview"
+name = "stepfun-ai/GELab-Zero-4B-preview"
 open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]
 context = 32768
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]

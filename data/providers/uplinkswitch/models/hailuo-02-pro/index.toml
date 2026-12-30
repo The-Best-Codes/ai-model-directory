@@ -1,0 +1,6 @@
+id = "hailuo-02-pro"
+name = "Hailuo 02 Pro"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

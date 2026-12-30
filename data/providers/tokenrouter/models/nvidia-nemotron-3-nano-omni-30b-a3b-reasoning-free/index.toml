@@ -1,11 +1,7 @@
 id = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
 name = "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

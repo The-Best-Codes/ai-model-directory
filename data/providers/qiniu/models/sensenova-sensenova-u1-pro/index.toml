@@ -1,0 +1,13 @@
+id = "sensenova/sensenova-u1-pro"
+name = "SenseNova-U1-Pro"
+release_date = "1789948800"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

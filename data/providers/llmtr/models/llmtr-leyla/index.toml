@@ -1,6 +1,5 @@
 id = "llmtr/leyla"
 name = "Leyla"
-release_date = "1790679228"
 
 [features]
 attachment = false

@@ -1,5 +1,8 @@
 id = "deepseek-v4-pro-0813"
-name = "deepseek-v4-pro-0813"
+last_updated = "1786579200"
+name = "DeepSeek V4 Pro 0813"
+open_weights = true
+release_date = "1786579200"
 
 [features]
 attachment = false
@@ -9,11 +12,13 @@ tool_call = true
 
 [limit]
 context = 1000000
+output = 384000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0.02303694
+cache_read = 0.023057694
 input = 0.6918
 output = 2.0754

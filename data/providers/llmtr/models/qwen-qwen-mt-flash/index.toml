@@ -1,9 +1,11 @@
 id = "qwen/qwen-mt-flash"
 name = "Qwen-Mt-Flash"
-release_date = "1776880300"
 
 [features]
 attachment = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 256000

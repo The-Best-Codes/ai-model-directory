@@ -1,13 +1,9 @@
 id = "qwen/qwen3-embedding-0.6b"
-name = "Qwen3 Embedding 0.6B"
+name = "Qwen3-Embedding-0.6B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32768

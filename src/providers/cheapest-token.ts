@@ -12,13 +12,14 @@ const apiModelSchema = z.object({
   display_name: z.string().nullish(),
   context_window: z.number().nullish(),
   input_per_1m_usd: priceSchema,
+  output_per_1m_usd: priceSchema,
   our_per_1m_usd: priceSchema,
   cached_per_1m_usd: priceSchema,
   cache_write_per_1m_usd: priceSchema,
   category: z.string(),
 });
 
-const responseSchema = z.object({ models: z.array(apiModelSchema) });
+const responseSchema = z.object({ models: z.array(apiModelSchema).min(1) });
 
 function price(value: string | null | undefined) {
   return value === null || value === undefined
@@ -46,9 +47,13 @@ export const cheapestTokenProvider: ProviderDefinition = {
       compactObject({
         id: model.model_name,
         name: model.display_name ?? model.model_name,
+        features:
+          model.category === "text-to-text"
+            ? { tool_call: true, temperature: true }
+            : undefined,
         pricing: compactObject({
           input: price(model.input_per_1m_usd),
-          output: price(model.our_per_1m_usd),
+          output: price(model.our_per_1m_usd ?? model.output_per_1m_usd),
           cache_read: price(model.cached_per_1m_usd),
           cache_write: price(model.cache_write_per_1m_usd),
         }),

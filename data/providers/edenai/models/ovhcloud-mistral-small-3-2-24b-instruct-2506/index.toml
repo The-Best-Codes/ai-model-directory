@@ -1,6 +1,5 @@
 id = "ovhcloud/Mistral-Small-3.2-24B-Instruct-2506"
 name = "ovhcloud/Mistral-Small-3.2-24B-Instruct-2506"
-release_date = "1769507058"
 
 [features]
 attachment = true

@@ -1,13 +1,9 @@
 id = "qwen/qwen3.5-plus-02-15"
 name = "qwen/qwen3.5-plus-02-15"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.115
-output = 0.69
+input = 0.26
+output = 1.56

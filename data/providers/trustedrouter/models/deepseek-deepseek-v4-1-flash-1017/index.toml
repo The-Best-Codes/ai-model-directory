@@ -1,17 +1,16 @@
-id = "deepseek/deepseek-v4.1-flash-1017"
-name = "DeepSeek: DeepSeek V4.1 Flash 1017"
+id = "deepseek/deepseek-v4-1-flash-1017"
+name = "DeepSeek v4.1 Flash (1017)"
 open_weights = true
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = true
 tool_call = true
 
 [limit]
-context = 1048576
-output = 943718
+context = 1000000
+output = 262144
 
 [modalities]
 input = [ "image", "text" ]
@@ -19,5 +18,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.01
-input = 0.05275
-output = 0.2532
+input = 0.2321
+output = 0.93895

@@ -1,0 +1,9 @@
+id = "flux-pro/v1/vto"
+name = "FLUX Virtual Try-On"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,10 @@
+id = "minimax-h3-enhanced-text-to-video"
+name = "MiniMax H3 Enhanced"
+release_date = "1785888000"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

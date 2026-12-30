@@ -1,0 +1,17 @@
+id = "amazon/titan-embed-text-v2"
+name = "Amazon: Titan Text Embeddings V2"
+open_weights = false
+release_date = "1793044722"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

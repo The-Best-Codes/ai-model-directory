@@ -1,0 +1,6 @@
+id = "chroma-uncensored"
+name = "Chroma Uncensored"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

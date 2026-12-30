@@ -1,5 +1,16 @@
 id = "gpt-4o-mini-uncensored"
-name = "gpt-4o-mini-uncensored"
+name = "Uplink Uncensored GPT-4o mini"
 
 [features]
 tool_call = true
+
+[limit]
+context = 128000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.075
+input = 0.15
+output = 0.6

@@ -1,2 +1,11 @@
 id = "inclusionAI/Ring-2.6-1T:auto"
-name = "inclusionAI/Ring-2.6-1T:auto"
+name = "Ring-2.6-1T:auto"
+open_weights = true
+release_date = "1778739157"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

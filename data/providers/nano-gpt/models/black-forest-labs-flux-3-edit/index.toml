@@ -1,0 +1,9 @@
+id = "black-forest-labs/flux-3/edit"
+name = "FLUX.3 Image Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,15 @@
+id = "~liquid/d1-ultra-latest"
+name = "LiquidAI: d1-ultra Latest"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0645410656204
+output = 0

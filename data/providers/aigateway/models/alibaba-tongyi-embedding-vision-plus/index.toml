@@ -1,6 +1,5 @@
 id = "alibaba/tongyi-embedding-vision-plus"
 name = "Embedding-Vision-Plus"
-open_weights = true
 release_date = "1761868800"
 
 [features]

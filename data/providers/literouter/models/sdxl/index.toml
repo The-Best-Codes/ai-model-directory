@@ -2,4 +2,5 @@ id = "sdxl"
 name = "sdxl (Image)"
 
 [modalities]
+input = [ "text" ]
 output = [ "image" ]

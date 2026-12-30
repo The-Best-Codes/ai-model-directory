@@ -3,6 +3,7 @@ name = "GLM-5.3"
 
 [features]
 attachment = false
+reasoning = true
 
 [limit]
 context = 200000

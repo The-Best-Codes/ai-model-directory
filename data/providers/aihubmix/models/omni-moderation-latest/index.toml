@@ -1,10 +1,5 @@
 id = "omni-moderation-latest"
-name = "omni-moderation-latest"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Omni Moderation"
 
 [pricing]
 input = 0.02

@@ -1,12 +1,10 @@
 id = "z-ai/glm-4.7-flash"
-name = "GLM 4.7 Flash"
+name = "@cf/zai-org/glm-4.7-flash"
 open_weights = true
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]
@@ -18,5 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
+cache_read = 0.031914
 input = 0.063828
 output = 0.422

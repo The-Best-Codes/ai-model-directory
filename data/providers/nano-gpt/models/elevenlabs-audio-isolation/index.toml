@@ -1,0 +1,9 @@
+id = "elevenlabs/audio-isolation"
+name = "ElevenLabs Audio Isolation"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio" ]

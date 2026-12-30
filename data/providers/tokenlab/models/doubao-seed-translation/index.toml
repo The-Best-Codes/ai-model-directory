@@ -1,10 +1,13 @@
 id = "doubao-seed-translation"
-name = "doubao-seed-translation"
-release_date = "1798007944"
+name = "Doubao-Seed-Translation"
 
 [limit]
 context = 4096
 output = 3072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.17647059

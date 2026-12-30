@@ -2,6 +2,11 @@ id = "upstage/solar-mini4"
 name = "Solar Mini 4"
 release_date = "1790035200"
 
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
 [limit]
 context = 524288
 output = 131072
@@ -9,3 +14,9 @@ output = 131072
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.01058
+input = 0.1058
+output = 0.4232
+reasoning = 0.4232

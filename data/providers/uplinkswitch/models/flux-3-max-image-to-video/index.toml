@@ -1,0 +1,6 @@
+id = "flux-3-max-image-to-video"
+name = "FLUX 3 Max Image to Video"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

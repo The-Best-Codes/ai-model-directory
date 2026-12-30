@@ -1,6 +1,9 @@
 id = "anthropic/claude-haiku-5.5"
 name = "Claude Haiku 5.5"
 
+[features]
+reasoning = true
+
 [limit]
 context = 1000000
 output = 128000

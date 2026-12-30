@@ -1,7 +1,5 @@
 id = "musesteamer-air-image"
-name = "musesteamer-air-image"
+name = "Musesteamer Air Image"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "image" ]

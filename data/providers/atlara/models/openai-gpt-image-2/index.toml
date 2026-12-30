@@ -1,0 +1,6 @@
+id = "openai/gpt-image-2"
+name = "openai/gpt-image-2"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

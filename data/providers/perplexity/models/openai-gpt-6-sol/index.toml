@@ -1,5 +1,9 @@
 id = "openai/gpt-6-sol"
 
+[limit]
+context = 1050000
+output = 128000
+
 [pricing]
 cache_read = 0.2
 cache_write = 2.5

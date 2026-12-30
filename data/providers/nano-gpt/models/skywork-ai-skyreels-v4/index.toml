@@ -1,0 +1,9 @@
+id = "skywork-ai/skyreels-v4"
+name = "SkyReels V4"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

@@ -1,20 +1,18 @@
 id = "qwen3.5-flash"
 last_updated = "1797401928"
 name = "qwen3.5-flash"
-release_date = "1772044147"
+release_date = "1771977600"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text", "video" ]
-output = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 cache_write = 0.125
 input = 0.1
 output = 0.4

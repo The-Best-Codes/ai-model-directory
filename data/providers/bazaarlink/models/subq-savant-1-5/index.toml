@@ -1,9 +1,11 @@
 id = "subq-savant-1.5"
 name = "SubQ Savant 1.5"
+release_date = "1797869677"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 4194304

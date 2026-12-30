@@ -1,0 +1,11 @@
+id = "venice-sd35"
+name = "Venice SD35"
+open_weights = true
+release_date = "1743099022"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

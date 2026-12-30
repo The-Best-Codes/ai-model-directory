@@ -1,14 +1,14 @@
 id = "glm-4.5-x"
-name = "glm-4.5-x"
+last_updated = "1753660800"
+name = "GLM 4.5 X"
+release_date = "1753660800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.44

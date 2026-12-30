@@ -1,5 +1,5 @@
 id = "deepseek-ai/DeepSeek-V4-Pro"
-name = "deepseek-ai/DeepSeek-V4-Pro"
+name = "DeepSeek V4 Pro"
 
 [features]
 attachment = false

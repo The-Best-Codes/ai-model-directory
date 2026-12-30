@@ -2,6 +2,9 @@ id = "deepgram/whisper-medium"
 name = "Whisper Medium"
 release_date = "1767052800"
 
+[features]
+attachment = true
+
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]

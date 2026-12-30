@@ -1,0 +1,7 @@
+[manual_data.features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[manual_data.modalities]
+input = ["text", "image"]

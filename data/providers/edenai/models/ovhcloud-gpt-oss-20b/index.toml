@@ -2,7 +2,6 @@ id = "ovhcloud/gpt-oss-20b"
 knowledge_cutoff = "1719705600"
 name = "ovhcloud/gpt-oss-20b"
 open_weights = true
-release_date = "1769507058"
 
 [features]
 attachment = false

@@ -1,6 +1,5 @@
 id = "google/gemini-decision-1"
 name = "Gemini Decision 1"
-release_date = "1794469148"
 
 [features]
 attachment = true
@@ -10,7 +9,7 @@ structured_output = true
 context = 262144
 
 [modalities]
-input = [ "audio", "image", "text", "video" ]
+input = [ "audio", "file", "image", "text", "video" ]
 
 [pricing]
 input = 0.1

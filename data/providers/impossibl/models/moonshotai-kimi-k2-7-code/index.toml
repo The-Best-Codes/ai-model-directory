@@ -3,6 +3,9 @@ name = "Kimi K2.7 Code"
 
 [features]
 attachment = true
+structured_output = false
+temperature = false
+tool_call = true
 
 [limit]
 context = 262144

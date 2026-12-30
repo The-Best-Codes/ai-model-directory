@@ -1,0 +1,12 @@
+id = "amazon/long-form"
+name = "amazon/long-form"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

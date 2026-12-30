@@ -1,10 +1,12 @@
 id = "bedrock/ergo-1.0@us-east-1"
 name = "bedrock/ergo-1.0@us-east-1"
+open_weights = true
 release_date = "1796083200"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

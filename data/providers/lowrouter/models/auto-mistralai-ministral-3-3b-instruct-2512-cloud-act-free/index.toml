@@ -11,3 +11,8 @@ context = 256000
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.0998
+output = 0.0998

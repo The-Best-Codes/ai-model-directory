@@ -1,0 +1,14 @@
+id = "recraft/recraft-v4.1-flash"
+name = "Recraft: Recraft V4.1 Flash"
+open_weights = false
+release_date = "1790177946"
+
+[features]
+attachment = false
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,6 +1,5 @@
 id = "deepinfra/meta-llama/Llama-Guard-3-8B"
 name = "deepinfra/meta-llama/Llama-Guard-3-8B"
-release_date = "1780377273"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = false
 [limit]
 context = 131072
 input = 131072
-output = 131072
 
 [modalities]
 input = [ "text" ]

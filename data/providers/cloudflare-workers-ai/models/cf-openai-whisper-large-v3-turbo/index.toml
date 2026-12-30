@@ -3,9 +3,6 @@ name = "whisper-large-v3-turbo"
 
 [features]
 attachment = true
-reasoning = false
-temperature = true
-tool_call = false
 
 [modalities]
 input = [ "audio" ]

@@ -1,0 +1,9 @@
+id = "topaz-super-focus"
+name = "Topaz Super Focus"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

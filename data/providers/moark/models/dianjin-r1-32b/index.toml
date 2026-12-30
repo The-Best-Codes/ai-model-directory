@@ -1,11 +1,12 @@
 id = "DianJin-R1-32B"
-last_updated = "1792581847"
 name = "DianJin-R1-32B"
+open_weights = true
 release_date = "1745578061"
 
 [features]
 attachment = false
 reasoning = true
+temperature = true
 
 [limit]
 context = 32000
@@ -15,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.29918868
-output = 1.19675472
+input = 0.29929268
+output = 1.19717072

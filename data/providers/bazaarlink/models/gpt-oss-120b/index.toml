@@ -1,13 +1,14 @@
 id = "gpt-oss-120b"
 name = "GPT-OSS 120B"
+release_date = "1754414231"
 
 [features]
 attachment = false
 reasoning = true
+tool_call = true
 
 [limit]
 context = 131072
-output = 117964
 
 [modalities]
 input = [ "text" ]

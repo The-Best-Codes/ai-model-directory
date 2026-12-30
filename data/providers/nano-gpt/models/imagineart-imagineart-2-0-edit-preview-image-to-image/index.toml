@@ -1,0 +1,9 @@
+id = "imagineart/imagineart-2.0-edit-preview/image-to-image"
+name = "ImagineArt 2.0 Edit Preview"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

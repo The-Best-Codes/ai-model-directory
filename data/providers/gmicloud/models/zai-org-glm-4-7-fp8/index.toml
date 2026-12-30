@@ -1,5 +1,11 @@
 id = "zai-org/GLM-4.7-FP8"
-name = "Proxy: zai-org/GLM-4.7"
+name = "GLM 4.7 (FP8)"
+
+[features]
+attachment = false
+
+[limit]
+context = 202752
 
 [modalities]
 input = [ "text" ]

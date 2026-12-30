@@ -1,0 +1,21 @@
+id = "writer/palmyra-x5"
+name = "Writer: Palmyra X5"
+open_weights = false
+release_date = "1768953600"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1040000
+output = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.6
+output = 6

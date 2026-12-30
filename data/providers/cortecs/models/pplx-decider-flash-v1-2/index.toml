@@ -1,0 +1,15 @@
+id = "pplx-decider-flash-v1.2"
+name = "pplx-decider-flash-v1.2"
+release_date = "1797847350"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.021

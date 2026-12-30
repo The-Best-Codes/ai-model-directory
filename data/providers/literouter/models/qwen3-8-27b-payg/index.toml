@@ -14,10 +14,10 @@ context = 1024000
 output = 235929
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0084
-input = 0.0336
+cache_read = 0.0086
+input = 0.0344
 output = 0.336

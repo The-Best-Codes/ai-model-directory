@@ -1,17 +1,15 @@
 id = "claude-sonnet-4-6-thinking"
 last_updated = "1772791294"
 name = "claude-sonnet-4-6-thinking"
-release_date = "1771359379"
+release_date = "1771372800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.3

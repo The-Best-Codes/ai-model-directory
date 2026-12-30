@@ -3,6 +3,7 @@ name = "Minimax M3.1 Flash"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1000000

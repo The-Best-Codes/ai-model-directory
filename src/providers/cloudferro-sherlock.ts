@@ -3,6 +3,10 @@ import { z } from "zod";
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
+import {
+  convertCurrencyAmount,
+  fetchCurrencyExchangeRate,
+} from "../lib/pricing.ts";
 import { filterModalities, hasAttachmentSource } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
@@ -11,6 +15,7 @@ const apiModelSchema = z.object({
   name: z.string().nullish(),
   endpoint: z.string(),
   hugging_face_id: z.string().nullish(),
+  deprecation_date: z.string().nullish(),
   context_length: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
   architecture: z.object({
@@ -22,6 +27,7 @@ const apiModelSchema = z.object({
     tools: z.boolean().nullish(),
     structured_outputs: z.boolean().nullish(),
   }),
+  supported_parameters: z.array(z.string()).nullish(),
   pricing: z.object({
     input: z.string().nullish(),
     output: z.string().nullish(),
@@ -29,25 +35,38 @@ const apiModelSchema = z.object({
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const cloudferroSherlockProvider: ProviderDefinition = {
   name: "cloudferro-sherlock",
   outputDirectory: "data/providers/cloudferro-sherlock/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson(
-      "https://api-sherlock.cloudferro.com/models.json",
+      "https://api-sherlock.cloudferro.com/models",
       { schema: responseSchema, label: "CloudFerro Sherlock API error" },
     );
 
     progress?.tick(
-      `api-sherlock.cloudferro.com/models.json (${response.data.length})`,
+      `api-sherlock.cloudferro.com/models (${response.data.length})`,
       true,
     );
 
-    return response.data.map((model) => {
+    const eurToUsd = await fetchCurrencyExchangeRate("eur", "usd");
+
+    progress?.tick(`eur->usd (${eurToUsd.toString()})`, true);
+
+    const priceInUsd = (price: string | null | undefined) =>
+      convertCurrencyAmount(pricePerMillion(price), eurToUsd);
+
+    const now = new Date();
+    const servedModels = response.data.filter(
+      (model) =>
+        !(model.deprecation_date && new Date(model.deprecation_date) < now),
+    );
+
+    return servedModels.map((model) => {
       const chat = model.endpoint.endsWith("/chat/completions");
       const inputModalities = model.architecture.input_modalities;
 
@@ -61,12 +80,15 @@ export const cloudferroSherlockProvider: ProviderDefinition = {
               reasoning: model.reasoning?.supported ?? false,
               tool_call: model.capabilities.tools ?? false,
               structured_output: model.capabilities.structured_outputs ?? false,
+              ...(model.supported_parameters?.includes("temperature")
+                ? { temperature: true }
+                : {}),
             }
           : undefined,
         pricing: compactObject({
-          input: pricePerMillion(model.pricing.input),
-          output: pricePerMillion(model.pricing.output),
-          cache_read: pricePerMillion(model.pricing.cached_input),
+          input: priceInUsd(model.pricing.input),
+          output: priceInUsd(model.pricing.output),
+          cache_read: priceInUsd(model.pricing.cached_input),
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),

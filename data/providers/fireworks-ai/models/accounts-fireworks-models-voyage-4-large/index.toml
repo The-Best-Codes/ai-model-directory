@@ -1,6 +1,6 @@
 id = "accounts/fireworks/models/voyage-4-large"
 name = "Voyage 4 Large"
-open_weights = true
+open_weights = false
 
 [features]
 tool_call = false
@@ -10,6 +10,3 @@ context = 40960
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 0

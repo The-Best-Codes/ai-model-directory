@@ -3,7 +3,6 @@ name = "DeepSeek V4.1 Flash 1017 Fast"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 

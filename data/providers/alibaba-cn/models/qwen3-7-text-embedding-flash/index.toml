@@ -13,3 +13,6 @@ input = 131072
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.0187057925

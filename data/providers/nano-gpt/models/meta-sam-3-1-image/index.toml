@@ -1,0 +1,9 @@
+id = "meta/sam-3.1/image"
+name = "SAM 3.1 Image Segmentation"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,6 +1,5 @@
 id = "grok-voice-tts"
-name = "grok-voice-tts"
-release_date = "1798007944"
+name = "Grok Voice TTS"
 
 [modalities]
 input = [ "text" ]

@@ -1,7 +1,6 @@
 id = "deepseek-ai/deepseek-v3.2-exp-thinking"
 name = "DeepSeek V3.2 Exp Thinking"
 open_weights = true
-release_date = "1704067200"
 
 [features]
 attachment = false

@@ -1,13 +1,9 @@
 id = "z-ai/glm-4.7-fp8"
-name = "GLM 4.7 FP8"
+name = "Proxy: zai-org/GLM-4.7"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 202752
@@ -15,8 +11,3 @@ context = 202752
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.11605
-input = 0.633
-output = 2.321

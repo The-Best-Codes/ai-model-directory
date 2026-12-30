@@ -1,5 +1,7 @@
 id = "coding-glm-5.4-free"
-name = "coding-glm-5.4-free"
+last_updated = "1795392000"
+name = "Coding GLM 5.4 (free)"
+release_date = "1795392000"
 
 [features]
 attachment = true
@@ -11,8 +13,9 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

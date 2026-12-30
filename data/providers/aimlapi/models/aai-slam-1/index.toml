@@ -2,6 +2,9 @@ id = "aai/slam-1"
 name = "Slam 1"
 release_date = "1767052800"
 
+[features]
+attachment = true
+
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]

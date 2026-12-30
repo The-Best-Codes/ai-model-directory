@@ -1,0 +1,15 @@
+id = "baai/bge-base-en-v1.5"
+name = "BAAI: bge-base-en-v1.5"
+
+[features]
+attachment = false
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.00777896082807
+output = 0

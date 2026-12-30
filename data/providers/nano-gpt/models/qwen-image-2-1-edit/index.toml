@@ -1,0 +1,9 @@
+id = "qwen-image-2.1/edit"
+name = "Qwen Image 2.1 Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,11 @@
+id = "infer/happyhorse-1.1-i2v:stable"
+name = "happyhorse-1.1-i2v (stable)"
+
+[features]
+attachment = true
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

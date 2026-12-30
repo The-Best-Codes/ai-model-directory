@@ -1,13 +1,9 @@
 id = "unbabel/tower-plus-2b"
-name = "Tower Plus 2B"
+name = "Unbabel/Tower-Plus-2B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192

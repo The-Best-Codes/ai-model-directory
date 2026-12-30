@@ -3,9 +3,9 @@ name = "Bytedance-Seedream-5.0-Lite"
 release_date = "1772069825"
 
 [features]
-attachment = false
+attachment = true
 tool_call = false
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

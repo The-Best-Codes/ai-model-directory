@@ -1,7 +1,5 @@
 id = "mureka/v9/generate/soundtrack"
 name = "Mureka 9 Soundtrack Generation"
-open_weights = true
-release_date = "1797033600"
 
 [features]
 attachment = true

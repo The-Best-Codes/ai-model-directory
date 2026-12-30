@@ -1,0 +1,9 @@
+id = "Wizper"
+name = "Wizper"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

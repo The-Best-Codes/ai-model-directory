@@ -1,15 +1,13 @@
 id = "flint-v1.0-free"
-name = "flint-v1.0-free"
+name = "Flint V1.0 (free)"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

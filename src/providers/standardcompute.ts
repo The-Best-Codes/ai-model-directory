@@ -23,7 +23,7 @@ const apiModelSchema = z.object({
   supported_parameters: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const standardcomputeProvider: ProviderDefinition = {
   name: "standardcompute",
@@ -52,9 +52,8 @@ export const standardcomputeProvider: ProviderDefinition = {
           tool_call: parameters
             ? hasAnyString(parameters, "tools", "tool_choice")
             : undefined,
-          structured_output: parameters
-            ? hasAnyString(parameters, "response_format")
-            : undefined,
+          structured_output:
+            hasAnyString(parameters, "response_format") || undefined,
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),

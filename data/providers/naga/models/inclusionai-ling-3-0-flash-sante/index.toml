@@ -1,0 +1,23 @@
+id = "inclusionai/ling-3.0-flash-sante"
+name = "Ling 3.0 Flash Sante"
+open_weights = true
+release_date = "1791706472"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0075
+input = 0.0375
+output = 0.11

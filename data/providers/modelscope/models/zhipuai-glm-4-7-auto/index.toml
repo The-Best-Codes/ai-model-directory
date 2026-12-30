@@ -1,2 +1,11 @@
 id = "ZhipuAI/GLM-4.7:auto"
-name = "ZhipuAI/GLM-4.7:auto"
+name = "GLM-4.7:auto"
+open_weights = true
+release_date = "1766389811"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

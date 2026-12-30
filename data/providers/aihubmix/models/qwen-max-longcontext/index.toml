@@ -1,10 +1,8 @@
 id = "qwen-max-longcontext"
-name = "qwen-max-longcontext"
+name = "Qwen Max Longcontext"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 7

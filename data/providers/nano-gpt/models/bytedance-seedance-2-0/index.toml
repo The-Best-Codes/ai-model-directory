@@ -1,0 +1,9 @@
+id = "bytedance-seedance-2-0"
+name = "Seedance 2.0 Turbo"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

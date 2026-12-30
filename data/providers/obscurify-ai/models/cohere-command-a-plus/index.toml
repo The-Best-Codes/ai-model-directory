@@ -1,5 +1,6 @@
 id = "cohere/command-a-plus"
 name = "Command A+"
+release_date = "1790102896"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 192000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.195

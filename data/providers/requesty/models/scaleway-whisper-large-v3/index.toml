@@ -1,0 +1,6 @@
+id = "scaleway/whisper-large-v3"
+name = "scaleway/whisper-large-v3"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

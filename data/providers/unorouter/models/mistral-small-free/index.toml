@@ -1,5 +1,6 @@
 id = "mistral-small:free"
 name = "mistral-small:free"
+open_weights = true
 release_date = "1742169600"
 
 [features]

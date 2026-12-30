@@ -1,0 +1,8 @@
+id = "vertex/google/gemini-embedding-001@europe-west4"
+name = "vertex/google/gemini-embedding-001@europe-west4"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.15

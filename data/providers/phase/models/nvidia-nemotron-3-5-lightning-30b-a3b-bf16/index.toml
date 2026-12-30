@@ -3,7 +3,6 @@ name = "NVIDIA Nemotron 3.5 Lightning 30B A3B BF16"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = true
 tool_call = true
 

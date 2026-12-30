@@ -1,11 +1,9 @@
 id = "muse-spark-open"
 name = "Muse-Spark-Open"
-release_date = "1792102078"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

@@ -1,17 +1,13 @@
 id = "nvidia/llama-nemotron-embed-vl-1b-v2"
 name = "nvidia/llama-nemotron-embed-vl-1b-v2"
+open_weights = true
 release_date = "1773240329"
-
-[features]
-attachment = false
-reasoning = false
 
 [limit]
 context = 10240
-output = 10240
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0.01

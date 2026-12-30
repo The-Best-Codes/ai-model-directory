@@ -1,7 +1,8 @@
 import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { fetchJson } from "../lib/http.ts";
+import { markdownTables, parseScaledNumber } from "../lib/docs.ts";
+import { fetchJson, fetchText } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { fetchCurrencyExchangeRate } from "../lib/pricing.ts";
 import type { ModelModality } from "../schema.ts";
@@ -10,9 +11,12 @@ import type { ProviderDefinition } from "./types.ts";
 const catalogUrl =
   "https://api.scaleway.com/product-catalog/v2alpha1/public-catalog/products";
 
+const supportedModelsUrl =
+  "https://raw.githubusercontent.com/scaleway/docs-content/main/pages/generative-apis/model-capabilities/supported-models.mdx";
+
 const pageSize = 100;
 
-const availableStatuses = new Set(["general_availability", "preview"]);
+const unavailableStatuses = new Set(["end_of_life", "retired"]);
 
 const tokensPerMillion = new Decimal(1_000_000);
 
@@ -98,13 +102,79 @@ function pricePerMillion(product: Product, rate: Decimal) {
     .toNumber();
 }
 
-function modalities(tasks: string[]) {
+function parseYesNo(value: string | undefined) {
+  if (value === "Yes") return true;
+  if (value === "No") return false;
+  return undefined;
+}
+
+function parseContextWindows(text: string) {
+  const table = markdownTables(text).find(([header]) =>
+    header?.includes("Model name"),
+  );
+  const contextColumn =
+    table?.[0]?.findIndex((cell) => /^maximum context window/i.test(cell)) ??
+    -1;
+
+  if (!table || contextColumn === -1) {
+    throw new Error("Scaleway supported models table was not found");
+  }
+
+  return new Map(
+    table
+      .slice(1)
+      .map((row) => [row[0], parseScaledNumber(row[contextColumn] ?? "")]),
+  );
+}
+
+function parseModelSections(text: string) {
+  return new Map(
+    text
+      .split(/^### /m)
+      .slice(1)
+      .map((section) => {
+        const attributes = new Map(
+          markdownTables(section)
+            .flat()
+            .map(([attribute, value]) => [attribute, value]),
+        );
+
+        return [
+          section.split("\n")[0]?.trim().toLowerCase(),
+          {
+            output: parseScaledNumber(
+              attributes.get("Maximum output (tokens) - Serverless") ?? "",
+            ),
+            toolCall: parseYesNo(attributes.get("Supports function calling")),
+            structuredOutput: parseYesNo(
+              attributes.get("Supports structured output"),
+            ),
+            video: attributes.has("Supported video formats"),
+            openWeights:
+              /Hugging Face model card.*\(https:\/\/huggingface\.co\//.test(
+                section,
+              )
+                ? true
+                : undefined,
+          },
+        ];
+      }),
+  );
+}
+
+function modalities(tasks: string[], video: boolean) {
   if (tasks.includes("chat")) {
-    const input: ModelModality[] = tasks.includes("vision")
-      ? ["text", "image"]
-      : ["text"];
+    const input: ModelModality[] = [
+      "text",
+      ...(tasks.includes("vision") ? (["image"] as const) : []),
+      ...(video ? (["video"] as const) : []),
+    ];
 
     return { input, output: ["text" as const] };
+  }
+
+  if (tasks.includes("embeddings")) {
+    return { input: ["text" as const] };
   }
 
   if (tasks.includes("audio_transcription")) {
@@ -125,17 +195,29 @@ export const scalewayProvider: ProviderDefinition = {
   name: "scaleway",
   outputDirectory: "data/providers/scaleway/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const products = (await fetchProducts()).filter(
       (product) =>
         product.properties.generative_apis.consumption_mode === "realtime" &&
-        availableStatuses.has(product.status),
+        !unavailableStatuses.has(product.status),
     );
+
+    if (products.length === 0) {
+      throw new Error("Scaleway product catalog returned no available models");
+    }
 
     const byModel = Map.groupBy(products, (product) => product.product);
 
     progress?.tick(`api.scaleway.com/product-catalog (${byModel.size})`, true);
+
+    const documentation = await fetchText(supportedModelsUrl, {
+      label: "Scaleway supported models docs error",
+    });
+    const contextWindows = parseContextWindows(documentation);
+    const sections = parseModelSections(documentation);
+
+    progress?.tick(`github.com/scaleway/docs-content (${sections.size})`, true);
 
     const rates = new Map<string, Decimal>();
 
@@ -168,20 +250,28 @@ export const scalewayProvider: ProviderDefinition = {
       }
 
       const chat = tasks.includes("chat");
+      const documented = sections.get(id);
 
       return compactObject({
         id,
         name: id,
-        features: chat
-          ? {
-              attachment: tasks.includes("vision"),
-              reasoning: entries.some(
+        open_weights: documented?.openWeights,
+        features: compactObject({
+          attachment: chat ? tasks.includes("vision") : undefined,
+          reasoning: chat
+            ? entries.some(
                 (entry) => entry.properties.generative_apis.reasoning,
-              ),
-            }
-          : undefined,
+              )
+            : undefined,
+          tool_call: documented?.toolCall,
+          structured_output: documented?.structuredOutput,
+        }),
+        limit: compactObject({
+          context: contextWindows.get(id),
+          output: documented?.output,
+        }),
         pricing: compactObject(pricing),
-        modalities: modalities(tasks),
+        modalities: modalities(tasks, documented?.video ?? false),
       });
     });
   },

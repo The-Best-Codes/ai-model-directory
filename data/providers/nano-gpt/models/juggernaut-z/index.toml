@@ -1,0 +1,9 @@
+id = "juggernaut-z"
+name = "Juggernaut Z"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

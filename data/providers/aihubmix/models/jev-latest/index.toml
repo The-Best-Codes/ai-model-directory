@@ -1,11 +1,10 @@
 id = "jev-latest"
-name = "jev-latest"
+last_updated = "1789603200"
+name = "Jev"
+release_date = "1789603200"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 64000

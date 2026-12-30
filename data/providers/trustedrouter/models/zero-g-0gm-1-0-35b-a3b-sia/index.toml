@@ -1,13 +1,11 @@
 id = "zero-g/0gm-1.0-35b-a3b-sia"
-name = "0GM 1.0 35B A3B SIA"
+name = "0GM-1.0-35B-A3B-SIA"
 open_weights = false
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
 temperature = true
-tool_call = false
 
 [limit]
 context = 32768

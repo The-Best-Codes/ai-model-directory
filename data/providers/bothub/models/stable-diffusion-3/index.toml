@@ -1,9 +1,0 @@
-id = "stable-diffusion-3"
-name = "Stable Diffusion 3"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "image", "text" ]
-output = [ "image" ]

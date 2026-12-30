@@ -1,11 +1,11 @@
 id = "gpt-3.5-turbo-16k"
-name = "gpt-3.5-turbo-16k"
+last_updated = "1693180800"
+name = "GPT 3.5 Turbo 16K"
+release_date = "1693180800"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 3
-output = 3.999999999
+output = 4

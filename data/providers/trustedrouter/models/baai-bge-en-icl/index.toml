@@ -1,13 +1,9 @@
 id = "baai/bge-en-icl"
-name = "BGE EN ICL"
+name = "bge-en-icl"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192

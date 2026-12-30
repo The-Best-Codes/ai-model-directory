@@ -1,6 +1,5 @@
 id = "abyss1"
 name = "abyss1"
-release_date = "1798526172"
 
 [features]
 attachment = false

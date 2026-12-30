@@ -1,11 +1,11 @@
 id = "doubao-seedance-2-5-260628"
-name = "doubao-seedance-2-5-260628"
+last_updated = "1782604800"
+name = "Doubao Seedance 2.5 260628"
+release_date = "1782604800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

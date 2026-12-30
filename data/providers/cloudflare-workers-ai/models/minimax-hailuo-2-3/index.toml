@@ -1,6 +1,9 @@
 id = "minimax/hailuo-2.3"
 name = "MiniMax Hailuo 2.3"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

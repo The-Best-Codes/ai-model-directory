@@ -1,0 +1,21 @@
+id = "perplexity/sonar-reasoning-pro"
+name = "Perplexity: Sonar Reasoning Pro"
+open_weights = false
+release_date = "1741305600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2
+output = 8

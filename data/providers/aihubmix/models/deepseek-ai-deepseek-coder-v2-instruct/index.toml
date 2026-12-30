@@ -1,10 +1,8 @@
 id = "deepseek-ai/DeepSeek-Coder-V2-Instruct"
-name = "deepseek-ai/DeepSeek-Coder-V2-Instruct"
+name = "DeepSeek Coder V2 Instruct"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.16

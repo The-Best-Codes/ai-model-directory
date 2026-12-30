@@ -1,0 +1,9 @@
+id = "Minimax-Speech-2.6-HD"
+name = "MiniMax Speech 2.6 HD"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

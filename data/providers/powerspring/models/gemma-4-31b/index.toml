@@ -1,10 +1,12 @@
 id = "gemma-4-31b"
 name = "Gemma 4 31B"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
+temperature = true
 tool_call = true
 
 [limit]
@@ -16,6 +18,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.23552933292
-input = 0.23552933292
-output = 0.41498025324
+cache_read = 0.2361469005
+input = 0.2361469005
+output = 0.4160683485

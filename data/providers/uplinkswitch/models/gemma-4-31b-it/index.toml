@@ -1,5 +1,16 @@
 id = "gemma-4-31b-it"
-name = "gemma-4-31b-it"
+name = "Gemma 4 31B"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 2.454552
+input = 3.000008
+output = 4.000029

@@ -1,5 +1,8 @@
 id = "muse-spark-1.1"
-name = "muse-spark-1.1"
+last_updated = "1775606400"
+name = "Muse Spark 1.1"
+open_weights = false
+release_date = "1775606400"
 
 [features]
 attachment = true
@@ -12,6 +15,7 @@ context = 1048576
 
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 input = 1.375

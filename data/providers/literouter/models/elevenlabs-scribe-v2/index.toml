@@ -2,4 +2,5 @@ id = "elevenlabs-scribe-v2"
 name = "elevenlabs-scribe-v2 (Transcription)"
 
 [modalities]
-output = [ "audio" ]
+input = [ "audio" ]
+output = [ "text" ]

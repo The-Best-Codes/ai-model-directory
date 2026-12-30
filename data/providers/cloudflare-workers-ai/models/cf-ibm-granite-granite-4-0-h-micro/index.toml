@@ -2,8 +2,6 @@ id = "@cf/ibm-granite/granite-4.0-h-micro"
 name = "granite-4.0-h-micro"
 
 [features]
-attachment = false
-reasoning = false
 structured_output = true
 temperature = true
 tool_call = true

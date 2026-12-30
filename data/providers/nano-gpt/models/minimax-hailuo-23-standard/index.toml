@@ -1,0 +1,9 @@
+id = "minimax-hailuo-23-standard"
+name = "MiniMax Hailuo 2.3 Standard"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

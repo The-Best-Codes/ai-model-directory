@@ -1,6 +1,5 @@
 id = "moonshotai/Kimi-K2.6"
 name = "Kimi K2.6"
-release_date = "1778591192"
 
 [features]
 attachment = true
@@ -19,6 +18,5 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.1575
-cache_write = 0.7875
 input = 0.7875
 output = 3.675

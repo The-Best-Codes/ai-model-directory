@@ -4,7 +4,7 @@ name = "Claude Sonnet 4.5 Flat Cost (Full Context)"
 release_date = "1759104000"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,9 +15,5 @@ context = 1000000
 output = 64000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 3
-output = 15

@@ -1,0 +1,6 @@
+id = "deepinfra/XiaomiMiMo/MiMo-V2.5-tts"
+name = "deepinfra/XiaomiMiMo/MiMo-V2.5-tts"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

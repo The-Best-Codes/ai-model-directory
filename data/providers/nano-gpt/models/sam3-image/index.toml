@@ -1,0 +1,9 @@
+id = "sam3-image"
+name = "SAM 3 Image Segmentation"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

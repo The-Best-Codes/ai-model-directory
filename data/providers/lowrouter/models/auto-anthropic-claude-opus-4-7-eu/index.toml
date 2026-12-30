@@ -3,6 +3,7 @@ name = "auto/anthropic/claude-opus-4.7/eu"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -14,7 +15,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.559238498133
-cache_write = 6.99047641994
-input = 5.59238177685
-output = 27.9619056798
+cache_read = 0.55
+cache_write = 6.875
+input = 5.5
+output = 27.5

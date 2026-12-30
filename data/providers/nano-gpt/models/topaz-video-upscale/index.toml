@@ -1,0 +1,9 @@
+id = "topaz/video/upscale"
+name = "Topaz Video Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

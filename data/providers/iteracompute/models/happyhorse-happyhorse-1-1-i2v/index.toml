@@ -1,2 +1,6 @@
 id = "happyhorse/happyhorse-1.1-i2v"
-name = "happyhorse/happyhorse-1.1-i2v"
+name = "HappyHorse 1.1 I2V"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,2 +1,13 @@
 id = "seedance-1-0-pro-fast-251015"
-name = "seedance-1-0-pro-fast-251015"
+name = "Seedance 1.0 Pro Fast"
+release_date = "1759276800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]
+
+[pricing]
+output = 1

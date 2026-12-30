@@ -1,0 +1,9 @@
+id = "bernini-r/edit-image"
+name = "Bernini R Edit Image"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

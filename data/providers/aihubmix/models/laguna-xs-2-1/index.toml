@@ -1,17 +1,15 @@
 id = "laguna-xs-2.1"
-name = "laguna-xs-2.1"
+name = "Laguna Xs 2.1"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.05

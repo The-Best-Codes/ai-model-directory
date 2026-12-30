@@ -1,17 +1,13 @@
 id = "bytedance/dola-seed-2-1-turbo-260628"
-name = "Dola Seed 2.1 Turbo"
+name = "dola-seed-2-1-turbo"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "text" ]

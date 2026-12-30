@@ -1,12 +1,11 @@
 id = "inclusionAI/Ling-flash-2.0"
 last_updated = "1767852942"
 name = "inclusionAI/Ling-flash-2.0"
-release_date = "1759225955"
+release_date = "1758067200"
 
 [features]
 attachment = false
 reasoning = true
-structured_output = false
 tool_call = true
 
 [modalities]
@@ -14,7 +13,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 0.143
 output = 0.572

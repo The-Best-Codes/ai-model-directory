@@ -1,10 +1,12 @@
 id = "169pi/alpie-core"
 name = "Alpie Core"
-release_date = "1794030624"
 
 [features]
 attachment = false
 reasoning = true
+structured_output = false
+temperature = true
+tool_call = false
 
 [limit]
 context = 65000

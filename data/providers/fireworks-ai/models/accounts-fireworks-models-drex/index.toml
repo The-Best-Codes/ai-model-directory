@@ -1,6 +1,5 @@
 id = "accounts/fireworks/models/drex"
 name = "Drex"
-open_weights = true
 
 [features]
 tool_call = false
@@ -10,7 +9,6 @@ context = 262144
 
 [modalities]
 input = [ "text" ]
-output = [ "text" ]
 
 [pricing]
 cache_read = 0.007

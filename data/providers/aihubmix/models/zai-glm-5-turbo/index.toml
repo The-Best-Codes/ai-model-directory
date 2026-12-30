@@ -1,5 +1,6 @@
 id = "zai-glm-5-turbo"
-name = "zai-glm-5-turbo"
+name = "Zai Glm 5 Turbo"
+open_weights = true
 
 [features]
 attachment = false
@@ -9,9 +10,11 @@ tool_call = true
 
 [limit]
 context = 204800
+output = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.169014084507

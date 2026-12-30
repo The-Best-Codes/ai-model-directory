@@ -1,5 +1,16 @@
 id = "claude-opus-5-5-uncensored"
-name = "claude-opus-5-5-uncensored"
+name = "Uplink Uncensored Claude Opus 5.5"
 
 [features]
 tool_call = true
+
+[limit]
+context = 262144
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.188
+input = 3.76
+output = 18.8

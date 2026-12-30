@@ -1,0 +1,9 @@
+id = "kling-v25-turbo-std"
+name = "Kling 2.5 Turbo Standard"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

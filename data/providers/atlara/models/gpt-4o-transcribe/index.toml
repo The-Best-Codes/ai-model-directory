@@ -1,0 +1,7 @@
+id = "gpt-4o-transcribe"
+name = "gpt-4o-transcribe"
+open_weights = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

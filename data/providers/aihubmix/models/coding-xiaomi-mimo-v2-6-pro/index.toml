@@ -1,17 +1,17 @@
 id = "coding-xiaomi-mimo-v2.6-pro"
-name = "coding-xiaomi-mimo-v2.6-pro"
+last_updated = "1776816000"
+name = "Coding Xiaomi Mimo V2.6 Pro"
+release_date = "1776816000"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 1048576
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0016

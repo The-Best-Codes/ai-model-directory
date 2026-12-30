@@ -1,5 +1,6 @@
 id = "google/gemma-4-31b-animus-v14.1"
 name = "Gemma 4 31B Animus V14.1"
+release_date = "1778803200"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.1989

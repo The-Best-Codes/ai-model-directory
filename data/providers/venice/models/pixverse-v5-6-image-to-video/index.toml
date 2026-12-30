@@ -1,0 +1,10 @@
+id = "pixverse-v5.6-image-to-video"
+name = "PixVerse v5.6"
+release_date = "1769472000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

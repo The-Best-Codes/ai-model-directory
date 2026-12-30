@@ -1,11 +1,11 @@
 id = "whisper-large-v3"
-name = "whisper-large-v3"
+last_updated = "1693526400"
+name = "Whisper Large V3"
+release_date = "1693526400"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio" ]
+output = [ "text" ]

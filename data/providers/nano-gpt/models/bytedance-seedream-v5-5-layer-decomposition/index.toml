@@ -1,0 +1,9 @@
+id = "bytedance/seedream-v5.5/layer-decomposition"
+name = "Seedream 5.5 Layer Decomposition"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

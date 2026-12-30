@@ -1,17 +1,21 @@
 id = "gpt-4o"
-name = "gpt-4o"
+last_updated = "1715558400"
+name = "GPT 4o"
+open_weights = false
+release_date = "1715558400"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
 [limit]
 context = 128000
+output = 16384
 
 [modalities]
 input = [ "file", "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 1.25

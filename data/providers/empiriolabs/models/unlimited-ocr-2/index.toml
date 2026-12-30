@@ -4,6 +4,7 @@ release_date = "1793059200"
 
 [features]
 attachment = true
+structured_output = false
 
 [limit]
 output = 10000000
@@ -13,6 +14,5 @@ input = [ "file", "image" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.15
 input = 0.15
 output = 0.6

@@ -1,9 +1,7 @@
 id = "gpt-oss-120b"
 name = "GPT-OSS 120B (Groq)"
-release_date = "1788039472"
 
 [features]
-attachment = false
 reasoning = true
 structured_output = true
 tool_call = true
@@ -13,7 +11,6 @@ context = 131072
 output = 65536
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

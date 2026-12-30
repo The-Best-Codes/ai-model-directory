@@ -1,0 +1,24 @@
+id = "z-ai/glm-4.5-air"
+knowledge_cutoff = "1743465600"
+name = "Z.ai: GLM 4.5 Air"
+open_weights = true
+release_date = "1753660800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 98304
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.2
+output = 1.1

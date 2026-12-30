@@ -1,4 +1,9 @@
 id = "anthropic/claude-opus-4-7"
+name = "Claude Opus 4.7"
+
+[limit]
+context = 1000000
+output = 128000
 
 [pricing]
 cache_read = 0.5

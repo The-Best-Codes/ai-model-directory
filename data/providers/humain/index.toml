@@ -1,7 +1,7 @@
 name = "HUMAIN"
 website = "https://platform.node.humain.com"
-apiBaseUrl = "https://api.node.humainaic.com/v1"
+apiBaseUrl = "https://api.node.humain.com/v1"
 
 [aiSdk]
 npmPackage = "@ai-sdk/openai-compatible"
-defaultApiKeyEnv = ["HUMAIN_API_KEY"]
+defaultApiKeyEnv = ["HUMAIN_NODE_API_KEY"]

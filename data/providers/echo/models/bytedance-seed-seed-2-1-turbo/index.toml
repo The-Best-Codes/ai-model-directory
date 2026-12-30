@@ -1,0 +1,21 @@
+id = "bytedance-seed/seed-2-1-turbo"
+name = "ByteDance Seed: Seed 2.1 Turbo"
+open_weights = false
+release_date = "1786492800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.5
+output = 2.5

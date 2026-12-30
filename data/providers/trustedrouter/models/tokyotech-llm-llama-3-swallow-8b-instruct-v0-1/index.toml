@@ -1,12 +1,9 @@
 id = "tokyotech-llm/llama-3-swallow-8b-instruct-v0.1"
-name = "Llama 3 Swallow 8B Instruct v0.1"
+name = "tokyotech-llm/Llama-3-Swallow-8B-Instruct-v0.1"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

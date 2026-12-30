@@ -1,0 +1,13 @@
+id = "elevenlabs/scribe-v2-medical"
+name = "Scribe v2 Medical"
+release_date = "1791385619"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

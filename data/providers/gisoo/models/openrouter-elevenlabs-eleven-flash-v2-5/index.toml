@@ -1,3 +1,6 @@
 id = "openrouter/elevenlabs/eleven-flash-v2.5"
 name = "ElevenLabs: Eleven Flash v2.5"
-release_date = "1791480341"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -2,6 +2,9 @@ id = "mureka/region-edit"
 name = "Mureka Region Edit"
 release_date = "1794268800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "audio" ]

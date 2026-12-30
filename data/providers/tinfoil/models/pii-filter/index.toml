@@ -1,6 +1,5 @@
 id = "pii-filter"
 name = "Privacy Filter"
-release_date = "1756512000"
 
 [features]
 attachment = false

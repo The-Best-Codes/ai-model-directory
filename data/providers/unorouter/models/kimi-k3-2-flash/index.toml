@@ -1,4 +1,5 @@
 id = "kimi-k3.2-flash"
+knowledge_cutoff = "1764547200"
 name = "MoonshotAI: Kimi K3.2 Flash"
 open_weights = false
 release_date = "1797897600"
@@ -12,15 +13,14 @@ tool_call = true
 
 [limit]
 context = 1048576
-input = 1000000
-output = 943718
+input = 1048576
 
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.000504
-cache_write = 0.0252
-input = 0.0252
-output = 0.1008
+cache_read = 0.0009072
+cache_write = 0.04536
+input = 0.04536
+output = 0.18144

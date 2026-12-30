@@ -1,0 +1,9 @@
+id = "grok-imagine-video-edit"
+name = "Grok Imagine Video Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

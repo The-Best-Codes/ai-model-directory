@@ -1,5 +1,6 @@
 id = "qwen3-vl-235b-a22b"
 name = "Qwen3 VL 235B"
+open_weights = true
 release_date = "1768521600"
 
 [features]

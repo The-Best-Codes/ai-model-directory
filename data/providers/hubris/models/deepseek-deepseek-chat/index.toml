@@ -1,6 +1,5 @@
 id = "deepseek/deepseek-chat"
 name = "DeepSeek: DeepSeek V3"
-release_date = "1797656712"
 
 [features]
 attachment = false

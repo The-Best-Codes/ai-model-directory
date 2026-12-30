@@ -1,5 +1,6 @@
 id = "qwen/qwen3.6-35b-a3b"
 name = "Qwen: Qwen3.6 35B A3B"
+release_date = "1777260255"
 
 [features]
 attachment = true
@@ -18,4 +19,4 @@ output = [ "text" ]
 
 [pricing]
 input = 0.248
-output = 1.4849999936
+output = 1.485

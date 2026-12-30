@@ -1,0 +1,9 @@
+id = "pixverse/swap"
+name = "PixVerse Swap"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

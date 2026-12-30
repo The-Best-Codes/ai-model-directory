@@ -3,7 +3,6 @@ name = "Qwen Coder 30B"
 
 [features]
 attachment = false
-reasoning = false
 tool_call = true
 
 [limit]

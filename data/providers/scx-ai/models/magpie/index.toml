@@ -1,6 +1,5 @@
 id = "MAGPiE"
 name = "MAGPiE"
-release_date = "1715000000"
 
 [features]
 attachment = false

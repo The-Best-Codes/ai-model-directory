@@ -1,0 +1,10 @@
+id = "flux-3-image-edit"
+name = "Flux 3"
+release_date = "1790812800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

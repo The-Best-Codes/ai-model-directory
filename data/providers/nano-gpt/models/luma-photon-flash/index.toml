@@ -1,0 +1,9 @@
+id = "luma/photon-flash"
+name = "Luma Photon Flash"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

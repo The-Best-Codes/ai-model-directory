@@ -1,0 +1,9 @@
+id = "longstories/story-fast"
+name = "LongStories Story (Fast)"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

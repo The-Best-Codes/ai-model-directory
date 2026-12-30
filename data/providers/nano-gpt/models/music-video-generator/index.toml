@@ -1,0 +1,9 @@
+id = "music-video-generator"
+name = "Music Video Generator"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "image", "text" ]
+output = [ "video" ]

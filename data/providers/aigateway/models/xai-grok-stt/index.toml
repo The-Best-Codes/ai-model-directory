@@ -1,6 +1,7 @@
 id = "xai/grok-stt"
 name = "Grok STT"
 open_weights = false
+release_date = "1780444800"
 
 [features]
 attachment = true

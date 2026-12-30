@@ -1,0 +1,15 @@
+id = "bge-reranker-v2-m3"
+name = "bge-reranker-v2-m3"
+release_date = "1792495922"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.107

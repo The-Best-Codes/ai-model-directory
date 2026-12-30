@@ -1,10 +1,11 @@
 id = "GPT-Image-2.6-Sunburst"
 name = "GPT-Image-2.6-Sunburst"
-release_date = "1796372422"
-
-[limit]
-context = 1048576
+release_date = "1793750400"
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "image" ]
+
+[pricing]
+input = 5
+output = 30

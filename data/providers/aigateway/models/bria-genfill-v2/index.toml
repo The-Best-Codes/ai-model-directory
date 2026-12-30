@@ -1,7 +1,5 @@
 id = "bria/genfill/v2"
 name = "Genfill"
-open_weights = true
-release_date = "1783382400"
 
 [features]
 attachment = true

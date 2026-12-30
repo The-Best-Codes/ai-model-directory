@@ -1,2 +1,9 @@
 id = "faster-whisper-large-v3"
 name = "faster-whisper-large-v3"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

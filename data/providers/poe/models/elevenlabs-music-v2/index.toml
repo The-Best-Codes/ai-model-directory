@@ -1,19 +1,9 @@
 id = "elevenlabs-music-v2"
 name = "ElevenLabs-Music-v2"
-release_date = "1781810275"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
-tool_call = false
-
-[limit]
-context = 2000
 
 [modalities]
 input = [ "text" ]
 output = [ "audio" ]
-
-[pricing]
-input = 0.001

@@ -1,5 +1,13 @@
 id = "clef"
 name = "Clef"
+open_weights = true
+release_date = "1790802935"
 
 [limit]
 context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.21537986

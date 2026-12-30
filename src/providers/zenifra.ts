@@ -4,6 +4,10 @@ import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero, nonNegativeNumber } from "../lib/model.ts";
 import {
+  convertCurrencyAmount,
+  fetchCurrencyExchangeRate,
+} from "../lib/pricing.ts";
+import {
   filterModalities,
   hasAnyString,
   hasAttachmentSource,
@@ -39,13 +43,13 @@ const apiModelSchema = z.object({
   supported_parameters: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 export const zenifraProvider: ProviderDefinition = {
   name: "zenifra",
   outputDirectory: "data/providers/zenifra/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson("https://ai.zenifra.com/v1/models", {
       schema: responseSchema,
@@ -53,6 +57,12 @@ export const zenifraProvider: ProviderDefinition = {
     });
 
     progress?.tick(`ai.zenifra.com/v1/models (${response.data.length})`, true);
+
+    const brlToUsd = await fetchCurrencyExchangeRate("brl", "usd");
+    const toUsd = (value: number | null | undefined) =>
+      convertCurrencyAmount(nonNegativeNumber(value), brlToUsd);
+
+    progress?.tick(`brl->usd exchange rate (${brlToUsd.toString()})`, true);
 
     return response.data.map((model) => {
       const capabilities = model.capabilities;
@@ -79,9 +89,9 @@ export const zenifraProvider: ProviderDefinition = {
         }),
         pricing: perMillion
           ? compactObject({
-              input: nonNegativeNumber(model.pricing?.input),
-              output: nonNegativeNumber(model.pricing?.output),
-              cache_read: nonNegativeNumber(model.pricing?.cache_read_input),
+              input: toUsd(model.pricing?.input),
+              output: toUsd(model.pricing?.output),
+              cache_read: toUsd(model.pricing?.cache_read_input),
             })
           : undefined,
         limit: compactObject({

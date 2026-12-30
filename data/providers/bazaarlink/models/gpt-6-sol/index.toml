@@ -1,9 +1,11 @@
 id = "gpt-6-sol"
 name = "GPT-6 Sol"
+release_date = "1790100775"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1050000

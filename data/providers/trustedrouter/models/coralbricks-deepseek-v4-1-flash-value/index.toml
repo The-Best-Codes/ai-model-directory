@@ -1,12 +1,10 @@
 id = "coralbricks/deepseek-v4.1-flash-value"
-name = "DeepSeek V4.1 Flash Value (Coral Bricks)"
+name = "deepseek-v4.1-flash-value"
 open_weights = false
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

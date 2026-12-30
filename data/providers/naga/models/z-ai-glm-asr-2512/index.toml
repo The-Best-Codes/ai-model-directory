@@ -1,0 +1,13 @@
+id = "z-ai/glm-asr-2512"
+name = "GLM-ASR-2512"
+release_date = "1765324800"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

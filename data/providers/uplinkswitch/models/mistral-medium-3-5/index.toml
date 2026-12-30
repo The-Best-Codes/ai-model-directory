@@ -1,5 +1,18 @@
 id = "mistral-medium-3.5"
-name = "mistral-medium-3.5"
+name = "Mistral Medium 3.5"
 
 [features]
+attachment = false
 tool_call = true
+
+[limit]
+context = 256000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 6.348
+output = 31.74

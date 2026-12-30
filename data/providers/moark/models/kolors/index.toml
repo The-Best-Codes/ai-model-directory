@@ -1,0 +1,11 @@
+id = "Kolors"
+name = "Kolors"
+open_weights = true
+release_date = "1721177231"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

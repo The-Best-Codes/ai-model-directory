@@ -5,11 +5,15 @@ name = "GLM-5.4"
 attachment = true
 tool_call = true
 
+[limit]
+context = 1000000
+output = 131072
+
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.26
-input = 1.4
-output = 4.4
+cache_read = 0.2351284
+input = 1.266076
+output = 3.979096

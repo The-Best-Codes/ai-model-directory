@@ -1,0 +1,24 @@
+id = "qwen/qwen3-coder-flash"
+knowledge_cutoff = "1743465600"
+name = "Qwen: Qwen3 Coder Flash"
+open_weights = false
+release_date = "1753660800"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.039
+cache_write = 0.24375
+input = 0.195
+output = 0.975

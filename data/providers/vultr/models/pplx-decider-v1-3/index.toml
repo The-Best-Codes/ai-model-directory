@@ -11,3 +11,6 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+
+[pricing]
+input = 0.1

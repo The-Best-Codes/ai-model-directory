@@ -3,7 +3,6 @@ name = "Perplexity Pro Search"
 
 [features]
 attachment = true
-reasoning = true
 
 [limit]
 output = 32768
@@ -13,6 +12,5 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 7.8
 input = 7.8
 output = 39

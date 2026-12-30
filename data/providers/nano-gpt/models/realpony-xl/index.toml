@@ -1,0 +1,9 @@
+id = "realpony-xl"
+name = "RealVisXL V5.0 BakedVae"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

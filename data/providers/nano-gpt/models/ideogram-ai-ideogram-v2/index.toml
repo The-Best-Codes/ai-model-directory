@@ -1,0 +1,9 @@
+id = "ideogram-ai/ideogram-v2"
+name = "Ideogram V2"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

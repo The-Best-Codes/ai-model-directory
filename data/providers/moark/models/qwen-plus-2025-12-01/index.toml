@@ -1,12 +1,14 @@
 id = "qwen-plus-2025-12-01"
-last_updated = "1794553939"
-name = "qwen-plus-2025-12-01"
+name = "Qwen-Plus-2025-12-01"
 release_date = "1777564800"
 
 [features]
 attachment = false
+reasoning = true
+temperature = true
 
 [limit]
+context = 1000000
 output = 32000
 
 [modalities]
@@ -14,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.119675472
-output = 0.29918868
+input = 0.0957736576
+output = 0.239434144

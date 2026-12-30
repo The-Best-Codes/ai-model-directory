@@ -1,12 +1,11 @@
 id = "google-gemma-3-27b-it"
-name = "google-gemma-3-27b-it"
+last_updated = "1762214400"
+name = "Google Gemma 3 27B It"
+release_date = "1762214400"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.2
 output = 0.2

@@ -1,0 +1,9 @@
+id = "elevenlabs/multilingual-v2"
+name = "ElevenLabs Multilingual v2"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

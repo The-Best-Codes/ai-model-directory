@@ -1,7 +1,7 @@
 id = "mistralai/Mistral-Large-Instruct-2407"
 name = "Mistral-Large-Instruct-2407"
 open_weights = true
-release_date = "1719763200"
+release_date = "1721852453"
 
 [features]
 attachment = false
@@ -9,3 +9,7 @@ attachment = false
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

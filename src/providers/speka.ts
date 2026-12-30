@@ -8,17 +8,20 @@ import { filterModalities, hasAttachmentSupport } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const responseSchema = z.object({
-  data: z.array(
-    z.object({
-      id: z.string(),
-      endpoint: z.string(),
-      context_window: z.number(),
-      pricing: z.object({
-        input_per_1m: z.number().nullable(),
-        output_per_1m: z.number().nullable(),
+  data: z
+    .array(
+      z.object({
+        id: z.string(),
+        category: z.string(),
+        endpoint: z.string(),
+        context_window: z.number(),
+        pricing: z.object({
+          input_per_1m: z.number().nullable(),
+          output_per_1m: z.number().nullable(),
+        }),
       }),
-    }),
-  ),
+    )
+    .min(1),
 });
 
 export const spekaProvider: ProviderDefinition = {
@@ -38,37 +41,33 @@ export const spekaProvider: ProviderDefinition = {
       label: "Speka model catalog error",
     });
     const $ = cheerio.load(html);
-    const details = new Map<string, { name: string; capability: string }>();
+    const names = new Map<string, string>();
     $(".model-id code").each((_, element) => {
       const card = $(element).parent().parent();
-      details.set($(element).text().trim(), {
-        name: card.find("h3").text().trim(),
-        capability: card.find(".cap-badge").text().trim(),
-      });
+      names.set($(element).text().trim(), card.find("h3").text().trim());
     });
-    if (response.data.some((model) => !details.has(model.id)))
+    if (response.data.some((model) => !names.get(model.id)))
       throw new Error("Speka API and model catalog disagree");
-    progress?.tick(`speka.me/models (${details.size})`, true);
+    progress?.tick(`speka.me/models (${names.size})`, true);
     return response.data.map((model) => {
-      const detail = details.get(model.id)!;
       const image = ["image", "images"].includes(model.endpoint);
       const chat = model.endpoint === "chat";
       const input = filterModalities(
-        detail.capability === "vision" ? ["text", "image"] : ["text"],
+        model.category === "vision" ? ["text", "image"] : ["text"],
       );
       const output = filterModalities(
         image ? ["image"] : chat ? ["text"] : undefined,
       );
       return compactObject({
         id: model.id,
-        name: detail.name,
+        name: names.get(model.id),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_window),
         }),
         modalities: compactObject({ input, output }),
         features: compactObject({
           attachment: hasAttachmentSupport(input),
-          reasoning: detail.capability === "reasoning" ? true : undefined,
+          reasoning: model.category === "reasoning" ? true : undefined,
           temperature: chat ? true : undefined,
         }),
         pricing: !image

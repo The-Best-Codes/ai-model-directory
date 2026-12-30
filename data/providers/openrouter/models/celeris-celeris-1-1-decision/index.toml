@@ -1,0 +1,17 @@
+id = "celeris/celeris-1.1-decision"
+name = "Celeris: Celeris 1.1 Decision"
+open_weights = false
+release_date = "1796257011"
+
+[features]
+attachment = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.004
+output = 0

@@ -2,7 +2,6 @@ id = "kimi-k3.1-pro"
 name = "kimi-k3.1-pro"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

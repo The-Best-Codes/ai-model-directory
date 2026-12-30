@@ -5,9 +5,6 @@ release_date = "1792540800"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 16384

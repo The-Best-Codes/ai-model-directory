@@ -1,13 +1,9 @@
 id = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
-name = "Multi QA MPNet Base Dot v1"
+name = "multi-qa-mpnet-base-dot-v1"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 512

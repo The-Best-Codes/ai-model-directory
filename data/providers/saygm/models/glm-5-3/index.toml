@@ -1,15 +1,20 @@
 id = "glm-5.3"
 name = "GLM-5.3"
+open_weights = true
 
 [features]
 attachment = false
 tool_call = true
+
+[limit]
+context = 294912
+output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.24102
-input = 1.2978
-output = 4.0788
+cache_read = 0.1550562
+input = 0.834918
+output = 2.624028

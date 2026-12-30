@@ -1,14 +1,10 @@
 id = "thenlper/gte-large"
 name = "thenlper/gte-large"
+open_weights = true
 release_date = "1700683060"
-
-[features]
-attachment = false
-reasoning = false
 
 [limit]
 context = 512
-output = 512
 
 [modalities]
 input = [ "text" ]

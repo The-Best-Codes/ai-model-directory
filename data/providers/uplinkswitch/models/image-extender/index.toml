@@ -1,0 +1,5 @@
+id = "image-extender"
+name = "Image Extender"
+
+[modalities]
+input = [ "image", "text" ]

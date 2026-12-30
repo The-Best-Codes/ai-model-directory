@@ -3,6 +3,8 @@ name = "DeepSeek V4.1 Flash (1017)"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 1048576
@@ -13,7 +15,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0182549205
-cache_write = 0.292078728
-input = 0.292078728
-output = 1.2169947
+cache_read = 0.018292419
+input = 0.292678704
+output = 1.2194946

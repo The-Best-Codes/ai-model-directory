@@ -3,6 +3,7 @@ name = "auto/reflection/beam/us"
 
 [features]
 attachment = false
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,7 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.050840154783
-cache_write = 0.254199705755
-input = 0.254199705755
-output = 1.0167966867
+cache_read = 0.05
+input = 0.25
+output = 1

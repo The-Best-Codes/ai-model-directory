@@ -2,6 +2,9 @@ id = "gemini-25-flash-image/edit"
 name = "Gemini 2.5 Flash Image Edit"
 release_date = "1771804800"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

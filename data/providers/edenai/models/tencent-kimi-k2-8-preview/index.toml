@@ -1,6 +1,5 @@
 id = "tencent/kimi-k2.8-preview"
 name = "tencent/kimi-k2.8-preview"
-release_date = "1790867221"
 
 [features]
 attachment = false

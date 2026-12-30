@@ -1,0 +1,12 @@
+id = "moonshotai/kimi-k3"
+name = "Kimi K3"
+
+[features]
+attachment = true
+reasoning = true
+
+[pricing]
+cache_read = 0.3
+cache_write = 3.75
+input = 3
+output = 15

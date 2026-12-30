@@ -1,6 +1,6 @@
 id = "openai/decisions"
 name = "Decisions"
-open_weights = true
+release_date = "1792972800"
 
 [features]
 attachment = false

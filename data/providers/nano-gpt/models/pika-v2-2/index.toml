@@ -1,0 +1,9 @@
+id = "pika/v2.2"
+name = "Pika v2.2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

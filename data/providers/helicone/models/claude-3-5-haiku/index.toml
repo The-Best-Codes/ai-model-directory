@@ -1,10 +1,9 @@
 id = "claude-3.5-haiku"
-knowledge_cutoff = "1729555200"
+knowledge_cutoff = "1719792000"
 name = "Anthropic: Claude 3.5 Haiku"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 temperature = true
 tool_call = true

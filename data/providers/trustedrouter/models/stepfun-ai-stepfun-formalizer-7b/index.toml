@@ -1,12 +1,9 @@
 id = "stepfun-ai/stepfun-formalizer-7b"
-name = "StepFun Formalizer 7B"
+name = "stepfun-ai/StepFun-Formalizer-7B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

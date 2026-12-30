@@ -1,2 +1,5 @@
 id = "qwen3-reranker-4b"
 name = "qwen3-reranker-4b"
+
+[modalities]
+input = [ "text" ]

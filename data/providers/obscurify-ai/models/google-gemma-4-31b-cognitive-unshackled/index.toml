@@ -1,5 +1,6 @@
 id = "google/gemma-4-31b-cognitive-unshackled"
 name = "Gemma 4 31B Cognitive Unshackled"
+release_date = "1777593600"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.1989

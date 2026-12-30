@@ -2,5 +2,5 @@ id = "auto-premium__sonnet"
 name = "auto-premium__sonnet"
 
 [pricing]
-input = 6.5028659598
-output = 32.514329799
+input = 6.0375
+output = 30.1875

@@ -1,11 +1,7 @@
 id = "deepseek/deepseek-v4-flash-0731"
 name = "deepseek/deepseek-v4-flash-0731"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

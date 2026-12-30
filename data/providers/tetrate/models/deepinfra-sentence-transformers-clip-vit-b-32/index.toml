@@ -1,11 +1,8 @@
 id = "deepinfra/sentence-transformers/clip-ViT-B-32"
-name = "deepinfra/sentence-transformers/clip-ViT-B-32"
-release_date = "1759326332"
+name = "sentence-transformers/clip-ViT-B-32"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
 
 [limit]
 context = 77
@@ -14,6 +11,4 @@ context = 77
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.005
-output = 0

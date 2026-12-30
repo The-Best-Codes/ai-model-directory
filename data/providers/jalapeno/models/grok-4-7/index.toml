@@ -1,9 +1,8 @@
 id = "grok-4.7"
 name = "grok-4.7"
-release_date = "1795692297"
+release_date = "1789948800"
 
 [features]
-attachment = false
 reasoning = true
 tool_call = true
 

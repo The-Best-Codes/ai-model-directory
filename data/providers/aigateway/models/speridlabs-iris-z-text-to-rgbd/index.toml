@@ -1,7 +1,5 @@
 id = "speridlabs/iris-z/text-to-rgbd"
 name = "Iris-Z Text to RGB-D"
-open_weights = true
-release_date = "1796342400"
 
 [features]
 attachment = false

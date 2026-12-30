@@ -1,12 +1,8 @@
 id = "kling-2.5-turbo-std"
 name = "Kling-2.5-Turbo-Std"
-release_date = "1761145308"
 
 [features]
 attachment = true
-reasoning = false
-temperature = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]

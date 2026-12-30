@@ -1,5 +1,5 @@
 id = "decision-models/baseten-bison-latest"
-name = "Bison 1"
+name = "bison-1"
 open_weights = false
 
 [features]

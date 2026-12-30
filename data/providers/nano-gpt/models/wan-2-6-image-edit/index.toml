@@ -1,0 +1,9 @@
+id = "wan-2.6-image-edit"
+name = "WAN 2.6 Image Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

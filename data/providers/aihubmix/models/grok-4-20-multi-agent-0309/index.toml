@@ -1,5 +1,8 @@
 id = "grok-4.20-multi-agent-0309"
-name = "grok-4.20-multi-agent-0309"
+last_updated = "1773014400"
+name = "Grok 4.20 Multi Agent 0309"
+open_weights = false
+release_date = "1773014400"
 
 [features]
 attachment = true
@@ -12,6 +15,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.2

@@ -13,6 +13,8 @@ import {
 } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
+const placeholderCreatedAt = 1777392000;
+
 const responseSchema = z.object({
   data: z.array(
     z.object({
@@ -59,7 +61,10 @@ export const sensenovaTokenPlanProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name,
-        release_date: timestampFromUnixSeconds(model.created),
+        release_date:
+          model.created === placeholderCreatedAt
+            ? undefined
+            : timestampFromUnixSeconds(model.created),
         open_weights: model.hugging_face_id ? true : undefined,
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),

@@ -1,11 +1,11 @@
 id = "whisper-1"
-name = "whisper-1"
+last_updated = "1663718400"
+name = "Whisper 1"
+release_date = "1663718400"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "audio" ]
+output = [ "text" ]

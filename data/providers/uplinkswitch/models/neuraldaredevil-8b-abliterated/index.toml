@@ -1,5 +1,16 @@
 id = "neuraldaredevil-8b-abliterated"
-name = "neuraldaredevil-8b-abliterated"
+name = "NeuralDaredevil 8B Abliterated"
 
 [features]
-tool_call = true
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.76
+output = 1.76

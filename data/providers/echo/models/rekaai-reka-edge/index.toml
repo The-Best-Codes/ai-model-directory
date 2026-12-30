@@ -1,0 +1,21 @@
+id = "rekaai/reka-edge"
+name = "Reka Edge"
+open_weights = true
+release_date = "1773964800"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1
+output = 0.1

@@ -1,0 +1,6 @@
+id = "gemini-embedding-2"
+name = "gemini-embedding-2"
+open_weights = false
+
+[modalities]
+input = [ "image", "text" ]

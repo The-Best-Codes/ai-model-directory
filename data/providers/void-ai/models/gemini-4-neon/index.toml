@@ -8,5 +8,4 @@ context = 1048576
 output = 65536
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

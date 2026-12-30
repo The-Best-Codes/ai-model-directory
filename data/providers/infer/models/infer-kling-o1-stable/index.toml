@@ -1,0 +1,11 @@
+id = "infer/kling-o1:stable"
+name = "kling-o1 (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

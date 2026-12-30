@@ -1,5 +1,8 @@
 id = "kimi-k3"
-name = "kimi-k3"
+last_updated = "1784160000"
+name = "Kimi K3"
+open_weights = true
+release_date = "1784160000"
 
 [features]
 attachment = true
@@ -12,6 +15,7 @@ context = 1048576
 
 [modalities]
 input = [ "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.284

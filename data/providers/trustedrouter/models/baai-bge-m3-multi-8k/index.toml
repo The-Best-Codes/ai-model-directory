@@ -1,13 +1,9 @@
 id = "baai/bge-m3-multi-8k"
-name = "BGE M3 Multi 8K"
+name = "bge-m3-multi-8k"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192

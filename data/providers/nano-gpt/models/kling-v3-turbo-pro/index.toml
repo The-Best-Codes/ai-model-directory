@@ -1,0 +1,9 @@
+id = "kling-v3-turbo-pro"
+name = "Kling 3.0 Turbo Pro"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

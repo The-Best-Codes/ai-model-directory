@@ -1,12 +1,11 @@
 id = "meta-models/muse-glimmer-1.5-30b"
-name = "Muse Glimmer 1.5 30B"
+name = "meta-models/Muse-Glimmer-1.5-30B"
 open_weights = false
 
 [features]
 attachment = true
 reasoning = true
 structured_output = true
-temperature = false
 tool_call = true
 
 [limit]

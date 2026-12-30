@@ -1,5 +1,6 @@
 id = "zai-org/glm-5.3-flash"
 name = "zai-org/glm-5.3-flash"
+open_weights = true
 release_date = "1790908926"
 
 [features]

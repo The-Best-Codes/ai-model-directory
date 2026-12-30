@@ -1,5 +1,6 @@
 id = "soulx-podcast"
 name = "SoulX Podcast"
+open_weights = true
 release_date = "1761696000"
 
 [features]

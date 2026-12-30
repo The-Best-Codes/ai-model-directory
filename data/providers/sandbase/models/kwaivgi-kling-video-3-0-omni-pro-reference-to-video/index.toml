@@ -2,5 +2,5 @@ id = "kwaivgi/kling-video/3.0/omni/pro/reference-to-video"
 name = "Kling 3.0 Omni Pro Reference to Video"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

@@ -1,10 +1,8 @@
 id = "nvidia-nemotron-nano-12b-v2-vl"
-name = "nvidia-nemotron-nano-12b-v2-vl"
+name = "Nvidia Nemotron Nano 12B V2 VL"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.22

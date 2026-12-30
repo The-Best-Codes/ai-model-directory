@@ -1,6 +1,5 @@
 id = "openrouter/cohere/command-a-plus"
 name = "Cohere: Command A+"
-release_date = "1790136603"
 
 [features]
 attachment = true

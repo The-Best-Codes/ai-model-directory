@@ -1,11 +1,11 @@
 id = "qwen-image"
-name = "qwen-image"
+last_updated = "1754524800"
+name = "Qwen Image"
+release_date = "1754524800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

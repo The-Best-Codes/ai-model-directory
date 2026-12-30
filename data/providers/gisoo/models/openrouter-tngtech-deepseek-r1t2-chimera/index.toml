@@ -1,6 +1,5 @@
 id = "openrouter/tngtech/deepseek-r1t2-chimera"
 name = "TNG: DeepSeek R1T2 Chimera"
-release_date = "1795637705"
 
 [features]
 attachment = false

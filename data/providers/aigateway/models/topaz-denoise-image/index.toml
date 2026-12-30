@@ -1,7 +1,5 @@
 id = "topaz/denoise/image"
 name = "Topaz Denoise Image"
-open_weights = true
-release_date = "1788566400"
 
 [features]
 attachment = true

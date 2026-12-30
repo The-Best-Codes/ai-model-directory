@@ -1,2 +1,5 @@
 id = "doubao-seedance-2.0-mini"
 name = "doubao-seedance-2.0-mini"
+
+[modalities]
+output = [ "video" ]

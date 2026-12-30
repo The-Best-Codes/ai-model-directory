@@ -1,6 +1,5 @@
 id = "cloudflare/@cf/aisingapore/gemma-sea-lion-v4-27b-it"
 name = "cloudflare/@cf/aisingapore/gemma-sea-lion-v4-27b-it"
-release_date = "1782119040"
 
 [features]
 attachment = false

@@ -1,13 +1,9 @@
 id = "openai/gpt-5-search-api"
-name = "GPT-5 Search API"
+name = "gpt-5-search-api"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]

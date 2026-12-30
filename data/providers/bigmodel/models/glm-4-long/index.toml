@@ -7,12 +7,13 @@ temperature = true
 
 [limit]
 context = 1000000
+output = 4000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07479717
-input = 0.14959434
-output = 0.14959434
+cache_read = 0.07482317
+input = 0.14964634
+output = 0.14964634

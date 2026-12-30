@@ -3,6 +3,7 @@ name = "deepinfra/bytedance/seed-2.0-pro"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -13,6 +14,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.101680309566
-input = 0.50839834335
-output = 3.0503900601
+cache_read = 0.1
+input = 0.5
+output = 3

@@ -2,11 +2,7 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import {
-  integerGreaterThanZero,
-  pricePerMillion,
-  timestampFromUnixSeconds,
-} from "../lib/model.ts";
+import { integerGreaterThanZero, pricePerMillion } from "../lib/model.ts";
 import { filterModalities, hasAttachmentSource } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
@@ -31,13 +27,12 @@ const modalitySchema = z.object({
 const apiModelSchema = z.object({
   id: z.string(),
   name: z.string().optional(),
-  created: z.number().nullish(),
   hugging_face_id: z.string().nullish(),
   input_modalities: z.array(modalitySchema),
   output_modalities: z.array(modalitySchema),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 type ApiModality = z.infer<typeof modalitySchema>;
 
@@ -79,7 +74,6 @@ export const mallardProvider: ProviderDefinition = {
       return compactObject({
         id: model.id,
         name: model.name ?? model.id,
-        release_date: timestampFromUnixSeconds(model.created),
         open_weights: model.hugging_face_id ? true : undefined,
         features: parameters
           ? {

@@ -1,8 +1,15 @@
 id = "o3-mini-2025-01-31"
 name = "o3-mini-2025-01-31"
 
+[features]
+reasoning = true
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.12012425502
-cache_write = 0.30031063755
-input = 0.24024851004
-output = 0.96099404016
+cache_read = 0.11
+cache_write = 0.275
+input = 0.22
+output = 0.88

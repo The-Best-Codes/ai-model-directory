@@ -1,0 +1,11 @@
+id = "llama-nemotron-embed-vl-1b-v2"
+name = "Llama Nemotron Embed VL 1B v2"
+
+[limit]
+context = 10240
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.04

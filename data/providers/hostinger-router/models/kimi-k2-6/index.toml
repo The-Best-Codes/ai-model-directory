@@ -1,6 +1,5 @@
 id = "kimi-k2.6"
 name = "Kimi K2.6"
-release_date = "1789567099"
 
 [features]
 attachment = true

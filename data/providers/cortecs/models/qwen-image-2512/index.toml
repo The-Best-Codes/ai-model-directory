@@ -1,0 +1,10 @@
+id = "qwen-image-2512"
+name = "qwen-image-2512"
+release_date = "1786358282"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

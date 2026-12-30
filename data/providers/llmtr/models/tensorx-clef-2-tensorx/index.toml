@@ -1,6 +1,5 @@
 id = "tensorx/clef-2-tensorx"
 name = "Clef 2"
-release_date = "1798125423"
 
 [features]
 attachment = true

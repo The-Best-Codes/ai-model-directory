@@ -1,15 +1,11 @@
 id = "qwen3.6-flash"
 name = "qwen3.6-flash"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.017
-cache_write = 0.214
-input = 0.165
-output = 0.99
+cache_read = 0.0171
+cache_write = 0.2143
+input = 0.1714
+output = 1.0286

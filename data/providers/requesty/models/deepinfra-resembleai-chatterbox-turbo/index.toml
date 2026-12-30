@@ -1,0 +1,6 @@
+id = "deepinfra/ResembleAI/chatterbox-turbo"
+name = "deepinfra/ResembleAI/chatterbox-turbo"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -2,6 +2,7 @@ id = "claude-opus-4.7-thinking-cheap:metered"
 name = "Claude Opus 4.7 Thinking Cheap (Metered)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -10,8 +11,5 @@ tool_call = true
 context = 1000000
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 5
-output = 25

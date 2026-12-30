@@ -1,3 +1,6 @@
 id = "openrouter/inworld/inworld-stt-1.5"
 name = "Inworld: STT-1.5"
-release_date = "1797912621"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

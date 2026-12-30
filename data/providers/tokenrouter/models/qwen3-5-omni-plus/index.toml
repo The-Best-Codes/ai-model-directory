@@ -2,14 +2,14 @@ id = "qwen3.5-omni-plus"
 name = "qwen3.5-omni-plus"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "text" ]
 output = [ "text" ]
 
 [pricing]
 input = 1
 input_audio = 7.5714
 output = 5.7143
-output_audio = 4.01888686372
+output_audio = 30.4286

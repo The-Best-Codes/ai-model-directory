@@ -4,6 +4,7 @@ release_date = "1796083200"
 
 [features]
 attachment = true
+structured_output = false
 temperature = true
 
 [limit]
@@ -15,6 +16,5 @@ input = [ "image" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3
 input = 0.3
 output = 1.2

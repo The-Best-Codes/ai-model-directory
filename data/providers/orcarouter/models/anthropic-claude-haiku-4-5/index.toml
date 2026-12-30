@@ -1,5 +1,6 @@
 id = "anthropic/claude-haiku-4.5"
 name = "Anthropic: Claude Haiku 4.5"
+release_date = "1760547638"
 
 [features]
 attachment = true
@@ -18,5 +19,6 @@ output = [ "text" ]
 
 [pricing]
 cache_read = 0.1
+cache_write = 1.25
 input = 1
 output = 5

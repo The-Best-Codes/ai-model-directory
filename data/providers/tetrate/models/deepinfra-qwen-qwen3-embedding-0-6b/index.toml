@@ -1,11 +1,8 @@
 id = "deepinfra/Qwen/Qwen3-Embedding-0.6B"
-name = "deepinfra/Qwen/Qwen3-Embedding-0.6B"
-release_date = "1759326332"
+name = "Qwen/Qwen3-Embedding-0.6B"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
 
 [limit]
 context = 32768
@@ -14,6 +11,4 @@ context = 32768
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.01
-output = 0

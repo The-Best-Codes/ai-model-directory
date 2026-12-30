@@ -1,7 +1,24 @@
 id = "aion-labs-aion-3-0"
-name = "aion-labs-aion-3-0"
+name = "AionLabs: Aion-3.0"
+open_weights = false
+release_date = "1783443095"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 131072
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 1.17020172608
-input = 4.68080690431
-output = 9.36161380861
+cache_read = 1.17148283765
+input = 4.6859313506
+output = 9.37186270121

@@ -1,0 +1,16 @@
+id = "google/gemini-decision-2"
+name = "Google: Gemini Decision 2"
+release_date = "1797292800"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+output = 4096
+
+[modalities]
+input = [ "audio", "file", "image", "text", "video" ]
+
+[pricing]
+input = 0.1

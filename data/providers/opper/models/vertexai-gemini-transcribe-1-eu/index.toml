@@ -11,3 +11,4 @@ output = 262144
 
 [modalities]
 input = [ "audio", "text" ]
+output = [ "text" ]

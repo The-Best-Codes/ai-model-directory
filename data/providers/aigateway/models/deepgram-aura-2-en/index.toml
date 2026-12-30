@@ -1,6 +1,7 @@
 id = "deepgram/aura-2-en"
 name = "aura-2-en"
 open_weights = false
+release_date = "1759968000"
 
 [features]
 attachment = false

@@ -1,6 +1,23 @@
 id = "gemini-3-pro-image-official"
 name = "Gemini 3 Pro Image Official"
+open_weights = false
+release_date = "1781754054"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 65536
+output = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
 
 [pricing]
-input = 2.09432076
-output = 12.56592456
+input = 2
+output = 12

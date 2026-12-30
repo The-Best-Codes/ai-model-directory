@@ -1,12 +1,9 @@
 id = "stepfun-ai/stepfun-prover-preview-32b"
-name = "StepFun Prover Preview 32B"
+name = "stepfun-ai/StepFun-Prover-Preview-32B"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

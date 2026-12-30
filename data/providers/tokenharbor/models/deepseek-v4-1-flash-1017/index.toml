@@ -3,6 +3,7 @@ name = "DeepSeek V4.1 Flash 1017"
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

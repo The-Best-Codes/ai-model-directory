@@ -1,7 +1,5 @@
 id = "kokoro/kokoro-french"
 name = "Kokoro TTS (French)"
-open_weights = true
-release_date = "1776729600"
 
 [features]
 attachment = false

@@ -1,11 +1,7 @@
 id = "anthropic/claude-fable-5"
 name = "anthropic/claude-fable-5"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -1,0 +1,6 @@
+id = "deepinfra/hexgrad/Kokoro-82M"
+name = "deepinfra/hexgrad/Kokoro-82M"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

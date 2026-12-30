@@ -1,10 +1,9 @@
 id = "qwen-vl-ocr"
-name = "qwen-vl-ocr"
+name = "Qwen-VL-OCR"
 release_date = "1731542400"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 tool_call = false
 

@@ -1,6 +1,5 @@
 id = "subq/snap-1.3"
 name = "Snap 1.3"
-release_date = "1796655333"
 
 [features]
 attachment = true
@@ -13,5 +12,5 @@ context = 393216
 input = [ "image", "text" ]
 
 [pricing]
-input = 0.02
+input = 0.04
 output = 0

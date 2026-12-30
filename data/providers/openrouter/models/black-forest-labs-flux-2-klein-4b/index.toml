@@ -1,0 +1,18 @@
+id = "black-forest-labs/flux.2-klein-4b"
+name = "Black Forest Labs: FLUX.2 Klein 4B"
+open_weights = true
+release_date = "1768429228"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 40960
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

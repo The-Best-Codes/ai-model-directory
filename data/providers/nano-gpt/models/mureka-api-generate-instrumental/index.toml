@@ -1,0 +1,9 @@
+id = "mureka/api/generate/instrumental"
+name = "Mureka 9.5 Instrumental"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

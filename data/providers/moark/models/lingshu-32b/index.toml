@@ -1,7 +1,19 @@
 id = "Lingshu-32B"
-last_updated = "1792581847"
 name = "Lingshu-32B"
+open_weights = true
 release_date = "1749727599"
+
+[features]
+attachment = true
+temperature = true
 
 [limit]
 context = 32000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

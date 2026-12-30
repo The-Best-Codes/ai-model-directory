@@ -1,0 +1,9 @@
+id = "mureka-ai/mureka-v9.5/prompt-to-song"
+name = "Mureka v9.5 Prompt-to-Song"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

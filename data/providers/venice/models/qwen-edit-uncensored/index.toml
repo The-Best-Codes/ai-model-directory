@@ -1,0 +1,10 @@
+id = "qwen-edit-uncensored"
+name = "Qwen Edit Uncensored"
+release_date = "1780531200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,6 +1,5 @@
 id = "gryphe/mythomax-l2-13b"
 name = "MythoMax 13B"
-release_date = "1797275438"
 
 [features]
 attachment = false
@@ -11,7 +10,6 @@ tool_call = false
 
 [limit]
 context = 4096
-output = 3686
 
 [modalities]
 input = [ "text" ]

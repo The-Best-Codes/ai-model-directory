@@ -1,0 +1,11 @@
+id = "google/nano-banana-3"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+cache_read = 0.15
+input = 1.5
+output = 30
+reasoning = 7.5

@@ -1,10 +1,12 @@
 id = "google/gemini-nano-banana-2.1"
 name = "google/gemini-nano-banana-2.1"
+open_weights = false
 release_date = "1796902286"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = false
 tool_call = false
 
 [limit]

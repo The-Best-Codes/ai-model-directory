@@ -1,2 +1,20 @@
 id = "gemini-2.5-flash-image-official"
+knowledge_cutoff = "1738281600"
 name = "Gemini 2.5 Flash Image Official"
+open_weights = false
+release_date = "1759870431"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 32768
+output = 8192
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]

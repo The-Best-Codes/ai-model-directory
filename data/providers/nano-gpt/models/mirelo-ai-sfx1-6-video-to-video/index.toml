@@ -1,0 +1,9 @@
+id = "mirelo-ai/sfx1.6/video-to-video"
+name = "Mirelo SFX1.6 Video to Audio"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

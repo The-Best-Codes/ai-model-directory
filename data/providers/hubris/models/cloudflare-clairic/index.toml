@@ -1,0 +1,15 @@
+id = "cloudflare/clairic"
+name = "Cloudflare: Clairic"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.153512930091
+output = 0

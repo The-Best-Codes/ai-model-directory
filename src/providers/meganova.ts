@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -18,6 +19,7 @@ const responseSchema = z.object({
     z.object({
       id: z.string(),
       name: z.string(),
+      tags: z.array(z.string()),
       created: z.number().nullish(),
       context_length: z.number().nullish(),
       hugging_face_id: z.string().nullish(),
@@ -43,6 +45,41 @@ const responseSchema = z.object({
     }),
   ),
 });
+
+const catalogSchema = z.object({
+  data: z.object({
+    models: z
+      .array(
+        z.object({
+          model_name: z.string(),
+          huggingface_url: z.string().nullish(),
+          input_price: z.number().nullish(),
+          output_price: z.number().nullish(),
+        }),
+      )
+      .min(1),
+  }),
+});
+
+const modelsUrl = "https://api.meganova.ai/v1/models";
+const catalogUrl = "https://api.meganova.ai/api/v1/serverless/models";
+const bulkImportSize = 10;
+const placeholderOutputShare = new Decimal("0.9");
+
+const tagInputModalities: Record<string, string> = {
+  image_to_image: "image",
+  image_to_video: "image",
+  video_to_video: "video",
+  reference_to_video: "video",
+  realtime: "audio",
+};
+
+function outputModalities(tags: string[], stated: string[]): string[] {
+  if (tags.includes("text_to_speech")) return ["audio"];
+  if (tags.includes("realtime")) return [...stated, "audio"];
+  return stated;
+}
+
 function perMillion(
   value: string | number | null | undefined,
 ): number | undefined {
@@ -54,71 +91,108 @@ export const meganovaProvider: ProviderDefinition = {
   name: "meganova",
   outputDirectory: "data/providers/meganova/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
-    const response = await fetchJson("https://api.meganova.ai/v1/models", {
-      schema: responseSchema,
-      label: "meganova models API error",
-    });
-    progress?.tick(
-      `https://api.meganova.ai/v1/models (${response.data.length})`,
-      true,
+    progress?.beginPhase("fetching", 2);
+    const [response, catalog] = await Promise.all([
+      fetchJson(modelsUrl, {
+        schema: responseSchema,
+        label: "meganova models API error",
+      }),
+      fetchJson(catalogUrl, {
+        schema: catalogSchema,
+        label: "meganova catalog API error",
+      }),
+    ]);
+    progress?.tick(`${modelsUrl} (${response.data.length})`, true);
+    progress?.tick(`${catalogUrl} (${catalog.data.models.length})`, true);
+
+    const catalogById = new Map(
+      catalog.data.models.map((model) => [model.model_name, model]),
     );
-    return [
+    const models = [
       ...new Map(response.data.map((model) => [model.id, model])).values(),
-    ].map((model) => {
-      const input = filterModalities(model.architecture.input_modalities);
-      const output = filterModalities(model.architecture.output_modalities);
+    ].filter((model) => !model.tags.includes("web_search"));
+    const createdCounts = new Map<number, number>();
+    for (const { created } of models) {
+      if (created)
+        createdCounts.set(created, (createdCounts.get(created) ?? 0) + 1);
+    }
+
+    return models.map((model) => {
+      const listed = catalogById.get(model.id);
+      const input = filterModalities([
+        ...model.architecture.input_modalities,
+        ...model.tags.flatMap((tag) => tagInputModalities[tag] ?? []),
+      ]);
+      const output = filterModalities(
+        outputModalities(model.tags, model.architecture.output_modalities),
+      );
       const chat = input?.includes("text") && output?.includes("text");
+      const tokenPricedImage =
+        output?.includes("image") && model.id.startsWith("gemini/");
       const tokenPriced =
+        tokenPricedImage ||
         (!perMillion(model.pricing.audio_per_minute) &&
-          output?.includes("text")) ||
+          output?.some((modality) => ["text", "audio"].includes(modality))) ||
         model.architecture.output_modalities.some((modality) =>
           ["embedding", "rerank"].includes(modality),
         );
+      const inputPrice =
+        listed?.input_price ?? perMillion(model.pricing.prompt);
+      const context = integerGreaterThanZero(
+        model.top_provider.context_length ?? model.context_length,
+      );
+      const maxOutput = integerGreaterThanZero(
+        model.top_provider.max_completion_tokens ??
+          model.limits.max_completion_tokens,
+      );
       return compactObject({
         id: model.id,
         name: model.name,
-        release_date: timestampFromUnixSeconds(model.created),
-        open_weights: model.hugging_face_id ? true : undefined,
+        release_date:
+          (createdCounts.get(model.created ?? 0) ?? 0) < bulkImportSize
+            ? timestampFromUnixSeconds(model.created)
+            : undefined,
+        open_weights:
+          model.hugging_face_id || listed?.huggingface_url ? true : undefined,
         limit: compactObject({
-          context: integerGreaterThanZero(
-            model.top_provider.context_length ?? model.context_length,
-          ),
-          output: integerGreaterThanZero(
-            model.top_provider.max_completion_tokens ??
-              model.limits.max_completion_tokens,
-          ),
+          context,
+          output:
+            context &&
+            maxOutput &&
+            placeholderOutputShare.mul(context).lte(maxOutput)
+              ? undefined
+              : maxOutput,
         }),
         modalities: compactObject({ input, output }),
         features: compactObject({
           attachment: hasAttachmentSupport(input),
-          reasoning: chat
-            ? hasAnyString(
-                model.supported_parameters,
-                "reasoning",
-                "reasoning_effort",
-                "include_reasoning",
-              )
-            : undefined,
+          reasoning:
+            chat && hasAnyString(model.supported_parameters, "reasoning_effort")
+              ? true
+              : undefined,
           tool_call: model.capabilities.function_calling,
-          structured_output: chat
-            ? hasAnyString(
-                model.supported_parameters,
-                "response_format",
-                "structured_outputs",
-              )
-            : undefined,
+          structured_output:
+            chat &&
+            hasAnyString(
+              model.supported_parameters,
+              "response_format",
+              "structured_outputs",
+            )
+              ? true
+              : undefined,
           temperature: chat
             ? hasAnyString(model.supported_parameters, "temperature")
             : undefined,
         }),
         pricing: tokenPriced
           ? compactObject({
-              input: perMillion(model.pricing.prompt),
-              output: perMillion(model.pricing.completion),
+              input: tokenPricedImage && !inputPrice ? undefined : inputPrice,
+              output:
+                listed?.output_price ?? perMillion(model.pricing.completion),
               cache_read: perMillion(model.pricing.input_cache_read),
               cache_write: perMillion(model.pricing.input_cache_write),
-              reasoning: perMillion(model.pricing.internal_reasoning),
+              reasoning:
+                perMillion(model.pricing.internal_reasoning) || undefined,
             })
           : undefined,
       });

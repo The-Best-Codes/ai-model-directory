@@ -1,11 +1,8 @@
 id = "deepinfra/sentence-transformers/paraphrase-MiniLM-L6-v2"
-name = "deepinfra/sentence-transformers/paraphrase-MiniLM-L6-v2"
-release_date = "1759326332"
+name = "sentence-transformers/paraphrase-MiniLM-L6-v2"
 
 [features]
 attachment = false
-reasoning = false
-tool_call = false
 
 [limit]
 context = 512
@@ -14,6 +11,4 @@ context = 512
 input = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0.005
-output = 0

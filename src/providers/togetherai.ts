@@ -11,12 +11,7 @@ import {
 import type { ModelModality, ModelRecord } from "../schema.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const pricingBreakdownSchema = z
-  .object({
-    example_price: z.number().nullish().optional(),
-    price_per_minute: z.number().nullish().optional(),
-  })
-  .passthrough();
+const catalogUrl = "https://www.together.ai/models";
 
 const apiModelSchema = z.object({
   id: z.string(),
@@ -29,9 +24,6 @@ const apiModelSchema = z.object({
       input: z.number().nullish(),
       output: z.number().nullish(),
       cached_input: z.number().nullish().optional(),
-      transcribe: z.union([z.number(), pricingBreakdownSchema]).nullish(),
-      image: z.union([z.number(), pricingBreakdownSchema]).nullish(),
-      video: z.union([z.number(), pricingBreakdownSchema]).nullish(),
     })
     .nullish(),
 });
@@ -43,17 +35,6 @@ export function parseModelDocs(
 ): Map<string, Omit<ModelRecord, "id">> {
   const result = new Map<string, Omit<ModelRecord, "id">>();
   for (const section of markdown.split(/^## /m)) {
-    if (/^Video models\b/.test(section)) {
-      for (const table of markdownTables(section)) {
-        const idIndex = (table[0] ?? []).indexOf("Model string for API");
-        if (idIndex < 0) continue;
-        for (const row of table.slice(1)) {
-          const id = row[idIndex];
-          if (id) result.set(id, { modalities: { output: ["video"] } });
-        }
-      }
-      continue;
-    }
     if (!/^(Chat|Vision) models\b/.test(section)) continue;
     for (const table of markdownTables(section)) {
       const headers = table[0] ?? [];
@@ -82,7 +63,6 @@ export function parseModelDocs(
               ...compactObject({
                 tool_call: support("Function calling"),
                 structured_output: support("Structured outputs"),
-                attachment: input.includes("image"),
               }),
             },
             pricing: {
@@ -116,15 +96,47 @@ export function parseModelDocs(
 async function fetchDocumentation(): Promise<
   Map<string, Omit<ModelRecord, "id">>
 > {
+  const documentation = parseModelDocs(
+    await fetchText("https://docs.together.ai/docs/serverless/models.md", {
+      label: "Together AI model docs error",
+    }),
+  );
+  if (documentation.size === 0) {
+    throw new Error("Together AI serverless models table was not found");
+  }
+  return documentation;
+}
+
+export function parseCatalogTags(markdown: string): Map<string, Set<string>> {
+  const result = new Map<string, Set<string>>();
+  for (const card of markdown.split(/^!\[/m).slice(1)) {
+    const lines = card.split("\n").map((line) => line.trim());
+    const id = lines.find((line) => /^[\w.-]+\/[\w.-]+$/.test(line));
+    if (id) {
+      result.set(id, new Set([...(result.get(id) ?? []), ...lines]));
+    }
+  }
+  return result;
+}
+
+async function fetchCatalogTags(): Promise<Map<string, Set<string>>> {
+  const pages = new Map<string, string>();
+  let url: string | undefined = catalogUrl;
   try {
-    return parseModelDocs(
-      await fetchText("https://docs.together.ai/docs/serverless/models.md", {
-        label: "Together AI model docs error",
-      }),
-    );
+    while (url && !pages.has(url)) {
+      const page: string = await fetchText(url, {
+        headers: { Accept: "text/markdown" },
+        label: "Together AI model catalog error",
+      });
+      pages.set(url, page);
+      url = page.match(
+        /Next Page\]\((https:\/\/www\.together\.ai\/models\?[^)\s]+)\)/,
+      )?.[1];
+    }
   } catch {
     return new Map();
   }
+  return parseCatalogTags([...pages.values()].join("\n"));
 }
 
 function inferModalities(type: string | undefined): {
@@ -180,23 +192,32 @@ export const togetheraiProvider: ProviderDefinition = {
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 
-    const [response, documentation] = await Promise.all([
+    const [response, documentation, catalogTags] = await Promise.all([
       fetchJson("https://api.together.ai/v1/models", {
         schema: responseSchema,
         headers: withBearerToken(process.env.TOGETHER_API_KEY),
         label: "Together AI API error",
       }),
       fetchDocumentation(),
+      fetchCatalogTags(),
     ]);
+
+    if (response.length === 0) {
+      throw new Error("Together AI API returned no models");
+    }
 
     progress?.tick(`api.together.ai/v1/models (${response.length})`, true);
 
     return response.map((model) => {
       const details = documentation.get(model.id);
+      const tags = catalogTags.get(model.id);
       const modalities = {
         ...inferModalities(model.type),
         ...details?.modalities,
       };
+      if (tags?.has("Vision")) {
+        modalities.input = ["text", "image"];
+      }
       const hasAttachments = modalities.input?.some(
         (modality) => modality !== "text",
       );
@@ -204,13 +225,7 @@ export const togetheraiProvider: ProviderDefinition = {
         ...(modalities.input ?? []),
         ...(modalities.output ?? []),
       ].includes("audio");
-      const hasSpecializedPricing =
-        typeof model.pricing?.image === "object" ||
-        typeof model.pricing?.video === "object" ||
-        typeof model.pricing?.transcribe === "object";
-      const inputPrice = nonNegativeNumber(model.pricing?.input);
-      const outputPrice = nonNegativeNumber(model.pricing?.output);
-      const cacheReadPrice = nonNegativeNumber(model.pricing?.cached_input);
+      const isTextOutput = modalities.output?.includes("text");
 
       return compactObject({
         id: model.id,
@@ -221,23 +236,24 @@ export const togetheraiProvider: ProviderDefinition = {
             : undefined,
         features: compactObject({
           ...details?.features,
-          attachment: hasAttachments,
+          attachment: isTextOutput
+            ? hasAttachments || undefined
+            : hasAttachments,
+          reasoning: tags?.has("Reasoning") || undefined,
         }),
-        pricing: compactObject({
-          ...details?.pricing,
-          input:
-            hasSpecializedPricing && inputPrice === 0
-              ? undefined
-              : (inputPrice ?? details?.pricing?.input),
-          output:
-            hasSpecializedPricing && outputPrice === 0
-              ? undefined
-              : (outputPrice ?? details?.pricing?.output),
-          cache_read:
-            hasSpecializedPricing && cacheReadPrice === 0
-              ? undefined
-              : (cacheReadPrice ?? details?.pricing?.cache_read),
-        }),
+        pricing: details
+          ? compactObject({
+              input:
+                nonNegativeNumber(model.pricing?.input) ??
+                details.pricing?.input,
+              output:
+                nonNegativeNumber(model.pricing?.output) ??
+                details.pricing?.output,
+              cache_read:
+                nonNegativeNumber(model.pricing?.cached_input) ??
+                details.pricing?.cache_read,
+            })
+          : undefined,
         limit: compactObject({
           context: isAudioModel
             ? undefined

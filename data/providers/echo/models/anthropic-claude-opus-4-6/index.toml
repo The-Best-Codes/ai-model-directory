@@ -1,0 +1,25 @@
+id = "anthropic/claude-opus-4.6"
+knowledge_cutoff = "1748649600"
+name = "Anthropic: Claude Opus 4.6"
+open_weights = false
+release_date = "1770249600"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+cache_write = 6.25
+input = 5
+output = 25

@@ -1,0 +1,17 @@
+id = "gemini-4-neon-fast"
+name = "Gemini 4 Neon Fast"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 6
+output = 30

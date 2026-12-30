@@ -1,13 +1,12 @@
 id = "qwen3-vl-embedding-8b-tl5"
 name = "Qwen3 VL Embedding 8B TL5"
 open_weights = true
-release_date = "1769177062"
 
 [limit]
 context = 16384
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
-input = 0.1
+input = 0.1070961

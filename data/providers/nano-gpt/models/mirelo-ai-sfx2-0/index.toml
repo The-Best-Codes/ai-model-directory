@@ -1,0 +1,9 @@
+id = "mirelo-ai/sfx2.0"
+name = "Mirelo SFX 2.0"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

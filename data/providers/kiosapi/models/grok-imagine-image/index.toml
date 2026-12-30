@@ -1,8 +1,2 @@
 id = "grok-imagine-image"
 name = "grok-imagine-image"
-
-[features]
-attachment = false
-
-[modalities]
-input = [ "text" ]

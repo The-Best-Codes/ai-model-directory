@@ -1,6 +1,5 @@
 id = "default-hostinger"
 name = "Default Hostinger Model (gpt-6-luna)"
-release_date = "1793980052"
 
 [features]
 attachment = true

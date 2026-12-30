@@ -1,11 +1,10 @@
 id = "gpt-5.4-nano-2026-03-17"
 last_updated = "1789465774"
 name = "gpt-5.4-nano-2026-03-17"
-release_date = "1773862513"
+release_date = "1773878400"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -14,10 +13,9 @@ context = 272000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.02
-cache_write = 0
 input = 0.2
 output = 1.25

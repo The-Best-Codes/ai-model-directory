@@ -1,0 +1,22 @@
+id = "google/gemma-4-31b-it"
+name = "Google: Gemma 4 31B"
+open_weights = true
+release_date = "1775088000"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.4

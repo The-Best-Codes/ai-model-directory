@@ -1,0 +1,15 @@
+id = "alibaba/wan-3.0"
+name = "Alibaba: Wan 3.0"
+open_weights = false
+release_date = "1787603856"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+output = [ "video" ]

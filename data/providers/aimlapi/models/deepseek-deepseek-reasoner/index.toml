@@ -2,10 +2,18 @@ id = "deepseek/deepseek-reasoner"
 name = "DeepSeek R1"
 release_date = "1756339200"
 
+[features]
+attachment = true
+
 [limit]
 context = 128000
-output = 127000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.15
+output = 0.6
+reasoning = 0.6

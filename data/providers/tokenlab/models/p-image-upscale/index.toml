@@ -1,6 +1,5 @@
 id = "p-image-upscale"
-name = "p-image-upscale"
-release_date = "1798007944"
+name = "P-Image-Upscale"
 
 [modalities]
 input = [ "image", "text" ]

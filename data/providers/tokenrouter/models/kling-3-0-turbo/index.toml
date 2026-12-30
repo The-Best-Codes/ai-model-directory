@@ -1,13 +1,5 @@
 id = "kling-3.0-turbo"
 name = "kling-3.0-turbo"
 
-[features]
-attachment = false
-
 [modalities]
-input = [ "text" ]
 output = [ "video" ]
-
-[pricing]
-input = 2.1
-output = 2.1

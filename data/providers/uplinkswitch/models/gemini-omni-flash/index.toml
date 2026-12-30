@@ -1,0 +1,6 @@
+id = "gemini-omni-flash"
+name = "Gemini Omni Flash"
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

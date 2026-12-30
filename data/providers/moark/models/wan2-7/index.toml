@@ -1,11 +1,10 @@
 id = "Wan2.7"
-last_updated = "1792581847"
 name = "Wan2.7"
 release_date = "1778828897"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "video" ]

@@ -5,17 +5,9 @@ release_date = "1774396800"
 [features]
 attachment = false
 reasoning = false
-structured_output = true
-temperature = true
-tool_call = true
+structured_output = false
+tool_call = false
 
 [modalities]
 input = [ "text" ]
 output = [ "audio" ]
-
-[pricing]
-cache_read = 0
-cache_write = 0
-input = 0
-output = 0
-reasoning = 0

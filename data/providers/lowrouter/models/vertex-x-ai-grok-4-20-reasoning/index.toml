@@ -3,13 +3,13 @@ name = "vertex/x-ai/grok-4-20-reasoning"
 
 [features]
 attachment = true
-tool_call = false
+reasoning = true
 
 [modalities]
 input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.203359550972
-input = 1.27099639245
-output = 2.54199171675
+cache_read = 0.2
+input = 1.25
+output = 2.5

@@ -4,8 +4,8 @@ release_date = "1794268800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
+reasoning = true
+structured_output = true
 temperature = false
 tool_call = true
 

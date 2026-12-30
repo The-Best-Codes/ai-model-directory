@@ -1,0 +1,15 @@
+id = "cloudflare/clef-flash"
+name = "Cloudflare: Clef Flash"
+
+[features]
+attachment = true
+
+[limit]
+context = 24576
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.0583422062105
+output = 0

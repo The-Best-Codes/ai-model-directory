@@ -1,6 +1,5 @@
 id = "glm-5.3-flash-uncensored-roleplay"
 name = "glm-5.3-flash-uncensored-roleplay"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 524288
 input = 524288
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.12001008
-input = 0.3000252
-output = 1.000084
+cache_read = 0.12011184
+input = 0.3002796
+output = 1.000932

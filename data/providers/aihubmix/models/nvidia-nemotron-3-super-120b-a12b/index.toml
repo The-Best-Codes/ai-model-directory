@@ -1,5 +1,7 @@
 id = "nvidia-nemotron-3-super-120b-a12b"
-name = "nvidia-nemotron-3-super-120b-a12b"
+last_updated = "1773187200"
+name = "Nvidia Nemotron 3 Super 120B A12B"
+release_date = "1773187200"
 
 [features]
 attachment = false
@@ -12,6 +14,7 @@ context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0275

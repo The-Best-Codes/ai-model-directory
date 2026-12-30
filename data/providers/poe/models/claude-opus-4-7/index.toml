@@ -1,11 +1,9 @@
 id = "claude-opus-4.7"
 name = "Claude-Opus-4.7"
-release_date = "1776230250"
 
 [features]
 attachment = true
-reasoning = false
-temperature = false
+reasoning = true
 tool_call = true
 
 [limit]

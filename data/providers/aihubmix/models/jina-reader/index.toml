@@ -1,10 +1,5 @@
 id = "jina-reader"
-name = "jina-reader"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Jina Reader"
 
 [pricing]
 input = 0.05

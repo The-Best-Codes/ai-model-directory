@@ -1,0 +1,12 @@
+id = "mistralai/voxtral-mini-transcribe"
+name = "Mistral: Voxtral Mini Transcribe"
+
+[features]
+attachment = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

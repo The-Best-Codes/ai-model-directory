@@ -1,7 +1,6 @@
 id = "higgsfield/kling-3.0-turbo"
 name = "Kuaishou: Kling 3.0 Turbo"
-release_date = "1794315773"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

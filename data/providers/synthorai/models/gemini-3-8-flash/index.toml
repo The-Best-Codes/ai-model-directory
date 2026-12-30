@@ -1,5 +1,7 @@
 id = "gemini-3.8-flash"
+knowledge_cutoff = "1772323200"
 name = "Gemini 3.8 Flash"
+release_date = "1788307200"
 
 [features]
 attachment = true
@@ -8,7 +10,7 @@ structured_output = true
 tool_call = true
 
 [limit]
-input = 1048576
+context = 1048576
 output = 65536
 
 [modalities]
@@ -18,4 +20,5 @@ output = [ "text" ]
 [pricing]
 cache_read = 0.075
 input = 0.75
+input_audio = 0.75
 output = 3.75

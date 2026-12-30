@@ -1,5 +1,6 @@
 id = "text-embedding-3-small"
 name = "Text Embedding 3 Small"
+release_date = "1761857455"
 
 [features]
 attachment = false

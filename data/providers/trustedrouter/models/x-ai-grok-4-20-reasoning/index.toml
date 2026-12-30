@@ -1,12 +1,9 @@
 id = "x-ai/grok-4.20-reasoning"
-name = "Grok 4.20 0309 Reasoning"
+name = "grok-4.20-0309-reasoning"
 open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [modalities]

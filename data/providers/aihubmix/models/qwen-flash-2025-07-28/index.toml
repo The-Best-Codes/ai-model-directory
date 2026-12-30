@@ -1,11 +1,10 @@
 id = "qwen-flash-2025-07-28"
-name = "qwen-flash-2025-07-28"
+name = "Qwen Flash 2025 07-28"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
-input = 0.02
-output = 0.2
+cache_read = 0
+input = 0.020546
+output = 0.20546

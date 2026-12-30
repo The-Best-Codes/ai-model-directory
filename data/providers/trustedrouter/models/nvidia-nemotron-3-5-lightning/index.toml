@@ -1,12 +1,9 @@
 id = "nvidia/nemotron-3_5-lightning"
-name = "Nemotron 3.5 Lightning (Nebius)"
+name = "Nemotron-3.5-Lightning"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

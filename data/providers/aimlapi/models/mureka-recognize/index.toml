@@ -2,6 +2,9 @@ id = "mureka/recognize"
 name = "Mureka Recognize"
 release_date = "1753747200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
-output = [ "audio" ]
+input = [ "audio" ]
+output = [ "text" ]

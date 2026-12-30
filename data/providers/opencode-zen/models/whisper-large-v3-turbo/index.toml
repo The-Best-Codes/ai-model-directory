@@ -12,11 +12,7 @@ tool_call = false
 
 [limit]
 context = 448
-output = 448
 
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]
-
-[pricing]
-input_audio = 0.0002

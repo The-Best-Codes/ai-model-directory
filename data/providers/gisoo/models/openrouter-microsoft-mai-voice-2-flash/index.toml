@@ -1,3 +1,6 @@
 id = "openrouter/microsoft/mai-voice-2-flash"
 name = "Microsoft AI: MAI-Voice-2-Flash"
-release_date = "1791480342"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

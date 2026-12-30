@@ -3,9 +3,9 @@ name = "HY4 (Metered)"
 release_date = "1793750400"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = true
 tool_call = true
 
@@ -14,11 +14,5 @@ context = 1048576
 output = 65536
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.042034
-cache_write = 0.048
-input = 0.417
-output = 1.2505

@@ -13,6 +13,3 @@ tool_call = true
 [modalities]
 input = [ "audio", "text" ]
 output = [ "audio", "text" ]
-
-[pricing]
-input_audio = 0.05

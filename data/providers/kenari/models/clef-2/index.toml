@@ -1,0 +1,11 @@
+id = "clef-2"
+name = "Clef 2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.162824676

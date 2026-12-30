@@ -1,0 +1,6 @@
+id = "alibaba/wan-3.0"
+name = "alibaba/wan-3.0"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "video" ]

@@ -1,7 +1,5 @@
 id = "paddleocr-vl-0.9b"
-name = "paddleocr-vl-0.9b"
+name = "Paddleocr VL 0.9b"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]

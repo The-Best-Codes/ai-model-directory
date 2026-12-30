@@ -1,6 +1,5 @@
 id = "openrouter/amazon/ergo-1.0"
 name = "Amazon Ergo"
-release_date = "1796184612"
 
 [features]
 attachment = false

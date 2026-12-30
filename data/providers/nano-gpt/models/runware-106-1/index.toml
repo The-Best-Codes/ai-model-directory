@@ -1,0 +1,9 @@
+id = "runware:106@1"
+name = "Flux Kontext Dev"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

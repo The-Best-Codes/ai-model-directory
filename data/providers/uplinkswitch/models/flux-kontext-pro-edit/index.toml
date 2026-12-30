@@ -1,0 +1,6 @@
+id = "flux-kontext-pro-edit"
+name = "FLUX.1 Kontext Pro Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

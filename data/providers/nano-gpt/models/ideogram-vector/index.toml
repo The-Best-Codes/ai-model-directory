@@ -1,0 +1,9 @@
+id = "ideogram/vector"
+name = "Ideogram Vector"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

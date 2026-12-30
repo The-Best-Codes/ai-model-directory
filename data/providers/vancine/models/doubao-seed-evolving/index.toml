@@ -1,8 +1,13 @@
 id = "doubao-seed-evolving"
-name = "doubao-seed-evolving"
+name = "Seed Evolving"
 
 [features]
 attachment = true
+reasoning = true
+
+[limit]
+context = 1024000
+output = 256000
 
 [modalities]
 input = [ "image", "text" ]

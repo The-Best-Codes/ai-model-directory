@@ -3,6 +3,8 @@ name = "Claude Opus 4.7"
 
 [features]
 attachment = true
+reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000

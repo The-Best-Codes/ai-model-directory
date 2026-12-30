@@ -1,6 +1,5 @@
 id = "openai/gpt-6.1-terra"
 name = "GPT-6.1 Terra"
-release_date = "1793097187"
 
 [features]
 attachment = true
@@ -13,7 +12,7 @@ tool_call = true
 context = 1050000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

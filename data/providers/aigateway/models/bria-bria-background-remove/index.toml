@@ -1,7 +1,5 @@
 id = "bria/bria-background-remove"
 name = "Bria RMBG 2.0"
-open_weights = true
-release_date = "1795046400"
 
 [features]
 attachment = true

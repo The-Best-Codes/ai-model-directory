@@ -1,10 +1,8 @@
 id = "deepinfra-nvidia-nemotron-3-nano-30b-a3b2"
-name = "deepinfra-nvidia-nemotron-3-nano-30b-a3b2"
+name = "Deepinfra Nvidia Nemotron 3 Nano 30B A3b2"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.066

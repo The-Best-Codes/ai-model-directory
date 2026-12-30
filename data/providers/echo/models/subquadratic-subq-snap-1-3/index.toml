@@ -1,0 +1,16 @@
+id = "subquadratic/subq-snap-1.3"
+name = "Subquadratic: SubQ Snap 1.3"
+
+[features]
+attachment = false
+
+[limit]
+context = 393216
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+input = 0.02
+output = 0

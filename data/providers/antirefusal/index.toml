@@ -1,0 +1,7 @@
+name = "Anti-Refusal"
+website = "https://antirefusal.com"
+apiBaseUrl = "https://api.antirefusal.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ANTI_REFUSAL_API_KEY"]

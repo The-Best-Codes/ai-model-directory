@@ -1,11 +1,9 @@
 id = "eleven_text_to_sound_v3"
-name = "eleven_text_to_sound_v3"
+name = "Eleven SFX v3"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "audio" ]

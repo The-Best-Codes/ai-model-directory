@@ -2,14 +2,17 @@ id = "deepseek-v4-flash-thinking:free"
 name = "DeepSeek V4 Flash Thinking (Free)"
 
 [features]
+attachment = false
 reasoning = true
 structured_output = true
 tool_call = true
 
 [limit]
 context = 1000000
+input = 15000
 
 [modalities]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

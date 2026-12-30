@@ -1,3 +1,6 @@
 id = "openrouter/speechify/simba-3.5"
 name = "Speechify: Simba 3.5"
-release_date = "1794456616"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

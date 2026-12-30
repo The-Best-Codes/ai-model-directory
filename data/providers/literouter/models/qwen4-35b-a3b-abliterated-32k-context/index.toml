@@ -2,13 +2,14 @@ id = "qwen4-35b-a3b-abliterated:32k-context"
 name = "Qwen4 35B A3B Abliterated (32K Context)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
-[modalities]
-output = [ "text" ]
+[limit]
+input = 32000
 
-[pricing]
-cache_read = 0.0056
-cache_write = 0.045
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]

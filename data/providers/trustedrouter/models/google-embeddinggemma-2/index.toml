@@ -1,13 +1,9 @@
 id = "google/embeddinggemma-2"
-name = "EmbeddingGemma 2"
+name = "embeddinggemma-2"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192

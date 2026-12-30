@@ -1,6 +1,5 @@
 id = "llama-3.2-3b-instruct"
 name = "llama-3.2-3b-instruct"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 131072
 input = 131072
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0501076
-input = 0.0501076
-output = 0.33071016
+cache_read = 0.05001713
+input = 0.05001713
+output = 0.33011303

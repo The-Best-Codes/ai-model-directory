@@ -1,5 +1,20 @@
 id = "gpt-4o-transcribe-diarize"
+knowledge_cutoff = "1717200000"
 name = "GPT-4o Transcribe Diarize"
+release_date = "1759276800"
+
+[features]
+attachment = true
 
 [limit]
-input = 16000
+context = 16000
+output = 2000
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 2.5
+input_audio = 6.25
+output = 2.5

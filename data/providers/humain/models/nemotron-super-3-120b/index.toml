@@ -2,7 +2,6 @@ id = "nemotron-super-3-120b"
 name = "nemotron-super-3-120b"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

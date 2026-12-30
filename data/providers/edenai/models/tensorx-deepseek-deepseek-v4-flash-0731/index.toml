@@ -1,7 +1,6 @@
 id = "tensorx/deepseek/deepseek-v4-flash-0731"
 name = "tensorx/deepseek/deepseek-v4-flash-0731"
 open_weights = true
-release_date = "1787003349"
 
 [features]
 attachment = false

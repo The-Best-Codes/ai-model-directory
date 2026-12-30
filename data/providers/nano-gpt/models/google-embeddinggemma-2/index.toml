@@ -1,0 +1,14 @@
+id = "google/embeddinggemma-2"
+name = "EmbeddingGemma 2"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.005

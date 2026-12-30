@@ -1,13 +1,10 @@
 id = "cloudflare/clef-flash"
 name = "Clef Flash"
-release_date = "1791331200"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 24576

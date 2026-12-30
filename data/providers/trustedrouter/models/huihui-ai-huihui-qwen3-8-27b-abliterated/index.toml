@@ -1,17 +1,13 @@
 id = "huihui-ai/huihui-qwen3.8-27b-abliterated"
-name = "Huihui Qwen3.8 27B Abliterated/Uncensored"
+name = "huihui-ai/Huihui-Qwen3.8-27B-Abliterated/Uncensored"
 open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]
 context = 32768
-output = 32768
 
 [modalities]
 input = [ "image", "text" ]

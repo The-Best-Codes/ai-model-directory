@@ -1,13 +1,9 @@
 id = "aisingapore/gemma-sea-lion-v4-27b-it"
-name = "Gemma Sea Lion v4 27B IT"
+name = "@cf/aisingapore/gemma-sea-lion-v4-27b-it"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 128000

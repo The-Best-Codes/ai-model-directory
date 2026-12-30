@@ -1,5 +1,6 @@
 id = "z-ai/glm-4.7-flash"
 name = "GLM 4.7 Flash"
+release_date = "1768833913"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.07865

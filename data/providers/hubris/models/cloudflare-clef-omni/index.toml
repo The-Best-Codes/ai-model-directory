@@ -1,0 +1,15 @@
+id = "cloudflare/clef-omni"
+name = "Cloudflare: Clef Omni"
+
+[features]
+attachment = true
+
+[limit]
+context = 65536
+
+[modalities]
+input = [ "audio", "image", "text", "video" ]
+
+[pricing]
+input = 0.230208622006
+output = 0

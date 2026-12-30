@@ -1,0 +1,17 @@
+id = "mistralai/codestral-embed-2505"
+name = "Mistral: Codestral Embed 2505"
+open_weights = false
+release_date = "1761864460"
+
+[features]
+attachment = false
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.15
+output = 0

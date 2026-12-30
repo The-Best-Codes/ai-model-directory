@@ -2,6 +2,9 @@ id = "magic/image-to-3d"
 name = "Magic Image to 3D"
 release_date = "1765152000"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

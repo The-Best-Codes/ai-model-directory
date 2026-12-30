@@ -1,5 +1,5 @@
 id = "jaredpalmer/kev-4b"
-name = "Kev 4B"
+name = "Kev-4B"
 open_weights = false
 
 [features]

@@ -1,9 +1,11 @@
 id = "z-ai/glm-5.3-flash"
 name = "GLM-5.3 Flash"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

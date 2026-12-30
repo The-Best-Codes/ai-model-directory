@@ -1,2 +1,9 @@
 id = "Qwen3-Reranker-4B"
 name = "Qwen3-Reranker-4B"
+
+[limit]
+context = 14000
+input = 14000
+
+[modalities]
+input = [ "text" ]

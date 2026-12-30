@@ -1,0 +1,9 @@
+id = "flux-2-max-image-to-image"
+name = "FLUX.2 [max] Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

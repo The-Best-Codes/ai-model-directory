@@ -1,0 +1,10 @@
+id = "kling-2.5-turbo-pro-text-to-video"
+name = "Kling 2.5 Turbo Pro"
+release_date = "1758825748"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

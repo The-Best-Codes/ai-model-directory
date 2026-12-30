@@ -1,0 +1,14 @@
+id = "fish-audio/transcribe-2-pro:free"
+name = "Fish Audio: Transcribe 2 Pro (free)"
+release_date = "1796116536"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

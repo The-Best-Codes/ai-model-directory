@@ -1,18 +1,22 @@
 id = "glm-4.5v"
 name = "GLM-4.5V"
+open_weights = true
+release_date = "1754870400"
 
 [features]
 attachment = true
+reasoning = true
 temperature = true
 
 [limit]
 context = 64000
+output = 16384
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.059837736
-input = 0.29918868
-output = 0.89756604
+cache_read = 0.059858536
+input = 0.29929268
+output = 0.89787804

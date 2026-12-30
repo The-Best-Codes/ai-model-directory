@@ -1,10 +1,12 @@
 id = "fastino/gliner2-pii"
-name = "fastino/gliner2-pii"
+name = "gliner2-pii"
 release_date = "1794787200"
 
 [features]
-structured_output = true
-tool_call = true
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
 
 [modalities]
 input = [ "text" ]

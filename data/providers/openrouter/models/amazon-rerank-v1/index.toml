@@ -1,0 +1,13 @@
+id = "amazon/rerank-v1"
+name = "Amazon: Rerank 1.0"
+open_weights = false
+release_date = "1796337036"
+
+[features]
+attachment = false
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]

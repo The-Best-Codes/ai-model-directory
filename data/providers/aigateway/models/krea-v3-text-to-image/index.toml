@@ -1,7 +1,5 @@
 id = "krea/v3/text-to-image"
 name = "Krea 3 Text to Image"
-open_weights = true
-release_date = "1796860800"
 
 [features]
 attachment = false

@@ -1,6 +1,9 @@
 id = "deepseek-flash-cheap:free"
 name = "DeepSeek Flash Cheap (Free)"
 
+[limit]
+input = 15000
+
 [modalities]
 output = [ "text" ]
 

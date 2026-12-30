@@ -18,22 +18,38 @@ const apiModelSchema = z.object({
   credit_pricing: z.object({
     input: priceSchema,
     cached_input: priceSchema,
-    cache_write: priceSchema,
     output: priceSchema,
   }),
-  meta: z.object({ max_output: z.number().nullish() }).nullish(),
+  meta: z
+    .object({
+      max_output: z.number().nullish(),
+      reasoning: z.boolean().nullish(),
+      tools: z.boolean().nullish(),
+    })
+    .nullish(),
   architecture: z.object({
     input_modalities: z.array(z.string()).nullish(),
     output_modalities: z.array(z.string()).nullish(),
   }),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
 function rubToUsd(value: number | null | undefined, rate: Decimal) {
   return value === null || value === undefined || value < 0
     ? undefined
     : new Decimal(value).mul(rate).toNumber();
+}
+
+function outputLimit(model: z.infer<typeof apiModelSchema>) {
+  const context = integerGreaterThanZero(model.context_length);
+  const output = integerGreaterThanZero(model.meta?.max_output);
+
+  return context !== undefined &&
+    output !== undefined &&
+    new Decimal(context).mul(0.9).floor().lte(output)
+    ? undefined
+    : output;
 }
 
 export const klavoProvider: ProviderDefinition = {
@@ -59,7 +75,11 @@ export const klavoProvider: ProviderDefinition = {
         id: model.id,
         name: model.display_name ?? model.id,
         features: chat
-          ? { attachment: hasAttachmentSource(inputModalities) ?? false }
+          ? compactObject({
+              attachment: hasAttachmentSource(inputModalities),
+              reasoning: model.meta?.reasoning ?? undefined,
+              tool_call: model.meta?.tools ?? undefined,
+            })
           : undefined,
         pricing: compactObject({
           input: rubToUsd(pricing.input, rubToUsdRate),
@@ -67,13 +87,10 @@ export const klavoProvider: ProviderDefinition = {
           cache_read: chat
             ? rubToUsd(pricing.cached_input, rubToUsdRate)
             : undefined,
-          cache_write: chat
-            ? rubToUsd(pricing.cache_write, rubToUsdRate)
-            : undefined,
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_length),
-          output: integerGreaterThanZero(model.meta?.max_output),
+          output: outputLimit(model),
         }),
         modalities: compactObject({
           input: filterModalities(inputModalities),

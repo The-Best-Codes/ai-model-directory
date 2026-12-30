@@ -1,0 +1,10 @@
+id = "stable-diffusion-xl-base:latest"
+name = "stable-diffusion-xl-base:latest"
+release_date = "1786350962"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

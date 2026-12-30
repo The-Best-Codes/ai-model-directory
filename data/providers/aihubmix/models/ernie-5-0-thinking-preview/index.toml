@@ -1,5 +1,7 @@
 id = "ernie-5.0-thinking-preview"
-name = "ernie-5.0-thinking-preview"
+last_updated = "1763424000"
+name = "ERNIE 5.0 Thinking Preview"
+release_date = "1763424000"
 
 [features]
 attachment = false
@@ -9,10 +11,13 @@ tool_call = true
 
 [limit]
 context = 183000
+output = 64000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
-input = 0.822
-output = 3.288
+cache_read = 0.82192
+input = 0.82192
+output = 3.28768

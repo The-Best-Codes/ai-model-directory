@@ -1,0 +1,17 @@
+id = "qwen/qwen3-reranker-8b"
+name = "Qwen3 Reranker 8B"
+open_weights = true
+release_date = "1786597684"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0

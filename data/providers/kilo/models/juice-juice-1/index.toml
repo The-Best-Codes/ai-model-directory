@@ -4,14 +4,9 @@ release_date = "1797368414"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 32000
-output = 28800
 
 [modalities]
 input = [ "image", "text" ]

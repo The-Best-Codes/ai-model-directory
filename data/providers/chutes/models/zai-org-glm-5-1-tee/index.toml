@@ -1,5 +1,6 @@
 id = "zai-org/GLM-5.1-TEE"
 name = "zai-org/GLM-5.1-TEE"
+open_weights = true
 
 [features]
 attachment = false

@@ -1,12 +1,9 @@
 id = "qwen/qwen3-14b-base"
-name = "Qwen3 14B Base"
+name = "Qwen/Qwen3-14B-Base"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

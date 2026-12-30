@@ -1,8 +1,17 @@
 id = "qwen3.8-max"
 name = "qwen3.8-max"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.39313392552
-cache_write = 3.9313392552
-input = 3.14507140416
-output = 9.43521421248
+cache_read = 0.15
+cache_write = 1.5
+input = 1.2
+output = 3.6

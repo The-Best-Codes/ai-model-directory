@@ -1,10 +1,8 @@
 id = "aihubmix-Llama-3-70B-Instruct"
-name = "aihubmix-Llama-3-70B-Instruct"
+name = "Aihubmix Llama 3 70B Instruct"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 0.7

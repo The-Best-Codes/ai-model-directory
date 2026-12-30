@@ -1,2 +1,5 @@
 id = "grok-image"
 name = "grok-image"
+
+[modalities]
+output = [ "image" ]

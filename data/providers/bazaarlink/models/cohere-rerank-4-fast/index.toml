@@ -1,16 +1,12 @@
 id = "cohere/rerank-4-fast"
 name = "Rerank 4 Fast"
+release_date = "1775442269"
 
 [features]
 attachment = false
 
 [limit]
 context = 32768
-output = 29491
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

@@ -1,6 +1,9 @@
 id = "gpt-4o-transcribe-diarize"
 name = "GPT-4o Transcribe (Diarize)"
-release_date = "1788273412"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 3.5

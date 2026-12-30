@@ -1,10 +1,12 @@
 id = "parasail/google/gemma-4-26B-A4B-it"
 name = "parasail/google/gemma-4-26B-A4B-it"
+open_weights = true
 release_date = "1775227989"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

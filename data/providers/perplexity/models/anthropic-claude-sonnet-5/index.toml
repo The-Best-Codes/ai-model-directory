@@ -1,4 +1,9 @@
 id = "anthropic/claude-sonnet-5"
+name = "Claude Sonnet 5"
+
+[limit]
+context = 1000000
+output = 64000
 
 [pricing]
 cache_read = 0.2

@@ -1,5 +1,5 @@
 id = "deepseek-v3.2"
-name = "deepseek-v3.2"
+name = "DeepSeek V3.2"
 release_date = "1764547200"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 163840
 
 [pricing]
+cache_read = 0.081
 input = 0.21
 output = 0.3

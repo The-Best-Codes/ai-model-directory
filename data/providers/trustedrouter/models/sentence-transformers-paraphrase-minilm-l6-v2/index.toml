@@ -1,13 +1,9 @@
 id = "sentence-transformers/paraphrase-minilm-l6-v2"
-name = "Paraphrase MiniLM L6 v2"
+name = "paraphrase-MiniLM-L6-v2"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 512

@@ -1,5 +1,6 @@
 id = "amazon/nova-2-lite-v1"
 name = "Nova 2 Lite"
+release_date = "1764696672"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.429

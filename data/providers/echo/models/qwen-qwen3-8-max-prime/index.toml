@@ -1,0 +1,21 @@
+id = "qwen/qwen3.8-max-prime"
+name = "Qwen: Qwen3.8 Max Prime"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+input = 4
+output = 12

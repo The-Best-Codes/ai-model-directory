@@ -1,5 +1,6 @@
 id = "qwen/qwen3.6-35b-a3b-flex"
 name = "Qwen3.6 35B A3B (flex)"
+open_weights = true
 release_date = "1776232759"
 
 [features]

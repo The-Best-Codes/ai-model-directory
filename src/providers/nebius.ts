@@ -27,15 +27,18 @@ const apiModelSchema = z.object({
   type: z.string().optional(),
   status: z.string().optional(),
   created_at: z.union([z.string(), z.number()]).optional(),
-  huggingface_url: z.string().optional(),
+  huggingface_url: z.string().nullish(),
   tags: z.array(z.string()).optional(),
   use_cases: z.array(z.string()).optional(),
   flavors: z.array(flavorSchema),
 });
 
-const responseSchema = z.array(apiModelSchema);
+const responseSchema = z.array(apiModelSchema).min(1);
 
-function modalitiesForType(type: string | undefined): {
+function modalitiesForType(
+  type: string | undefined,
+  useCases: string[] | undefined,
+): {
   input?: ModelModality[];
   output?: ModelModality[];
 } {
@@ -43,7 +46,12 @@ function modalitiesForType(type: string | undefined): {
     case "text2text":
       return { input: ["text"], output: ["text"] };
     case "image2text":
-      return { input: ["text", "image"], output: ["text"] };
+      return {
+        input: hasAnyString(useCases, "video")
+          ? ["text", "image", "video"]
+          : ["text", "image"],
+        output: ["text"],
+      };
     case "embedding":
       return { input: ["text"] };
     case "text2image":
@@ -76,8 +84,8 @@ export const nebiusProvider: ProviderDefinition = {
       model.flavors.map((flavor) => {
         const type = flavor.model_type ?? model.type;
         const isText = type === "text2text" || type === "image2text";
-        const modalities = modalitiesForType(type);
         const useCases = model.use_cases;
+        const modalities = modalitiesForType(type, useCases);
 
         return compactObject({
           id: flavor.model_id,
@@ -104,7 +112,9 @@ export const nebiusProvider: ProviderDefinition = {
                 hasAnyString(useCases, "function_calling")) ||
               undefined,
             structured_output:
-              (isText && model.tags && hasAnyString(model.tags, "JSON mode")) ||
+              (isText &&
+                (hasAnyString(model.tags, "JSON mode") ||
+                  hasAnyString(useCases, "json_mode"))) ||
               undefined,
           }),
           pricing: compactObject({

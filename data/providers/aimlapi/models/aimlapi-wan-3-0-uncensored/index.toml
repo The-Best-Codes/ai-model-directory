@@ -2,6 +2,9 @@ id = "aimlapi/wan-3.0-uncensored"
 name = "Wan 3.0 Uncensored"
 release_date = "1795046400"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "stepfun/stepaudio-3-tts"
+name = "StepFun: StepAudio 3 TTS"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,21 @@
+id = "mistral/mistral-embed-2312@eu"
+name = "mistral/mistral-embed-2312@eu"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 8192
+input = 8192
+output = 6553
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+cache_read = 0.011
+input = 0.11
+output = 0

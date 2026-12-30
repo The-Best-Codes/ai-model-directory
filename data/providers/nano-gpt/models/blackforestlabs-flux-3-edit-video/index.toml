@@ -1,0 +1,9 @@
+id = "blackforestlabs/flux-3/edit-video"
+name = "FLUX.3 Edit Video"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

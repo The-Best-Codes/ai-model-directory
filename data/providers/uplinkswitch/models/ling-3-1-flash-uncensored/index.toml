@@ -1,2 +1,17 @@
 id = "ling-3.1-flash-uncensored"
-name = "ling-3.1-flash-uncensored"
+name = "Ling 3.1 Flash Uncensored"
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.12
+input = 1.16
+output = 3.96

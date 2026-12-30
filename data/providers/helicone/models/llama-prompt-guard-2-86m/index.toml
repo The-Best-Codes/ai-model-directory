@@ -1,10 +1,8 @@
 id = "llama-prompt-guard-2-86m"
-knowledge_cutoff = "1727740800"
 name = "Meta Llama Prompt Guard 2 86M"
 
 [features]
 attachment = false
-reasoning = false
 structured_output = false
 temperature = true
 tool_call = false

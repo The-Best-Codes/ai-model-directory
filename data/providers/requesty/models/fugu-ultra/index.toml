@@ -1,0 +1,23 @@
+id = "fugu-ultra"
+name = "fugu-ultra"
+open_weights = false
+release_date = "1782132799"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.5
+input = 5
+output = 30

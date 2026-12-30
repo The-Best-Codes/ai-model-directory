@@ -1,2 +1,8 @@
 id = "embed-1"
 name = "embed-1 (Embedding)"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.11375

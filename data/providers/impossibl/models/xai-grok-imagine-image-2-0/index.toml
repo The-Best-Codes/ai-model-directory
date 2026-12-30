@@ -3,16 +3,9 @@ name = "Grok Imagine Image 2.0"
 release_date = "1786147200"
 
 [features]
-attachment = false
+attachment = true
 tool_call = false
 
-[limit]
-context = 5000
-
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
-
-[pricing]
-input = 0
-output = 10

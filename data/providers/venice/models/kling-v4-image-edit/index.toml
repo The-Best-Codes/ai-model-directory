@@ -1,0 +1,10 @@
+id = "kling-v4-image-edit"
+name = "Kling Image 4.0"
+release_date = "1794873600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

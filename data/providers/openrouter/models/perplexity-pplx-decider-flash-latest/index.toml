@@ -1,0 +1,17 @@
+id = "~perplexity/pplx-decider-flash-latest"
+name = "Perplexity: Decider Flash Latest"
+open_weights = false
+release_date = "1792173791"
+
+[features]
+attachment = true
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "image", "text" ]
+
+[pricing]
+input = 0.01
+output = 0

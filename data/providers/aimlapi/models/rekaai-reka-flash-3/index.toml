@@ -2,10 +2,19 @@ id = "rekaai/reka-flash-3"
 name = "Reka Flash 3"
 release_date = "1741737600"
 
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+
 [limit]
 context = 65536
-output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 0.1058
+output = 0.2116
+reasoning = 0.2116

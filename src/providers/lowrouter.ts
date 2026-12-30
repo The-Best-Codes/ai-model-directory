@@ -1,30 +1,39 @@
-import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import { integerGreaterThanZero } from "../lib/model.ts";
-import {
-  convertCurrencyAmount,
-  fetchCurrencyExchangeRate,
-} from "../lib/pricing.ts";
 import type { ModelModality } from "../schema.ts";
-import { filterModalities, hasAnyString } from "./helpers.ts";
+import { filterModalities } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const regionPricingSchema = z.object({
-  currency: z.string(),
-  prompt_per_1m_tokens: z.number().optional(),
-  completion_per_1m_tokens: z.number().optional(),
-  cache_read_per_1m_tokens: z.number().optional(),
-  cache_write_per_1m_tokens: z.number().optional(),
+const regionSchema = z.object({
+  id: z.string(),
+  locode: z.string(),
+  pricing: z
+    .object({
+      currency: z.literal("USD"),
+      prompt_per_1m_tokens: z.number().nonnegative().optional(),
+      completion_per_1m_tokens: z.number().nonnegative().optional(),
+      cache_read_per_1m_tokens: z.number().nonnegative().optional(),
+      cache_write_per_1m_tokens: z.number().nonnegative().optional(),
+      context_tiers: z
+        .array(z.object({ threshold_tokens: z.number() }))
+        .optional(),
+    })
+    .optional(),
+  carbon_metrics: z
+    .record(
+      z.string(),
+      z.object({ grid_carbon_intensity_gco2_per_kwh: z.number().optional() }),
+    )
+    .optional(),
 });
-
-const rangeSchema = z.object({ min: z.number(), max: z.number() });
 
 const apiModelSchema = z.object({
   id: z.string(),
   modality: z.string().optional(),
+  endpoints: z.array(z.string()),
   context_length: z.number().optional(),
   max_output_tokens: z.number().optional(),
   architecture: z
@@ -34,34 +43,19 @@ const apiModelSchema = z.object({
     })
     .optional(),
   capabilities: z
-    .object({ function_calling: z.boolean().optional() })
-    .optional(),
-  supported_parameters: z.array(z.string()).optional(),
-  regions: z
-    .array(z.object({ pricing: regionPricingSchema.optional() }))
-    .optional(),
-  auto_routing: z
     .object({
-      pricing_range: z
-        .object({
-          currency: z.string(),
-          prompt_per_1m_tokens: rangeSchema.optional(),
-          completion_per_1m_tokens: rangeSchema.optional(),
-          cache_read_per_1m_tokens: rangeSchema.optional(),
-          cache_write_per_1m_tokens: rangeSchema.optional(),
-        })
-        .optional(),
+      function_calling: z.boolean().optional(),
+      reasoning: z.boolean().optional(),
     })
     .optional(),
+  regions: z.array(regionSchema).optional(),
+  auto_routing: z.object({ default_routes: z.array(z.string()) }).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
-type PriceKey =
-  | "prompt_per_1m_tokens"
-  | "completion_per_1m_tokens"
-  | "cache_read_per_1m_tokens"
-  | "cache_write_per_1m_tokens";
+type ApiModel = z.infer<typeof apiModelSchema>;
+type Region = z.infer<typeof regionSchema>;
 
 function normalizeModalities(
   values: readonly string[] | undefined,
@@ -71,92 +65,81 @@ function normalizeModalities(
   );
 }
 
-function uniformPrice(
-  model: z.infer<typeof apiModelSchema>,
-  key: PriceKey,
-  rates: ReadonlyMap<string, Decimal>,
-): number | undefined {
-  const candidates: Array<{ value: number; currency: string }> = [];
-  const range = model.auto_routing?.pricing_range;
-  const rangeValue = range?.[key];
+function gridCarbonIntensity(region: Region): number {
+  return Math.min(
+    ...Object.values(region.carbon_metrics ?? {}).map(
+      (metrics) => metrics.grid_carbon_intensity_gco2_per_kwh ?? Infinity,
+    ),
+  );
+}
 
-  if (range && rangeValue) {
-    if (rangeValue.min !== rangeValue.max) {
-      return undefined;
-    }
-
-    candidates.push({ value: rangeValue.min, currency: range.currency });
+function defaultRegion(
+  model: ApiModel,
+  regionsById: ReadonlyMap<string, Region>,
+): Region | undefined {
+  if (model.auto_routing) {
+    return regionsById.get(model.auto_routing.default_routes[0] ?? "");
   }
 
-  for (const region of model.regions ?? []) {
-    const value = region.pricing?.[key];
+  const regions = model.regions ?? [];
 
-    if (region.pricing && value !== undefined) {
-      candidates.push({ value, currency: region.pricing.currency });
-    }
+  return (
+    regions.find(({ locode }) => locode === "global") ??
+    regions.toSorted((a, b) =>
+      gridCarbonIntensity(a) < gridCarbonIntensity(b) ? -1 : 1,
+    )[0]
+  );
+}
+
+function tokenLimits(model: ApiModel, region: Region | undefined) {
+  const context = integerGreaterThanZero(model.context_length);
+  const output = integerGreaterThanZero(model.max_output_tokens);
+  const isBelowPricedContext = region?.pricing?.context_tiers?.some(
+    ({ threshold_tokens }) =>
+      context !== undefined && context <= threshold_tokens,
+  );
+
+  if (isBelowPricedContext) {
+    return compactObject({ output });
   }
 
-  const converted = candidates.map(({ value, currency }) => {
-    const rate = rates.get(currency.toLowerCase());
-    return rate ? convertCurrencyAmount(value, rate) : undefined;
+  return compactObject({
+    context,
+    output: output === context ? undefined : output,
   });
-  const first = converted[0];
-
-  return first !== undefined &&
-    first >= 0 &&
-    converted.every((value) => value === first)
-    ? first
-    : undefined;
 }
 
 export const lowrouterProvider: ProviderDefinition = {
   name: "lowrouter",
   outputDirectory: "data/providers/lowrouter/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 2);
+    progress?.beginPhase("fetching", 1);
 
-    const response = await fetchJson("https://api.lowrouter.ai/v1/models", {
-      schema: responseSchema,
-      label: "LowRouter API error",
-    });
+    const response = await fetchJson(
+      "https://api.lowrouter.ai/v1/models?currency=usd",
+      {
+        schema: responseSchema,
+        label: "LowRouter API error",
+      },
+    );
 
     progress?.tick(
       `api.lowrouter.ai/v1/models (${response.data.length})`,
       true,
     );
 
-    const currencies = new Set<string>();
+    const regionsById = new Map(
+      response.data.flatMap((model) =>
+        (model.regions ?? []).map((region) => [region.id, region] as const),
+      ),
+    );
+    const callableModels = response.data.filter(
+      ({ endpoints }) => endpoints.length > 0,
+    );
 
-    for (const model of response.data) {
-      const range = model.auto_routing?.pricing_range;
-
-      if (range) {
-        currencies.add(range.currency.toLowerCase());
-      }
-
-      for (const region of model.regions ?? []) {
-        if (region.pricing) {
-          currencies.add(region.pricing.currency.toLowerCase());
-        }
-      }
-    }
-
-    const rates = new Map<string, Decimal>();
-
-    for (const currency of currencies) {
-      rates.set(currency, await fetchCurrencyExchangeRate(currency, "usd"));
-    }
-
-    progress?.tick(`exchange rates (${rates.size})`, true);
-
-    return response.data.map((model) => {
+    return callableModels.map((model) => {
       const input = normalizeModalities(model.architecture?.input_modalities);
-      const isEmbedding = model.modality === "embedding";
-      const toolCall =
-        model.capabilities?.function_calling ??
-        (model.supported_parameters
-          ? hasAnyString(model.supported_parameters, "tools")
-          : undefined);
+      const region = defaultRegion(model, regionsById);
 
       return compactObject({
         id: model.id,
@@ -165,18 +148,19 @@ export const lowrouterProvider: ProviderDefinition = {
           attachment: input
             ? input.some((entry) => entry !== "text")
             : undefined,
-          tool_call: isEmbedding ? undefined : toolCall,
+          reasoning: model.capabilities?.reasoning,
+          tool_call:
+            model.modality === "embedding"
+              ? undefined
+              : model.capabilities?.function_calling,
         }),
         pricing: compactObject({
-          input: uniformPrice(model, "prompt_per_1m_tokens", rates),
-          output: uniformPrice(model, "completion_per_1m_tokens", rates),
-          cache_read: uniformPrice(model, "cache_read_per_1m_tokens", rates),
-          cache_write: uniformPrice(model, "cache_write_per_1m_tokens", rates),
+          input: region?.pricing?.prompt_per_1m_tokens,
+          output: region?.pricing?.completion_per_1m_tokens,
+          cache_read: region?.pricing?.cache_read_per_1m_tokens,
+          cache_write: region?.pricing?.cache_write_per_1m_tokens,
         }),
-        limit: compactObject({
-          context: integerGreaterThanZero(model.context_length),
-          output: integerGreaterThanZero(model.max_output_tokens),
-        }),
+        limit: tokenLimits(model, region),
         modalities: compactObject({
           input,
           output: normalizeModalities(model.architecture?.output_modalities),

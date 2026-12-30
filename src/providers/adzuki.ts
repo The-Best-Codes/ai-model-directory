@@ -3,139 +3,60 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { fetchCurrencyExchangeRate } from "../lib/pricing.ts";
 import type { ModelRecord } from "../schema.ts";
 import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const quotaPerMillionTokens = new Decimal(2);
-const unsetModelRatio = 37.5;
-const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
-const expressionTermPattern = /^([a-z][a-z0-9_]*)\s*\*\s*(\d+(?:\.\d+)?)$/;
+const ratesSchema = z.object({
+  input_per_1m: z.number(),
+  output_per_1m: z.number(),
+  cached_input_per_1m: z.number().optional(),
+});
 
-const apiModelSchema = z.object({
-  model_name: z.string(),
-  quota_type: z.number(),
-  model_ratio: z.number(),
-  completion_ratio: z.number(),
-  cache_ratio: z.number().optional(),
-  create_cache_ratio: z.number().optional(),
-  enable_groups: z.array(z.string()).optional(),
-  billing_expr: z.string().optional(),
+const apiModelSchema = ratesSchema.extend({
+  id: z.string(),
+  name: z.string().optional(),
+  time_of_day_pricing: z.object({ off_peak: ratesSchema }).optional(),
+  context_tokens: z.number().optional(),
+  max_output_tokens: z.number().optional(),
 });
 
 const responseSchema = z.object({
-  data: z.array(apiModelSchema),
-  group_ratio: z.record(z.string(), z.number()),
+  currency: z.literal("USD"),
+  unit: z.literal("per 1,000,000 tokens"),
+  models: z.array(apiModelSchema).min(1),
 });
-
-const statusSchema = z.object({ data: z.object({ price: z.number() }) });
-
-type Pricing = NonNullable<ModelRecord["pricing"]>;
-
-const expressionKeys = new Map<string, keyof Pricing>([
-  ["p", "input"],
-  ["c", "output"],
-  ["cr", "cache_read"],
-  ["cc", "cache_write"],
-]);
-
-const ignoredExpressionKeys = new Set(["cc1h", "img_o"]);
 
 function normalizeKey(id: string): string {
   return id.split("/").at(-1)!.toLowerCase().replace(/[.:]/g, "-");
 }
 
-function groupMultiplier(
-  groups: readonly string[] | undefined,
-  ratios: Record<string, number>,
-): Decimal {
-  if (!groups || groups.length === 0 || groups.includes("default")) {
-    return new Decimal(ratios.default ?? 1);
-  }
+function withoutPlaceholderOutput(
+  limit: ModelRecord["limit"],
+): ModelRecord["limit"] {
+  const isShareOfContext =
+    limit?.context !== undefined &&
+    new Decimal(limit.context)
+      .mul(0.9)
+      .floor()
+      .eq(limit.output ?? 0);
 
-  const known = groups
-    .map((group) => ratios[group])
-    .filter((ratio): ratio is number => ratio !== undefined && ratio >= 0);
-
-  return known.length > 0 ? Decimal.min(...known) : new Decimal(1);
-}
-
-function expressionPricing(
-  expression: string,
-  usdPerQuota: Decimal,
-): Pricing | undefined {
-  const body = expression.match(firstTierPattern)?.[1];
-
-  if (!body) {
-    return undefined;
-  }
-
-  const pricing: Pricing = {};
-
-  for (const term of body.split("+")) {
-    const match = term.trim().match(expressionTermPattern);
-
-    if (!match) {
-      return undefined;
-    }
-
-    const key = expressionKeys.get(match[1]!);
-
-    if (key) {
-      pricing[key] = new Decimal(match[2]!).mul(usdPerQuota).toNumber();
-    } else if (!ignoredExpressionKeys.has(match[1]!)) {
-      return undefined;
-    }
-  }
-
-  return pricing.input === undefined ? undefined : pricing;
-}
-
-function ratioPricing(
-  model: z.infer<typeof apiModelSchema>,
-  usdPerRatio: Decimal,
-): Pricing | undefined {
-  if (model.quota_type !== 0 || model.model_ratio === unsetModelRatio) {
-    return undefined;
-  }
-
-  const input = usdPerRatio.mul(model.model_ratio);
-  const price = (multiplier: number | undefined) =>
-    multiplier === undefined || multiplier <= 0
-      ? undefined
-      : input.mul(multiplier).toNumber();
-
-  return compactObject({
-    input: input.toNumber(),
-    output: price(model.completion_ratio),
-    cache_read: model.cache_ratio === 1 ? undefined : price(model.cache_ratio),
-    cache_write: price(model.create_cache_ratio),
-  });
+  return isShareOfContext ? { context: limit.context } : limit;
 }
 
 export const adzukiProvider: ProviderDefinition = {
   name: "adzuki",
   outputDirectory: "data/providers/adzuki/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 3);
+    progress?.beginPhase("fetching", 2);
 
-    const response = await fetchJson("https://adzukiai.com/api/pricing", {
+    const response = await fetchJson("https://adzukiai.com/pricing.json", {
       schema: responseSchema,
-      label: "Adzuki AI pricing API error",
+      label: "Adzuki AI price list error",
     });
-
-    progress?.tick(`adzukiai.com/api/pricing (${response.data.length})`, true);
-
-    const status = await fetchJson("https://adzukiai.com/api/status", {
-      schema: statusSchema,
-      label: "Adzuki AI status API error",
-    });
-    const toUsd = await fetchCurrencyExchangeRate("cny", "usd");
-    const usdPerQuota = new Decimal(status.data.price).mul(toUsd);
 
     progress?.tick(
-      `top-up rate (¥${status.data.price} per quota dollar)`,
+      `adzukiai.com/pricing.json (${response.models.length})`,
       true,
     );
 
@@ -155,23 +76,27 @@ export const adzukiProvider: ProviderDefinition = {
       true,
     );
 
-    return response.data.map((model) => {
-      const matched = openrouterByKey.get(normalizeKey(model.model_name));
-      const usdPerGroupQuota = usdPerQuota.mul(
-        groupMultiplier(model.enable_groups, response.group_ratio),
-      );
+    return response.models.map((model) => {
+      const matched = openrouterByKey.get(normalizeKey(model.id));
+      const matchedLimit = withoutPlaceholderOutput(matched?.limit);
+      const rates = model.time_of_day_pricing?.off_peak ?? model;
 
       return compactObject({
-        id: model.model_name,
-        name: matched?.name ?? model.model_name,
+        id: model.id,
+        name: model.name ?? matched?.name ?? model.id,
         knowledge_cutoff: matched?.knowledge_cutoff,
         release_date: matched?.release_date,
         open_weights: matched?.open_weights,
         features: matched?.features,
-        pricing: model.billing_expr
-          ? expressionPricing(model.billing_expr, usdPerGroupQuota)
-          : ratioPricing(model, quotaPerMillionTokens.mul(usdPerGroupQuota)),
-        limit: matched?.limit,
+        pricing: compactObject({
+          input: rates.input_per_1m,
+          output: rates.output_per_1m,
+          cache_read: rates.cached_input_per_1m,
+        }),
+        limit: compactObject({
+          context: model.context_tokens ?? matchedLimit?.context,
+          output: model.max_output_tokens ?? matchedLimit?.output,
+        }),
         modalities: matched?.modalities,
       });
     });

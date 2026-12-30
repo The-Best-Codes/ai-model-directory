@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-omni-flash"
 name = "Qwen3.8 Omni Flash"
+release_date = "1789959954"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0208

@@ -1,11 +1,9 @@
 id = "qwen3.5-flash-el"
 name = "Qwen3.5-Flash-EL"
-release_date = "1771963175"
 
 [features]
 attachment = true
 reasoning = true
-temperature = false
 tool_call = true
 
 [limit]

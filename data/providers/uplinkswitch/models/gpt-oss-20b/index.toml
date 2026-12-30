@@ -3,3 +3,13 @@ name = "gpt-oss-20b"
 
 [features]
 tool_call = true
+
+[limit]
+context = 131072
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+input = 0.160005
+output = 0.72

@@ -1,0 +1,19 @@
+id = "amazon/amazon.titan-embed-text-v2:0"
+name = "amazon/amazon.titan-embed-text-v2:0"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 8192
+input = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

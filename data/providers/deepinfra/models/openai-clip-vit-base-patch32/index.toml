@@ -1,0 +1,6 @@
+id = "openai/clip-vit-base-patch32"
+name = "openai/clip-vit-base-patch32"
+release_date = "1682987175"
+
+[modalities]
+input = [ "image" ]

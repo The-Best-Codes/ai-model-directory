@@ -1,0 +1,4 @@
+[manual_data.features]
+reasoning = true
+temperature = false
+tool_call = true

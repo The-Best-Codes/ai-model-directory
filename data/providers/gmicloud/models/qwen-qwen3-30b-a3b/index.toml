@@ -2,5 +2,4 @@ id = "Qwen/Qwen3-30B-A3B"
 name = "Qwen3-30B-A3B"
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

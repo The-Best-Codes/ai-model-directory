@@ -1,0 +1,6 @@
+id = "video-translator"
+name = "Video Translator"
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

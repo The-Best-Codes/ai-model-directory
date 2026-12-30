@@ -1,12 +1,11 @@
 id = "z-ai/glm-5.3-flash"
 name = "glm-5.3-flash"
 open_weights = true
-release_date = "1789759106"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = true
 
@@ -15,7 +14,7 @@ context = 1048576
 output = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

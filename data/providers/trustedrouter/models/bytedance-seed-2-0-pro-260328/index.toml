@@ -1,12 +1,9 @@
 id = "bytedance/seed-2-0-pro-260328"
-name = "Seed 2.0 Pro (260328)"
+name = "seed-2-0-pro"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

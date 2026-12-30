@@ -1,6 +1,5 @@
 id = "ovhcloud/nemotron3-omni-30b"
 name = "ovhcloud/nemotron3-omni-30b"
-release_date = "1795583523"
 
 [features]
 attachment = true

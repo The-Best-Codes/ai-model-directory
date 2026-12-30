@@ -1,9 +1,9 @@
 id = "gpt-image-2"
-name = "gpt-image-2"
+name = "GPT Image 2"
 release_date = "1776729600"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

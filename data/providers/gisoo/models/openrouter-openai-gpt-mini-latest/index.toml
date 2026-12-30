@@ -1,6 +1,5 @@
 id = "openrouter/~openai/gpt-mini-latest"
 name = "OpenAI: GPT Mini Latest"
-release_date = "1788039864"
 
 [features]
 attachment = true

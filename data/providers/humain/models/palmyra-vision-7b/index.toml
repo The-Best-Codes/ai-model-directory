@@ -2,12 +2,10 @@ id = "palmyra-vision-7b"
 name = "palmyra-vision-7b"
 
 [features]
-reasoning = false
 tool_call = false
 
 [limit]
 context = 4000
-output = 4000
 
 [modalities]
 output = [ "text" ]

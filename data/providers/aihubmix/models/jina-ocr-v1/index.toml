@@ -1,17 +1,17 @@
 id = "jina-ocr-v1"
-name = "jina-ocr-v1"
+last_updated = "1789344000"
+name = "Jina Ocr V1"
+release_date = "1789344000"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 32000
 
 [modalities]
 input = [ "image" ]
+output = [ "text" ]
 
 [pricing]
 input = 0

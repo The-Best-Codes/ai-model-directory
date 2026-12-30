@@ -1,4 +1,5 @@
 id = "grok-4.6"
+knowledge_cutoff = "1772323200"
 name = "SpaceXSI: Grok 4.6"
 open_weights = false
 release_date = "1786492800"

@@ -1,10 +1,8 @@
 id = "claude-2"
-name = "claude-2"
+name = "Claude 2"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 8.8

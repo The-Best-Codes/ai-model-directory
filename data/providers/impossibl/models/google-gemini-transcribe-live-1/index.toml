@@ -8,9 +8,11 @@ tool_call = false
 
 [limit]
 context = 32768
+output = 8192
 
 [modalities]
 input = [ "audio" ]
+output = [ "text" ]
 
 [pricing]
 input = 2.5

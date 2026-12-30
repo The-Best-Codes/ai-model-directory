@@ -1,11 +1,10 @@
 id = "qwen-image-3.0"
-name = "qwen-image-3.0"
+name = "Qwen Image 3.0"
+open_weights = false
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

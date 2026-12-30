@@ -1,5 +1,6 @@
 id = "google/gemma-2-27b-it"
 name = "Gemma 2 27B"
+release_date = "1720828800"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 8192
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.845

@@ -1,7 +1,5 @@
 id = "fx-flux-2-pro"
-name = "fx-flux-2-pro"
+name = "Fx Flux 2 Pro"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "image" ]

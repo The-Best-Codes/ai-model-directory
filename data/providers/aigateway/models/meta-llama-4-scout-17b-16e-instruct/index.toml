@@ -1,6 +1,6 @@
 id = "meta/llama-4-scout-17b-16e-instruct"
 name = "llama-4-scout-17b-16e-instruct"
-open_weights = true
+release_date = "1743811200"
 
 [features]
 attachment = true

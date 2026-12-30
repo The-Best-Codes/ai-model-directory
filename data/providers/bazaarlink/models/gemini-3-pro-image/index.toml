@@ -1,9 +1,11 @@
 id = "gemini-3-pro-image"
 name = "Gemini 3 Pro Image"
+release_date = "1781754054"
 
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 65536

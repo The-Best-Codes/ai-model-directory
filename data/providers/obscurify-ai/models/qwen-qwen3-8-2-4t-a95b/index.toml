@@ -1,5 +1,6 @@
 id = "qwen/qwen3.8-2.4t-a95b"
 name = "Qwen3.8 2.4T A95B"
+release_date = "1786551702"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 1000000
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.325

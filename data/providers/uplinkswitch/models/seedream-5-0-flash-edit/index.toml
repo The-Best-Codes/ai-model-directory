@@ -1,0 +1,6 @@
+id = "seedream-5.0-flash-edit"
+name = "Seedream 5.0 Flash Edit"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,14 @@
+id = "tencent/hy-image-v3.5-preview"
+name = "Tencent: Hy Image 3.5 Preview"
+open_weights = false
+release_date = "1791232017"
+
+[features]
+attachment = true
+
+[limit]
+context = 100000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

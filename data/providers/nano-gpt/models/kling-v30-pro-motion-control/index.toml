@@ -1,0 +1,9 @@
+id = "kling-v30-pro-motion-control"
+name = "Kling 3.0 Pro Motion Control"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

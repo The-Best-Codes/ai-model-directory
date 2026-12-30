@@ -1,0 +1,10 @@
+id = "seedance-2-fast"
+name = "Seedance 2 Fast"
+release_date = "1770854400"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

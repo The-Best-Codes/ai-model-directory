@@ -4,8 +4,12 @@ name = "OpenAI: Text Embedding 3 Small"
 [features]
 attachment = false
 
+[limit]
+context = 8192
+input = 8192
+
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.02
+input = 0.01

@@ -1,4 +1,5 @@
 id = "claude-fable-5.2"
+knowledge_cutoff = "1782777600"
 name = "Anthropic: Claude Fable 5.2"
 open_weights = false
 release_date = "1794253781"

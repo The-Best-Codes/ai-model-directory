@@ -3,16 +3,19 @@ name = "GLM-4.6V-FlashX"
 
 [features]
 attachment = true
+reasoning = true
 temperature = true
+tool_call = true
 
 [limit]
 context = 128000
+output = 32768
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0044878302
-input = 0.022439151
-output = 0.22439151
+cache_read = 0.0044893902
+input = 0.022446951
+output = 0.22446951

@@ -1,5 +1,6 @@
 id = "muse-spark-open"
 name = "Muse Spark Open"
+open_weights = true
 release_date = "1792022400"
 
 [features]

@@ -1,11 +1,11 @@
 id = "grok-imagine-image-2.0"
-name = "grok-imagine-image-2.0"
+last_updated = "1790812800"
+name = "Grok Imagine Image 2.0"
+release_date = "1790812800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "image" ]

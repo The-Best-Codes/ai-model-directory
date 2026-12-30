@@ -1,0 +1,9 @@
+id = "bytedance-seedance-v1-pro-fast"
+name = "SeeDance V1 Pro Fast"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

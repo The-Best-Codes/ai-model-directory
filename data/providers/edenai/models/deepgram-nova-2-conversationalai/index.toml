@@ -1,0 +1,12 @@
+id = "deepgram/nova-2-conversationalai"
+name = "deepgram/nova-2-conversationalai"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

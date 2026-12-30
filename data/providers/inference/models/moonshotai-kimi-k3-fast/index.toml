@@ -1,9 +1,13 @@
 id = "moonshotai/kimi-k3-fast"
-name = "moonshotai/kimi-k3-fast"
+name = "Kimi K3 Fast"
+open_weights = true
+release_date = "1784160000"
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+temperature = false
 tool_call = true
 
 [limit]

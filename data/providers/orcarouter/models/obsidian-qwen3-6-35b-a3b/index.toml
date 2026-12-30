@@ -1,5 +1,6 @@
 id = "obsidian/Qwen3.6-35B-A3B"
 name = "Qwen3.6 35B A3B"
+release_date = "1783004896"
 
 [features]
 attachment = true
@@ -17,4 +18,4 @@ output = [ "text" ]
 
 [pricing]
 input = 0.31
-output = 4.210000012
+output = 4.21

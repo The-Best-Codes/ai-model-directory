@@ -1,6 +1,5 @@
 id = "openrouter/qwen/qwen-2.5-coder-32b-instruct"
 name = "Qwen2.5 Coder 32B Instruct"
-release_date = "1788039866"
 
 [features]
 attachment = false
@@ -10,7 +9,6 @@ tool_call = false
 
 [limit]
 context = 32768
-output = 29491
 
 [modalities]
 input = [ "text" ]

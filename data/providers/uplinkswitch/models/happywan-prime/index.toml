@@ -1,0 +1,6 @@
+id = "happywan-prime"
+name = "HappyWan Prime"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -2,10 +2,10 @@ id = "minimax/minimax-h3-image"
 name = "minimax/minimax-h3-image"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

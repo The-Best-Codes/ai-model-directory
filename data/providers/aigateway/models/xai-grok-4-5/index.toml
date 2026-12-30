@@ -1,6 +1,7 @@
 id = "xai/grok-4.5"
 name = "Grok 4.5"
 open_weights = false
+release_date = "1784592000"
 
 [features]
 attachment = true

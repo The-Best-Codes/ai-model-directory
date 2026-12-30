@@ -1,7 +1,16 @@
 id = "deepseek-v4.1-flash-1214-uncensored-thinking"
 name = "deepseek-v4.1-flash-1214-uncensored-thinking"
 
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
 [pricing]
-cache_read = 0.0232127805788
-input = 0.395670417878
-output = 1.58526775267
+cache_read = 0.0232381934296
+input = 0.396103589305
+output = 1.58700326957

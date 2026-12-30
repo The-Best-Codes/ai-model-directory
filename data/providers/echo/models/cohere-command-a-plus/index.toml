@@ -1,0 +1,21 @@
+id = "cohere/command-a-plus"
+name = "Cohere: Command A+"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 192000
+output = 64000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15
+input = 0.3
+output = 1.5

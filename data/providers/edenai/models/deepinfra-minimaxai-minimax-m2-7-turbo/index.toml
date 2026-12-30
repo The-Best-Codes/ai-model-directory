@@ -1,6 +1,5 @@
 id = "deepinfra/MiniMaxAI/MiniMax-M2.7-Turbo"
 name = "deepinfra/MiniMaxAI/MiniMax-M2.7-Turbo"
-release_date = "1782119040"
 
 [features]
 attachment = false

@@ -1,0 +1,9 @@
+id = "ai-video-editor/video-translator"
+name = "AI Video Translator"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

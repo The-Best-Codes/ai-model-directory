@@ -1,6 +1,6 @@
 id = "qwen-embed-text"
 name = "Qwen3 Embedding 0.6B"
-release_date = "1796680575"
+open_weights = true
 
 [features]
 attachment = false

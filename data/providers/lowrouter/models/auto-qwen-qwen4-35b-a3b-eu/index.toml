@@ -3,6 +3,7 @@ name = "auto/qwen/qwen4-35b-a3b/eu"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]
@@ -12,3 +13,8 @@ output = 64000
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.06
+output = 0.36

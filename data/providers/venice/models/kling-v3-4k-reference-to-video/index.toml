@@ -1,0 +1,10 @@
+id = "kling-v3-4k-reference-to-video"
+name = "Kling V3 4K R2V"
+release_date = "1776816000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

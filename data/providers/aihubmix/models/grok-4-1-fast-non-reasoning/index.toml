@@ -1,9 +1,11 @@
 id = "grok-4-1-fast-non-reasoning"
-name = "grok-4-1-fast-non-reasoning"
+last_updated = "1763510400"
+name = "Grok 4.1 Fast"
+open_weights = false
+release_date = "1763510400"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -12,6 +14,7 @@ context = 1000000
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 input = 0.2

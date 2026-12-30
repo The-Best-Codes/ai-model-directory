@@ -1,5 +1,6 @@
 id = "google/gemma-4-31b-meromero"
 name = "Gemma 4 31B MeroMero"
+release_date = "1777680000"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.1989

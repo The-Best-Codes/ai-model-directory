@@ -1,0 +1,22 @@
+id = "perplexity/sonar-pro-search"
+name = "Perplexity: Sonar Pro Search"
+open_weights = false
+release_date = "1761782400"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 200000
+output = 8000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3
+output = 15

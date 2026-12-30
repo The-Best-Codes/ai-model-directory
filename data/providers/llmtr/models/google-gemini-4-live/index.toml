@@ -1,6 +1,5 @@
 id = "google/gemini-4-live"
 name = "Gemini 4 Live"
-release_date = "1798281770"
 
 [features]
 attachment = true

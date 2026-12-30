@@ -1,6 +1,5 @@
 id = "arkanecloud/qwen38-27b-turbo-v2"
 name = "arkanecloud/qwen38-27b-turbo-v2"
-release_date = "1792768060"
 
 [features]
 attachment = false

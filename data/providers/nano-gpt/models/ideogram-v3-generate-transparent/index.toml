@@ -1,0 +1,9 @@
+id = "ideogram-v3-generate-transparent"
+name = "Ideogram V3 Generate Transparent"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,6 +1,6 @@
 id = "baai/bge-reranker-base"
 name = "bge-reranker-base"
-open_weights = true
+release_date = "1739491200"
 
 [features]
 attachment = false

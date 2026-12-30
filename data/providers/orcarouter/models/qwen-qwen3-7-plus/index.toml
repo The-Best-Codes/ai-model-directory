@@ -1,5 +1,6 @@
 id = "qwen/qwen3.7-plus"
 name = "Qwen: Qwen3.7 Plus"
+release_date = "1780286400"
 
 [features]
 attachment = true

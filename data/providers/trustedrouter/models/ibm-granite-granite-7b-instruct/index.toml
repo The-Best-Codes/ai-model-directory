@@ -1,17 +1,12 @@
 id = "ibm-granite/granite-7b-instruct"
-name = "Granite 7B Instruct"
+name = "ibm-granite/granite-7b-instruct"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 4096
-output = 4096
 
 [modalities]
 input = [ "text" ]

@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-oss-120b:tee"
 name = "OpenAI: gpt-oss-120b (TEE)"
-release_date = "1798344618"
 
 [features]
 attachment = false
@@ -17,6 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06425
-input = 0.18357
-output = 0.764875
+cache_read = 0.048188
+input = 0.137678
+output = 0.55071

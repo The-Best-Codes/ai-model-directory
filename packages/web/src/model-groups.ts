@@ -194,14 +194,10 @@ function splitCollapsedGroups(offeringsBySlug: Map<string, ModelOffering[]>) {
 
 function computeModelIndex(directory: DirectoryData): ModelIndex {
   const offeringsBySlug = new Map<string, ModelOffering[]>();
-  const slugOverrides: ModelSlugOverrides = {
-    cdkapi: { "deepseek-v4-flash": "deepseek-v4-1-flash-1017" },
-  };
 
   for (const provider of Object.values(directory)) {
     for (const model of Object.values(provider.models)) {
-      const slug =
-        slugOverrides[provider.id]?.[model.id] ?? canonicalModelSlug(model.id);
+      const slug = canonicalModelSlug(model.id);
 
       if (!slug) {
         continue;
@@ -224,6 +220,7 @@ function computeModelIndex(directory: DirectoryData): ModelIndex {
       createGroup(slug, offerings),
     ),
   );
+  const slugOverrides: ModelSlugOverrides = {};
 
   for (const [offering, slug] of qualifiedSlugs) {
     slugOverrides[offering.providerId] ??= {};

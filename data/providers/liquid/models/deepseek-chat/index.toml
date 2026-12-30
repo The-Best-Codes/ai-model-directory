@@ -1,6 +1,5 @@
 id = "deepseek-chat"
 name = "deepseek-chat"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.28955137
-input = 0.28955137
-output = 1.15820548
+cache_read = 0.28982629
+input = 0.28982629
+output = 1.15930516

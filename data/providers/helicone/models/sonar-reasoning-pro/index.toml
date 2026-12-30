@@ -1,5 +1,4 @@
 id = "sonar-reasoning-pro"
-knowledge_cutoff = "1737936000"
 name = "Perplexity Sonar Reasoning Pro"
 
 [features]

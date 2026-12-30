@@ -1,0 +1,12 @@
+id = "alibaba/text-embedding-v4"
+name = "Alibaba Text Embedding v4"
+
+[limit]
+context = 8192
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.1

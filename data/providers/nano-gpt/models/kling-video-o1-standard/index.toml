@@ -1,0 +1,9 @@
+id = "kling-video-o1-standard"
+name = "Kling Video O1 Standard"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "video" ]

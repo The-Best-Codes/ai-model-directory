@@ -1,0 +1,10 @@
+[manual_data]
+knowledge_cutoff = "1735689600"
+open_weights = true
+
+[manual_data.features]
+attachment = true
+
+[manual_data.modalities]
+input = ["image", "text"]
+output = ["text"]

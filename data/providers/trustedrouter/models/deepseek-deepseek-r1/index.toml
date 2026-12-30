@@ -1,13 +1,9 @@
 id = "deepseek/deepseek-r1"
-name = "DeepSeek R1"
+name = "deepseek-ai/DeepSeek-R1"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 163840

@@ -1,0 +1,6 @@
+id = "deepgram/nova-3-multilingual"
+name = "Deepgram Nova-3 Multilingual"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

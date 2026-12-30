@@ -1,6 +1,5 @@
 id = "openrouter/meta/muse-ember"
 name = "Meta: Muse Ember"
-release_date = "1794283808"
 
 [features]
 attachment = true

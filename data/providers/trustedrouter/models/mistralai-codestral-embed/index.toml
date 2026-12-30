@@ -1,13 +1,9 @@
 id = "mistralai/codestral-embed"
-name = "Codestral Embed"
+name = "codestral-embed"
 open_weights = false
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 8192

@@ -1,10 +1,9 @@
 id = "qwen/qwen3-32b"
 name = "Qwen 3 32b"
 open_weights = true
-release_date = "1704067200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 structured_output = false
 tool_call = true
@@ -14,7 +13,7 @@ context = 41000
 output = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]

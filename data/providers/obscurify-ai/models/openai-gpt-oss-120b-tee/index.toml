@@ -1,5 +1,6 @@
 id = "openai/gpt-oss-120b:tee"
 name = "gpt-oss-120b (TEE)"
+release_date = "1754414231"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 131072
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.0546

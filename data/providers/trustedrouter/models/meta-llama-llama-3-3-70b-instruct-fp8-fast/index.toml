@@ -1,12 +1,9 @@
 id = "meta-llama/llama-3.3-70b-instruct-fp8-fast"
-name = "Llama 3.3 70B Instruct FP8 Fast"
+name = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 open_weights = true
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-temperature = false
 tool_call = true
 
 [limit]

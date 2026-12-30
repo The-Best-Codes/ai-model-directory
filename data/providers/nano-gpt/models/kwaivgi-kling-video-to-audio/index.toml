@@ -1,0 +1,9 @@
+id = "kwaivgi/kling-video-to-audio"
+name = "Kling Audio"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "audio" ]

@@ -1,17 +1,11 @@
 id = "google/gemini-decision-2"
 name = "Google: Gemini Decision 2"
 
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
-
 [limit]
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]

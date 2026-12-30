@@ -1,0 +1,6 @@
+id = "sync-lipsync-3"
+name = "Sync Lipsync 3"
+
+[modalities]
+input = [ "audio", "image", "video" ]
+output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "inkling"
 name = "inkling"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 1048000
 input = 1048000
-output = 32768
 
 [modalities]
 input = [ "audio", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.29928
-input = 1.34676
-output = 5.4868
+cache_read = 0.2998518
+input = 1.3493331
+output = 5.497283

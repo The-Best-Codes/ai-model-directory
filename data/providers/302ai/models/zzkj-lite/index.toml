@@ -1,20 +1,12 @@
 id = "zzkj-lite"
 last_updated = "1767520019"
 name = "zzkj-lite"
-release_date = "1739821860"
-
-[features]
-attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
+release_date = "1739750400"
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0
-cache_write = 0
 input = 3.5
 output = 14

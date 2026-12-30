@@ -1,11 +1,10 @@
 id = "gpt-5"
 last_updated = "1798096198"
 name = "gpt-5"
-release_date = "1754592485"
+release_date = "1754611200"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = true
 tool_call = true
 
@@ -14,10 +13,9 @@ context = 272000
 
 [modalities]
 input = [ "image", "text" ]
-output = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.125
-cache_write = 0
 input = 1.25
 output = 10

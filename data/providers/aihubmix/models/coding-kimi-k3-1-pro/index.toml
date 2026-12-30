@@ -1,14 +1,14 @@
 id = "coding-kimi-k3.1-pro"
-name = "coding-kimi-k3.1-pro"
+last_updated = "1792800000"
+name = "Coding Kimi K3.1 Pro"
+release_date = "1792800000"
 
 [features]
 attachment = false
-reasoning = false
-structured_output = false
-tool_call = false
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.132

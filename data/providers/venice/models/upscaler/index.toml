@@ -1,0 +1,10 @@
+id = "upscaler"
+name = "Upscaler"
+release_date = "1744453050"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

@@ -3,5 +3,5 @@ name = "SAM 3 3D Align"
 release_date = "1764709003"
 
 [modalities]
-input = [ "text" ]
-output = [ "image" ]
+input = [ "file", "text" ]
+output = [ "file" ]

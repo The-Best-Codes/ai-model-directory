@@ -14,9 +14,5 @@ context = 200000
 output = 32000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-input = 4
-output = 20

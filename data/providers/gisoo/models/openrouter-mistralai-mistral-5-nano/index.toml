@@ -1,6 +1,5 @@
 id = "openrouter/mistralai/mistral-5-nano"
 name = "Mistral: Mistral 5 Nano"
-release_date = "1797567027"
 
 [features]
 attachment = true

@@ -3,7 +3,6 @@ name = "Mistral: Pixtral Large 2502"
 
 [features]
 attachment = true
-reasoning = false
 structured_output = false
 tool_call = false
 

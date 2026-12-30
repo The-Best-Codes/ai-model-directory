@@ -1,6 +1,5 @@
 id = "openrouter/openai/gpt-oss-safeguard-20b"
 name = "OpenAI: gpt-oss-safeguard-20b"
-release_date = "1788039865"
 
 [features]
 attachment = false

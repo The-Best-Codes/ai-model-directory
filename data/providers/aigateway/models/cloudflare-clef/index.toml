@@ -1,6 +1,6 @@
 id = "cloudflare/clef"
 name = "clef"
-open_weights = true
+release_date = "1790640000"
 
 [features]
 attachment = true

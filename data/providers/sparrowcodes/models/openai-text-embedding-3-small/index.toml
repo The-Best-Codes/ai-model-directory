@@ -1,0 +1,8 @@
+id = "openai/text-embedding-3-small"
+name = "Text Embedding 3 Small"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

@@ -2,14 +2,16 @@ id = "claude-sonnet-4.5-thinking:payg"
 name = "Claude Sonnet 4.5 Thinking (Pay As You Go)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.882
-input = 3.528
-output = 17.64
+cache_read = 0.7937
+input = 3.1747
+output = 15.8735

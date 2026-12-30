@@ -1,6 +1,5 @@
 id = "tencent/minimax-m2.7"
 name = "tencent/minimax-m2.7"
-release_date = "1790867221"
 
 [features]
 attachment = false

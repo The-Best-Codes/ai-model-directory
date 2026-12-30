@@ -1,0 +1,20 @@
+id = "typesafe/jev-preview"
+name = "typesafe/jev-preview"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 65536
+input = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.042
+output = 0

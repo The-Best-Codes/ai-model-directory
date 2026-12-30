@@ -2,6 +2,9 @@ id = "aimlapi/seedream-5.5-uncensored"
 name = "Seedream 5.5 Uncensored"
 release_date = "1796083200"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

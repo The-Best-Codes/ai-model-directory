@@ -1,5 +1,5 @@
 id = "qwen-flash"
-name = "qwen-flash"
+name = "Qwen Flash"
 release_date = "1754006400"
 
 [features]

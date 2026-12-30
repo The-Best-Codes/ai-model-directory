@@ -1,0 +1,10 @@
+id = "minimax/minimax-h3-max"
+name = "Minimax-H3-Max"
+release_date = "1788220800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

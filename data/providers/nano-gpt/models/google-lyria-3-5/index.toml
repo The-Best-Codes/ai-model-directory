@@ -1,0 +1,9 @@
+id = "google/lyria-3.5"
+name = "Google Lyria 3.5"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio" ]

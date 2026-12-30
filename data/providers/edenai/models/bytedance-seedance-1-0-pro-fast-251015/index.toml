@@ -1,0 +1,5 @@
+id = "bytedance/seedance-1-0-pro-fast-251015"
+name = "bytedance/seedance-1-0-pro-fast-251015"
+
+[modalities]
+output = [ "video" ]

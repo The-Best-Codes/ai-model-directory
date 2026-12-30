@@ -1,6 +1,5 @@
 id = "openrouter/xiaomi/mimo-v2.6-pro-ultraspeed"
 name = "Xiaomi: MiMo-V2.6-Pro-UltraSpeed"
-release_date = "1790050203"
 
 [features]
 attachment = true

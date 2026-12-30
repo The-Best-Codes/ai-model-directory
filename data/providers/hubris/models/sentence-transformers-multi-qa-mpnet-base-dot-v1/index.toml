@@ -1,0 +1,15 @@
+id = "sentence-transformers/multi-qa-mpnet-base-dot-v1"
+name = "Sentence Transformers: multi-qa-mpnet-base-dot-v1"
+
+[features]
+attachment = false
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.00777896082807
+output = 0

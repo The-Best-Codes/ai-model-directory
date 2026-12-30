@@ -1,0 +1,9 @@
+id = "mureka-ai/stem-song"
+name = "Mureka Stem Song"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "audio" ]

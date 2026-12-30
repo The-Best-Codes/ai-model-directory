@@ -1,0 +1,9 @@
+id = "lightricks/ltx-2.5/upscale"
+name = "LTX-2.5 Video Processing"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

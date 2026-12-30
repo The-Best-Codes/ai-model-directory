@@ -1,14 +1,21 @@
 id = "glm-5.3"
 name = "glm-5.3"
+open_weights = true
 
 [features]
 attachment = false
 reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 256000
+output = 24000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.922688432
-output = 5.87488132
+input = 1.9277298
+output = 5.8902855

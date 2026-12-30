@@ -1,0 +1,9 @@
+id = "openai/whisper-large-v3"
+name = "OpenAI: Whisper Large V3"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

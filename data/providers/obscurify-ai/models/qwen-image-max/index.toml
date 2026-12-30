@@ -1,0 +1,10 @@
+id = "qwen-image-max"
+name = "Qwen Image Max"
+release_date = "1769644800"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

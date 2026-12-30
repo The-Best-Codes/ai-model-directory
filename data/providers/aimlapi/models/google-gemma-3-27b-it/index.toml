@@ -2,10 +2,18 @@ id = "google/gemma-3-27b-it"
 name = "Gemma 3 27B"
 release_date = "1757376000"
 
+[features]
+attachment = true
+structured_output = true
+
 [limit]
 context = 128000
-output = 117964
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
+
+[pricing]
+cache_read = 0.07935
+input = 0.1587
+output = 0.48668

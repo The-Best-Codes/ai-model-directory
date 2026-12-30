@@ -1,0 +1,19 @@
+id = "openai/text-embedding-3-large"
+name = "openai/text-embedding-3-large"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+tool_call = false
+
+[limit]
+context = 8192
+input = 8191
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.13
+output = 0

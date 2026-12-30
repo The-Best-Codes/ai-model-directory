@@ -1,0 +1,17 @@
+id = "qwen/qwen3-embedding-4b"
+name = "Qwen: Qwen3 Embedding 4B"
+open_weights = true
+release_date = "1761662922"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02
+output = 0

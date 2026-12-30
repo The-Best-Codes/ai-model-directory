@@ -1,6 +1,9 @@
 id = "bytedance/seedream-5-lite"
 name = "Seedream 5 Lite"
 
+[features]
+attachment = true
+
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]

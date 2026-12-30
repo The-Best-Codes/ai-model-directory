@@ -3,8 +3,8 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { filterModalities, hasAttachmentSource } from "./helpers.ts";
-import type { ModelModality } from "../schema.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
+import { filterModalities } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
 const priceBase = new Decimal(2);
@@ -14,37 +14,112 @@ const apiModelSchema = z.object({
   tags: z.string().optional(),
   quota_type: z.number(),
   model_ratio: z.number(),
-  model_price: z.number(),
   completion_ratio: z.number(),
+  completion_ratio_configured: z.boolean().optional(),
   cache_ratio: z.number().optional(),
   create_cache_ratio: z.number().optional(),
+  image_ratio: z.number().optional(),
   audio_ratio: z.number().optional(),
   audio_completion_ratio: z.number().optional(),
   supported_endpoint_types: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({
-  success: z.boolean(),
-  data: z.array(apiModelSchema),
+const priceTiersSchema = z
+  .array(z.object({ minTokens: z.number(), pricePerUnit: z.number() }))
+  .optional();
+
+const tieredPricingSchema = z.object({
+  input: priceTiersSchema,
+  output: priceTiersSchema,
+  cache_read: priceTiersSchema,
+  cache_write: priceTiersSchema,
+  input_audio: priceTiersSchema,
+  input_audio_cache: priceTiersSchema,
 });
 
-const textModality: ModelModality[] = ["text"];
-const imageModality: ModelModality[] = ["image"];
+const responseSchema = z.object({
+  success: z.literal(true),
+  data: z.array(apiModelSchema).min(1),
+  tiered_pricing: z.record(z.string(), tieredPricingSchema).default({}),
+  candidates_pricing: z
+    .record(z.string(), z.object({ image: z.number().optional() }))
+    .default({}),
+});
 
-function priceFromRatio(
-  ratio: number | undefined,
-  multiplier: number | undefined,
+type ApiModel = z.infer<typeof apiModelSchema>;
+type TieredPricing = z.infer<typeof tieredPricingSchema>;
+
+function priceFromRatios(
+  ...ratios: (number | undefined)[]
 ): number | undefined {
-  if (
-    ratio === undefined ||
-    multiplier === undefined ||
-    ratio < 0 ||
-    multiplier < 0
-  ) {
+  let price = priceBase;
+
+  for (const ratio of ratios) {
+    if (ratio === undefined || ratio < 0) {
+      return undefined;
+    }
+
+    price = price.mul(ratio);
+  }
+
+  return price.toNumber();
+}
+
+function tokenPricing(
+  model: ApiModel,
+  tiers: TieredPricing | undefined,
+  imageOutputPrice: number | undefined,
+  outputModalities: readonly ModelModality[] | undefined,
+): ModelRecord["pricing"] {
+  if (model.quota_type !== 0) {
     return undefined;
   }
 
-  return priceBase.mul(ratio).mul(multiplier).toNumber();
+  const ratio = model.model_ratio;
+  const hasOutputPrice =
+    model.completion_ratio_configured !== false || ratio === 0;
+  const output = hasOutputPrice
+    ? priceFromRatios(ratio, model.completion_ratio)
+    : imageOutputPrice;
+
+  if (outputModalities?.every((modality) => modality === "video")) {
+    return compactObject({ output });
+  }
+
+  const basePrice = (kind: keyof TieredPricing) =>
+    tiers?.[kind]?.find(({ minTokens }) => minTokens === 0)?.pricePerUnit;
+
+  return compactObject({
+    input: basePrice("input") ?? priceFromRatios(ratio),
+    output: basePrice("output") ?? output,
+    cache_read:
+      basePrice("cache_read") ?? priceFromRatios(ratio, model.cache_ratio),
+    cache_write:
+      basePrice("cache_write") ??
+      priceFromRatios(ratio, model.create_cache_ratio),
+    input_audio:
+      basePrice("input_audio") ?? priceFromRatios(ratio, model.audio_ratio),
+    output_audio: tiers?.input_audio_cache
+      ? undefined
+      : priceFromRatios(ratio, model.audio_ratio, model.audio_completion_ratio),
+  });
+}
+
+function knownInputModalities(model: ApiModel): ModelModality[] | undefined {
+  const priced: ModelModality[] = [];
+
+  if (model.image_ratio !== undefined) {
+    priced.push("image");
+  }
+
+  if (model.audio_ratio !== undefined) {
+    priced.push("audio");
+  }
+
+  return priced.length > 0 ||
+    model.supported_endpoint_types?.includes("embeddings")
+    ? ["text", ...priced]
+    : undefined;
 }
 
 export const tokenrouterProvider: ProviderDefinition = {
@@ -67,48 +142,23 @@ export const tokenrouterProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const tags = model.tags
-        ?.split(",")
-        .map((tag) => tag.trim())
-        .filter((tag) => tag.length > 0);
-      const generates = model.supported_endpoint_types?.some((endpoint) =>
-        endpoint.endsWith("-generation"),
-      );
-      const input = generates
-        ? textModality
-        : (filterModalities(tags) ?? textModality);
-      const output = model.supported_endpoint_types?.some((endpoint) =>
-        endpoint.includes("image"),
-      )
-        ? imageModality
-        : (filterModalities(tags) ?? textModality);
+      const input = knownInputModalities(model);
+      const output = filterModalities(model.tags?.split(","));
 
       return compactObject({
         id: model.model_name,
         name: model.model_name,
         features: compactObject({
-          attachment: hasAttachmentSource(input) ?? false,
+          attachment: input?.some((modality) => modality !== "text")
+            ? true
+            : undefined,
         }),
-        pricing: compactObject({
-          input:
-            model.quota_type === 0
-              ? priceFromRatio(model.model_ratio, 1)
-              : undefined,
-          output:
-            model.quota_type === 0
-              ? priceFromRatio(model.model_ratio, model.completion_ratio)
-              : priceFromRatio(model.model_price, 1),
-          cache_read: priceFromRatio(model.model_ratio, model.cache_ratio),
-          cache_write: priceFromRatio(
-            model.model_ratio,
-            model.create_cache_ratio,
-          ),
-          input_audio: priceFromRatio(model.model_ratio, model.audio_ratio),
-          output_audio: priceFromRatio(
-            model.model_ratio,
-            model.audio_completion_ratio,
-          ),
-        }),
+        pricing: tokenPricing(
+          model,
+          response.tiered_pricing[model.model_name],
+          response.candidates_pricing[model.model_name]?.image,
+          output,
+        ),
         modalities: compactObject({ input, output }),
       });
     });

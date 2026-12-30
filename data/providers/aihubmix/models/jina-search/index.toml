@@ -1,10 +1,5 @@
 id = "jina-search"
-name = "jina-search"
-
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+name = "Jina Search"
 
 [pricing]
 input = 0.05

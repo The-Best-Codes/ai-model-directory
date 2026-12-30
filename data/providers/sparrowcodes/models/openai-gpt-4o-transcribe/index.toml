@@ -1,0 +1,6 @@
+id = "openai/gpt-4o-transcribe"
+name = "GPT-4o Transcribe"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

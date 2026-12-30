@@ -1,0 +1,9 @@
+id = "bytedance/dreamactor-v2"
+name = "ByteDance DreamActor V2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

@@ -1,10 +1,11 @@
 id = "relace/glm-5.3"
 name = "relace/glm-5.3"
+open_weights = true
 release_date = "1787086655"
 
 [features]
 attachment = false
-reasoning = false
+structured_output = false
 tool_call = true
 
 [limit]

@@ -2,10 +2,10 @@ id = "openai/gpt-image-2.5-flare"
 name = "openai/gpt-image-2.5-flare"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "image" ]
 
 [pricing]

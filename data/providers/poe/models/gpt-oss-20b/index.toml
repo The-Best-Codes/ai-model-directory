@@ -1,11 +1,9 @@
 id = "gpt-oss-20b"
 name = "GPT-OSS-20B"
-release_date = "1792604061"
 
 [features]
 attachment = false
-reasoning = false
-temperature = false
+reasoning = true
 tool_call = true
 
 [limit]

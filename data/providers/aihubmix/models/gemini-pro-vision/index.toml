@@ -1,10 +1,8 @@
 id = "gemini-pro-vision"
-name = "gemini-pro-vision"
+name = "Gemini Pro Vision"
 
-[features]
-reasoning = false
-structured_output = false
-tool_call = false
+[modalities]
+output = [ "text" ]
 
 [pricing]
 input = 1

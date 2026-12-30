@@ -1,5 +1,5 @@
 id = "gemini-3.8-flash"
-name = "gemini 文本"
+name = "Google: Gemini 3.8 Flash"
 open_weights = false
 release_date = "1788362056"
 
@@ -19,7 +19,7 @@ input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0314148114
-cache_write = 0.3926851425
-input = 0.314148114
-output = 1.57074057
+cache_read = 0.03
+cache_write = 0.375
+input = 0.3
+output = 1.5

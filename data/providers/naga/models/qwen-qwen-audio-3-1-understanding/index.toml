@@ -1,0 +1,22 @@
+id = "qwen/qwen-audio-3.1-understanding"
+name = "Qwen-Audio-3.1 Understanding"
+release_date = "1796688000"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 64000
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.45
+input_audio = 0.45
+output = 0.205

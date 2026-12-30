@@ -1,2 +1,5 @@
 id = "doubao-seed-audio-1-5"
 name = "Seed Audio 1.5"
+
+[modalities]
+output = [ "audio" ]

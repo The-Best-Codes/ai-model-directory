@@ -3,7 +3,7 @@ name = "auto/aleph-alpha/bienenelfe-1"
 
 [features]
 attachment = false
-tool_call = false
+reasoning = true
 
 [limit]
 context = 262144
@@ -13,7 +13,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01922688432
-cache_write = 0.0747712168
-input = 0.0747712168
-output = 0.2990848672
+cache_read = 0.0192
+input = 0.0747
+output = 0.299

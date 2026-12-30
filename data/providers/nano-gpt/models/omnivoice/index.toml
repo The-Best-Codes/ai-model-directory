@@ -1,0 +1,9 @@
+id = "Omnivoice"
+name = "Omnivoice"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

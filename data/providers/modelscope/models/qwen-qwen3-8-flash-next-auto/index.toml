@@ -1,3 +1,11 @@
 id = "Qwen/Qwen3.8-Flash-Next:auto"
-name = "Qwen/Qwen3.8-Flash-Next:auto"
-release_date = "1787787451"
+name = "Qwen3.8-Flash-Next:auto"
+open_weights = true
+release_date = "1787560070"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

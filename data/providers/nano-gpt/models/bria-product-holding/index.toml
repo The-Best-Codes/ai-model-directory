@@ -1,0 +1,9 @@
+id = "bria/product-holding"
+name = "Bria Product Holding"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

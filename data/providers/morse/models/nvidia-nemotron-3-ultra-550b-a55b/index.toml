@@ -1,7 +1,6 @@
 id = "nvidia/nemotron-3-ultra-550b-a55b"
 name = "Nemotron 3 Ultra"
 open_weights = true
-release_date = "1794268800"
 
 [features]
 attachment = false

@@ -1,0 +1,16 @@
+id = "qwen-long"
+last_updated = "1798539200"
+name = "qwen-long"
+release_date = "1735689600"
+
+[features]
+attachment = false
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.072
+output = 0.286

@@ -1,5 +1,6 @@
 id = "motif-technologies/motif-3"
 name = "Motif 3"
+release_date = "1793655334"
 
 [features]
 attachment = false
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.078

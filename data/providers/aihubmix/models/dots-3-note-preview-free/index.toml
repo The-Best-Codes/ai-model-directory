@@ -1,18 +1,19 @@
 id = "dots-3-note-preview-free"
-name = "dots-3-note-preview-free"
+name = "Dots 3 Note Preview (free)"
+open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 524288
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "text" ]
 
 [pricing]
-cache_read = 0
 input = 0
+output = 0

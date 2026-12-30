@@ -2,13 +2,11 @@ id = "gemini-4-neon-xhigh:metered:full-context"
 name = "Gemini 4 Neon Xhigh (Metered, Full Context)"
 
 [features]
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
 
 [modalities]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
-
-[pricing]
-input = 4
-output = 20

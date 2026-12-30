@@ -1,2 +1,5 @@
 id = "viduq4-preview"
 name = "viduq4-preview"
+
+[modalities]
+output = [ "video" ]

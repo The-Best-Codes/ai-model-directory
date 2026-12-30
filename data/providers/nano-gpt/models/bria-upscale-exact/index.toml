@@ -1,0 +1,9 @@
+id = "bria/upscale-exact"
+name = "Bria Upscale Exact"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

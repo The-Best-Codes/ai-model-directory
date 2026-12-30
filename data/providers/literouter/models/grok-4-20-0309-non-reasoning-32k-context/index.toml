@@ -7,11 +7,11 @@ attachment = true
 reasoning = true
 structured_output = true
 temperature = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 2000000
-output = 1800000
+input = 32000
 
 [modalities]
 input = [ "file", "image", "text" ]

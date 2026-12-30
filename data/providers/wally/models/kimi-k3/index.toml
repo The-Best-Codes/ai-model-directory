@@ -1,7 +1,6 @@
 id = "kimi-k3"
 name = "Kimi K3"
 open_weights = true
-release_date = "1791849600"
 
 [features]
 attachment = true

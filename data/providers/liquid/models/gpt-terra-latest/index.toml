@@ -1,6 +1,5 @@
 id = "gpt-terra-latest"
 name = "gpt-terra-latest"
-release_date = "1798526172"
 
 [features]
 attachment = true
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 272000
 input = 272000
-output = 32768
 
 [modalities]
 input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.04987625
-input = 0.997525
-output = 4.987625
+cache_read = 0.0500057
+input = 1.000114
+output = 5.00057

@@ -1,0 +1,9 @@
+id = "black-forest-labs/flux-video-edit"
+name = "Black Forest Labs: FLUX Video Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

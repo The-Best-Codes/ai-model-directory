@@ -1,6 +1,5 @@
 id = "command-r-plus-08-2024"
 name = "command-r-plus-08-2024"
-release_date = "1798526172"
 
 [features]
 attachment = false
@@ -10,13 +9,12 @@ tool_call = true
 [limit]
 context = 128000
 input = 128000
-output = 32768
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.425282516
-input = 2.850565032
-output = 14.218889862
+cache_read = 1.42745736
+input = 2.85491472
+output = 14.24058652

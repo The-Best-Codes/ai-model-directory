@@ -48,6 +48,7 @@ function cachePrice(
 export const doublewordProvider: ProviderDefinition = {
   name: "doubleword",
   outputDirectory: "data/providers/doubleword/models",
+  paused: true,
   async fetchModels(progress) {
     progress?.beginPhase("fetching", 1);
 

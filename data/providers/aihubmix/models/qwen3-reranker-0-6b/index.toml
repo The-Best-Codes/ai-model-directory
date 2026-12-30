@@ -1,14 +1,14 @@
 id = "qwen3-reranker-0.6b"
-name = "qwen3-reranker-0.6b"
+last_updated = "1748908800"
+name = "Qwen3 Reranker 0.6b"
+release_date = "1748908800"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-tool_call = false
 
 [limit]
 context = 16000
+output = 8000
 
 [modalities]
 input = [ "image", "text" ]

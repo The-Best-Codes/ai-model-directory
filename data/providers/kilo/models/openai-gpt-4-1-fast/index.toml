@@ -4,7 +4,7 @@ release_date = "1744588800"
 
 [features]
 attachment = true
-reasoning = true
+reasoning = false
 structured_output = true
 temperature = true
 tool_call = true
@@ -14,7 +14,7 @@ context = 1047576
 output = 32768
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
@@ -22,4 +22,3 @@ cache_read = 0.875
 cache_write = 0
 input = 3.5
 output = 14
-reasoning = 0

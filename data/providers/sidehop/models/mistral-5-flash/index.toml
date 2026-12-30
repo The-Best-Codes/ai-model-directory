@@ -1,5 +1,5 @@
 id = "mistral-5-flash"
-name = "mistral-5-flash"
+name = "Mistral 5 Flash"
 release_date = "1797465600"
 
 [features]
@@ -11,5 +11,6 @@ tool_call = true
 context = 1048576
 
 [pricing]
+cache_read = 0.0084
 input = 0.07
 output = 0.19

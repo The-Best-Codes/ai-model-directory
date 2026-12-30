@@ -1,6 +1,5 @@
 id = "muse-ember-1.0"
 name = "Muse Ember 1.0"
-release_date = "1794389181"
 
 [features]
 attachment = true

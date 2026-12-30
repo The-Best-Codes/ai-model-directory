@@ -1,5 +1,15 @@
 id = "Doubao-Seedream-5.0-flash"
-name = "Doubao-Seedream-5.0-flash"
+name = "ByteDance Seed: Seedream 5.0 Flash"
+open_weights = false
+release_date = "1790889880"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "image" ]

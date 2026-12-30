@@ -1,0 +1,9 @@
+id = "flux-kontext"
+name = "Flux Kontext"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

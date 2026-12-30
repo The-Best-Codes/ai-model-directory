@@ -1,6 +1,7 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
-import { fetchJson, withBearerToken } from "../lib/http.ts";
+import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import {
   integerGreaterThanZero,
@@ -18,6 +19,20 @@ import {
 } from "./helpers.ts";
 import type { ProviderDefinition } from "./types.ts";
 
+const modelTags = [
+  "Instruct",
+  "Embedding",
+  "Rerank",
+  "Decision",
+  "Image-Gen",
+  "Image-Edit",
+  "Transcription",
+  "Speech",
+  "OCR",
+];
+
+const placeholderOutputShare = new Decimal("0.9");
+
 const apiModelSchema = z.object({
   id: z.string(),
   created: z.number(),
@@ -30,17 +45,30 @@ const apiModelSchema = z.object({
       cache_write_cost: z.number().nullish(),
     })
     .optional(),
-  context_size: z.number().optional(),
+  context_size: z.number().nullish(),
   max_output_tokens: z.number().nullish(),
-  tags: z.array(z.string()).optional(),
+  tags: z.array(z.string()).nullish(),
   input_modalities: z.array(z.string()).optional(),
   output_modalities: z.array(z.string()).optional(),
   supported_features: z.array(z.string()).optional(),
 });
 
-const responseSchema = z.object({ data: z.array(apiModelSchema) });
+const responseSchema = z.object({ data: z.array(apiModelSchema).min(1) });
 
-function pricingCurrency(model: z.infer<typeof apiModelSchema>): string {
+type ApiModel = z.infer<typeof apiModelSchema>;
+
+function outputLimit(model: ApiModel): number | undefined {
+  const context = integerGreaterThanZero(model.context_size);
+  const output = integerGreaterThanZero(model.max_output_tokens);
+
+  return context !== undefined &&
+    output !== undefined &&
+    placeholderOutputShare.mul(context).floor().lte(output)
+    ? undefined
+    : output;
+}
+
+function pricingCurrency(model: ApiModel): string {
   return model.pricing?.currency?.trim().toLowerCase() || "usd";
 }
 
@@ -48,17 +76,32 @@ export const cortecsProvider: ProviderDefinition = {
   name: "cortecs",
   outputDirectory: "data/providers/cortecs/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", modelTags.length);
 
-    const response = await fetchJson("https://api.cortecs.ai/v1/models", {
-      schema: responseSchema,
-      headers: withBearerToken(process.env.CORTECS_API_KEY),
-      label: "Cortecs API error",
-    });
+    const modelsById = new Map<string, ApiModel>();
 
-    progress?.tick(`api.cortecs.ai/v1/models (${response.data.length})`, true);
+    for (const tag of modelTags) {
+      const response = await fetchJson(
+        `https://api.cortecs.ai/v1/models?tag=${tag}&currency=USD`,
+        {
+          schema: responseSchema,
+          label: `Cortecs API error (${tag})`,
+        },
+      );
 
-    const currencies = [...new Set(response.data.map(pricingCurrency))];
+      for (const model of response.data) {
+        modelsById.set(model.id, model);
+      }
+
+      progress?.tick(
+        `api.cortecs.ai/v1/models?tag=${tag} (${response.data.length})`,
+        true,
+      );
+    }
+
+    const models = [...modelsById.values()];
+
+    const currencies = [...new Set(models.map(pricingCurrency))];
     progress?.beginPhase("exchange-rates", currencies.length);
     const exchangeRates = new Map(
       await Promise.all(
@@ -70,31 +113,30 @@ export const cortecsProvider: ProviderDefinition = {
       ),
     );
 
-    return response.data.map((model) => {
+    return models.map((model) => {
       const exchangeRate = exchangeRates.get(pricingCurrency(model))!;
+      const chat = hasAnyString(model.tags, "instruct");
       const price = (value: number | null | undefined) =>
-        convertCurrencyAmount(nonNegativeNumber(value), exchangeRate);
+        value === 0 && !chat
+          ? undefined
+          : convertCurrencyAmount(nonNegativeNumber(value), exchangeRate);
       const input = filterModalities(model.input_modalities);
       const output = filterModalities(model.output_modalities);
-      const features = model.supported_features;
+      const features =
+        chat && model.supported_features?.length
+          ? model.supported_features
+          : undefined;
 
       return compactObject({
         id: model.id,
         name: model.id,
         release_date: timestampFromUnixSeconds(model.created),
         features: compactObject({
-          attachment:
-            hasAttachmentSupport(input) ??
-            (model.tags !== undefined
-              ? hasAnyString(model.tags, "vision", "document", "audio")
-              : undefined),
-          reasoning:
-            model.tags !== undefined
-              ? hasAnyString(model.tags, "reasoning")
-              : undefined,
+          attachment: hasAttachmentSupport(input),
+          reasoning: chat ? hasAnyString(model.tags, "reasoning") : undefined,
           tool_call:
-            model.tags !== undefined
-              ? hasAnyString(model.tags, "tools")
+            features !== undefined
+              ? hasAnyString(features, "tools")
               : undefined,
           structured_output:
             features !== undefined
@@ -109,7 +151,7 @@ export const cortecsProvider: ProviderDefinition = {
         }),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_size),
-          output: integerGreaterThanZero(model.max_output_tokens),
+          output: chat ? outputLimit(model) : undefined,
         }),
         modalities: compactObject({ input, output }),
       });

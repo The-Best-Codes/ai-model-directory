@@ -1,0 +1,9 @@
+id = "bria/remove-background-guided"
+name = "Bria Guided Background Removal"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

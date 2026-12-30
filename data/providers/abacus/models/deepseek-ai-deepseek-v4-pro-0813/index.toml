@@ -3,6 +3,8 @@ name = "Deepseek V4 Pro"
 
 [features]
 attachment = false
+reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000

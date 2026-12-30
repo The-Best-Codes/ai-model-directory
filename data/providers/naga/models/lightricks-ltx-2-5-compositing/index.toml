@@ -1,0 +1,13 @@
+id = "lightricks/ltx-2.5-compositing"
+name = "LTX 2.5 Compositing"
+release_date = "1796169600"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "text", "video" ]
+output = [ "video" ]

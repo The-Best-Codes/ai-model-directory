@@ -1,6 +1,5 @@
 id = "openrouter/deepseek/deepseek-v4-flash-vision-exp"
 name = "DeepSeek: DeepSeek V4 Flash Vision Exp"
-release_date = "1788039863"
 
 [features]
 attachment = true

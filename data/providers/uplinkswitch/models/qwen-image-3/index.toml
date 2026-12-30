@@ -1,0 +1,6 @@
+id = "qwen-image-3"
+name = "Qwen Image 3"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,6 @@
+id = "happy-horse-1.1"
+name = "Happy Horse 1.1"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

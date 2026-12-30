@@ -4,5 +4,4 @@ id = "claude-fable-5"
 tool_call = true
 
 [modalities]
-input = [ "text" ]
 output = [ "text" ]

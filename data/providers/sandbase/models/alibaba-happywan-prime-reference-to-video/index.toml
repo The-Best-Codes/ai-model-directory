@@ -3,5 +3,5 @@ name = "HappyWan Prime Reference to Video"
 release_date = "1796601600"
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "video" ]

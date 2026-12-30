@@ -1,5 +1,16 @@
 id = "codex-auto-review"
-name = "codex-auto-review"
+name = "Codex Auto Review"
 
 [features]
 tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015616
+input = 0.662
+output = 1.12

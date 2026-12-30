@@ -1,0 +1,9 @@
+id = "meta/muse-image/edit"
+name = "Muse Image Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

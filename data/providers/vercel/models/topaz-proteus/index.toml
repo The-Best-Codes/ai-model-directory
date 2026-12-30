@@ -3,8 +3,8 @@ name = "Proteus"
 release_date = "1791244800"
 
 [features]
-attachment = false
+attachment = true
 
 [modalities]
-input = [ "text" ]
+input = [ "text", "video" ]
 output = [ "video" ]

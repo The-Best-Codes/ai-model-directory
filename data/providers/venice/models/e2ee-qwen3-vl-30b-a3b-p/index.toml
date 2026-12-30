@@ -1,5 +1,6 @@
 id = "e2ee-qwen3-vl-30b-a3b-p"
 name = "Qwen3 VL 30B A3B"
+open_weights = true
 release_date = "1773792000"
 
 [features]

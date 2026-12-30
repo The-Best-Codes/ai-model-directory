@@ -1,7 +1,6 @@
 id = "meshy/v7.5/text-to-3d"
 name = "Meshy 7.5 Text to 3D"
-open_weights = true
-release_date = "1796860800"
+release_date = "1795737600"
 
 [features]
 attachment = false

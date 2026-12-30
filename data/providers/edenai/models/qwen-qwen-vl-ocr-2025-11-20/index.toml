@@ -1,6 +1,5 @@
 id = "qwen/qwen-vl-ocr-2025-11-20"
 name = "qwen/qwen-vl-ocr-2025-11-20"
-release_date = "1785412138"
 
 [features]
 attachment = true

@@ -1,5 +1,6 @@
 id = "prism-ml/ternary-bonsai-2-9b"
 name = "Ternary Bonsai 2 9B"
+release_date = "1792130995"
 
 [features]
 attachment = true
@@ -10,6 +11,7 @@ context = 262144
 
 [modalities]
 input = [ "image", "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.052

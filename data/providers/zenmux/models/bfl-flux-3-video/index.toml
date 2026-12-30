@@ -6,9 +6,6 @@ release_date = "1786674692"
 attachment = true
 reasoning = true
 
-[limit]
-context = 12800
-
 [modalities]
 input = [ "image", "text", "video" ]
 output = [ "video" ]

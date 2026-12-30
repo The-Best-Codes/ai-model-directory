@@ -1,0 +1,17 @@
+id = "deepseek-v3.2"
+name = "DeepSeek V3.2"
+
+[features]
+attachment = false
+
+[limit]
+context = 128000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.62
+output = 1.85

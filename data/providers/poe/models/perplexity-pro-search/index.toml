@@ -1,13 +1,5 @@
 id = "perplexity-pro-search"
 name = "Perplexity-Pro-Search"
-release_date = "1763705720"
 
 [features]
-attachment = false
 reasoning = true
-temperature = false
-tool_call = false
-
-[modalities]
-input = [ "text" ]
-output = [ "text" ]

@@ -1,0 +1,9 @@
+id = "boogu-image/edit"
+name = "Boogu Image Edit"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,9 +1,11 @@
 id = "boundless/glm-5.3-flash-abliterated"
 name = "GLM-5.3 Flash Abliterated"
+open_weights = true
 
 [features]
 attachment = true
 reasoning = true
+structured_output = true
 tool_call = true
 
 [limit]

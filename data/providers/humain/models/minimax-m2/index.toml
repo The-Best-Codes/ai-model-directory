@@ -2,7 +2,6 @@ id = "minimax-m2"
 name = "minimax-m2"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

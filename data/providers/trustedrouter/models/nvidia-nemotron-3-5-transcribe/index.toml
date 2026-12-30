@@ -1,13 +1,10 @@
 id = "nvidia/nemotron-3.5-transcribe"
-name = "NVIDIA Nemotron 3.5 Transcribe 30B A4B"
+name = "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 open_weights = true
 
 [features]
 attachment = true
-reasoning = false
-structured_output = true
-temperature = false
-tool_call = false
 
 [modalities]
 input = [ "audio" ]
+output = [ "text" ]

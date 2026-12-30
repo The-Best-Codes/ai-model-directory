@@ -1,5 +1,13 @@
 id = "embeddinggemma-2"
 name = "EmbeddingGemma 2"
+open_weights = true
+release_date = "1789397622"
 
 [limit]
 context = 8192
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.021537986

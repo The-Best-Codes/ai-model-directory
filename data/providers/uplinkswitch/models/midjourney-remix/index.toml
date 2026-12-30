@@ -1,0 +1,5 @@
+id = "midjourney-remix"
+name = "Midjourney Remix"
+
+[modalities]
+output = [ "image" ]

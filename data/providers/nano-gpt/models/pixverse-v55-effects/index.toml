@@ -1,0 +1,9 @@
+id = "pixverse-v55-effects"
+name = "Pixverse v5.5 Effects"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "topaz/video/upscale-generative"
+name = "Topaz Starlight Video Upscale"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

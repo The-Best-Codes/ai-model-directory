@@ -1,0 +1,17 @@
+id = "google/lyria-3-clip-preview"
+name = "Google: Lyria 3 Clip Preview"
+release_date = "1774396800"
+
+[features]
+attachment = true
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 4096
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "audio", "text" ]

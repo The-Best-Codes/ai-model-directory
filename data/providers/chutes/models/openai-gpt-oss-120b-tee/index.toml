@@ -1,5 +1,6 @@
 id = "openai/gpt-oss-120b-TEE"
 name = "openai/gpt-oss-120b-TEE"
+open_weights = true
 
 [features]
 attachment = false

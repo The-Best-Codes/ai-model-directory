@@ -4,7 +4,7 @@ name = "Grok 4.5 Cheap (Pay As You Go)"
 release_date = "1783468800"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
 temperature = true
@@ -12,13 +12,12 @@ tool_call = true
 
 [limit]
 context = 500000
-output = 450000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0504
-input = 0.1308
-output = 0.3926
+cache_read = 0.0306
+input = 0.1223
+output = 0.3668

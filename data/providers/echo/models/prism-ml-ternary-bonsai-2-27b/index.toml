@@ -1,0 +1,23 @@
+id = "prism-ml/ternary-bonsai-2-27b"
+name = "PrismML: Ternary Bonsai 2 27B"
+open_weights = true
+release_date = "1789603200"
+
+[features]
+attachment = false
+reasoning = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 262144
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0375
+input = 0.075
+output = 0.5

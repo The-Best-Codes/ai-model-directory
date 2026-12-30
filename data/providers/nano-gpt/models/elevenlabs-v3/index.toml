@@ -1,0 +1,9 @@
+id = "Elevenlabs-V3"
+name = "ElevenLabs v3"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

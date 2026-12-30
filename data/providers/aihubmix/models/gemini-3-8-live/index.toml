@@ -1,11 +1,16 @@
 id = "gemini-3.8-live"
-name = "gemini-3.8-live"
+name = "Gemini 3.8 Live"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
 tool_call = true
 
 [modalities]
 input = [ "audio", "image", "text", "video" ]
+output = [ "audio", "text" ]
+
+[pricing]
+input = 0.75
+input_audio = 3
+output = 4.5
+output_audio = 12

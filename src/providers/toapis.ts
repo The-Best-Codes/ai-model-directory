@@ -3,48 +3,73 @@ import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
-import { fetchCurrencyExchangeRate } from "../lib/pricing.ts";
-import type { ModelRecord } from "../schema.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
 import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const quotaPerMillionTokens = new Decimal(2);
+const usdPerModelRatio = new Decimal(2);
 const unsetModelRatio = 37.5;
-const firstTierPattern = /tier\(\s*"[^"]*"\s*,([^)]*)\)/;
-const expressionTermPattern = /^([a-z][a-z0-9_]*)\s*\*\s*(\d+(?:\.\d+)?)$/;
+const priceSignificantDigits = 12;
+
+const outputModalityByModelType = new Map<number, ModelModality>([
+  [1, "text"],
+  [2, "image"],
+  [3, "video"],
+  [4, "audio"],
+]);
+const tokenPricedModelTypes = new Set([1, 2]);
+
+const textTierSchema = z.object({
+  period: z.string().optional(),
+  input_price_usd_per_1m: z.number(),
+  output_price_usd_per_1m: z.number(),
+  cache_ratio: z.number().optional(),
+  create_cache_ratio: z.number().optional(),
+});
 
 const apiModelSchema = z.object({
   model_name: z.string(),
   display_name: z.string().nullish(),
+  model_type: z.number(),
   quota_type: z.number(),
   model_ratio: z.number(),
   completion_ratio: z.number(),
   cache_ratio: z.number().optional(),
   create_cache_ratio: z.number().optional(),
+  audio_input_price_usd_per_1m: z.number().optional(),
+  text_tiers: z.array(textTierSchema).nullish(),
   enable_groups: z.array(z.string()).optional(),
-  billing_expr: z.string().optional(),
 });
 
 const responseSchema = z.object({
-  data: z.array(apiModelSchema),
+  data: z.array(apiModelSchema).min(1),
   group_ratio: z.record(z.string(), z.number()),
 });
 
-const statusSchema = z.object({ data: z.object({ price: z.number() }) });
-
+type ApiModel = z.infer<typeof apiModelSchema>;
 type Pricing = NonNullable<ModelRecord["pricing"]>;
 
-const expressionKeys = new Map<string, keyof Pricing>([
-  ["p", "input"],
-  ["c", "output"],
-  ["cr", "cache_read"],
-  ["cc", "cache_write"],
-]);
-
-const ignoredExpressionKeys = new Set(["cc1h", "img_o"]);
-
 function normalizeKey(id: string): string {
-  return id.split("/").at(-1)!.toLowerCase().replace(/[.:]/g, "-");
+  return id
+    .split("/")
+    .at(-1)!
+    .toLowerCase()
+    .replace(/[.:\s]/g, "-");
+}
+
+function specificDisplayName(model: ApiModel): string | undefined {
+  const name = model.display_name?.trim();
+
+  if (!name) {
+    return undefined;
+  }
+
+  const isMissingVersion = /\d/.test(model.model_name) && !/\d/.test(name);
+  const isOnlyFamilyName = normalizeKey(model.model_name).startsWith(
+    `${normalizeKey(name)}-`,
+  );
+
+  return isMissingVersion || isOnlyFamilyName ? undefined : name;
 }
 
 function groupMultiplier(
@@ -62,56 +87,46 @@ function groupMultiplier(
   return known.length > 0 ? Decimal.min(...known) : new Decimal(1);
 }
 
-function expressionPricing(
-  expression: string,
-  usdPerQuota: Decimal,
+function tokenPricing(
+  model: ApiModel,
+  groupRatio: Decimal,
 ): Pricing | undefined {
-  const body = expression.match(firstTierPattern)?.[1];
-
-  if (!body) {
+  if (
+    model.quota_type !== 0 ||
+    model.model_ratio === unsetModelRatio ||
+    !tokenPricedModelTypes.has(model.model_type)
+  ) {
     return undefined;
   }
 
-  const pricing: Pricing = {};
-
-  for (const term of body.split("+")) {
-    const match = term.trim().match(expressionTermPattern);
-
-    if (!match) {
-      return undefined;
-    }
-
-    const key = expressionKeys.get(match[1]!);
-
-    if (key) {
-      pricing[key] = new Decimal(match[2]!).mul(usdPerQuota).toNumber();
-    } else if (!ignoredExpressionKeys.has(match[1]!)) {
-      return undefined;
-    }
-  }
-
-  return pricing.input === undefined ? undefined : pricing;
-}
-
-function ratioPricing(
-  model: z.infer<typeof apiModelSchema>,
-  usdPerRatio: Decimal,
-): Pricing | undefined {
-  if (model.quota_type !== 0 || model.model_ratio === unsetModelRatio) {
-    return undefined;
-  }
-
-  const input = usdPerRatio.mul(model.model_ratio);
-  const price = (multiplier: number | undefined) =>
+  const tier =
+    model.text_tiers?.find(({ period }) => period === "offpeak") ??
+    model.text_tiers?.[0];
+  const ratioInput = usdPerModelRatio.mul(model.model_ratio);
+  const input = new Decimal(tier?.input_price_usd_per_1m ?? ratioInput);
+  const output = new Decimal(
+    tier?.output_price_usd_per_1m ?? ratioInput.mul(model.completion_ratio),
+  );
+  const { cache_ratio, create_cache_ratio } = tier ?? model;
+  const price = (value: Decimal) =>
+    value
+      .mul(groupRatio)
+      .toSignificantDigits(priceSignificantDigits)
+      .toNumber();
+  const inputMultiple = (multiplier: number | undefined) =>
     multiplier === undefined || multiplier <= 0
       ? undefined
-      : input.mul(multiplier).toNumber();
+      : price(input.mul(multiplier));
 
   return compactObject({
-    input: input.toNumber(),
-    output: price(model.completion_ratio),
-    cache_read: model.cache_ratio === 1 ? undefined : price(model.cache_ratio),
-    cache_write: price(model.create_cache_ratio),
+    input: price(input),
+    output: output.gt(0) ? price(output) : undefined,
+    cache_read: cache_ratio === 1 ? undefined : inputMultiple(cache_ratio),
+    cache_write: inputMultiple(create_cache_ratio),
+    input_audio:
+      model.audio_input_price_usd_per_1m === undefined
+        ? undefined
+        : price(new Decimal(model.audio_input_price_usd_per_1m)),
   });
 }
 
@@ -119,7 +134,7 @@ export const toapisProvider: ProviderDefinition = {
   name: "toapis",
   outputDirectory: "data/providers/toapis/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 3);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson("https://toapis.com/api/pricing", {
       schema: responseSchema,
@@ -127,18 +142,6 @@ export const toapisProvider: ProviderDefinition = {
     });
 
     progress?.tick(`toapis.com/api/pricing (${response.data.length})`, true);
-
-    const status = await fetchJson("https://toapis.com/api/status", {
-      schema: statusSchema,
-      label: "ToAPIs status API error",
-    });
-    const toUsd = await fetchCurrencyExchangeRate("cny", "usd");
-    const usdPerQuota = new Decimal(status.data.price).mul(toUsd);
-
-    progress?.tick(
-      `top-up rate (¥${status.data.price} per quota dollar)`,
-      true,
-    );
 
     const openrouterModels = await openrouterProvider.fetchModels();
     const openrouterByKey = new Map<string, ModelRecord>();
@@ -157,23 +160,26 @@ export const toapisProvider: ProviderDefinition = {
     );
 
     return response.data.map((model) => {
-      const matched = openrouterByKey.get(normalizeKey(model.model_name));
-      const usdPerGroupQuota = usdPerQuota.mul(
-        groupMultiplier(model.enable_groups, response.group_ratio),
+      const matched = openrouterByKey.get(
+        normalizeKey(model.model_name).replace(/-official$/, ""),
       );
+      const outputModality = outputModalityByModelType.get(model.model_type);
 
       return compactObject({
         id: model.model_name,
-        name: model.display_name ?? matched?.name ?? model.model_name,
+        name: specificDisplayName(model) ?? matched?.name ?? model.model_name,
         knowledge_cutoff: matched?.knowledge_cutoff,
         release_date: matched?.release_date,
         open_weights: matched?.open_weights,
         features: matched?.features,
-        pricing: model.billing_expr
-          ? expressionPricing(model.billing_expr, usdPerGroupQuota)
-          : ratioPricing(model, quotaPerMillionTokens.mul(usdPerGroupQuota)),
+        pricing: tokenPricing(
+          model,
+          groupMultiplier(model.enable_groups, response.group_ratio),
+        ),
         limit: matched?.limit,
-        modalities: matched?.modalities,
+        modalities:
+          matched?.modalities ??
+          (outputModality ? { output: [outputModality] } : undefined),
       });
     });
   },

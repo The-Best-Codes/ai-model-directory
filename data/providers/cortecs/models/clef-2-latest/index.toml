@@ -1,0 +1,15 @@
+id = "clef-2:latest"
+name = "clef-2:latest"
+release_date = "1797926242"
+
+[features]
+attachment = false
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.245

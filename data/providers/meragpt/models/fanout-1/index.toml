@@ -1,6 +1,9 @@
 id = "fanout-1"
 name = "Fanout 1.1"
 
+[features]
+attachment = false
+
 [limit]
 context = 4096
 output = 160

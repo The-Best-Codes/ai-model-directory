@@ -1,0 +1,15 @@
+id = "tbc/mischief-2"
+name = "TBC: mischief 2"
+open_weights = false
+release_date = "1797871720"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]
