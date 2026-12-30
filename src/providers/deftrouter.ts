@@ -4,6 +4,16 @@ import { fetchJson } from "../lib/http.ts";
 import { compactObject } from "../lib/object.ts";
 import type { ProviderDefinition } from "./types.ts";
 
+const textChatNames = new Map([
+  ["google-gemini-3-5-flash", "Google: Gemini 3.5 Flash"],
+  ["google-gemini-3-5-flash-lite", "Google: Gemini 3.5 Flash Lite"],
+  ["google-gemini-4-neon", "Google: Gemini 4 Neon"],
+  ["openai-gpt-5-4-mini", "OpenAI: GPT-5.4 Mini"],
+  ["openai-gpt-5-4-nano", "OpenAI: GPT-5.4 Nano"],
+  ["openai-gpt-5-5", "OpenAI: GPT-5.5"],
+  ["openai-gpt-6-2-sol", "OpenAI: GPT-6.2 Sol"],
+]);
+
 const price = z.number().finite().nonnegative();
 const modelSchema = z.object({
   listed: z.boolean(),
@@ -45,9 +55,21 @@ export const deftrouterProvider: ProviderDefinition = {
         });
         const flat =
           model.threshold_tokens == null && model.above_threshold == null;
+        const name = textChatNames.get(id);
         return compactObject({
           id,
-          name: id,
+          name: name ?? id,
+          modalities: name
+            ? { input: ["text" as const], output: ["text" as const] }
+            : undefined,
+          features: name
+            ? {
+                attachment: false,
+                tool_call: false,
+                structured_output: false,
+                temperature: false,
+              }
+            : undefined,
           pricing: flat && Object.keys(pricing).length ? pricing : undefined,
         });
       });
