@@ -4,11 +4,11 @@ import { z } from "zod";
 import { fetchJson } from "../lib/http.ts";
 import { normalizeModelId } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
+import { fetchCurrencyExchangeRate } from "../lib/pricing.ts";
 import type { ModelRecord } from "../schema.ts";
 import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
 
-const cnyPerUsd = new Decimal(7);
 const apiModelSchema = z.object({
   model_name: z.string().min(1),
   enable_groups: z.array(z.string()),
@@ -33,6 +33,7 @@ const expressionKeys = new Map<string, keyof Pricing>([
 function tokenPricing(
   model: z.infer<typeof apiModelSchema>,
   ratios: Record<string, number>,
+  usdPerCny: Decimal,
 ): Pricing | undefined {
   const groups = model.enable_groups;
   const group = groups.includes("Claude 标准")
@@ -66,7 +67,7 @@ function tokenPricing(
     if (!match || !key || Object.hasOwn(pricing, key)) {
       return undefined;
     }
-    pricing[key] = new Decimal(match[2]!).mul(ratio).div(cnyPerUsd).toNumber();
+    pricing[key] = new Decimal(match[2]!).mul(ratio).mul(usdPerCny).toNumber();
   }
 
   return pricing.input !== undefined && pricing.output !== undefined
@@ -78,7 +79,7 @@ export const cdkapiProvider: ProviderDefinition = {
   name: "cdkapi",
   outputDirectory: "data/providers/cdkapi/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 2);
+    progress?.beginPhase("fetching", 3);
     const response = await fetchJson("https://www.cdkapi.com/api/pricing", {
       schema: responseSchema,
       label: "CDKAPI pricing API error",
@@ -88,6 +89,9 @@ export const cdkapiProvider: ProviderDefinition = {
       `www.cdkapi.com/api/pricing (${response.data.length})`,
       true,
     );
+
+    const usdPerCny = await fetchCurrencyExchangeRate("cny", "usd");
+    progress?.tick("CNY to USD exchange rate", true);
 
     const openrouterModels = await openrouterProvider.fetchModels();
     const byId = new Map<string, ModelRecord>();
@@ -117,7 +121,7 @@ export const cdkapiProvider: ProviderDefinition = {
         features: matched?.features,
         pricing: isImage
           ? undefined
-          : tokenPricing(model, response.group_ratio),
+          : tokenPricing(model, response.group_ratio, usdPerCny),
         limit: matched?.limit && { context: matched.limit.context },
         modalities:
           matched?.modalities ?? (isImage ? { output: ["image"] } : undefined),
