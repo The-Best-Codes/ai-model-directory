@@ -1,6 +1,6 @@
 id = "openai/gpt-4-turbo"
-knowledge_cutoff = "1711929600"
 name = "OpenAI: GPT-4 Turbo"
+release_date = "1711929600"
 
 [features]
 attachment = true

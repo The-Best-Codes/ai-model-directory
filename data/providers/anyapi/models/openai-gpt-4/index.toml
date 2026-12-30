@@ -1,6 +1,6 @@
 id = "openai/gpt-4"
-knowledge_cutoff = "1678752000"
 name = "OpenAI: GPT-4"
+release_date = "1678752000"
 
 [features]
 attachment = false

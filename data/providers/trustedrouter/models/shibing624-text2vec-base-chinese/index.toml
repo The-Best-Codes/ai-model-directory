@@ -1,5 +1,5 @@
 id = "shibing624/text2vec-base-chinese"
-name = "text2vec-base-chinese"
+name = "Text2Vec Base Chinese"
 open_weights = true
 
 [features]

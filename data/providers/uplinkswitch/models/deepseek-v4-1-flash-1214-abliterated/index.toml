@@ -15,6 +15,6 @@ output = 65536
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.291
-input = 0.7275
-output = 0.7275
+cache_read = 0.30456
+input = 0.7614
+output = 0.7614

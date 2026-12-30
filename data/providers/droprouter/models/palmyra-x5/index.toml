@@ -1,0 +1,14 @@
+id = "palmyra-x5"
+name = "palmyra-x5"
+release_date = "1769003823"
+
+[features]
+tool_call = true
+
+[limit]
+context = 1040000
+output = 8192
+
+[pricing]
+input = 0.70647322
+output = 7.06473215

@@ -1,0 +1,11 @@
+id = "infer/happywan-prime-mf:stable"
+name = "happywan-prime-mf (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,5 +1,6 @@
 id = "deepseek/deepseek-r1-0528"
 name = "DeepSeek: DeepSeek R1 0528"
+release_date = "1746057600"
 
 [features]
 attachment = true

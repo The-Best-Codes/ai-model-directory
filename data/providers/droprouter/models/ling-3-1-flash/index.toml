@@ -1,0 +1,15 @@
+id = "ling-3-1-flash"
+name = "Ling 3.1 Flash"
+release_date = "1790950024"
+
+[features]
+tool_call = true
+
+[limit]
+context = 1048576
+output = 128000
+
+[pricing]
+cache_read = 0.00956757
+input = 0.04783784
+output = 0.14351352

@@ -1,0 +1,9 @@
+id = "glm-asr-2512"
+name = "GLM-ASR-2512"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio", "file" ]
+output = [ "text" ]

@@ -3,7 +3,7 @@ name = "qwen/glm-5.2-fast-preview"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

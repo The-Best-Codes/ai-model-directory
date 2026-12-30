@@ -2,6 +2,7 @@ id = "openai/gpt-6.1-terra"
 knowledge_cutoff = "1780272000"
 name = "OpenAI: GPT-6.1 Terra"
 open_weights = false
+release_date = "1792972800"
 
 [features]
 attachment = false

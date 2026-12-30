@@ -4,7 +4,7 @@ name = "perceptron-mk1.5"
 [features]
 attachment = true
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 36864
@@ -15,6 +15,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.07500278
-input = 0.15000555
-output = 1.5000555
+cache_read = 0.07505441
+input = 0.15010883
+output = 1.50108825

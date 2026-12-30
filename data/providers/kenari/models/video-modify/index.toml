@@ -1,0 +1,9 @@
+id = "video-modify"
+name = "Video Modify"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "video" ]
+output = [ "video" ]

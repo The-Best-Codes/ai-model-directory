@@ -1,8 +1,10 @@
 id = "sensenova-decision"
+name = "SenseNova Decision"
+open_weights = true
 release_date = "1798070400"
 
 [features]
 attachment = true
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "image", "text" ]

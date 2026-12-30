@@ -1,5 +1,5 @@
 id = "coralbricks/glm-5.4-value"
-name = "glm-5.4-value"
+name = "GLM 5.4 Value (Coral Bricks)"
 open_weights = false
 
 [features]

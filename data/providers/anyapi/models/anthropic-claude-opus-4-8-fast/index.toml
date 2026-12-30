@@ -1,6 +1,6 @@
 id = "anthropic/claude-opus-4.8-fast"
-knowledge_cutoff = "1777593600"
 name = "Anthropic: Claude Opus 4.8 (Fast)"
+release_date = "1777593600"
 
 [features]
 attachment = true

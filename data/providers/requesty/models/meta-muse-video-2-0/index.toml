@@ -1,5 +1,5 @@
-id = "meta/Muse Video 2.0"
-name = "meta/Muse Video 2.0"
+id = "meta/muse-video-2.0"
+name = "meta/muse-video-2.0"
 
 [modalities]
 input = [ "image", "text" ]

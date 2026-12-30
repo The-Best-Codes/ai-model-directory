@@ -1,0 +1,14 @@
+id = "llama-3-1-8b-instruct"
+name = "Llama 3.1 8B Instruct"
+release_date = "1721692800"
+
+[features]
+tool_call = true
+
+[limit]
+context = 131072
+output = 117964
+
+[pricing]
+input = 0.02426521
+output = 0.04853041

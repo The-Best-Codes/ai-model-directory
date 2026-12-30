@@ -1,0 +1,13 @@
+id = "palmyra-vision-7b"
+name = "Palmyra Vision 7B"
+
+[features]
+tool_call = true
+
+[limit]
+context = 32768
+output = 2000
+
+[pricing]
+input = 0.0375
+output = 0.15

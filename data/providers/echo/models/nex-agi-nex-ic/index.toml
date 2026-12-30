@@ -1,5 +1,7 @@
 id = "nex-agi/nex-ic"
 name = "Nex AGI: Nex-IC"
+open_weights = true
+release_date = "1796083200"
 
 [features]
 attachment = false

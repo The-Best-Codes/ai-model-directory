@@ -1,0 +1,17 @@
+id = "tencent/vidu-video-q3-turbo"
+name = "Vidu Q3 Turbo"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 21875
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

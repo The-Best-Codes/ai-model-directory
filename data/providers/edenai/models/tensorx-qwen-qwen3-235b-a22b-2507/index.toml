@@ -3,7 +3,7 @@ name = "tensorx/qwen/qwen3-235b-a22b-2507"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

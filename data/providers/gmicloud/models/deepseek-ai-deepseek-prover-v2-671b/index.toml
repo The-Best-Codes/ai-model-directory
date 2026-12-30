@@ -1,5 +1,8 @@
 id = "deepseek-ai/DeepSeek-Prover-V2-671B"
 name = "DeepSeek: DeepSeek Prover V2 671B"
 
+[limit]
+context = 131072
+
 [modalities]
 output = [ "text" ]

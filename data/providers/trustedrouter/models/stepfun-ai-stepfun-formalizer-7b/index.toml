@@ -1,5 +1,5 @@
 id = "stepfun-ai/stepfun-formalizer-7b"
-name = "stepfun-ai/StepFun-Formalizer-7B"
+name = "StepFun Formalizer 7B"
 open_weights = true
 
 [features]

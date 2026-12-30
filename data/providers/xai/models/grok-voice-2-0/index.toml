@@ -1,0 +1,6 @@
+id = "grok-voice-2.0"
+name = "grok-voice-2.0"
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]

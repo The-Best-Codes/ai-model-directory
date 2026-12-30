@@ -1,0 +1,16 @@
+id = "amoral-gemma3-27b-v2"
+name = "Amoral Gemma3 27B v2"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2
+output = 6

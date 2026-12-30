@@ -3,7 +3,7 @@ name = "mistral/open-mixtral-8x22b"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

@@ -1,0 +1,9 @@
+id = "ace-music/song-description"
+name = "ACE Music Song Description"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

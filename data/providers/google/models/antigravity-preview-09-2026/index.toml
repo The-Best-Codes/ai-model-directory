@@ -1,7 +1,16 @@
 id = "antigravity-preview-09-2026"
+last_updated = "1788220800"
 name = "Antigravity Agent Preview"
+release_date = "1789603200"
+
+[features]
+attachment = true
 
 [limit]
 context = 1048576
 input = 1048576
 output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]

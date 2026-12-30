@@ -1,0 +1,13 @@
+id = "deepseek-v4.1-flash-uncensored"
+name = "DeepSeek V4.1 Flash Uncensored"
+
+[features]
+tool_call = true
+
+[limit]
+context = 1048576
+output = 128000
+
+[pricing]
+input = 0.10702703
+output = 0.42810811

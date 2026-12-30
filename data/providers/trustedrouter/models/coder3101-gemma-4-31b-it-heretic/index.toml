@@ -1,5 +1,5 @@
 id = "coder3101/gemma-4-31b-it-heretic"
-name = "coder3101/gemma-4-31B-it-heretic"
+name = "Gemma 4 31B IT Heretic"
 open_weights = false
 
 [features]

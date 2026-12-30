@@ -1,0 +1,17 @@
+id = "tencent/pixverse-video-v6.0-max"
+name = "PixVerse V6 Max"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 16667
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

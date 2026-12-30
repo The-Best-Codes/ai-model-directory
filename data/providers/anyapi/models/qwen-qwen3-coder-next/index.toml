@@ -1,6 +1,6 @@
 id = "qwen/qwen3-coder-next"
-knowledge_cutoff = "1769904000"
 name = "Qwen: Qwen3 Coder Next"
+release_date = "1769904000"
 
 [features]
 attachment = true
@@ -8,7 +8,6 @@ reasoning = false
 
 [limit]
 context = 262144
-output = 262144
 
 [modalities]
 input = [ "file", "text" ]

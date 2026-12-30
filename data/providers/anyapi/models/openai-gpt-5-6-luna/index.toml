@@ -1,6 +1,6 @@
 id = "openai/gpt-5.6-luna"
-knowledge_cutoff = "1782864000"
 name = "OpenAI: GPT-5.6 Luna"
+release_date = "1782864000"
 
 [features]
 attachment = true

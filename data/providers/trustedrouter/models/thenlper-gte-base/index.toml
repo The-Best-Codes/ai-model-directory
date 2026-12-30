@@ -1,5 +1,5 @@
 id = "thenlper/gte-base"
-name = "gte-base"
+name = "GTE Base"
 open_weights = true
 
 [features]

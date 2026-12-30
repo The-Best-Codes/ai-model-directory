@@ -1,0 +1,13 @@
+id = "MiniMax-H3-Image-Highspeed"
+last_updated = "1798601482"
+name = "MiniMax-H3-Image-Highspeed"
+
+[features]
+tool_call = false
+
+[modalities]
+output = [ "image" ]
+
+[pricing]
+input = 2.76
+output = 9.12

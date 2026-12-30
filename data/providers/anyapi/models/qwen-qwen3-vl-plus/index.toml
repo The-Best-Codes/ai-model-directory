@@ -1,6 +1,6 @@
 id = "qwen/qwen3-vl-plus"
-knowledge_cutoff = "1756684800"
 name = "Qwen: Qwen3 VL Plus"
+release_date = "1756684800"
 
 [features]
 attachment = true

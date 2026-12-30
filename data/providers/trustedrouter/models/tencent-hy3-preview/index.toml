@@ -1,5 +1,5 @@
 id = "tencent/hy3-preview"
-name = "tencent/hy3-preview"
+name = "Hy3 Preview"
 open_weights = false
 
 [features]

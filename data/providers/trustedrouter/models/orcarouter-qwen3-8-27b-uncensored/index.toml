@@ -1,5 +1,5 @@
 id = "orcarouter/qwen3.8-27b-uncensored"
-name = "orcarouter/Qwen3.8-27B-Uncensored"
+name = "Qwen3.8 27B Uncensored"
 open_weights = true
 
 [features]

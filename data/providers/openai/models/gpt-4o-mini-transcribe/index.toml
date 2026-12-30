@@ -13,3 +13,8 @@ output = 2000
 [modalities]
 input = [ "audio", "text" ]
 output = [ "text" ]
+
+[pricing]
+input = 1.25
+input_audio = 3
+output = 5

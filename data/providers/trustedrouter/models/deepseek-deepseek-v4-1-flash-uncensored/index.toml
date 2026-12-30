@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4-1-flash-uncensored"
-name = "DeepSeek V4.1 Flash Uncensored"
+name = "DeepSeek V4.1 Flash Unrestricted"
 open_weights = true
 
 [features]

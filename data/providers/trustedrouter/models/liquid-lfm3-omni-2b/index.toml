@@ -1,5 +1,5 @@
 id = "liquid/lfm3-omni-2b"
-name = "lfm3-omni-2b"
+name = "LFM3 Omni 2B"
 open_weights = false
 
 [features]

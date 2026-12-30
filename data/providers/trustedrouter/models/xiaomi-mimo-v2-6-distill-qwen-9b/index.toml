@@ -1,5 +1,5 @@
 id = "xiaomi/mimo-v2.6-distill-qwen-9b"
-name = "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B"
+name = "MiMo V2.6 Distill Qwen 9B"
 open_weights = true
 
 [features]

@@ -1,5 +1,5 @@
 id = "qwen/qwen-3-6-plus"
-name = "Qwen 3.6 Plus Uncensored"
+name = "Qwen 3.6 Plus Unrestricted"
 open_weights = false
 
 [features]

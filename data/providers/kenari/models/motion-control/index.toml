@@ -1,0 +1,9 @@
+id = "motion-control"
+name = "Motion Control"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "video" ]
+output = [ "video" ]

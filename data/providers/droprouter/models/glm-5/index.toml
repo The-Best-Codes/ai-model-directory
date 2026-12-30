@@ -1,0 +1,15 @@
+id = "glm-5"
+name = "GLM-5"
+release_date = "1770829182"
+
+[features]
+tool_call = true
+
+[limit]
+context = 204800
+output = 128000
+
+[pricing]
+cache_read = 0.0324
+input = 0.162
+output = 0.5184

@@ -1,0 +1,13 @@
+id = "grok-4-20-beta"
+name = "Grok 4.20 Beta"
+
+[features]
+tool_call = true
+
+[limit]
+context = 2000000
+output = 128000
+
+[pricing]
+input = 0.52770271
+output = 1.05168919

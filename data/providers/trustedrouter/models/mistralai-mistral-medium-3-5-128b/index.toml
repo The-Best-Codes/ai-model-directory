@@ -1,5 +1,5 @@
 id = "mistralai/mistral-medium-3.5-128b"
-name = "mistral-medium-3.5-128b"
+name = "Mistral Medium 3.5 128B"
 open_weights = true
 
 [features]
@@ -15,5 +15,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.777109
-output = 8.885541
+input = 1.771625
+output = 8.858123

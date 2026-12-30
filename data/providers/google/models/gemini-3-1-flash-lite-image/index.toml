@@ -1,6 +1,7 @@
 id = "gemini-3.1-flash-lite-image"
 last_updated = "1780272000"
 name = "Nano Banana 2 Lite"
+release_date = "1782777600"
 
 [features]
 attachment = true

@@ -1,3 +1,0 @@
-[manual_data.modalities]
-input = ["image", "text"]
-output = ["image"]

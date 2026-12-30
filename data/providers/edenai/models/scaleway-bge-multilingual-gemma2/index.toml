@@ -7,8 +7,11 @@ reasoning = false
 structured_output = false
 tool_call = false
 
+[limit]
+context = 8192
+
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 0.106950041497
+input = 0.10662003817

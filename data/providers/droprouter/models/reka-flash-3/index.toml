@@ -1,0 +1,14 @@
+id = "reka-flash-3"
+name = "reka-flash-3"
+release_date = "1741812813"
+
+[features]
+tool_call = true
+
+[limit]
+context = 65536
+output = 58982
+
+[pricing]
+input = 0.11774554
+output = 0.23549108

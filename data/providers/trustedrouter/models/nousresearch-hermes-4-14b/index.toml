@@ -1,5 +1,5 @@
 id = "nousresearch/hermes-4-14b"
-name = "NousResearch/Hermes-4-14B"
+name = "Hermes 4 14B"
 open_weights = true
 
 [features]

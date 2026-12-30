@@ -1,0 +1,23 @@
+id = "deepseek/deepseek-v4.1-flash-abliterated"
+name = "DeepSeek V4.1 Flash Abliterated"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.004397
+cache_write = 0.219842
+input = 0.169109
+output = 0.69024

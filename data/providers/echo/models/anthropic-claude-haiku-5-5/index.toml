@@ -2,6 +2,7 @@ id = "anthropic/claude-haiku-5.5"
 knowledge_cutoff = "1780272000"
 name = "Anthropic: Claude Haiku 5.5"
 open_weights = false
+release_date = "1791331200"
 
 [features]
 attachment = false

@@ -1,5 +1,6 @@
 id = "google/gemini-helium"
 name = "Google: Gemini Helium"
+release_date = "1797552000"
 
 [features]
 attachment = false

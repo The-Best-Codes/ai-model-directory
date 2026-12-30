@@ -13,5 +13,5 @@ context = 8192
 input = [ "audio", "file", "image", "text", "video" ]
 
 [pricing]
-cache_read = 0.036193279411
-input = 0.36193279411
+cache_read = 0.0360791371504
+input = 0.360791371504

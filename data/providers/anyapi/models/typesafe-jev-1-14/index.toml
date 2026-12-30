@@ -1,6 +1,6 @@
 id = "typesafe/jev-1.14"
-knowledge_cutoff = "1790812800"
 name = "TypeSafe: Jev 1.14"
+release_date = "1790812800"
 
 [features]
 attachment = true
@@ -8,7 +8,6 @@ reasoning = false
 
 [limit]
 context = 262144
-output = 235929
 
 [modalities]
 input = [ "image", "text" ]

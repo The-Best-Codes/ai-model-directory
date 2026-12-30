@@ -1,5 +1,5 @@
 id = "google/gemma-2-2b-it"
-name = "gemma 2 2b it"
+name = "Gemma 2 2B IT"
 open_weights = true
 
 [features]

@@ -1,0 +1,21 @@
+id = "google/gemma-4-e2b-it"
+name = "Gemma 4 E2B"
+open_weights = true
+release_date = "1775088000"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 6000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.04
+output = 0.08

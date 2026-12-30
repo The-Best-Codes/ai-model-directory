@@ -3,7 +3,7 @@ name = "xai/grok-4-1-fast-non-reasoning-latest"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

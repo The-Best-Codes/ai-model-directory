@@ -1,5 +1,5 @@
 id = "vagosolutions/llama-3.1-sauerkrautlm-8b-instruct"
-name = "VAGOsolutions/Llama-3.1-SauerkrautLM-8b-Instruct"
+name = "Llama 3.1 SauerkrautLM 8B Instruct"
 open_weights = true
 
 [features]

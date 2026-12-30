@@ -3,6 +3,7 @@ name = "GPT-6.2 Astra Healthcare"
 release_date = "1795478400"
 
 [features]
+attachment = true
 reasoning = true
 
 [limit]
@@ -10,7 +11,7 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]

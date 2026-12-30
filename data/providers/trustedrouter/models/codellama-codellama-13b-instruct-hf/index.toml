@@ -1,5 +1,5 @@
 id = "codellama/codellama-13b-instruct-hf"
-name = "codellama/CodeLlama-13b-Instruct-hf"
+name = "CodeLlama 13B Instruct HF"
 open_weights = true
 
 [features]

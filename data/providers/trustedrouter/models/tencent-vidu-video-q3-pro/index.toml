@@ -1,0 +1,17 @@
+id = "tencent/vidu-video-q3-pro"
+name = "Vidu Q3 Pro"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 28125
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

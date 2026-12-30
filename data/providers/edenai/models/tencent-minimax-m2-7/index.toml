@@ -3,7 +3,7 @@ name = "tencent/minimax-m2.7"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = false
 tool_call = true
 

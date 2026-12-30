@@ -3,6 +3,7 @@ name = "Qwen3.5 9B FP8"
 
 [features]
 attachment = true
+reasoning = true
 structured_output = true
 tool_call = true
 

@@ -1,5 +1,6 @@
 id = "qwen/qwen2.5-vl-72b-instruct"
 name = "Qwen: Qwen2.5 VL 72B Instruct"
+release_date = "1738368000"
 
 [features]
 attachment = true

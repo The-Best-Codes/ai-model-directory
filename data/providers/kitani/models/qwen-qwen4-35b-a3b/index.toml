@@ -3,7 +3,7 @@ name = "Qwen4 35B A3B"
 open_weights = true
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 tool_call = true
 
@@ -11,7 +11,7 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -1,0 +1,17 @@
+id = "tencent/wand-vega-image-2.0-flash"
+name = "WAND Vega Image 2.0 Flash"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 1.688

@@ -1,3 +1,9 @@
 id = "gpt-6.2-astra-healthcare"
 name = "gpt-6.2-astra-healthcare"
 release_date = "1793430049"
+
+[pricing]
+cache_read = 0.4
+cache_write = 10
+input = 8
+output = 40

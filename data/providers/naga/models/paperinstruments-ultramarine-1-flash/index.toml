@@ -1,5 +1,6 @@
 id = "paperinstruments/ultramarine-1-flash"
 name = "Ultramarine 1 Flash"
+open_weights = true
 release_date = "1794441600"
 
 [features]

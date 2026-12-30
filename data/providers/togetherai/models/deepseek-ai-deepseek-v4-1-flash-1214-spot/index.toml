@@ -2,9 +2,6 @@ id = "deepseek-ai/DeepSeek-V4.1-Flash-1214-spot"
 name = "DeepSeek V4.1 Flash 1214 Spot"
 release_date = "1797386955"
 
-[features]
-attachment = false
-
 [limit]
 context = 1048576
 
@@ -13,6 +10,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0012
-input = 0.06
-output = 0.24
+cache_read = 0.0015
+input = 0.075
+output = 0.3

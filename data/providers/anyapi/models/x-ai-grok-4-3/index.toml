@@ -1,6 +1,6 @@
 id = "x-ai/grok-4.3"
-knowledge_cutoff = "1775001600"
 name = "xAI: Grok 4.3"
+release_date = "1775001600"
 
 [features]
 attachment = true
@@ -8,7 +8,6 @@ reasoning = true
 
 [limit]
 context = 1000000
-output = 1000000
 
 [modalities]
 input = [ "file", "image", "text", "video" ]

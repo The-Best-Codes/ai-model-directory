@@ -1,0 +1,20 @@
+id = "inclusionAI/Ling-3.3-flash"
+name = "Ling 3.3 Flash"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.063
+input = 0.315
+output = 0.945

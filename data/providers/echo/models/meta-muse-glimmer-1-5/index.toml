@@ -1,6 +1,8 @@
 id = "meta/muse-glimmer-1.5"
 knowledge_cutoff = "1772236800"
 name = "Meta: Muse Glimmer 1.5"
+open_weights = true
+release_date = "1797552000"
 
 [features]
 attachment = false

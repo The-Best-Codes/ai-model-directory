@@ -2,7 +2,7 @@ id = "grok-4.3"
 name = "grok-4.3"
 
 [features]
-attachment = true
+attachment = false
 structured_output = true
 tool_call = true
 
@@ -11,10 +11,10 @@ context = 200000
 input = 200000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2001794
-input = 1.25112125
-output = 2.5022425
+cache_read = 0.199955
+input = 1.24971875
+output = 2.4994375

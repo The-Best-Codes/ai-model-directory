@@ -1,6 +1,7 @@
 id = "gemini-3.8-live"
 last_updated = "1788220800"
 name = "Gemini 3.8 Live"
+release_date = "1789430400"
 
 [features]
 attachment = true

@@ -1,0 +1,20 @@
+id = "grok-4-20"
+name = "grok-4-20"
+release_date = "1774979019"
+
+[features]
+attachment = true
+tool_call = true
+
+[limit]
+context = 2000000
+output = 128000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.200405
+input = 1.2525286
+output = 2.5050572

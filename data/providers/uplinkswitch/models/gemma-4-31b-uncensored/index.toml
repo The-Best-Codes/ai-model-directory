@@ -1,0 +1,16 @@
+id = "gemma-4-31b-uncensored"
+name = "Gemma 4 31B Uncensored"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.216
+output = 9.648

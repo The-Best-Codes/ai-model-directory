@@ -1,5 +1,5 @@
 id = "abacusai/llama-3-smaug-8b"
-name = "abacusai/Llama-3-Smaug-8B"
+name = "Llama 3 Smaug 8B"
 open_weights = true
 
 [features]

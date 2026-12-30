@@ -1,5 +1,6 @@
 id = "gemini-omni-flash-preview"
 name = "Gemini Omni Flash Preview"
+release_date = "1782777600"
 
 [features]
 reasoning = true

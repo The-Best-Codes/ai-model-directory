@@ -3,7 +3,7 @@ name = "arkanecloud/qwen38-27b-turbo-v2"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 

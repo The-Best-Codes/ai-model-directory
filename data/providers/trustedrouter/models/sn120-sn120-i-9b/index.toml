@@ -1,5 +1,5 @@
 id = "sn120/sn120-i-9b"
-name = "sn120/SN120-I-9B"
+name = "SN120 I 9B"
 open_weights = false
 
 [features]

@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-r1"
-name = "deepseek-ai/DeepSeek-R1"
+name = "DeepSeek R1"
 open_weights = true
 
 [features]

@@ -4,7 +4,7 @@ name = "abliterated-model"
 [features]
 attachment = true
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 262144
@@ -15,6 +15,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1000471
-input = 1.000471
-output = 3.001413
+cache_read = 0.1000004
+input = 1.000004
+output = 3.000012

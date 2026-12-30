@@ -3,6 +3,7 @@ name = "Inkling 2 Small"
 
 [features]
 attachment = true
+reasoning = true
 structured_output = true
 tool_call = true
 

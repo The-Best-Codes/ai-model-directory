@@ -1,0 +1,6 @@
+id = "seedance-2.6-text-to-video-basic"
+name = "seedance-2.6-text-to-video-basic (Video)"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

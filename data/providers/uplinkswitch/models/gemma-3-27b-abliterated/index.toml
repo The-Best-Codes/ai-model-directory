@@ -1,0 +1,16 @@
+id = "gemma-3-27b-abliterated"
+name = "Gemma 3 27B Abliterated"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2
+output = 6

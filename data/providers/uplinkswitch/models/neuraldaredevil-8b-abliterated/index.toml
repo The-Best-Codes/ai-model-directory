@@ -3,6 +3,7 @@ name = "NeuralDaredevil 8B Abliterated"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 8192

@@ -1,5 +1,6 @@
 id = "embed-v5.0-fast"
 name = "embed-v5.0-fast"
+release_date = "1790726400"
 
 [features]
 attachment = true
@@ -8,7 +9,10 @@ structured_output = false
 tool_call = false
 
 [limit]
-context = 8192
+context = 128000
 
 [modalities]
 input = [ "file", "image", "text" ]
+
+[pricing]
+input = 0.08

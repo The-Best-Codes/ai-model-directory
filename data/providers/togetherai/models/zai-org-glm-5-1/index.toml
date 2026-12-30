@@ -3,7 +3,7 @@ name = "GLM 5.1 FP4"
 release_date = "1785950433"
 
 [features]
-attachment = false
+reasoning = true
 
 [limit]
 context = 202752
@@ -11,8 +11,3 @@ context = 202752
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.26
-input = 1.4
-output = 4.4

@@ -1,5 +1,5 @@
 id = "z-ai/glm-4-32b-base-0414"
-name = "zai-org/GLM-4-32B-Base-0414"
+name = "GLM 4 32B Base 0414"
 open_weights = true
 
 [features]

@@ -1,5 +1,7 @@
 id = "command-r-plus-08-2024"
 name = "command-r-plus-08-2024"
+open_weights = true
+release_date = "1724976000"
 
 [features]
 attachment = false
@@ -16,5 +18,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.15
-output = 0.6
+input = 2.5
+output = 10

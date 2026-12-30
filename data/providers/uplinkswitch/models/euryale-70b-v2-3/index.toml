@@ -1,0 +1,16 @@
+id = "euryale-70b-v2.3"
+name = "Euryale 70B v2.3"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 13
+output = 15

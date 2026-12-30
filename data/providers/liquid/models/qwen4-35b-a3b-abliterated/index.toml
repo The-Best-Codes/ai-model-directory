@@ -3,6 +3,7 @@ name = "qwen4-35b-a3b-abliterated"
 
 [features]
 attachment = true
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -11,10 +12,10 @@ context = 1048576
 input = 1048576
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.01750193
-input = 0.14501925
-output = 0.8301155
+cache_read = 0.00375
+input = 0.03
+output = 0.15

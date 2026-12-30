@@ -1,0 +1,15 @@
+id = "deepseek-r1t2-chimera"
+name = "deepseek-r1t2-chimera"
+release_date = "1751986985"
+
+[features]
+tool_call = true
+
+[limit]
+context = 131072
+output = 32768
+
+[pricing]
+cache_read = 0.0200405
+input = 1.00202288
+output = 2.63031068

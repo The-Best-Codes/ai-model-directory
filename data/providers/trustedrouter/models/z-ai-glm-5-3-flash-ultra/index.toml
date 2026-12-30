@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-flash-ultra"
-name = "GLM-5.3-Flash-ultra"
+name = "GLM 5.3 Flash Ultra"
 open_weights = true
 
 [features]

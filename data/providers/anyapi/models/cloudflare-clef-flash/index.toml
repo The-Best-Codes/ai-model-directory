@@ -1,6 +1,6 @@
 id = "cloudflare/clef-flash"
-knowledge_cutoff = "1790812800"
 name = "Cloudflare: Clef Flash"
+release_date = "1790812800"
 
 [features]
 attachment = true
@@ -8,7 +8,6 @@ reasoning = false
 
 [limit]
 context = 24576
-output = 22118
 
 [modalities]
 input = [ "image", "text" ]

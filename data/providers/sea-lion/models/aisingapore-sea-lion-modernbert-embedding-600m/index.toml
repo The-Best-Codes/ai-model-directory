@@ -1,2 +1,14 @@
 id = "aisingapore/SEA-LION-ModernBERT-Embedding-600M"
 name = "SEA-LION-ModernBERT-Embedding-600M"
+open_weights = true
+release_date = "1772684027"
+
+[limit]
+context = 8000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

@@ -1,5 +1,5 @@
 id = "qwen/qwen-agentworld-35b-a3b"
-name = "Qwen/Qwen-AgentWorld-35B-A3B"
+name = "Qwen AgentWorld 35B A3B"
 open_weights = true
 
 [features]

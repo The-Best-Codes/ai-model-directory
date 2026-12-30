@@ -10,7 +10,3 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
-
-[pricing]
-input = 0
-output = 0

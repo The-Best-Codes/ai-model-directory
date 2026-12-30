@@ -1,0 +1,10 @@
+id = "alibaba/happyhorse-1.0"
+name = "Happyhorse 1.0"
+release_date = "1783555200"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "video" ]

@@ -1,5 +1,6 @@
 id = "meta/muse-ember"
 name = "Meta: Muse Ember"
+release_date = "1794182400"
 
 [features]
 attachment = false

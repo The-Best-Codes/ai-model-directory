@@ -1,6 +1,6 @@
 id = "inception/mercury-2"
-knowledge_cutoff = "1769904000"
 name = "Inception: Mercury 2"
+release_date = "1769904000"
 
 [features]
 attachment = true

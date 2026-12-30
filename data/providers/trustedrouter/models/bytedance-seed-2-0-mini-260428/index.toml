@@ -1,5 +1,5 @@
 id = "bytedance/seed-2-0-mini-260428"
-name = "seed-2-0-mini"
+name = "Seed 2.0 Mini (260428)"
 open_weights = false
 
 [features]

@@ -1,0 +1,6 @@
+id = "pixverse-v5-6-text-to-video"
+name = "pixverse-v5-6-text-to-video (Video)"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

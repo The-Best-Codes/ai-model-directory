@@ -1,5 +1,6 @@
 id = "minimax/minimax-m1"
 name = "MiniMax: MiniMax M1"
+release_date = "1748736000"
 
 [features]
 attachment = true

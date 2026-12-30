@@ -1,5 +1,7 @@
 id = "moonshotai/kimi-k3.1-pro:tee"
 name = "MoonshotAI: Kimi K3.1 Pro (TEE)"
+open_weights = true
+release_date = "1792800000"
 
 [features]
 attachment = false

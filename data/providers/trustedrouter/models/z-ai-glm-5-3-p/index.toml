@@ -1,5 +1,5 @@
 id = "z-ai/glm-5.3-p"
-name = "zai-org/glm-5.3-p"
+name = "GLM 5.3 P"
 open_weights = true
 
 [features]

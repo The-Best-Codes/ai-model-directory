@@ -1,6 +1,6 @@
 id = "openai/gpt-4.1-mini"
-knowledge_cutoff = "1743465600"
 name = "OpenAI: GPT-4.1 mini"
+release_date = "1743465600"
 
 [features]
 attachment = true

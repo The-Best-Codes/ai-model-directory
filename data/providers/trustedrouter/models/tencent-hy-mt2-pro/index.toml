@@ -1,5 +1,5 @@
 id = "tencent/hy-mt2-pro"
-name = "Hy-MT3-Pro"
+name = "Hy MT3 Pro"
 open_weights = false
 
 [features]

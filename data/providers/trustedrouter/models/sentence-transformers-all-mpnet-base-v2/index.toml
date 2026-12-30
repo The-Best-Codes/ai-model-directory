@@ -1,5 +1,5 @@
 id = "sentence-transformers/all-mpnet-base-v2"
-name = "all-mpnet-base-v2"
+name = "All MPNet Base v2"
 open_weights = true
 
 [features]

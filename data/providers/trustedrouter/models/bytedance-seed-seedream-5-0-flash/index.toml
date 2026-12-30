@@ -1,5 +1,5 @@
 id = "bytedance-seed/seedream-5-0-flash"
-name = "dola-seedream-5-0-flash"
+name = "Dola Seedream 5.0 Flash"
 open_weights = false
 
 [features]

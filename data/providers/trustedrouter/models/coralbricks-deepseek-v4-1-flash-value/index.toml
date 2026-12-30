@@ -1,5 +1,5 @@
 id = "coralbricks/deepseek-v4.1-flash-value"
-name = "deepseek-v4.1-flash-value"
+name = "DeepSeek V4.1 Flash Value (Coral Bricks)"
 open_weights = false
 
 [features]

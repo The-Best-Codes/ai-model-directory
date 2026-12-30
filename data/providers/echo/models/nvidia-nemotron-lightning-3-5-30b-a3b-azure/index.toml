@@ -1,0 +1,22 @@
+id = "nvidia/nemotron-lightning-3.5-30b-a3b-azure"
+name = "Nemotron Lightning 3.5 30B (Azure)"
+open_weights = true
+release_date = "1786406400"
+
+[features]
+attachment = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 6000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.06
+output = 0.22

@@ -1,5 +1,5 @@
 id = "daily-co/phonellm-mini-alpha-2"
-name = "@cf/daily-co/phonellm-mini-alpha-2"
+name = "PhoneLLM Mini Alpha 2"
 open_weights = false
 
 [features]

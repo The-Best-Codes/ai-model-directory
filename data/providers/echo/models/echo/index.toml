@@ -1,5 +1,6 @@
 id = "echo"
 name = "Echo"
+release_date = "1784160000"
 
 [features]
 attachment = false

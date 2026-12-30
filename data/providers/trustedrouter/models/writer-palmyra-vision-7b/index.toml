@@ -1,5 +1,5 @@
 id = "writer/palmyra-vision-7b"
-name = "palmyra-vision-7b"
+name = "Palmyra Vision 7B"
 open_weights = false
 
 [features]

@@ -1,6 +1,5 @@
 id = "qwen/qwen-3.6-27b"
 name = "Qwen 3.6 27B"
-release_date = "1776988800"
 
 [features]
 attachment = true
@@ -17,5 +16,6 @@ input = [ "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.37
-output = 3.7
+cache_read = 0.142
+input = 0.372
+output = 3.65

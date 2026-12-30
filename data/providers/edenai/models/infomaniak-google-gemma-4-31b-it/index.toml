@@ -4,7 +4,7 @@ open_weights = true
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -17,5 +17,5 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.213900082993
-output = 0.427800165986
+input = 0.21324007634
+output = 0.42648015268

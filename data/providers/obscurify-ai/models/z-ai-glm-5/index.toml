@@ -1,18 +1,20 @@
 id = "z-ai/glm-5"
 name = "GLM 5"
-release_date = "1770829182"
+release_date = "1770768000"
 
 [features]
 attachment = false
 tool_call = true
 
 [limit]
-context = 202752
+context = 200000
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.3
-output = 4.16
+cache_read = 0.221
+cache_write = 1.3975
+input = 1.118
+output = 3.562

@@ -1,0 +1,17 @@
+id = "auto/unknown/bienenelfe-1.1-tl5/eu-sovereign"
+name = "auto/unknown/bienenelfe-1.1-tl5/eu-sovereign"
+
+[features]
+attachment = false
+
+[limit]
+context = 262144
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0801
+input = 0.1602
+output = 0.5873

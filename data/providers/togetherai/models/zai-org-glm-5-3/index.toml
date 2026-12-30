@@ -3,7 +3,7 @@ name = "GLM 5.3"
 release_date = "1787957543"
 
 [features]
-attachment = false
+reasoning = true
 structured_output = true
 tool_call = true
 

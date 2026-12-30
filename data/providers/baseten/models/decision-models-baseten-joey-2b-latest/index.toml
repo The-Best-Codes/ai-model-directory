@@ -1,13 +1,10 @@
 id = "decision-models/baseten-joey-2b-latest"
 name = "joey-1"
+open_weights = true
 release_date = "1793213511"
 
 [features]
 attachment = true
-reasoning = false
-structured_output = false
-temperature = false
-tool_call = false
 
 [limit]
 context = 16384

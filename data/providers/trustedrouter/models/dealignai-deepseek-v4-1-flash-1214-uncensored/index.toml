@@ -1,5 +1,5 @@
 id = "dealignai/deepseek-v4.1-flash-1214-uncensored"
-name = "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED"
+name = "DeepSeek V4.1 Flash 1214 Uncensored (DealignAI)"
 open_weights = false
 
 [features]

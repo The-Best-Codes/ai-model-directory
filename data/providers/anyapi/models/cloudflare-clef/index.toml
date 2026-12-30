@@ -1,6 +1,6 @@
 id = "cloudflare/clef"
-knowledge_cutoff = "1790812800"
 name = "Cloudflare: Clef"
+release_date = "1790812800"
 
 [features]
 attachment = true

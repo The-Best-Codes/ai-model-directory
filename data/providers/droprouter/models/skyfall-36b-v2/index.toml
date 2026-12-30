@@ -1,0 +1,15 @@
+id = "skyfall-36b-v2"
+name = "skyfall-36b-v2"
+release_date = "1741636566"
+
+[features]
+tool_call = true
+
+[limit]
+context = 32768
+output = 29491
+
+[pricing]
+cache_read = 0.250481
+input = 0.55111259
+output = 0.80161831

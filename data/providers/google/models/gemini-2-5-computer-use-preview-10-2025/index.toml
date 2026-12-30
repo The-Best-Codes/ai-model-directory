@@ -1,8 +1,10 @@
 id = "gemini-2.5-computer-use-preview-10-2025"
 last_updated = "1759276800"
 name = "Gemini 2.5 Computer Use Preview 10-2025"
+release_date = "1759795200"
 
 [features]
+attachment = true
 reasoning = true
 temperature = true
 
@@ -12,4 +14,5 @@ input = 131072
 output = 65536
 
 [modalities]
+input = [ "image", "text" ]
 output = [ "text" ]

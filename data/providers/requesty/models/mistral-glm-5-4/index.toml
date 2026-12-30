@@ -1,7 +1,7 @@
 id = "mistral/glm-5-4"
 name = "mistral/glm-5-4"
 open_weights = true
-release_date = "1796232245"
+release_date = "1796169600"
 
 [features]
 attachment = true

@@ -1,0 +1,22 @@
+id = "qwen/qwen3-vl-235b-a22b"
+name = "Qwen3 VL 235B"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 128000
+output = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0875
+input = 0.18375
+output = 1.6625

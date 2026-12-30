@@ -1,6 +1,6 @@
 id = "trustedrouter/trusted"
 name = "TrustedRouter Trusted"
-open_weights = true
+open_weights = false
 
 [features]
 attachment = true

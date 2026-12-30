@@ -1,0 +1,14 @@
+id = "command-r-08-2024"
+name = "command-r-08-2024"
+release_date = "1724976000"
+
+[features]
+tool_call = true
+
+[limit]
+context = 128000
+output = 4000
+
+[pricing]
+input = 0.15030344
+output = 0.60121373

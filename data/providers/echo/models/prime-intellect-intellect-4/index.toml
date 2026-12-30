@@ -1,5 +1,7 @@
 id = "prime-intellect/intellect-4"
 name = "Prime Intellect: INTELLECT-4"
+open_weights = true
+release_date = "1797552000"
 
 [features]
 attachment = false

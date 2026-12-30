@@ -1,5 +1,6 @@
 id = "tiny-aya-global"
 name = "tiny-aya-global"
+open_weights = true
 
 [features]
 attachment = false

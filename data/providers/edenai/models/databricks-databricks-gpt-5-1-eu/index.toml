@@ -3,7 +3,7 @@ name = "databricks/databricks-gpt-5-1@eu"
 
 [features]
 attachment = true
-reasoning = false
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true

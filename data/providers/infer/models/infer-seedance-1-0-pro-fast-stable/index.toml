@@ -1,0 +1,11 @@
+id = "infer/seedance-1-0-pro-fast:stable"
+name = "seedance-1-0-pro-fast (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

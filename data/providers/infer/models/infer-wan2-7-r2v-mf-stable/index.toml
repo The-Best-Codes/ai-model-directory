@@ -1,0 +1,11 @@
+id = "infer/wan2.7-r2v-mf:stable"
+name = "wan2.7-r2v-mf (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

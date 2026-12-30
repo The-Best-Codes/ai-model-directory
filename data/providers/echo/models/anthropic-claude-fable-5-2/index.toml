@@ -2,6 +2,7 @@ id = "anthropic/claude-fable-5.2"
 knowledge_cutoff = "1780272000"
 name = "Anthropic: Claude Fable 5.2"
 open_weights = false
+release_date = "1794182400"
 
 [features]
 attachment = false

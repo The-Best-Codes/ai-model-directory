@@ -3,6 +3,7 @@ name = "aki/google/gemma-4-26b-a4b-it"
 
 [features]
 attachment = true
+reasoning = true
 tool_call = true
 
 [limit]

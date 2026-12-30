@@ -1,5 +1,5 @@
 id = "sentence-transformers/all-minilm-l6-v2"
-name = "all-MiniLM-L6-v2"
+name = "All MiniLM L6 v2"
 open_weights = true
 
 [features]

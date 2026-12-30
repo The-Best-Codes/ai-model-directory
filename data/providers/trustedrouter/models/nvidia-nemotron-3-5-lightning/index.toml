@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3_5-lightning"
-name = "Nemotron-3.5-Lightning"
+name = "Nemotron 3.5 Lightning (Nebius)"
 open_weights = true
 
 [features]

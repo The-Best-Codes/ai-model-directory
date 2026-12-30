@@ -1,5 +1,6 @@
 id = "parse-v5.1"
 name = "parse-v5.1"
+release_date = "1797379200"
 
 [features]
 attachment = true
@@ -12,5 +13,5 @@ tool_call = false
 context = 16384
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "image" ]
 output = [ "text" ]

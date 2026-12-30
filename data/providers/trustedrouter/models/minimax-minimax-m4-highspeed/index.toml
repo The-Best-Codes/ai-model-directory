@@ -1,5 +1,5 @@
 id = "minimax/minimax-m4-highspeed"
-name = "MiniMax-M4-Highspeed"
+name = "MiniMax M4 Highspeed"
 open_weights = false
 
 [features]

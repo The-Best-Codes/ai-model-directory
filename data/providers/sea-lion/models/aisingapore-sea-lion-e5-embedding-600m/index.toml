@@ -1,2 +1,14 @@
 id = "aisingapore/SEA-LION-E5-Embedding-600M"
 name = "SEA-LION-E5-Embedding-600M"
+open_weights = true
+release_date = "1773037075"
+
+[limit]
+context = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

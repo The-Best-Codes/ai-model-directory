@@ -3,7 +3,8 @@ name = "Elorian Glimpse 1.0"
 release_date = "1794262792"
 
 [features]
-attachment = false
+attachment = true
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -11,7 +12,7 @@ tool_call = true
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

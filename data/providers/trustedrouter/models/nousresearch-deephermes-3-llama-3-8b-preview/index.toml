@@ -1,5 +1,5 @@
 id = "nousresearch/deephermes-3-llama-3-8b-preview"
-name = "NousResearch/DeepHermes-3-Llama-3-8B-Preview"
+name = "DeepHermes 3 Llama 3 8B Preview"
 open_weights = true
 
 [features]

@@ -1,0 +1,14 @@
+id = "deepseek-v3.2-exp"
+name = "deepseek-v3.2-exp"
+release_date = "1759150481"
+
+[features]
+tool_call = true
+
+[limit]
+context = 163840
+output = 128000
+
+[pricing]
+input = 0.31791295
+output = 0.4827567

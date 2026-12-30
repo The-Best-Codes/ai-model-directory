@@ -1,5 +1,5 @@
 id = "baai/bge-m3-multi"
-name = "bge-m3-multi"
+name = "BGE M3 Multi"
 open_weights = false
 
 [features]

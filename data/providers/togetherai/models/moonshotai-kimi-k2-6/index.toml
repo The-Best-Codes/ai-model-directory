@@ -2,16 +2,12 @@ id = "moonshotai/Kimi-K2.6"
 name = "Kimi K2.6 Fp4"
 
 [features]
-attachment = false
+attachment = true
+reasoning = true
 
 [limit]
 context = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
-
-[pricing]
-cache_read = 0.2
-input = 1.2
-output = 4.5

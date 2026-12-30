@@ -1,6 +1,7 @@
 id = "genie-4"
 last_updated = "1793491200"
 name = "Genie 4"
+release_date = "1795046400"
 
 [features]
 attachment = true
@@ -19,4 +20,3 @@ output = [ "audio", "video" ]
 [pricing]
 input = 1.5
 output = 9
-output_audio = 17.5

@@ -1,5 +1,5 @@
 id = "mistralai/mistral-7b-instruct-v0.3"
-name = "mistralai/Mistral-7B-Instruct-v0.3"
+name = "Mistral 7B Instruct v0.3"
 open_weights = true
 
 [features]

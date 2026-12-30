@@ -1,6 +1,6 @@
 id = "xiaomi/mimo-v2.6-pro"
-knowledge_cutoff = "1788220800"
 name = "Xiaomi: MiMo-V2.6-Pro"
+release_date = "1788220800"
 
 [features]
 attachment = true

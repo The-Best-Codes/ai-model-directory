@@ -1,0 +1,17 @@
+id = "tencent/wand-vega-video-1.8-flash-hw"
+name = "WAND Vega 1.8 flash hw"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 112500
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

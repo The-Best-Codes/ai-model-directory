@@ -1,0 +1,11 @@
+id = "infer/pixverse-v6-max:stable"
+name = "pixverse-v6-max (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

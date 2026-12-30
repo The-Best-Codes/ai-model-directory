@@ -4,7 +4,7 @@ name = "Grok 4.6 Stable (128K Context)"
 release_date = "1786492800"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,5 +15,5 @@ context = 500000
 input = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]

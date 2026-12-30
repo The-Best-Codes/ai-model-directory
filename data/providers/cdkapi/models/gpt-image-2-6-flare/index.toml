@@ -1,0 +1,18 @@
+id = "gpt-image-2.6-flare"
+name = "OpenAI: GPT Image 2.6 Flare"
+open_weights = false
+release_date = "1793835351"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+temperature = false
+tool_call = false
+
+[limit]
+context = 400000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

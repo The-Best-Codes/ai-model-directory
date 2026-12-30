@@ -1,5 +1,5 @@
 id = "moonshotai/kimi-dev-72b"
-name = "moonshotai/Kimi-Dev-72B"
+name = "Kimi Dev 72B"
 open_weights = true
 
 [features]

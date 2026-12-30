@@ -1,6 +1,6 @@
 id = "qwen/qwen3-max-thinking"
-knowledge_cutoff = "1767225600"
 name = "Qwen: Qwen3 Max Thinking"
+release_date = "1767225600"
 
 [features]
 attachment = false

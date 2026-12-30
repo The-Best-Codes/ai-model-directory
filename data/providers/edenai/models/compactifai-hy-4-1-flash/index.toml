@@ -1,0 +1,22 @@
+id = "compactifai/hy-4-1-flash"
+name = "compactifai/hy-4-1-flash"
+open_weights = true
+release_date = "1798545753"
+
+[features]
+attachment = true
+reasoning = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.003
+input = 0.06
+output = 0.27

@@ -1,5 +1,5 @@
 id = "z-ai/webrl-orm-llama-3.1-8b"
-name = "zai-org/webrl-orm-llama-3.1-8b"
+name = "WebRL ORM Llama 3.1 8B"
 open_weights = true
 
 [features]

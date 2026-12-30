@@ -1,5 +1,5 @@
 id = "particle-ai/particle-1"
-name = "particle-ai/particle-1"
+name = "Particle 1"
 open_weights = false
 
 [features]

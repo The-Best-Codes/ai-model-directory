@@ -1,0 +1,9 @@
+id = "gemini-3-pro-image-preview"
+last_updated = "1798601482"
+name = "gemini-3-pro-image-preview"
+
+[features]
+tool_call = false
+
+[modalities]
+output = [ "image" ]

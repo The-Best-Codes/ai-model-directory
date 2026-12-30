@@ -1,5 +1,5 @@
 id = "meta-llama/llama-3.2-11b-vision-instruct"
-name = "@cf/meta/llama-3.2-11b-vision-instruct"
+name = "Llama 3.2 11B Vision Instruct"
 open_weights = true
 
 [features]

@@ -1,5 +1,5 @@
 id = "qwen/qwen3guard-gen-4b"
-name = "Qwen/Qwen3Guard-Gen-4B"
+name = "Qwen3Guard Gen 4B"
 open_weights = true
 
 [features]

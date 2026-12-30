@@ -1,0 +1,17 @@
+id = "tencent/minimax-video-h3-lite"
+name = "MiniMax H3 Lite"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 62500
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

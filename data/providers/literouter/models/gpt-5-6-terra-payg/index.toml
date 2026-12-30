@@ -4,7 +4,7 @@ name = "GPT 5.6 Terra (Pay As You Go)"
 release_date = "1783555200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = false
@@ -15,10 +15,10 @@ context = 1050000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0296
-input = 0.1181
-output = 0.6808
+cache_read = 0.0233
+input = 0.1275
+output = 0.7149

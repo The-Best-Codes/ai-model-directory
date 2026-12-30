@@ -1,0 +1,27 @@
+id = "claude-fable-5"
+knowledge_cutoff = "1767225600"
+name = "Anthropic: Claude Fable 5"
+open_weights = false
+release_date = "1781007515"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1000000
+input = 1000000
+output = 128000
+
+[modalities]
+input = [ "file", "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2621962525
+cache_write = 3.27745315625
+input = 2.621962525
+output = 13.109812625

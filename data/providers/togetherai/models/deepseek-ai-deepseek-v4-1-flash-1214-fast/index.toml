@@ -3,7 +3,6 @@ name = "DeepSeek V4.1 Flash 1214 Fast"
 release_date = "1797558908"
 
 [features]
-attachment = false
 structured_output = true
 tool_call = true
 

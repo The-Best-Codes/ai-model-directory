@@ -1,5 +1,5 @@
 id = "x-ai/grok-4.20-reasoning"
-name = "grok-4.20-0309-reasoning"
+name = "Grok 4.20 0309 Reasoning"
 open_weights = false
 
 [features]

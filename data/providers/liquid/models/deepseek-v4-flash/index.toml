@@ -2,7 +2,8 @@ id = "deepseek-v4-flash"
 name = "deepseek-v4-flash"
 
 [features]
-attachment = false
+attachment = true
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -12,7 +13,7 @@ input = 1048576
 output = 65536
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -4,7 +4,7 @@ open_weights = true
 release_date = "1798194750"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 tool_call = true
@@ -14,7 +14,7 @@ context = 1048576
 output = 131072
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

@@ -1,5 +1,5 @@
 id = "coralbricks/deepseek-v4.1-flash-abliterated-value"
-name = "deepseek-v4.1-flash-Abliterated/Uncensored-value"
+name = "DeepSeek V4.1 Flash Abliterated/Uncensored Value (Coral Bricks)"
 open_weights = false
 
 [features]

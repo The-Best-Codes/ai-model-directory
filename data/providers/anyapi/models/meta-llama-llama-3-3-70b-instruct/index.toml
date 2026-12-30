@@ -1,5 +1,6 @@
 id = "meta-llama/llama-3.3-70b-instruct"
 name = "Meta: Llama 3.3 70B Instruct"
+release_date = "1733011200"
 
 [features]
 attachment = false

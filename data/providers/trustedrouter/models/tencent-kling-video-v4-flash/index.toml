@@ -1,0 +1,17 @@
+id = "tencent/kling-video-v4-flash"
+name = "Kling Video 4 Flash"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 176250
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

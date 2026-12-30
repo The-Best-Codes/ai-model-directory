@@ -1,10 +1,10 @@
 id = "mistralai/mistral-small-3.1-24b-instruct"
-name = "Mistral Small 3.1 24B"
-release_date = "1742238937"
+name = "Mistral Small 3.1 24B (2503)"
+release_date = "1744675200"
 
 [features]
 attachment = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 128000
@@ -14,5 +14,7 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.4563
-output = 0.7215
+cache_read = 0.065
+cache_write = 0.1625
+input = 0.13
+output = 0.39

@@ -1,0 +1,16 @@
+id = "whiterabbitneo-2.5-qwen-7b"
+name = "WhiteRabbitNeo 2.5 Qwen 7B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.4
+output = 4

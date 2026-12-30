@@ -1,0 +1,5 @@
+id = "elevenlabs-v4-tts"
+name = "elevenlabs-v4-tts"
+
+[pricing]
+input = 0.25

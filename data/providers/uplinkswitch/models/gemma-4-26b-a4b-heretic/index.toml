@@ -1,0 +1,16 @@
+id = "gemma-4-26b-a4b-heretic"
+name = "Gemma 4 26B-A4B Heretic"
+
+[features]
+attachment = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 2
+output = 4

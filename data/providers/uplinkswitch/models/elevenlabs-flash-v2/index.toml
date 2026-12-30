@@ -1,6 +1,0 @@
-id = "elevenlabs-flash-v2"
-name = "Eleven Flash v2 (text to speech)"
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

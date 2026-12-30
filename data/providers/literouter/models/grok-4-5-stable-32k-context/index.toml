@@ -15,5 +15,5 @@ context = 500000
 input = 32000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]

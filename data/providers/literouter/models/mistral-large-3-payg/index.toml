@@ -5,7 +5,7 @@ release_date = "1764633600"
 [features]
 attachment = false
 reasoning = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 256000
@@ -16,6 +16,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0008
-input = 0.1183
-output = 0.3549
+cache_read = 0.0049
+input = 0.05
+output = 0.15

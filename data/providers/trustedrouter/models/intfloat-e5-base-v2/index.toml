@@ -1,5 +1,5 @@
 id = "intfloat/e5-base-v2"
-name = "e5-base-v2"
+name = "E5 Base v2"
 open_weights = true
 
 [features]

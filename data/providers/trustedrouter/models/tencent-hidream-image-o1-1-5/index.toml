@@ -1,0 +1,17 @@
+id = "tencent/hidream-image-o1-1.5"
+name = "HiDream O1 1.5"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 50000
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]
+
+[pricing]
+input = 0
+output = 1.688

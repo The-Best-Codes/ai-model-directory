@@ -1,0 +1,17 @@
+id = "tencent/kling-video-v4"
+name = "Kling Video 4"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 294375
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

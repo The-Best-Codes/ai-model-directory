@@ -5,4 +5,4 @@ name = "gpt-6-luna-decisions (Decisions)"
 input = [ "text" ]
 
 [pricing]
-input = 0.052486
+input = 0.0525

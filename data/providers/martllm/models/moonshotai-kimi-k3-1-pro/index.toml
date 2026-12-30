@@ -1,0 +1,23 @@
+id = "moonshotai/kimi-k3.1-pro"
+name = "Kimi K3.1 Pro"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = false
+tool_call = true
+
+[limit]
+context = 1048576
+output = 524288
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.002985
+cache_write = 0.029847
+input = 0.029847
+output = 0.145503

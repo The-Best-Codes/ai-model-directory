@@ -1,5 +1,5 @@
 id = "nvidia/llama3-chatqa-1.5-8b"
-name = "nvidia/Llama3-ChatQA-1.5-8B"
+name = "Llama3 ChatQA 1.5 8B"
 open_weights = true
 
 [features]

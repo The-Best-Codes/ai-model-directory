@@ -7,11 +7,11 @@ release_date = "1790870972"
 attachment = true
 
 [limit]
-context = 65536
+context = 65537
 
 [modalities]
 input = [ "image", "text" ]
 
 [pricing]
-input = 0.24
+input = 0.192
 output = 0

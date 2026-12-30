@@ -1,0 +1,16 @@
+id = "dans-pe-1.3-24b"
+name = "DansPE 1.3 24B"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 3.5
+output = 5.8

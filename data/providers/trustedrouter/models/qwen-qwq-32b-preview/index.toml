@@ -1,5 +1,5 @@
 id = "qwen/qwq-32b-preview"
-name = "Qwen/QwQ-32B-Preview"
+name = "QwQ 32B Preview"
 open_weights = true
 
 [features]

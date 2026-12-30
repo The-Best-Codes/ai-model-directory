@@ -1,0 +1,15 @@
+id = "voxtral-small-24b-2507"
+name = "Voxtral Small 24B 2507"
+release_date = "1761835144"
+
+[features]
+tool_call = true
+
+[limit]
+context = 32768
+output = 26214
+
+[pricing]
+cache_read = 0.002
+input = 0.02
+output = 0.06

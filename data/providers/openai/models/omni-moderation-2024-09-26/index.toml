@@ -1,3 +1,15 @@
 id = "omni-moderation-2024-09-26"
 name = "omni-moderation-2024-09-26"
 release_date = "1732734466"
+
+[features]
+attachment = true
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0

@@ -1,0 +1,17 @@
+id = "tencent/wand-vega-video-1.0-lite"
+name = "WAND Vega 1.0 lite"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+output = 114250
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]
+
+[pricing]
+input = 0
+output = 1.688

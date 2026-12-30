@@ -1,5 +1,6 @@
 id = "moonshotai/kimi-k2-thinking"
 name = "MoonshotAI: Kimi K2"
+release_date = "1761955200"
 
 [features]
 attachment = false

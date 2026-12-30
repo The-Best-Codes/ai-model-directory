@@ -1,5 +1,5 @@
 id = "swiss-ai/apertus-70b-instruct"
-name = "apertus-70b"
+name = "Apertus 70B Instruct"
 open_weights = false
 
 [features]
@@ -15,5 +15,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 1.128323
-output = 3.836297
+input = 1.124841
+output = 3.82446

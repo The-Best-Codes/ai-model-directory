@@ -1,5 +1,5 @@
 id = "nousresearch/hermes-2-theta-llama-3-70b"
-name = "NousResearch/Hermes-2-Theta-Llama-3-70B"
+name = "Hermes 2 Theta Llama 3 70B"
 open_weights = true
 
 [features]

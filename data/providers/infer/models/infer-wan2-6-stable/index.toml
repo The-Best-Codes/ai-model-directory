@@ -1,0 +1,11 @@
+id = "infer/wan2.6:stable"
+name = "wan2.6 (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

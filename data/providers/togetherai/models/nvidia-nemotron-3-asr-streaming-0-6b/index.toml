@@ -8,6 +8,3 @@ attachment = true
 [modalities]
 input = [ "audio" ]
 output = [ "text" ]
-
-[pricing]
-input = 0.45

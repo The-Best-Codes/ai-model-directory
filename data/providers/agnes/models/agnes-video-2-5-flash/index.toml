@@ -5,5 +5,5 @@ name = "Agnes Video 2.5 Flash"
 attachment = true
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "audio", "image", "text" ]
 output = [ "video" ]

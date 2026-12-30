@@ -1,0 +1,16 @@
+id = "deepinfra/salesforce-sovereign-intelligence/sov-omni-1-mini"
+name = "deepinfra/salesforce-sovereign-intelligence/sov-omni-1-mini"
+
+[features]
+attachment = false
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.2
+output = 0.4

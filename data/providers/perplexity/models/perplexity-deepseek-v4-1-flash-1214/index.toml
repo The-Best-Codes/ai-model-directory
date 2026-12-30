@@ -2,7 +2,7 @@ id = "perplexity/deepseek-v4.1-flash-1214"
 
 [limit]
 context = 1048576
-output = 65536
+output = 393216
 
 [pricing]
 cache_read = 0.006

@@ -1,5 +1,6 @@
 id = "stability/stable-image-ultra"
 name = "Stability: Stable Image Ultra"
+release_date = "1725148800"
 
 [features]
 attachment = false

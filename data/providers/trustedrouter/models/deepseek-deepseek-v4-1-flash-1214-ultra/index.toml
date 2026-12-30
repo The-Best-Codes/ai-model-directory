@@ -1,5 +1,5 @@
 id = "deepseek/deepseek-v4.1-flash-1214-ultra"
-name = "DeepSeek-V4.1-Flash-ultra"
+name = "DeepSeek V4.1 Flash 1214 Ultra"
 open_weights = true
 
 [features]

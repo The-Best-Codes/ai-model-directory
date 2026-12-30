@@ -1,5 +1,6 @@
 id = "subquadratic/subq-savant-1.5"
 name = "Subquadratic: SubQ Savant 1.5"
+release_date = "1797811200"
 
 [features]
 attachment = false

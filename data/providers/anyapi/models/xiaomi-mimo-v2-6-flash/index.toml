@@ -1,6 +1,6 @@
 id = "xiaomi/mimo-v2.6-flash"
-knowledge_cutoff = "1788220800"
 name = "Xiaomi: MiMo-V2.6-Flash"
+release_date = "1788220800"
 
 [features]
 attachment = true

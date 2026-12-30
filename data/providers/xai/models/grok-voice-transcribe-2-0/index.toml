@@ -1,0 +1,6 @@
+id = "grok-voice-transcribe-2.0"
+name = "grok-voice-transcribe-2.0"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

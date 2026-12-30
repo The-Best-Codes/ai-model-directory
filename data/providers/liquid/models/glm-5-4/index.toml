@@ -3,6 +3,7 @@ name = "glm-5.4"
 
 [features]
 attachment = true
+reasoning = true
 structured_output = true
 tool_call = true
 
@@ -11,10 +12,10 @@ context = 1048576
 input = 1048576
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.28005012
-input = 1.40026985
-output = 4.4008481
+cache_read = 0.2600013
+input = 1.4
+output = 4.4

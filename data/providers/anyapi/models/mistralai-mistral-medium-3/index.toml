@@ -1,5 +1,6 @@
 id = "mistralai/mistral-medium-3"
 name = "Mistral: Mistral Medium 3"
+release_date = "1746057600"
 
 [features]
 attachment = true

@@ -1,5 +1,5 @@
 id = "aisingapore/qwen-sea-lion-v4-32b-it"
-name = "aisingapore/Qwen-SEA-LION-v4-32B-IT"
+name = "Qwen SEA LION v4 32B IT"
 open_weights = true
 
 [features]

@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-3-embed-1b-nvfp4"
-name = "Nemotron-3-Embed-1B-NVFP4"
+name = "Nemotron 3 Embed 1B NVFP4"
 open_weights = true
 
 [features]

@@ -1,0 +1,5 @@
+id = "magi-2.5"
+name = "MAGI-2.5"
+
+[modalities]
+output = [ "video" ]

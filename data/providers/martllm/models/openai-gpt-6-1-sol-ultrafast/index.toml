@@ -1,0 +1,22 @@
+id = "openai/gpt-6.1-sol-ultrafast"
+name = "GPT-6.1 Sol Ultrafast"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = false
+tool_call = false
+
+[limit]
+context = 1050000
+output = 128000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.525
+input = 10.5
+output = 52.5

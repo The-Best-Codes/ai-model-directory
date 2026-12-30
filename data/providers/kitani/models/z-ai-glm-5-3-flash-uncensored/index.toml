@@ -2,7 +2,7 @@ id = "z-ai/glm-5.3-flash-uncensored"
 name = "GLM 5.3 Flash Uncensored"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 tool_call = true
 
@@ -11,7 +11,7 @@ context = 524288
 output = 32768
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

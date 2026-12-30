@@ -2,7 +2,6 @@ id = "gpt-4o-2024-11-20"
 name = "GPT-4o"
 
 [features]
-reasoning = false
 tool_call = true
 
 [limit]

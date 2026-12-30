@@ -1,5 +1,5 @@
-id = "meta/Muse Image 2.0"
-name = "meta/Muse Image 2.0"
+id = "meta/muse-image-2.0"
+name = "meta/muse-image-2.0"
 
 [modalities]
 input = [ "text" ]

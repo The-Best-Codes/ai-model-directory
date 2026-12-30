@@ -1,5 +1,5 @@
 id = "moonshotai/kimi-k3.1-pro-fast"
-name = "primalabs-ai/Kimi-K3.1-Pro-fast"
+name = "Kimi K3.1 Pro Fast"
 open_weights = true
 
 [features]

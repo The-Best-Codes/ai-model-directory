@@ -1,5 +1,5 @@
 id = "bytedance-seed/seedream-4.5"
-name = "seedream-4-5"
+name = "Seedream 4.5"
 open_weights = false
 
 [features]

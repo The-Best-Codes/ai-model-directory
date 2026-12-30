@@ -1,0 +1,14 @@
+id = "hy-mt2-30b-a3b"
+name = "hy-mt2-30b-a3b"
+release_date = "1787231561"
+
+[features]
+tool_call = true
+
+[limit]
+context = 8192
+output = 4096
+
+[pricing]
+input = 0.0871317
+output = 0.34734934

@@ -1,7 +1,0 @@
-id = "minimax-m4-highspeed"
-name = "minimax-m4-highspeed"
-
-[pricing]
-cache_read = 0.05
-input = 0.8
-output = 3.1

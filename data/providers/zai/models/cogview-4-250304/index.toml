@@ -1,0 +1,9 @@
+id = "cogView-4-250304"
+name = "CogView-4"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

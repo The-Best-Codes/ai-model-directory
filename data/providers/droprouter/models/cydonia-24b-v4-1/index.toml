@@ -1,0 +1,15 @@
+id = "cydonia-24b-v4-1"
+name = "cydonia-24b-v4-1"
+release_date = "1758931878"
+
+[features]
+tool_call = true
+
+[limit]
+context = 131072
+output = 117964
+
+[pricing]
+cache_read = 0.150303
+input = 0.30060687
+output = 0.50101144

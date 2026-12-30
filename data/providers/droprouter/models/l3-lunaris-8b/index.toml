@@ -1,0 +1,14 @@
+id = "l3-lunaris-8b"
+name = "l3-lunaris-8b"
+release_date = "1723507200"
+
+[features]
+tool_call = true
+
+[limit]
+context = 8192
+output = 7372
+
+[pricing]
+input = 0.04008092
+output = 0.05010115

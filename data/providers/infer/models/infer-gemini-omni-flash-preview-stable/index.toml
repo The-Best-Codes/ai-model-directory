@@ -1,0 +1,11 @@
+id = "infer/gemini-omni-flash-preview:stable"
+name = "gemini-omni-flash-preview (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

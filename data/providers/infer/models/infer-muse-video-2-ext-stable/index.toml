@@ -1,0 +1,11 @@
+id = "infer/muse-video-2-ext:stable"
+name = "muse-video-2-ext (stable)"
+
+[features]
+attachment = false
+structured_output = false
+tool_call = false
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

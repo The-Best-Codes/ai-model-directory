@@ -1,3 +1,8 @@
 id = "gpt-5-search-api"
 name = "gpt-5-search-api"
 release_date = "1759514629"
+
+[pricing]
+cache_read = 0.125
+input = 1.25
+output = 10

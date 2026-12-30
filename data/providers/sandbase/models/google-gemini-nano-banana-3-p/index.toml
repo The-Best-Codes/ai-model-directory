@@ -1,0 +1,20 @@
+id = "google/gemini-nano-banana-3-p"
+name = "Nano Banana 3 Plus"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+tool_call = false
+
+[limit]
+context = 131072
+output = 65536
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image", "text" ]
+
+[pricing]
+input = 1.5
+output = 7.5

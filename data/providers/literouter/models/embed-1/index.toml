@@ -5,4 +5,4 @@ name = "embed-1 (Embedding)"
 input = [ "text" ]
 
 [pricing]
-input = 0.11375
+input = 0.1092

@@ -1,5 +1,5 @@
 id = "regolo/glm5.3"
-name = "glm5.3"
+name = "GLM 5.3 (Regolo)"
 open_weights = false
 
 [features]
@@ -16,5 +16,5 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 2.595142
-output = 7.785426
+input = 2.587135
+output = 7.761403

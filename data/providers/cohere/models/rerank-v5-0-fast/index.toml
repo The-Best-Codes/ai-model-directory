@@ -1,5 +1,6 @@
 id = "rerank-v5.0-fast"
 name = "rerank-v5.0-fast"
+release_date = "1792540800"
 
 [features]
 attachment = false
@@ -12,3 +13,6 @@ context = 32768
 
 [modalities]
 input = [ "text" ]
+
+[pricing]
+input = 0.02

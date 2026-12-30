@@ -1,5 +1,5 @@
 id = "nvidia/nemotron-cascade-8b"
-name = "nvidia/Nemotron-Cascade-8B"
+name = "Nemotron Cascade 8B"
 open_weights = true
 
 [features]

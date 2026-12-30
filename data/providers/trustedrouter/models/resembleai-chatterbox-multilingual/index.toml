@@ -1,5 +1,5 @@
 id = "resembleai/chatterbox-multilingual"
-name = "chatterbox-multilingual"
+name = "Chatterbox Multilingual"
 open_weights = false
 
 [features]

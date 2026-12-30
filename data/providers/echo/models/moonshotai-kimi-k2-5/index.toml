@@ -2,7 +2,7 @@ id = "moonshotai/kimi-k2.5"
 knowledge_cutoff = "1735689600"
 name = "MoonshotAI: Kimi K2.5"
 open_weights = true
-release_date = "1767225600"
+release_date = "1769472000"
 
 [features]
 attachment = false

@@ -1,6 +1,7 @@
 id = "gemini-3.8-flash-tts"
 last_updated = "1788220800"
 name = "Gemini 3.8 Flash TTS"
+release_date = "1790035200"
 
 [features]
 attachment = false

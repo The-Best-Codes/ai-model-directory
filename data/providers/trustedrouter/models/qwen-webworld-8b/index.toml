@@ -1,5 +1,5 @@
 id = "qwen/webworld-8b"
-name = "Qwen/WebWorld-8B"
+name = "WebWorld 8B"
 open_weights = true
 
 [features]

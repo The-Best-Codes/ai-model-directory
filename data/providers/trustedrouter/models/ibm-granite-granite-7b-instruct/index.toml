@@ -1,5 +1,5 @@
 id = "ibm-granite/granite-7b-instruct"
-name = "ibm-granite/granite-7b-instruct"
+name = "Granite 7B Instruct"
 open_weights = true
 
 [features]

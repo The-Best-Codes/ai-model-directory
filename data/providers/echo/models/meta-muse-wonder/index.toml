@@ -1,5 +1,6 @@
 id = "meta/muse-wonder"
 name = "Meta: Muse Wonder"
+release_date = "1791763200"
 
 [features]
 attachment = false

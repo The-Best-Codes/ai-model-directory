@@ -1,6 +1,6 @@
 id = "meta-llama/llama-4-scout"
-knowledge_cutoff = "1743465600"
 name = "Meta: Llama 4 Scout"
+release_date = "1743465600"
 
 [features]
 attachment = true

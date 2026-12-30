@@ -3,7 +3,7 @@ name = "arkanecloud/gemma4-31b"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = false
 tool_call = true
 

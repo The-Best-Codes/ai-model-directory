@@ -1,5 +1,5 @@
 id = "qwen/qwen2-math-7b"
-name = "Qwen/Qwen2-Math-7B"
+name = "Qwen2 Math 7B"
 open_weights = true
 
 [features]

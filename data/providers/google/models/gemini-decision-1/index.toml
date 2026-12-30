@@ -1,6 +1,7 @@
 id = "gemini-decision-1"
 last_updated = "1793491200"
 name = "Gemini Decision 1"
+release_date = "1794355200"
 
 [features]
 attachment = true
@@ -11,7 +12,6 @@ tool_call = false
 [limit]
 context = 262144
 input = 262144
-output = 1
 
 [modalities]
 input = [ "audio", "file", "image", "text", "video" ]

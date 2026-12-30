@@ -1,9 +1,6 @@
 id = "longcat-2.0"
 name = "LongCat 2.0"
 
-[features]
-tool_call = true
-
 [limit]
 context = 1000000
 

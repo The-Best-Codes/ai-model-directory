@@ -3,7 +3,7 @@ name = "amazon/minimax.minimax-m2.1@us"
 
 [features]
 attachment = false
-reasoning = false
+reasoning = true
 structured_output = true
 temperature = true
 tool_call = true

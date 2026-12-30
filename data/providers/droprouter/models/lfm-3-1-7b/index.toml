@@ -1,0 +1,15 @@
+id = "lfm-3-1-7b"
+name = "lfm-3-1-7b"
+release_date = "1794009477"
+
+[features]
+tool_call = true
+
+[limit]
+context = 262144
+output = 8192
+
+[pricing]
+cache_read = 0.0235491
+input = 0.09419643
+output = 0.23549108

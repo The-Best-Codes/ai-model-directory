@@ -10,8 +10,8 @@ structured_output = true
 tool_call = false
 
 [limit]
-context = 64000
-input = 64000
+context = 262144
+input = 262144
 
 [modalities]
 input = [ "text" ]

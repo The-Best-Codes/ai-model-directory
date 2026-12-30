@@ -1,5 +1,5 @@
 id = "mistralai/devstral-small-2507"
-name = "mistralai/Devstral-Small-2507"
+name = "Devstral Small 2507"
 open_weights = true
 
 [features]

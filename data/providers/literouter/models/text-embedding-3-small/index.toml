@@ -5,4 +5,4 @@ name = "text-embedding-3-small (Embedding)"
 input = [ "text" ]
 
 [pricing]
-input = 0.0098
+input = 0.0097776

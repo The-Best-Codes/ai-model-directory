@@ -1,6 +1,6 @@
 id = "amazon/nova-premier-v1"
-knowledge_cutoff = "1743465600"
 name = "Amazon: Nova Premier 1.0"
+release_date = "1743465600"
 
 [features]
 attachment = true
