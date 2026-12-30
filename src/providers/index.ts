@@ -119,6 +119,7 @@ import { longcatProvider } from "./longcat.ts";
 import { lowrouterProvider } from "./lowrouter.ts";
 import { lucidqueryProvider } from "./lucidquery.ts";
 import { mallardProvider } from "./mallard.ts";
+import { martllmProvider } from "./martllm.ts";
 import { meganovaProvider } from "./meganova.ts";
 import { meliousProvider } from "./melious.ts";
 import { meragptProvider } from "./meragpt.ts";
@@ -359,6 +360,7 @@ export const providers: ProviderDefinition[] = [
   lowrouterProvider,
   lucidqueryProvider,
   mallardProvider,
+  martllmProvider,
   meganovaProvider,
   meliousProvider,
   meragptProvider,

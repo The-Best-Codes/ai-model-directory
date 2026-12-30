@@ -1,0 +1,7 @@
+name = "MartLLM"
+website = "https://martllm.com"
+apiBaseUrl = "https://api.martllm.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["MARTLLM_API_KEY"]
