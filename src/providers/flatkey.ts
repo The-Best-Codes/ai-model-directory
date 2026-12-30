@@ -1,10 +1,14 @@
-import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
 import { integerGreaterThanZero, normalizeModelId } from "../lib/model.ts";
 import { compactObject } from "../lib/object.ts";
+import type { ModelModality, ModelRecord } from "../schema.ts";
+import { hasAttachmentSupport } from "./helpers.ts";
+import { openrouterProvider } from "./openrouter.ts";
 import type { ProviderDefinition } from "./types.ts";
+
+const documentedInputs = new Set<ModelModality>(["text", "image"]);
 
 const priceSchema = z.number().nonnegative().nullish();
 
@@ -21,7 +25,6 @@ const catalogModelSchema = z.object({
       audio_input: priceSchema,
     })
     .nullish(),
-  peak_hours: z.object({ multiplier: z.number().positive() }).nullish(),
 });
 
 const responseSchema = z.object({
@@ -33,21 +36,17 @@ const responseSchema = z.object({
 
 type CatalogModel = z.infer<typeof catalogModelSchema>;
 
-function tokenPricing({
-  per_million_tokens: prices,
-  peak_hours,
-}: CatalogModel) {
-  const peakPrice = (price: number | null | undefined) =>
-    price === null || price === undefined
-      ? undefined
-      : new Decimal(price).mul(peak_hours?.multiplier ?? 1).toNumber();
+function openrouterKey(id: string): string {
+  return normalizeModelId(id.split("/").at(-1)!);
+}
 
+function tokenPricing({ per_million_tokens: prices }: CatalogModel) {
   return compactObject({
-    input: peakPrice(prices?.input),
-    output: peakPrice(prices?.output),
-    cache_read: peakPrice(prices?.cache_read),
-    cache_write: peakPrice(prices?.cache_write),
-    input_audio: peakPrice(prices?.audio_input),
+    input: prices?.input ?? undefined,
+    output: prices?.output ?? undefined,
+    cache_read: prices?.cache_read ?? undefined,
+    cache_write: prices?.cache_write ?? undefined,
+    input_audio: prices?.audio_input ?? undefined,
   });
 }
 
@@ -55,7 +54,7 @@ export const flatkeyProvider: ProviderDefinition = {
   name: "flatkey",
   outputDirectory: "data/providers/flatkey/models",
   async fetchModels(progress) {
-    progress?.beginPhase("fetching", 1);
+    progress?.beginPhase("fetching", 2);
 
     const response = await fetchJson(
       "https://flatkey.ai/api/models/price-index",
@@ -85,16 +84,46 @@ export const flatkeyProvider: ProviderDefinition = {
       true,
     );
 
-    return models.map((model) =>
-      compactObject({
+    const openrouterModels = await openrouterProvider.fetchModels();
+    const openrouterByKey = new Map<string, ModelRecord>();
+
+    for (const model of openrouterModels) {
+      const key = openrouterKey(model.id);
+
+      if (!openrouterByKey.has(key)) {
+        openrouterByKey.set(key, model);
+      }
+    }
+
+    progress?.tick(
+      `openrouter.ai/api/v1/models (${openrouterModels.length})`,
+      true,
+    );
+
+    return models.map((model) => {
+      const matched = openrouterByKey.get(openrouterKey(model.model));
+      const input = matched?.modalities?.input?.filter((modality) =>
+        documentedInputs.has(modality),
+      );
+
+      return compactObject({
         id: model.model,
-        name: model.model,
+        name: matched?.name ?? model.model,
+        knowledge_cutoff: matched?.knowledge_cutoff,
+        release_date: matched?.release_date,
+        open_weights: matched?.open_weights,
+        features:
+          matched &&
+          compactObject({
+            ...matched.features,
+            attachment: hasAttachmentSupport(input),
+          }),
         pricing: tokenPricing(model),
         limit: compactObject({
           context: integerGreaterThanZero(model.context_tokens),
         }),
-        modalities: { output: ["text" as const] },
-      }),
-    );
+        modalities: compactObject({ input, output: ["text" as const] }),
+      });
+    });
   },
 };
