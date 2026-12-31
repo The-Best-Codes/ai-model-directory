@@ -1,0 +1,13 @@
+id = "qwen3.7-flash"
+last_updated = "1798612921"
+name = "qwen3.7-flash"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.002857
+cache_write = 0.035714
+input = 0.028571
+output = 0.114286

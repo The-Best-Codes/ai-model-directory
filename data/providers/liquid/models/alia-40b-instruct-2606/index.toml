@@ -1,0 +1,20 @@
+id = "alia-40b-instruct-2606"
+name = "alia-40b-instruct-2606"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 65536
+input = 65536
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.35985348
+input = 0.35985348
+output = 0.71970696

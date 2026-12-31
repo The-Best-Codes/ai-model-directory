@@ -1,7 +1,7 @@
 id = "vertex/claude-opus-4-5"
 name = "vertex/claude-opus-4-5"
 open_weights = false
-release_date = "1763942400"
+release_date = "1764010580"
 
 [features]
 attachment = true

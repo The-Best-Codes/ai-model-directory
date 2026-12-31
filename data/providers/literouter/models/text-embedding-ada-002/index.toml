@@ -5,4 +5,4 @@ name = "text-embedding-ada-002 (Embedding)"
 input = [ "text" ]
 
 [pricing]
-input = 0.048874
+input = 0.0488782

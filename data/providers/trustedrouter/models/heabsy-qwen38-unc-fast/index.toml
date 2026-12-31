@@ -1,0 +1,18 @@
+id = "heabsy/qwen38-unc-fast"
+name = "Qwen3.8 27B Uncensored Fast by Heabsy"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.15825
+input = 0.875545
+output = 2.7641

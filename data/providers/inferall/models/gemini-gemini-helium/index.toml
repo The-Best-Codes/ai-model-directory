@@ -1,0 +1,6 @@
+id = "gemini/gemini-helium"
+name = "gemini/gemini-helium"
+
+[pricing]
+input = 1.95
+output = 9.75

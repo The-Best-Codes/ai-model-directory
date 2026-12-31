@@ -1,5 +1,5 @@
 id = "gpt-6-luna-decisions"
-name = "gpt-6-luna-decisions (Decisions)"
+name = "gpt-6-luna-decisions (Decision)"
 
 [modalities]
 input = [ "text" ]

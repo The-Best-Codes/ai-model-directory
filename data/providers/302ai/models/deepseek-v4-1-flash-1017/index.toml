@@ -1,0 +1,12 @@
+id = "DeepSeek-V4.1-Flash-1017"
+last_updated = "1798612921"
+name = "DeepSeek-V4.1-Flash-1017"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005714
+input = 0.285714
+output = 1.142857

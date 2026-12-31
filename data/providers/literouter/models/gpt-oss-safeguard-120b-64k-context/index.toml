@@ -1,0 +1,8 @@
+id = "gpt-oss-safeguard-120b:64k-context"
+name = "GPT OSS Safeguard 120B (64K Context)"
+
+[limit]
+input = 64000
+
+[modalities]
+output = [ "text" ]

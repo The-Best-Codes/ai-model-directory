@@ -1,0 +1,5 @@
+id = "bach-1.0-pro-film"
+name = "Bach 1.0 Pro Film"
+
+[modalities]
+output = [ "video" ]

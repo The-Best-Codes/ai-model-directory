@@ -2,5 +2,5 @@ id = "glm-5"
 name = "GLM-5"
 
 [pricing]
-input = 0.75
-output = 2.4
+input = 750
+output = 2400

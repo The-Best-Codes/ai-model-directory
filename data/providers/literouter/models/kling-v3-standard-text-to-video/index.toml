@@ -1,6 +1,0 @@
-id = "kling-v3-standard-text-to-video"
-name = "kling-v3-standard-text-to-video (Video)"
-
-[modalities]
-input = [ "text" ]
-output = [ "video" ]

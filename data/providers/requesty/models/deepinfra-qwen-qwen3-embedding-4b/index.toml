@@ -1,0 +1,9 @@
+id = "deepinfra/Qwen/Qwen3-Embedding-4B"
+name = "deepinfra/Qwen/Qwen3-Embedding-4B"
+open_weights = true
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

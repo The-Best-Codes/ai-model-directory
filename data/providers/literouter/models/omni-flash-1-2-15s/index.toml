@@ -1,0 +1,6 @@
+id = "omni-flash-1.2-15s"
+name = "omni-flash-1.2-15s (Video)"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

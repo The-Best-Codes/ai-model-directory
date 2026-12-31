@@ -1,6 +1,0 @@
-id = "nano-banana-2"
-name = "nano-banana-2 (Image)"
-
-[modalities]
-input = [ "text" ]
-output = [ "image" ]

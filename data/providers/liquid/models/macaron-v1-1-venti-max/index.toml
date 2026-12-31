@@ -1,0 +1,20 @@
+id = "macaron-v1.1-venti-max"
+name = "macaron-v1.1-venti-max"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2001784
+input = 4.003568
+output = 20.01784

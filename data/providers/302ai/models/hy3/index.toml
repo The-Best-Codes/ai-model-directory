@@ -1,0 +1,12 @@
+id = "Hy3"
+last_updated = "1798612921"
+name = "Hy3"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.035714
+input = 0.142857
+output = 0.571429

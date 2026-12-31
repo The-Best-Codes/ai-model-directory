@@ -1,0 +1,18 @@
+id = "openuncensored/deepseek-v4.1-flash-1017-heretic-thinking"
+name = "DeepSeek V4.1 Flash 1017 Heretic Thinking"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015825
+input = 0.34815
+output = 1.3926

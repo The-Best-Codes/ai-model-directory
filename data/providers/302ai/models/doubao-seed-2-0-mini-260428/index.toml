@@ -1,0 +1,12 @@
+id = "doubao-seed-2-0-mini-260428"
+last_updated = "1798612921"
+name = "doubao-seed-2-0-mini-260428"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005714
+input = 0.028571
+output = 0.285714

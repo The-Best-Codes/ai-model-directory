@@ -1,0 +1,14 @@
+id = "salesforce/sov-transcribe-1"
+name = "SOV-Transcribe-1"
+open_weights = true
+release_date = "1794439577"
+
+[features]
+attachment = true
+reasoning = false
+temperature = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

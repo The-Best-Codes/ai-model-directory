@@ -1,0 +1,18 @@
+id = "heabsy/deepseek-v4.1-flash-1017-unc-fast"
+name = "DeepSeek V4.1 Flash 1017 Uncensored Fast by Heabsy"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05275
+input = 0.5275
+output = 1.84625

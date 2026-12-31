@@ -1,0 +1,18 @@
+id = "heabsy/glm53-flash-unc-fast"
+name = "GLM 5.3 Flash Uncensored Fast by Heabsy"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 2100000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.060241
+input = 0.15076
+output = 0.703369

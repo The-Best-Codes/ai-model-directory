@@ -1,0 +1,6 @@
+id = "tts-siubeo"
+name = "tts-siubeo (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

@@ -1,0 +1,18 @@
+id = "openuncensored/deepseek-rsi-thinking"
+name = "DeepSeek Rsi Thinking"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0211
+input = 0.422
+output = 1.5825

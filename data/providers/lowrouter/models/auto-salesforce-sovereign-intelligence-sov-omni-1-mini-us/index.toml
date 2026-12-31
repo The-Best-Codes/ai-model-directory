@@ -3,6 +3,7 @@ name = "auto/salesforce-sovereign-intelligence/sov-omni-1-mini/us"
 
 [features]
 attachment = false
+tool_call = true
 
 [limit]
 context = 32768

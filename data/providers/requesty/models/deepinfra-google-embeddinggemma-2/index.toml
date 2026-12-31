@@ -1,0 +1,9 @@
+id = "deepinfra/google/embeddinggemma-2"
+name = "deepinfra/google/embeddinggemma-2"
+open_weights = true
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.02

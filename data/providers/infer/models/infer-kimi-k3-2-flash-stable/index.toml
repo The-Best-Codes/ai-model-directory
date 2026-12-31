@@ -1,0 +1,17 @@
+id = "infer/kimi-k3.2-flash:stable"
+name = "kimi-k3.2-flash (stable)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.02
+cache_write = 0.55
+input = 0.55
+output = 2.18

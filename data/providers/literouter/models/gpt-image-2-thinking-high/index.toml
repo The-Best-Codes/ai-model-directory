@@ -1,0 +1,6 @@
+id = "gpt-image-2-thinking-high"
+name = "gpt-image-2-thinking-high (Image)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

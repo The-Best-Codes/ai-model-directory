@@ -1,0 +1,18 @@
+id = "heabsy/mimo-v26-flash-abl"
+name = "MiMo V2.6 Flash Abliterated/Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.28485
+input = 0.5275
+output = 1.5825

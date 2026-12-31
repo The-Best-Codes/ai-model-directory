@@ -1,0 +1,6 @@
+id = "vertex-gemini-3.1-flash-lite-image"
+name = "vertex-gemini-3.1-flash-lite-image (Image)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

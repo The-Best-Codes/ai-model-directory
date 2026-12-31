@@ -1,5 +1,6 @@
 id = "tencent/hy4"
 name = "tencent/hy4"
+open_weights = true
 release_date = "1793769145"
 
 [features]
@@ -9,7 +10,7 @@ structured_output = true
 tool_call = true
 
 [limit]
-context = 1000000
+context = 1024000
 input = 960000
 output = 64000
 

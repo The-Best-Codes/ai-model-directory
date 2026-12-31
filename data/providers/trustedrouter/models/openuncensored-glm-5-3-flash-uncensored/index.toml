@@ -1,0 +1,18 @@
+id = "openuncensored/glm-5.3-flash-uncensored"
+name = "GLM 5.3 Flash Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.047475
+input = 0.11605
+output = 0.47475

@@ -1,0 +1,16 @@
+id = "qwen-image-3.5"
+last_updated = "1798614844"
+name = "Qwen-Image-3.5"
+release_date = "1798614844"
+
+[features]
+attachment = true
+
+[limit]
+context = 1000000
+input = 991808
+output = 131072
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

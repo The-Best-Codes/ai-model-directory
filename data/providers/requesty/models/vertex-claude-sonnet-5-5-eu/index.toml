@@ -1,7 +1,7 @@
 id = "vertex/claude-sonnet-5-5@eu"
 name = "vertex/claude-sonnet-5-5@eu"
 open_weights = false
-release_date = "1790553600"
+release_date = "1790620530"
 
 [features]
 attachment = true

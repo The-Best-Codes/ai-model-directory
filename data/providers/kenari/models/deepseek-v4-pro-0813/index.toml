@@ -1,0 +1,20 @@
+id = "deepseek-v4-pro-0813"
+name = "DeepSeek V4 Pro 0813"
+
+[features]
+attachment = true
+reasoning = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 393216
+
+[modalities]
+input = [ "file", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.020276706375
+input = 0.6758902125
+output = 2.0276706375

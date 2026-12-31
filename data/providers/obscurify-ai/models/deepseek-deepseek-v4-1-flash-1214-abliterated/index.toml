@@ -1,20 +1,18 @@
 id = "deepseek/deepseek-v4.1-flash-1214-abliterated"
 name = "DeepSeek V4.1 Flash 1214 Abliterated"
-release_date = "1797206400"
 
 [features]
-attachment = true
+attachment = false
 tool_call = true
 
 [limit]
 context = 1048576
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.039
-cache_write = 0.39
-input = 0.13
-output = 0.715
+cache_read = 0.013
+input = 0.195
+output = 0.78

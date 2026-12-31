@@ -1,5 +1,6 @@
 id = "tencent/glm-5.2"
 name = "tencent/glm-5.2"
+open_weights = true
 
 [features]
 attachment = false

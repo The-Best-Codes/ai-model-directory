@@ -1,0 +1,13 @@
+id = "claude-opus-5-5-aws"
+last_updated = "1798612921"
+name = "claude-opus-5-5-aws"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+cache_write = 5
+input = 4
+output = 20

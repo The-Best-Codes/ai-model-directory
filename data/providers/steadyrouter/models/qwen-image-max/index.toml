@@ -1,5 +1,0 @@
-id = "qwen-image-max"
-name = "qwen-image-max"
-
-[modalities]
-output = [ "image" ]

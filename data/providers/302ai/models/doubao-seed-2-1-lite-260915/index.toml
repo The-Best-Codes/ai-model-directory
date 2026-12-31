@@ -1,0 +1,12 @@
+id = "doubao-seed-2-1-lite-260915"
+last_updated = "1798612921"
+name = "doubao-seed-2-1-lite-260915"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.022857
+input = 0.114286
+output = 0.385714

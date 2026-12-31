@@ -1,0 +1,6 @@
+id = "vertex-gemini-3-pro-image"
+name = "vertex-gemini-3-pro-image (Image)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,0 +1,18 @@
+id = "heabsy/qwen38-queen"
+name = "Qwen3.8 27B Queen"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05275
+input = 0.1055
+output = 0.64355

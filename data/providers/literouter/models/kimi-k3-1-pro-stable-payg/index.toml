@@ -5,7 +5,7 @@ release_date = "1792713600"
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = true
 
@@ -13,10 +13,10 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0374
-input = 0.3603
-output = 1.8014
+cache_read = 0.0464
+input = 0.3484
+output = 1.7418

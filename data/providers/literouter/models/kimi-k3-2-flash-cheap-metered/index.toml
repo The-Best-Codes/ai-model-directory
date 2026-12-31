@@ -6,7 +6,7 @@ release_date = "1797897600"
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = true
 
@@ -14,5 +14,5 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "text", "video" ]
+input = [ "image", "text", "video" ]
 output = [ "text" ]

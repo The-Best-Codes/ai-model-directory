@@ -1,0 +1,10 @@
+id = "gpt-oss-safeguard-120b:payg"
+name = "GPT OSS Safeguard 120B (Pay As You Go)"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0023
+input = 0.015
+output = 0.06

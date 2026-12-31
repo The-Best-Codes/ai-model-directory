@@ -1,6 +1,6 @@
 id = "moonshot/kimi-k3.2-flash"
 name = "moonshot/kimi-k3.2-flash"
-open_weights = false
+open_weights = true
 release_date = "1797897600"
 
 [features]

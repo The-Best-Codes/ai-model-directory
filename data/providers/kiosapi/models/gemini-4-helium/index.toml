@@ -1,0 +1,7 @@
+id = "gemini-4-helium"
+name = "gemini-4-helium"
+
+[pricing]
+cache_read = 0.01125
+input = 0.225
+output = 1.125

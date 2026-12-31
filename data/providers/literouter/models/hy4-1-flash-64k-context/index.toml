@@ -3,7 +3,7 @@ name = "HY4.1 Flash (64K Context)"
 release_date = "1798070400"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = true
@@ -15,5 +15,5 @@ input = 64000
 output = 65536
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]

@@ -1,0 +1,6 @@
+id = "z-image-turbo-uncensored"
+name = "z-image-turbo-uncensored (Image)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

@@ -1,6 +1,6 @@
 id = "qwen/qwen4-max"
-name = "Qwen 4 Max"
-release_date = "1794787200"
+name = "Qwen4 Max"
+release_date = "1794795526"
 
 [features]
 attachment = true
@@ -14,7 +14,7 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0923
-cache_write = 2.2971
-input = 1.8369
-output = 5.512
+cache_read = 0.092625
+cache_write = 2.315625
+input = 1.8525
+output = 5.5575

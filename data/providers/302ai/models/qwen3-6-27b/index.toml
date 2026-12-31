@@ -1,0 +1,12 @@
+id = "Qwen3.6-27B"
+last_updated = "1798612921"
+name = "Qwen3.6-27B"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.085714
+input = 0.428571
+output = 2.571429

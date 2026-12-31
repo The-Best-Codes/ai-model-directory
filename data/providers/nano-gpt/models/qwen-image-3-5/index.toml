@@ -1,0 +1,9 @@
+id = "qwen-image-3.5"
+name = "Qwen Image 3.5"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

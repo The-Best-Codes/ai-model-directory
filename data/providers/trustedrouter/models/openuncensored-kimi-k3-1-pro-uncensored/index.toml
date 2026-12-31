@@ -1,0 +1,18 @@
+id = "openuncensored/kimi-k3.1-pro-uncensored"
+name = "Kimi K3.1 Pro Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.237375
+input = 2.37375
+output = 4.7475

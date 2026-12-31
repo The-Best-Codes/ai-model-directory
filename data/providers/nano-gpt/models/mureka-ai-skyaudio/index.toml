@@ -1,0 +1,9 @@
+id = "mureka-ai/skyaudio"
+name = "Mureka SkyAudio"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

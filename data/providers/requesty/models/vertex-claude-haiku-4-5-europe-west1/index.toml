@@ -1,7 +1,7 @@
 id = "vertex/claude-haiku-4-5@europe-west1"
 name = "vertex/claude-haiku-4-5@europe-west1"
 open_weights = false
-release_date = "1760486400"
+release_date = "1760547638"
 
 [features]
 attachment = true

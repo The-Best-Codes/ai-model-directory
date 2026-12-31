@@ -1,0 +1,20 @@
+id = "hy4.1-flash-abliterated"
+name = "hy4.1-flash-abliterated"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.00200064
+input = 0.05001588
+output = 0.2000635

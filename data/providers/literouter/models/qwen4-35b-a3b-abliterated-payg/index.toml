@@ -1,0 +1,17 @@
+id = "qwen4-35b-a3b-abliterated:payg"
+name = "Qwen4 35B A3B Abliterated (Pay As You Go)"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0095
+input = 0.0756
+output = 0.2856

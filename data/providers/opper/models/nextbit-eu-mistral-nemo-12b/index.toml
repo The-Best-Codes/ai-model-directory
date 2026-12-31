@@ -1,0 +1,22 @@
+id = "nextbit:eu/mistral:nemo-12b"
+name = "Mistral Nemo Instruct (2407)"
+release_date = "1721260800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 16384
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.03
+input = 0.03
+output = 0.03

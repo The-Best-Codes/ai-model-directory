@@ -7,8 +7,9 @@ tool_call = true
 
 [limit]
 context = 262144
-output = 128000
+output = 65536
 
 [pricing]
-input = 0.10597099
-output = 0.35323661
+cache_read = 0.0588728
+input = 0.11774554
+output = 0.37678572

@@ -1,0 +1,6 @@
+id = "grok-voice-latest"
+name = "grok-voice-latest (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

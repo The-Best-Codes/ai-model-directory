@@ -1,0 +1,18 @@
+id = "heabsy/deepseek-v4.1-flash-1214-unc"
+name = "DeepSeek V4.1 Flash 1214 Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.3165
+output = 1.04445

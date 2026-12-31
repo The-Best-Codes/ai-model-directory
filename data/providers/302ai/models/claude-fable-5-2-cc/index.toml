@@ -1,0 +1,13 @@
+id = "claude-fable-5-2-cc"
+last_updated = "1798612921"
+name = "claude-fable-5-2-cc"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+cache_write = 10
+input = 8
+output = 40

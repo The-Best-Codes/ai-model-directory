@@ -1,0 +1,10 @@
+id = "evroc/KlangAI/pianissimo-sv"
+name = "Pianissimo"
+release_date = "1790121600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -1,0 +1,6 @@
+id = "elevenlabs-tts"
+name = "elevenlabs-tts (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

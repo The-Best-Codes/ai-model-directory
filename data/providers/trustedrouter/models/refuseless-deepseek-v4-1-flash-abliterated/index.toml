@@ -1,0 +1,19 @@
+id = "refuseless/deepseek-v4.1-flash-abliterated"
+name = "DeepSeek V4.1 Flash Abliterated/Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.013715
+input = 0.1055
+output = 0.4009

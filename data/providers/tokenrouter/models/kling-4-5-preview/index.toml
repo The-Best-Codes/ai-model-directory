@@ -1,0 +1,5 @@
+id = "kling-4.5-preview"
+name = "kling-4.5-preview"
+
+[modalities]
+output = [ "video" ]

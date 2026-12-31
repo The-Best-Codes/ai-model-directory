@@ -1,0 +1,9 @@
+id = "deepinfra/BAAI/bge-m3"
+name = "deepinfra/BAAI/bge-m3"
+open_weights = true
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.01

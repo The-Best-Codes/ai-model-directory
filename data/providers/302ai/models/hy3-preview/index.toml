@@ -1,0 +1,12 @@
+id = "Hy3-preview"
+last_updated = "1798612921"
+name = "Hy3-preview"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.057143
+input = 0.171429
+output = 0.571429

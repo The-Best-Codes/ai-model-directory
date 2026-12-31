@@ -2,6 +2,6 @@ id = "grok-4.20-beta"
 name = "grok-4.20-beta"
 
 [pricing]
-cache_read = 0.467115339166
-input = 2.91947086979
-output = 5.83894173958
+cache_read = 0.466834666213
+input = 2.91771666383
+output = 5.83543332766

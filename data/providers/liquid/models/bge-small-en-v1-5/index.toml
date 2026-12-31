@@ -1,0 +1,12 @@
+id = "bge-small-en-v1.5"
+name = "bge-small-en-v1.5"
+
+[limit]
+context = 512
+input = 512
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.025005325

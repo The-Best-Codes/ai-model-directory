@@ -1,0 +1,18 @@
+id = "heabsy/qwen4-35b-a3b-unc-fast"
+name = "Qwen4 35B-A3B Uncensored Fast by Heabsy"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.019096
+input = 0.190955
+output = 1.155436

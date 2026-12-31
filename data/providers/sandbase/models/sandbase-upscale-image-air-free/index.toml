@@ -1,0 +1,7 @@
+id = "sandbase/upscale-image-air:free"
+name = "Image Upscale Air (RealPLKSR 4x) (free)"
+release_date = "1798675200"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,6 +1,0 @@
-id = "tts-chatterbox-hd"
-name = "tts-chatterbox-hd (Text to speech)"
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

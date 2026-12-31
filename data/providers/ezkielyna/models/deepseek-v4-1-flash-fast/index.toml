@@ -5,6 +5,6 @@ name = "deepseek-v4.1-flash-fast"
 context = 1000000
 
 [pricing]
-cache_read = 0.00623007298357
-input = 0.0435974316555
-output = 0.280270449141
+cache_read = 0.00622632955484
+input = 0.0435712355132
+output = 0.28010204462

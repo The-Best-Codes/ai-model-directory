@@ -4,7 +4,7 @@ open_weights = true
 release_date = "1796129093"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,7 +15,7 @@ context = 1048576
 output = 262144
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]

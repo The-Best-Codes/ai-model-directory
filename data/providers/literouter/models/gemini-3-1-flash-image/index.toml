@@ -1,0 +1,6 @@
+id = "gemini-3.1-flash-image"
+name = "gemini-3.1-flash-image (Image)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

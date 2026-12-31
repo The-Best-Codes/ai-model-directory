@@ -1,5 +1,6 @@
 id = "glm5.4-tl1"
 name = "GLM 5.4 TL1"
+open_weights = true
 release_date = "1796123827"
 
 [features]
@@ -17,6 +18,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.319973289
-input = 1.599866445
-output = 4.799599335
+cache_read = 0.318822771
+input = 1.594113855
+output = 4.782341565

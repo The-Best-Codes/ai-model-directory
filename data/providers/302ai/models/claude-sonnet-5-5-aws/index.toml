@@ -1,0 +1,13 @@
+id = "claude-sonnet-5-5-aws"
+last_updated = "1798612921"
+name = "claude-sonnet-5-5-aws"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 2.5
+input = 2
+output = 10

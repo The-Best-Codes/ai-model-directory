@@ -1,0 +1,20 @@
+id = "glm-5.4-abliterated"
+name = "glm-5.4-abliterated"
+
+[features]
+attachment = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 1048576
+input = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1559922
+input = 0.99995
+output = 1.9999

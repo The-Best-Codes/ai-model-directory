@@ -14,7 +14,7 @@ output = 32768
 
 [modalities]
 input = [ "audio", "image", "text" ]
-output = [ "text" ]
+output = [ "image", "text" ]
 
 [pricing]
 cache_read = 0.15

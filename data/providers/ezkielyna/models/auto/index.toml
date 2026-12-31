@@ -2,6 +2,6 @@ id = "auto"
 name = "auto"
 
 [pricing]
-cache_read = 0.0682393572576
-input = 0.136478714515
-output = 0.161003939514
+cache_read = 0.0681983546608
+input = 0.136396709322
+output = 0.160907197987

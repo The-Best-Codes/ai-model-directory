@@ -1,9 +1,0 @@
-id = "fish-audio/transcribe-1"
-name = "Fish Audio: Transcribe 1"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "audio" ]
-output = [ "text" ]

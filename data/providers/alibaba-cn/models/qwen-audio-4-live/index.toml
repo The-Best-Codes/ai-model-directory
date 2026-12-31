@@ -1,0 +1,14 @@
+id = "qwen-audio-4-live"
+last_updated = "1798645924"
+name = "Qwen-Audio-4-Live"
+release_date = "1798645924"
+
+[features]
+attachment = true
+
+[limit]
+input = 65536
+
+[modalities]
+input = [ "audio", "text" ]
+output = [ "audio", "text" ]

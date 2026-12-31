@@ -1,0 +1,9 @@
+id = "deepinfra/nvidia/Nemotron-3.5-Embed-8B-BF16"
+name = "deepinfra/nvidia/Nemotron-3.5-Embed-8B-BF16"
+open_weights = true
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.035

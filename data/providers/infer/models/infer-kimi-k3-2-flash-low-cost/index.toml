@@ -1,0 +1,17 @@
+id = "infer/kimi-k3.2-flash:low-cost"
+name = "kimi-k3.2-flash (low-cost)"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+cache_write = 0.39
+input = 0.39
+output = 1.54

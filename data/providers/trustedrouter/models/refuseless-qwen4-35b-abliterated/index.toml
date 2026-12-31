@@ -1,0 +1,19 @@
+id = "refuseless/qwen4-35b-abliterated"
+name = "Qwen4 35B Abliterated/Uncensored"
+open_weights = true
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.05275
+output = 0.1688

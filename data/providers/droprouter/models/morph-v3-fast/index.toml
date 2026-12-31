@@ -10,5 +10,5 @@ context = 262144
 output = 128000
 
 [pricing]
-input = 0.80161831
-output = 1.20242746
+input = 0.50770271
+output = 0.76155406

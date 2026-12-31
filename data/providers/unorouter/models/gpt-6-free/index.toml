@@ -1,7 +1,7 @@
 id = "gpt-6:free"
 knowledge_cutoff = "1779062400"
 name = "gpt-6:free"
-release_date = "1790100775"
+release_date = "1790100786"
 
 [features]
 attachment = true

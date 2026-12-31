@@ -1,0 +1,7 @@
+id = "sandbase/upscale-image-pro"
+name = "Image Upscale Pro (SeedVR2-3B)"
+release_date = "1798588800"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,0 +1,6 @@
+id = "tts-1-flatcost"
+name = "tts-1-flatcost (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

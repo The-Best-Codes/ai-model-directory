@@ -9,5 +9,5 @@ context = 1000000
 output = 128000
 
 [pricing]
-input = 0.12102973
-output = 0.44010811
+input = 0.15
+output = 0.57397298

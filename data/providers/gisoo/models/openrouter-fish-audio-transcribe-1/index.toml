@@ -1,6 +1,0 @@
-id = "openrouter/fish-audio/transcribe-1"
-name = "Fish Audio: Transcribe 1"
-
-[modalities]
-input = [ "audio" ]
-output = [ "text" ]

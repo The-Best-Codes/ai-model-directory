@@ -1,0 +1,6 @@
+id = "eleven_v4_high"
+name = "eleven_v4_high (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

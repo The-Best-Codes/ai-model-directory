@@ -1,0 +1,5 @@
+id = "gpt-oss-safeguard-120b:metered"
+name = "GPT OSS Safeguard 120B (Metered)"
+
+[modalities]
+output = [ "text" ]

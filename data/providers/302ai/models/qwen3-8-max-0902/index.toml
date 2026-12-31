@@ -1,0 +1,13 @@
+id = "qwen3.8-max-0902"
+last_updated = "1798612921"
+name = "qwen3.8-max-0902"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.142857
+cache_write = 2.142857
+input = 1.714286
+output = 5.142857

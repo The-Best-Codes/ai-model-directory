@@ -1,0 +1,13 @@
+id = "claude-haiku-4-5-20251001-aws"
+last_updated = "1798612921"
+name = "claude-haiku-4-5-20251001-aws"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.1
+cache_write = 1.25
+input = 1
+output = 5

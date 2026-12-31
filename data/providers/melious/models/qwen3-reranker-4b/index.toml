@@ -1,5 +1,5 @@
 id = "qwen3-reranker-4b"
-name = "Qwen Qwen3 Reranker 4B"
+name = "Qwen3 Reranker 4B"
 open_weights = true
 release_date = "1748908800"
 
@@ -12,4 +12,4 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.1599866445
+input = 0.1594113855

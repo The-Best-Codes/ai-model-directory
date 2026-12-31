@@ -1,0 +1,18 @@
+id = "heabsy/deepseek-v4.1-flash-unc"
+name = "DeepSeek V4.1 Flash Uncensored"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0422
+input = 0.422
+output = 1.477

@@ -2,8 +2,20 @@ id = "zai-org/GLM-5.4-TEE"
 name = "zai-org/GLM-5.4-TEE"
 open_weights = true
 
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
 [limit]
 context = 262144
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
 
 [pricing]
 cache_read = 0.25998

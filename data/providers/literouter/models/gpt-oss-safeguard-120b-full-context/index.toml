@@ -1,0 +1,5 @@
+id = "gpt-oss-safeguard-120b:full-context"
+name = "GPT OSS Safeguard 120B (Full Context)"
+
+[modalities]
+output = [ "text" ]

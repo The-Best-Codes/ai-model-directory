@@ -1,6 +1,0 @@
-id = "openrouter/fish-audio/s1"
-name = "Fish Audio: S1"
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

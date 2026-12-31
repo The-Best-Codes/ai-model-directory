@@ -1,0 +1,5 @@
+id = "bach-1.0-pro-ads"
+name = "Bach 1.0 Pro Ads"
+
+[modalities]
+output = [ "video" ]

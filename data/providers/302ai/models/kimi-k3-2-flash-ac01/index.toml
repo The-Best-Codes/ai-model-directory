@@ -1,0 +1,13 @@
+id = "kimi-k3.2-flash-ac01"
+last_updated = "1798612921"
+name = "kimi-k3.2-flash-ac01"
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.005714
+cache_write = 0.285714
+input = 0.285714
+output = 1.142857

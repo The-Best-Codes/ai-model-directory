@@ -9,5 +9,5 @@ context = 256000
 output = 65536
 
 [pricing]
-input = 0.22702703
-output = 0.97297298
+input = 0.2695946
+output = 1.15540541

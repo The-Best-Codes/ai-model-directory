@@ -4,6 +4,7 @@ name = "Claude Fable 5.2"
 [features]
 attachment = true
 reasoning = true
+tool_call = true
 
 [limit]
 context = 1000000

@@ -1,0 +1,6 @@
+id = "gemini-chirp-tts"
+name = "gemini-chirp-tts (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]
