@@ -1,0 +1,7 @@
+name = "Infron"
+website = "https://infron.ai"
+apiBaseUrl = "https://llm.onerouter.pro/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["INFRON_API_KEY"]

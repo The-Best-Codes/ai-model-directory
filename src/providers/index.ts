@@ -98,6 +98,7 @@ import { inferenceapisProvider } from "./inferenceapis.ts";
 import { inferrisProvider } from "./inferris.ts";
 import { infersiaProvider } from "./infersia.ts";
 import { infomaniakProvider } from "./infomaniak.ts";
+import { infronProvider } from "./infron.ts";
 import { ioNetProvider } from "./io-net.ts";
 import { isoquantProvider } from "./isoquant.ts";
 import { iteracomputeProvider } from "./iteracompute.ts";
@@ -342,6 +343,7 @@ export const providers: ProviderDefinition[] = [
   inferrisProvider,
   infersiaProvider,
   infomaniakProvider,
+  infronProvider,
   ioNetProvider,
   isoquantProvider,
   iteracomputeProvider,
