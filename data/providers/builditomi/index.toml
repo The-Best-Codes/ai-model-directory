@@ -1,0 +1,7 @@
+name = "BuildItOmi"
+website = "https://builditomi.com"
+apiBaseUrl = "https://api.builditomi.com/v1"
+
+[aiSdk]
+npmPackage = "@ai-sdk/openai-compatible"
+defaultApiKeyEnv = ["ARKA_API_KEY"]

@@ -34,6 +34,7 @@ import { beeProvider } from "./bee.ts";
 import { bergetProvider } from "./berget.ts";
 import { bigmodelProvider } from "./bigmodel.ts";
 import { boundlessProvider } from "./boundless.ts";
+import { builditomiProvider } from "./builditomi.ts";
 import { bumoProvider } from "./bumo.ts";
 import { cdkapiProvider } from "./cdkapi.ts";
 import { cerebrasProvider } from "./cerebras.ts";
@@ -278,6 +279,7 @@ export const providers: ProviderDefinition[] = [
   bergetProvider,
   bigmodelProvider,
   boundlessProvider,
+  builditomiProvider,
   bumoProvider,
   cdkapiProvider,
   cerebrasProvider,
