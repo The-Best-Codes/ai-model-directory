@@ -6,5 +6,5 @@ input = [ "text" ]
 output = [ "audio" ]
 
 [pricing]
-input = 0.7
-output = 8.4
+input = 1.4
+output = 16.8

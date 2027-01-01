@@ -3,6 +3,7 @@ name = "Manus"
 
 [features]
 attachment = true
+structured_output = true
 tool_call = true
 
 [modalities]

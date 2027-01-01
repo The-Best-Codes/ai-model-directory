@@ -3,7 +3,6 @@ name = "DeepSeek v4.1 Flash 1017 Fast"
 
 [features]
 attachment = true
-reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +12,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00513551860237
-input = 0.0481117005906
-output = 0.149200329921
+cache_read = 0.00513603908162
+input = 0.0481165766594
+output = 0.149215451213

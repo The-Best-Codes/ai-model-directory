@@ -2,5 +2,5 @@ id = "gemini-4-carbon"
 name = "gemini-4-carbon"
 
 [pricing]
-input = 2.882354
-output = 14.411766
+input = 4.831875
+output = 24.20671

@@ -1,0 +1,6 @@
+id = "qwen/qwen-image-3.0-pro"
+name = "Qwen Image 3.0 Pro"
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

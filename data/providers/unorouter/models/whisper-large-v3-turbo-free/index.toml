@@ -1,0 +1,17 @@
+id = "whisper-large-v3-turbo:free"
+name = "OpenAI: Whisper Large V3 Turbo"
+open_weights = true
+release_date = "1727740800"
+
+[features]
+attachment = true
+reasoning = false
+tool_call = false
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

@@ -17,5 +17,5 @@ output = [ "audio" ]
 
 [pricing]
 cache_read = 0.125
-input = 0.5
-output = 6
+input = 1
+output = 12

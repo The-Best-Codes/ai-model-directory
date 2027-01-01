@@ -16,5 +16,5 @@ input = 64000
 output = 128000
 
 [modalities]
-input = [ "file", "image", "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]

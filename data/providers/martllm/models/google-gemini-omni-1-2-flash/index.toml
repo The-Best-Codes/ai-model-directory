@@ -1,0 +1,20 @@
+id = "google/gemini-omni-1.2-flash"
+name = "Gemini Omni 1.2 Flash"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 131072
+
+[modalities]
+input = [ "file", "image", "text", "video" ]
+output = [ "text" ]
+
+[pricing]
+input = 1.40625
+output = 8.4375

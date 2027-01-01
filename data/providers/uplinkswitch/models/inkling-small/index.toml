@@ -3,7 +3,6 @@ name = "Inkling Small"
 
 [features]
 attachment = true
-tool_call = true
 
 [limit]
 context = 524288

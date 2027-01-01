@@ -8,10 +8,10 @@ attachment = true
 context = 1048576
 
 [modalities]
-input = [ "file", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.2270991114
-input = 2.270991114
-output = 7.56997038
+cache_read = 0.2272103442
+input = 2.272103442
+output = 7.57367814

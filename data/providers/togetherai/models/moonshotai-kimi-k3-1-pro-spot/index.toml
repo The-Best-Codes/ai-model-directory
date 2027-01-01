@@ -1,0 +1,9 @@
+id = "moonshotai/Kimi-K3.1-Pro-spot"
+name = "Kimi K3.1 Pro Spot"
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]

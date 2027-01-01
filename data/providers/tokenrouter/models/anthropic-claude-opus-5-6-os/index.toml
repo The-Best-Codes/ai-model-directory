@@ -1,8 +1,0 @@
-id = "anthropic/claude-opus-5-6-os"
-name = "anthropic/claude-opus-5-6-os"
-
-[pricing]
-cache_read = 0.2
-cache_write = 5
-input = 4
-output = 20

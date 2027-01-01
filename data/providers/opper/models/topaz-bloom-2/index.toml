@@ -1,0 +1,9 @@
+id = "topaz/bloom-2"
+name = "Topaz Bloom 2"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

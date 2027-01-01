@@ -6,13 +6,13 @@ attachment = false
 tool_call = true
 
 [limit]
-context = 131072
-output = 65536
+context = 262144
 
 [modalities]
 input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-input = 0.45
-output = 1.8
+cache_read = 0.1
+input = 0.3
+output = 1

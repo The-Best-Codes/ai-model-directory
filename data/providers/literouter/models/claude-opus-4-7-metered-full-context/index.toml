@@ -4,7 +4,7 @@ name = "Claude Opus 4.7 (Metered, Full Context)"
 release_date = "1776297600"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = false
@@ -15,5 +15,5 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]

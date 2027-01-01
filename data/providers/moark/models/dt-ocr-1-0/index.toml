@@ -1,0 +1,13 @@
+id = "dt-ocr-1.0"
+name = "DT-OCR-1.0"
+release_date = "1798614390"
+
+[features]
+attachment = true
+
+[limit]
+context = 32000
+
+[modalities]
+input = [ "file", "image" ]
+output = [ "text" ]

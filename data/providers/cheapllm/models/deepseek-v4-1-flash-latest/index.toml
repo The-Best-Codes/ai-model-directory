@@ -1,0 +1,18 @@
+id = "deepseek-v4.1-flash-latest"
+name = "deepseek-v4.1-flash-latest"
+release_date = "1792195200"
+
+[features]
+attachment = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0033
+input = 0.066
+output = 0.264

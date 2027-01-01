@@ -1,12 +1,9 @@
 id = "phi-4"
-knowledge_cutoff = "1719705600"
 name = "phi-4"
-release_date = "1736489872"
 
 [features]
 attachment = false
 reasoning = false
-structured_output = true
 tool_call = false
 
 [limit]
@@ -17,7 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.06
-cache_write = 0.075
-input = 0.06
-output = 0.13
+cache_read = 0.08
+input = 0.08
+output = 0.15

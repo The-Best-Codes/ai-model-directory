@@ -5,6 +5,6 @@ name = "Magistral Small (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.008
-input = 0.0491
-output = 0.1472
+cache_read = 0.0199
+input = 0.0396
+output = 0.1187

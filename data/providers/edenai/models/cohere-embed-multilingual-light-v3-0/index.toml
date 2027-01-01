@@ -8,12 +8,12 @@ structured_output = false
 tool_call = false
 
 [limit]
-context = 1024
-input = 1024
+context = 512
+input = 512
 
 [modalities]
 input = [ "text" ]
 
 [pricing]
-input = 100
+input = 0.1
 output = 0

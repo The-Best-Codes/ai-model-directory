@@ -1,0 +1,9 @@
+id = "topaz/wonder-4"
+name = "Topaz Wonder 4"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

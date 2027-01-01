@@ -1,0 +1,18 @@
+id = "nextbit/thinkingmachines/inkling-2-mini"
+name = "nextbit/thinkingmachines/inkling-2-mini"
+
+[features]
+attachment = false
+reasoning = true
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.015
+input = 0.075
+output = 0.3

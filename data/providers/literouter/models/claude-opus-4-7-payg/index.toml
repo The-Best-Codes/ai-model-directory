@@ -4,7 +4,7 @@ name = "Claude Opus 4.7 (Pay As You Go)"
 release_date = "1776297600"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
 structured_output = false
 temperature = false
@@ -15,10 +15,10 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.1252
-input = 1.2518
-output = 6.259
+cache_read = 0.2006
+input = 1.9839
+output = 9.9195

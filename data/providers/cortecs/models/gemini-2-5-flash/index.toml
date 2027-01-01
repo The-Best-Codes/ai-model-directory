@@ -20,4 +20,4 @@ output = [ "text" ]
 cache_read = 0.028
 cache_write = 0.092
 input = 0.284
-output = 2.369
+output = 2.367

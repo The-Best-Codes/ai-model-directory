@@ -3,7 +3,6 @@ name = "MiniMax M3"
 
 [features]
 attachment = true
-reasoning = true
 structured_output = true
 tool_call = true
 
@@ -16,6 +15,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0149200329921
-input = 0.0620747282857
-output = 0.129371113984
+cache_read = 0.0149215451213
+input = 0.0620810194922
+output = 0.129384225607

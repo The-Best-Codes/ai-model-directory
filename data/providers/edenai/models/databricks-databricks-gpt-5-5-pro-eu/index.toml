@@ -5,7 +5,7 @@ name = "databricks/databricks-gpt-5-5-pro@eu"
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = true
 tool_call = true
 
@@ -19,7 +19,7 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 3
+cache_read = 30
 cache_write = 30
 input = 30
 output = 180

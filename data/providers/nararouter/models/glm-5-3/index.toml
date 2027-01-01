@@ -3,7 +3,6 @@ name = "GLM 5.3"
 
 [features]
 attachment = false
-reasoning = true
 structured_output = true
 tool_call = true
 
@@ -15,6 +14,6 @@ input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.074236780908
-input = 0.399736512661
-output = 1.25631475406
+cache_read = 0.0742443047255
+input = 0.399777025524
+output = 1.2564420802

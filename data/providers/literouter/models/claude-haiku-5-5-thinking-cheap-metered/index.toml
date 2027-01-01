@@ -4,9 +4,9 @@ name = "Claude Haiku 5.5 Thinking Cheap (Metered)"
 release_date = "1791331200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = false
 tool_call = true
 
@@ -15,5 +15,5 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]

@@ -16,6 +16,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 1.717
-input = 3.434
-output = 18.9
+cache_read = 1.83
+input = 3.66
+output = 18.3

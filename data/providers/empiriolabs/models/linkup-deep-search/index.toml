@@ -3,6 +3,7 @@ name = "Linkup Deep Search"
 
 [features]
 attachment = false
+structured_output = true
 
 [modalities]
 input = [ "text" ]

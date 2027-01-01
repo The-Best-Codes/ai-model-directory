@@ -1,0 +1,14 @@
+id = "gemini/gemini-nano-banana-3-upscale"
+name = "Nano Banana 3 Upscale"
+release_date = "1796688000"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]
+
+[pricing]
+input = 1.5
+output = 7.5

@@ -4,9 +4,9 @@ name = "Claude Haiku 5.5 Thinking Cheap (Pay As You Go)"
 release_date = "1791331200"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = false
 tool_call = true
 
@@ -15,10 +15,10 @@ context = 1000000
 output = 128000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0066
-input = 0.0262
-output = 0.131
+cache_read = 0.0087
+input = 0.0345
+output = 0.1725

@@ -6,7 +6,7 @@ release_date = "1794441600"
 [features]
 attachment = true
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = true
 tool_call = true
 
@@ -14,10 +14,10 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "audio", "image", "text", "video" ]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0116
-input = 0.1757
-output = 0.8784
+cache_read = 0.0113
+input = 0.1735
+output = 0.8671

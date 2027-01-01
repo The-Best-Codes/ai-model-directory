@@ -1,0 +1,16 @@
+id = "moonshotai/kimi-k3.2-flash-spot"
+name = "Kimi K3.2 Flash Spot on Fireworks"
+open_weights = true
+
+[features]
+attachment = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.15825
+output = 0.633

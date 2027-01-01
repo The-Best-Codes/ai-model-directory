@@ -1,0 +1,17 @@
+id = "langchain/raven-1"
+name = "LangChain: raven-1"
+open_weights = false
+release_date = "1797448485"
+
+[features]
+attachment = false
+
+[limit]
+context = 5000000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.001875
+output = 0

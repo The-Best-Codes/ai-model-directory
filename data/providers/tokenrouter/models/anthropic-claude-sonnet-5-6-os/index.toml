@@ -1,8 +1,0 @@
-id = "anthropic/claude-sonnet-5-6-os"
-name = "anthropic/claude-sonnet-5-6-os"
-
-[pricing]
-cache_read = 0.1
-cache_write = 2.5
-input = 2
-output = 10

@@ -1,0 +1,22 @@
+id = "bienenelfe-1:latest"
+name = "bienenelfe-1:latest"
+release_date = "1798633550"
+
+[features]
+attachment = false
+reasoning = true
+structured_output = true
+tool_call = true
+
+[limit]
+context = 262144
+output = 81920
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.079
+input = 0.159
+output = 0.582

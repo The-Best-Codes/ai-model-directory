@@ -1,6 +1,0 @@
-id = "openrouter/microsoft/mai-voice-2-flash"
-name = "Microsoft AI: MAI-Voice-2-Flash"
-
-[modalities]
-input = [ "text" ]
-output = [ "audio" ]

@@ -2,10 +2,9 @@ id = "qwen3.8-max"
 name = "qwen3.8-max"
 
 [features]
-attachment = true
-reasoning = true
-structured_output = true
-tool_call = true
+attachment = false
+structured_output = false
+tool_call = false
 
 [limit]
 context = 983616
@@ -13,7 +12,7 @@ input = 983616
 output = 131072
 
 [modalities]
-input = [ "image", "text", "video" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]

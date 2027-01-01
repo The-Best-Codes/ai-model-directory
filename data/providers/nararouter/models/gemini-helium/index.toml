@@ -3,7 +3,6 @@ name = "Gemini Helium"
 
 [features]
 attachment = true
-reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +12,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0365747765382
-input = 0.407146987944
-output = 1.92761875878
+cache_read = 0.0365784833523
+input = 0.407188251851
+output = 1.92781412086

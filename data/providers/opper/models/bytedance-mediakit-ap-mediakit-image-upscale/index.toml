@@ -1,0 +1,10 @@
+id = "bytedance-mediakit:ap/mediakit-image-upscale"
+name = "AI MediaKit Image Upscale"
+release_date = "1789084800"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

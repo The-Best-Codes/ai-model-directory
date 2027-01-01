@@ -11,5 +11,5 @@ context = 262144
 input = [ "image", "text" ]
 
 [pricing]
-input = 0.0323313059417
+input = 0.0645410656204
 output = 0

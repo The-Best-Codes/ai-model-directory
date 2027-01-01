@@ -2,5 +2,5 @@ id = "claude-opus-5"
 name = "claude-opus-5"
 
 [pricing]
-input = 7.321774
-output = 30.416898
+input = 13.290979
+output = 55.214808

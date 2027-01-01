@@ -1,0 +1,8 @@
+id = "ministral-3-14b-instruct:256k-context"
+name = "Ministral 3 14B Instruct (256K Context)"
+
+[limit]
+input = 256000
+
+[modalities]
+output = [ "text" ]

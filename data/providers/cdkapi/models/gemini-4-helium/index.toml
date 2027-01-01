@@ -1,6 +1,6 @@
 id = "gemini-4-helium"
 
 [pricing]
-cache_read = 0.01470529396
-input = 0.315113442
-output = 1.57556721
+cache_read = 0.01470564088
+input = 0.315120876
+output = 1.57560438

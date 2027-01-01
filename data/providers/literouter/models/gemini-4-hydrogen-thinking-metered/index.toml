@@ -14,5 +14,5 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "audio", "file", "text", "video" ]
+input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]

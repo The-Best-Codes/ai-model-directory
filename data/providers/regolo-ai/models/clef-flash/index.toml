@@ -13,5 +13,5 @@ output = 1024
 input = [ "image", "text", "video" ]
 
 [pricing]
-input = 0.1594113855
+input = 0.158848041
 output = 0

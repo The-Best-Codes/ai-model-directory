@@ -1,0 +1,6 @@
+id = "vieneu-tts-v3-turbo"
+name = "vieneu-tts-v3-turbo (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

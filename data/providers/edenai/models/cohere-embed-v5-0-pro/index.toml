@@ -1,0 +1,19 @@
+id = "cohere/embed-v5.0-pro"
+name = "cohere/embed-v5.0-pro"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 128000
+input = 128000
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.12
+output = 0

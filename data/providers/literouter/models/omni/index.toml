@@ -1,6 +1,0 @@
-id = "omni"
-name = "omni (Video)"
-
-[modalities]
-input = [ "text" ]
-output = [ "video" ]

@@ -1,0 +1,9 @@
+id = "bytedance-mediakit:ap/mediakit-image-upscale-max"
+name = "AI MediaKit Image Upscale Max"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image" ]
+output = [ "image" ]

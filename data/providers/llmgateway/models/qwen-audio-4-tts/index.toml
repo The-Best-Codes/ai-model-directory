@@ -1,0 +1,16 @@
+id = "qwen-audio-4-tts"
+name = "Qwen-Audio-4-TTS"
+release_date = "1798588800"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 20000
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

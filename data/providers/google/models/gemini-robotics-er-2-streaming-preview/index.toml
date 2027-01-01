@@ -20,6 +20,6 @@ input = [ "audio", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-input = 1
-input_audio = 1
-output = 5
+input = 2
+input_audio = 2
+output = 10

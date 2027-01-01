@@ -2,6 +2,6 @@ id = "nvidia-nemotron-nano-9b-v2"
 name = "nvidia-nemotron-nano-9b-v2"
 
 [pricing]
-cache_read = 0.0140050399864
-input = 0.0933669332426
-output = 0.357903465199
+cache_read = 0.0140118996337
+input = 0.0934126642247
+output = 0.358078765773

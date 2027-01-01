@@ -3,7 +3,6 @@ name = "MiniMax M3.1 Flash Fast"
 
 [features]
 attachment = true
-reasoning = true
 
 [limit]
 context = 1000000
@@ -13,6 +12,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00389218251969
-input = 0.0389218251969
-output = 0.159147018583
+cache_read = 0.00389257698818
+input = 0.0389257698818
+output = 0.159163147961

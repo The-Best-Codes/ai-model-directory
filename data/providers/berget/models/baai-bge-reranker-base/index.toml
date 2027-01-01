@@ -11,4 +11,4 @@ tool_call = false
 input = [ "text" ]
 
 [pricing]
-input = 0.106274257
+input = 0.105898694

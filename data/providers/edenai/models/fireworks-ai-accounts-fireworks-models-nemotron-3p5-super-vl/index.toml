@@ -1,5 +1,6 @@
 id = "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl"
 name = "fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl"
+open_weights = true
 release_date = "1798650165"
 
 [features]
@@ -11,6 +12,7 @@ tool_call = true
 
 [limit]
 context = 1048576
+input = 1048576
 
 [modalities]
 input = [ "image", "text" ]
