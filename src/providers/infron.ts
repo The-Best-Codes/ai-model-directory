@@ -1,3 +1,4 @@
+import Decimal from "decimal.js";
 import { z } from "zod";
 
 import { fetchJson } from "../lib/http.ts";
@@ -25,6 +26,7 @@ const modelSchema = z.object({
     .array(
       z.object({
         service_tier: z.string(),
+        context_length: z.number().nullish(),
         prompt_price: z.number().nullish(),
         completion_price: z.number().nullish(),
       }),
@@ -36,6 +38,38 @@ const responseSchema = z.object({
   success: z.literal(true),
   data: z.array(modelSchema),
 });
+
+function normalizeModalities(values: readonly string[] | null | undefined) {
+  return filterModalities(
+    values?.map((value) =>
+      value.trim().toLowerCase() === "pdf" ? "file" : value,
+    ),
+  );
+}
+
+function modelLimits(model: z.infer<typeof modelSchema>) {
+  const advertised = integerGreaterThanZero(model.context_length);
+  const windows = model.providers
+    ?.map((route) => integerGreaterThanZero(route.context_length))
+    .filter((size) => size !== undefined);
+  const largest = windows?.length
+    ? Decimal.max(...windows).toNumber()
+    : undefined;
+  const context =
+    advertised && largest
+      ? Decimal.min(advertised, largest).toNumber()
+      : (advertised ?? largest);
+  const bounded = (value: number | null | undefined) => {
+    const limit = integerGreaterThanZero(value);
+    return limit && context ? Decimal.min(limit, context).toNumber() : limit;
+  };
+
+  return compactObject({
+    context,
+    input: bounded(model.max_input_tokens),
+    output: bounded(model.max_output_tokens),
+  });
+}
 
 function matchingStandardPrices(model: z.infer<typeof modelSchema>) {
   const input = nonNegativeNumber(model.min_prompt_price);
@@ -72,22 +106,18 @@ export const infronProvider: ProviderDefinition = {
     if (!chat.length) throw new Error("Infron returned no active chat models");
 
     return chat.map((model) => {
-      const input = filterModalities(model.input_modalities);
-      const output = filterModalities(model.output_modalities);
+      const input = normalizeModalities(model.input_modalities);
+      const output = normalizeModalities(model.output_modalities);
 
       return compactObject({
         id: model.id,
         name: model.display_name?.trim() || model.id,
         features: compactObject({
           attachment: hasAttachmentSupport(input),
-          tool_call: model.supports_function_calling,
+          tool_call: model.supports_function_calling || undefined,
         }),
         pricing: matchingStandardPrices(model),
-        limit: compactObject({
-          context: integerGreaterThanZero(model.context_length),
-          input: integerGreaterThanZero(model.max_input_tokens),
-          output: integerGreaterThanZero(model.max_output_tokens),
-        }),
+        limit: modelLimits(model),
         modalities: compactObject({ input, output }),
       });
     });
