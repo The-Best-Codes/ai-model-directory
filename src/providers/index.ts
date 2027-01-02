@@ -79,6 +79,7 @@ import { gisooProvider } from "./gisoo.ts";
 import { githubCopilotProvider } from "./github-copilot.ts";
 import { gmicloudProvider } from "./gmicloud.ts";
 import { googleProvider } from "./google.ts";
+import { greenptProvider } from "./greenpt.ts";
 import { groqProvider } from "./groq.ts";
 import { heliconeProvider } from "./helicone.ts";
 import { hostingerRouterProvider } from "./hostinger-router.ts";
@@ -323,6 +324,7 @@ export const providers: ProviderDefinition[] = [
   githubCopilotProvider,
   gmicloudProvider,
   googleProvider,
+  greenptProvider,
   groqProvider,
   heliconeProvider,
   hostingerRouterProvider,

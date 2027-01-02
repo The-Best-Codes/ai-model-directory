@@ -1,0 +1,12 @@
+[manual_data]
+name = "DeepSeek V4.1 Flash 1214"
+
+[manual_data.features]
+attachment = true
+reasoning = true
+structured_output = true
+tool_call = true
+
+[manual_data.modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
