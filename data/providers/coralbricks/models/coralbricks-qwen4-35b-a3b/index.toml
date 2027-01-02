@@ -1,6 +1,5 @@
 id = "coralbricks/qwen4-35b-a3b"
 name = "Qwen4 35B A3B Standard"
-open_weights = true
 
 [features]
 attachment = true

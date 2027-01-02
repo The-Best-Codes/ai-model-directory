@@ -1,6 +1,0 @@
-id = "video-gen"
-name = "video-gen (Video)"
-
-[modalities]
-input = [ "text" ]
-output = [ "video" ]

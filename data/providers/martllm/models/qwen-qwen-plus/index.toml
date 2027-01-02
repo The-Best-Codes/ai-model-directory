@@ -1,0 +1,23 @@
+id = "qwen/qwen-plus"
+name = "Qwen-Plus"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = true
+temperature = true
+tool_call = true
+
+[limit]
+context = 1000000
+output = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0455
+cache_write = 0.284375
+input = 0.2275
+output = 0.6825

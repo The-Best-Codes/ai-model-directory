@@ -1,0 +1,6 @@
+id = "ovoice-eleven-v4"
+name = "ovoice-eleven-v4 (Text to speech)"
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

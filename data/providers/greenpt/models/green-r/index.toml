@@ -1,0 +1,10 @@
+id = "green-r"
+name = "green-r"
+
+[limit]
+context = 128000
+output = 32000
+
+[pricing]
+input = 0.368949287
+output = 1.001433779

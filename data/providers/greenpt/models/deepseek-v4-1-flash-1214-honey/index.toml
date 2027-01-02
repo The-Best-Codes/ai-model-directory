@@ -1,0 +1,11 @@
+id = "deepseek-v4.1-flash-1214-honey"
+name = "deepseek-v4.1-flash-1214-honey"
+
+[limit]
+context = 1000000
+output = 262144
+
+[pricing]
+cache_read = 0.0737898574
+input = 0.3584078788
+output = 1.4125486988

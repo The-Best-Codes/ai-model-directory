@@ -4,7 +4,7 @@ name = "Grok 4.5 Cheap (32K Context)"
 release_date = "1783468800"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = true
@@ -15,5 +15,5 @@ context = 500000
 input = 32000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]

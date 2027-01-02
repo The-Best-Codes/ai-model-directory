@@ -1,0 +1,17 @@
+id = "glyph-cluster:free"
+name = "glyph-cluster:free"
+release_date = "1791331200"
+
+[features]
+attachment = false
+
+[limit]
+context = 256000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0
+output = 0

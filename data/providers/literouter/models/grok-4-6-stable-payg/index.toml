@@ -4,7 +4,7 @@ name = "Grok 4.6 Stable (Pay As You Go)"
 release_date = "1786492800"
 
 [features]
-attachment = false
+attachment = true
 reasoning = true
 structured_output = true
 temperature = true
@@ -14,10 +14,10 @@ tool_call = true
 context = 500000
 
 [modalities]
-input = [ "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0444
-input = 0.1769
-output = 0.5307
+cache_read = 0.0316
+input = 0.1263
+output = 0.3788

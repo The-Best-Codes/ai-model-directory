@@ -2,6 +2,6 @@ id = "muse-spark-1.2-contributor"
 name = "muse-spark-1.2-contributor"
 
 [pricing]
-cache_read = 0.00311375547416
-input = 0.155687773708
-output = 0.311375547416
+cache_read = 0.00310683642698
+input = 0.155341821349
+output = 0.310683642698

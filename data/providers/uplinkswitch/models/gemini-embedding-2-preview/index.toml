@@ -1,0 +1,5 @@
+id = "gemini-embedding-2-preview"
+name = "Gemini Embedding 2 Preview"
+
+[pricing]
+input = 1.25

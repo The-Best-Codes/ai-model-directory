@@ -1,12 +1,12 @@
 id = "claude-sonnet-5.5-cheap:payg"
-knowledge_cutoff = "1769817600"
+knowledge_cutoff = "1782777600"
 name = "Claude Sonnet 5.5 Cheap (Pay As You Go)"
 release_date = "1790553600"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = false
 tool_call = true
 
@@ -19,6 +19,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.037
-input = 0.1743
-output = 0.8713
+cache_read = 0.0382
+input = 0.6441
+output = 3.2203

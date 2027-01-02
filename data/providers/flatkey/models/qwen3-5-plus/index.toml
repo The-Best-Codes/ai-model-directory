@@ -1,0 +1,14 @@
+id = "qwen3.5-plus"
+name = "qwen3.5-plus"
+
+[limit]
+context = 128000
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.032
+cache_write = 0.4
+input = 0.32
+output = 1.92

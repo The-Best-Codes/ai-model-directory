@@ -1,0 +1,6 @@
+id = "happywan-text-to-video"
+name = "happywan-text-to-video (Video)"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

@@ -1,6 +1,5 @@
 id = "cohere-transcribe-2.0"
 name = "Cohere Transcribe 2.0"
-open_weights = true
 
 [limit]
 context = 512

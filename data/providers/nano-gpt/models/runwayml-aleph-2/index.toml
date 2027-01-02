@@ -1,9 +1,0 @@
-id = "runwayml/aleph-2"
-name = "Runway Aleph 2"
-
-[features]
-attachment = true
-
-[modalities]
-input = [ "text", "video" ]
-output = [ "video" ]

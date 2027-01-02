@@ -4,9 +4,9 @@ name = "Kimi K2.6 Stable (Pay As You Go)"
 release_date = "1776643200"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = true
 tool_call = true
 
@@ -14,10 +14,10 @@ tool_call = true
 context = 262144
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.025
-input = 0.3115
-output = 1.6338
+cache_read = 0.0404
+input = 0.043
+output = 0.2252

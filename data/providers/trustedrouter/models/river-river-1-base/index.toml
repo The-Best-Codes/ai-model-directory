@@ -1,0 +1,20 @@
+id = "river/river-1-base"
+name = "River 1 Base"
+open_weights = false
+
+[features]
+attachment = false
+temperature = true
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05275
+input = 0.5275
+output = 2.6375

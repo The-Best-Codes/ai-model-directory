@@ -1,6 +1,0 @@
-id = "moss-image-uncensored"
-name = "moss-image-uncensored (Image)"
-
-[modalities]
-input = [ "text" ]
-output = [ "image" ]

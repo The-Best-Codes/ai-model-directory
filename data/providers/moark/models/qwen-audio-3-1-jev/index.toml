@@ -10,5 +10,5 @@ attachment = true
 input = [ "audio", "text" ]
 
 [pricing]
-input = 0.07502878
+input = 0.07500285
 output = 0

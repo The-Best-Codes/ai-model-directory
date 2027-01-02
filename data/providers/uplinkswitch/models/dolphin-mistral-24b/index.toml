@@ -1,0 +1,18 @@
+id = "dolphin-mistral-24b"
+name = "Dolphin Mistral 24B"
+
+[features]
+attachment = false
+structured_output = true
+tool_call = true
+
+[limit]
+context = 32768
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+input = 0.5
+output = 2.25

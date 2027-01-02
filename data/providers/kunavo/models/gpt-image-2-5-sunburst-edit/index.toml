@@ -1,0 +1,10 @@
+id = "gpt-image-2-5-sunburst-edit"
+name = "GPT-Image-2.5 Sunburst Edit"
+release_date = "1788825600"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "image" ]

@@ -1,5 +1,5 @@
 id = "claude-sonnet-5.5-thinking-stable:payg"
-knowledge_cutoff = "1769817600"
+knowledge_cutoff = "1782777600"
 name = "Claude Sonnet 5.5 Thinking Stable (Pay As You Go)"
 release_date = "1790553600"
 
@@ -19,6 +19,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.3
-input = 1.2
-output = 5.9998
+cache_read = 0.2968
+input = 1.1869
+output = 5.9341

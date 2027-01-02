@@ -1,0 +1,8 @@
+id = "text-embedding-3-large"
+name = "text-embedding-3-large (Embedding)"
+
+[modalities]
+input = [ "text" ]
+
+[pricing]
+input = 0.08363294

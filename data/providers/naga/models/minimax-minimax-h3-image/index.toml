@@ -15,4 +15,4 @@ output = [ "image" ]
 
 [pricing]
 input = 1.15
-output = 4.389
+output = 1.9

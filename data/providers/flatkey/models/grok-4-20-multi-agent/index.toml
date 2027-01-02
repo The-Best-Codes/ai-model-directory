@@ -1,0 +1,24 @@
+id = "grok-4.20-multi-agent"
+knowledge_cutoff = "1756684800"
+name = "SpaceXSI: Grok 4.20 Multi-Agent"
+open_weights = false
+release_date = "1774979158"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = false
+
+[limit]
+context = 1000000
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.2
+input = 1.25
+output = 2.5

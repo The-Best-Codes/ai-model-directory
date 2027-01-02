@@ -1,0 +1,14 @@
+id = "macaron-v1-coding-venti"
+name = "macaron-v1-coding-venti"
+
+[limit]
+context = 1048576
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.04
+cache_write = 1.04
+input = 4.16
+output = 14.56

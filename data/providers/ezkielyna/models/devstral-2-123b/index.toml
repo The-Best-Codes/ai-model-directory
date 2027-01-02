@@ -2,6 +2,6 @@ id = "devstral-2-123b"
 name = "devstral-2-123b"
 
 [pricing]
-cache_read = 0.0622751094832
-input = 0.622751094832
-output = 3.11375547416
+cache_read = 0.0621367285396
+input = 0.621367285396
+output = 3.10683642698

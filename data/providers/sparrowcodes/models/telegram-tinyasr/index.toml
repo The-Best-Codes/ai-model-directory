@@ -1,0 +1,6 @@
+id = "telegram/tinyasr"
+name = "TinyASR"
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

@@ -4,6 +4,8 @@ name = "Gemini 4 Carbon"
 [features]
 attachment = true
 reasoning = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 1000000

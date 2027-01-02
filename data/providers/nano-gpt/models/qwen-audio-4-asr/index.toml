@@ -1,0 +1,9 @@
+id = "qwen-audio-4-asr"
+name = "Qwen Audio 4 ASR"
+
+[features]
+attachment = true
+
+[modalities]
+input = [ "audio" ]
+output = [ "text" ]

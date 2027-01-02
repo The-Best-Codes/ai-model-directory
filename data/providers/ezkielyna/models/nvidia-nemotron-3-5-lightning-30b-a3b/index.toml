@@ -2,6 +2,6 @@ id = "nvidia-nemotron-3-5-lightning-30b-a3b"
 name = "nvidia-nemotron-3-5-lightning-30b-a3b"
 
 [pricing]
-cache_read = 0.0622719957277
-input = 0.108981441596
-output = 0.311370876783
+cache_read = 0.0621336217031
+input = 0.108739274944
+output = 0.310678982443

@@ -14,10 +14,10 @@ tool_call = true
 context = 500000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0443
-input = 0.1769
-output = 0.5307
+cache_read = 0.0316
+input = 0.1262
+output = 0.3785

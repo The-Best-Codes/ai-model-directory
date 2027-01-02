@@ -1,0 +1,11 @@
+id = "glm-5.3-flash"
+name = "glm-5.3-flash"
+
+[limit]
+context = 1000000
+output = 262144
+
+[pricing]
+cache_read = 0.02319109804
+input = 0.1159554902
+output = 0.4638219608

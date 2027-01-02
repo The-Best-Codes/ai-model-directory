@@ -1,0 +1,6 @@
+id = "veo3-fast"
+name = "veo3-fast (Video)"
+
+[modalities]
+input = [ "text" ]
+output = [ "video" ]

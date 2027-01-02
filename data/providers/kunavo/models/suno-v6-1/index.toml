@@ -1,0 +1,10 @@
+id = "suno-v6-1"
+name = "Suno V6.1"
+release_date = "1797206400"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

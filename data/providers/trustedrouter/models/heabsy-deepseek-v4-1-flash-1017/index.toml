@@ -1,0 +1,18 @@
+id = "heabsy/deepseek-v4.1-flash-1017"
+name = "DeepSeek V4.1 Flash 1017"
+open_weights = false
+
+[features]
+attachment = false
+
+[limit]
+context = 2600000
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.01
+input = 0.272507
+output = 1.089815

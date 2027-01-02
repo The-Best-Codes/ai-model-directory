@@ -3,6 +3,8 @@ name = "Claude Haiku 5.5"
 
 [features]
 attachment = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 1000000
@@ -12,6 +14,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00753960254291
-input = 0.0724714036666
-output = 0.35805787806
+cache_read = 0.0150792050858
+input = 0.144942807333
+output = 0.716115756065

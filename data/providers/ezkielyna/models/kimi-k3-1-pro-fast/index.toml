@@ -8,6 +8,6 @@ reasoning = true
 context = 1000000
 
 [pricing]
-cache_read = 0.466418206039
-input = 3.10945470693
-output = 13.9925461812
+cache_read = 0.465381782467
+input = 3.10254521644
+output = 13.961453474

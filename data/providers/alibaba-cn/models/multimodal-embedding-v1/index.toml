@@ -13,4 +13,4 @@ input = 512
 input = [ "image", "text", "video" ]
 
 [pricing]
-input = 0.105040292
+input = 0.10500399

@@ -14,10 +14,10 @@ tool_call = true
 context = 1048576
 
 [modalities]
-input = [ "audio", "image", "text", "video" ]
+input = [ "audio", "file", "image", "text", "video" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.042
-input = 0.1679
-output = 0.8108
+cache_read = 0.3365
+input = 1.346
+output = 2.7829

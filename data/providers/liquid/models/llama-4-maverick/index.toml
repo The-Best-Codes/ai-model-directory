@@ -4,7 +4,7 @@ name = "llama-4-maverick"
 [features]
 attachment = true
 structured_output = true
-tool_call = true
+tool_call = false
 
 [limit]
 context = 1048576
@@ -15,6 +15,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.17008772
-input = 0.3501806
-output = 1.000516
+cache_read = 0.16984955
+input = 0.34969025
+output = 0.999115

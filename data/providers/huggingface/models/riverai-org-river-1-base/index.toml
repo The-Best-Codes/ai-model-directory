@@ -1,0 +1,23 @@
+id = "riverai-org/River-1-Base"
+name = "riverai-org/River-1-Base"
+release_date = "1798685564"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.05
+input = 0.5
+output = 2.5

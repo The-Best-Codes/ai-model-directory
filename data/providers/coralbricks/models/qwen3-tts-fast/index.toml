@@ -1,6 +1,5 @@
 id = "qwen3-tts-fast"
 name = "Qwen3-TTS Fast"
-open_weights = true
 
 [limit]
 context = 8000

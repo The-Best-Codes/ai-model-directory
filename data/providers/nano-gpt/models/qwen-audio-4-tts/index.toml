@@ -1,0 +1,9 @@
+id = "qwen-audio-4-tts"
+name = "Qwen Audio 4 TTS"
+
+[features]
+attachment = false
+
+[modalities]
+input = [ "text" ]
+output = [ "audio" ]

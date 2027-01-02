@@ -2,5 +2,5 @@ id = "gpt-6-astra"
 name = "gpt-6-astra"
 
 [pricing]
-input = 7
-output = 49.133113
+input = 16.165192
+output = 147.77636

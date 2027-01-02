@@ -1,0 +1,19 @@
+id = "upstage/solar-mini4"
+name = "Solar Mini 4"
+release_date = "1790160358"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 524288
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0065
+input = 0.065
+output = 0.26

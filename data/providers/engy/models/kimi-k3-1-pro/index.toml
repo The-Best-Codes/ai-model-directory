@@ -4,6 +4,7 @@ open_weights = true
 
 [features]
 attachment = true
+reasoning = true
 
 [limit]
 context = 1048576

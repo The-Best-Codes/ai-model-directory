@@ -1,6 +1,5 @@
 id = "qwen3-asr-1.7b"
 name = "Qwen3-ASR 1.7B"
-open_weights = true
 
 [limit]
 context = 65536

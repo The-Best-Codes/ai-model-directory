@@ -1,6 +1,5 @@
 id = "coralbricks/deepseek-v4.1-flash"
 name = "DeepSeek V4.1 Flash Standard"
-open_weights = true
 
 [features]
 attachment = true
@@ -17,6 +16,6 @@ input = [ "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.008
-input = 0.19
-output = 0.6
+cache_read = 0.002
+input = 0.1
+output = 0.4

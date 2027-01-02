@@ -1,0 +1,8 @@
+id = "bge-en-icl"
+name = "BGE-EN-ICL"
+
+[limit]
+context = 8192
+
+[pricing]
+input = 0.0625

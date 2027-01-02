@@ -5,6 +5,6 @@ name = "GPT OSS Safeguard 120B (Pay As You Go)"
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0023
-input = 0.015
-output = 0.0599
+cache_read = 0.0014
+input = 0.0107
+output = 0.0428

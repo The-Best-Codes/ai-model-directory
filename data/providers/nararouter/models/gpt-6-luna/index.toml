@@ -3,6 +3,8 @@ name = "GPT 6 Luna"
 
 [features]
 attachment = true
+structured_output = true
+tool_call = true
 
 [limit]
 context = 1000000
@@ -12,6 +14,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.00275724203329
-input = 0.0202738384801
-output = 0.0540635692802
+cache_read = 0.00551448406658
+input = 0.0405476769602
+output = 0.10812713856

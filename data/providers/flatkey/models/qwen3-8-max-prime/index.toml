@@ -1,0 +1,20 @@
+id = "qwen3.8-max-prime"
+name = "Qwen: Qwen3.8 Max Prime"
+open_weights = false
+release_date = "1790191228"
+
+[features]
+attachment = true
+reasoning = true
+structured_output = true
+temperature = true
+tool_call = true
+
+[modalities]
+input = [ "image", "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.625
+input = 5
+output = 15

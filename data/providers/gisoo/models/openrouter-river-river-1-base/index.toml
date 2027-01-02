@@ -1,0 +1,21 @@
+id = "openrouter/river/river-1-base"
+name = "River: River-1 Base"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+tool_call = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.076488
+input = 0.764875
+output = 3.824375

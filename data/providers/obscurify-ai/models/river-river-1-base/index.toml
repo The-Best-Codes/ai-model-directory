@@ -1,0 +1,19 @@
+id = "river/river-1-base"
+name = "River-1 Base"
+release_date = "1798811598"
+
+[features]
+attachment = false
+tool_call = false
+
+[limit]
+context = 1048576
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.065
+input = 0.65
+output = 3.25

@@ -1,6 +1,5 @@
 id = "qwen3-tts-value"
 name = "Qwen3-TTS Value"
-open_weights = true
 
 [limit]
 context = 8000

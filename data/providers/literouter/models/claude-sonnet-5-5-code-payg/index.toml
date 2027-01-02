@@ -1,5 +1,5 @@
 id = "claude-sonnet-5.5-code:payg"
-knowledge_cutoff = "1769817600"
+knowledge_cutoff = "1782777600"
 name = "Claude Sonnet 5.5 Code (Pay As You Go)"
 release_date = "1790553600"
 
@@ -19,6 +19,6 @@ input = [ "file", "image", "text" ]
 output = [ "text" ]
 
 [pricing]
-cache_read = 0.0598
-input = 1.1898
-output = 5.9487
+cache_read = 0.0597
+input = 1.2267
+output = 6.1334

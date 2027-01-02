@@ -1,6 +1,6 @@
 id = "glm-5.4"
 name = "GLM-5.4"
-open_weights = false
+open_weights = true
 release_date = "1795392000"
 
 [features]

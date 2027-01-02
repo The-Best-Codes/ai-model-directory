@@ -2,6 +2,6 @@ id = "glm-4.7-flash-heretic"
 name = "glm-4.7-flash-heretic"
 
 [pricing]
-cache_read = 0.0544907207978
-input = 0.108981441596
-output = 0.622752651709
+cache_read = 0.0543696374721
+input = 0.108739274944
+output = 0.621368838814

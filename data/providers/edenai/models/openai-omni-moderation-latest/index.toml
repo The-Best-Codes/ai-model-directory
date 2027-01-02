@@ -2,7 +2,7 @@ id = "openai/omni-moderation-latest"
 name = "openai/omni-moderation-latest"
 
 [features]
-attachment = false
+attachment = true
 reasoning = false
 structured_output = false
 tool_call = false
@@ -12,7 +12,7 @@ context = 32768
 input = 32768
 
 [modalities]
-input = [ "text" ]
+input = [ "image", "text" ]
 
 [pricing]
 input = 0

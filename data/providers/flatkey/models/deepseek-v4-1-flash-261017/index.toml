@@ -1,0 +1,10 @@
+id = "deepseek-v4.1-flash-261017"
+name = "deepseek-v4.1-flash-261017"
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0024
+input = 0.12
+output = 0.48

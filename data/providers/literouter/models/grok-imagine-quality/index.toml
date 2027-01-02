@@ -1,0 +1,6 @@
+id = "grok-imagine-quality"
+name = "grok-imagine-quality (Image)"
+
+[modalities]
+input = [ "text" ]
+output = [ "image" ]

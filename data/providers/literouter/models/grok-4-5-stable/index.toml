@@ -14,5 +14,5 @@ tool_call = true
 context = 500000
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "file", "image", "text" ]
 output = [ "text" ]

@@ -1,6 +1,5 @@
 id = "clef-2"
 name = "Clef 2"
-open_weights = true
 
 [features]
 attachment = true

@@ -1,0 +1,13 @@
+id = "gemini-omni-1.1-flash"
+name = "gemini-omni-1.1-flash"
+
+[features]
+tool_call = true
+
+[limit]
+context = 131072
+output = 65536
+
+[pricing]
+input = 1.61865235
+output = 9.71191407

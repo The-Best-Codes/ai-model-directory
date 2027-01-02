@@ -4,9 +4,9 @@ name = "Kimi K2.6 Stable (Full Context)"
 release_date = "1776643200"
 
 [features]
-attachment = true
+attachment = false
 reasoning = true
-structured_output = true
+structured_output = false
 temperature = true
 tool_call = true
 
@@ -14,5 +14,5 @@ tool_call = true
 context = 262144
 
 [modalities]
-input = [ "image", "text" ]
+input = [ "text" ]
 output = [ "text" ]

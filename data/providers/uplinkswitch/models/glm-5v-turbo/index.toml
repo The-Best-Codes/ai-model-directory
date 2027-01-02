@@ -1,0 +1,15 @@
+id = "glm-5v-turbo"
+name = "GLM 5V Turbo"
+
+[features]
+reasoning = true
+structured_output = true
+tool_call = true
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 1.5
+input = 7.5
+output = 25

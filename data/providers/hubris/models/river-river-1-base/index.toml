@@ -1,0 +1,22 @@
+id = "river/river-1-base"
+name = "River: River-1 Base"
+
+[features]
+attachment = false
+reasoning = false
+structured_output = false
+temperature = true
+tool_call = false
+
+[limit]
+context = 1048576
+output = 131072
+
+[modalities]
+input = [ "text" ]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.0766956919143
+input = 0.767200011668
+output = 3.83600005834

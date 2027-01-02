@@ -1,0 +1,13 @@
+id = "glm-5-turbo"
+name = "glm-5-turbo"
+
+[limit]
+context = 204800
+
+[modalities]
+output = [ "text" ]
+
+[pricing]
+cache_read = 0.192
+input = 0.96
+output = 3.2

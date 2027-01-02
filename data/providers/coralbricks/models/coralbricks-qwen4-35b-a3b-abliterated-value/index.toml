@@ -1,6 +1,5 @@
 id = "coralbricks/qwen4-35b-a3b-abliterated-value"
 name = "Qwen4 35B A3B Abliterated Value"
-open_weights = true
 
 [features]
 attachment = true

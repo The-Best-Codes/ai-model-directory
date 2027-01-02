@@ -1,0 +1,13 @@
+id = "gemini-3-pro-image-preview"
+name = "gemini-3-pro-image-preview"
+
+[features]
+tool_call = true
+
+[limit]
+context = 65536
+output = 32768
+
+[pricing]
+input = 2.15820313
+output = 12.94921875

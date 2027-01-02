@@ -1,12 +1,12 @@
 id = "claude-sonnet-5.5-thinking-cheap:metered:full-context"
-knowledge_cutoff = "1769817600"
+knowledge_cutoff = "1782777600"
 name = "Claude Sonnet 5.5 Thinking Cheap (Metered, Full Context)"
 release_date = "1790553600"
 
 [features]
 attachment = true
 reasoning = true
-structured_output = false
+structured_output = true
 temperature = false
 tool_call = true
 
