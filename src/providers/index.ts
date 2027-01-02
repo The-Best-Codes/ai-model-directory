@@ -226,6 +226,7 @@ import { vercelProvider } from "./vercel.ts";
 import { visparkProvider } from "./vispark.ts";
 import { vivgridProvider } from "./vivgrid.ts";
 import { voidAiProvider } from "./void-ai.ts";
+import { vooqiProvider } from "./vooqi.ts";
 import { vultrProvider } from "./vultr.ts";
 import { waferAiProvider } from "./wafer-ai.ts";
 import { wallabyProvider } from "./wallaby.ts";
@@ -470,6 +471,7 @@ export const providers: ProviderDefinition[] = [
   visparkProvider,
   vivgridProvider,
   voidAiProvider,
+  vooqiProvider,
   vultrProvider,
   waferAiProvider,
   wallabyProvider,
